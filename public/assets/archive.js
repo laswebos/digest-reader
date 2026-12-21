@@ -260,7 +260,12 @@ async function main() {
     notice.innerHTML = `<div class="notice">No files yet for: ${missing.map((t) => t.label).join(", ")}.</div>`;
   }
 
-  const fillFilters = (all) => {
+  // Category, Section and Source lists follow the chosen topic: only values that occur in that
+  // digest are shown. With no topic, every digest is used.
+  let allItems = [];
+  const poolFor = (topic) => (topic ? allItems.filter((it) => it.topic === topic) : allItems);
+  const fillFilters = (list) => {
+    const all = list || allItems;
     const cats = [...new Set(all.map((it) => it.cat).filter(Boolean))].sort();
     const sections = [...new Set(all.map((it) => it.section).filter(Boolean))].sort();
     const domains = [...new Set(all.flatMap((it) => it.domains || []))].sort();
@@ -302,8 +307,9 @@ async function main() {
   let searchItems = loadSearchItems(index);
   searchItems
     .then((all) => {
+      if (!allItems.length) allItems = all;
       renderRecentDays(index, all);
-      fillFilters(all);
+      fillFilters(poolFor(searchTopic.value));
       applyInitial();
     })
     .catch(() => {});
@@ -363,7 +369,8 @@ async function main() {
     if (!searchItems) searchItems = loadSearchItems(index);
     const all = await searchItems;
     if (my !== seq) return;
-    if (!catSel.options.length) fillFilters(all);
+    if (!allItems.length) allItems = all;
+    if (!catSel.options.length) fillFilters(poolFor(topic));
     const words = q.split(/\s+/).filter(Boolean);
     const hits = all
       .filter((it) => (!topic || it.topic === topic) && (!from || it.date >= from) && (!to || it.date <= to))
@@ -400,6 +407,10 @@ async function main() {
   searchInput.addEventListener("input", () => {
     clearTimeout(timer);
     timer = setTimeout(runSearch, 180);
+  });
+  // A new topic changes the three lists, so they are rebuilt before the search runs.
+  searchTopic.addEventListener("change", () => {
+    if (allItems.length) fillFilters(poolFor(searchTopic.value));
   });
   for (const el of [searchTopic, searchFrom, searchTo, catSel, sectionSel, srcSel, groupBox]) {
     el.addEventListener("change", () => {
