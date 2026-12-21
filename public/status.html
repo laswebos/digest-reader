@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Status — Digest reader</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta name="description" content="Build time, item counts, coverage by topic and the last link check of the digest reader site.">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Digest reader feed" href="/feed.xml">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="brand"><a href="/">Digest reader</a></p>
+    <nav class="main">
+      <a href="/today.html">Today</a>
+      <a href="/">Archive</a>
+      <a href="/days.html">All days</a>
+      <a href="/selected.html">Selected</a>
+      <a href="/sources.html">Sources</a>
+      <a href="/status.html" aria-current="page">Status</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Status</h1>
+  <p class="lead" id="lead">Build time, counts and the last link check.</p>
+  <div id="notice"></div>
+  <div id="tiles" class="tiles"></div>
+  <section class="status-block">
+    <h2>Coverage by topic</h2>
+    <div class="table-wrap">
+      <table class="stats">
+        <thead><tr><th>Topic</th><th>Days</th><th>Items</th><th>First</th><th>Last</th></tr></thead>
+        <tbody id="topic-rows"></tbody>
+      </table>
+    </div>
+  </section>
+  <section class="status-block">
+    <h2>Items by day</h2>
+    <div id="day-rows" class="bar-list"></div>
+  </section>
+  <section class="status-block">
+    <h2>Categories</h2>
+    <div id="cat-rows" class="bar-list"></div>
+  </section>
+  <section class="status-block">
+    <h2>Link check</h2>
+    <div id="links"></div>
+  </section>
+  <section class="status-block">
+    <h2>Exports and feed</h2>
+    <p>Each digest has a Markdown file and a JSON file: <code>/data/md/&lt;topic&gt;/&lt;date&gt;.md</code> and <code>/data/json/&lt;topic&gt;/&lt;date&gt;.json</code>. The digest page has both download links.</p>
+    <p><a class="btn" href="/feed.xml">Atom feed</a> <span class="src" id="feed-note"></span></p>
+  </section>
+</main>
+
+<script type="module" src="/assets/status.js"></script>
+</body>
+</html>

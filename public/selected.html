@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Selected — Digest reader</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Digest reader feed" href="/feed.xml">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="brand"><a href="/">Digest reader</a></p>
+    <nav class="main">
+      <a href="/today.html">Today</a>
+      <a href="/">Archive</a>
+      <a href="/days.html">All days</a>
+      <a href="/selected.html" aria-current="page">Selected</a>
+      <a href="/sources.html">Sources</a>
+      <a href="/status.html">Status</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Selected</h1>
+  <p class="lead" id="lead">Newest first. Pick topics and tags to filter.</p>
+
+  <div id="notice"></div>
+  <div class="share-row">
+    <button class="btn" id="sync-btn" type="button">Sync across devices</button>
+    <button class="btn" id="export-btn" type="button" disabled>Export to Markdown</button>
+    <button class="btn" id="backup-btn" type="button" disabled>Backup list</button>
+    <button class="btn" id="restore-btn" type="button">Load list</button>
+    <input type="file" id="restore-file" accept="application/json,.json" hidden />
+    <span class="src" id="sync-status">This list is saved in this browser only.</span>
+  </div>
+  <div class="notice" id="sync-form" hidden>
+    <p>Type a key you can remember, for example <strong>green harbor 42</strong>. Type the same key on your other devices, and they all show one list.</p>
+    <div class="share-link">
+      <input id="sync-key" type="text" autocomplete="off" spellcheck="false" placeholder="Your key, at least 8 characters" aria-label="Sync key" />
+      <button class="btn primary" id="sync-save" type="button">Sync</button>
+    </div>
+    <p class="src">Use letters, numbers, spaces, - or _. At least 8 characters. Anyone who knows the key can see and change this list.</p>
+    <p class="src" id="sync-msg"></p>
+    <div class="share-link" id="sync-stop-row" hidden>
+      <button class="btn" id="sync-stop" type="button">Stop syncing on this browser</button>
+    </div>
+  </div>
+
+  <section class="filters" id="filters" hidden>
+    <div class="filter-row">
+      <span class="lab">Search</span>
+      <input id="search" class="search-input" type="search" placeholder="Word in a title, tag or topic" aria-label="Search selected items" autocomplete="off" />
+    </div>
+    <div class="filter-row">
+      <span class="lab">Sort</span>
+      <select id="sort" class="sort-select" aria-label="Sort selected items">
+        <option value="added">Newest added first</option>
+        <option value="digest">Newest digest first</option>
+      </select>
+    </div>
+    <div class="filter-row"><span class="lab">Topics</span><span class="filter-row" id="topic-filters"></span></div>
+    <div class="filter-row"><span class="lab">Tags</span><span class="filter-row" id="tag-filters"></span><button class="linkbtn" id="edit-tags" type="button" hidden>Edit tags</button></div>
+  </section>
+
+  <div class="batch-bar" id="batch-bar" hidden>
+    <label class="pick"><input type="checkbox" id="select-all" /> <span id="select-all-label">Select all visible</span></label>
+    <span class="batch-actions" id="batch-actions" hidden>
+      <span class="src" id="batch-count"></span>
+      <input id="batch-tag" type="text" placeholder="tag to add" aria-label="Tag to add to selected items" autocomplete="off" />
+      <button class="btn" id="batch-add-tag" type="button">Add tag</button>
+      <select id="batch-topic" aria-label="Set topic for selected items"></select>
+      <button class="btn danger" id="batch-remove" type="button">Remove</button>
+    </span>
+  </div>
+
+  <div class="list" id="list"></div>
+</main>
+
+<script type="module" src="/assets/selected.js"></script>
+</body>
+</html>

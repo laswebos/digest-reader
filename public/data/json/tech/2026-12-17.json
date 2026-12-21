@@ -1,0 +1,58 @@
+{
+ "topic": "tech",
+ "date": "2026-12-17",
+ "title": "Tech news digest — 17 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-17&topic=tech",
+ "source": "/data/tech/2026-12-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Four US states sue AI companies over safety.",
+   "section": "",
+   "cat": "",
+   "text": "- Four US states sue AI companies over safety. New Mexico, Rhode Island, Kentucky and New Hampshire sued OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, Moonshot and Z.ai. They want a court to stop training and release of new high-risk models until the firms prove they are safe. ([CNBC](https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html), [NPR](https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic))"
+  },
+  {
+   "idx": 1,
+   "title": "Google will pay $1 billion in a record child privacy case.",
+   "section": "",
+   "cat": "",
+   "text": "- Google will pay $1 billion in a record child privacy case. Google settled with the US FTC over turning on Gemini for children without parental consent. Schools and parents will be able to use Google Search without AI features. Google has about four months after a judge signs the order to offer it. ([BBC](https://www.bbc.co.uk/news/articles/cr782p8756ggo), [Ars Technica](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/))"
+  },
+  {
+   "idx": 2,
+   "title": "SpaceX is building its own AI chip with Broadcom.",
+   "section": "",
+   "cat": "",
+   "text": "- SpaceX is building its own AI chip with Broadcom. Sources told Reuters the chip could cut SpaceX's use of Nvidia hardware. The target to make it is mid-2028, and TSMC would build it. ([Reuters, via The Aigentic](https://theaigentic.com/wire/wmxqntomb9565fe0e))"
+  },
+  {
+   "idx": 3,
+   "title": "Google released two live audio-video models.",
+   "section": "",
+   "cat": "",
+   "text": "- Google released two live audio-video models. Gemini Live Duplex 1 can see, listen and talk at the same time. Gemini Live 1 is an upgrade of Gemini 4 Live. ([Google, via Techmeme](https://techmeme.com/261216/p62#a261216p62))"
+  },
+  {
+   "idx": 4,
+   "title": "Meta started rolling out teen safety tools.",
+   "section": "",
+   "cat": "",
+   "text": "- Meta started rolling out teen safety tools. The tools follow Meta's $18 billion settlement with 52 US state attorneys general. From February, US users aged 13 to 17 get a default two-hour daily scrolling cap and no notifications during school hours. ([Axios](https://www.axios.com/2026/12/16/meta-teen-safety-tools-rivals), [The Verge](https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens))"
+  },
+  {
+   "idx": 5,
+   "title": "Bots now make most web requests.",
+   "section": "",
+   "cat": "",
+   "text": "- Bots now make most web requests. Cloudflare's 2026 review says bots sent 60% of HTML requests. Claude led AI agents in request volume, and Starlink is a top-five internet provider in 114 places. ([Cloudflare](https://blog.cloudflare.com/radar-2026-year-in-review/), [MIT Technology Review](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/))"
+  },
+  {
+   "idx": 6,
+   "title": "Study: AI adds a little to US productivity, not yet to job numbers.",
+   "section": "",
+   "cat": "",
+   "text": "- Study: AI adds a little to US productivity, not yet to job numbers. Anthropic estimates AI added 0.3 to 1 percentage points to yearly US labour productivity growth since 2025. It found no clear effect on unemployment or pay so far. ([Anthropic](https://www.anthropic.com/research/economic-index-december-2026-report))"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hardware digest — 11 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}h3{font-size:17px;margin:1.2em 0 .3em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>Hardware digest — 11 Dec 2026</h1>
+<p>Only your devices: Echo Show 5 and 8 (2nd gen, LineageOS) and your two Keenetic routers.</p>
+<h2>Echo Show 5 and 8 (cronos, athena)</h2>
+<h3>1. New Kiosk Satellite build for the Show 8 adds Bluetooth audio</h3>
+<p>The athena image 2026.12.3 came out on 8 December. Phones can now play sound to the Show over Bluetooth. Before, the link worked but gave no sound. (<a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/athena-2026.12.3">Kiosk Satellite releases</a>)</p>
+<h3>2. Show 5 build fixes a restart bug</h3>
+<p>The cronos image 2026.12.2, from 5 December, fixes a kernel crash in the driver for the microphones. That crash could restart the Show. (<a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/cronos-2026.12.2">Kiosk Satellite releases</a>)</p>
+<p>No new unlock tool version and no new Fire OS block reported today.</p>
+<h2>Keenetic Giga (KN-1011) and Sprinter (KN-3710)</h2>
+<h3>3. KeeneticOS 5.2.1 closes an IPv6 filter hole</h3>
+<p>KeeneticOS 5.2.1 came out on 8 December for both routers. It fixes CVE-2026-139281, a kernel flaw that let IPv6 traffic pass around your filters. It also blocks file uploads to some folders and fixes a login fault with the SSTP VPN server. (<a href="https://support.keenetic.ua/giga/kn-1011/en/9134-latest-preview-release.html">Giga KN-1011 notes</a> · <a href="https://support.keenetic.com/sprinter/kn-3710/en/13061-latest-preview-release.html">Sprinter KN-3710 notes</a>)</p>
+<h2>Watch next</h2>
+<p>If you run IPv6 on the mesh, update both routers. The hole is in the kernel, so a filter rule cannot stop it.</p>
+</body></html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Digest</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Digest reader feed" href="/feed.xml">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="brand"><a href="/">Digest reader</a></p>
+    <nav class="main">
+      <a href="/today.html">Today</a>
+      <a href="/">Archive</a>
+      <a href="/days.html">All days</a>
+      <a href="/selected.html">Selected</a>
+      <a href="/sources.html">Sources</a>
+      <a href="/status.html">Status</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="digest-bar" id="topicbar"></div>
+  <div class="digest-bar" id="datebar"></div>
+  <div class="toolbar" id="also-in-switch" hidden></div>
+  <div id="notice"></div>
+  <iframe id="frame" class="digest-frame" title="Digest content"></iframe>
+</main>
+
+<script type="module" src="/assets/digest.js"></script>
+</body>
+</html>

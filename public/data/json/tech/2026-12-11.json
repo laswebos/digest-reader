@@ -1,0 +1,58 @@
+{
+ "topic": "tech",
+ "date": "2026-12-11",
+ "title": "Tech news digest — 11 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-11&topic=tech",
+ "source": "/data/tech/2026-12-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Old Windows web servers are under mass attack",
+   "section": "",
+   "cat": "",
+   "text": "Attackers are hitting a new flaw in Microsoft IIS and ASP.NET. One web request can run code on the server. Microsoft fixed it on 8 Dec. By 10 Dec, Huntress counted 2,261 hacked hosts at 2,064 organizations. Some attacks installed webshells and crypto miners. Bitdefender saw ransomware attempts. Patch now, then change your ASP.NET machine keys. ([SecurityWeek](https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges) · [Huntress](https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet) · [Unit 42](https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748))"
+  },
+  {
+   "idx": 1,
+   "title": "HashiCorp cloud service still offline after a break-in",
+   "section": "",
+   "cat": "",
+   "text": "HashiCorp found an intruder inside HCP Terraform, its hosted service for cloud setup. It shut the service down on 9 Dec. The company says its own products are safe and no releases were changed. This comes days after bad code ran in HashiCorp's build system and stole secrets. ([HashiCorp status](https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W) · [Cybernews](https://cybernews.com/security/admins-face-double-crisis-microsoft-terraform/))"
+  },
+  {
+   "idx": 2,
+   "title": "Nvidia's CEO answers questions in Congress",
+   "section": "",
+   "cat": "",
+   "text": "Jensen Huang told the Intelligence Committee that his affair with a suspected Chinese spy was \"a serious personal mistake\". He also said Nvidia plans to keep ownership of systems it supplies to regional clouds, not sell them. Separately, Nvidia's late filing shows 11 risk factors, up from 3, and new lawsuits over its public statements. ([CNBC via Techmeme](https://www.techmeme.com/261210/p41) · [FT via Techmeme](https://www.techmeme.com/261210/p40))"
+  },
+  {
+   "idx": 3,
+   "title": "Cloudflare must pull 1.1.1.1 out of Belgium",
+   "section": "",
+   "cat": "",
+   "text": "A Belgian court ordered Cloudflare to block pirate sites. Cloudflare says it cannot filter one country, so from 2 Jan 2027 its free DNS service will stop working for Belgian addresses. Fines would be €100,000 a day. ([Cloudflare blog](https://blog.cloudflare.com/1111-withdrawal-from-belgium))"
+  },
+  {
+   "idx": 4,
+   "title": "Plaid prepares to go public",
+   "section": "",
+   "cat": "",
+   "text": "Plaid, the company that links bank accounts to apps, hired bankers for an IPO. It could list in Q1 2027 and seek about $15B or more, up from $8B this year. Source: Wall Street Journal, paid story. ([WSJ via Techmeme](https://www.techmeme.com/261210/p53))"
+  },
+  {
+   "idx": 5,
+   "title": "Nasdaq and Cboe move stocks onto the blockchain",
+   "section": "",
+   "cat": "",
+   "text": "Nasdaq plans a trading venue for tokenized stocks in Q2 2027. Cboe is working with Ondo to put its listed stocks and ETFs on chain. Both want to sell shares that settle like crypto. ([CNBC via Techmeme](https://www.techmeme.com/261210/p48))"
+  },
+  {
+   "idx": 6,
+   "title": "Apple puts chatbots inside its smart display software",
+   "section": "",
+   "cat": "",
+   "text": "Apple released HomeView 27.3. It now runs third-party \"conversational apps\", such as ChatGPT, Claude and Gemini, on the HomeView device. ([9to5Mac via Techmeme](https://www.techmeme.com/261210/p47))"
+  }
+ ]
+}

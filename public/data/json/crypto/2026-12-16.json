@@ -1,0 +1,65 @@
+{
+ "topic": "crypto",
+ "date": "2026-12-16",
+ "title": "Crypto digest — 16 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-16&topic=crypto",
+ "source": "/data/crypto/2026-12-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin recovered above $45,000",
+   "section": "World",
+   "cat": "",
+   "text": "Bitcoin trades near $45,126, up 0.7% in 24 hours. Ethereum is at $1,411, up 2.2%. Both fell hard on Tuesday: bitcoin touched $43,675 and ether $1,351.\n\nSource: CoinGecko, read 16 Dec 2026 at 09:05 Dubai time."
+  },
+  {
+   "idx": 1,
+   "title": "World > $729 million of positions were liquidated",
+   "section": "World",
+   "cat": "",
+   "text": "Traders lost about $728.8 million in one day. Long positions, which bet on higher prices, lost $647 million of that. The crypto Fear and Greed index sits at 5 points, the lowest band, called extreme fear.\n\nSource: [CoinGlass data in a daily roundup](https://sergeytereshkin.com/publications/cryptocurrency-news-wednesday-december-16-2026-bitcoin-at-45000-after-729-million-in-liquidations-etf-outflows), 16 Dec 2026."
+  },
+  {
+   "idx": 2,
+   "title": "World > Bitcoin funds lost money for a third day",
+   "section": "World",
+   "cat": "",
+   "text": "US spot bitcoin funds had $289 million of net withdrawals on 14 December. BlackRock's IBIT lost $153.9 million and Fidelity's FBTC $115.4 million. December outflows now total about $1.09 billion.\n\nSource: [CoinInsider](https://www.coininsider.org/news/bitcoin-price-decline-etf-withdrawals-resume/) and [The Block](https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411), 15 Dec 2026."
+  },
+  {
+   "idx": 3,
+   "title": "World > Crypto theft hit $9.6 billion in 2026",
+   "section": "World",
+   "cat": "",
+   "text": "Security firm CertiK puts this year's theft and exploit losses at $9.6 billion, up 149% from 2025. It says the $6.4 billion Binance hack caused most of the rise.\n\nSource: [Coinotag](https://en.coinotag.com/certik-2026-crypto-theft-losses-9-6-billion), 16 Dec 2026."
+  },
+  {
+   "idx": 4,
+   "title": "World > Bank of England sets rules for large sterling stablecoins",
+   "section": "World",
+   "cat": "",
+   "text": "The Bank of England finished its rules for systemic sterling stablecoins. That means tokens big enough to matter for payments in the UK.\n\nSource: [Bank of England policy statement](https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-policy-statement-and-code-of-practice), 15 Dec 2026."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > SHUAA Capital plans tokenised investment products",
+   "section": "MENA",
+   "cat": "",
+   "text": "SHUAA Capital signed a deal with Finstreet, ADI and DDSC to study blockchain-based investment products for institutions and qualified investors, including Sharia-compliant ones. The plan settles subscriptions and redemptions with a dirham-backed stablecoin. It is a memorandum of understanding, not a product launch.\n\nSource: [Gulf News](https://gulfnews.com/business/markets/shuaa-capital-explores-blockchain-based-investment-products-in-uae-1.500784799), 15 Dec 2026."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Mashreq adds crypto trading to its app",
+   "section": "MENA",
+   "cat": "",
+   "text": "Mashreq now offers trading in 14 digital assets through its mobile app, run by Aquanow ME FZE. Money must stay in Mashreq accounts, and transfers to outside wallets are blocked. Six UAE banks or investment platforms now offer crypto in this way.\n\nSource: [Unlock Blockchain](https://www.unlock-bc.com/en/mashreq-crypto-trading-aquanow-uae-banking), 15 Dec 2026."
+  },
+  {
+   "idx": 7,
+   "title": "MENA > Mashreq and HashKey MENA study a link",
+   "section": "MENA",
+   "cat": "",
+   "text": "Mashreq and Dubai-licensed HashKey MENA signed a memorandum on 14 December. They will study how to connect regulated crypto services with normal retail banking. No product or date was announced.\n\nSource: [TokenPost](https://www.tokenpost.com/news/business/75733), 15 Dec 2026."
+  }
+ ]
+}

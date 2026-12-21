@@ -1,0 +1,58 @@
+{
+ "topic": "ai",
+ "date": "2026-12-20",
+ "title": "AI coding digest — 20 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-20&topic=ai",
+ "source": "/data/ai/2026-12-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code v2.1.353: Skills from MCP servers are now general",
+   "section": "",
+   "cat": "",
+   "text": "Skills that come from an MCP server left beta. The release also adds earlier_results to claude -p --output-format json, so a background turn can return the answers of the turns before it. New keybinding ctrl+x d denies a blocked site or command and moves to the next prompt. Source: [Claude Code v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Opus 4.1 retires on Bedrock on 8 January 2027",
+   "section": "",
+   "cat": "",
+   "text": "The same release adds a warning for this date. If your scripts name Opus 4.1 on Bedrock, they will start to fail in January. Source: [EAIDaily, 19 December](https://www.woloveai.cn/p/eaidaily20261219/)."
+  },
+  {
+   "idx": 2,
+   "title": "Gemini Helium is now in GitHub Copilot",
+   "section": "",
+   "cat": "",
+   "text": "Google's Gemini Helium reached general availability in Copilot. GitHub says its use is agentic coding: working through a task with a series of tool calls. It is in the app, the CLI and the editor. Source: [aiTicker](https://aiticker.site/)."
+  },
+  {
+   "idx": 3,
+   "title": "GitHub retired several Copilot models on 18 December",
+   "section": "",
+   "cat": "",
+   "text": "The change list is on GitHub's changelog. Check any pinned model name in your Copilot setup. Source: [GitHub changelog](https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/)."
+  },
+  {
+   "idx": 4,
+   "title": "Cline CLI 3.0.77 adds local models",
+   "section": "",
+   "cat": "",
+   "text": "The new cline local command runs models on your own machine with Ollama or LM Studio. It shows your hardware, the runtimes you have, the models you downloaded, and what it recommends. Cline Desktop 0.0.52 adds a context length slider and lets you download a model by name or by a Hugging Face link. Source: [Cline CLI v3.0.77](https://github.com/cline/cline/releases/tag/cli-v3.0.77)."
+  },
+  {
+   "idx": 5,
+   "title": "Google Antigravity 1.6.1 accepts Agent Plugins 1.1.0",
+   "section": "",
+   "cat": "",
+   "text": "Before this version, the plugins and their portable hooks.json files were rejected as an unsupported version. Source: [Antigravity 1.6.1](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.1)."
+  },
+  {
+   "idx": 6,
+   "title": "Anthropic released Rattle, a language with proof checks for AI-written code",
+   "section": "",
+   "cat": "",
+   "text": "Rattle looks like Rust and carries formal verification inside the language. It is a research preview, it has not been audited, and Anthropic says it will not maintain it. Source: [The New Stack](https://thenewstack.io/anthropic-rattle-verified-language/)."
+  }
+ ]
+}

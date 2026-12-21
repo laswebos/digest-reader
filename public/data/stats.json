@@ -1,0 +1,209 @@
+{
+ "stamp": "2026-12-21T13:41:49.978Z",
+ "generated": "2026-12-21",
+ "site": "https://digest-reader.freebuff.site",
+ "days": {
+  "count": 11,
+  "first": "2026-12-11",
+  "last": "2026-12-21",
+  "daily": 11
+ },
+ "files": 69,
+ "items": 484,
+ "digests": 69,
+ "sections": 19,
+ "categories": [],
+ "topics": [
+  {
+   "id": "ai",
+   "label": "AI coding",
+   "weekly": false,
+   "days": 11,
+   "items": 77,
+   "first": "2026-12-11",
+   "last": "2026-12-21",
+   "md": 11
+  },
+  {
+   "id": "models",
+   "label": "AI models and offers",
+   "weekly": false,
+   "days": 1,
+   "items": 9,
+   "first": "2026-12-21",
+   "last": "2026-12-21",
+   "md": 1
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "weekly": false,
+   "days": 11,
+   "items": 74,
+   "first": "2026-12-11",
+   "last": "2026-12-21",
+   "md": 11
+  },
+  {
+   "id": "finance",
+   "label": "Finance",
+   "weekly": false,
+   "days": 11,
+   "items": 100,
+   "first": "2026-12-11",
+   "last": "2026-12-21",
+   "md": 11
+  },
+  {
+   "id": "investments",
+   "label": "Investments",
+   "weekly": false,
+   "days": 0,
+   "items": 0,
+   "first": "",
+   "last": "",
+   "md": 0
+  },
+  {
+   "id": "crypto",
+   "label": "Crypto",
+   "weekly": false,
+   "days": 11,
+   "items": 97,
+   "first": "2026-12-11",
+   "last": "2026-12-21",
+   "md": 11
+  },
+  {
+   "id": "algo",
+   "label": "Algo trading",
+   "weekly": false,
+   "days": 11,
+   "items": 66,
+   "first": "2026-12-11",
+   "last": "2026-12-21",
+   "md": 11
+  },
+  {
+   "id": "hardware",
+   "label": "Hardware",
+   "weekly": false,
+   "days": 11,
+   "items": 51,
+   "first": "2026-12-11",
+   "last": "2026-12-21",
+   "md": 11
+  },
+  {
+   "id": "ht",
+   "label": "HT project",
+   "weekly": false,
+   "days": 2,
+   "items": 10,
+   "first": "2026-12-20",
+   "last": "2026-12-21",
+   "md": 2
+  },
+  {
+   "id": "launches",
+   "label": "Startups and product launches",
+   "weekly": true,
+   "days": 0,
+   "items": 0,
+   "first": "",
+   "last": "",
+   "md": 0
+  },
+  {
+   "id": "review",
+   "label": "Week in review",
+   "weekly": true,
+   "days": 0,
+   "items": 0,
+   "first": "",
+   "last": "",
+   "md": 0
+  }
+ ],
+ "byDay": [
+  {
+   "date": "2026-12-11",
+   "topics": 6,
+   "items": 42
+  },
+  {
+   "date": "2026-12-12",
+   "topics": 6,
+   "items": 39
+  },
+  {
+   "date": "2026-12-13",
+   "topics": 6,
+   "items": 40
+  },
+  {
+   "date": "2026-12-14",
+   "topics": 6,
+   "items": 45
+  },
+  {
+   "date": "2026-12-15",
+   "topics": 6,
+   "items": 42
+  },
+  {
+   "date": "2026-12-16",
+   "topics": 6,
+   "items": 42
+  },
+  {
+   "date": "2026-12-17",
+   "topics": 6,
+   "items": 41
+  },
+  {
+   "date": "2026-12-18",
+   "topics": 6,
+   "items": 42
+  },
+  {
+   "date": "2026-12-19",
+   "topics": 6,
+   "items": 43
+  },
+  {
+   "date": "2026-12-20",
+   "topics": 7,
+   "items": 60
+  },
+  {
+   "date": "2026-12-21",
+   "topics": 8,
+   "items": 48
+  }
+ ],
+ "feed": {
+  "file": "/feed.xml",
+  "items": 60
+ },
+ "links": {
+  "checked": 53,
+  "files": 8,
+  "ok": 51,
+  "broken": [],
+  "blocked": [
+   {
+    "status": "403",
+    "url": "https://www.nationthailand.com/news/world/40074861",
+    "where": "finance/2026-12-21 — \"World > Oil rises again after more attacks on Gulf shipping\""
+   },
+   {
+    "status": "403",
+    "url": "https://alphaarchitect.com/volatility-management-momentum-crashes/",
+    "where": "algo/2026-12-21 — \"Paper: volatility scaling cuts momentum crashes\""
+   }
+  ],
+  "brokenCount": 0,
+  "blockedCount": 2
+ }
+}

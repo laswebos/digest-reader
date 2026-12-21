@@ -1,0 +1,58 @@
+{
+ "topic": "tech",
+ "date": "2026-12-16",
+ "title": "Tech news digest — 16 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-16&topic=tech",
+ "source": "/data/tech/2026-12-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "TSMC picks a Texas site for a $22.6 billion plant",
+   "section": "",
+   "cat": "",
+   "text": "Texas Governor Greg Abbott said TSMC chose Brazos County for a $22.6 billion chip factory campus. The state will give more than $260 million in grants. TSMC is expanding chip making in the US.\n\nSource: Bloomberg (paid), also [Office of the Texas Governor](https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county), 16 Dec 2026."
+  },
+  {
+   "idx": 1,
+   "title": "Wikipedia's hardware costs tripled",
+   "section": "",
+   "cat": "",
+   "text": "The Wikimedia Foundation says its yearly hardware costs hit $13 million, up from $4-5 million before. It blames AI traffic and a shortage of memory chips (RAM). It does not expect costs to fall soon.\n\nSource: [The Verge](https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots) and [Ars Technica](https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/), 15 Dec 2026."
+  },
+  {
+   "idx": 2,
+   "title": "Google makes Gemini computer use free",
+   "section": "",
+   "cat": "",
+   "text": "Google made Gemini's computer use free for English users in the US, India, Japan and South Korea. The feature was paid before. The Mac and Windows apps also connect to Apple Messages and Mail.\n\nSource: [9to5Google](https://9to5google.com/2026/12/15/gemini-mac-messages-mail/), 15 Dec 2026."
+  },
+  {
+   "idx": 3,
+   "title": "Oracle sold Microsoft's spare GPUs in hours",
+   "section": "",
+   "cat": "",
+   "text": "Oracle said Microsoft ended a large cloud contract. Oracle then sold the GPU cluster to another customer within hours, at a price 12% above the Microsoft deal. It said this on its earnings call.\n\nSource: [TechCrunch](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/), 14 Dec 2026."
+  },
+  {
+   "idx": 4,
+   "title": "Microsoft Copilot passes 80 million weekly users",
+   "section": "",
+   "cat": "",
+   "text": "A Microsoft executive told staff that Copilot now has more than 80 million commercial users each week, across paid and free plans. That is more than double the number a year ago.\n\nSource: Bloomberg (paid), also [The Information](https://www.theinformation.com/briefings/microsoft-copilot-surpasses-80-million-weekly-users), 15 Dec 2026."
+  },
+  {
+   "idx": 5,
+   "title": "Apple ships its first US-made Mac minis",
+   "section": "",
+   "cat": "",
+   "text": "Apple started shipping Mac mini computers from its Houston plant. They reach US customers next week. The site also makes AI servers, and it has doubled in size.\n\nSource: [CNBC](https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html), 15 Dec 2026."
+  },
+  {
+   "idx": 6,
+   "title": "A data startup was hacked, and Google stopped work with it",
+   "section": "",
+   "cat": "",
+   "text": "Sources told Forbes that Mercor, a data startup, had a major cyberattack late last month. Google then suspended its work with the company. The size of the hack is not clear.\n\nSource: [Forbes](https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/), 15 Dec 2026."
+  }
+ ]
+}

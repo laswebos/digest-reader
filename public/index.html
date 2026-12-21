@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Digest archive — LasWebos</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta name="description" content="Digests for AI coding, tech news, finance, crypto, algo trading, hardware, the HT project, AI models and offers, startups and product launches, and the week in review.">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Digest reader feed" href="/feed.xml">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="brand"><a href="/">Digest reader</a></p>
+    <nav class="main">
+      <a href="/today.html">Today</a>
+      <a href="/" aria-current="page">Archive</a>
+      <a href="/days.html">All days</a>
+      <a href="/selected.html">Selected</a>
+      <a href="/sources.html">Sources</a>
+      <a href="/status.html">Status</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Archive</h1>
+  <p class="lead" id="lead">One calendar per digest. Click a day to read it here.</p>
+  <p class="latest-row"><a class="btn primary" id="latest-daily" href="/digest.html" hidden>Read latest daily digest</a></p>
+  <div class="toolbar" id="also-in-switch" hidden></div>
+  <div id="notice"></div>
+  <section id="recent-days" hidden></section>
+  <div class="archive-search">
+    <input id="search" class="search-input" type="search" placeholder="Search items in all digests" aria-label="Search digest items" autocomplete="off" />
+    <button class="btn" id="export-btn" type="button" disabled>Export to Markdown</button>
+  </div>
+  <div class="archive-filters">
+    <label class="src" for="search-topic">Topic</label>
+    <select id="search-topic" class="sort-select" aria-label="Filter search by topic">
+      <option value="">All topics</option>
+    </select>
+    <label class="src" for="search-cat">Category</label>
+    <select id="search-cat" class="sort-select" aria-label="Filter search by category" data-blank="<option value=''>All categories</option>">
+      <option value="">All categories</option>
+    </select>
+    <label class="src" for="search-section">Section</label>
+    <select id="search-section" class="sort-select" aria-label="Filter search by section" data-blank="<option value=''>All sections</option>">
+      <option value="">All sections</option>
+    </select>
+    <label class="src" for="search-src">Source</label>
+    <select id="search-src" class="sort-select" aria-label="Filter search by source site" data-blank="<option value=''>All sources</option>">
+      <option value="">All sources</option>
+    </select>
+    <label class="src" for="search-from">From</label>
+    <input id="search-from" class="date-input" type="date" aria-label="From date" />
+    <label class="src" for="search-to">To</label>
+    <input id="search-to" class="date-input" type="date" aria-label="To date" />
+    <label class="pick" for="search-group"><input type="checkbox" id="search-group" checked /> Group by date</label>
+  </div>
+  <p class="src" id="search-status" hidden></p>
+  <div class="list" id="search-results" hidden></div>
+  <div class="calendars" id="calendars"></div>
+</main>
+
+<script type="module" src="/assets/archive.js"></script>
+</body>
+</html>

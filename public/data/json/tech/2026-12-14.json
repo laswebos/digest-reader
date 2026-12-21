@@ -1,0 +1,58 @@
+{
+ "topic": "tech",
+ "date": "2026-12-14",
+ "title": "Tech news digest — 14 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-14&topic=tech",
+ "source": "/data/tech/2026-12-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "A critical Windows flaw is under mass attack by many groups.",
+   "section": "",
+   "cat": "",
+   "text": "A critical Windows flaw is under mass attack by many groups. Thousands of organizations have been hit by exploits for the flaw, which Ars Technica calls NemesIIS. Many of them may not know yet. Source: [Ars Technica](https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenAI aims to go public in the first half of 2027.",
+   "section": "",
+   "cat": "",
+   "text": "OpenAI aims to go public in the first half of 2027. The company has not set a valuation yet. The move follows Anthropic's public debut. Source: [The Standard](https://www.thestandard.com.hk/finance/article/351265/)."
+  },
+  {
+   "idx": 2,
+   "title": "Samsung may invest about $226 million in the chip startup Rebellions.",
+   "section": "",
+   "cat": "",
+   "text": "Samsung may invest about $226 million in the chip startup Rebellions. The deal would value the South Korean AI chip designer at about $3.8 billion. Source: [Yonhap, via Techmeme](https://en.yna.co.kr/view/AEN20261213001800320)."
+  },
+  {
+   "idx": 3,
+   "title": "Samsung's HBM4 ramp cut SK hynix's lead in high-bandwidth memory.",
+   "section": "",
+   "cat": "",
+   "text": "Samsung's HBM4 ramp cut SK hynix's lead in high-bandwidth memory. SK hynix held 44% of HBM revenue in the third quarter, Samsung 35% and Micron 21%. A year ago the gap was 33 points; now it is 9. Source: [Silicon Analysts, from Counterpoint](https://siliconanalysts.com/market/samsung-hbm4-ramp-cuts-sk-hynix-share-lead-to-9-points-2026-12-13)."
+  },
+  {
+   "idx": 4,
+   "title": "Trump ordered US agencies to use AI to find their own cyber weak spots.",
+   "section": "",
+   "cat": "",
+   "text": "Trump ordered US agencies to use AI to find their own cyber weak spots. The memo tells agencies to test their internet-facing systems with AI tools. Source: [The Next Web](https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems)."
+  },
+  {
+   "idx": 5,
+   "title": "Google says its Gemini Notebook upgrade cuts hallucinations by 93%.",
+   "section": "",
+   "cat": "",
+   "text": "Google says its Gemini Notebook upgrade cuts hallucinations by 93%. The update also makes answers faster. Google gave no developer API changes. Source: [Ars Technica](https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/)."
+  },
+  {
+   "idx": 6,
+   "title": "Safe C++ blocked all 21 real CVE bugs it was tested against.",
+   "section": "",
+   "cat": "",
+   "text": "Safe C++ blocked all 21 real CVE bugs it was tested against. The result drew 295 points on Hacker News. Source: [Hacker News](https://zeli.app/story/50873078)."
+  }
+ ]
+}

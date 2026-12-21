@@ -1,0 +1,8 @@
+# Build and run output that is not part of the source.
+node_modules/
+.wrangler/
+wrangler.log
+
+# Local screenshots and staged import files.
+shots/
+inbox/

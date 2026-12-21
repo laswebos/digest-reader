@@ -1,0 +1,51 @@
+{
+ "topic": "algo",
+ "date": "2026-12-12",
+ "title": "Algo trading digest — 12 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-12&topic=algo",
+ "source": "/data/algo/2026-12-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "24/7 US stock trading started on 11 Dec",
+   "section": "",
+   "cat": "",
+   "text": "Bruce Markets opened a continuous US equities window that runs through the weekend. It says this is the first such window in the industry. Source: [The TRADE](https://www.thetradenews.com/bruce-markets-sets-24-7-us-equities-trading-into-motion/)."
+  },
+  {
+   "idx": 1,
+   "title": "Clear Street: weekend sessions, limit orders only",
+   "section": "",
+   "cat": "",
+   "text": "Clear Street let eligible clients trade US stocks, ETFs and ADRs from 8 pm ET Friday to 4 am ET Monday — 56 hours in a row. Outside regular hours it takes only limit orders. No market orders, no options, and some short sales are blocked. Source: [Crypto Briefing](https://cryptobriefing.com/clear-street-launches-24-7-stock-trading/)."
+  },
+  {
+   "idx": 2,
+   "title": "NYSE picks Clear Street to clear its tokenised equity ATS",
+   "section": "",
+   "cat": "",
+   "text": "NYSE Digital ATS will match orders with NYSE's Pillar engine and settle on Clear Street's Avalanche ledger. The buyer's stablecoin payment and the seller's tokenised shares change hands in one step, so a trade settles as soon as it matches, even at the weekend. Approval is still pending. Source: [The TRADE](https://www.thetradenews.com/nyse-taps-clear-street-as-clearing-broker-for-tokenised-equity-ats/)."
+  },
+  {
+   "idx": 3,
+   "title": "Nasdaq sets Q2 2027 for Latitude ATS",
+   "section": "",
+   "cat": "",
+   "text": "Latitude ATS will trade issuer-sponsored tokenised equities 23 hours a day, from 9 pm to 8 pm ET, 365 days a year, with same-day (T+0) settlement. BNY and Payward are the first settlement counterparties. The launch needs regulatory approval. Source: [Finance Magnates, 11 Dec 2026](https://www.financemagnates.com/institutional-forex/nasdaq-plans-tokenised-stock-venue-where-issuers-decide-what-goes-on-chain)."
+  },
+  {
+   "idx": 4,
+   "title": "CME opens a clearing house before the Treasury deadline",
+   "section": "",
+   "cat": "",
+   "text": "CME Securities Clearing started on 11 Dec. It gives margin offsets between cash Treasuries and futures. The first deadline of the US Treasury clearing mandate is 31 Dec 2026 for cash transactions, then 30 Jun 2027 for repo. Source: [The TRADE](https://www.thetradenews.com/cme-group-launches-clearing-house-ahead-of-us-treasury-mandate/)."
+  },
+  {
+   "idx": 5,
+   "title": "FDIC approves the stablecoin issuer rule",
+   "section": "",
+   "cat": "",
+   "text": "The FDIC voted on 11 Dec to approve its final rule for stablecoin issuers under the GENIUS Act. The OCC has finished its own rule. The Federal Reserve has not. Source: [Fin Date](https://findatebtc.com/2026/12/11/rwa-week-fdic-approves-stablecoin-issuer-rule-nasdaq-completes-tokenized-stock-settlement-test/)."
+  }
+ ]
+}

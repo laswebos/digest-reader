@@ -1,0 +1,58 @@
+{
+ "topic": "ai",
+ "date": "2026-12-19",
+ "title": "AI coding digest — 19 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-19&topic=ai",
+ "source": "/data/ai/2026-12-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "News and releases > Google's Gemini Helium is the new cheap model for coding agents.",
+   "section": "News and releases",
+   "cat": "",
+   "text": "- Google's Gemini Helium is the new cheap model for coding agents. Artificial Analysis scores it 55 on its Intelligence Index v5.1, level with Claude Opus 5.5 at about 32% of the cost per task ($3.80 vs $11.99). On CursorBench 4.1, Helium Extra High scored 57.4% at $2.01 per task, using 78,188 tokens against 205,981 for Gemini Hydrogen. It has a 1M-token context window (sources: [Artificial Analysis](https://artificialanalysis.ai/articles/gemini-helium), [Linoren](https://www.linoren.com/resources/learn/how-ai-works/gemini-helium))."
+  },
+  {
+   "idx": 1,
+   "title": "News and releases > Claude Code v2.1.353 shipped on 19 December.",
+   "section": "News and releases",
+   "cat": "",
+   "text": "- Claude Code v2.1.353 shipped on 19 December. Skills from MCP servers are now generally available. JSON output for claude -p gains earlier_results for earlier turns, and ctrl+x d lets you deny a blocked site or command and move on. Users also report a bug: the weekly usage limit did not reset after 17 December (sources: [GitHub release](https://github.com/anthropics/claude-code/releases/tag/v2.1.353), [agents-radar](https://github.com/yaojiejia/agents-radar/blob/master/digests/2026-12-19/ai-digest.md))."
+  },
+  {
+   "idx": 2,
+   "title": "News and releases > GitHub Copilot lets you sync your personal setup from dotfiles.",
+   "section": "News and releases",
+   "cat": "",
+   "text": "- GitHub Copilot lets you sync your personal setup from dotfiles. Copilot in the cloud now reads personal skills, custom agents and instructions from a .copilot folder in your dotfiles repo. Copilot CLI builds v1.0.129-2, -3 and -4 add persistent folder access with /add-dir --save (source: [aidevpulse](https://aidevpulse.com/2026/12/18/aidevpulse-2026-12-18-copilot-cloud-dotfiles-claude-code-2-1-352-xcode-ga-codex-0-179/))."
+  },
+  {
+   "idx": 3,
+   "title": "News and releases > Codex posted new builds, and its limits are now shared with ChatGPT.",
+   "section": "News and releases",
+   "cat": "",
+   "text": "- Codex posted new builds, and its limits are now shared with ChatGPT. OpenAI shipped Codex rust-v0.179.0 stable and 0.180.0 alpha builds. Users report that ChatGPT, Work and Codex now draw from one shared usage allowance (sources: [Harness Daily](https://www.harness-hub.org/daily/2026-12-18), [agents-radar](https://github.com/yaojiejia/agents-radar/blob/master/digests/2026-12-19/ai-digest.md))."
+  },
+  {
+   "idx": 4,
+   "title": "News and releases > OpenCode v2.6.0 replaced Electron with a native Rust build.",
+   "section": "News and releases",
+   "cat": "",
+   "text": "- OpenCode v2.6.0 replaced Electron with a native Rust build. The desktop and web app claim up to 100x faster startup and much lower memory use (source: [Harness Daily](https://www.harness-hub.org/daily/2026-12-18))."
+  },
+  {
+   "idx": 5,
+   "title": "GitHub and community > stablyai/orca leads GitHub AI projects this week with +19,640 stars.",
+   "section": "GitHub and community",
+   "cat": "",
+   "text": "- stablyai/orca leads GitHub AI projects this week with +19,640 stars. The tool runs several coding agents (Claude Code, Codex, Grok and others) with your own subscriptions. Its 18 December build 1.4.314 writes conversation summaries in the background. openai/plugins added 1,248 stars in a day, and gemini-skills reached 6.3k stars (+265) (sources: [00011000 GitHub AI Weekly](https://00011000.com/en/news/github-ai-weekly-2026-w51), [AI Instant Lab](https://aiinstantlab.com/en/trends/2026-12-18/))."
+  },
+  {
+   "idx": 6,
+   "title": "GitHub and community > CursorBench 4.1 puts Gemini Neon Extra High first on value.",
+   "section": "GitHub and community",
+   "cat": "",
+   "text": "- CursorBench 4.1 puts Gemini Neon Extra High first on value. Neon scored 65.4% at $10.67 per task, while Opus 5.5 sat at 56.7% (Extra High) and 58.1% (Max). Moving the effort setting flips which model wins (source: [Linoren](https://www.linoren.com/resources/learn/how-ai-works/gemini-helium))."
+  }
+ ]
+}

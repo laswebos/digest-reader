@@ -1,0 +1,79 @@
+{
+ "topic": "crypto",
+ "date": "2026-12-19",
+ "title": "Crypto digest — 19 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-19&topic=crypto",
+ "source": "/data/crypto/2026-12-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin and Ethereum both rose.",
+   "section": "World",
+   "cat": "",
+   "text": "- Bitcoin and Ethereum both rose. Bitcoin is at $46,896, up 5.2% in a day. Ethereum is at $1,556, up 9.2%. Sentiment is still weak: the Fear and Greed Index reads 12, which is \"extreme fear\" (source: [Alternative.me](https://alternative.me/crypto/fear-and-greed-index/))."
+  },
+  {
+   "idx": 1,
+   "title": "World > US Bitcoin funds lost money for a sixth day.",
+   "section": "World",
+   "cat": "",
+   "text": "- US Bitcoin funds lost money for a sixth day. Spot Bitcoin funds in the US lost $89.4 million on 17 December, their sixth straight day of outflows. Ether funds in the US took in $49.2 million on the same day (source: [CoinDesk.cc](https://coindesk.cc/story/2026/12/crypto-market-wrap-bitcoin-ether-december), using Farside Investors data)."
+  },
+  {
+   "idx": 2,
+   "title": "World > The FBI named a fake company run by North Korean hackers.",
+   "section": "World",
+   "cat": "",
+   "text": "- The FBI named a fake company run by North Korean hackers. The FBI said the North Korean group TraderTraitor ran a fake blockchain company called CITA Lab from at least July 2026. It offered jobs to crypto company staff, then asked them to run a \"code review test\" that put malware on their computers. Chainalysis says thieves stole more than $10 billion in crypto this year, and about $8 billion is linked to North Korea (sources: [FBI alert](https://www.ic3.gov/PSA/2026/PSA261217), [The Block](https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080))."
+  },
+  {
+   "idx": 3,
+   "title": "World > Bitcoin developers revised their quantum plan.",
+   "section": "World",
+   "cat": "",
+   "text": "- Bitcoin developers revised their quantum plan. Pieter Wuille posted a new version of the \"Waystone\" proposal on 17 December. It removes a rule called \"Tripwire\", which would have let a future change freeze some coins if their security looked weak. Developers said they dropped it after pushback. Waystone has no start date yet, and Bitcoin holders do not need to do anything now (source: [CoinDesk.cc](https://coindesk.cc/story/2026/12/bitcoin-waystone-proposal-drops-tripwire))."
+  },
+  {
+   "idx": 4,
+   "title": "World > Eigen Labs proposed stopping its token issuance.",
+   "section": "World",
+   "cat": "",
+   "text": "- Eigen Labs proposed stopping its token issuance. Eigen Labs, which builds EigenLayer, proposed to halt the issuance of new EIGEN tokens (source: [ChainCatcher](https://www.chaincatcher.com/en/article/2313877))."
+  },
+  {
+   "idx": 5,
+   "title": "World > Paxos moved about $715 million in Bitcoin.",
+   "section": "World",
+   "cat": "",
+   "text": "- Paxos moved about $715 million in Bitcoin. Whale Alert saw Paxos send 15,599 BTC to an unknown wallet (source: [ChainCatcher](https://www.chaincatcher.com/en/article/2313877))."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Dubai gave Bitget a full crypto licence.",
+   "section": "MENA",
+   "cat": "",
+   "text": "- Dubai gave Bitget a full crypto licence. Dubai's Virtual Assets Regulatory Authority (VARA) granted a full licence to Bitget's Dubai company, BTGT MENA FZE. The licence covers buying and selling crypto and margin trading up to 5x. Bitget said this on 18 December; the licence was issued on 16 December. It is the third full VARA licence this month (source: [VASPtracker](https://vasptracker.com/en/news/2026-12-18-bitget-secures-dubai-vara-vasp-licence-for-exchange-services/))."
+  },
+  {
+   "idx": 7,
+   "title": "MENA > VARA's register now lists 65 licensed firms.",
+   "section": "MENA",
+   "cat": "",
+   "text": "- VARA's register now lists 65 licensed firms. It includes Triple-A, which got a full VARA licence on 9 December for stablecoin broker-dealer services, and WhiteBIT, which plans to start a UAE platform in early 2027 (sources: [Unlock Blockchain](https://www.unlock-bc.com/en/bitget-vara-license-big-alphas-dubai), [VASPtracker](https://vasptracker.com/en/news/2026-12-18-triple-a-receives-dubai-vara-vasp-licence-for-broker-dealer-services/))."
+  },
+  {
+   "idx": 8,
+   "title": "MENA > UAE crypto inflows rose 32% to $104.8 billion.",
+   "section": "MENA",
+   "cat": "",
+   "text": "- UAE crypto inflows rose 32% to $104.8 billion. That is Chainalysis data for the year to June 2026. Inflows to UAE institutional platforms rose 75% to $11.7 billion (source: [INXEN](https://inxen.news/news/uae-moves-dollar-stablecoins-into-banking-apps-as-digital-dirham-advances), citing Chainalysis)."
+  },
+  {
+   "idx": 9,
+   "title": "MENA > Dubai's financial centre tightened stablecoin rules.",
+   "section": "MENA",
+   "cat": "",
+   "text": "- Dubai's financial centre tightened stablecoin rules. From 1 January 2027, a stablecoin used in the DIFC must keep all reserves in the currency it tracks, or in assets in that currency. The DFSA said all stablecoins it has already approved meet this rule (source: [crypto.news](https://crypto.news/dubais-financial-center-tightens-stablecoin-reserve-rules-for-2027/))."
+  }
+ ]
+}

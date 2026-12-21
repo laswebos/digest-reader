@@ -1,0 +1,37 @@
+{
+ "topic": "hardware",
+ "date": "2026-12-12",
+ "title": "Hardware digest — 12 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-12&topic=hardware",
+ "source": "/data/hardware/2026-12-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 8 > New unlock release: saiyaku v1.1.2.",
+   "section": "Echo Show 8",
+   "cat": "",
+   "text": "New unlock release: saiyaku v1.1.2. Rortiz2 put saiyaku-athena-v1.1.2.zip in the first post on 11 Dec. It should work on more Fire OS versions, including the latest patched ones. He marks it highly experimental: it can permanently break the device. Source: [XDA athena unlock thread](https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-show-8-2nd-gen-2021-athena.4804958/latest)."
+  },
+  {
+   "idx": 1,
+   "title": "Echo Show 8 > Two users unlocked on 11 Dec.",
+   "section": "Echo Show 8",
+   "cat": "",
+   "text": "Two users unlocked on 11 Dec. One did it on Fire OS 7.5.7.1 after five tries, with a reboot between tries. A second one reports success on version 7860. Source: same [XDA thread](https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-show-8-2nd-gen-2021-athena.4804958/latest)."
+  },
+  {
+   "idx": 2,
+   "title": "Echo Show 8 > Bug report: no mains power seen.",
+   "section": "Echo Show 8",
+   "cat": "",
+   "text": "Bug report: no mains power seen. A user says the Show 8 does not see that it is plugged in, so it goes to the dark sleep screen. The screen stays on for 30 minutes, then it dims. Another user has the same problem. This is on the LineageOS build. Source: [XDA LineageOS 18.1 for athena](https://xdaforums.com/t/rom-unofficial-11-athena-lineageos-18-1-for-the-amazon-echo-show-8-2021.4805400/latest)."
+  },
+  {
+   "idx": 3,
+   "title": "Echo Show 5 > techo5 v1.6.73 is out.",
+   "section": "Echo Show 5",
+   "cat": "",
+   "text": "techo5 v1.6.73 is out. Published 11 Dec. An add-on can now bring its own wake words. You can paste your own certificate authority for HTTPS. Fixed: the device keeps the last Wi-Fi network you picked. A frozen device now restarts itself in about a minute. Source: [techo5 releases](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.73)."
+  }
+ ]
+}

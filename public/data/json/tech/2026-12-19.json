@@ -1,0 +1,51 @@
+{
+ "topic": "tech",
+ "date": "2026-12-19",
+ "title": "Tech news digest — 19 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-19&topic=tech",
+ "source": "/data/tech/2026-12-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Top stories > Google released Gemini Helium, a cheaper model for large workloads.",
+   "section": "Top stories",
+   "cat": "",
+   "text": "- Google released Gemini Helium, a cheaper model for large workloads. Google says Helium matches its top score on its intelligence test with 40% or more fewer output tokens, and cuts the cost of some coding tasks by 20% to 30%. Artificial Analysis puts Helium level with Claude Opus 5.5 at about a third of the cost per task ($3.80 vs $11.99) (sources: [CNBC](https://cnbc.com/2026/12/18/google-gemini-helium-ai-model.html), [Artificial Analysis](https://artificialanalysis.ai/articles/gemini-helium))."
+  },
+  {
+   "idx": 1,
+   "title": "Top stories > OpenAI added live video to ChatGPT voice.",
+   "section": "Top stories",
+   "cat": "",
+   "text": "- OpenAI added live video to ChatGPT voice. GPT-Live-1.2 can listen, speak and see at the same time. It will be the default voice model for paid users, with a lighter version for free users, and it is open to developers through the API (sources: [OpenAI](https://openai.com/index/introducing-gpt-live-1-2/), [TechCrunch](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/))."
+  },
+  {
+   "idx": 2,
+   "title": "Top stories > Anthropic's market value passed $2 trillion for the first time.",
+   "section": "Top stories",
+   "cat": "",
+   "text": "- Anthropic's market value passed $2 trillion for the first time. Its stock closed up 12.78% on 18 December as investors' confidence in AI stocks returned (source: [CNBC via Techmeme](https://www.techmeme.com/river?m=1))."
+  },
+  {
+   "idx": 3,
+   "title": "Top stories > Meta released Muse Glimmer 1.5, an open-weight model it can run on your own machine.",
+   "section": "Top stories",
+   "cat": "",
+   "text": "- Meta released Muse Glimmer 1.5, an open-weight model it can run on your own machine. The 30B model is dense (every weight runs on every token) and Meta says it competes with Claude Haiku 5.5. Meta also released muse-inference, a local engine to run it (source: [The New Stack](https://thenewstack.io/meta-muse-glimmer-1-5-local/))."
+  },
+  {
+   "idx": 4,
+   "title": "Top stories > Nvidia's board wrote to a US senator about Jensen Huang's departure and return.",
+   "section": "Top stories",
+   "cat": "",
+   "text": "- Nvidia's board wrote to a US senator about Jensen Huang's departure and return. The board said it first spoke with Trump officials a day after Huang resigned, and put him back because it had no clear replacement (source: [New York Times, paid](https://nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html))."
+  },
+  {
+   "idx": 5,
+   "title": "Top stories > Security chiefs are worried about AI-driven cyberattacks.",
+   "section": "Top stories",
+   "cat": "",
+   "text": "- Security chiefs are worried about AI-driven cyberattacks. TechCrunch reports that a large rise in attacks using AI has security leaders alarmed, and some think the worst is still ahead (source: [TechCrunch](https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/))."
+  }
+ ]
+}

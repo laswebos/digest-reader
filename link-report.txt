@@ -1,0 +1,9 @@
+Digest link check — 2026-12-21
+Checked: 53 links in 8 files
+OK: 51, broken: 0, blocked for bots: 2
+
+BLOCKED (open in a browser):
+- 403: https://www.nationthailand.com/news/world/40074861
+  finance/2026-12-21 — "World > Oil rises again after more attacks on Gulf shipping"
+- 403: https://alphaarchitect.com/volatility-management-momentum-crashes/
+  algo/2026-12-21 — "Paper: volatility scaling cuts momentum crashes"

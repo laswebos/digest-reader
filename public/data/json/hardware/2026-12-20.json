@@ -1,0 +1,100 @@
+{
+ "topic": "hardware",
+ "date": "2026-12-20",
+ "title": "My hardware digest — 20 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-20&topic=hardware",
+ "source": "/data/hardware/2026-12-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 5 > New LineageOS build: cronos-2026.12.4, 18 December.",
+   "section": "Echo Show 5",
+   "cat": "",
+   "text": "New LineageOS build: cronos-2026.12.4, 18 December. Kiosk Satellite now can hear microphone 1. Use echo_service mic 1 to switch. Use echo_service mic to see which one it hears. The Show has microphones 0 and 1. This helps if microphone 0 is weak. The change works in one second and stays after a restart. Source: [jxlarrea releases, cronos-2026.12.4](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/cronos-2026.12.4)."
+  },
+  {
+   "idx": 1,
+   "title": "Echo Show 5 > Check before you flash:",
+   "section": "Echo Show 5",
+   "cat": "",
+   "text": "Check before you flash: this build needs amonet 2 with TWRP 3.7.0_9-0. If your Show is on amonet 1, read the updating guide first. Source: [kiosk-satellite docs](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/blob/main/docs/unlocking.md#echo-show-5-2nd-gen)."
+  },
+  {
+   "idx": 2,
+   "title": "Echo Show 8 > New LineageOS build: athena-2026.12.3, 8 December.",
+   "section": "Echo Show 8",
+   "cat": "",
+   "text": "New LineageOS build: athena-2026.12.3, 8 December. A phone can now play audio to the Show over Bluetooth. Before, the Show did not offer itself as a speaker, so \"Connect\" did nothing. The Bluetooth stack now has the audio sink and the loudspeaker class. Source: [jxlarrea releases, athena-2026.12.3](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/athena-2026.12.3)."
+  },
+  {
+   "idx": 3,
+   "title": "Echo Show 8 > TECHO5 v1.6.83, 18 December.",
+   "section": "Echo Show 8",
+   "cat": "",
+   "text": "TECHO5 v1.6.83, 18 December. This is a different system for the same devices. On the Show 8 it runs its own 64-bit Linux kernel. The release adds a fix: a long value on a small tile now goes on two lines instead of being cut. It also fixes an Alexa upload error on a Spanish Echo Show 8 2nd gen. Source: [techo5 v1.6.83](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.83)."
+  },
+  {
+   "idx": 4,
+   "title": "Keenetic > KeeneticOS 5.2.2, 14 December.",
+   "section": "Keenetic",
+   "cat": "",
+   "text": "KeeneticOS 5.2.2, 14 December. This is a security release, in the Preview channel. It updates libexpat to 2.11.0 and nginx to 1.30.9, and closes several CVEs. It also stops using the X25519 and secp256 curves. Source: [release notes KN-1011](https://support.keenetic.com/hero/kn-1011/en/9134-latest-preview-release.html), [release notes KN-3710](https://support.keenetic.com/sprinter/kn-3710/en/13061-latest-preview-release.html)."
+  },
+  {
+   "idx": 5,
+   "title": "Keenetic > Warning on 5.2.2: 2.4 GHz clients drop after a mesh controller restart.",
+   "section": "Keenetic",
+   "cat": "",
+   "text": "Warning on 5.2.2: 2.4 GHz clients drop after a mesh controller restart. A user reported it on 16 December. After the restart, all nodes showed online, but active clients fell from 84 to 66. Most lost devices were 2.4 GHz: Sonoff, Tuya, Broadlink and Inkbird. The log showed MIC differs in key handshaking (msg 2 of 4-way) and PTK 4-way handshake timeout. Source: [Keenetic Community forum](https://forum.keenetic.ru/topic/31824-%D0%BD%D0%B0-522-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D0%B0-mesh-%D0%BC%D0%B0%D1%81%D1%81%D0%BE%D0%B2%D0%BE-%D0%BD%D0%B5-%D0%B2%D0%BE%D0%B7%D0%B2%D1%80%D0%B0%D1%89%D0%B0%D1%8E%D1%82%D1%81%D1%8F-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82%D1%8B-wi%E2%80%91fi-24-%D0%B3%D0%B3%D1%86)."
+  },
+  {
+   "idx": 6,
+   "title": "Keenetic > KeeneticOS 4.3.11 LTS, 1 December.",
+   "section": "Keenetic",
+   "cat": "",
+   "text": "KeeneticOS 4.3.11 LTS, 1 December. This is the stable line. It fixes a bug where GET file requests could skip authentication, and a privilege escalation through command attributes. Source: [KN-3710 LTS notes](https://support.keenetic.com/sprinter/kn-3710/en/69623-latest-lts-release.html)."
+  },
+  {
+   "idx": 7,
+   "title": "Xpenology > Arc loader 5.0.12, 19 December.",
+   "section": "Xpenology",
+   "cat": "",
+   "text": "Arc loader 5.0.12, 19 December. The loader now keeps the network card numbers it used at the first start, both in the loader and in DSM. Before, it numbered the cards again at every start, so a USB adapter in a dock could take LAN 1 from your main card. A missing card gets its old place back when it returns. On boards whose DSM runs Linux 4.4 (DS918+, DS920+ and others) the fix also applies. A log is at /var/log/arc-sortnetif.log. Source: [Arc changelog](https://github.com/AuxXxilium/arc/blob/main/CHANGELOG.md)."
+  },
+  {
+   "idx": 8,
+   "title": "Xpenology > Arc update path:",
+   "section": "Xpenology",
+   "cat": "",
+   "text": "Arc update path: use Update, then Update Loader. It keeps your settings. Use Upgrade Loader only if you want to flash the loader again. Source: [Arc on GitHub](https://github.com/AuxXxilium/arc)."
+  },
+  {
+   "idx": 9,
+   "title": "GeekMagic SmallTV Pro > geekmagic-hacs 1.16.0, 15 December.",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "",
+   "text": "geekmagic-hacs 1.16.0, 15 December. This Home Assistant integration adds a \"Send All Views\" switch for the SmallTV Pro. The stock firmware does not send touch taps to Home Assistant, but its Picture app moves to the next image on each tap. The switch uploads your other views, so a tap on the screen browses them. It is off by default. Source: [geekmagic-hacs 1.16.0](https://github.com/adrienbrault/geekmagic-hacs/releases/tag/1.16.0)."
+  },
+  {
+   "idx": 10,
+   "title": "Google Fitbit Air > Google Health API docs changed on 16 December.",
+   "section": "Google Fitbit Air",
+   "cat": "",
+   "text": "Google Health API docs changed on 16 December. The sleep and recovery guide now explains how to ask for daily sleep data and for non-daily sleep data. It also covers minimum sleep length and how a date is counted in UTC. This matters if you write your own queries for Pulse. Source: [Google Health API release notes](https://developers.google.com/health/release-notes)."
+  },
+  {
+   "idx": 11,
+   "title": "Google Fitbit Air > Fitbit Air software update, 10 December.",
+   "section": "Google Fitbit Air",
+   "cat": "",
+   "text": "Fitbit Air software update, 10 December. The tracker now records heart rate during swim workouts, and logs 12 new sports, such as basketball, boxing, pickleball and football. It also gives better calorie estimates and steadier sync with Google Health. Source: [Google blog](https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates)."
+  },
+  {
+   "idx": 12,
+   "title": "Google Fitbit Air > Old Fitbit Web API is off.",
+   "section": "Google Fitbit Air",
+   "cat": "",
+   "text": "Old Fitbit Web API is off. It stopped on 2 November 2026 and returns 410 Gone. Any old script must use the Google Health API. Source: [Google Health API about](https://developers.google.com/health/about)."
+  }
+ ]
+}

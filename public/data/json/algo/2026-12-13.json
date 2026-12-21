@@ -1,0 +1,51 @@
+{
+ "topic": "algo",
+ "date": "2026-12-13",
+ "title": "Algo trading digest — 13 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-13&topic=algo",
+ "source": "/data/algo/2026-12-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "SEC outage hits system for exam and enforcement files",
+   "section": "",
+   "cat": "",
+   "text": "1. [SEC outage hits system for exam and enforcement files](https://www.waterstechnology.com/data-management/7953423/sec-outage-hits-system-for-exam-and-enforcement-files) — the SEC lost a system that holds exam and enforcement files. The software behind it had a known, actively exploited flaw in November, but no link to the outage is proven. Source: WatersTechnology."
+  },
+  {
+   "idx": 1,
+   "title": "Kalshi's FCM clears the way for margined perpetuals",
+   "section": "",
+   "cat": "",
+   "text": "2. [Kalshi's FCM clears the way for margined perpetuals](https://www.marketsmedia.com/kalshis-fcm-paves-way-for-margined-perpetuals-and-event-contracts/) — Kalshi now has a futures commission merchant, so it can offer margined perpetuals and event contracts. New products are pulling in more FCM applications. Source: Markets Media."
+  },
+  {
+   "idx": 2,
+   "title": "Why value and momentum work better apart",
+   "section": "",
+   "cat": "",
+   "text": "3. [Why value and momentum work better apart](https://quantpedia.com/dont-mix-what-should-be-separated-why-combining-value-and-momentum-signals-destroys-alpha/?a=6080) — Carlos Morales tests blended rankings against separate signals. Blending the two factors destroys much of the alpha. Source: Quantpedia."
+  },
+  {
+   "idx": 3,
+   "title": "Hierarchical machine learning for global macro",
+   "section": "",
+   "cat": "",
+   "text": "4. [Hierarchical machine learning for global macro](https://macrosynergy.com/research/hierarchical-machine-learning-for-global-macro-trading-strategies/) — the model estimates factor-to-return links at three levels: country, country group and global. Cross-validation sets the weight of each level. Source: Macrosynergy."
+  },
+  {
+   "idx": 4,
+   "title": "Does the January barometer work?",
+   "section": "",
+   "cat": "",
+   "text": "5. [Does the January barometer work?](https://fx2owl.com/research/january-barometer) — since 1972, an up January came before a rising February-to-December 84% of the time. But the S&P 500 rose in those months in 76% of all years, and still 64% of the time after a down January. Source: Fx2Owl."
+  },
+  {
+   "idx": 5,
+   "title": "John Ehlers' last indicator",
+   "section": "",
+   "cat": "",
+   "text": "6. [John Ehlers' last indicator](https://financial-hacker.com/john-ehlers-last-indicator/) — Ehlers retires after his January 2027 TASC article. His final indicator uses hard math, not moving-average tricks. Source: Financial Hacker."
+  }
+ ]
+}

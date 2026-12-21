@@ -1,0 +1,58 @@
+{
+ "topic": "algo",
+ "date": "2026-12-17",
+ "title": "Algo trading digest — 17 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-17&topic=algo",
+ "source": "/data/algo/2026-12-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Overnight venues win share in their first week.",
+   "section": "",
+   "cat": "",
+   "text": "- Overnight venues win share in their first week. BMLL studied the first six nights of 23-hour trading. The new exchange venues took 24.5% of overnight notional on launch night, 41.9% on Thursday, and 26.7% by Wednesday. Bruce's and Blue Ocean's quotes had a median spread of 5.1 to 6.7 basis points, against 13.6 to 21.6 for the round-lot US best bid and offer. ([BMLL](https://www.bmlltech.com/news/market-insight/23-5-the-first-week))"
+  },
+  {
+   "idx": 1,
+   "title": "IEX can now retrain its hidden-order signals without a new SEC filing.",
+   "section": "",
+   "cat": "",
+   "text": "- IEX can now retrain its hidden-order signals without a new SEC filing. The rule change lets IEX update the signals that protect its non-displayed pegged orders from latency arbitrage, using only public market data and a ten-day notice. It took effect on filing on 9 Dec but cannot run before about 8 Jan 2027. ([The MidPoint News](https://themidpointnews.com/news/iex-dark-signals-rule-bounded-updates-without-rule-filings/))"
+  },
+  {
+   "idx": 2,
+   "title": "The CFTC asked if derivatives can trade 24/7.",
+   "section": "",
+   "cat": "",
+   "text": "- The CFTC asked if derivatives can trade 24/7. At a roundtable on 15 Dec, Kalshi Klear, Jump Trading and Coinbase said nonstop markets need weekend funding and clearing. Jump's Brandon Ackley proposed tokenized US Treasuries and money funds for margin. Kalshi Klear said \"not every market is ready.\" ([Predictable](https://predictable.gg/news/2026/12/16/cftc-weighs-247-derivatives-trading/))"
+  },
+  {
+   "idx": 3,
+   "title": "Jane Street now takes about 17% of US retail options flow.",
+   "section": "",
+   "cat": "",
+   "text": "- Jane Street now takes about 17% of US retail options flow. The firm paid $461 million for retail options order flow in the first nine months of 2026, up from $90 million a year before. Citadel Securities paid more than $1 billion, and the IMC-Dash partnership about $790 million. ([Hedgeweek](https://hedgeweek.com/news/jane-street-captures-17-of-us-retail-options-market-as-trading-revenues-surge))"
+  },
+  {
+   "idx": 4,
+   "title": "Polymarket bots face two more changes.",
+   "section": "",
+   "cat": "",
+   "text": "- Polymarket bots face two more changes. After its move to the NEX engine, Polymarket will cut its crypto taker delay from 150 ms to 100 ms on 18 Dec. Partial pUSD allowances will stop on 29 Dec. ([CopyTradeInsider](https://copytradeinsider.com/blog/polymarket-nex-exchange-2026/))"
+  },
+  {
+   "idx": 5,
+   "title": "Paper: a market maker's private signal can hurt.",
+   "section": "",
+   "cat": "",
+   "text": "- Paper: a market maker's private signal can hurt. Cartea, Mathieu and Sánchez-Betancourt model a dealer who sees an informed trader's flow. Skewing quotes by inventory cuts adverse selection without the signal. When the dealer uses a private signal, the quotes leak it and can raise the dealer's adverse selection cost. ([arXiv:2612.18365](https://arxiv.org/abs/2612.18365))"
+  },
+  {
+   "idx": 6,
+   "title": "Paper: language models misjudge their own price impact.",
+   "section": "",
+   "cat": "",
+   "text": "- Paper: language models misjudge their own price impact. In a Kyle-style insider model, models told only that a Bayesian market maker sets prices expect zero impact from their own orders. A fifth to a third of their orders exceed five times their information advantage. One sentence telling them how informed orders vary with value removes most extreme orders. ([arXiv:2612.19340](https://arxiv.org/abs/2612.19340), covered by [Esscher](https://esscher.com/stories/2026-12-16-daily-the-missing-response-rule-how-ai-informed-traders-misjudge-their-own-p/))"
+  }
+ ]
+}

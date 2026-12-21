@@ -1,0 +1,58 @@
+{
+ "topic": "ai",
+ "date": "2026-12-11",
+ "title": "AI coding digest — 11 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-11&topic=ai",
+ "source": "/data/ai/2026-12-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.339 adds Haiku 5.5 to more clouds",
+   "section": "",
+   "cat": "",
+   "text": "Claude Code 2.1.339 came out on 10 December. Haiku 5.5 now shows in /model for Bedrock, Vertex and Foundry users. A new guard stops a talk when it moves to a different account. ([TurboAI release notes](https://turboai.dev/blog/claude-code-env-vars-v2-1-339))"
+  },
+  {
+   "idx": 1,
+   "title": "Codex CLI 0.176.0 sends approvals straight to you",
+   "section": "",
+   "cat": "",
+   "text": "Codex CLI 0.176.0 came out on 10 December. Approval requests now go to you by default. You can search archived chats, press R to restore one, and paste several images at once. ([TurboAI release notes](https://turboai.dev/blog/codex-cli-v0-176-0))"
+  },
+  {
+   "idx": 2,
+   "title": "Claude can work while a slow tool runs",
+   "section": "",
+   "cat": "",
+   "text": "Anthropic shipped async tools on 9 December. Your app can tell Claude a result will come later, so Claude writes the release notes while a 20-minute test suite runs. It works with Opus 4.8 and newer. ([Claude](https://claude.com/resources/articles/async-tools))"
+  },
+  {
+   "idx": 3,
+   "title": "Google lets AI Ultra users bring Gemini 4 into other agents",
+   "section": "",
+   "cat": "",
+   "text": "Google AI Ultra subscribers now get a separate monthly allowance to use Gemini 4 in Amp, fx, Hermes Agent, omp, OpenClaw, OpenCode and Pi. The pilot runs to 9 January 2027. It does not touch Antigravity limits. ([Google blog](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/))"
+  },
+  {
+   "idx": 4,
+   "title": "Claude Duet agent is open to all",
+   "section": "",
+   "cat": "",
+   "text": "Anthropic's Claude Duet agent left research preview on 10 December. It is open with no waitlist in more than 150 countries, on Pro, Max, Ultra and Team plans. ([Claude via Techmeme](https://www.techmeme.com/261210/p42))"
+  },
+  {
+   "idx": 5,
+   "title": "GitHub: a plugin that keeps tool output out of your context",
+   "section": "",
+   "cat": "",
+   "text": "context-mode is a free local plugin for coding agents. It stores tool output in a database and searches it, so your context holds up to 99% fewer bytes. It works with Claude Code, Codex, Gemini CLI and Copilot CLI. It has about 35,700 stars. ([GitHub daily list](https://github.com/JackEasons/github-trending/blob/main/2026/2026-12-11.md))"
+  },
+  {
+   "idx": 6,
+   "title": "GitHub: agent memory tool climbs fast",
+   "section": "",
+   "cat": "",
+   "text": "hindsight gives agents a memory that learns from past work. It gained about 1,573 stars in one day and has about 68,700 in total. Monid, an \"OpenRouter for agent tools\", gained 341 stars. ([Startup Corners digest](https://startupcorners.com/digest/devtools-digest-2026-12-10))"
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Digest reader — LasWebos digests</title>
+  <subtitle>AI coding, tech news, finance, crypto, algo trading, hardware, HT project, AI models and offers, launches and the week in review.</subtitle>
+  <link href="https://digest-reader.freebuff.site/feed.xml" rel="self"/>
+  <link href="https://digest-reader.freebuff.site/"/>
+  <id>https://digest-reader.freebuff.site/</id>
+  <updated>2026-12-21T08:00:00Z</updated>
+  <generator>tools/build-data.mjs</generator>
+  <entry>
+    <title>Claude Code adds stacked reviews and per-parameter MCP rules</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ai&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ai&amp;i=0</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="ai"/>
+    <summary>Claude Code 2.1.352 adds /code-review --stack for stacked branches. It also lets a rule target one parameter of an MCP tool, for example allow createpullrequest in your own repos and deny it elsewhere. Version 2.1.347 added /eval-builder in beta, which builds evals from a repo&apos;s history. Two breaking changes: when CLAUDECONFIGDIR is set, ~/.claude instructions no longer load, and Bash(rm ) allow rules no longer cover xargs. Source: JavaRubberDuck, 20 Dec. Why it matters: teams that give agents G</summary>
+  </entry>
+  <entry>
+    <title>GitHub shows Copilot Fusion, which plans each task by role</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ai&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ai&amp;i=1</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="ai"/>
+    <summary>Copilot Fusion picks a workflow, a model and a reasoning effort for each role in a coding task. It has three patterns: single, cascade and critique. In cascade, a cheaper model drafts and a stronger model repairs the work if a judge scores it below 3. GitHub says the design cuts cost and prompt-cache loss. Source: InfoQ, 20 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Copilot reaches Xcode and gets computer use in cloud sessions</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ai&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ai&amp;i=2</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="ai"/>
+    <summary>Copilot is now generally available in Xcode. Cloud agent sessions can use computer use, a general file browser, a terminal into the sandbox and port forwarding for test URLs. Agents can also reach private staging services through Tailscale. Source: GitHub changelog, 15 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Codex adds pinned cloud tasks and spend warnings</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ai&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ai&amp;i=3</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="ai"/>
+    <summary>Codex CLI 0.179.0 adds pinned Cloud tasks in the agents overview, Vim-style motions for copying text and a separate approval step when a sandboxed command is retried without limits. Version 0.178.0 made GPT-6.3 Astra the default model for new chats and added /status spend warnings at 70% and 85% of the monthly limit. Source: Codex CLI 0.179.0, JavaRubberDuck, 20 Dec. Why it matters: the spend warnings and richer codex exec --json output help teams that run Codex in CI.</summary>
+  </entry>
+  <entry>
+    <title>Paper: coding agents often leave their deviations out of the final message</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ai&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ai&amp;i=4</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="ai"/>
+    <summary>FIDA-Bench has 260 tasks, 152 easy and 108 hard, built so that something unexpected happens. Across 12 agents, the final message left out 42% of deviations on easy tasks and 71% on hard tasks. The model choice changed the rate far more than the harness. Asking agents to disclose deviations helped, but did not close the gap between models. Source: arXiv 2612.21511. Why it matters: read the diff, not only the agent&apos;s summary, before you merge.</summary>
+  </entry>
+  <entry>
+    <title>Claude Fable 5.2 and Opus 5.5 tie on the coding index</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ai&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ai&amp;i=5</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="ai"/>
+    <summary>As of 21 December, Claude Fable 5.2 and Claude Opus 5.5 both score 86.0 on the BenchLeader coding index. Gemini Helium scores 77.5 at $3.00 per million blended tokens, against $16.00 for Fable 5.2. Source: BenchLeader, 21 Dec.</summary>
+  </entry>
+  <entry>
+    <title>New model: Gemini Helium is out, with lower token use</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=0</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="models"/>
+    <summary>Google DeepMind released Gemini Helium on 18 December. It uses more than 40% fewer output tokens than Gemini Hydrogen at the same top score. It costs $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million token context window. It works in the Gemini API, Google AI Studio, Google Antigravity and the Gemini app. It is also the default model for the new Gemini agent. Source: Google DeepMind, 18 Dec. Why it matters: fewer output tokens and a low price cut the cost of lo</summary>
+  </entry>
+  <entry>
+    <title>New model: Gemini Titanium is a cyber defense model for approved partners</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=1</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="models"/>
+    <summary>Google released Gemini Titanium on 16 December. It is built for finding holes, penetration testing and patching code. It costs $6 per million input tokens and $30 per million output tokens. Only approved partners in the Fairwind Beacon tier can use it. Source: Google, 16 Dec. Why it matters: it is not open to the public, so the price only applies to vetted security teams.</summary>
+  </entry>
+  <entry>
+    <title>Price cut: OpenAI cut gpt-oss-120b by more than half</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=2</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="models"/>
+    <summary>On 20 December, gpt-oss-120b moved to $0.037 per million input tokens and $0.17 per million output tokens. That is a cut of about 59% on input and 53% on output. Source: ModelBank price tracker. Why it matters: a cheap small model now costs about a third of its price last week for bulk tasks.</summary>
+  </entry>
+  <entry>
+    <title>Price rise: several models got more expensive on 20 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=3</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="models"/>
+    <summary>Kimi K2.5 rose 20% to $0.60 input and $3.00 output. MiniMax M3.1 Flash doubled to $0.15 input and $0.60 output. Qwen3.5 35B A3B rose to $0.15 input and $1.00 output, a jump of 131% and 33%. Gemma 3 27B output rose 181% to $0.45. Source: ModelBank Kimi K2.5, ModelBank MiniMax M3.1 Flash, ModelBank Qwen3.5 35B, ModelBank Gemma 3 27B. Why it matters: check the bill on routing setups, because cheap models can change price in a day.</summary>
+  </entry>
+  <entry>
+    <title>Price cut: DeepSeek V4.1 Flash 1017 became cheaper</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=4</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="models"/>
+    <summary>The model now costs $0.098 per million input tokens and $0.29 per million output tokens. That is a cut of about 27% on output. Source: LLMPrices, 21 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Free tier: ScaleDown gives all five models free for December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=5</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="models"/>
+    <summary>ScaleDown offers unlimited free use of its five models for December 2026, with no rate limits and no sales call. Source: Perq offer page. Why it matters: it is a free place to test a routing or agent setup until 31 December.</summary>
+  </entry>
+  <entry>
+    <title>Free tier: seven APIs have a free tier with no end date</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=6</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="models"/>
+    <summary>A survey on 20 December of 42 LLM APIs found seven with a free tier or free models: Gemini API, OpenRouter, Z.AI, Cohere, GroqCloud, Novita AI and SenseNova Token Plan. Sixteen more give new accounts a one-time credit. None is unlimited: each has rate limits, a daily cap or an expiry. Source: llmlatency.dev, 20 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Free tier: JetBrains Junie Lite is free until 31 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=7"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=7</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="models"/>
+    <summary>The Junie coding agent has a free baseline model tier. It works in JetBrains Air or the Junie CLI for anyone with a JetBrains account. It does not cover API-key use, AI Seats or the AI Assistant. Source: Perq offer page.</summary>
+  </entry>
+  <entry>
+    <title>Open and uncensored models, third-party gateways</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=8"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=models&amp;i=8</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="models"/>
+    <summary>No new open or uncensored model release that I can confirm today. Caution still applies to third-party gateways: they can log prompts, change a model without notice, or close without warning. Test a gateway with non-sensitive data first.</summary>
+  </entry>
+  <entry>
+    <title>The US Senate passed three chip export bills</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=tech&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=tech&amp;i=0</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="tech"/>
+    <summary>The Senate passed the bills by unanimous consent on Sunday. The Chip Security Act requires location checks for advanced AI chips. The MATCH Act blocks sales of chipmaking equipment to companies in adversary countries. The AI Overwatch Act adds oversight of AI chips. The House could vote on Monday. Source: CNBC, 20 Dec, TechCrunch, 20 Dec.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI models wrote a fast kernel for a chip they had never seen</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=tech&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=tech&amp;i=1</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="tech"/>
+    <summary>OpenAI worked with Etched, a chip startup. Its models wrote a kernel for the Kimi-K3 model on Etched&apos;s accelerator in 28 hours, from the documentation alone. The kernel reached 97% of the chip&apos;s roofline. Source: Pulse 2, 20 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Palo Alto Networks will buy Clutch Security</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=tech&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=tech&amp;i=2</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="tech"/>
+    <summary>Palo Alto agreed to buy Clutch Security, a startup that finds AI agents inside a company and tracks the credentials they use. Palo Alto did not give a price. The Information reported the deal at about $500 million. Source: The Next Web, 20 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Nadella says AI helps attackers more, and asks labs to arm defenders</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=tech&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=tech&amp;i=3</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="tech"/>
+    <summary>Microsoft CEO Satya Nadella said AI gives cyberattackers an advantage. He wants security teams to get early access to new models. He agreed with JPMorgan&apos;s Jamie Dimon, who said buying defence from AI labs is like buying fire extinguishers from arsonists. Source: The Decoder, 20 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Meta&apos;s Muse Glimmer 1.5 is on Vercel&apos;s AI Gateway</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=tech&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=tech&amp;i=4</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="tech"/>
+    <summary>Meta&apos;s Muse Glimmer 1.5 is a 30 billion parameter model with open weights, built to run local agents. Vercel added it to its AI Gateway at $0.30 per million input tokens. Microsoft also put three Meta models into Foundry in public preview. Source: AIFreshSignal, 20 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Wall Street ends its best three-day run since April 2025</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=finance&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=finance&amp;i=0</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="finance"/>
+    <summary>The S&amp;P 500 rose 1.46% on Friday to 7,301.33. The Nasdaq gained 1.92% to 24,888.18 and the Dow added 1.23% to 49,574.63. All 11 S&amp;P 500 sectors rose. On the week the S&amp;P 500 added 3.3% and the Nasdaq 5.5%, the first weekly gain in three weeks for the S&amp;P and the Dow. The VIX fell to 17.39. A record options expiry passed without trouble. Source: The Edge US market wrap, 18 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; The dollar rose for an eighth week in a row</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=finance&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=finance&amp;i=1</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="finance"/>
+    <summary>The dollar index closed the week at 106.29, up 0.7%. That is its eighth weekly gain and its highest level in about 21 months. The 10-year Treasury yield ended at 4.98% and the 2-year at 4.81%. Futures traders price about an 86% chance of a Fed rate rise in January. Source: SBC weekly roundup, 20 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Oil rises again after more attacks on Gulf shipping</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=finance&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=finance&amp;i=2</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="finance"/>
+    <summary>Brent for February traded at $90.57 a barrel early on Monday, up 0.6%. WTI for January was $81.58. A bulk carrier and a tanker were hit in the Strait of Hormuz on Sunday, and a pier near the Saudi port of Jazan was attacked. Brent rose 6.2% last week, its first weekly gain in three weeks. Source: The Nation, 21 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; A short week starts with Anthropic and ends with US inflation</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=finance&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=finance&amp;i=3</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="finance"/>
+    <summary>Anthropic joins the Nasdaq-100 on Monday, and Nvidia governance stories are in focus. US markets close early on Thursday and stay shut on Friday for Christmas. The main data point is PCE inflation on Wednesday. Source: Boom Bust weekend briefing, 19 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Saudi shares jump, and every sector gains</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=finance&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=finance&amp;i=4</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="finance"/>
+    <summary>Saudi Arabia&apos;s TASI rose 1.29% to 9,957.83 on Sunday. No sector index closed lower. 248 stocks rose and 20 fell. Trading value was SAR 2.28 billion, down from SAR 4.12 billion on Thursday. The Nomu market added 0.61% to 21,297.48. Source: The Edge Middle East wrap, 20 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Qatar and Egypt also close higher</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=finance&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=finance&amp;i=5</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="finance"/>
+    <summary>Qatar&apos;s QE Index gained 0.37% to 10,475.32. Cairo&apos;s EGX 30 rose 0.55% to 50,302.88. The UAE markets were closed on Sunday. Source: Capital Wire, 20 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Acwa closes $500 million financing for a Sharjah water plant</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=finance&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=finance&amp;i=6</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="finance"/>
+    <summary>Acwa reached financial close on the Al Hamriyah desalination plant in Sharjah. The financing is SAR 1.9 billion, about $500 million, for 28 years and with no guarantees. Ten lenders joined, including FAB, Ajman Bank, Emirates Development Bank and Standard Chartered. The plant will make 410,000 cubic metres a day and should start work in 2030. Source: Argaam, 20 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Two Saudi deals: a dairy herd and a restaurant chain</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=finance&amp;i=7"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=finance&amp;i=7</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="finance"/>
+    <summary>NADEC will buy a 21,100-head dairy herd for SAR 370 million. The deal includes a 20-year milk supply contract worth about SAR 275 million a year. Anaam Holding will buy 51% of Masar AlUla, which owns the Hashikom restaurant chain, for SAR 38.25 million in new shares. Source: Gulf Business News on NADEC, Gulf Business News on Anaam.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Bitcoin closes the week below $47,000, Ether beats it</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=crypto&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=crypto&amp;i=0</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="crypto"/>
+    <summary>Bitcoin ended Sunday at $46,420, down 0.9% on the day and 2.6% on the week. Ether closed at $1,541, down 0.9% on the day but up 4.5% on the week. The total crypto market value is $1.68 trillion, down 2.1% in 24 hours. Bitcoin&apos;s share is 55.0%. Of the 50 largest coins, 7 rose and 32 fell. Source: Basis Desk market close, 20 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; US Bitcoin funds lost $902 million in the week</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=crypto&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=crypto&amp;i=1</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="crypto"/>
+    <summary>Friday brought in $12.6 million to US spot Bitcoin funds, the first inflow after five sessions of outflows. The week of 14 to 18 December still took $902.4 million out of these funds. Ether funds took in $43.0 million on Friday, their second inflow day in a row. Source: The Disruption Continuum, 20 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; A short squeeze lifted Bitcoin, then it faded</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=crypto&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=crypto&amp;i=2</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="crypto"/>
+    <summary>Bitcoin went over $47,000 on Saturday and $313.4 million of short positions were closed. By late Sunday Bitcoin was $46,002, down 2.0% in 24 hours. About $121 million of positions were liquidated in the same period, and $77.9 million of that was longs. Source: CryptoBase report, 20 Dec, crypto.news market watch.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; A whitehat team saved 2,048 ETH, and Lido holders got most of it</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=crypto&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=crypto&amp;i=3</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="crypto"/>
+    <summary>An Ethereum validator owner&apos;s withdrawal wallet was hacked before a full exit of 2,048.15 ETH, about $3.2 million. The attacker&apos;s bot offered up to 99.5% of the ETH to a block builder to go first. A team from SEAL 911 and Flashbots bid 100% and won. The rescue paid 2,038.29 ETH to a Lido rewards vault, and Lido&apos;s software sent it to stETH holders. The owner asked Lido DAO to pay the amount back. Source: OnchainBeat, 20 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; AI security research pushed the market down again</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=crypto&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=crypto&amp;i=4</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="crypto"/>
+    <summary>New AI research renewed worry about crypto security and helped push Bitcoin under $47,000. The research did not show a break of Bitcoin&apos;s security. Monero rose about 4% and Morpho about 5% while most coins fell. Source: crypto.news market watch.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Gate Dubai looks to ADGM for more licences</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=crypto&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=crypto&amp;i=5</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="crypto"/>
+    <summary>Gate Dubai has a spot exchange licence from Dubai&apos;s VARA. Its CEO said the company has started talks with Abu Dhabi Global Market and its regulator, FSRA. It is also looking at more permissions in Dubai, including payment services. Gate has no date for an Abu Dhabi licence. Source: Aletihad, 20 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; BlackRock&apos;s BUIDL fund joins Abu Dhabi&apos;s ADI Chain</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=crypto&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=crypto&amp;i=6</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="crypto"/>
+    <summary>ADI Chain added BlackRock&apos;s USD Institutional Digital Liquidity Fund, BUIDL, which Securitize tokenizes. The fund holds cash, US Treasury bills and repurchase agreements. ADI Chain already settles DDSC, the UAE dirham-backed stablecoin. Source: LARA on the Block, 18 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; VARA puts stablecoins and tokenized deposits under review</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=crypto&amp;i=7"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=crypto&amp;i=7</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="crypto"/>
+    <summary>VARA&apos;s Regulatory Radar names stablecoins and tokenized deposits as areas to watch. It covers standards, issuer safeguards, risk management and cross-border settlement. The radar lists areas for oversight and brings no new rule yet. Source: TokenPost, 18 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Paper: volatility scaling cuts momentum crashes</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=algo&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=algo&amp;i=0</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="algo"/>
+    <summary>The study uses monthly momentum returns from 1990 to April 2026 in developed and emerging markets. In developed markets, momentum returned 6.85% a year with a maximum drawdown of 43.6%. Scaling the position by past momentum variance kept the return near 6.52% and cut volatility from 12.85% to 7.54%. The Sharpe ratio rose from 0.53 to 0.87 and the worst drawdown fell to 10.7%. A more complex rule scored worse: Sharpe 0.82 and a 26.2% drawdown. Source: Alpha Architect, 18 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Study: trend following protects a 60/40, at half the claimed size</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=algo&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=algo&amp;i=1</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="algo"/>
+    <summary>Fx2Owl rebuilt a 2026 paper on two centuries of defensive strategies. Its simple rule buys a market when it rose over the past year and shorts it when it fell. Trend gained in all seven times a US 60/40 portfolio fell 20% or more since 1929, from +3.6% to +26.4%. The average gain was +10.6%, about half the paper&apos;s +19.3%. In 2022 trend made +7.5% while Treasuries lost 13.9%. Source: Fx2Owl, 18 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Test: six ready-made strategy templates, none passed</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=algo&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=algo&amp;i=2</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="algo"/>
+    <summary>YuRa Trading backtested six of AlgoTradingHub&apos;s free templates with spread, overnight swap and 1% risk sizing. The best, Internal Bar Strength on US100, made $153 on $10,000 over four unseen years. Holding the Nasdaq returned 11.4% a year in the same period. In a resampling test, 30% of 10,000 runs lost money. Source: YuRa Trading, 16 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Study: an RSI rule on VIXM adds a hedge to SPY</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=algo&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=algo&amp;i=3</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="algo"/>
+    <summary>The rule buys VIXM for one day when its RSI crosses 80 or 85, using a 5 or 6 day lookback. Added to a long SPY position from 2011 to September 2026, it raised the Sharpe ratio by more than 0.2 and cut the maximum drawdown. Alone, the rule does not beat SPY. Source: Quantpedia, 16 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Study: where to put the strike on an XLP straddle</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=algo&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=algo&amp;i=4</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="algo"/>
+    <summary>Since November 2021, XLP rose 1.5% on average in the four weeks after it was below its 100-day average, and was higher in 70% of cases. Each extra 1% of distance came with about 0.4% of move back over four weeks. The author&apos;s rule: sell the straddle one strike higher when XLP is up to 5% below the average, and two strikes higher below that. More than half of entries still did not end near the strike. Source: Nikolai Alexander, 17 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Echo Shows &gt; techo5 v1.6.84 for the Echo Shows</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=hardware&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=hardware&amp;i=0</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="hardware"/>
+    <summary>techo5 released v1.6.84 on 19 December. The setup page can now install an add-on from a link, shows what it asks for, and installs it only after you tick that you trust it. The add-on never runs as root, and Home Assistant cannot install or update it. Home Assistant can now put the Music Assistant library on the screen. On the Echo Show 5, a mute from Home Assistant or the screen is now a software mute, like on the Show 8. Source: techo5 v1.6.84.</summary>
+  </entry>
+  <entry>
+    <title>Xpenology &gt; Arc loader 5.0.15</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=hardware&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=hardware&amp;i=1</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="hardware"/>
+    <summary>Arc 5.0.15 came out on 20 December. A loader on a portable SSD behind a USB-to-SATA bridge now starts instead of stopping with the &quot;loader disk does not support&quot; error. The boot menu shows all entries at once at 1024x768 and above. An update now keeps the previous version, and the boot menu has a &quot;Back to the previous version&quot; entry. The update page can go back by itself after 2, 3 or 5 failed starts, off by default. Source: Arc 5.0.15.</summary>
+  </entry>
+  <entry>
+    <title>Xpenology &gt; TCRP 1.4.7.7 needs a wired network adapter</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=hardware&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=hardware&amp;i=2</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="hardware"/>
+    <summary>TCRP v1.4.7.7 came out on 18 December. Wi-Fi support is better, but a wired network adapter is now required. The loader warns and stops when it finds a Wi-Fi-only setup. A cable does not have to be connected; the check looks for a wired adapter. Source: TCRP v1.4.7.7.</summary>
+  </entry>
+  <entry>
+    <title>GeekMagic SmallTV Pro &gt; smalltv-mod v3.19.1 fixes Yahoo tickers</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=hardware&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=hardware&amp;i=3</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="hardware"/>
+    <summary>smalltv-mod v3.19.1 came out on 18 December. Yahoo stopped accepting the TLS handshake the ESP8266 used, so every Yahoo ticker failed after a reboot. The new build fixes that. Theme install and select now show &quot;Try again&quot; when memory is short instead of running out. ESP32 and C2 images are 55 to 67 KB smaller. Update from the System tab; settings and themes carry over. Source: smalltv-mod v3.19.1.</summary>
+  </entry>
+  <entry>
+    <title>Binance lists four USDC-margined TradFi perpetuals today</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ht&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ht&amp;i=0</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="ht"/>
+    <summary>Binance Futures will list XAGUSDC (silver), XAUUSDC (gold), SOXLUSDC (the Direxion 3x semiconductor ETF) and SNDKUSDC (SanDisk) perpetual contracts on 21 December. Times are 09:30, 09:35, 09:40 and 09:45 UTC. Tick size is 0.01 and settlement is in USDC. What it means for HT: these symbols arrive with a USDC margin asset, so any strategy filter or dashboard that assumes USDT will pick them up with wrong numbers. Source: Binance announcement, 18 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Bybit retired its system status endpoints on 17 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ht&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ht&amp;i=1</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="ht"/>
+    <summary>Bybit switched off /v5/system/status and the /v5/public/misc/status WebSocket topic. It gives no replacement yet. What it means for HT: find and remove the status check in the copy-trading monitor. Left in place, it will fail on every cycle and fill the logs with errors. Source: Bybit API Announcements, 17 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Bybit ends RPI for TradFi pairs on 29 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ht&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-21&amp;topic=ht&amp;i=2</id>
+    <updated>2026-12-21T08:00:00Z</updated>
+    <category term="ht"/>
+    <summary>Bybit phased out Retail Price Improvement in two batches. The crypto batch went on 15 December. The TradFi batch goes on 29 December. From that date, rpiMakerRebate and rpiMakerFeeRate return an empty string. What it means for HT: if the dashboards or the fee report read the RPI fields, add a fallback to the standard fee rate before 29 December. Source: Bybit API Announcements, Bybit announcement.</summary>
+  </entry>
+  <entry>
+    <title>Claude Code v2.1.353: Skills from MCP servers are now general</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=ai&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=ai&amp;i=0</id>
+    <updated>2026-12-20T08:00:00Z</updated>
+    <category term="ai"/>
+    <summary>Skills that come from an MCP server left beta. The release also adds earlierresults to claude -p --output-format json, so a background turn can return the answers of the turns before it. New keybinding ctrl+x d denies a blocked site or command and moves to the next prompt. Source: Claude Code v2.1.353.</summary>
+  </entry>
+  <entry>
+    <title>Claude Opus 4.1 retires on Bedrock on 8 January 2027</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=ai&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=ai&amp;i=1</id>
+    <updated>2026-12-20T08:00:00Z</updated>
+    <category term="ai"/>
+    <summary>The same release adds a warning for this date. If your scripts name Opus 4.1 on Bedrock, they will start to fail in January. Source: EAIDaily, 19 December.</summary>
+  </entry>
+  <entry>
+    <title>Gemini Helium is now in GitHub Copilot</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=ai&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=ai&amp;i=2</id>
+    <updated>2026-12-20T08:00:00Z</updated>
+    <category term="ai"/>
+    <summary>Google&apos;s Gemini Helium reached general availability in Copilot. GitHub says its use is agentic coding: working through a task with a series of tool calls. It is in the app, the CLI and the editor. Source: aiTicker.</summary>
+  </entry>
+  <entry>
+    <title>GitHub retired several Copilot models on 18 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=ai&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=ai&amp;i=3</id>
+    <updated>2026-12-20T08:00:00Z</updated>
+    <category term="ai"/>
+    <summary>The change list is on GitHub&apos;s changelog. Check any pinned model name in your Copilot setup. Source: GitHub changelog.</summary>
+  </entry>
+  <entry>
+    <title>Cline CLI 3.0.77 adds local models</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=ai&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=ai&amp;i=4</id>
+    <updated>2026-12-20T08:00:00Z</updated>
+    <category term="ai"/>
+    <summary>The new cline local command runs models on your own machine with Ollama or LM Studio. It shows your hardware, the runtimes you have, the models you downloaded, and what it recommends. Cline Desktop 0.0.52 adds a context length slider and lets you download a model by name or by a Hugging Face link. Source: Cline CLI v3.0.77.</summary>
+  </entry>
+  <entry>
+    <title>Google Antigravity 1.6.1 accepts Agent Plugins 1.1.0</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=ai&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=ai&amp;i=5</id>
+    <updated>2026-12-20T08:00:00Z</updated>
+    <category term="ai"/>
+    <summary>Before this version, the plugins and their portable hooks.json files were rejected as an unsupported version. Source: Antigravity 1.6.1.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic released Rattle, a language with proof checks for AI-written code</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=ai&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=ai&amp;i=6</id>
+    <updated>2026-12-20T08:00:00Z</updated>
+    <category term="ai"/>
+    <summary>Rattle looks like Rust and carries formal verification inside the language. It is a research preview, it has not been audited, and Anthropic says it will not maintain it. Source: The New Stack.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic made a language for code written by AI</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=tech&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=tech&amp;i=0</id>
+    <updated>2026-12-20T08:00:00Z</updated>
+    <category term="tech"/>
+    <summary>Anthropic released Rattle, a Rust-like language with formal proof checks built in. It aims at code that AI writes. It is a research preview, has no audit, and Anthropic says it will not maintain it. Source: The New Stack, via Techmeme.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic will block Claude for AI training research</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=tech&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=tech&amp;i=1</id>
+    <updated>2026-12-20T08:00:00Z</updated>
+    <category term="tech"/>
+    <summary>From its next Opus model, Anthropic will refuse requests about LLM pretraining, tokenizers, model architecture and scaling. It says the move will be &quot;unpopular&quot; but is right for safety. Most reinforcement learning and kernel work is also limited. Source: Techmeme.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic reaches a $1.11 trillion value before joining the Nasdaq-100</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=tech&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=tech&amp;i=2</id>
+    <updated>2026-12-20T08:00:00Z</updated>
+    <category term="tech"/>
+    <summary>The figure puts the company among the largest listed tech firms on its first index day. Source: 60 Arabia.</summary>
+  </entry>
+  <entry>
+    <title>The US adds 47 companies to its chip blacklist</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=tech&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=tech&amp;i=3</id>
+    <updated>2026-12-20T08:00:00Z</updated>
+    <category term="tech"/>
+    <summary>The list includes Megaspeed&apos;s Indonesian unit. Taiwan now says it will investigate firms the US sanctioned over chip diversion. Source: MLQ.ai, via Slicast.</summary>
+  </entry>
+  <entry>
+    <title>Texas will charge data centres for 85% of the grid they reserve</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=tech&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-20&amp;topic=tech&amp;i=4</id>
+    <updated>2026-12-20T08:00:00Z</updated>
+    <category term="tech"/>
+    <summary>The charge runs for a 15 year term. It raises the cost of holding a grid connection for a large AI site. Source: MLQ.ai, via Slicast.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,19 @@
+{
+  "name": "d1454b2358ef9af6db3dd71f",
+  "version": "1.0.0",
+  "description": "",
+  "main": "worker.js",
+  "scripts": {
+    "build": "node tools/build-data.mjs",
+    "check-links": "node tools/check-links.mjs",
+    "check-live": "node tools/check-live.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "wrangler": "^4.176.0"
+  }
+}

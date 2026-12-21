@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Algo trading digest — 16 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}ul{margin:.5em 0;padding-left:1.3em}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>Algo trading digest — 16 Dec 2026</h1>
+<p>Short list for Wednesday. Six items: exchange hours, a rule change, and two papers with numbers.</p>
+<h2>1. A US exchange now trades 23 hours, five days a week</h2>
+<p><a href="https://times-news.net/24x-national-exchange-aims-to-extend-trading-to-247-markets-media/">24X National Exchange</a> started 23×5 trading on Sunday 6 December, in a group with Nasdaq, NYSE Arca, Cboe EDGX and MEMX. Its boss, Dmitri Galinov, told Markets Media that the next step is 24/7. When the official tape (SIP) is closed, 24X will send orders to another trading system to fill them.</p>
+<p>Source: Markets Media, via Times News, 15 Dec 2026.</p>
+<h2>2. Weekend US stock trading has started</h2>
+<p><a href="https://times-news.net/24x-national-exchange-aims-to-extend-trading-to-247-markets-media/">Bruce ATS</a> ran the first full weekend session in US stocks. It opened at 20:00 New York time on Friday 11 December and ran until 04:00 on Monday. Bruce Markets is a registered broker in the US.</p>
+<p>Source: Markets Media, via Times News, 15 Dec 2026.</p>
+<h2>3. Cboe changes how it stops a runaway order</h2>
+<p>Cboe filed a rule change on 2 December for the Risk Monitor Mechanism on BZX and C2. The new rule says the system must fill a marketable order against a member's orders and quotes at a price level, up to the total size shown, before the risk control acts. The aim is more fills. The change took effect when filed, and the notice ran in the Federal Register on 15 December.</p>
+<p>Source: <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25414.pdf">Federal Register notice</a>, 15 Dec 2026.</p>
+<h2>4. Blend your trend speeds, do not pick the winner</h2>
+<p>Simon M interviewed Rob Carver at Algorithmic Advantage. Carver says trade a blend of lookbacks, not the one that won last year. Picking the best of 256 × 256 moving-average pairs (about 65,000) is "kind of ridiculous", so he fixes a short grid, 2/8 up to 64/256, and fits only the weights. He also gives his own numbers: the backtest runs at a Sharpe of about 1.4, and twelve years of live trading came in at about 0.75. That is about half.</p>
+<p>Source: <a href="https://algoadvantage.substack.com/p/what-a-backtest-is-really-for">Algorithmic Advantage</a>, 15 Dec 2026.</p>
+<h2>5. Paper: how much to discount the best of many tests</h2>
+<p>A new paper gives a formula for the "effective number of tests". The idea: if you test 50 versions of a strategy and report the best, the result looks better than it is, and the discount depends on how independent the versions were. With 50 versions and a correlation of 0.8 between them, the paper counts them as about 10 real tests, not 50. At a 95% level the best of the 50 needs a Sharpe of 2.79 to count as real, against 1.96 for one single strategy. If you treat them as 50 independent tests, you would wrongly reject it.</p>
+<p>Type: paper (SSRN). Source: <a href="https://www.vertoxquant.com/p/my-paper-on-backtest-overfitting">Vertox Quant summary</a>, 14 Dec 2026.</p>
+<h2>6. Paper: forecasting the mid-price from the order book</h2>
+<p>This paper models the next mid-price move with relative order book data, where sizes are shown as a share of the book, not as raw counts. The authors say this makes the model work across stocks with very different liquidity.</p>
+<p>Type: paper, arXiv q-fin.TR. Source: <a href="http://arxiv.org/abs/2612.21695">arXiv 2612.21695</a>, 14 Dec 2026.</p>
+<h2>Also noted</h2>
+<ul>
+<li><a href="https://15m.com/news/moscow-exchange-eyes-event-contracts-beyond-its-key-rate-futures/">Moscow Exchange</a> may offer event contracts on inflation and stock indexes by late 2027. It needs regulator approval. Source: 15m.com, 15 Dec 2026.</li>
+</ul>
+<h2>Worth reading</h2>
+<p>Read paper 5 before your next parameter sweep. It gives a simple way to count how many real tests you ran, so you know what Sharpe a result must reach. The practical number: a best-of-50 backtest at a Sharpe of 3 can pass, while the same result treated as 50 independent tests fails.</p>
+</body></html>

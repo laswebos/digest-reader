@@ -1,0 +1,30 @@
+{
+ "topic": "hardware",
+ "date": "2026-12-11",
+ "title": "Hardware digest — 11 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-11&topic=hardware",
+ "source": "/data/hardware/2026-12-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 5 and 8 > New Kiosk Satellite build for the Show 8 adds Bluetooth audio",
+   "section": "Echo Show 5 and 8",
+   "cat": "",
+   "text": "The athena image 2026.12.3 came out on 8 December. Phones can now play sound to the Show over Bluetooth. Before, the link worked but gave no sound. ([Kiosk Satellite releases](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/athena-2026.12.3))"
+  },
+  {
+   "idx": 1,
+   "title": "Echo Show 5 and 8 > Show 5 build fixes a restart bug",
+   "section": "Echo Show 5 and 8",
+   "cat": "",
+   "text": "The cronos image 2026.12.2, from 5 December, fixes a kernel crash in the driver for the microphones. That crash could restart the Show. ([Kiosk Satellite releases](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/cronos-2026.12.2))\n\nNo new unlock tool version and no new Fire OS block reported today."
+  },
+  {
+   "idx": 2,
+   "title": "Keenetic Giga and Sprinter > KeeneticOS 5.2.1 closes an IPv6 filter hole",
+   "section": "Keenetic Giga and Sprinter",
+   "cat": "",
+   "text": "KeeneticOS 5.2.1 came out on 8 December for both routers. It fixes CVE-2026-139281, a kernel flaw that let IPv6 traffic pass around your filters. It also blocks file uploads to some folders and fixes a login fault with the SSTP VPN server. ([Giga KN-1011 notes](https://support.keenetic.ua/giga/kn-1011/en/9134-latest-preview-release.html) · [Sprinter KN-3710 notes](https://support.keenetic.com/sprinter/kn-3710/en/13061-latest-preview-release.html))"
+  }
+ ]
+}

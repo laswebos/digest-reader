@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sources — Digest reader</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta name="description" content="The sites the digests link to, how many items each one brought, and the health of its links from the last link check.">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Digest reader feed" href="/feed.xml">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="brand"><a href="/">Digest reader</a></p>
+    <nav class="main">
+      <a href="/today.html">Today</a>
+      <a href="/">Archive</a>
+      <a href="/days.html">All days</a>
+      <a href="/selected.html">Selected</a>
+      <a href="/sources.html" aria-current="page">Sources</a>
+      <a href="/status.html">Status</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Sources</h1>
+  <p class="lead" id="lead">The sites the digests link to, and the health of their links.</p>
+  <div id="notice"></div>
+  <div id="tiles" class="tiles"></div>
+
+  <section class="status-block">
+    <h2>Health</h2>
+    <div id="health"></div>
+  </section>
+
+  <section class="status-block">
+    <h2>All sources</h2>
+    <div class="sources-bar">
+      <input id="source-search" class="search-input" type="search" placeholder="Filter by site name" aria-label="Filter sources by name" autocomplete="off" />
+      <div id="health-chips" class="chips"></div>
+    </div>
+    <div class="table-wrap">
+      <table class="stats sources-table">
+        <thead>
+          <tr><th>Source</th><th>Items</th><th>Days</th><th>Last item</th><th>Checked</th><th>Problems</th><th>Health</th></tr>
+        </thead>
+        <tbody id="source-rows"></tbody>
+      </table>
+    </div>
+    <p class="src" id="shown"></p>
+  </section>
+</main>
+
+<script type="module" src="/assets/sources.js"></script>
+</body>
+</html>

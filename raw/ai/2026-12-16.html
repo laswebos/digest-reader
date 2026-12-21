@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI coding digest — 16 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}ul{margin:.5em 0;padding-left:1.3em}code{font-size:.95em}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>AI coding digest — 16 Dec 2026</h1>
+<p>Seven items from the last day. One Claude Code update can break your setup.</p>
+<h2>1. Claude Code 2.1.347 has breaking changes</h2>
+<p>This release changes three things that can break scripts:</p>
+<ul>
+<li>Allow rules like <code>Bash(rm *)</code> and <code>Bash(sed *)</code> no longer cover commands run through <code>xargs</code>.</li>
+<li>TLS now rejects certificates that are not from a certificate authority.</li>
+<li><code>CLAUDE_CONFIG_DIR</code> no longer loads instructions from <code>~/.claude</code>.</li>
+</ul>
+<p>It also refuses to run <code>rm</code> on your home folder, the whole disk or a top-level system folder, even inside a script. And it adds <code>/eval-builder</code> (beta, paid plans) to test <code>/code-review</code> on past pull requests.</p>
+<p>Source: <a href="https://code.claude.com/docs/en/changelog">Claude Code changelog</a>, 14-15 Dec 2026.</p>
+<h2>2. Claude Code 2.1.348 adds hooks data and config repair</h2>
+<p>New in this build:</p>
+<ul>
+<li><code>UserPromptSubmit</code> hooks now get the images and documents sent with the prompt, with a file path for each image.</li>
+<li><code>CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP</code> makes <code>claude -p</code> restore a damaged <code>~/.claude.json</code> from its newest good backup instead of exiting.</li>
+<li>Fullscreen mode gets keys to select text (<code>Shift+Left</code>) and open a link (<code>Ctrl+]</code>).</li>
+</ul>
+<p>Source: <a href="https://code.claude.com/docs/en/changelog">Claude Code changelog</a>, 15 Dec 2026.</p>
+<h2>3. Claude Code gets voice chat</h2>
+<p>You can now talk to Claude in Claude Code on web and desktop. It is beta, on Pro, Max, Ultra and Team plans.</p>
+<p>Source: <a href="https://claude.com/changelog/voice-conversations-in-claude-code">Claude changelog</a>, 15 Dec 2026.</p>
+<h2>4. Codex 0.178.0 is stable</h2>
+<p>OpenAI shipped Codex 0.178.0 as a normal release on 15 Dec, and the 0.179 and 0.180 alpha builds already came out early on 16 Dec. Check the release notes before you move.</p>
+<p>Source: <a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0">openai/codex releases</a>, 15 Dec 2026.</p>
+<h2>5. Xcode 27.3 gets GitHub Copilot</h2>
+<p>Xcode 27.3 adds Copilot to its coding assistant. In the same week, the Claude Plugins API left beta, with a change to <code>content_scan.reason</code> values. Check these if you use either one.</p>
+<p>Source: <a href="https://opentools.ai/news/ai-tool-updates-december-15-am-xcode-27-3-github-copilot">OpenTools</a>, 15 Dec 2026.</p>
+<h2>6. Trending GitHub project: Gemini web as a local coding agent</h2>
+<p><a href="https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G">MCP-SuperAssistant-G</a> uses MCP to turn the Gemini web page and Google AI Studio into a local coding agent. It can read and edit local projects and run commands. About 905 stars since early November.</p>
+<p>Source: GitHub search, 16 Dec 2026.</p>
+<h2>7. Reddit: watch your agents as robots in an office</h2>
+<p>A developer built a Windows app that shows your running Claude Code and Codex sessions as robots in a virtual office. You see which one works, which one waits on a permission prompt, and which one failed. It reads only the local session logs and uploads nothing.</p>
+<p>Source: r/ClaudeAI post, 15 Dec 2026.</p>
+<h2>Worth reading</h2>
+<p><a href="https://www.reddit.com/r/cursor/comments/1yj242s/17_habits_that_stopped_ai_coding_agents_from/">r/cursor's 17 habits post</a>. The useful ones: make the agent ask questions before it edits, write an anti-yes-man rule at the top of <code>AGENTS.md</code>, and start a cold chat with a different model when a thread stalls. One team says that last step took a task from 72% to 100%.</p>
+<h2>Note on sources</h2>
+<p>Reddit and the GitHub stars count come from search results and the GitHub API in this run. The release notes above are from the official changelogs.</p>
+</body></html>

@@ -1,0 +1,58 @@
+{
+ "topic": "tech",
+ "date": "2026-12-12",
+ "title": "Tech news digest — 12 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-12&topic=tech",
+ "source": "/data/tech/2026-12-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Nvidia B300 servers cost 30% more in China's black market",
+   "section": "",
+   "cat": "",
+   "text": "Sources say a B300 server now sells for about $2.7 million in China, up about 30% in early December, and buyers must take at least 32 units. The jump follows new US export rules. Source: [Bloomberg, via Techmeme](https://www.bloomberg.com/news/articles/2026-12-10/nvidia-chip-prices-jump-30-in-china-black-market-after-us-curbs). Paid story."
+  },
+  {
+   "idx": 1,
+   "title": "Nvidia wants to keep ownership of chips it ships to regional clouds",
+   "section": "",
+   "cat": "",
+   "text": "Jensen Huang will tell Congress that Nvidia plans to keep the systems it supplies to regional cloud firms, instead of selling them. He says this would stop the smuggling that has hit the company. Source: [FT, via Techmeme](https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252). Paid story."
+  },
+  {
+   "idx": 2,
+   "title": "US Air Force locks down its software platform",
+   "section": "",
+   "cat": "",
+   "text": "The Air Force restricted access to its main software delivery platform after the startup American Intelligence said the platform uses Chinese-made code. Source: [Reuters, via Techmeme](https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/)."
+  },
+  {
+   "idx": 3,
+   "title": "OpenAI publishes power and water numbers",
+   "section": "",
+   "cat": "",
+   "text": "OpenAI says a typical ChatGPT query uses about 29 watt-hours of power and 0.91 millilitres of water. It is the first time the company gave such figures. Source: [Datacenter Dynamics, via Techmeme](https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/)."
+  },
+  {
+   "idx": 4,
+   "title": "IBM reportedly blocks talk about the HashiCorp incident",
+   "section": "",
+   "cat": "",
+   "text": "Staff say IBM told them not to discuss the HashiCorp security incident, inside or outside the company. The post drew 370 points on Hacker News. Source: [Gergely Orosz on X, via Hacker News](https://twitter.com/GergelyOrosz/status/2131474363119800642)."
+  },
+  {
+   "idx": 5,
+   "title": "PostHog says it was attacked",
+   "section": "",
+   "cat": "",
+   "text": "PostHog wrote a public note on the attack and on what it is doing now. It does not give the number of affected users. Source: [PostHog blog, via Hacker News](https://posthog.com/blog/posthog-attack-dec-2026)."
+  },
+  {
+   "idx": 6,
+   "title": "RISC-V is now an ISO standard",
+   "section": "",
+   "cat": "",
+   "text": "The RISC-V instruction set manuals were ratified as ISO/IEC 26791. This helps governments and companies buy RISC-V chips as a standard product. Source: [RISC-V International, via Hacker News](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)."
+  }
+ ]
+}

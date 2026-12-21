@@ -1,0 +1,30 @@
+{
+ "topic": "hardware",
+ "date": "2026-12-17",
+ "title": "Hardware digest — 17 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-17&topic=hardware",
+ "source": "/data/hardware/2026-12-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 5 > New unlock route for Fire OS build 8892.",
+   "section": "Echo Show 5",
+   "cat": "",
+   "text": "- New unlock route for Fire OS build 8892. firebreak v1.12.0 adds an unlock for the Echo Show 5 2nd gen on Fire OS 6 build 8892. It uses amonet-cronos v2.0.2 by R0rt1z2. ([GitHub, firebreak changelog](https://github.com/bboe/firebreak/blob/main/CHANGELOG.md))"
+  },
+  {
+   "idx": 1,
+   "title": "Echo Show 5 > techo5 v1.6.79 is out (17 Dec).",
+   "section": "Echo Show 5",
+   "cat": "",
+   "text": "- techo5 v1.6.79 is out (17 Dec). Wi-Fi now rejoins if the router stops answering, and the Home Assistant wake-word check no longer lowers the score. A new setting makes the night clock digits dimmer or brighter. ([GitHub, techo5 releases](https://github.com/HuskerMinion/techo5/releases))"
+  },
+  {
+   "idx": 2,
+   "title": "Echo Show 8 > techo5 can now read Amazon's wake engine from your own update file.",
+   "section": "Echo Show 8",
+   "cat": "",
+   "text": "- techo5 can now read Amazon's wake engine from your own update file. A new commit on 17 Dec lets the setup page take the engine from a Fire OS update file for the same model. The Show 8 2nd gen installer can copy the engine from the unit's own system image. Nothing is shipped or sent anywhere. ([GitHub, techo5 commit](https://github.com/HuskerMinion/techo5/commit/2ef43d9590e0d8b49ba5c8b614cfe53cb25acd31))"
+  }
+ ]
+}

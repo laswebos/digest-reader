@@ -1,0 +1,83 @@
+# Daily import (LasWebos digests)
+
+Главная копия справки: https://docs.google.com/document/d/1R7KIx2HQdAdTYLG3-MSIv1EcLvR9XN4NeIqySqAT238/edit . Файл docs/digest-format.md — зеркало. Перед работой сверься с главной копией; если она расходится с зеркалом, главная копия важнее, а о расхождении скажи Buffy.
+
+Перед любой правкой разбора дайджестов, данных, поиска, Selected, экспорта или отображения прочитай docs/digest-format.md.
+
+Each morning after 09:00 Dubai time, Buffy sends the links to that day's eight daily Drive digest files in this chat. Do not ask the user again. When the links arrive, do this. This includes the "AI models and offers digest", which starts on 21 Dec 2026.
+
+The user will not send the links. Never ask the user for links.
+If a file is missing that day, import the ones present and name the missing digest in the reply.
+
+## 1. Find the new day
+
+Drive folder: `Buffy - digests` (1rU2IXP8OW-r-xxRgwE1nU7-cG_hYPHSn) > `digests` (1BMwIAAWexrkQnvDDYdDv7vQCQM3pEJbg) > ten digest folders:
+
+| topic | folder | folder id |
+|---|---|---|
+| ai | AI coding digest | 1fHL1GHJTansD5bc1SQ_fwQXylRZEl18h |
+| tech | Tech news digest | 1epfyg8d-_HGX9HygERy-n9s_WLJ9ik9v |
+| finance | Finance digest | 1shQKpKg75gs1q5GNEtPHxjq5zh_BXMk5 |
+| crypto | Crypto digest | 1xfRlACm0pDazPSzZ6jhg3k_V6utkvN0y |
+| algo | Algo trading digest | 1B8Nohac84wciwzRaF-vrs9ldL5UoEn8v |
+| hardware | Hardware digest | 128D_sPnErJ7bXQWrRIDJMrUYQHEkHlE3 |
+| ht | HT project digest | 11nwGeraEbuoRwrMUYx-9GwfMYscjxkV1 |
+| models | AI models and offers digest | 1aINN8ZlGOw5dNRP3Mx57K75EAkwu-JVs |
+| launches | Startups and product launches | 1X6Piyg0CgmXBA5Kj1zawJsltjcPrSeMU |
+| review | Week in review | 1fJpO9w_2Gwq4gSEDWl9MQJBtZ_tIuRRo |
+
+The `models`, `launches` and `review` folders sit directly under `digests`, next to the other folders. Their files are named `YYYY-MM-DD.html`, like the others. The `ai` digest is AI coding only; it no longer has a Models news section. The Models news is in the `models` digest.
+
+The `launches` and `review` digests are weekly. The daily routine does not send their links. `launches` comes out on Saturdays (first file 2026-12-26) and `review` on Sundays (first file 2026-12-27). The user sends them in this chat after delivery:
+
+- `Weekly digest for YYYY-MM-DD: launches <Drive link>`
+- `Weekly digest for YYYY-MM-DD: review <Drive link>`
+
+To import one: get the file id from the link (or use `GOOGLEDRIVE_FIND_FILE` on the topic folder), download it with `GOOGLEDRIVE_DOWNLOAD_FILE` on `googledrive_nose-aias`, and put it in `raw/<topic>/<date>.html`. Skip the date if the file is already there. Then run `node tools/build-data.mjs`, `node tools/check-links.mjs <date>`, deploy, open `https://digest-reader.freebuff.site/digest.html?date=<date>&topic=<topic>`, and reply with one short line.
+
+You can also put the file in `inbox/` as `<date>-<topic>.html` and run `node tools/import.mjs`. It skips a file with no `<title>` or no items, and leaves it in `inbox/` for a fix. Then run `node tools/build-data.mjs`.
+To add or change a topic, edit `public/assets/topics.js` only. `tools/topics.mjs` reads the ids from it, so the build and check tools follow the same list.
+
+The order of the digests on the site (the Archive calendars, the All days page, the topic tabs of a digest) is the order of the list in `public/assets/topics.js`. The main copy of that order and of the digest sections is `docs/digest-sections.md` in this repo: we edit that file here. The Google Doc «Разделы и категории дайджестов — справка» is only a copy for reading, and it is not the source of truth. To change the order or the sections, edit `docs/digest-sections.md` and run `node tools/topics-sync.mjs`. The tool reads no network data: it puts `public/assets/topics.js` in the order of the headings `## ...`, keeps the labels, and reports headings with no topic id, topics with no heading, and section names in the new-format digest files that the main copy does not name. Then deploy.
+
+Use `GOOGLEDRIVE_FIND_FILE` with `folder_id` on the account `googledrive_nose-aias`, `fields: files(id,name)`, `pageSize: 100`.
+Anonymous `https://drive.google.com/uc?export=download&id=...` does **not** work: the files are private.
+
+Run `node tools/status.mjs` to see the newest day already on the site for each topic. It also prints a warning when a weekly digest (`launches` or `review`) is late.
+**Skip every date that is already there.** The `ht` digest starts on 2026-12-20. The `models` digest starts on 2026-12-21.
+
+## 2. Download
+
+For each new file call `GOOGLEDRIVE_DOWNLOAD_FILE` with its file id (account `googledrive_nose-aias`).
+It returns `downloaded_file_content.s3url` (valid about one hour). Put the URL in `staged.tsv` as
+`raw/<topic>/<date>.html<TAB><s3url>`, one line per file (up to 8 files per download batch), then run
+`node tools/fetch.mjs`.
+
+## 3. Rebuild and deploy
+
+```
+node tools/build-data.mjs        # copies raw files into public/data, rewrites index.json and search-index.json
+node tools/check-links.mjs       # checks the source links in the newest day
+```
+
+`check-links.mjs` prints `BROKEN` links (missing page, server error, timeout) and `BLOCKED` links (sites that refuse bots or close the connection for server IPs; a browser still opens these). Open the `BLOCKED` links in a browser when they are new. If it reports broken links, name them in the reply. To check one day, add the date: `node tools/check-links.mjs 2026-12-21`. To check every day, add `--all`. The run also writes `link-report.txt` in the project root. It lists each broken or blocked link with the topic, date and item title, so the browser check is faster.
+
+Then deploy: `sites {action:"deploy", environment:"production", manifestPath:"manifest.json", siteId:"7b3c1d4e-5f60-4a21-9b8c-2d3e4f506172", requestId:"<new uuid>"}`
+and check `sites {action:"inspect"}` says published. Run `node tools/check-live.mjs` to confirm the live site has this build (it compares the build time in `index.json`). Then open the new day on https://digest-reader.freebuff.site and check its items and icons.
+Then reply with one short line: which digests were added, and any digest missing that day.
+
+## Notes
+
+- Site id `7b3c1d4e-5f60-4a21-9b8c-2d3e4f506172`, URL https://digest-reader.freebuff.site (preview: https://digest-reader-5falj9-preview.freebuff.site)
+- Selection lists are stored in D1 (`DB`), one row per browser id. Deploying keeps the data.
+- The Archive search index is split by month: `public/data/search-index.json` lists the files in `public/data/search/YYYY-MM.json`. All of them carry the same build time (stamp) as `index.json`. If a file is missing or old, the Archive search reads the digest files instead. The search has topic, category, section, source (link domain) and date filters, and groups the results by date. The search is kept in the link like `/?q=word&topic=ai&cat=Paper&section=World&src=github.com&from=2026-12-01&to=2026-12-20&group=0` (`group=0` turns the date grouping off). The category, section and source lists come from the items in the index.
+- Each digest also has a Markdown file and a JSON file: `public/data/md/<topic>/<date>.md` and `public/data/json/<topic>/<date>.json`. The digest page has a Markdown and a JSON download button. The build writes the Atom feed `public/feed.xml` with the newest 60 items; every page links it.
+- The build writes two related-story maps. `public/data/related.json` is the default: another digest counts when it has the same source link or two shared title words. `public/data/related-few.json` is the less noisy map: rare words, rare word pairs ("Gemini Helium") and names count more than common ones, and an item needs a score of 7 with at least two shared words. No model is used. The Today page, the All days feed and the Archive search show these as "Also in:" links, with a "Fewer "Also in" links" switch. The switch takes effect at once and the choice is kept in the browser.
+- The Sources page `/sources` reads `public/data/sources.json` from the build: one row per site (link domain) with items, days, topics, last item, checked links and health. Health comes from `link-health.json` in the project root: `tools/check-links.mjs` writes the result of every checked link there and keeps the older rows, so a day check does not erase the older days. A site with a broken link is broken; else a site with a blocked link is blocked for bots; else a site with a checked link is OK; a site with no link checked yet is not checked. `node tools/check-links.mjs --all` checks every day at once. A run with no argument checks the newest day, and checks every day when `link-health.json` is 7 days old or older, so the health stays fresh without a separate weekly job. `--force` turns that weekly refresh off. The Sources page shows a warning when the health data is 7 days old or older.
+- The Status page `/status` reads `public/data/stats.json` from the build: build time, days, files, items, sections, categories, coverage per topic, items per day and the last `link-report.txt`.
+- Digest HTML is never edited. Icons and badges are added in the browser. In the browser the page also removes the item number from each news heading. It puts the section name before the title, like "Xpenology > Arc loader 5.0.15", only when the digest has no section heading of its own above the item. The section comes from the digest headings; `public/assets/sections.js` and `tools/sections.mjs` hold manual section names for files without section headings and the list `SECTION_HEADINGS` of digests whose numbered headings are section names, not items (keep the two files equal). Selected, the search index and the Markdown export use the same titles.
+- From 22 Dec 2026 the digest HTML uses a stricter shape: `h1` = digest title, `h2` = section name, `h2.plain` = service heading (Worth reading, Notes, etc.), `h3` = one news item with an optional number and an optional `<span class="cat">Category</span>`, and `p.note` = text under a plain heading or an empty section. The item finder reads `h3` items, takes the nearest non-plain `h2` as the section, keeps the category in a separate `cat` field, and ignores `h2.plain` and `p.note`. Category labels are Paper, Study, Test (algo), New model, Price cut, Price rise, Free tier (models), and Paper (ai-coding). The digest shows the category as a badge after the title; Selected, search and the Markdown export show the same badge, and search matches the category words (for example `paper` or `free tier`). Files for 11-21 Dec keep the old rules and the manual sections in `sections.js`.
+- Selected page: "Backup list" saves the list as a JSON file. "Load list" puts a backup file back. Both work with or without a sync key.
+- The Archive search covers the item title and its body text. Weekly digests show one calendar per month. Prev/next in a digest step through that topic's own dates. A digest page shows only the topics that have a file on that date.
+- The Archive page has a "Read latest daily digest" button. It opens the newest daily file, not a weekly one.
+- Selected page: "Edit tags" renames or deletes a tag on all items.

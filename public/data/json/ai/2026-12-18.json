@@ -1,0 +1,58 @@
+{
+ "topic": "ai",
+ "date": "2026-12-18",
+ "title": "AI coding digest — 18 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-18&topic=ai",
+ "source": "/data/ai/2026-12-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Perplexity launched a coding agent, Perplexity for Engineering.",
+   "section": "",
+   "cat": "",
+   "text": "- Perplexity launched a coding agent, Perplexity for Engineering. It runs on Mac and in the command line for Pro and Max users. It lets you switch models in the middle of a task and keep work running after the laptop closes. On the Artificial Analysis Coding Agent Index it scored 60.2, just above GitHub Copilot Fusion at 60.1. The score came from Gemini 4 Carbon writing the code and Claude Opus 5.5 reviewing it. ([Perplexity](https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering), [SiliconANGLE](https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/))"
+  },
+  {
+   "idx": 1,
+   "title": "Cohere opened North Code for enterprise use.",
+   "section": "",
+   "cat": "",
+   "text": "- Cohere opened North Code for enterprise use. The platform runs coding agents that write, review and maintain code. It adds an optional security check on every pull request and central rules for which models and tools teams can use. It runs on Cohere servers set aside for each company. Use inside the customer's own cloud and on-premises is planned for 2027. ([Cohere](https://cohere.com/blog/introducing-north-code))"
+  },
+  {
+   "idx": 2,
+   "title": "Claude Code 2.1.352 adds finer rules for MCP tools.",
+   "section": "",
+   "cat": "",
+   "text": "- Claude Code 2.1.352 adds finer rules for MCP tools. Settings can now allow or deny one parameter of an MCP tool, such as one repository name. Auto mode now blocks a recursive delete that its safety check flags, even if an ask rule covers it. The same release fixes several ways headless and resumed sessions lost work. ([GitHub, Claude Code](https://github.com/anthropics/claude-code/releases/tag/v2.1.352))"
+  },
+  {
+   "idx": 3,
+   "title": "Codex desktop now lets a second AI reviewer approve actions by default.",
+   "section": "",
+   "cat": "",
+   "text": "- Codex desktop now lets a second AI reviewer approve actions by default. OpenAI made \"Approve for me\" the default in the Codex app. A separate AI model checks each terminal or workspace action against your request before it runs. On ChatGPT plans, these checks do not count toward Codex usage limits. Your saved approval setting stays the same. ([OpenAI, via Emergent.FM](https://emergent.fm/shows/2026-12-17))"
+  },
+  {
+   "idx": 4,
+   "title": "Copilot is now stable in Xcode's coding assistant.",
+   "section": "",
+   "cat": "",
+   "text": "- Copilot is now stable in Xcode's coding assistant. GitHub Copilot is generally available inside the Xcode 27.3 coding assistant on all Copilot plans. The separate Copilot extension is still there. ([GitHub Changelog](https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/))"
+  },
+  {
+   "idx": 5,
+   "title": "GitHub trend: OpenAI Plugins jumps to #1.",
+   "section": "",
+   "cat": "",
+   "text": "- GitHub trend: OpenAI Plugins jumps to #1. The repo openai/plugins rose from #11 to #1 on GitHub trending on 17 Dec. It holds plugins for the Codex CLI and now has about 10,500 stars. ([Trends MCP](https://www.trendsmcp.ai/trending/github-trending-december-17-2026))"
+  },
+  {
+   "idx": 6,
+   "title": "Reddit and GitHub talk: merged ChatGPT and Codex limits.",
+   "section": "",
+   "cat": "",
+   "text": "- Reddit and GitHub talk: merged ChatGPT and Codex limits. A post on r/ChatGPT calls a thread on the OpenAI forum about keeping ChatGPT and Codex usage limits separate the most talked-about topic there. A GitHub issue reports 51% fewer local tokens at 12% of the weekly limit after the Chat/Work merge, and a weekly reset that came several days early. ([r/ChatGPT](https://www.reddit.com/r/ChatGPT/comments/1yne4gm/all_time_most_talked_topic_on_openai_forum_is/), [GitHub issue](https://github.com/openai/codex/issues/68137))"
+  }
+ ]
+}
