@@ -16,6 +16,24 @@ export function cleanSection(s) {
     .trim();
 }
 
+// Old-format pages (before 22 Dec 2026) put the category at the start of the title,
+// as "Paper: ..." or "New model: ...". Only the closed list of a topic counts.
+const CATEGORIES = {
+  algo: ["Paper", "Study", "Test"],
+  models: ["New model", "Price cut", "Price rise", "Free tier"],
+  ai: ["Paper"],
+};
+
+// "Paper: Title" with the topic's own labels gives { cat: "Paper", title: "Title" }.
+export function splitCategory(title, topic) {
+  const list = CATEGORIES[topic] || [];
+  for (const label of list) {
+    const m = String(title || "").match(new RegExp(`^${label.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\s*:\\s*`, "i"));
+    if (m) return { cat: label, title: title.slice(m[0].length).trim() };
+  }
+  return { cat: "", title };
+}
+
 // Splits a raw item heading into the section name (if the heading has one) and the title.
 export function parseTitle(text) {
   const t = String(text || "").replace(/\s+/g, " ").trim();
@@ -167,7 +185,8 @@ export function findItemInfos(doc, opts = {}) {
           }
         }
       }
-      return makeInfo(el, section, parsed.title, fromHeading);
+      const split = splitCategory(parsed.title, opts.topic);
+      return makeInfo(el, section, split.title, fromHeading, split.cat);
     }
     const strong = el.querySelector("strong");
     const anchor = strong ? null : leadingAnchor(el);
@@ -191,7 +210,8 @@ export function findItemInfos(doc, opts = {}) {
         }
       }
     }
-    return makeInfo(el, section, parsed.title, fromHeading);
+    const split = splitCategory(parsed.title, opts.topic);
+    return makeInfo(el, section, split.title, fromHeading, split.cat);
   });
 
   const override = SECTION_OVERRIDES[key];
@@ -206,11 +226,12 @@ export function findItemInfos(doc, opts = {}) {
   return items;
 }
 
-function makeInfo(el, section, title, fromHeading) {
+function makeInfo(el, section, title, fromHeading, cat = "") {
   return {
     el,
     section,
     title,
+    cat,
     display: displayTitle(title, section),
     digest: section && !fromHeading ? displayTitle(title, section) : title,
   };

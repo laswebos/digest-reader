@@ -35,9 +35,9 @@
   },
   {
    "idx": 4,
-   "title": "Study: which perp venue is cheapest for a market order",
+   "title": "which perp venue is cheapest for a market order",
    "section": "",
-   "cat": "",
+   "cat": "Study",
    "text": "LiquidView sampled 1,306 markets on 15 crypto venues for one week to 8 December. It ranks cost by order size and by market. Useful for smart order routing. Mark as a data study, not news. ([LiquidView](https://www.liquidview.app/blog/state-of-perp-execution-december-2026))"
   },
   {

@@ -1,23 +1,24 @@
 # Daily import (LasWebos digests)
 
-Главная копия справки: https://docs.google.com/document/d/1R7KIx2HQdAdTYLG3-MSIv1EcLvR9XN4NeIqySqAT238/edit . Файл docs/digest-format.md — зеркало. Перед работой сверься с главной копией; если она расходится с зеркалом, главная копия важнее, а о расхождении скажи Buffy.
+Главная копия справки: https://docs.google.com/document/d/1MZSvW5T0JobDUFvoDqKXXdJuB-26BxFY6okLSPDzQZg/edit . Файл docs/digest-format.md — зеркало. Перед работой сверься с главной копией; если она расходится с зеркалом, главная копия важнее, а о расхождении скажи Buffy.
 
 Перед любой правкой разбора дайджестов, данных, поиска, Selected, экспорта или отображения прочитай docs/digest-format.md.
 
-Each morning after 09:00 Dubai time, Buffy sends the links to that day's eight daily Drive digest files in this chat. Do not ask the user again. When the links arrive, do this. This includes the "AI models and offers digest", which starts on 21 Dec 2026.
+Each morning after 09:00 Dubai time, Buffy sends the links to that day's nine daily Drive digest files in this chat. Do not ask the user again. When the links arrive, do this. This includes the "AI models and offers digest", which starts on 21 Dec 2026.
 
 The user will not send the links. Never ask the user for links.
 If a file is missing that day, import the ones present and name the missing digest in the reply.
 
 ## 1. Find the new day
 
-Drive folder: `Buffy - digests` (1rU2IXP8OW-r-xxRgwE1nU7-cG_hYPHSn) > `digests` (1BMwIAAWexrkQnvDDYdDv7vQCQM3pEJbg) > ten digest folders:
+Drive folder: `Buffy - digests` (1rU2IXP8OW-r-xxRgwE1nU7-cG_hYPHSn) > `digests` (1BMwIAAWexrkQnvDDYdDv7vQCQM3pEJbg) > eleven digest folders:
 
 | topic | folder | folder id |
 |---|---|---|
 | ai | AI coding digest | 1fHL1GHJTansD5bc1SQ_fwQXylRZEl18h |
 | tech | Tech news digest | 1epfyg8d-_HGX9HygERy-n9s_WLJ9ik9v |
 | finance | Finance digest | 1shQKpKg75gs1q5GNEtPHxjq5zh_BXMk5 |
+| investments | Investments digest | 1GR4ihtoFg9fhRTaI6GeICZkcnM5MsfeA |
 | crypto | Crypto digest | 1xfRlACm0pDazPSzZ6jhg3k_V6utkvN0y |
 | algo | Algo trading digest | 1B8Nohac84wciwzRaF-vrs9ldL5UoEn8v |
 | hardware | Hardware digest | 128D_sPnErJ7bXQWrRIDJMrUYQHEkHlE3 |
@@ -44,7 +45,7 @@ Use `GOOGLEDRIVE_FIND_FILE` with `folder_id` on the account `googledrive_nose-ai
 Anonymous `https://drive.google.com/uc?export=download&id=...` does **not** work: the files are private.
 
 Run `node tools/status.mjs` to see the newest day already on the site for each topic. It also prints a warning when a weekly digest (`launches` or `review`) is late.
-**Skip every date that is already there.** The `ht` digest starts on 2026-12-20. The `models` digest starts on 2026-12-21.
+**Skip every date that is already there.** The `ht` digest starts on 2026-12-20. The `models` digest starts on 2026-12-21. The `investments` digest starts on 2026-12-22; its Drive folder is `1GR4ihtoFg9fhRTaI6GeICZkcnM5MsfeA`.
 
 ## 2. Download
 
@@ -76,7 +77,7 @@ Then reply with one short line: which digests were added, and any digest missing
 - The Sources page `/sources` reads `public/data/sources.json` from the build: one row per site (link domain) with items, days, topics, last item, checked links and health. Health comes from `link-health.json` in the project root: `tools/check-links.mjs` writes the result of every checked link there and keeps the older rows, so a day check does not erase the older days. A site with a broken link is broken; else a site with a blocked link is blocked for bots; else a site with a checked link is OK; a site with no link checked yet is not checked. `node tools/check-links.mjs --all` checks every day at once. A run with no argument checks the newest day, and checks every day when `link-health.json` is 7 days old or older, so the health stays fresh without a separate weekly job. `--force` turns that weekly refresh off. The Sources page shows a warning when the health data is 7 days old or older.
 - The Status page `/status` reads `public/data/stats.json` from the build: build time, days, files, items, sections, categories, coverage per topic, items per day and the last `link-report.txt`.
 - Digest HTML is never edited. Icons and badges are added in the browser. In the browser the page also removes the item number from each news heading. It puts the section name before the title, like "Xpenology > Arc loader 5.0.15", only when the digest has no section heading of its own above the item. The section comes from the digest headings; `public/assets/sections.js` and `tools/sections.mjs` hold manual section names for files without section headings and the list `SECTION_HEADINGS` of digests whose numbered headings are section names, not items (keep the two files equal). Selected, the search index and the Markdown export use the same titles.
-- From 22 Dec 2026 the digest HTML uses a stricter shape: `h1` = digest title, `h2` = section name, `h2.plain` = service heading (Worth reading, Notes, etc.), `h3` = one news item with an optional number and an optional `<span class="cat">Category</span>`, and `p.note` = text under a plain heading or an empty section. The item finder reads `h3` items, takes the nearest non-plain `h2` as the section, keeps the category in a separate `cat` field, and ignores `h2.plain` and `p.note`. Category labels are Paper, Study, Test (algo), New model, Price cut, Price rise, Free tier (models), and Paper (ai-coding). The digest shows the category as a badge after the title; Selected, search and the Markdown export show the same badge, and search matches the category words (for example `paper` or `free tier`). Files for 11-21 Dec keep the old rules and the manual sections in `sections.js`.
+- From 22 Dec 2026 the digest HTML uses a stricter shape: `h1` = digest title, `h2` = section name, `h2.plain` = service heading (Worth reading, Notes, etc.), `h3` = one news item with an optional number and an optional `<span class="cat">Category</span>`, and `p.note` = text under a plain heading or an empty section. The item finder reads `h3` items, takes the nearest non-plain `h2` as the section, keeps the category in a separate `cat` field, and ignores `h2.plain` and `p.note`. Category labels are Paper, Study, Test (algo), New model, Price cut, Price rise, Free tier (models), and Paper (ai-coding). The digest shows the category as a badge after the title; Selected, search and the Markdown export show the same badge, and search matches the category words (for example `paper` or `free tier`). Files for 11-21 Dec keep the old rules and the manual sections in `sections.js`. In those old files the category is a word at the start of the title (`Paper: ...`, `Study: ...`, `Test: ...` for algo; `New model: ...`, `Price cut: ...`, `Price rise: ...`, `Free tier: ...` for models; `Paper: ...` for ai). The site reads only labels from the topic's own list, moves them to `cat` and hides them from the title, so the Category filter has values for old digests too.
 - Selected page: "Backup list" saves the list as a JSON file. "Load list" puts a backup file back. Both work with or without a sync key.
 - The Archive search covers the item title and its body text. Weekly digests show one calendar per month. Prev/next in a digest step through that topic's own dates. A digest page shows only the topics that have a file on that date.
 - The Archive page has a "Read latest daily digest" button. It opens the newest daily file, not a weekly one.

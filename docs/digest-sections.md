@@ -3,7 +3,7 @@
 Главная копия — этот файл. Его правит LasWebos вместе с Buffy прямо в репозитории сайта, и по нему сайт читает порядок дайджестов и их разделы.
 
 Копия для чтения: Google Doc «Разделы и категории дайджестов — справка»
-https://docs.google.com/document/d/1UPwokoSwv3-_bTQUhUkZXParpgNrAG02cvuWs7Iqxvk/edit (доступ по ссылке)
+https://docs.google.com/document/d/1YPQaYIEV_5KCOb0h_rlyB_D3LFTbGQoVnpO_PGSlpHQ/edit (доступ по ссылке)
 Google Doc — только копия для чтения, источником правды он не считается. Если он расходится с этим файлом, верен этот файл.
 
 Порядок заголовков `## ...` ниже задаёт порядок дайджестов на сайте: календарь Archive, страница All days и вкладки дня. После правки порядка или разделов запусти `node tools/topics-sync.mjs`. Он переставит записи в `public/assets/topics.js`, проверит порядок и названия разделов и скажет о расхождениях. Сайт и сборка читают порядок из `topics.js`.
@@ -42,7 +42,7 @@ Google Doc — только копия для чтения, источником
 
 - Разделы: Hedge funds, CTAs, Family offices.
 - Категории: нет.
-- Служебные заголовки: пока не заданы.
+- Служебные заголовки: Notes.
 
 ## Crypto
 
@@ -77,4 +77,4 @@ Google Doc — только копия для чтения, источником
 ## Week in review (по воскресеньям)
 
 - Пока не на сайте.
-- В плане восемь разделов по темам: AI coding, models, tech, finance, crypto, algo, hardware, HT.
+- В плане девять разделов по темам: AI coding, models, tech, finance, investments, crypto, algo, hardware, HT.

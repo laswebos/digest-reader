@@ -35,16 +35,16 @@
   },
   {
    "idx": 4,
-   "title": "Paper: how much to discount the best of many tests",
+   "title": "how much to discount the best of many tests",
    "section": "",
-   "cat": "",
+   "cat": "Paper",
    "text": "A new paper gives a formula for the \"effective number of tests\". The idea: if you test 50 versions of a strategy and report the best, the result looks better than it is, and the discount depends on how independent the versions were. With 50 versions and a correlation of 0.8 between them, the paper counts them as about 10 real tests, not 50. At a 95% level the best of the 50 needs a Sharpe of 2.79 to count as real, against 1.96 for one single strategy. If you treat them as 50 independent tests, you would wrongly reject it.\n\nType: paper (SSRN). Source: [Vertox Quant summary](https://www.vertoxquant.com/p/my-paper-on-backtest-overfitting), 14 Dec 2026."
   },
   {
    "idx": 5,
-   "title": "Paper: forecasting the mid-price from the order book",
+   "title": "forecasting the mid-price from the order book",
    "section": "",
-   "cat": "",
+   "cat": "Paper",
    "text": "This paper models the next mid-price move with relative order book data, where sizes are shown as a share of the book, not as raw counts. The authors say this makes the model work across stocks with very different liquidity.\n\nType: paper, arXiv q-fin.TR. Source: [arXiv 2612.21695](http://arxiv.org/abs/2612.21695), 14 Dec 2026."
   }
  ]

@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-21T14:10:50.880Z",
+ "stamp": "2026-12-21T19:15:54.616Z",
  "generated": "2026-12-21",
  "topics": [
   "ai",
@@ -105,6 +105,9 @@
    "algo",
    "hardware",
    "ht"
+  ],
+  "2026-12-22": [
+   "investments"
   ]
  },
  "titles": {
@@ -142,6 +145,7 @@
   "finance/2026-12-19": "Finance digest — 19 Dec 2026",
   "finance/2026-12-20": "Finance digest — 20 Dec 2026",
   "finance/2026-12-21": "Finance digest — 21 Dec 2026",
+  "investments/2026-12-22": "Investments digest — 22 Dec 2026",
   "crypto/2026-12-11": "Crypto digest — 11 Dec 2026",
   "crypto/2026-12-12": "Crypto digest — 12 Dec 2026",
   "crypto/2026-12-13": "Crypto digest — 13 Dec 2026",

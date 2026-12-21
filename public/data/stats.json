@@ -1,18 +1,47 @@
 {
- "stamp": "2026-12-21T14:10:50.880Z",
+ "stamp": "2026-12-21T19:15:54.616Z",
  "generated": "2026-12-21",
  "site": "https://digest-reader.freebuff.site",
  "days": {
-  "count": 11,
+  "count": 12,
   "first": "2026-12-11",
-  "last": "2026-12-21",
-  "daily": 11
+  "last": "2026-12-22",
+  "daily": 12
  },
- "files": 69,
- "items": 484,
- "digests": 69,
- "sections": 19,
- "categories": [],
+ "files": 70,
+ "items": 493,
+ "digests": 70,
+ "sections": 22,
+ "categories": [
+  {
+   "name": "Paper",
+   "count": 8
+  },
+  {
+   "name": "Study",
+   "count": 4
+  },
+  {
+   "name": "Free tier",
+   "count": 3
+  },
+  {
+   "name": "New model",
+   "count": 2
+  },
+  {
+   "name": "Price cut",
+   "count": 2
+  },
+  {
+   "name": "Price rise",
+   "count": 1
+  },
+  {
+   "name": "Test",
+   "count": 1
+  }
+ ],
  "topics": [
   {
    "id": "ai",
@@ -58,11 +87,11 @@
    "id": "investments",
    "label": "Investments",
    "weekly": false,
-   "days": 0,
-   "items": 0,
-   "first": "",
-   "last": "",
-   "md": 0
+   "days": 1,
+   "items": 9,
+   "first": "2026-12-22",
+   "last": "2026-12-22",
+   "md": 1
   },
   {
    "id": "crypto",
@@ -180,6 +209,11 @@
    "date": "2026-12-21",
    "topics": 8,
    "items": 48
+  },
+  {
+   "date": "2026-12-22",
+   "topics": 1,
+   "items": 9
   }
  ],
  "feed": {
@@ -187,23 +221,12 @@
   "items": 60
  },
  "links": {
-  "checked": 53,
-  "files": 8,
-  "ok": 51,
+  "checked": 9,
+  "files": 1,
+  "ok": 9,
   "broken": [],
-  "blocked": [
-   {
-    "status": "403",
-    "url": "https://www.nationthailand.com/news/world/40074861",
-    "where": "finance/2026-12-21 — \"World > Oil rises again after more attacks on Gulf shipping\""
-   },
-   {
-    "status": "403",
-    "url": "https://alphaarchitect.com/volatility-management-momentum-crashes/",
-    "where": "algo/2026-12-21 — \"Paper: volatility scaling cuts momentum crashes\""
-   }
-  ],
+  "blocked": [],
   "brokenCount": 0,
-  "blockedCount": 2
+  "blockedCount": 0
  }
 }

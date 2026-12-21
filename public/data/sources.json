@@ -1,28 +1,28 @@
 {
- "stamp": "2026-12-21T14:10:50.880Z",
+ "stamp": "2026-12-21T19:15:54.616Z",
  "check": {
   "dates": [
-   "2026-12-21"
+   "2026-12-22"
   ],
-  "from": "2026-12-21",
-  "to": "2026-12-21",
+  "from": "2026-12-22",
+  "to": "2026-12-22",
   "allDays": false,
-  "checked": 53,
-  "files": 8,
-  "ok": 51,
+  "checked": 9,
+  "files": 1,
+  "ok": 9,
   "broken": 0,
-  "blocked": 2
+  "blocked": 0
  },
  "health": {
-  "links": 535,
+  "links": 544,
   "from": "2026-12-21T12:58:58.854Z",
-  "to": "2026-12-21T13:35:05.459Z"
+  "to": "2026-12-21T19:03:02.309Z"
  },
  "summary": {
-  "sources": 281,
-  "items": 484,
-  "checked": 281,
-  "ok": 238,
+  "sources": 285,
+  "items": 493,
+  "checked": 285,
+  "ok": 242,
   "blocked": 42,
   "broken": 1,
   "unchecked": 0
@@ -184,6 +184,22 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-21T13:35:05.459Z",
+   "health": "ok"
+  },
+  {
+   "host": "hedgeweek.com",
+   "items": 6,
+   "days": 2,
+   "topics": [
+    "investments",
+    "algo"
+   ],
+   "last": "2026-12-22",
+   "checked": 6,
+   "ok": 6,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T19:03:02.309Z",
    "health": "ok"
   },
   {
@@ -1572,6 +1588,21 @@
    "health": "ok"
   },
   {
+   "host": "afr.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-12-22",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T19:03:02.309Z",
+   "health": "ok"
+  },
+  {
    "host": "agentdex.app",
    "items": 1,
    "days": 1,
@@ -2517,6 +2548,21 @@
    "health": "ok"
   },
   {
+   "host": "familywealthreport.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-12-22",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T19:03:02.309Z",
+   "health": "ok"
+  },
+  {
    "host": "fifty.degree",
    "items": 1,
    "days": 1,
@@ -2742,18 +2788,18 @@
    "health": "ok"
   },
   {
-   "host": "hedgeweek.com",
+   "host": "hfr.com",
    "items": 1,
    "days": 1,
    "topics": [
-    "algo"
+    "investments"
    ],
-   "last": "2026-12-17",
+   "last": "2026-12-22",
    "checked": 1,
    "ok": 1,
    "broken": 0,
    "blocked": 0,
-   "checkedAt": "2026-12-21T13:32:35.224Z",
+   "checkedAt": "2026-12-21T19:03:02.309Z",
    "health": "ok"
   },
   {
@@ -3339,6 +3385,21 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-21T13:32:35.224Z",
+   "health": "ok"
+  },
+  {
+   "host": "portal.barclayhedge.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-12-22",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T19:03:02.309Z",
    "health": "ok"
   },
   {

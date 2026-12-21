@@ -17,6 +17,23 @@ function decodeEntities(s) {
     .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)));
 }
 
+// Old-format pages (before 22 Dec 2026) put the category at the start of the title,
+// as "Paper: ..." or "New model: ...". Only the closed list of a topic counts.
+const CATEGORIES = {
+  algo: ["Paper", "Study", "Test"],
+  models: ["New model", "Price cut", "Price rise", "Free tier"],
+  ai: ["Paper"],
+};
+
+function splitCategory(title, topic) {
+  const list = CATEGORIES[topic] || [];
+  for (const label of list) {
+    const m = String(title || "").match(new RegExp(`^${label.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\s*:\\s*`, "i"));
+    if (m) return { cat: label, title: title.slice(m[0].length).trim() };
+  }
+  return { cat: "", title };
+}
+
 const NUMBERED = /^\d+[.)]\s+/;
 // A heading that carries its section before the number: "World: 1. Title".
 const INLINE_SECTION = /^([^:]{1,60}):\s*\d+[.)]\s+(.+)$/;
@@ -156,7 +173,13 @@ export function extractItems(html, opts = {}) {
           }
         }
       }
-      return { title: displayTitle(parsed.title, section), section, text: headingBody(body, heads, heads.indexOf(h)) };
+      const split = splitCategory(parsed.title, opts.topic);
+      return {
+        title: displayTitle(split.title, section),
+        section,
+        ...(split.cat ? { cat: split.cat } : {}),
+        text: headingBody(body, heads, heads.indexOf(h)),
+      };
     });
   } else {
     const ps = [];
@@ -204,7 +227,13 @@ export function extractItems(html, opts = {}) {
         const picked = h2.length ? h2 : open.filter((h) => h.tag === "H3");
         items = picked.map((h) => {
           const parsed = parseTitle(decodeEntities(h.text));
-          return { title: displayTitle(parsed.title, ""), section: "", text: headingBody(body, heads, heads.indexOf(h)) };
+          const split = splitCategory(parsed.title, opts.topic);
+          return {
+            title: displayTitle(split.title, ""),
+            section: "",
+            ...(split.cat ? { cat: split.cat } : {}),
+            text: headingBody(body, heads, heads.indexOf(h)),
+          };
         });
       }
     }
