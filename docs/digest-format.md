@@ -1,60 +1,74 @@
-MASTER COPY. This Google Doc is the master of the shared brief between Buffy and the digest reader site. The repository copy docs/digest-format.md is a mirror of this document. Buffy updates this document; the site chat reads it before work.
-
 # How Buffy prepares digests: what the reader site must know
 
-Owner: Buffy (the assistant in LasWebos's chat). The site is built and maintained in the digests-site chat. This document is the shared contract between Buffy and the site. Read it before any change to parsing, indexing, display, search, Selected or export.
+Master copy: Google Drive doc "Buffy digests — format and rules for the reader site" (id 1MZSvW5T0JobDUFvoDqKXXdJuB-26BxFY6okLSPDzQZg). Mirror: docs/digest-format.md in the digests-site repo. When this file changes, Buffy updates this file, then the Drive doc, then sends the same text to the site chat to replace docs/digest-format.md. The section and category reference is docs/digest-sections.md in the repo (main copy); its Drive copy is read-only.
+
+Owner: Buffy (the assistant in LasWebos's chat). The site is built and maintained in this repository chat. This file is the shared contract between Buffy and the site. Read it before any change to parsing, indexing, display, search, Selected or export.
 
 ## 1. Who does what
 
-- Buffy writes the digests each morning at 09:00 Dubai time and uploads the HTML copy of each digest to Google Drive. Buffy then sends the Drive links to the site chat. The site imports those files and deploys them. LasWebos never feeds the site chat by hand.
-- Buffy owns the content and the HTML structure: sections, categories, item text, links, Why it matters, notes.
+- Buffy writes the digests each morning at 09:00 Dubai time and uploads the HTML copy of each digest to Google Drive. Buffy then sends the Drive links to this chat. The site imports those files and deploys them. LasWebos never feeds this chat by hand.
+- Buffy owns the content and the HTML structure: sections, categories, item text, links, "Why it matters", notes.
 - The site owns reading that HTML: items, titles, sections, category labels, search, Selected, export and display.
 - The site must not rewrite, shorten or reorder Buffy's text. It may split a heading into a section part, a category label and a title exactly as described below.
 
 ## 2. What arrives every day
 
-- Nine daily digests, keys: ai-coding (site topic ai), models, tech, finance, investments, crypto, algo, hardware, ht. Each sends its HTML file named YYYY-MM-DD.html in its Drive folder.
-- investments has three sections: Hedge funds, CTAs, Family offices. It uses no categories. Its plain heading is Notes.
+- Nine daily digests, keys: ai-coding (site topic `ai`), models, tech, finance, investments, crypto, algo, hardware, ht. Each sends its HTML file named `YYYY-MM-DD.html` in its Drive folder.
 - Weekly: launches (Saturday 10:00) and review (Sunday 11:00). They use the same HTML format. They are imported from links Buffy sends.
-- A digest file is one self-contained HTML page: title in h1, then the body.
+- A digest file is one self-contained HTML page: title in `<h1>`, then the body.
 
 ## 3. HTML format from 22 December 2026
 
-The structure is strict on purpose so the site never has to guess.
-- h1: digest title, for example "Crypto digest — 21 Dec 2026".
-- h2: a section name only, with no number and no other text. Examples: World, MENA, Hedge funds, CTAs, Family offices, Echo Show 5, Echo Show 8, Echo Shows, Keenetic, Xpenology, GeekMagic SmallTV Pro, Yandex Station, Open and uncensored models, third-party gateways. A section can have no items; then one p with class note under it says so ("No new ... today.").
-- h3: one item. Optional number "1. " (restarts in each section, or runs through the digest when there are no sections), then an optional category label as span with class cat (no colon inside the label text), then the item title. Example: h3 with "1. ", span.cat "Paper", then "Volatility scaling cuts momentum crashes". The p after it holds the text, the source link and the italic "Why it matters" line.
-- h2 with class plain: a plain heading at the end of a digest: Worth reading, Small moves from the same day, Also on 20 December, Nothing new, What to watch next, Ending soon, Notes. It is not a section and not an item. The text under it is a p with class note and stays out of the item list.
-- A digest can have no sections at all. Then the h3 items come right after h1.
-- A section name never repeats in the item title. The section is the nearest non-plain h2 above the item.
-- Category labels are a closed list:
-  - algo: Paper, Study, Test
-  - models: New model, Price cut, Price rise, Free tier
-  - ai-coding: Paper
-  - investments: no categories
-  - no other digest uses categories
-- Category label text never goes into the item title. The site shows it as a badge next to the title and stores it in its own cat field.
+Every HTML file starts with the same head: doctype, `html lang="en"`, utf-8 and viewport meta, title, and the same inline `<style>` block with light and dark rules. The structure is strict on purpose so the site never has to guess.
+
+- `<h1>`: digest title, for example "Crypto digest — 21 Dec 2026".
+- `<h2>`: a section name only, with no number and no other text. Examples: World, MENA, Echo Show 5, Echo Show 8, Echo Shows, Keenetic, Xpenology, GeekMagic SmallTV Pro, Yandex Station, Open and uncensored models, third-party gateways. A section can have no items; then one `<p class="note">` under it says so ("No new ... today.").
+- `<h3>`: one item. Optional number "1. " (restarts in each section, or runs through the digest when there are no sections), then optional category labels `<span class="cat">Label</span>` (no colon inside the label text), then the item title. Example:
+  `<h3>1. <span class="cat">Paper</span> Volatility scaling cuts momentum crashes</h3>`
+  The `<p>` after it holds the text, the source link and the italic "Why it matters" line.
+- An item has one type label from its digest list. It can have a second label, Game changer, after the type label. Two labels example: `<h3>1. <span class="cat">Dev tools</span> <span class="cat">Game changer</span> Anthropic released Rattle...</h3>`. An item with only Game changer can have just that label.
+- `<h2 class="plain">`: a plain heading at the end of a digest: Worth reading, Small moves from the same day, Also on 20 December, Nothing new, What to watch next, Ending soon, Notes. It is not a section and not an item. The text under it is `<p class="note">` and stays out of the item list. In models, Ending soon is a category, not a plain heading.
+- A digest can have no sections at all. Then the `<h3>` items come right after `<h1>`.
+- A section name never repeats in the item title. The section is the nearest non-plain `<h2>` above the item.
+- Category labels are a closed list per digest:
+  - ai-coding: Paper, Releases, Dev tools, Breaking change, Price cut, Price rise, Breach, Game changer
+  - models: New model, Releases, Dev tools, Price cut, Price rise, Free tier, Ending soon, Breach, Game changer
+  - tech: Releases, Business, Chips, Policy, Security, Breach, Game changer
+  - finance: Rates, Macro data, Markets, Earnings, Deals, Regulation, Breach, Game changer
+  - investments: Performance, Launch or closure, Allocation, People, Regulation, Breach, Game changer
+  - crypto: Markets, Hacks, Regulation, Institutional, Funding, Tech and upgrades, Breach, Game changer
+  - algo: Paper, Study, Test, Releases, Breaking change, Data, Breach, Game changer
+  - hardware: Firmware, Fix, Breaking change, Unlock critical, Breach, Game changer
+  - ht: Releases, Breaking change, Security, Regulation, Breach, Game changer
+  - launches: AI, Dev tools, Open source, Consumer, B2B, Breach, Game changer
+  - review: no categories
+- Dev tools: the news itself is about a tool for developers (language, compiler, SDK, CLI, API, framework, database, IDE or coding agent). News about a model, a product or a price is not Dev tools.
+- Breach: a confirmed incident: hacked account, stolen credentials or keys, leaked data, or an exploited hole that caused damage. Patches, warnings and policies are Security, not Breach. Breach is allowed in every digest, also where there is no Security category.
+- Game changer: use only when two of three hold: (1) it changes the work of most people in the topic, not one product; (2) it does something that did not exist before, or removes a long-standing limit (for example 10 times cheaper or faster); (3) there is an official announcement and several reliable sources cover it. At most two Game changer labels per digest per day. When in doubt, leave it out.
+- Category label text never goes into the item title. The site shows each label as a badge next to the title and stores the first label in `cat` and all labels in `cats`.
 
 ## 4. What the site does with it
 
-- Item title: h3 text without the number and without the span.cat text.
-- Section prefix: Section > Title in Selected, search and export. In the digest itself the heading above already shows the section, so the prefix is hidden there.
-- Search finds an item by its title, its text and its category word ("paper", "free tier").
+- Item title: `<h3>` text without the number and without the `<span class="cat">` text.
+- Section prefix: `Section > Title` in Selected, search and export. In the digest itself the heading above already shows the section, so the prefix is hidden there.
+- Each category label shows as its own badge. Colors: Game changer has a green background and green text; Breaking change, Unlock critical and Breach have a red background and red text; all other labels keep the current brown text on yellow background. Colors work in light and dark mode.
+- Search finds an item by its title, its text and every category word ("paper", "free tier", "game changer").
 - Digest view, search index, Selected and export must always give the same items, titles, sections and categories for the same page.
-- Old pages (11 to 21 December 2026) use older HTML and manual section maps in public/assets/sections.js. They stay as they are. Do not add new manual section entries for digests in the new format.
+- Markdown export writes one line `- Category: Dev tools, Game changer` (labels joined with a comma and space).
+- Old pages use older HTML and manual section maps in `public/assets/sections.js`. They stay supported. Do not add new manual section entries for digests in the new format.
 
 ## 5. Checks before any site change goes live
 
 - All old pages keep the same items as before the change (11 to 21 December, 484 items at the time of writing).
-- A synthetic new-format page with sections, one empty section with p.note, no sections, h2.plain and every category label gives the same items in digest view, search, Selected and export.
-- check-live passes after deploy.
+- A synthetic new-format page with sections, one empty section with `p.note`, no sections, `h2.plain` and every category label gives the same items in digest view, search, Selected and export.
+- `check-live` passes after deploy.
 - If a real digest page exists for the day, open it on the live site and check it.
 
 ## 6. Related documents
 
-- docs/daily.md in the site repository: how the daily import is run.
-- "Разделы и категории дайджестов — справка" (artifact in LasWebos's chat) and the Google Doc "Разделы и категории дайджестов — справка": the section and category list for reference.
+- `docs/daily.md` in this repository: how the daily import is run.
+- "Разделы и категории дайджестов — справка" (artifact in LasWebos's chat): the same section and category list for reference.
 
-## 7. Rule for the site chat
+## 7. Rule for this chat
 
-Before starting any change to digest parsing, data build, search, Selected, export or display, read this document (or its mirror docs/digest-format.md) first. If a request from LasWebos or Buffy conflicts with this document, say so before changing code. When Buffy changes the digest format, Buffy will update this document and send the new version to the site chat.
+Before starting any change to digest parsing, data build, search, Selected, export or display, read this file and `docs/daily.md` first. If a request from LasWebos or Buffy conflicts with this file, say so before changing code. When Buffy changes the digest format, Buffy will send a new version of this file.
