@@ -1,0 +1,107 @@
+{
+ "topic": "launches",
+ "date": "2026-12-19",
+ "title": "Startups and product launches digest — 19 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-19&topic=launches",
+ "source": "/data/launches/2026-12-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "LionsBot raises $84.4 million for cleaning robots",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "LionsBot International raised US$84.4 million in a Series B2 round backed by Germany's Freudenberg Group. The money goes to a wider range of autonomous cleaning robots. Source: [WorldTech, 19 Dec](https://worldtech.news/daily/2026-12-19)."
+  },
+  {
+   "idx": 1,
+   "title": "Sharon AI gets up to $400 million from Brookfield for GPUs",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Sharon AI secured up to $400 million in GPU financing from Brookfield for a cluster in Sydney. Source: [AI.info, 19 Dec](https://ai.info/news/sharon-ai-brookfield-gpu-financing-sydney-cluster)."
+  },
+  {
+   "idx": 2,
+   "title": "Kira raises $35 million for education AI",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Kira raised $35 million for its education AI platform. Source: [AI.info, 19 Dec](https://ai.info/news/kira-35-million-education-ai-funding)."
+  },
+  {
+   "idx": 3,
+   "title": "Launchpoint raises $45 million",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Launchpoint raised $45 million in a Series A round for its creator marketing platform, to expand internationally. Source: [AI.info, 18 Dec](https://ai.info/news/launchpoint-raises-45-million-creator-marketing)."
+  },
+  {
+   "idx": 4,
+   "title": "Auterion raises $150 million for drone software",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Auterion raised $150 million in a Series C round led by Valor Equity Partners, for drone software and production. Source: [AI.info, 13 Dec](https://ai.info/news/auterion-150-million-series-c-drone-software)."
+  },
+  {
+   "idx": 5,
+   "title": "TerraFerno and Koyal.ai raise seed rounds",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "TerraFerno raised a $15.5 million seed round for geothermal technology. Koyal.ai raised $3.35 million in seed money for a tool that turns scripts into films. Sources: [WorldTech, 17 Dec](https://worldtech.news/daily/2026-12-17)."
+  },
+  {
+   "idx": 6,
+   "title": "Mistral releases Nano and Flash models as open-weight previews",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Mistral 5 Nano and Flash are open-weight previews built with Nvidia. They differ in size and API price, and some users need a commercial licence. Source: [AI.info, 19 Dec](https://ai.info/news/mistral-5-nano-flash-open-weight-preview)."
+  },
+  {
+   "idx": 7,
+   "title": "Sakana AI releases an open coding agent",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Sakana AI released Sakana Code, an open-source coding agent, with Fugu Max v2. Source: [AI.info, 16 Dec](https://ai.info/news/sakana-code-fugu-max-v2-release)."
+  },
+  {
+   "idx": 8,
+   "title": "Google and OpenAI ship new models",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Google made Gemini Helium generally available and released Gemini Decision 2. OpenAI made GPT-Live-1.2 the default for paid ChatGPT users. Sources: [AI.info, 19 Dec](https://ai.info/news/google-gemini-helium-high-volume-ai), [AI.info, 17 Dec](https://ai.info/news/google-gemini-decision-2-long-context-routing), [AI.info, 19 Dec](https://ai.info/news/openai-gpt-live-1-2-full-duplex-video)."
+  },
+  {
+   "idx": 9,
+   "title": "Railway gives agents their own cloud environments",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Railway opened a beta that gives an AI agent its own cloud environment to build and run code. Source: [AI.info, 18 Dec](https://ai.info/news/railway-express-ai-agent-cloud-environments)."
+  }
+ ]
+}

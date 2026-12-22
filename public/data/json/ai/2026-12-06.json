@@ -1,0 +1,57 @@
+{
+ "topic": "ai",
+ "date": "2026-12-06",
+ "title": "AI coding digest — 6 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-06&topic=ai",
+ "source": "/data/ai/2026-12-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Qwen Code 0.29.5 adds MiniMax-M4 support",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Qwen Code v0.29.5 came out on 6 December and is the first agent to name MiniMax-M4. A JavaScript REPL tool mode now shares one QuickJS runtime across calls in the same session. An opt-in confined shell profile for hosted agent sessions gives commands read-only images, private temporary storage and no network. Managed agent extensions can declare trust for each MCP server, gated by an operator policy. Large session transcripts index faster with a multi-threaded Rust pruner, and cross-session search has a Rust fast path. Source: [Qwen Code v0.29.5](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5), [Gradually changelog, 6 Dec](https://www.gradually.ai/en/changelogs/qwen-code/)."
+  },
+  {
+   "idx": 1,
+   "title": "Qwen Code nightly hardens hosted agents",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The nightly build v0.29.4-nightly.20261206 stopped lease renewal when hosted harness work polling stalls. It also hardened managed-agent locking and added test coverage. Source: [Qwen Code nightly, 6 Dec](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4-nightly.20261206.4ef193f0), [AIBriefs, 6 Dec](https://aibriefs.news/card/9637fd16-4729-4593-9e4b-a1acdf734573)."
+  },
+  {
+   "idx": 2,
+   "title": "Claris opens early access to coding agents in FileMaker Pro",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Claris opened early access to AI coding agents in FileMaker Pro. Source: [iClarified, 6 Dec](https://www.iclarified.com/104046/claris-opens-early-access-to-ai-coding-agents-in-filemaker-pro)."
+  },
+  {
+   "idx": 3,
+   "title": "Anything shuts down its AI app builder",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Anything, a vibe-coding startup, shut down its AI app builder 15 months after it raised at a $100 million valuation. Source: [AI Weekly, 6 Dec](https://aiweekly.co/alerts/anything-winds-down-ai-app-builder-a-year-after-100m-round)."
+  },
+  {
+   "idx": 4,
+   "title": "Small releases: Grok Build, Kilo Code and MiniMax Code",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "xAI shipped Grok Build 1.0.106, Kilo Code shipped 7.8.44 and MiniMax Code shipped 0.8.4 on 6 December. The releases are small and list fixes. Source: [Tesseract release list, 6 Dec](https://tesseract.dev/reports/coding-agents/month/2026-12/)."
+  }
+ ]
+}

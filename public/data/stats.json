@@ -1,44 +1,156 @@
 {
- "stamp": "2026-12-21T19:15:54.616Z",
- "generated": "2026-12-21",
+ "stamp": "2026-12-22T16:19:24.704Z",
+ "generated": "2026-12-22",
  "site": "https://digest-reader.freebuff.site",
  "days": {
-  "count": 12,
-  "first": "2026-12-11",
+  "count": 22,
+  "first": "2026-12-01",
   "last": "2026-12-22",
-  "daily": 12
+  "daily": 22
  },
- "files": 70,
- "items": 493,
- "digests": 70,
- "sections": 22,
+ "files": 204,
+ "items": 999,
+ "digests": 204,
+ "sections": 8,
  "categories": [
   {
+   "name": "Markets",
+   "count": 157
+  },
+  {
    "name": "Paper",
-   "count": 8
+   "count": 101
   },
   {
-   "name": "Study",
-   "count": 4
+   "name": "Releases",
+   "count": 62
   },
   {
-   "name": "Free tier",
-   "count": 3
+   "name": "Dev tools",
+   "count": 55
+  },
+  {
+   "name": "Firmware",
+   "count": 53
+  },
+  {
+   "name": "Business",
+   "count": 35
+  },
+  {
+   "name": "Policy",
+   "count": 35
+  },
+  {
+   "name": "Regulation",
+   "count": 35
   },
   {
    "name": "New model",
-   "count": 2
+   "count": 27
   },
   {
-   "name": "Price cut",
-   "count": 2
+   "name": "Allocation",
+   "count": 20
+  },
+  {
+   "name": "Institutional",
+   "count": 20
+  },
+  {
+   "name": "Breach",
+   "count": 14
+  },
+  {
+   "name": "Fix",
+   "count": 14
   },
   {
    "name": "Price rise",
+   "count": 13
+  },
+  {
+   "name": "Security",
+   "count": 13
+  },
+  {
+   "name": "Performance",
+   "count": 13
+  },
+  {
+   "name": "Tech and upgrades",
+   "count": 13
+  },
+  {
+   "name": "B2B",
+   "count": 13
+  },
+  {
+   "name": "Deals",
+   "count": 12
+  },
+  {
+   "name": "Price cut",
+   "count": 11
+  },
+  {
+   "name": "Rates",
+   "count": 11
+  },
+  {
+   "name": "Hacks",
+   "count": 10
+  },
+  {
+   "name": "Launch or closure",
+   "count": 9
+  },
+  {
+   "name": "Macro data",
+   "count": 8
+  },
+  {
+   "name": "AI",
+   "count": 8
+  },
+  {
+   "name": "Chips",
+   "count": 7
+  },
+  {
+   "name": "Free tier",
+   "count": 6
+  },
+  {
+   "name": "Breaking change",
+   "count": 5
+  },
+  {
+   "name": "People",
+   "count": 4
+  },
+  {
+   "name": "Game changer",
+   "count": 3
+  },
+  {
+   "name": "Earnings",
+   "count": 3
+  },
+  {
+   "name": "Ending soon",
+   "count": 2
+  },
+  {
+   "name": "Open source",
+   "count": 2
+  },
+  {
+   "name": "Study",
    "count": 1
   },
   {
-   "name": "Test",
+   "name": "Consumer",
    "count": 1
   }
  ],
@@ -47,173 +159,223 @@
    "id": "ai",
    "label": "AI coding",
    "weekly": false,
-   "days": 11,
-   "items": 77,
-   "first": "2026-12-11",
-   "last": "2026-12-21",
-   "md": 11
+   "days": 22,
+   "items": 121,
+   "first": "2026-12-01",
+   "last": "2026-12-22",
+   "md": 22
   },
   {
    "id": "models",
    "label": "AI models and offers",
    "weekly": false,
-   "days": 1,
-   "items": 9,
-   "first": "2026-12-21",
-   "last": "2026-12-21",
-   "md": 1
+   "days": 20,
+   "items": 62,
+   "first": "2026-12-01",
+   "last": "2026-12-22",
+   "md": 20
   },
   {
    "id": "tech",
    "label": "Tech",
    "weekly": false,
-   "days": 11,
-   "items": 74,
-   "first": "2026-12-11",
-   "last": "2026-12-21",
-   "md": 11
+   "days": 22,
+   "items": 151,
+   "first": "2026-12-01",
+   "last": "2026-12-22",
+   "md": 22
   },
   {
    "id": "finance",
    "label": "Finance",
    "weekly": false,
-   "days": 11,
-   "items": 100,
-   "first": "2026-12-11",
-   "last": "2026-12-21",
-   "md": 11
+   "days": 22,
+   "items": 141,
+   "first": "2026-12-01",
+   "last": "2026-12-22",
+   "md": 22
   },
   {
    "id": "investments",
    "label": "Investments",
    "weekly": false,
-   "days": 1,
-   "items": 9,
-   "first": "2026-12-22",
+   "days": 21,
+   "items": 74,
+   "first": "2026-12-01",
    "last": "2026-12-22",
-   "md": 1
+   "md": 21
   },
   {
    "id": "crypto",
    "label": "Crypto",
    "weekly": false,
-   "days": 11,
-   "items": 97,
-   "first": "2026-12-11",
-   "last": "2026-12-21",
-   "md": 11
+   "days": 22,
+   "items": 146,
+   "first": "2026-12-01",
+   "last": "2026-12-22",
+   "md": 22
   },
   {
    "id": "algo",
    "label": "Algo trading",
    "weekly": false,
-   "days": 11,
-   "items": 66,
-   "first": "2026-12-11",
-   "last": "2026-12-21",
-   "md": 11
+   "days": 22,
+   "items": 99,
+   "first": "2026-12-01",
+   "last": "2026-12-22",
+   "md": 22
   },
   {
    "id": "hardware",
    "label": "Hardware",
    "weekly": false,
-   "days": 11,
-   "items": 51,
-   "first": "2026-12-11",
-   "last": "2026-12-21",
-   "md": 11
+   "days": 22,
+   "items": 76,
+   "first": "2026-12-01",
+   "last": "2026-12-22",
+   "md": 22
   },
   {
    "id": "ht",
    "label": "HT project",
    "weekly": false,
-   "days": 2,
-   "items": 10,
-   "first": "2026-12-20",
-   "last": "2026-12-21",
-   "md": 2
+   "days": 22,
+   "items": 72,
+   "first": "2026-12-01",
+   "last": "2026-12-22",
+   "md": 22
   },
   {
    "id": "launches",
    "label": "Startups and product launches",
    "weekly": true,
-   "days": 0,
-   "items": 0,
-   "first": "",
-   "last": "",
-   "md": 0
+   "days": 3,
+   "items": 30,
+   "first": "2026-12-05",
+   "last": "2026-12-19",
+   "md": 3
   },
   {
    "id": "review",
    "label": "Week in review",
    "weekly": true,
-   "days": 0,
-   "items": 0,
-   "first": "",
-   "last": "",
-   "md": 0
+   "days": 3,
+   "items": 27,
+   "first": "2026-12-06",
+   "last": "2026-12-20",
+   "md": 3
   }
  ],
  "byDay": [
   {
-   "date": "2026-12-11",
-   "topics": 6,
-   "items": 42
+   "date": "2026-12-01",
+   "topics": 9,
+   "items": 41
   },
   {
-   "date": "2026-12-12",
-   "topics": 6,
-   "items": 39
+   "date": "2026-12-02",
+   "topics": 9,
+   "items": 37
   },
   {
-   "date": "2026-12-13",
-   "topics": 6,
+   "date": "2026-12-03",
+   "topics": 9,
+   "items": 41
+  },
+  {
+   "date": "2026-12-04",
+   "topics": 9,
+   "items": 38
+  },
+  {
+   "date": "2026-12-05",
+   "topics": 10,
+   "items": 46
+  },
+  {
+   "date": "2026-12-06",
+   "topics": 10,
    "items": 40
   },
   {
+   "date": "2026-12-07",
+   "topics": 9,
+   "items": 38
+  },
+  {
+   "date": "2026-12-08",
+   "topics": 9,
+   "items": 46
+  },
+  {
+   "date": "2026-12-09",
+   "topics": 9,
+   "items": 45
+  },
+  {
+   "date": "2026-12-10",
+   "topics": 9,
+   "items": 46
+  },
+  {
+   "date": "2026-12-11",
+   "topics": 9,
+   "items": 44
+  },
+  {
+   "date": "2026-12-12",
+   "topics": 10,
+   "items": 46
+  },
+  {
+   "date": "2026-12-13",
+   "topics": 10,
+   "items": 47
+  },
+  {
    "date": "2026-12-14",
-   "topics": 6,
+   "topics": 9,
    "items": 45
   },
   {
    "date": "2026-12-15",
-   "topics": 6,
-   "items": 42
+   "topics": 9,
+   "items": 44
   },
   {
    "date": "2026-12-16",
-   "topics": 6,
+   "topics": 9,
    "items": 42
   },
   {
    "date": "2026-12-17",
-   "topics": 6,
-   "items": 41
+   "topics": 9,
+   "items": 44
   },
   {
    "date": "2026-12-18",
-   "topics": 6,
-   "items": 42
+   "topics": 9,
+   "items": 47
   },
   {
    "date": "2026-12-19",
-   "topics": 6,
-   "items": 43
+   "topics": 10,
+   "items": 50
   },
   {
    "date": "2026-12-20",
-   "topics": 7,
-   "items": 60
+   "topics": 10,
+   "items": 52
   },
   {
    "date": "2026-12-21",
-   "topics": 8,
-   "items": 48
+   "topics": 9,
+   "items": 45
   },
   {
    "date": "2026-12-22",
-   "topics": 1,
-   "items": 9
+   "topics": 9,
+   "items": 75
   }
  ],
  "feed": {
@@ -221,12 +383,38 @@
   "items": 60
  },
  "links": {
-  "checked": 9,
-  "files": 1,
-  "ok": 9,
+  "checked": 56,
+  "files": 9,
+  "ok": 51,
   "broken": [],
-  "blocked": [],
+  "blocked": [
+   {
+    "status": "403",
+    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+    "where": "tech/2026-12-22 — \"Alibaba's AI revenue passed $4.47 billion a year\""
+   },
+   {
+    "status": "401",
+    "url": "https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1",
+    "where": "tech/2026-12-22 — \"Amazon put AI smart glasses on its delivery drivers\""
+   },
+   {
+    "status": "403",
+    "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+    "where": "tech/2026-12-22 — \"A Russian national got 100 months in a US prison\""
+   },
+   {
+    "status": "403",
+    "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+    "where": "tech/2026-12-22 — \"CoreWeave pays about $850 million in interest each quarter\""
+   },
+   {
+    "status": "403",
+    "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+    "where": "tech/2026-12-22 — \"US air traffic officials want AI to take over some controller duties\""
+   }
+  ],
   "brokenCount": 0,
-  "blockedCount": 0
+  "blockedCount": 5
  }
 }

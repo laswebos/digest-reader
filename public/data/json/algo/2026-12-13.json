@@ -7,45 +7,43 @@
  "items": [
   {
    "idx": 0,
-   "title": "SEC outage hits system for exam and enforcement files",
+   "title": "GRPO's reward normalisation quietly reweights an execution desk",
    "section": "",
-   "cat": "",
-   "text": "1. [SEC outage hits system for exam and enforcement files](https://www.waterstechnology.com/data-management/7953423/sec-outage-hits-system-for-exam-and-enforcement-files) — the SEC lost a system that holds exam and enforcement files. The software behind it had a known, actively exploited flaw in November, but no link to the outage is proven. Source: WatersTechnology."
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "GRPO normalises rewards inside each group of orders before it updates the policy. The paper measures what that default does: it gives each order one vote, so a large order's reward loses its size advantage over a small one, and the policy learns on a distribution that was reweighted without the designer's consent. The authors quantify the effect exactly on an execution desk. Source: [arXiv, 13 Dec](https://arxiv.org/abs/2612.09851)."
   },
   {
    "idx": 1,
-   "title": "Kalshi's FCM clears the way for margined perpetuals",
+   "title": "a competing-risks view of adverse selection and fill timing",
    "section": "",
-   "cat": "",
-   "text": "2. [Kalshi's FCM clears the way for margined perpetuals](https://www.marketsmedia.com/kalshis-fcm-paves-way-for-margined-perpetuals-and-event-contracts/) — Kalshi now has a futures commission merchant, so it can offer margined perpetuals and event contracts. New products are pulling in more FCM applications. Source: Markets Media."
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper models a resting limit order with two competing risks: it fills, or it is cancelled or beaten to the touch. Treating these as one outcome hides how adverse selection depends on the wait. Source: [arXiv, 13 Dec](https://arxiv.org/abs/2612.12087)."
   },
   {
    "idx": 2,
-   "title": "Why value and momentum work better apart",
+   "title": "when does hindsight supervision help commodity futures forecasts",
    "section": "",
-   "cat": "",
-   "text": "3. [Why value and momentum work better apart](https://quantpedia.com/dont-mix-what-should-be-separated-why-combining-value-and-momentum-signals-destroys-alpha/?a=6080) — Carlos Morales tests blended rankings against separate signals. Blending the two factors destroys much of the alpha. Source: Quantpedia."
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A hindsight teacher reads a sparse latent code from the realised future, and an encoder learns to predict that code from history alone. The authors test whether this privileged information still helps after deployment, using matched neural controls, latent audits and a signal-to-noise test. Source: [arXiv, 13 Dec](https://arxiv.org/abs/2612.14486)."
   },
   {
    "idx": 3,
-   "title": "Hierarchical machine learning for global macro",
+   "title": "do language models chase trends in daily Nasdaq-100 calls",
    "section": "",
-   "cat": "",
-   "text": "4. [Hierarchical machine learning for global macro](https://macrosynergy.com/research/hierarchical-machine-learning-for-global-macro-trading-strategies/) — the model estimates factor-to-return links at three levels: country, country group and global. Cross-validation sets the weight of each level. Source: Macrosynergy."
-  },
-  {
-   "idx": 4,
-   "title": "Does the January barometer work?",
-   "section": "",
-   "cat": "",
-   "text": "5. [Does the January barometer work?](https://fx2owl.com/research/january-barometer) — since 1972, an up January came before a rising February-to-December 84% of the time. But the S&P 500 rose in those months in 76% of all years, and still 64% of the time after a down January. Source: Fx2Owl."
-  },
-  {
-   "idx": 5,
-   "title": "John Ehlers' last indicator",
-   "section": "",
-   "cat": "",
-   "text": "6. [John Ehlers' last indicator](https://financial-hacker.com/john-ehlers-last-indicator/) — Ehlers retires after his January 2027 TASC article. His final indicator uses hard math, not moving-average tricks. Source: Financial Hacker."
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors test models released before each test period and have them forecast the Nasdaq-100 day by day, with no look-ahead. The question is whether a model forecasts or follows the recent move. They argue this kind of test should be required before any claim that a model can predict markets. Source: [arXiv, 13 Dec](https://arxiv.org/abs/2612.04972)."
   }
  ]
 }

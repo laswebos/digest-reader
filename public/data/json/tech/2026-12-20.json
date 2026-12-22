@@ -7,52 +7,63 @@
  "items": [
   {
    "idx": 0,
-   "title": "Anthropic made a language for code written by AI",
+   "title": "FTC and DOJ say some AI talent deals need review first",
    "section": "",
-   "cat": "",
-   "text": "Anthropic released Rattle, a Rust-like language with formal proof checks built in. It aims at code that AI writes. It is a research preview, has no audit, and Anthropic says it will not maintain it. Source: [The New Stack](https://thenewstack.io/anthropic-rattle-verified-language/), via Techmeme."
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Federal Trade Commission and the Justice Department said a company that buys a firm's technology and key staff without buying the business may still have to notify antitrust authorities before the deal closes. They made the point in a joint policy statement on 17 December. Source: [AI.info, 20 Dec](https://ai.info/news/ftc-doj-reverse-acquihire-antitrust-reporting)."
   },
   {
    "idx": 1,
-   "title": "Anthropic will block Claude for AI training research",
+   "title": "Nadella warns that AI helps attackers and asks labs to focus on defence",
    "section": "",
-   "cat": "",
-   "text": "From its next Opus model, Anthropic will refuse requests about LLM pretraining, tokenizers, model architecture and scaling. It says the move will be \"unpopular\" but is right for safety. Most reinforcement learning and kernel work is also limited. Source: [Techmeme](https://www.techmeme.com/261219/h1200)."
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Microsoft chief executive Satya Nadella warned that AI favours cyberattackers and urged AI labs to put defence first. Source: [WorldTech, 20 Dec](https://worldtech.news/daily/2026-12-20)."
   },
   {
    "idx": 2,
-   "title": "Anthropic reaches a $1.11 trillion value before joining the Nasdaq-100",
+   "title": "OpenAI posts a claimed proof of a Millennium Prize problem",
    "section": "",
    "cat": "",
-   "text": "The figure puts the company among the largest listed tech firms on its first index day. Source: [60 Arabia](https://60arabia.com/en/news/OOBdKlS58dptaLm6OGHP/anthropic-hits-1-11-trillion-valuation-before-nasdaq-100-debut)."
+   "cats": [],
+   "text": "OpenAI posted a claimed proof of a Millennium Prize problem. A claim is not a checked proof. Source: [WorldTech, 20 Dec](https://worldtech.news/daily/2026-12-20)."
   },
   {
    "idx": 3,
-   "title": "The US adds 47 companies to its chip blacklist",
+   "title": "SpaceX tries a full rocket recovery with Starship Flight 16",
    "section": "",
    "cat": "",
-   "text": "The list includes Megaspeed's Indonesian unit. Taiwan now says it will investigate firms the US sanctioned over chip diversion. Source: [MLQ.ai, via Slicast](https://slicast.com/article/1q3uwgm)."
+   "cats": [],
+   "text": "SpaceX attempted a full rocket recovery on Starship Flight 16. Source: [WorldTech, 20 Dec](https://worldtech.news/daily/2026-12-20)."
   },
   {
    "idx": 4,
-   "title": "Texas will charge data centres for 85% of the grid they reserve",
+   "title": "AMD users report stuttering video after the Adrenalin 26.12.1 update",
    "section": "",
    "cat": "",
-   "text": "The charge runs for a 15 year term. It raises the cost of holding a grid connection for a large AI site. Source: [MLQ.ai, via Slicast](https://slicast.com/article/1yw6vwa)."
+   "cats": [],
+   "text": "Users report stuttering and looping video after AMD's Adrenalin 26.12.1 driver, released on 16 December. Source: [WorldTech, 20 Dec](https://worldtech.news/daily/2026-12-20)."
   },
   {
    "idx": 5,
-   "title": "Micron says its HBM memory is sold out",
+   "title": "Epoch AI finds similar output across 131 models",
    "section": "",
    "cat": "",
-   "text": "The CEO said HBM sales will triple in 2027 and the order backlog stands at $172 billion. Extra demand is going to SK Hynix. Source: [Slicast brief, 20 December](https://slicast.com/brief/2026-12-20)."
+   "cats": [],
+   "text": "Epoch AI compared 131 models and found similarities in their output, which points to distillation between models. Source: [AI.info, 20 Dec](https://ai.info/news/epoch-ai-model-output-similarity-distillation)."
   },
   {
    "idx": 6,
-   "title": "DeepSeek published numbers for its storage system behind inference",
+   "title": "Gemini adds proof advances in factoring and game theory",
    "section": "",
    "cat": "",
-   "text": "Its 3FS paper reports about 100 PiB of inference cache and weekly cache hit rates of 95.0% to 97.6% for its V4 models. Its clusters hold about 1 EiB and serve more than 100 trillion tokens a day. Source: [AI Daily, 20 December](https://kaixinguor.com/daily-ai/web/2026-12-20-en.html)."
+   "cats": [],
+   "text": "Google reported that Gemini found proof advances in factoring and in game theory. Source: [AI.info, 20 Dec](https://ai.info/news/google-gemini-cogentic-mathematical-proof-discovery)."
   }
  ]
 }

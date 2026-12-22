@@ -7,52 +7,71 @@
  "items": [
   {
    "idx": 0,
-   "title": "OpenAI shows Skydive, a computer-use tool that watches your screen",
+   "title": "AI-assisted hacks hit NASA and dozens of US agencies",
    "section": "",
-   "cat": "",
-   "text": "OpenAI says Skydive takes a live video feed and uses it to work a computer. It does what you say or type. It runs on GPT-6.1 Terra. Source: [The Deep View via Techmeme, 14 Dec 2026](https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai)."
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Data reviewed by Reuters links NASA, the Energy Department and the Patent Office to a wave of intrusions that used a Microsoft software flaw. Researchers found the attackers' records after their infrastructure was left open online. Source: [AI.info, 15 Dec](https://ai.info/news/ai-assisted-hacks-us-government-agencies)."
   },
   {
    "idx": 1,
-   "title": "Hackers hit more than 80 US government agencies through a Microsoft .NET flaw",
+   "title": "Nvidia stops shipping AI chips to China",
    "section": "",
-   "cat": "",
-   "text": "Researchers say attackers used a serious Microsoft .NET bug to break into federal, state and city systems in recent days. The list includes NASA, the Department of Energy and the US patent office. Source: [Politico, 14 Dec 2026](https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254)."
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Nvidia suspended shipments of AI chips to China, a reversal of its earlier plan for the market. Source: [WorldTech, 15 Dec](https://worldtech.news/daily/2026-12-15)."
   },
   {
    "idx": 2,
-   "title": "Google puts an agent inside the Gemini app and Gemini Live",
+   "title": "Apple Intelligence starts in China with iOS 27.3",
    "section": "",
-   "cat": "",
-   "text": "Google announced a new Gemini agent and agentic features for Gemini Live on Android and iOS. The Live part runs on a new Gemini 4 Live model. It rolls out in more than 70 languages. Source: [9to5Google, 14 Dec 2026](https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/)."
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Apple Intelligence became available in China with iOS 27.3. Apple also released iOS 27.3 and iPadOS 27.3 on 14 December to fix flaws that could let a malicious app gain root rights, read private data or capture typing in other apps. Source: [WorldTech, 15 Dec](https://worldtech.news/daily/2026-12-15)."
   },
   {
    "idx": 3,
-   "title": "Oracle beats estimates and gives strong guidance",
+   "title": "Oracle says new China rules removed some bookings",
    "section": "",
-   "cat": "",
-   "text": "Oracle reported second-quarter revenue of $22.1 billion, up 38% from a year earlier. Cloud revenue rose 80% to $14.3 billion. Both beat estimates, and the company guided the next quarter above them. The stock rose after hours. Source: [CNBC, 14 Dec 2026](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html)."
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Oracle's finance chief said some bookings were removed because of new rules on China. The company kept its capital spending plan at $90 billion to $95 billion after spending about $59.3 billion in the first half. Source: [WorldTech, 15 Dec](https://worldtech.news/daily/2026-12-15)."
   },
   {
    "idx": 4,
-   "title": "Cloudflare signs a $8.6 billion deal with an unnamed AI lab",
+   "title": "Qualcomm completes its purchase of aiMotive",
    "section": "",
-   "cat": "",
-   "text": "Cloudflare signed a seven-year deal worth more than $8.6 billion with a US AI company. It is the first time Cloudflare has given one customer its own hardware. $7.9 billion of the deal is for CPU capacity to run AI agents. Source: [Bloomberg, 14 Dec 2026](https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab). Paid story."
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Qualcomm bought aiMotive, a self-driving software and simulation company in Budapest, from Stellantis. Neither side gave a price. Source: [WorldTech, 15 Dec](https://worldtech.news/daily/2026-12-15)."
   },
   {
    "idx": 5,
-   "title": "Meta planned to buy and destroy millions of books for AI training",
+   "title": "Users report a Windows 11 December update failure",
    "section": "",
    "cat": "",
-   "text": "A leak of an internal project called Vellum shows Meta planned to buy used books, cut off their spines, scan them and throw them away. The scale was large enough to shake the global supply of book scanners. Source: [404 Media via Techmeme, 14 Dec 2026](https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/)."
+   "cats": [],
+   "text": "Microsoft is investigating reports that its December update for Windows 11 fails to install and stops with error 0x800f081f. Source: [WorldTech, 15 Dec](https://worldtech.news/daily/2026-12-15)."
   },
   {
    "idx": 6,
-   "title": "Florida opens an investigation into Meta's AI agent Muse",
+   "title": "EFF publishes an extension that hides AI search summaries",
    "section": "",
-   "cat": "",
-   "text": "Florida Attorney General James Uthmeier is looking into Meta's AI agent Muse. The question is whether it reaches private messages and other data that users did not mean to share with Meta. Source: [MediaPost, 14 Dec 2026](https://www.mediapost.com/publications/article/420098/florida-ag-investigates-metas-muse-over-privacy.html)."
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The Electronic Frontier Foundation released a free browser extension that blocks AI-written summaries on search pages and shows only links. Source: [AI.info, 15 Dec](https://ai.info/news/eff-just-the-links-ai-search-summaries)."
   }
  ]
 }

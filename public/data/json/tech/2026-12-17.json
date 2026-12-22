@@ -7,52 +7,71 @@
  "items": [
   {
    "idx": 0,
-   "title": "Four US states sue AI companies over safety.",
+   "title": "FTC requires Google to pay $1 billion over children's privacy",
    "section": "",
-   "cat": "",
-   "text": "- Four US states sue AI companies over safety. New Mexico, Rhode Island, Kentucky and New Hampshire sued OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, Moonshot and Z.ai. They want a court to stop training and release of new high-risk models until the firms prove they are safe. ([CNBC](https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html), [NPR](https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic))"
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Federal Trade Commission will require Google to pay a record $1 billion to settle charges that it broke children's privacy law by turning Gemini on by default for children. Source: [WorldTech, 17 Dec](https://worldtech.news/daily/2026-12-17)."
   },
   {
    "idx": 1,
-   "title": "Google will pay $1 billion in a record child privacy case.",
+   "title": "US Senate approves a ban on cars from Chinese makers",
    "section": "",
-   "cat": "",
-   "text": "- Google will pay $1 billion in a record child privacy case. Google settled with the US FTC over turning on Gemini for children without parental consent. Schools and parents will be able to use Google Search without AI features. Google has about four months after a judge signs the order to offer it. ([BBC](https://www.bbc.co.uk/news/articles/cr782p8756ggo), [Ars Technica](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/))"
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The US Senate approved a ban on cars made by Chinese automakers. Source: [WorldTech, 17 Dec](https://worldtech.news/daily/2026-12-17)."
   },
   {
    "idx": 2,
-   "title": "SpaceX is building its own AI chip with Broadcom.",
+   "title": "Google confirms a sign-in step for many search results",
    "section": "",
-   "cat": "",
-   "text": "- SpaceX is building its own AI chip with Broadcom. Sources told Reuters the chip could cut SpaceX's use of Nvidia hardware. The target to make it is mid-2028, and TSMC would build it. ([Reuters, via The Aigentic](https://theaigentic.com/wire/wmxqntomb9565fe0e))"
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google confirmed it will require a sign-in for extensive search results and blamed scraping. Source: [WorldTech, 17 Dec](https://worldtech.news/daily/2026-12-17)."
   },
   {
    "idx": 3,
-   "title": "Google released two live audio-video models.",
+   "title": "Ethereum Foundation's Justin Drake warns of an unpublished elliptic-curve attack",
    "section": "",
-   "cat": "",
-   "text": "- Google released two live audio-video models. Gemini Live Duplex 1 can see, listen and talk at the same time. Gemini Live 1 is an upgrade of Gemini 4 Live. ([Google, via Techmeme](https://techmeme.com/261216/p62#a261216p62))"
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Justin Drake of the Ethereum Foundation warned about an attack on elliptic curves that has not been published. Such curves underpin much of today's public-key cryptography. Source: [WorldTech, 17 Dec](https://worldtech.news/daily/2026-12-17)."
   },
   {
    "idx": 4,
-   "title": "Meta started rolling out teen safety tools.",
+   "title": "Strategy moves $1.18 billion of bitcoin and its shares slide 5.5%",
    "section": "",
-   "cat": "",
-   "text": "- Meta started rolling out teen safety tools. The tools follow Meta's $18 billion settlement with 52 US state attorneys general. From February, US users aged 13 to 17 get a default two-hour daily scrolling cap and no notifications during school hours. ([Axios](https://www.axios.com/2026/12/16/meta-teen-safety-tools-rivals), [The Verge](https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens))"
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Strategy moved $1.18 billion in bitcoin between its wallets, and its shares fell 5.5%. Across the network, $23.47 billion moved in 100 blocks. Source: [WorldTech, 17 Dec](https://worldtech.news/daily/2026-12-17)."
   },
   {
    "idx": 5,
-   "title": "Bots now make most web requests.",
+   "title": "Brazil's Senate approves a bill to separate client crypto funds",
    "section": "",
-   "cat": "",
-   "text": "- Bots now make most web requests. Cloudflare's 2026 review says bots sent 60% of HTML requests. Claude led AI agents in request volume, and Starlink is a top-five internet provider in 114 places. ([Cloudflare](https://blog.cloudflare.com/radar-2026-year-in-review/), [MIT Technology Review](https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/))"
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Brazil's Senate approved a bill that would require crypto firms to keep client funds apart from company money. Source: [WorldTech, 17 Dec](https://worldtech.news/daily/2026-12-17)."
   },
   {
    "idx": 6,
-   "title": "Study: AI adds a little to US productivity, not yet to job numbers.",
+   "title": "Arm, Anthropic and HHMI widen a standard that links AI agents to robots",
    "section": "",
    "cat": "",
-   "text": "- Study: AI adds a little to US productivity, not yet to job numbers. Anthropic estimates AI added 0.3 to 1 percentage points to yearly US labour productivity growth since 2025. It found no clear effect on unemployment or pay so far. ([Anthropic](https://www.anthropic.com/research/economic-index-december-2026-report))"
+   "cats": [],
+   "text": "Arm, Anthropic and the Howard Hughes Medical Institute expanded the standard that links AI agents to industrial robots. Arm contributed its Device Connect technology to the Model Hardware Standard. Source: [WorldTech, 17 Dec](https://worldtech.news/daily/2026-12-17)."
   }
  ]
 }

@@ -1,30 +1,49 @@
 {
  "topic": "hardware",
  "date": "2026-12-13",
- "title": "Hardware digest — 13 Dec 2026",
+ "title": "My hardware digest — 13 Dec 2026",
  "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-13&topic=hardware",
  "source": "/data/hardware/2026-12-13.html",
  "items": [
   {
    "idx": 0,
-   "title": "Echo Show 8 > techo5 v1.6.74 is out",
-   "section": "Echo Show 8",
-   "cat": "",
-   "text": "[techo5 v1.6.74 is out](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.74) — 13 Dec. It serves the setup page over HTTPS with your own certificate, can keep the setup page on the tailnet only, and lets you set how long an alarm rings. Source: GitHub, HuskerMinion/techo5."
+   "title": "techo5 v1.6.74 puts the setup page on HTTPS with your own certificate",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Version 1.6.74 came out at 00:58 UTC on 13 December. The setup page can now open on port 8443 over TLS, with plain HTTP redirected for the names the certificate covers. It is off by default. Load the certificate and key on the setup page under Network, or with the setup_https_certificate action in Home Assistant. A private key is only accepted over HTTPS, the tailnet or from the device itself. Source: [techo5 v1.6.74](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.74)."
   },
   {
    "idx": 1,
-   "title": "Echo Show 8 > XDA unlock thread",
-   "section": "Echo Show 8",
-   "cat": "",
-   "text": "[XDA unlock thread](https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-show-8-2nd-gen-2021-athena.4804958/) — two new successful unlocks on 12 and 13 Dec. One user on Fire OS 7.5.5.4 added the required sections to profiles.py himself, then the exploit worked. Retries are normal: one user needed several tries before the root exploit won the race. Source: XDA."
+   "title": "techo5 v1.6.74 can keep the setup page on the tailnet only",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "A switch on the setup page's Network tab, the Privacy card and in Home Assistant limits the setup page to your tailnet. A firewall guard drops packets for the tailnet address that arrive over the Wi-Fi. With no tailnet running, the page opens on the home network as before, so it cannot lock you out. Source: [techo5 v1.6.74](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.74)."
   },
   {
    "idx": 2,
-   "title": "Echo Show 8 > LineageOS 18.1, Kiosk Satellite edition 2026.12.3",
-   "section": "Echo Show 8",
-   "cat": "",
-   "text": "[LineageOS 18.1, Kiosk Satellite edition 2026.12.3](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/athena-2026.12.3) — an alternative image for athena, from 7 Dec. It fixes Bluetooth audio profiles and lets .local names resolve on the network. Source: GitHub, jxlarrea."
+   "title": "Alarm ring length is now a setting",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "You can set how long an alarm rings before it stops by itself: 15 minutes by default, from 5 to 60. The setting is on the device, on the setup page and in Home Assistant. Source: [techo5 v1.6.74](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.74)."
+  },
+  {
+   "idx": 3,
+   "title": "A setup page Resources card and a portrait Panel",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The setup page's Status tab has a Resources card with processor load, temperature, memory, storage and the busiest processes. With this release's Panel app, a tablet stood on end draws every page in portrait and touch follows it. Calls also stop the other end's wake word from opening a turn on your device. Source: [techo5 v1.6.74](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.74)."
   }
  ]
 }

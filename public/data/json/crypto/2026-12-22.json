@@ -1,0 +1,109 @@
+{
+ "topic": "crypto",
+ "date": "2026-12-22",
+ "title": "Crypto digest — 22 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-22&topic=crypto",
+ "source": "/data/crypto/2026-12-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin fell toward $45,000",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Traders cited Iran's promise to break the US naval blockade, which pushed oil prices higher, and priced another US interest rate rise in January. Source: [Cointelegraph, 22 Dec](https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Strategy bought 1,500 BTC, three times its usual size",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The company raised $630 million from stock sales to pay for the purchase. Source: [Cointelegraph, 22 Dec](https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million)."
+  },
+  {
+   "idx": 2,
+   "title": "World > The TAC bridge lost about $4.97 million",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "It is the project's third security breach in 2026. Its token fell 88%. Source: [Cointelegraph, 22 Dec](https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Bitmine now holds 5% of all ether",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The position carries about $11 billion in paper losses. Source: [Cointelegraph, 22 Dec](https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Casa warned customers of phishing after a data breach",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The bitcoin wallet provider said customer data was taken. Source: [Cointelegraph, 22 Dec](https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach)."
+  },
+  {
+   "idx": 5,
+   "title": "World > The US Senate confirmed four new SEC and CFTC commissioners",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The new members will vote on crypto rules. Source: [Cointelegraph, 21 Dec](https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations)."
+  },
+  {
+   "idx": 6,
+   "title": "World > Bitcoin ETFs lost $900 million in a week",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Ether ETFs ended an 11-week run of outflows. A $9.5 billion bitcoin options expiry falls on Christmas Day. Source: [Cointelegraph](https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows)."
+  },
+  {
+   "idx": 7,
+   "title": "MENA > Abu Dhabi Islamic Bank made the first live cross-border digital dirham payment",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The AED 1 million settlement with Azerbaijan ran through the Jisr platform. Source: [Unlock Blockchain, 21 Dec](https://www.unlock-bc.com/en/digital-dirham-payments-go-live-between-uae-and-azerbaijan)."
+  },
+  {
+   "idx": 8,
+   "title": "MENA > Carrefour tested USDC for its treasury",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The retailer's test raises the question of whether UAE retailers will follow. Source: [Unlock Blockchain, 21 Dec](https://www.unlock-bc.com/en/carrefour-usdc-transfer-uae-retail-treasury)."
+  },
+  {
+   "idx": 9,
+   "title": "MENA > Bitget won a full VARA licence in Dubai",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "It completes the group of large exchanges licensed in the emirate. Source: [Unlock Blockchain, 18 Dec](https://www.unlock-bc.com/en/bitget-vara-license-big-alphas-dubai)."
+  }
+ ]
+}

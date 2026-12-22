@@ -1,21 +1,11 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Algo trading digest — 11 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}h3{font-size:17px;margin:1.2em 0 .3em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
-<h1>Algo trading digest — 11 Dec 2026</h1>
-<p>Trading hours, market structure and execution. Every item names its source.</p>
-<h2>1. US stocks now trade all weekend on Bruce ATS</h2>
-<p>Bruce Markets starts continuous weekend trading on 11 December. The session runs 56 hours, from Friday 8pm ET to Monday 4am ET. PEAK6 and Robinhood back it. (<a href="https://thetradenews.com/bruce-markets-sets-24-7-us-equities-trading-into-motion/">The TRADE</a>)</p>
-<h2>2. Five US exchanges already run 23 hours a day</h2>
-<p>Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X went live with 23/5 trading on 6 December. They still pause one hour each weekday. (<a href="https://thetradenews.com/the-road-to-extended-trading-hours/">The TRADE</a>)</p>
-<h2>3. Longer hours do not fix thin liquidity</h2>
-<p>Bitwise and CoinShares analysts say extra hours do not match crypto settlement or weekend liquidity. Before the change, under 1% of US share volume traded overnight. (<a href="https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto">Cointelegraph</a>)</p>
-<h2>4. Nasdaq plans same-day settlement for tokenized shares</h2>
-<p>Latitude ATS will trade issuer-sponsored tokenized equities. BNY and Payward will handle settlement. Target date is Q2 2027, subject to approval. (<a href="https://fxnewsgroup.com/forex-news/exchanges/nasdaq-to-launch-new-trading-venue-for-issuer-sponsored-tokenized-equities/">FX News Group</a>)</p>
-<h2>5. Study: which perp venue is cheapest for a market order</h2>
-<p>LiquidView sampled 1,306 markets on 15 crypto venues for one week to 8 December. It ranks cost by order size and by market. Useful for smart order routing. Mark as a data study, not news. (<a href="https://www.liquidview.app/blog/state-of-perp-execution-december-2026">LiquidView</a>)</p>
-<h2>6. Three-part series on how a systematic book really trades</h2>
-<p>"Automated Execution (1/3)" measures what one person can run by hand, once a week, at the closing price. The next parts cover the schedule itself. Mark as analysis. (<a href="https://beyondpassive.substack.com/p/automated-execution-13-the-limits">Beyond Passive via Quantocracy</a>)</p>
-<h2>Worth reading</h2>
-<p>The execution series. For a small book, the schedule and the cost per trade decide the result more than the signal does. Read part one before you add another strategy.</p>
-<h2>Watch next</h2>
-<p>Weekend volume on Bruce ATS. Watch the spread and the fill quality in the first sessions. Thin books are easy to spot in your own fill data.</p>
-</body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Algo trading digest — 11 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}code{font-size:.95em}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body><h1>Algo trading digest — 11 Dec 2026</h1>
+<p>Backfill issue. Short daily news on algorithmic trading. Figures come with their source. Papers are marked as papers.</p>
+<h3>1. <span class="cat">Paper</span> an end-to-end portfolio model that can choose how far to tilt</h3>
+<p>The authors say an end-to-end portfolio model often cannot decide how strongly to move away from a benchmark: the size of the tilt stays nearly fixed and its direction is set by the return signal. GovE2E frees both with a direction gate and a portfolio residual. A budget limits the signal scale and a penalty limits style exposure. On the CSI 300 and the S&amp;P 500 it beat equal weight and four existing methods on out-of-sample Sharpe. Source: <a href="https://arxiv.org/abs/2612.12578">arXiv, 11 Dec</a>.</p>
+<h3>2. <span class="cat">Paper</span> learn active weights instead of weights</h3>
+<p>The paper changes the action space in portfolio reinforcement learning from the next set of weights to the active weights, meaning the tilt away from a benchmark. The reward is a differential information ratio. On 11 SPDR sector ETFs, the method beat market-cap weight, equal weight and an active mean-variance strategy. Source: <a href="https://arxiv.org/abs/2612.04137">arXiv, 11 Dec</a>.</p>
+<h3>3. <span class="cat">Paper</span> a mean-reverting neural SDE for volatility</h3>
+<p>ReC-SDE splits the drift into coordinate-level mean reversion and a control term from the observed path. An extension lets a random variance process separate the size of volatility from its modulation. The models had the two lowest errors on all the volatility series tested and the best QLIKE in most. The authors prove well-posedness, dissipation and exponential stability. Source: <a href="https://arxiv.org/abs/2612.05357">arXiv, 11 Dec</a>.</p>
+<h3>4. <span class="cat">Paper</span> when AI-made variables give valid inference</h3>
+<p>Language models now turn filings, calls and news into regression variables. The authors ran 149 settings and 567,000 panel replications. When validation-set selection depends on company traits, the bias of an unweighted corrector matches the selection-bias identity and does not shrink as the panel grows. Time contamination is a second, separate failure. They give five rules for applied work. Source: <a href="https://arxiv.org/abs/2612.02996">arXiv, 11 Dec</a>.</p>

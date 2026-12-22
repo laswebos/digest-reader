@@ -1,30 +1,59 @@
 {
  "topic": "hardware",
  "date": "2026-12-11",
- "title": "Hardware digest — 11 Dec 2026",
+ "title": "My hardware digest — 11 Dec 2026",
  "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-11&topic=hardware",
  "source": "/data/hardware/2026-12-11.html",
  "items": [
   {
    "idx": 0,
-   "title": "Echo Show 5 and 8 > New Kiosk Satellite build for the Show 8 adds Bluetooth audio",
-   "section": "Echo Show 5 and 8",
-   "cat": "",
-   "text": "The athena image 2026.12.3 came out on 8 December. Phones can now play sound to the Show over Bluetooth. Before, the link worked but gave no sound. ([Kiosk Satellite releases](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/athena-2026.12.3))"
+   "title": "techo5 v1.6.73 lets add-ons bring their own wake words",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Version 1.6.73 came out at 10:03 UTC on 11 December. An add-on can now bring wake words of its own through a new wake.detect capability, shown in bold when you install it. The words appear in the wake word lists in Home Assistant, on the screen and on the setup page. A wake it hears starts a turn the same way TECHO5's own word does. TECHO5's stop word stays its own. Source: [techo5 v1.6.73](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.73)."
   },
   {
    "idx": 1,
-   "title": "Echo Show 5 and 8 > Show 5 build fixes a restart bug",
-   "section": "Echo Show 5 and 8",
-   "cat": "",
-   "text": "The cronos image 2026.12.2, from 5 December, fixes a kernel crash in the driver for the microphones. That crash could restart the Show. ([Kiosk Satellite releases](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/cronos-2026.12.2))\n\nNo new unlock tool version and no new Fire OS block reported today."
+   "title": "techo5 v1.6.73 lets you add your own certificate authority",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "You can paste a certificate authority on the setup page under Network. The device then trusts servers it signed for its own HTTPS connections: Home Assistant, Music Assistant, video streams, the wake clip trainer and Tailscale. Updates keep to the public certificates. Source: [techo5 v1.6.73](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.73)."
   },
   {
    "idx": 2,
-   "title": "Keenetic Giga and Sprinter > KeeneticOS 5.2.1 closes an IPv6 filter hole",
-   "section": "Keenetic Giga and Sprinter",
-   "cat": "",
-   "text": "KeeneticOS 5.2.1 came out on 8 December for both routers. It fixes CVE-2026-139281, a kernel flaw that let IPv6 traffic pass around your filters. It also blocks file uploads to some folders and fixes a login fault with the SSTP VPN server. ([Giga KN-1011 notes](https://support.keenetic.ua/giga/kn-1011/en/9134-latest-preview-release.html) · [Sprinter KN-3710 notes](https://support.keenetic.com/sprinter/kn-3710/en/13061-latest-preview-release.html))"
+   "title": "A quick answer no longer loses its first word",
+   "section": "",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "In v1.6.73, when Home Assistant asks a question back, the follow-up turn opens as the question finishes sounding. Before, a quick answer could be cut: a German \"ausschalten\" was heard as \"Schalte\". Source: [techo5 v1.6.73](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.73)."
+  },
+  {
+   "idx": 3,
+   "title": "The device keeps the Wi-Fi network you chose last",
+   "section": "",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Saved Wi-Fi networks now keep the last network you chose instead of falling back to an older one at the same priority. Installers put the network given with --wifi first. A device updated from an earlier version keeps its old order until you pick your network once more on the setup page. Source: [techo5 v1.6.73](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.73)."
+  },
+  {
+   "idx": 4,
+   "title": "Weather line moves to spare the screen",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The weather line on the clock screen now moves a few pixels with the clock, so it no longer sits on the same pixels for hours. The change targets image retention on the panel. Source: [techo5 v1.6.73](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.73)."
   }
  ]
 }

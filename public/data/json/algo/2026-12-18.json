@@ -7,52 +7,53 @@
  "items": [
   {
    "idx": 0,
-   "title": "CME raises the price of market data for AI bots.",
+   "title": "stripping dates from news does not stop an LLM from remembering them",
    "section": "",
-   "cat": "",
-   "text": "- CME raises the price of market data for AI bots. New CME retail rules take effect on 1 March 2027. An AI assistant inside a trading terminal keeps the device price: $1.55 per user each month for top-of-book quotes. Software that reads prices on its own needs a datafeed licence at $50 per subscriber per exchange. For 10,000 subscribers, one exchange would cost $500,000 a month. CME also treats sending its prices to an outside AI model as redistribution. ([Finance Magnates](https://www.financemagnates.com/institutional-forex/ai-trading-bots-could-drive-up-brokers-market-data-bills-cme-is-already-drawing-the-line/))"
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Masking dates is a common way to stop look-ahead bias in news backtests. The authors gave Claude Opus 5.5 300 Japanese government bond market comments with the dates hidden and asked for the 20-day direction of the 10-year yield. It was right 77.2% of the time. Asked in a separate call to guess each comment's publication date, the model's guesses explained its accuracy: more than reasoning, it was recalling. Source: [arXiv, 18 Dec](https://arxiv.org/abs/2612.28838)."
   },
   {
    "idx": 1,
-   "title": "Horizon launches a 24/7 market-making bundle for prediction markets.",
+   "title": "a sharper test for whether a model recalls past bond yields",
    "section": "",
-   "cat": "",
-   "text": "- Horizon launches a 24/7 market-making bundle for prediction markets. The bundle gives firms ready links to six venues: Kalshi, Rothera, Polymarket US, Railbird, CME Group and CDNA (Crypto.com). It also adds automated market making, an open tool to write your own strategies, and round-the-clock support. Horizon says linking each venue by hand can take several months. ([The TRADE](https://thetradenews.com/horizon-trading-solutions-launches-24-7-market-making-bundle-for-six-prediction-markets/), [Horizon](https://www.horizontrading.io/prediction-market-making-bundle/))"
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Asking a model for a past value and scoring the error is weak for slow series such as bond yields, since simple interpolation between weekly points scores well. The paper proposes Resolution-F1 to measure how finely in time a model remembers, and reports that numerical-error tests understate memory contamination for low-volatility assets. Source: [arXiv, 18 Dec](https://arxiv.org/abs/2612.27852)."
   },
   {
    "idx": 2,
-   "title": "ICE closes its buy of MarketAxess on 18 December.",
+   "title": "robust allocations lie on a path from mean-variance to equal weight",
    "section": "",
-   "cat": "",
-   "text": "- ICE closes its buy of MarketAxess on 18 December. Nasdaq says the merger will close before the open on 18 Dec. MarketAxess shares halted after hours on 17 Dec and stop trading on 21 Dec. ICE first agreed to buy the bond trading platform in July 2026. Tradeweb is also buying Trumid for $1.97bn. Two big bond platforms now sit in fewer hands. ([Nasdaq Trader](http://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-940), [Markets Media](https://www.marketsmedia.com/tradeweb-extends-across-full-bond-lifecycle-with-trumid))"
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Mean-variance portfolios are fragile to error in the signal: the inverse covariance matrix amplifies it and puts risk where the model is most wrong. The paper shows that many robust allocation rules are points on one geometric path between mean-variance and the isotropic, equal-weight portfolio, which puts the trade-off in a single coordinate. Source: [arXiv, 18 Dec](https://arxiv.org/abs/2612.26674)."
   },
   {
    "idx": 3,
-   "title": "CME Eris SOFR swap futures reach $100bn in open interest.",
+   "title": "relative order-book inputs for mid-price probabilities",
    "section": "",
-   "cat": "",
-   "text": "- CME Eris SOFR swap futures reach $100bn in open interest. Open interest is the value of all contracts still open. CME says Eris SOFR set a one-day volume record of $45bn notional on 8 December. ([Markets Media](https://marketsmedia.com/cme-eris-sofr-swap-futures-reach-100bn-oi/))"
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "RelaLOB predicts a calibrated probability distribution for the next mid-price move from relative coordinates, a bid-as-unit representation and window attention. It separates scale effects from history dependence across stocks. Source: [arXiv, 18 Dec](https://arxiv.org/abs/2612.21695)."
   },
   {
    "idx": 4,
-   "title": "Six ready-made strategy templates, none passes a full backtest.",
+   "title": "implied volatility surfaces shift sharply on earnings days",
    "section": "",
-   "cat": "",
-   "text": "- Six ready-made strategy templates, none passes a full backtest. YuRa Trading screened 14 templates from AlgoTradingHub and took the six best. All six were tested with spread, swap and risk sizing. The strongest made $153 on $10,000 over four years it had never seen. ([Quantocracy, YuRa Trading](https://yuratrading.com/blogs/algotradinghub-templates-tested))"
-  },
-  {
-   "idx": 5,
-   "title": "Paper: Oligopolistic Kyle Models.",
-   "section": "",
-   "cat": "",
-   "text": "- Paper: Oligopolistic Kyle Models. The paper studies markets where several market makers compete instead of one. With imperfect competition, prices show temporary impact and negative autocorrelation. Which strategies are allowed shifts profit from informed traders to market makers. ([arXiv, paper 2612.25661](https://arxiv.org/abs/2612.25661))"
-  },
-  {
-   "idx": 6,
-   "title": "Best read: timing the strike of an XLP straddle.",
-   "section": "",
-   "cat": "",
-   "text": "- Best read: timing the strike of an XLP straddle. A straddle is a bet on a big move in either direction. The author tested 266 weekly entries in the consumer staples ETF XLP. When the price was far from its 100-day average, it moved back more. That suggests placing the straddle strike away from the current price when XLP strays far from that average. ([Quantocracy, Nikolai Alexander](https://nikolai-alexander.com/research/xlp-mean-reversion-straddle-strike.html))"
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper measures the shift in the implied volatility surface, across strike and expiry, when a company reports earnings on a known date. It studies transfer from ordinary days to earnings days and scores forecasts by the size of the shift. High accuracy on ordinary days can hide failure on earnings days. Source: [arXiv, 18 Dec](https://arxiv.org/abs/2612.21344)."
   }
  ]
 }

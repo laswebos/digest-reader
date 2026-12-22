@@ -11,70 +11,85 @@ Google Doc — только копия для чтения, источником
 Как устроены дайджесты для сайта digest-reader с 22 декабря 2026.
 
 - Раздел — большая часть выпуска: World, MENA, Echo Show 5. Раздел стоит над новостями. На сайте в Selected, поиске и экспорте он пишется перед заголовком: World > Заголовок. В самом выпуске он показан заголовком над новостями.
-- Категория — короткая метка одной новости: Paper, New model, Price cut. На сайте она стоит плашкой рядом с заголовком. Поиск находит новость и по слову категории. В Markdown-экспорте она пишется строкой - Category: Paper. Заголовок новости её не содержит.
+- Категория — короткая метка одной новости: Paper, New model, Price cut, Game changer. На сайте она стоит плашкой рядом с заголовком. Поиск находит новость и по слову категории. В Markdown-экспорте она пишется строкой - Category: Paper. Заголовок новости её не содержит.
+- У новости одна метка по типу и может быть вторая метка Game changer. В HTML это две плашки подряд: span class cat с типом, затем span class cat с Game changer. Обе показываются и ищутся одинаково. В Markdown-экспорте: - Category: Dev tools, Game changer.
+- Dev tools — новость сама про инструмент для разработчика: язык, компилятор, SDK, CLI, API, фреймворк, база данных, окружение или агент для кода. Новость про модель, продукт или цену сюда не идёт.
+- Breach — подтверждённый инцидент: взломанный аккаунт, украденные ключи или доступы, утёкшие данные или использованная дыра с ущербом. Патчи, предупреждения и правила — это Security (где она есть), а не Breach. Breach разрешена во всех дайджестах.
+- Цвета на сайте: метка попадает в группу по своему тексту.
+  - Зелёный: Game changer.
+  - Красный: Breach, Hacks, Breaking change, Unlock critical.
+  - Оранжевый: Price cut, Price rise, Free tier, Ending soon.
+  - Фиолетовый: Releases, Firmware, Fix.
+  - Бирюзовый: Paper, Study, Test, Data.
+  - Розовый: Policy, Regulation.
+  - Светло-серый: все остальные категории.
+  - Цвета работают в светлой и тёмной теме. Разделы и служебные метки остаются синими.
+- Game changer — ставится только при двух из трёх условий: меняет работу большинства людей в теме; делает то, чего раньше не было, или убирает давний предел; есть официальное объявление и о нём пишут несколько надёжных источников. Не больше двух Game changer за день в одном дайджесте. При сомнении метку не ставят.
 - Служебный заголовок — текст в конце выпуска: Worth reading, Notes, What to watch next. Он не считается ни разделом, ни новостью.
 
 ## AI coding
 
 - Разделы: нет.
-- Категории: Paper.
+- Категории: Paper, Releases, Dev tools, Breaking change, Price cut, Price rise, Breach, Game changer.
 - Служебные заголовки: Worth reading, Small moves from the same day, Also on 20 December, Notes.
 
 ## AI models and offers
 
 - Разделы: нет. Блок «Open and uncensored models, third-party gateways» идёт как раздел без новостей.
-- Категории: New model, Price cut, Price rise, Free tier.
-- Служебные заголовки: Ending soon, Notes.
+- Категории: New model, Releases, Dev tools, Price cut, Price rise, Free tier, Ending soon, Breach, Game changer.
+- Служебные заголовки: Notes. Ending soon больше не служебный заголовок, теперь это категория.
 
 ## Tech
 
 - Разделы: нет.
-- Категории: нет.
+- Категории: Releases, Business, Chips, Policy, Security, Breach, Game changer.
 - Служебные заголовки: Worth reading, What to watch next, Notes.
 
 ## Finance
 
 - Разделы: World, MENA.
-- Категории: нет.
+- Категории: Rates, Macro data, Markets, Earnings, Deals, Regulation, Breach, Game changer.
 - Служебные заголовки: What to watch next.
 
 ## Investments
 
 - Разделы: Hedge funds, CTAs, Family offices.
-- Категории: нет.
+- Категории: Performance, Launch or closure, Allocation, People, Regulation, Breach, Game changer.
 - Служебные заголовки: Notes.
 
 ## Crypto
 
 - Разделы: World, MENA.
-- Категории: нет.
+- Категории: Markets, Hacks, Regulation, Institutional, Funding, Tech and upgrades, Breach, Game changer.
 - Служебные заголовки: What to watch next.
 
 ## Algo trading
 
 - Разделы: Industry and regulation, Research and strategy ideas, Quant, Code and libraries for algo trading, Open-source crypto algo projects, Crypto market structure and quant research.
-- Категории: Paper, Study, Test.
+- Категории: Paper, Study, Test, Releases, Breaking change, Data, Breach, Game changer.
 - Служебные заголовки: Worth reading, Notes.
 - Раздел Quant идёт сразу после Research and strategy ideas. Раздела Hedge funds performance and news здесь больше нет: он перешёл в Investments как Hedge funds.
 
 ## My hardware
 
 - Разделы по устройствам: Echo Show 5, Echo Show 8, Echo Shows, Keenetic, Xpenology, GeekMagic SmallTV Pro, Yandex Station.
-- Категории: нет.
+- Категории: Firmware, Fix, Breaking change, Unlock critical, Breach, Game changer.
 - Служебные заголовки: Nothing new, What to watch next.
 
 ## HT project
 
 - Разделы: нет.
-- Категории: нет.
+- Категории: Releases, Breaking change, Security, Regulation, Breach, Game changer.
 - Служебные заголовки: Nothing new, What to watch next, Notes.
 
 ## Startups and product launches (по субботам)
 
 - Разделы: нет.
-- Категории: нет.
+- Категории: AI, Dev tools, Open source, Consumer, B2B, Breach, Game changer.
+- Служебные заголовки: нет.
 
 ## Week in review (по воскресеньям)
 
 - Пока не на сайте.
 - В плане девять разделов по темам: AI coding, models, tech, finance, investments, crypto, algo, hardware, HT.
+- Категории: нет.

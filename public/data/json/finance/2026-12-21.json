@@ -7,59 +7,63 @@
  "items": [
   {
    "idx": 0,
-   "title": "World > Wall Street ends its best three-day run since April 2025",
+   "title": "World > All five US indices rise, led by the S&P 500 at 0.66%",
    "section": "World",
-   "cat": "",
-   "text": "The S&P 500 rose 1.46% on Friday to 7,301.33. The Nasdaq gained 1.92% to 24,888.18 and the Dow added 1.23% to 49,574.63. All 11 S&P 500 sectors rose. On the week the S&P 500 added 3.3% and the Nasdaq 5.5%, the first weekly gain in three weeks for the S&P and the Dow. The VIX fell to 17.39. A record options expiry passed without trouble. Source: [The Edge US market wrap, 18 Dec](https://edgeconsultancykw.com/us-market-wrap-18-december-2026/)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The S&P 500 closed at 7,349.16, up 0.66%. The Nasdaq Composite added 0.52% to 25,017.28, the Dow Jones Industrial Average 0.45% to 49,799.83, the Russell 2000 0.32% and the Nasdaq 100 0.26% to 27,897.92. Communication services were the best sector, up 1.94%. Source: [The Edge US market wrap, 21 Dec](https://edgeconsultancykw.com/us-market-wrap-21-december-2026/)."
   },
   {
    "idx": 1,
-   "title": "World > The dollar rose for an eighth week in a row",
+   "title": "World > Taiwan gains 2.82% to lead nine rising Asian indices",
    "section": "World",
-   "cat": "",
-   "text": "The dollar index closed the week at 106.29, up 0.7%. That is its eighth weekly gain and its highest level in about 21 months. The 10-year Treasury yield ended at 4.98% and the 2-year at 4.81%. Futures traders price about an 86% chance of a Fed rate rise in January. Source: [SBC weekly roundup, 20 Dec](https://www.sbcinvestmentmanagement.com/market-insights/weekly-roundup/2026-12-20)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Taiex closed 2.82% higher, the strongest of the ten main Asian indices, with almost every sector in Taipei higher. Nine of the ten rose. Source: [The Edge Asia market wrap, 21 Dec](https://edgeconsultancykw.com/asia-market-wrap-21-december-2026/)."
   },
   {
    "idx": 2,
-   "title": "World > Oil rises again after more attacks on Gulf shipping",
+   "title": "World > The DAX gains 1.26% as all nine European indices rise",
    "section": "World",
-   "cat": "",
-   "text": "Brent for February traded at $90.57 a barrel early on Monday, up 0.6%. WTI for January was $81.58. A bulk carrier and a tanker were hit in the Strait of Hormuz on Sunday, and a pier near the Saudi port of Jazan was attacked. Brent rose 6.2% last week, its first weekly gain in three weeks. Source: [The Nation, 21 Dec](https://www.nationthailand.com/news/world/40074861)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Germany's DAX added 1.26% and Italy's FTSE MIB 1.13%, the largest gains among Europe's main indices. All nine closed higher. Source: [The Edge Europe market wrap, 21 Dec](https://edgeconsultancykw.com/europe-market-wrap-21-december-2026/)."
   },
   {
    "idx": 3,
-   "title": "World > A short week starts with Anthropic and ends with US inflation",
+   "title": "World > Capital One buys Cars.com for about $993 million",
    "section": "World",
-   "cat": "",
-   "text": "Anthropic joins the Nasdaq-100 on Monday, and Nvidia governance stories are in focus. US markets close early on Thursday and stay shut on Friday for Christmas. The main data point is PCE inflation on Wednesday. Source: [Boom Bust weekend briefing, 19 Dec](https://www.theboombust.com/post/end-of-day-briefing-saturday-december-19-2026)."
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Capital One agreed to buy Cars.com for $17.00 a share in cash, about $993 million. Cars.com shareholders need not vote if the offer succeeds, and the companies expect to close early in 2027. Source: [The Edge, 21 Dec](https://edgeconsultancykw.com/capital-one-cars-com-993-million-cash-deal/)."
   },
   {
    "idx": 4,
-   "title": "MENA > Saudi shares jump, and every sector gains",
-   "section": "MENA",
-   "cat": "",
-   "text": "Saudi Arabia's TASI rose 1.29% to 9,957.83 on Sunday. No sector index closed lower. 248 stocks rose and 20 fell. Trading value was SAR 2.28 billion, down from SAR 4.12 billion on Thursday. The Nomu market added 0.61% to 21,297.48. Source: [The Edge Middle East wrap, 20 Dec](https://edgeconsultancykw.com/middle-east-market-wrap-20-december-2026/)."
+   "title": "World > Altria and Japan Tobacco raise their Imperial Brands offer",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Altria and Japan Tobacco raised their non-binding cash proposal for Imperial Brands to GBP 38.50 a share, their fourth. Counting dividends, they value it at up to GBP 39.77 a share, though most of the dividend part was already set by Imperial. Source: [The Edge, 21 Dec](https://edgeconsultancykw.com/europe-market-wrap-21-december-2026/)."
   },
   {
    "idx": 5,
-   "title": "MENA > Qatar and Egypt also close higher",
+   "title": "MENA > Riyadh falls 0.68% while five regional markets rise",
    "section": "MENA",
-   "cat": "",
-   "text": "Qatar's QE Index gained 0.37% to 10,475.32. Cairo's EGX 30 rose 0.55% to 50,302.88. The UAE markets were closed on Sunday. Source: [Capital Wire, 20 Dec](https://capital-wire.com/en/2026/12/20/gulf-markets-close-20-december-2026)."
-  },
-  {
-   "idx": 6,
-   "title": "MENA > Acwa closes $500 million financing for a Sharjah water plant",
-   "section": "MENA",
-   "cat": "",
-   "text": "Acwa reached financial close on the Al Hamriyah desalination plant in Sharjah. The financing is SAR 1.9 billion, about $500 million, for 28 years and with no guarantees. Ten lenders joined, including FAB, Ajman Bank, Emirates Development Bank and Standard Chartered. The plant will make 410,000 cubic metres a day and should start work in 2030. Source: [Argaam, 20 Dec](https://argaam.com/en/article/articledetail/id/1962257)."
-  },
-  {
-   "idx": 7,
-   "title": "MENA > Two Saudi deals: a dairy herd and a restaurant chain",
-   "section": "MENA",
-   "cat": "",
-   "text": "NADEC will buy a 21,100-head dairy herd for SAR 370 million. The deal includes a 20-year milk supply contract worth about SAR 275 million a year. Anaam Holding will buy 51% of Masar AlUla, which owns the Hashikom restaurant chain, for SAR 38.25 million in new shares. Source: [Gulf Business News on NADEC](https://gulfbusiness.news/news/nadec-signs-sar370m-nada-herd-deal-and-20-year-milk-supply-pact), [Gulf Business News on Anaam](https://gulfbusiness.news/news/anaam-holding-agrees-to-buy-51-of-masar-alula-for-sar38-25m)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Saudi Arabia's Tadawul All Share Index lost 0.68% and ended at its weakest level of the session, with SAR 3.1 billion of shares traded. Egypt's EGX 30 had the biggest gain of the region's markets. Five Middle East markets rose. Source: [The Edge Middle East market wrap, 21 Dec](https://edgeconsultancykw.com/middle-east-market-wrap-21-december-2026/)."
   }
  ]
 }

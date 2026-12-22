@@ -7,52 +7,69 @@
  "items": [
   {
    "idx": 0,
-   "title": "TSMC picks a Texas site for a $22.6 billion plant",
+   "title": "Cloudflare signs an AI infrastructure deal worth more than $8.6 billion",
    "section": "",
-   "cat": "",
-   "text": "Texas Governor Greg Abbott said TSMC chose Brazos County for a $22.6 billion chip factory campus. The state will give more than $260 million in grants. TSMC is expanding chip making in the US.\n\nSource: Bloomberg (paid), also [Office of the Texas Governor](https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county), 16 Dec 2026."
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Cloudflare is entering a seven-year agreement with an unnamed US AI company. It expects about $2.3 billion of extra capital spending and full deployment by the end of fiscal 2027. Source: [AI.info, 16 Dec](https://ai.info/news/cloudflare-ai-infrastructure-deal-86-billion)."
   },
   {
    "idx": 1,
-   "title": "Wikipedia's hardware costs tripled",
+   "title": "Anthropic bans accounts tied to a Russian recruitment scheme",
    "section": "",
-   "cat": "",
-   "text": "The Wikimedia Foundation says its yearly hardware costs hit $13 million, up from $4-5 million before. It blames AI traffic and a shortage of memory chips (RAM). It does not expect costs to fall soon.\n\nSource: [The Verge](https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots) and [Ars Technica](https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/), 15 Dec 2026."
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Anthropic said a company registered in Moscow used Claude to help a deceptive recruitment drive for Russia's armed forces. It banned the accounts. Meta and OpenAI also banned or suspended accounts in the operation. Source: [AI.info, 16 Dec](https://ai.info/news/anthropic-claude-russia-deceptive-recruitment-operation)."
   },
   {
    "idx": 2,
-   "title": "Google makes Gemini computer use free",
+   "title": "Microsoft researchers remove refusals by editing a small part of the weights",
    "section": "",
    "cat": "",
-   "text": "Google made Gemini's computer use free for English users in the US, India, Japan and South Korea. The feature was paid before. The Mac and Windows apps also connect to Apple Messages and Mail.\n\nSource: [9to5Google](https://9to5google.com/2026/12/15/gemini-mac-messages-mail/), 15 Dec 2026."
+   "cats": [],
+   "text": "Microsoft researchers removed refusal behaviour from two AI models by changing a small fraction of their weights. Source: [AI.info, 16 Dec](https://ai.info/news/microsoft-small-weight-edits-ai-refusals)."
   },
   {
    "idx": 3,
-   "title": "Oracle sold Microsoft's spare GPUs in hours",
+   "title": "Tesla gets preliminary EU backing for assisted driving",
    "section": "",
-   "cat": "",
-   "text": "Oracle said Microsoft ended a large cloud contract. Oracle then sold the GPU cluster to another customer within hours, at a price 12% above the Microsoft deal. It said this on its earnings call.\n\nSource: [TechCrunch](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/), 14 Dec 2026."
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Tesla gained preliminary approval from the European Union for its assisted driving software. Source: [WorldTech, 16 Dec](https://worldtech.news/daily/2026-12-16)."
   },
   {
    "idx": 4,
-   "title": "Microsoft Copilot passes 80 million weekly users",
+   "title": "STMicroelectronics will supply lasers for AWS data centres",
    "section": "",
-   "cat": "",
-   "text": "A Microsoft executive told staff that Copilot now has more than 80 million commercial users each week, across paid and free plans. That is more than double the number a year ago.\n\nSource: Bloomberg (paid), also [The Information](https://www.theinformation.com/briefings/microsoft-copilot-surpasses-80-million-weekly-users), 15 Dec 2026."
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "STMicroelectronics will supply indium phosphide lasers for AWS AI data centres. The deal is its second multi-year, multi-billion-dollar engagement with AWS, and AWS gets warrants for up to 13.6 million ST shares. Source: [WorldTech, 16 Dec](https://worldtech.news/daily/2026-12-16)."
   },
   {
    "idx": 5,
-   "title": "Apple ships its first US-made Mac minis",
+   "title": "Microsoft will drop BIOS PCs from Windows releases in 2027",
    "section": "",
-   "cat": "",
-   "text": "Apple started shipping Mac mini computers from its Houston plant. They reach US customers next week. The site also makes AI servers, and it has doubled in size.\n\nSource: [CNBC](https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html), 15 Dec 2026."
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Microsoft is preparing to stop supporting PCs with a legacy BIOS in Windows releases that start in 2027. Source: [WorldTech, 16 Dec](https://worldtech.news/daily/2026-12-16)."
   },
   {
    "idx": 6,
-   "title": "A data startup was hacked, and Google stopped work with it",
+   "title": "Anthropic brings Arm into its hardware standard for physical AI",
    "section": "",
    "cat": "",
-   "text": "Sources told Forbes that Mercor, a data startup, had a major cyberattack late last month. Google then suspended its work with the company. The size of the hack is not clear.\n\nSource: [Forbes](https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/), 15 Dec 2026."
+   "cats": [],
+   "text": "Anthropic brought Arm onboard to advance its Model Hardware Standard for physical AI devices. Its co-founder Jack Clark also said open-weight models have safety gaps that current tools cannot fix. Source: [WorldTech, 16 Dec](https://worldtech.news/daily/2026-12-16)."
   }
  ]
 }

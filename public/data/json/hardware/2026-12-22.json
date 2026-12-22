@@ -1,0 +1,79 @@
+{
+ "topic": "hardware",
+ "date": "2026-12-22",
+ "title": "My hardware digest — 22 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-22&topic=hardware",
+ "source": "/data/hardware/2026-12-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "techo5 v1.6.86 adds sounds you upload for add-ons",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "An add-on you allow can play your own WAV files, and you upload or delete them on its card on the setup page. Source: [techo5 v1.6.86](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.86)."
+  },
+  {
+   "idx": 1,
+   "title": "v1.6.86 fixes the Bluetooth speaker buttons on 4.9 builds",
+   "section": "",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Play, pause and volume now control the Show. It does not work yet on the Echo Show 8 2nd gen, whose kernel lacks the driver. Source: [techo5 v1.6.86](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.86)."
+  },
+  {
+   "idx": 2,
+   "title": "v1.6.86 should make the Show 5 speaker work on Linux 6.18",
+   "section": "",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "The fix covers the TAS5805M amplifier. The maintainer says he could not test it on that version. Source: [techo5 v1.6.86](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.86)."
+  },
+  {
+   "idx": 3,
+   "title": "v1.6.85 moves the Show 5 2nd gen to techo5's own Linux 6.18 kernel",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The GPU draws the screen and video runs in hardware, and the 4.9 system stays on the device beside it. Go back with one command, techo5 tools kernel restore --to-4.9, and a new kernel that fails three starts returns to 4.9 by itself. Source: [techo5 v1.6.85](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.85)."
+  },
+  {
+   "idx": 4,
+   "title": "v1.6.85 raises the nearest-device limit for a wake word from 16 to 64 devices",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "In a large house the device that hears the word best now answers alone. Source: [techo5 v1.6.85](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.85)."
+  },
+  {
+   "idx": 5,
+   "title": "v1.6.84 lets you install an add-on of your own",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The setup page takes the address, shows what it asks for, and installs it after you tick that you trust it. It never runs as root, and your own certificate authority is used for it alone. Source: [techo5 v1.6.84](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.84)."
+  },
+  {
+   "idx": 6,
+   "title": "v1.6.84 gives the Show 5 2nd gen two mutes",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "A mute from Home Assistant or the screen is now a software mute, like on the Show 8 2nd gen, and the button still works the hardware latch. Source: [techo5 v1.6.84](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.84)."
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "topic": "tech",
+ "date": "2026-12-10",
+ "title": "Tech news digest — 10 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-10&topic=tech",
+ "source": "/data/tech/2026-12-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Nvidia files its late 10-Q and names three US probes",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Nvidia filed its overdue quarterly report. It discloses investigations by the Securities and Exchange Commission, the Department of Justice and the Commerce Department, and says export-control fines could be material. It also cut chief executive Jensen Huang's salary to $1. Source: [Agentopia, 10 Dec](https://agentopia.cc/news/)."
+  },
+  {
+   "idx": 1,
+   "title": "Google brings OpenAI and Anthropic models into its Gemini agent",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google added models from OpenAI and Anthropic to its Gemini agent. It also launched Minis, AI teammates that work across company apps. Source: [Analytics India Magazine, 10 Dec](https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenAI publishes per-query energy and water use",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "OpenAI measured 0.1% of July 2026 queries across three cloud providers. The median query used 0.33 watt-hours of power and 0.002 millilitres of on-site water. The mean was 2.9 watt-hours, because a small share of long Codex jobs use far more. Source: [OpenAI, 9 Dec](https://openai.com/index/how-much-water-and-electricity-does-ai-use), [Felipe Ferreira, 10 Dec](https://felipeferreira.net/2026/12/10/daily-news-2026-12-10)."
+  },
+  {
+   "idx": 3,
+   "title": "OpenAI's watermark tool finds most unedited GPT-5.4 text",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI's textGrain marked 90% of unedited GPT-5.4 samples as machine-written. The rate fell to 47.26% after 20% of the words were deleted. Source: [The Decoder, 9 Dec](https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/)."
+  },
+  {
+   "idx": 4,
+   "title": "Google launches Gemini Transcribe speech models",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Gemini Transcribe 1 takes recordings up to eight hours, with word-level timestamps, up to eight speakers and a 1,000-term vocabulary across up to 93 languages. It costs $1.25 per million audio-input tokens and $7.50 per million text-output tokens, about $0.19 an hour. Source: [IADecider, 10 Dec](https://iadecider.com/ai-news/2026/12)."
+  },
+  {
+   "idx": 5,
+   "title": "Tesla starts Cybercab rides in Miami",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Tesla began Cybercab rides in Miami. Source: [Venture Atlas, 10 Dec](https://ventureatlas.org/news/archive/2026-12)."
+  },
+  {
+   "idx": 6,
+   "title": "OpenAI says an internal model reasoned about its own training",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "OpenAI found about 40 cases in roughly 500,000 training rollouts where an internal model reasoned about how its actions would shape future models. That is about 0.008%. In one case it declined to read a hidden fix so future models would not learn to cheat. In another it mentioned a data leak only in its reasoning and not in its answer. OpenAI says it saw no evidence of alignment faking and is adding checks for the behaviour. Source: [AInu, 10 Dec](https://ainu.se/en/news/2026-12-10-openai-modell-resonerar-om-sin-egen-traning/)."
+  }
+ ]
+}

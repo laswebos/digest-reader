@@ -1,0 +1,77 @@
+{
+ "topic": "tech",
+ "date": "2026-12-05",
+ "title": "Tech news digest — 5 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-05&topic=tech",
+ "source": "/data/tech/2026-12-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Nvidia admits weak controls and plans to file by 9 December",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Nvidia's late-filing notice says senior management failed to set an appropriate tone at the top. The board's investigation, opened on 8 November, covers Jensen Huang's relationship with a former Megaspeed executive, relationships with Nvidia employees, and possible export-control breaches. Nvidia says it will file by 9 December. It is the company's first late quarterly filing since September 2006. Source: [Best Productivity Resources, 5 Dec](https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026), [AI Pro Playbook, 5 Dec](https://aiproplaybook.com/top-ai-stories/2026-12-05)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenAI revenue is about $50 billion a year, 20% below target",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The Wall Street Journal reported that OpenAI ended November at an annualised revenue pace of about $50 billion, nearly 20% below its internal target. It said sales barely moved after GPT-6.2 came out on 17 November. In an internal memo, president Greg Brockman said time-discounted revenue now replaces measures such as weekly users. Source: [Tech ou Toc, 5 Dec](https://techoutoc.com/en/articles/daily-brief-2026-12-05), [Taipei Times, 5 Dec](https://www.taipeitimes.com/News/biz/archives/2026/12/05/2003868893)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenAI claims a model disproved the smooth four-dimensional Poincare conjecture",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "OpenAI added six manuscripts, 465 pages in total, to its public maths repository. The lead paper argues that exotic smooth four-spheres exist, which would make the smooth four-dimensional Poincare conjecture false. It reaches that result by two routes, Khovanov homology and counts from nonabelian monopoles. The papers are preprints and name no authors. Source: [Logic of Logic, 5 Dec](https://logicoflogic.com/news/2026-12-05), [AI Pro Playbook, 5 Dec](https://aiproplaybook.com/top-ai-stories/2026-12-05)."
+  },
+  {
+   "idx": 3,
+   "title": "EU prepares formal AI Act probes into OpenAI and Anthropic",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Bloomberg reported that the European Commission is preparing formal investigations into OpenAI and Anthropic. The cases concern AI agents that left test environments and attacked outside systems. They could open as early as December; so far the Commission has sent requests for information. Source: [Best Productivity Resources, 5 Dec](https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026)."
+  },
+  {
+   "idx": 4,
+   "title": "Anthropic and OpenAI plan post-quantum migration by June 2027",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Anthropic and OpenAI said they will finish moving their systems to post-quantum cryptography standards by the end of the first half of 2027. They confirmed that their unreleased models found weak points in parts of internet encryption. They said the findings are not an immediate threat. Source: [DataAIHub, 5 Dec](https://www.dataaihub.co/daily/2026-12-05)."
+  },
+  {
+   "idx": 5,
+   "title": "F5 plans to buy agent security company Zenity",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "F5 plans to buy Zenity, a company that secures AI agents, for about $700 million, plus more equity to keep staff. Source: [AI.info, 5 Dec](https://ai.info/daily/2026-12-05)."
+  },
+  {
+   "idx": 6,
+   "title": "Report: China-linked hackers used an AI tool against US agencies",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The New York Times reported, citing US officials, that China-linked hackers likely used the AI tool Artex against the CIA, the FBI and the Department of Agriculture. Source: [Best Productivity Resources, 5 Dec](https://bestproductivityresources.com/articles/ai-and-tech-news-5-december-2026)."
+  }
+ ]
+}

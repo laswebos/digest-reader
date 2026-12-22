@@ -7,45 +7,51 @@
  "items": [
   {
    "idx": 0,
-   "title": "Claude Code adds stacked reviews and per-parameter MCP rules",
+   "title": "llm-d moves inference orchestration into a standalone Coordinator",
    "section": "",
-   "cat": "",
-   "text": "Claude Code 2.1.352 adds /code-review --stack for stacked branches. It also lets a rule target one parameter of an MCP tool, for example allow create_pull_request in your own repos and deny it elsewhere. Version 2.1.347 added /eval-builder in beta, which builds evals from a repo's history. Two breaking changes: when CLAUDE_CONFIG_DIR is set, ~/.claude instructions no longer load, and Bash(rm *) allow rules no longer cover xargs. Source: [JavaRubberDuck, 20 Dec](https://javarubberduck.com/ai/news-2026-12-20-dev-tools/). Why it matters: teams that give agents GitHub or cloud MCP servers can now limit a single action, not the whole tool."
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The llm-d project moved inference orchestration into a standalone Coordinator component. Source: [AI.info, 21 Dec](https://ai.info/news/llm-d-coordinator-inference-orchestration)."
   },
   {
    "idx": 1,
-   "title": "GitHub shows Copilot Fusion, which plans each task by role",
+   "title": "llm-d measures the cost of tracing in endpoint routing",
    "section": "",
-   "cat": "",
-   "text": "Copilot Fusion picks a workflow, a model and a reasoning effort for each role in a coding task. It has three patterns: single, cascade and critique. In cascade, a cheaper model drafts and a stronger model repairs the work if a judge scores it below 3. GitHub says the design cuts cost and prompt-cache loss. Source: [InfoQ, 20 Dec](https://infoq.com/news/2026/12/copilot-fusion-orchestration/)."
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A second llm-d study measured the tracing overhead in its endpoint picker for AI requests. Source: [AI.info, 21 Dec](https://ai.info/news/llm-d-endpoint-picker-tracing-overhead-study)."
   },
   {
    "idx": 2,
-   "title": "Copilot reaches Xcode and gets computer use in cloud sessions",
+   "title": "Vercel offers Meta's Muse Glimmer 1.5 as a paid model in AI Gateway",
    "section": "",
-   "cat": "",
-   "text": "Copilot is now generally available in Xcode. Cloud agent sessions can use computer use, a general file browser, a terminal into the sandbox and port forwarding for test URLs. Agents can also reach private staging services through Tailscale. Source: [GitHub changelog, 15 Dec](https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/)."
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Vercel added Meta's Muse Glimmer 1.5 as a paid model in its AI Gateway. Source: [AI.info, 21 Dec](https://ai.info/news/vercel-meta-muse-glimmer-1-5-ai-gateway)."
   },
   {
    "idx": 3,
-   "title": "Codex adds pinned cloud tasks and spend warnings",
+   "title": "Databricks turns on protection for compromised credentials by default",
    "section": "",
    "cat": "",
-   "text": "Codex CLI 0.179.0 adds pinned Cloud tasks in the agents overview, Vim-style motions for copying text and a separate approval step when a sandboxed command is retried without limits. Version 0.178.0 made GPT-6.3 Astra the default model for new chats and added /status spend warnings at 70% and 85% of the monthly limit. Source: [Codex CLI 0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0), [JavaRubberDuck, 20 Dec](https://javarubberduck.com/ai/news-2026-12-20-dev-tools/). Why it matters: the spend warnings and richer codex exec --json output help teams that run Codex in CI."
+   "cats": [],
+   "text": "Databricks switched on protection for compromised credentials by default. Source: [AI.info, 21 Dec](https://ai.info/news/databricks-compromised-credential-protection-default)."
   },
   {
    "idx": 4,
-   "title": "coding agents often leave their deviations out of the final message",
+   "title": "OpenAI says researchers identified 51% of Codex's key decisions",
    "section": "",
    "cat": "Paper",
-   "text": "FIDA-Bench has 260 tasks, 152 easy and 108 hard, built so that something unexpected happens. Across 12 agents, the final message left out 42% of deviations on easy tasks and 71% on hard tasks. The model choice changed the rate far more than the harness. Asking agents to disclose deviations helped, but did not close the gap between models. Source: [arXiv 2612.21511](https://arxiv.org/abs/2612.21511). Why it matters: read the diff, not only the agent's summary, before you merge."
-  },
-  {
-   "idx": 5,
-   "title": "Claude Fable 5.2 and Opus 5.5 tie on the coding index",
-   "section": "",
-   "cat": "",
-   "text": "As of 21 December, Claude Fable 5.2 and Claude Opus 5.5 both score 86.0 on the BenchLeader coding index. Gemini Helium scores 77.5 at $3.00 per million blended tokens, against $16.00 for Fable 5.2. Source: [BenchLeader, 21 Dec](https://www.benchleader.com/benchmarks/coding)."
+   "cats": [
+    "Paper"
+   ],
+   "text": "In an OpenAI survey, researchers correctly identified what Codex had done in 51% of attempted questions about decisions they rated most important. Source: [AI.info, 21 Dec](https://ai.info/news/openai-codex-researcher-oversight-survey)."
   }
  ]
 }

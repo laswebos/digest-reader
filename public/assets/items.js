@@ -47,6 +47,46 @@ export function displayTitle(title, section) {
   return section ? `${section} > ${title}` : title;
 }
 
+// All category labels of an item, in order. An item has one type label and can have a
+// second label, "Game changer". Old items keep one label in cat; new ones also have cats.
+export function catList(item) {
+  const many = item && Array.isArray(item.cats) ? item.cats.filter(Boolean) : [];
+  if (many.length) return many;
+  const one = String((item && item.cat) || "").trim();
+  return one ? [one] : [];
+}
+
+// The labels as one line: "Dev tools, Game changer".
+export function catText(item) {
+  return catList(item).join(", ");
+}
+
+// Colour group of a label, as a CSS class. Any label is accepted; the groups are matched by the
+// label text, everything else gets the grey badge.
+//   Game changer: green.  Breach, Hacks, Breaking change, Unlock critical: red.
+//   Price cut, Price rise, Free tier, Ending soon: orange.  Releases, Firmware, Fix: violet.
+//   Paper, Study, Test, Data: teal.  Policy, Regulation: pink.
+const RED = ["breach", "hacks", "breaking change", "unlock critical"];
+const ORANGE = ["price cut", "price rise", "free tier", "ending soon"];
+const VIOLET = ["releases", "firmware", "fix"];
+const TEAL = ["paper", "study", "test", "data"];
+const PINK = ["policy", "regulation"];
+export function catClass(label) {
+  const l = String(label || "").replace(/\s+/g, " ").trim().toLowerCase();
+  if (l === "game changer") return "cat-gc";
+  if (RED.includes(l)) return "cat-red";
+  if (ORANGE.includes(l)) return "cat-orange";
+  if (VIOLET.includes(l)) return "cat-violet";
+  if (TEAL.includes(l)) return "cat-teal";
+  if (PINK.includes(l)) return "cat-pink";
+  return "cat-def";
+}
+
+// "tag cat cat-gc" and so on, for a badge element.
+export function catBadgeClass(label) {
+  return `tag cat ${catClass(label)}`;
+}
+
 // The first child node that is not empty text. Same as leading whitespace in the HTML string.
 function firstRealChild(el) {
   for (const n of el.childNodes) {
@@ -111,14 +151,21 @@ export function findItemInfos(doc, opts = {}) {
         if (h.classList.contains("plain")) continue;
         section = cleanSection(text(h));
       } else if (h.tagName === "H3") {
-        const catEl = [...h.querySelectorAll("span")].find((s) => s.classList.contains("cat"));
-        const cat = catEl ? text(catEl) : "";
+        // Every span.cat at the start of the heading, in order. One type label, then
+        // maybe "Game changer".
+        const cats = [...h.querySelectorAll("span.cat")].map((s) => text(s)).filter(Boolean);
         const clone = h.cloneNode(true);
-        [...clone.querySelectorAll("span")]
-          .filter((s) => s.classList.contains("cat"))
-          .forEach((s) => s.replaceWith(" "));
+        [...clone.querySelectorAll("span.cat")].forEach((s) => s.replaceWith(" "));
         const title = clone.textContent.replace(/\s+/g, " ").trim().replace(NUMBERED, "").trim();
-        items.push({ el: h, section, title, cat, display: displayTitle(title, section), digest: title });
+        items.push({
+          el: h,
+          section,
+          title,
+          cat: cats[0] || "",
+          cats,
+          display: displayTitle(title, section),
+          digest: title,
+        });
       }
     }
     return items;
@@ -186,7 +233,7 @@ export function findItemInfos(doc, opts = {}) {
         }
       }
       const split = splitCategory(parsed.title, opts.topic);
-      return makeInfo(el, section, split.title, fromHeading, split.cat);
+      return makeInfo(el, section, split.title, fromHeading, split.cat ? [split.cat] : []);
     }
     const strong = el.querySelector("strong");
     const anchor = strong ? null : leadingAnchor(el);
@@ -211,7 +258,7 @@ export function findItemInfos(doc, opts = {}) {
       }
     }
     const split = splitCategory(parsed.title, opts.topic);
-    return makeInfo(el, section, split.title, fromHeading, split.cat);
+    return makeInfo(el, section, split.title, fromHeading, split.cat ? [split.cat] : []);
   });
 
   const override = SECTION_OVERRIDES[key];
@@ -219,19 +266,21 @@ export function findItemInfos(doc, opts = {}) {
     items.forEach((it, i) => {
       if (i < override.length && override[i] !== undefined) {
         const section = cleanSection(override[i]);
-        Object.assign(it, makeInfo(it.el, section, it.title, false));
+        Object.assign(it, makeInfo(it.el, section, it.title, false, it.cat ? [it.cat] : []));
       }
     });
   }
   return items;
 }
 
-function makeInfo(el, section, title, fromHeading, cat = "") {
+function makeInfo(el, section, title, fromHeading, cats = []) {
+  const list = (Array.isArray(cats) ? cats : []).map((c) => String(c).trim()).filter(Boolean);
   return {
     el,
     section,
     title,
-    cat,
+    cat: list[0] || "",
+    cats: list,
     display: displayTitle(title, section),
     digest: section && !fromHeading ? displayTitle(title, section) : title,
   };

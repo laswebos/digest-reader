@@ -7,66 +7,73 @@
  "items": [
   {
    "idx": 0,
-   "title": "World > US stocks fall to start the last full week of the year",
+   "title": "World > The Dow falls 1.62% for a fifth straight loss",
    "section": "World",
-   "cat": "",
-   "text": "The S&P 500 fell 81.59 points, or 1.15%, to 6,984.58. The Dow lost 494.33 points to 48,499.55 and the Nasdaq fell 279.21 points, or 1.18%, to 23,308.75. The S&P 500 is now about 10.7% below its October high. Source: [Los Angeles Times, 14 Dec 2026](https://www.latimes.com/business/story/2026-12-14/s-p-500-drops-1-2-after-early-gain-for-us-stocks-quickly-evaporates)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Dow Jones Industrial Average closed at 47,713.51, down 1.62%, below every close since 1 December. Nvidia was its biggest faller, down 3.63%. The S&P 500 lost 1.30%, the Russell 2000 1.34%, the Nasdaq Composite 0.87% and the Nasdaq 100 0.86%. Source: [The Edge US market wrap, 15 Dec](https://edgeconsultancykw.com/us-market-wrap-15-december-2026/)."
   },
   {
    "idx": 1,
-   "title": "World > Oracle beats estimates, cloud revenue up 80%",
+   "title": "World > Taiwan falls 2.50%, the worst of 33 indices",
    "section": "World",
-   "cat": "",
-   "text": "Oracle reported revenue of $22.1 billion for the quarter, up 38% from a year earlier. Cloud revenue rose 80% to $14.3 billion. Both beat estimates, and the company guided the next quarter above them. The stock rose after hours. Source: [CNBC, 14 Dec 2026](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Taiex lost 2.50% and the Kospi also fell more than the Dow. China's Shenzhen Component was the only Asian index to rise. Only four of the 33 indices The Edge tracks ended higher. Source: [The Edge, 15 Dec](https://edgeconsultancykw.com/us-market-wrap-15-december-2026/)."
   },
   {
    "idx": 2,
-   "title": "World > Cloudflare signs a $8.6 billion deal and raises its forecast",
+   "title": "World > Every main European index falls",
    "section": "World",
-   "cat": "",
-   "text": "Cloudflare signed a seven-year deal worth more than $8.6 billion with a US AI company. $7.9 billion of it is for CPU capacity to run AI agents. The company raised its revenue forecast. The stock rose 4.8%. Source: [Bloomberg, 14 Dec 2026](https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab). Paid story."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "All nine European indices in The Edge's table closed lower on 15 December. Source: [The Edge, 15 Dec](https://edgeconsultancykw.com/us-market-wrap-15-december-2026/)."
   },
   {
    "idx": 3,
-   "title": "World > A Fed official wants \"a few more\" rate hikes",
+   "title": "World > The VIX rises to 25.40",
    "section": "World",
-   "cat": "",
-   "text": "St. Louis Fed President Alberto Musalem said he expects a few more increases to bring inflation down. The Fed raised its rate by 25 basis points on 9 Dec. Source: [CNBC, 14 Dec 2026](https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Cboe Volatility Index closed at 25.40, up 3.21%. The dollar index slipped 0.11% to 105.80. The two-year Treasury yield fell 5 basis points to 4.67% and the 10-year 2 points to 4.84%. Source: [The Edge, 15 Dec](https://edgeconsultancykw.com/us-market-wrap-15-december-2026/)."
   },
   {
    "idx": 4,
-   "title": "World > Anthropic will pay part of the interest on a $5.25 billion data-centre bond",
+   "title": "World > Oracle keeps its $90-95 billion spending plan",
    "section": "World",
-   "cat": "",
-   "text": "Anthropic agreed to cover any interest above an 8.6% yield on a $5.25 billion junk bond that TeraWulf is selling. It is the first time an AI firm has helped finance its own data centre this way. TeraWulf builds the site; Anthropic pays part of the cost of the money. Source: [Bloomberg, 14 Dec 2026](https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project). Paid story."
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Oracle kept its capital spending plan at $90 billion to $95 billion after about $59.3 billion in the first half. Its finance chief said new rules on China removed some bookings. Source: [WorldTech, 15 Dec](https://worldtech.news/daily/2026-12-15)."
   },
   {
    "idx": 5,
-   "title": "World > India's retail inflation jumps to 6.17%",
-   "section": "World",
-   "cat": "",
-   "text": "India's consumer inflation rose to 6.17% in November, below forecasts but still well above the central bank's target. Food and oil prices drove the rise. Source: [CNBC, 14 Dec 2026](https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html)."
+   "title": "MENA > Riyadh gains 1.39% as most Gulf markets rise",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Saudi Arabia's main index rose 1.39%, the most among the Middle East markets The Edge read. Five of seven stood above their previous closes. Oman's MSX 30 added 0.58%, the best gain across all 33 indices that day. Source: [The Edge, 15 Dec](https://edgeconsultancykw.com/us-market-wrap-15-december-2026/)."
   },
   {
    "idx": 6,
-   "title": "MENA > PIF sells 10% of Tadawul Group for SR 2.3 billion",
+   "title": "MENA > Cairo's gain widened by midday",
    "section": "MENA",
-   "cat": "",
-   "text": "Saudi Arabia's Public Investment Fund sold 12 million shares of Saudi Tadawul Group, 10% of the company, for SR 2.3 billion. It is the second-largest accelerated bookbuild ever in the Saudi market and the GCC. PIF keeps 72 million shares, or 60%. Source: [Saudi Press, 15 Dec 2026](https://saudipress.com/pif-announces-successful-sale-of-tadawul-group-s-12-million-shares)."
-  },
-  {
-   "idx": 7,
-   "title": "MENA > Saudi stocks fall 1.32%",
-   "section": "MENA",
-   "cat": "",
-   "text": "The Tadawul All Share Index closed at 9,977.31 on 14 Dec, down 133.25 points, or 1.32%. It is down 2.74% over the month and 5.79% over the year. Source: [Trading Economics, 14 Dec 2026](https://tradingeconomics.com/saudi-arabia/stock-market)."
-  },
-  {
-   "idx": 8,
-   "title": "MENA > Gulf shares had a strong November, led by Dubai",
-   "section": "MENA",
-   "cat": "",
-   "text": "Dubai's market rose 17.04% in November, Qatar rose 12.02% and Abu Dhabi rose 7.01%. Foreign money returned: Dubai drew about AED 1.82 billion in net foreign investment, and trading value climbed 125% to AED 25.84 billion. Source: [Gulf Brief, 12 Dec 2026](https://gulfbrief.news/en/gcc/2026/12/gulf-equities-november-dubai-gains)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Cairo's main index added to its gain by midday, while Muscat and Amman fell. Source: [The Edge Middle East wrap, 15 Dec](https://edgeconsultancykw.com/middle-east-market-wrap-15-december-2026/)."
   }
  ]
 }

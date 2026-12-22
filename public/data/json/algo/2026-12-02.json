@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-12-02",
+ "title": "Algo trading digest — 2 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-02&topic=algo",
+ "source": "/data/algo/2026-12-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "hourly Bitcoin models all lose money after costs",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The study tested 45 frozen forecast streams from seven model families on hourly Bitcoin data from 2018 to 2025. It charged 10 basis points for every change in exposure. All seven yearly-selected procedures lost money, with returns from -6.84% to -47.03%. Buy and hold Bitcoin returned 918.57% on the same prices. A simple reversal rule lost less than every model procedure, and cash beat all of them. Source: [arXiv, 2 Dec](https://arxiv.org/abs/2612.03609)."
+  },
+  {
+   "idx": 1,
+   "title": "news sentiment adds nothing to return forecasts",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The study tested whether lagged headline sentiment improves daily stock return forecasts in a walk-forward test that controls for data leakage. Sentiment gave no statistically detectable gain. Strong Nvidia results were concentrated in the 2020 crash period and did not carry over to JPMorgan. Source: [arXiv, 2 Dec](https://arxiv.org/abs/2611.40394)."
+  },
+  {
+   "idx": 2,
+   "title": "a formula for informational edge in financial markets",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Shehzad Ahmed defines informational edge as the Kullback-Leibler divergence between the beliefs of informed and uninformed traders. The paper gives closed-form results for Gaussian signals and three classical market models. Source: [SSRN, 2 Dec](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7735818)."
+  }
+ ]
+}

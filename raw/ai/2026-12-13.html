@@ -1,21 +1,13 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI coding digest — 13 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}code{font-size:.95em}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
-<h1>AI coding digest — 13 Dec 2026</h1>
-<p>7 items. Simple English. Source on every item.</p>
-<h2>1. Claude Code Action adds an approvals policy</h2>
-<p>v1.0.298 came out on 12 Dec. The GitHub action now has an approvals policy, checks flag values in <code>gh.sh</code>, and builds prompt text from GitHub's rendered HTML. v1.0.297 came out the same day. Source: <a href="https://github.com/anthropics/claude-code-action/releases/tag/v1.0.298">Claude Code Action releases</a>.</p>
-<h2>2. Trending: Orca runs a fleet of agents in parallel</h2>
-<p>Orca gained 17,066 stars in 7 days, about 2,438 a day, and had 172,644 stars on 11 Dec. It runs Claude Code, Codex or any CLI agent in parallel, each in its own git worktree, on desktop, mobile or a remote runtime. Source: <a href="https://whatstrending.ai/repos/stablyai/orca">whatstrending.ai</a>.</p>
-<h2>3. Trending: Microsoft's FreeHand strips the harness down</h2>
-<p>FreeHand is the top coding-agent repo this week, with 8,676 stars in 7 days. The idea: preset workflows help weak models and hold back strong ones. So it keeps one bash tool, a prompt of about 200 words, and a context the model manages itself. Source: <a href="https://upstar.dev/t/coding-agents">Upstar</a>.</p>
-<h2>4. Trending: memory that learns for your agent</h2>
-<p>Hindsight took 2,235 stars today and has 70,155. It gives an agent memory that learns from its own runs instead of replaying a fixed log. Source: <a href="https://github.com/hindsightai/hindsight">Hindsight on GitHub</a>.</p>
-<h2>5. Reddit: Claude led coding spend in 44 of 52 weeks</h2>
-<p>A user read OpenRouter's annual report. Fourteen different models reached number one on the weekly coding token chart this year, yet Claude models were first for 44 of 52 weeks. DeepSeek's Hy4 Flash had the biggest coding week: 42% of tokens in the week of 16 Nov. Source: <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yhsfny">r/LocalLLaMA</a>.</p>
-<h2>6. Reddit: tmux and systemd instead of an orchestrator</h2>
-<p>A team moved its always-on agents to one Linux box. Their orchestrator restarted badly, fetched state from a website and raced on worktrees. They replaced it with about 4,000 lines of plain Python: tmux panes, systemd supervision and SQLite. Source: <a href="https://www.reddit.com/r/ClaudeAI/comments/1yhd92g">r/ClaudeAI</a>.</p>
-<h2>7. Trending: agent skills for Google Stitch</h2>
-<p>Google's stitch-skills library gained 9,195 stars this month. It follows the Agent Skills open standard, so Codex, Gemini CLI, Claude Code and Cursor can use it to turn screens into React components. Source: <a href="https://github-trending.today/?since=monthly">GitHub trending</a>.</p>
-<h2>Worth reading</h2>
-<p><a href="https://www.reddit.com/r/ClaudeCode/comments/1ygu1mu">Anyone else's Claude Code setup is bloated with MCPs and scripts?</a> — a user counts his stray MCP servers, SKILL.md files and scripts. Startup is slow and the model picks the wrong tool more often. The best answers are blunt: remove it all, or keep vanilla plus a few local bash scripts. Source: r/ClaudeCode.</p>
-</body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI coding digest — 13 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body><h1>AI coding digest — 13 Dec 2026</h1>
+<p>Backfill issue. News from 13 December 2026 about coding agents and developer tools. Every item names its source.</p>
+<h3>1. <span class="cat">Releases</span> Zyphra releases an 8.8B coding model that checks its own tokens</h3>
+<p>Zyphra released ZAYA1.5-8B-Diffusion under the Apache 2.0 license. The company says the model uses its own weights to draft tokens and then check them, and scores 61.1% on SWE-bench Verified. Source: <a href="https://ai.info/news/zyphra-zaya-1-5-8b-diffusion-coding-model">AI.info, 13 Dec</a>.</p>
+<h3>2. <span class="cat">Releases</span> Cloudflare releases Clef 2, a decision model for agents that reads 32 images</h3>
+<p>Cloudflare published Clef 2 as open weights. It can read up to 32 images in one request, against four for the first Clef. A decision model chooses the next step for an agent. Source: <a href="https://ai.info/news/cloudflare-clef-2-open-weight-decision-model">AI.info, 13 Dec</a>.</p>
+<h3>3. <span class="cat">Releases</span> Cohere Labs posts a small drafter for North Mini Code</h3>
+<p>Cohere Labs released a 0.4-billion-parameter draft model for North Mini Code. A drafter writes likely tokens first and a larger model checks them, which cuts wait time. Source: <a href="https://ai.info/news/cohere-labs-north-mini-code-dspark-drafter">AI.info, 13 Dec</a>.</p>
+<h3>4. <span class="cat">Releases</span> Nvidia ships an adapter that makes Nemotron 3.5 Lightning faster to serve</h3>
+<p>Nvidia released the SoloSpec adapter for Nemotron 3.5 Lightning 30B. Source: <a href="https://ai.info/news/nvidia-nemotron-lightning-30b-solospec-adapter">AI.info, 13 Dec</a>.</p>
+<h3>5. <span class="cat">Paper</span> Retro games cut what AI security agents finish by 21%</h3>
+<p>Tracebit put playable games modelled on Tetris, Pong, NetHack and Frogger inside a test network and asked AI agents to run a security assessment. The games cut the tasks the agents finished by 21% and more than doubled the time needed. Qwen 3.8 Max spent 104 of its 120 minutes on NetHack. Stronger models tended to notice the trap and move on. Source: <a href="https://usefulaiwerks.com/news/2026-12-13/retro-video-games-distracted-ai-agents-during-simulated-cyberattacks-security-firm-finds-1296.html">Useful AI Werks, 13 Dec</a>.</p>

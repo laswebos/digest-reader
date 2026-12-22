@@ -1,0 +1,57 @@
+{
+ "topic": "algo",
+ "date": "2026-12-07",
+ "title": "Algo trading digest — 7 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-07&topic=algo",
+ "source": "/data/algo/2026-12-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Book: seven causes of slow trading software, with C++ and C# fixes",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The second edition of Trading Systems Performance Unleashed names seven common causes of slow trading software and how to fix them, with C++ and C# code. It comes as PDF, EPUB and MOBI. Source: [Electronic Trading Hub, 7 Dec](https://electronictradinghub.com/trading-systems-performance-unleashed-second-edition/)."
+  },
+  {
+   "idx": 1,
+   "title": "record the whole alpha search, not only the winner",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "QBX makes every step of an LLM alpha search a typed, content-addressed record. A staged referee adds frozen nominations, an independent confirmation stage, and tests on later dates and unseen stocks. On A-share order-book data, the authors found no quality difference from free-form Python: unseen-stock rank IC was +0.0035, with a 95% interval of -0.0023 to +0.0102. QBX used 62% less CPU and 37% fewer tokens per distinct prediction. It rejected 37 candidates that depended on other rows, and three nominated free-form models failed replay. Source: [arXiv, 7 Dec](https://arxiv.org/abs/2612.10760)."
+  },
+  {
+   "idx": 2,
+   "title": "two ways to measure and remove lookahead bias in LLMs",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors describe two strategies. One changes the text: entity neutering uses the model itself to remove identifying information, so it cannot link inputs to its training data. The other changes the model: train only on data available before each historical period. They apply both to stock-return forecasts from news. Source: [arXiv, 3 Dec](https://arxiv.org/abs/2612.05165)."
+  },
+  {
+   "idx": 3,
+   "title": "when a limit order fills, and whether the fill is toxic",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors model fill timing and adverse selection together as a dynamic competing-risks problem. The model updates with the order book and compares GRU, Transformer, GRU-Transformer and Mamba encoders. Fill timing improves clearly. Toxicity detection depends on the markout window: short windows gain, long and sparse-toxicity cases lose the gain. Linear-time Mamba is fastest in small live batches. Source: [arXiv, 7 Dec](https://arxiv.org/abs/2612.12087)."
+  },
+  {
+   "idx": 4,
+   "title": "pricing correlated risk in agent liability",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper prices claims and producer compensation together for a fixed underwriting portfolio under Knight uncertainty. It studies how shared loss ambiguity, evidence costs and risk aversion limit the capacity an insurer can offer for AI-agent liability. Source: [arXiv, 7 Dec](https://arxiv.org/abs/2612.13783)."
+  }
+ ]
+}

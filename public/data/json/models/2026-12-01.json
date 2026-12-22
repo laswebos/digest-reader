@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-12-01",
+ "title": "AI models and offers digest — 1 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-01&topic=models",
+ "source": "/data/models/2026-12-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Amazon Ergo is an open 1.1 trillion parameter model",
+   "section": "",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Amazon released Ergo, a mixture-of-experts model with 1.1 trillion total parameters and 55 billion active per token. It has a 1 million token context window and can write up to 128,000 tokens. Amazon put the weights on Hugging Face under its own open-weights licence and serves the model on Bedrock, SageMaker AI and Kiro. Amazon says the model passes more than 400 outbound requests. Source: [BenchLM model page](https://benchlm.ai/models/amazon-ergo)."
+  },
+  {
+   "idx": 1,
+   "title": "DeepSeek V4.1 Flash 1017 fell 87% on OpenRouter",
+   "section": "",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $0.15 to $0.02, a cut of 87%, on OpenRouter. Source: [AgentDataCo price changes, December](https://agentdataco.com/changes/llm-price-changes-december-2026)."
+  }
+ ]
+}

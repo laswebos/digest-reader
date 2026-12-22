@@ -1,0 +1,69 @@
+{
+ "topic": "ai",
+ "date": "2026-12-10",
+ "title": "AI coding digest — 10 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-10&topic=ai",
+ "source": "/data/ai/2026-12-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude can keep working while a slow tool finishes",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Anthropic released async tools. A program can tell Claude that a tool result will come later, so the model carries on with other work and picks up the result when it arrives. The feature is out for developers on Anthropic's platform and in beta in its hosted agent service. Anthropic warns that a late result opens a new way to trick the agent, so a risky step such as a payment must be checked by the program itself. Source: [Anthropic, 10 Dec](https://claude.com/resources/articles/async-tools), [AI Gazette, 10 Dec](https://ravilution.ai/gazette/2026-12-10/claude-async-tools-agents-keep-working)."
+  },
+  {
+   "idx": 1,
+   "title": "Google lets AI Ultra subscribers use Gemini 4 in seven coding agents",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google AI Ultra subscribers can now use Gemini 4 inside seven outside coding agents: Amp, Vercel's fx, Hermes Agent, omp, OpenClaw, OpenCode and Pi. The change means a subscriber does not buy model credits for each tool separately. Google gave no detail on billing or how deep each integration goes. Source: [AI Gazette, 10 Dec](https://ravilution.ai/gazette/2026-12-10/google-ai-ultra-gemini-third-party-coding-agents)."
+  },
+  {
+   "idx": 2,
+   "title": "Claude Code 2.1.345 renames the release notes command",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.345 came out on 10 December. It renames /release-notes to /changelog, which shows what is new since your last update and can be searched; the old name still works. claude login and claude logout now point to claude auth login and claude auth logout instead of starting a session. Auto mode now ignores approvals from hooks of skills, commands and agents. Source: [Claude Code changelog, 10 Dec](https://code.claude.com/docs/en/changelog)."
+  },
+  {
+   "idx": 3,
+   "title": "Nous ships Proof Finder for Lean 4 proofs",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Nous Research released Proof Finder, a plugin for Hermes Agent that proves Lean 4 theorems, looks for counterexamples and checks the result by machine. Source: [Nous Research, 10 Dec](https://github.com/NousResearch/proof-finder)."
+  },
+  {
+   "idx": 4,
+   "title": "A trial finds Claude Code gives researchers more projects, not more papers",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Anthropic ran a randomised trial with 400 social scientists. Access to Claude Code did not significantly raise the papers submitted or posted after six months. It did raise the number of projects by 14%. Participants named data access and writing, not coding, as their main obstacles. Source: [Anthropic, 10 Dec](https://anthropic.com/research/social-science-rct)."
+  },
+  {
+   "idx": 5,
+   "title": "Google puts Gemini agents and Minis inside Workspace",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Gemini agents now run multi-step work across Gmail, Docs, Sheets and Drive, with links to Jira, Slack and Salesforce. Workspace Business admins get one console to govern them. Source: [Google Workspace, 10 Dec](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace)."
+  }
+ ]
+}

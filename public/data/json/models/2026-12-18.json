@@ -1,0 +1,49 @@
+{
+ "topic": "models",
+ "date": "2026-12-18",
+ "title": "AI models and offers digest — 18 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-18&topic=models",
+ "source": "/data/models/2026-12-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Gemini Helium takes over from Gemini 4 Hydrogen",
+   "section": "",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google released Gemini Helium for high-volume work, subagents, computer use and coding. It is generally available on the free and paid tier of the Gemini API and in AI Studio. It takes text, images, video, audio and documents, has a context window of 1,048,576 tokens and five thinking levels. The paid price is $1.50 input and $7.50 output, thinking tokens included. Source: [Google, 18 Dec](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/), [BenchLM model page](https://benchlm.ai/models/gemini-helium)."
+  },
+  {
+   "idx": 1,
+   "title": "GPT-Live-1.2 hears callers and sees their camera",
+   "section": "",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "OpenAI released a full-duplex voice model that keeps listening while it speaks and reacts to video on the same WebRTC connection. It adds ten voices for Mandarin, Spanish, Turkish, Korean, Indian English and Egyptian Arabic. It costs $0.05 per minute of active session, $0.07 while video is shared and $0.02 on standby. Source: [BenchLM model page](https://benchlm.ai/models/gpt-live-1-2)."
+  },
+  {
+   "idx": 2,
+   "title": "Nemotron-Labs Cascade-3 is an open model for coding agents",
+   "section": "",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "NVIDIA released a mixture-of-experts model with 30 billion total and about 3 billion active parameters, built for agentic coding, terminal use, front-end work and cybersecurity. Weights are on Hugging Face under OpenMDW 1.1, and the model card lists a context limit of 1,048,576 tokens. NVIDIA compares it with Qwen models on eight coding benchmarks using its own numbers. Source: [NVIDIA Research](https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/)."
+  },
+  {
+   "idx": 3,
+   "title": "Muse Glimmer 1.5 is a 30B open model that runs on a laptop",
+   "section": "",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Meta released a dense 30 billion parameter model for text, images and video that fits local hardware. Weights are on Hugging Face under Apache 2.0 in full precision and in quantised versions, with draft models for faster decoding. It runs in llama.cpp, ExecuTorch, vLLM and SGLang. Source: [Meta AI research, 18 Dec](https://research.meta.ai/blog/muse-glimmer-1-5)."
+  }
+ ]
+}

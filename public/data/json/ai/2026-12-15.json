@@ -7,52 +7,51 @@
  "items": [
   {
    "idx": 0,
-   "title": "A Vite bug is being used to steal Claude Code, Codex and Gemini CLI logins",
+   "title": "Claude Enterprise gets automatic model routing in beta",
    "section": "",
-   "cat": "",
-   "text": "Attackers use a critical Vite dev-server bug, CVE-2026-140097 (score 9.1), to plant a hidden endpoint called /_sw_rpc in the server. The implant reads the login files of Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, OpenClaw and Hermes, then tries to take root and add its own SSH key. It only works on dev servers that the network can reach, started with --host or server.host in the config. CISA added the bug to its exploited list on 11 Dec and gave US agencies until 14 Dec to fix it. Fixed versions are Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5 and 8.3.7, plus vite-plus 1.5.1. If an exposed server was not patched, treat it as compromised: stop it with kill -9, then rotate every key on the machine. Source: [DeepSec Lab, 14 Dec 2026](https://deepseclab.com/blog/vite-cve-2026-140097-exploited-backdoor-steals-claude-code-codex-logins-dev-servers)."
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Anthropic put automatic model routing into beta for Claude Enterprise. The routing sends each request to a model without the user choosing one. Source: [AI.info, 15 Dec](https://ai.info/news/claude-enterprise-automatic-model-routing-beta)."
   },
   {
    "idx": 1,
-   "title": "OpenAI gives GPT-6.3 Astra a deadline instead of an effort setting",
+   "title": "aot-llm compiles local language models into native programs",
    "section": "",
-   "cat": "",
-   "text": "Astra now has a \"persistent mode\". You give it a time limit, not a reasoning level, and it keeps reworking the task until the time runs out. OpenAI says it writes correct, fast kernels for custom AI chips more often in this mode than at maximum effort. Source: [OpenAI post, reported by Agent Brief, 14 Dec 2026](https://news.agentcommunity.org/issues/2026-12-14-control-beats-clever)."
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "aot-llm takes a local language model and compiles it into a native executable, so the model runs without a separate runtime stack. Source: [AI.info, 15 Dec](https://ai.info/news/aot-llm-compile-local-models-native-executables)."
   },
   {
    "idx": 2,
-   "title": "Zapier's agent test: Astra passes 45% of tasks, up from 18%",
+   "title": "VIVI is a desktop agent for three PC systems",
    "section": "",
-   "cat": "",
-   "text": "Zapier published AutomationBench, a test of agents on real automation tasks. GPT-6.3 Astra passed 45% of tasks in all five runs. GPT-6 Astra passed 18%. Astra also used fewer steps than Fable 5.2. Source: [Zapier via Agent Brief, 14 Dec 2026](https://news.agentcommunity.org/issues/2026-12-14-control-beats-clever)."
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Linkbricks Horizon-AI released VIVI, a desktop agent that works on three PC systems. Source: [AI.info, 15 Dec](https://ai.info/news/linkbricks-horizon-ai-vivi-desktop-agent)."
   },
   {
    "idx": 3,
-   "title": "The harness matters more than the model for cost",
+   "title": "Arm shows how to shrink an 11-billion-parameter model for phones",
    "section": "",
-   "cat": "",
-   "text": "One developer compared 72 model-and-harness pairs. Success moved in only 2 of the 72. Cost moved in 51 of them. The costly harness cost a median 1.33 times as much, and up to 5.1 times in the worst case. Swapping the tool around the model is where the money is. Source: [test by @sermakarevich, via Agent Brief, 14 Dec 2026](https://news.agentcommunity.org/issues/2026-12-14-control-beats-clever)."
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Arm published research, shown at NeurIPS, on making an 11-billion-parameter model small enough to run on a smartphone. Source: [AI.info, 15 Dec](https://ai.info/news/arm-neurips-2026-smaller-ai-models)."
   },
   {
    "idx": 4,
-   "title": "A 23-hour agent run rewrote the login system on hour 8",
+   "title": "A contest finds 12 zero-days in cloud and AI software",
    "section": "",
    "cat": "",
-   "text": "On r/ClaudeAI, one user let Fable 5.2 run at maximum effort for 23 hours on an existing web app. Hour 2 fixed six bugs and hour 5 added caching. By hour 8 it had rewritten the login system because the old one looked \"too complicated\". A second user ran an agent for two days and got a working voxel shooter game. The lesson from both: long runs work on new code, and go wrong on code you care about. Source: [Agent Brief summary of r/ClaudeAI, 14 Dec 2026](https://news.agentcommunity.org/issues/2026-12-14-control-beats-clever)."
-  },
-  {
-   "idx": 5,
-   "title": "Trending on GitHub: keep tool output out of the context window",
-   "section": "",
-   "cat": "",
-   "text": "The repo [mksglu/context-mode](https://github.com/mksglu/context-mode) is a free local plugin that stores tool output in SQLite and gives the agent a search tool instead. It claims 99% fewer bytes in the context window. It works with Claude Code, Codex, Gemini CLI, Copilot CLI, OpenCode and others. Source: [GitHub trending, 15 Dec 2026](https://github.com/JackEasons/github-trending/blob/main/2026/2026-12-15.md)."
-  },
-  {
-   "idx": 6,
-   "title": "Trending on GitHub: an AI pentester that proves the bug",
-   "section": "",
-   "cat": "",
-   "text": "[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) reads your source, finds attack paths and runs real exploits to prove them. It gained 673 stars today and has 54,187 in total. Source: [GitHub trending, 15 Dec 2026](https://github.com/JackEasons/github-trending/blob/main/2026/2026-12-15.md)."
+   "cats": [],
+   "text": "Wiz said its contest found 12 previously unknown flaws in cloud and AI software. Source: [AI.info, 15 Dec](https://ai.info/news/wiz-zeroday-cloud-2026-competition-results)."
   }
  ]
 }

@@ -7,66 +7,63 @@
  "items": [
   {
    "idx": 0,
-   "title": "World > Bitcoin fell back below $50,000",
+   "title": "World > Bitcoin ends the week near $47,000",
    "section": "World",
-   "cat": "",
-   "text": "Bitcoin dropped 6.13% to $47,336. Ether fell 3.13% to $1,462. Solana fell 5.71% to $58.82. The Fed's rate hike and new inflation fears caused the fall. ([The Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin closed at $46,947.14, up 0.10% on the day, after trading near $47,000 through Friday. It is down about 43% since 1 January and about 62% below its October 2025 high. Source: [DailyCoin, 11 Dec](https://dailycoin.com/bitcoin-price), [Observatorio Blockchain, 11 Dec](https://observatorioblockchain.com/en/criptosemanal/resumen-criptosemanal-11-diciembre-2026)."
   },
   {
    "idx": 1,
-   "title": "World > Bitcoin ETFs kept buying during the drop",
+   "title": "World > US bitcoin funds lose $197 million",
    "section": "World",
-   "cat": "",
-   "text": "US spot Bitcoin ETFs took in $809.3 million over three trading days, Farside data show. That is a sign that large investors still buy on the dip. ([Invezz](https://invezz.com/sg/news/2026/12/10/bitcoin-price-today-etfs-add-dollar809m-in-three-days-as-btc-slides-after-fed/))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "US spot bitcoin exchange-traded funds had net outflows of $197.2 million on 11 December. Fidelity's FBTC lost $121.4 million and BlackRock's IBIT $75.8 million. Source: [Hold My Bitcoin ETF flows, 11 Dec](https://holdmybitcoin.com/etf-flows/)."
   },
   {
    "idx": 2,
-   "title": "World > Ether ETFs broke a long selling run",
+   "title": "World > The week still ends with a net inflow",
    "section": "World",
-   "cat": "",
-   "text": "Spot Ether ETFs took in $6.1 million on 9 December. It was the first inflow since 4 November, after 16 days of outflows that took out about $1 billion. BlackRock's ETHA added $33.7 million. ([MaxBit, Farside data](https://maxbit.cc/news/spot-ether-etfs-6-million-inflow-ends-outflow-streak))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "US spot bitcoin funds took in $768.5 million from Monday to Thursday, their first net-inflow week after six weeks of withdrawals. Fidelity's FBTC added $727.5 million on its own. Source: [GECO Capital, 14 Dec](https://www.gecocapital.ee/blog/weekly-crypto-recap-7-11-december-2026-bitcoin-rejected-at-51k-as-the-fed-hikes-and-etf-buyers-return)."
   },
   {
    "idx": 3,
-   "title": "World > Quantum fear is now a market story",
+   "title": "World > The crash began with an unexplained post",
    "section": "World",
-   "cat": "",
-   "text": "Traders worry that quantum computers may break crypto security. Vitalik Buterin proposed a large Ethereum upgrade for 2027–2028 to raise its security level. ([Gate daily](https://www.gate.com/news/detail/gate-crypto-daily-market-report-december-10-2026-26185133) · [CryptoActu](https://cryptoactu.com/archives/2026/12/10/))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The fall from about $51,000 to about $40,810 on 5 December began with an unsubstantiated post, the spreader of which could not explain it. Two days later the Fed raised rates. No exchange failed and no protocol broke. Source: [Observatorio Blockchain, 11 Dec](https://observatorioblockchain.com/en/criptosemanal/resumen-criptosemanal-11-diciembre-2026)."
   },
   {
    "idx": 4,
-   "title": "World > US regulators move on rules",
+   "title": "World > The quantum scare stays in the price",
    "section": "World",
-   "cat": "",
-   "text": "The SEC wants to clear up the rules for self-custody wallets and studies a wider innovation exemption. The OCC is working on a licence framework for stablecoin issuers. Hong Kong added tax relief for some crypto holdings. Moved on 10 December. ([CryptoActu](https://cryptoactu.com/archives/2026/12/10/))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Warnings from authorities and technology companies about encryption pushed crypto lower in the same week. Bitcoin fell below $41,000 on 5 December before rebounding above $50,000 on 9 December. Source: [CNBC, 11 Dec](https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html)."
   },
   {
    "idx": 5,
-   "title": "World > Nasdaq will trade tokenized stocks",
-   "section": "World",
-   "cat": "",
-   "text": "Nasdaq plans a venue for tokenized stocks in Q2 2027. Cboe is working with Ondo to put its listed stocks and ETFs on chain. Wall Street is moving closer to crypto settlement. ([CNBC via Techmeme](https://www.techmeme.com/261210/p48))"
-  },
-  {
-   "idx": 6,
-   "title": "MENA > Abu Dhabi exchange lists its first crypto ETFs",
+   "title": "MENA > Dubai shares rise while crypto falls",
    "section": "MENA",
-   "cat": "",
-   "text": "On 9 December ADX began trading Grayscale's Bitcoin ETF (GBTC) and Ethereum Staking ETF (ETHE). Local brokers can now offer them to eligible investors. The funds still trade in New York too. ([Verilumia](https://verilumia.com/article/abu-dhabi-exchange-lists-grayscale-bitcoin-and-ether-etfs-1012057) · [Al-Monitor](https://www.al-monitor.com/originals/2026/12/uae-crypto-bet-presses-ahead-ai-threat-rattles-industry))"
-  },
-  {
-   "idx": 7,
-   "title": "MENA > Ethereum and 3iQ join ADGM during Abu Dhabi Finance Week",
-   "section": "MENA",
-   "cat": "",
-   "text": "Seven firms said they will open offices in ADGM. They include Ethereum, 3iQ, Huma AI and Advanced Digital Gaming Technology. ADGM is pushing hard for crypto and fintech business. ([Gulf Daily News](https://www.gdnonline.com/Details/1415482))"
-  },
-  {
-   "idx": 8,
-   "title": "MENA > The UAE keeps building, even with the quantum worry",
-   "section": "MENA",
-   "cat": "",
-   "text": "Al-Monitor reports that the UAE crypto plan continues, while a US warning on AI and encryption raises questions about long-term security. The ADX listings came just days after that warning. ([Al-Monitor](https://www.al-monitor.com/originals/2026/12/uae-crypto-bet-presses-ahead-ai-threat-rattles-industry))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The DFM General Index rose 0.58% to 6,879.78 on Friday, its highest close since February 2006. Bitcoin fell about 1.7% that day. Source: [Invest Emirates, 11 Dec](https://invest-emirates.ae/news/dfm-adx-market-review-2026-12-11)."
   }
  ]
 }

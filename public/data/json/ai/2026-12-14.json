@@ -7,52 +7,51 @@
  "items": [
   {
    "idx": 0,
-   "title": "GPT-6.3 Astra is now the default model in Codex's bundled catalog.",
+   "title": "DeepSeek V4.1 Flash 1214 calls several tools at once and can use a computer",
    "section": "",
-   "cat": "",
-   "text": "GPT-6.3 Astra is now the default model in Codex's bundled catalog. Codex v0.177.3 added it on 12 December, and also made it available on Amazon Bedrock and Google Vertex AI. Source: [OpenAI Codex releases](https://github.com/openai/codex/releases/tag/rust-v0.177.3)."
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "DeepSeek released V4.1-Flash-1214 across its web service, app and API. The model can send several independent tool calls in one reply, which cuts round trips and end-to-end task time while output length stays about the same. It reports 61.1 on Terminal-Bench 4.1, up from 39.2 for the 1017 build, and 83.3 on the OSWorld V2.1 offline subset for computer use. The model ID, price and MIT licence are unchanged. Computer Use reads the screen and acts through a client, only in apps the user approves. Source: [DeepSeek API docs, 14 Dec](https://api-docs.deepseek.com/news/news261214/), [Cloudflare changelog, 14 Dec](https://developers.cloudflare.com/changelog/post/2026-12-14-deepseek-v4.1-flash-1214-workers-ai)."
   },
   {
    "idx": 1,
-   "title": "Claude Code can now resume a workflow that failed or that you stopped.",
+   "title": "Attackers use a Vite bug to plant a backdoor aimed at Claude Code and Codex",
    "section": "",
-   "cat": "",
-   "text": "Claude Code can now resume a workflow that failed or that you stopped. Version 2.1.345 adds a resume key in the /workflows view, and agents that already finished do not run again. The release also adds an automatic model fallback. Source: [Claude Code v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)."
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Attackers exploited a critical bug in the Vite build tool to plant a backdoor that targets users of Claude Code and Codex. Source: [WorldTech, 14 Dec](https://worldtech.news/daily/2026-12-14)."
   },
   {
    "idx": 2,
-   "title": "Gemini CLI shipped a new nightly on 13 December.",
+   "title": "LangChain says model routing cut its agent's cost per thread by 42%",
    "section": "",
    "cat": "",
-   "text": "Gemini CLI shipped a new nightly on 13 December. v0.75.0 fixes symlinked agent markdown files, background process parsing, and Vertex region checks. Source: [DevAgentRadar](https://www.devagentradar.com/assistants/gemini-cli)."
+   "cats": [],
+   "text": "LangChain routes each request between two models. It says this cut the average cost per thread of its Robin agent from $1.94 to $1.13, a fall of 42%. Source: [AI.info, 14 Dec](https://ai.info/news/langchain-robin-agent-model-routing-cost)."
   },
   {
    "idx": 3,
-   "title": "Cursor replaced its whole plan line-up.",
+   "title": "Thinking Machines releases Inkling 2 Mini Base for fine-tuning",
    "section": "",
-   "cat": "",
-   "text": "Cursor replaced its whole plan line-up. The tiers are now Free, Plus at $8 (Cursor's own models only), Premium at $30, Super at $100 and Ultra at $200. Cursor itself points daily agent users to the $100 plan. Source: [Spectrum AI Lab](https://spectrumailab.com/blog/ai-coding-tools-pricing-compared-2026)."
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Thinking Machines published Inkling 2 Mini Base with open weights under the Apache 2.0 licence, for teams that fine-tune their own model. Source: [AI.info, 14 Dec](https://ai.info/news/thinking-machines-inkling-2-mini-base-fine-tuning)."
   },
   {
    "idx": 4,
-   "title": "context-mode is the top trending repo today.",
+   "title": "Quantised builds of Swift Qwen4-35B appear",
    "section": "",
-   "cat": "",
-   "text": "context-mode is the top trending repo today. It keeps tool output out of your agent's context window, using a sandbox and a local search index. It works with Claude Code, Codex, Gemini CLI, Copilot CLI and more. It has 38,148 stars, up 1,274 today. Source: [GitHub Trending Today](https://githubtrending.today/repo/mksglu/context-mode/)."
-  },
-  {
-   "idx": 5,
-   "title": "Orca keeps growing fast: 19,479 new stars in seven days.",
-   "section": "",
-   "cat": "",
-   "text": "Orca keeps growing fast: 19,479 new stars in seven days. It runs several agents side by side, each in its own git worktree, and now has about 179,600 stars. Source: [whatstrending.ai](https://whatstrending.ai/repos/stablyai/orca)."
-  },
-  {
-   "idx": 6,
-   "title": "T3 Code gained 7,353 stars this week.",
-   "section": "",
-   "cat": "",
-   "text": "T3 Code gained 7,353 stars this week. It lets you control the agents on your machine, such as Claude Code, Codex and Cursor, from a desktop, web or phone app. It has about 96,000 stars. Source: [RepoQuarry](https://repoquarry.dev/trending)."
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Bartowski published GGUF versions of UkisAI's Swift Qwen4-35B-A3B, including a 36.13GB Q4_K_M file, with image projector files and multi-token prediction layers. These builds run on local machines. Source: [AI.info, 14 Dec](https://ai.info/news/bartowski-swift-qwen4-gguf-quantizations)."
   }
  ]
 }

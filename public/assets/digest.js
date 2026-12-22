@@ -2,7 +2,7 @@
 import { TOPICS, topicLabel } from "./topics.js";
 import { getItems, updateItems, itemKey } from "./store.js";
 import { openTagDialog, escapeHtml } from "./ui.js";
-import { findItemInfos } from "./items.js";
+import { findItemInfos, catList, catClass } from "./items.js";
 import { relatedInner, onRelatedChange, loadRelated, initRelatedSwitch } from "./related.js";
 
 const params = new URLSearchParams(location.search);
@@ -37,6 +37,22 @@ function paintFrameRelated() {
   resize();
 }
 
+// The style block that digest files carry themselves since 20 December 2026. A digest file with
+// no style block of its own (some thin backfill pages) gets these rules here, so every page has
+// the same font, width, padding, colours and dark mode. A file with its own style keeps it.
+const SHARED_CSS = `
+  body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}
+  a{color:#0b62d6}
+  h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}
+  h2{font-size:20px;margin:1.4em 0 .4em}
+  p{margin:.5em 0}
+  code{font-size:.95em}
+  @media (prefers-color-scheme: dark){
+    body{background:#111417;color:#dde3e8}
+    a{color:#7ab3ff}
+  }
+`;
+
 const FRAME_CSS = `
   .dg-btn{
     display:inline-flex;align-items:center;justify-content:center;
@@ -55,7 +71,24 @@ const FRAME_CSS = `
   .dg-badge+.dg-badge{margin-left:.25em}
   .dg-cat{
     display:inline-block;margin-left:.5em;font:600 11px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;
-    padding:0 6px;border-radius:4px;background:#fff0d9;color:#8a4b00;vertical-align:middle;white-space:nowrap;
+    padding:0 6px;border-radius:4px;background:#eef1f4;color:#5c6672;vertical-align:middle;white-space:nowrap;
+  }
+  .dg-cat.dg-gc{background:#e6f4ec;color:#0f7b47}
+  .dg-cat.dg-red{background:#fdeaea;color:#a01818}
+  .dg-cat.dg-orange{background:#ffedd6;color:#9a4f00}
+  .dg-cat.dg-violet{background:#efe8fd;color:#5b21b6}
+  .dg-cat.dg-teal{background:#e0f4f0;color:#0e6e66}
+  .dg-cat.dg-pink{background:#fbe8fb;color:#a21caf}
+  .dg-cat.dg-def{background:#eef1f4;color:#5c6672}
+  @media (prefers-color-scheme: dark){
+    .dg-cat{background:#242b33;color:#aab4bf}
+    .dg-cat.dg-gc{background:#12331f;color:#7fd6a0}
+    .dg-cat.dg-red{background:#3a1616;color:#f0a3a3}
+    .dg-cat.dg-orange{background:#3a2410;color:#f5b36b}
+    .dg-cat.dg-violet{background:#2a1f45;color:#c3a6ff}
+    .dg-cat.dg-teal{background:#10302c;color:#66d4c6}
+    .dg-cat.dg-pink{background:#3a1738;color:#f0a6e8}
+    .dg-cat.dg-def{background:#242b33;color:#aab4bf}
   }
   .dg-focus{background:#fff5c2;box-shadow:0 0 0 4px #fff5c2;border-radius:4px}
   .dg-related{margin:.15em 0 .7em;font:13px/1.5 system-ui,sans-serif;color:#5c6672}
@@ -139,10 +172,11 @@ async function onIconClick(el) {
   const { items: next, saved: ok } = await updateItems((base) => {
     if (result.action === "remove") return base.filter((s) => s.key !== key);
     const found = base.find((s) => s.key === key);
+    const cats = el.dataset.dgCats ? JSON.parse(el.dataset.dgCats) : [];
     const entry = {
       key,
       title: el.dataset.dgTitle,
-      ...(el.dataset.dgCat ? { cat: el.dataset.dgCat } : {}),
+      ...(cats.length ? { cat: cats[0], cats } : {}),
       topic: result.topic,
       tags: result.tags,
       sourceTopic: topic,
@@ -163,9 +197,27 @@ function paintAll() {
 function decorate() {
   const doc = frame.contentDocument;
   if (!doc || !doc.body) return;
+
+  // Only a style that came with the digest file counts. The frame style below is marked with a
+  // data attribute, so it is not mistaken for a page style.
+  if (!doc.querySelector("head style:not([data-dg]), head link[rel='stylesheet']")) {
+    const shared = doc.createElement("style");
+    shared.textContent = SHARED_CSS;
+    doc.head.insertBefore(shared, doc.head.firstChild);
+  }
+
   const style = doc.createElement("style");
+  style.dataset.dg = "1";
   style.textContent = FRAME_CSS;
   doc.head.appendChild(style);
+
+  // The page header above the frame already shows the topic and the date. Hide an h1 in the frame
+  // when it repeats that title, so the date is not shown twice.
+  const h1 = doc.querySelector("h1");
+  if (h1) {
+    const norm = (s) => String(s || "").replace(/\s+/g, " ").trim().toLowerCase();
+    if (norm(h1.textContent) === norm(document.title)) h1.hidden = true;
+  }
 
   const infos = findItemInfos(doc, { topic, date });
   headings = infos.map((it) => it.el);
@@ -183,17 +235,18 @@ function decorate() {
     el.dataset.dgReady = "1";
     el.dataset.dgKey = itemKey(topic, date, i);
     el.dataset.dgTitle = info.display;
-    if (info.cat) el.dataset.dgCat = info.cat;
+    const cats = catList(info);
+    if (cats.length) el.dataset.dgCats = JSON.stringify(cats);
     el.id = `dg-item-${i}`;
     // Show the title without its number. Add "Section > " only when the section has no
     // heading of its own in the digest. The source HTML stays as it is.
     if (/^H[1-3]$/.test(el.tagName)) {
       el.textContent = info.digest;
-      if (info.cat) {
-        const cat = doc.createElement("span");
-        cat.className = "dg-cat";
-        cat.textContent = info.cat;
-        el.appendChild(cat);
+      for (const label of cats) {
+        const badge = doc.createElement("span");
+        badge.className = `dg-cat dg-${catClass(label).replace(/^cat-/, "")}`;
+        badge.textContent = label;
+        el.appendChild(badge);
       }
     } else {
       const strong = el.querySelector("strong");

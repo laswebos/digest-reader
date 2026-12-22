@@ -1,6 +1,6 @@
 // All days feed: every digest item, grouped by date, newest day first.
 import { TOPICS, topicLabel } from "./topics.js";
-import { findItemInfos, itemText } from "./items.js";
+import { findItemInfos, itemText, catList, catBadgeClass } from "./items.js";
 import { escapeHtml } from "./ui.js";
 import { dateLabel } from "./export.js";
 import { relatedSlot, fillRelated, loadRelated, initRelatedSwitch } from "./related.js";
@@ -25,7 +25,7 @@ async function readAllItems(index) {
             topic,
             idx,
             title: it.display,
-            ...(it.cat ? { cat: it.cat } : {}),
+            ...(catList(it).length ? { cat: catList(it)[0], cats: catList(it) } : {}),
             text: itemText(it.el),
           });
         });
@@ -82,7 +82,9 @@ function dayBlock(date, topics, items) {
           (it) => `<article class="item">
             <div class="item-head">
               <a class="title" href="/digest.html?date=${it.date}&topic=${it.topic}&i=${it.idx}">${escapeHtml(it.title)}</a>
-              ${it.cat ? `<span class="tag cat">${escapeHtml(it.cat)}</span>` : ""}
+              ${catList(it)
+                .map((c) => `<span class="${catBadgeClass(c)}">${escapeHtml(c)}</span>`)
+                .join("")}
             </div>
             <div class="meta"><span class="tag topic">[${escapeHtml(it.topic)}]</span><span class="src">${escapeHtml(topicLabel(it.topic))}</span></div>
             ${relatedSlot(it.topic, it.date, it.idx, true)}

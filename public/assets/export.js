@@ -58,7 +58,9 @@ export async function buildMarkdown({
     const idx = it.idx !== undefined ? it.idx : String(it.key || "").split("/").pop();
     const src = it.sourceTopic || it.topic;
     const name = String(it.title || "").trim().replace(/^\d+[.)]\s+/, "");
-    const cat = String(it.cat || "").trim();
+    // One type label, or a type label and "Game changer": "Dev tools, Game changer".
+    const cats = Array.isArray(it.cats) && it.cats.length ? it.cats.filter(Boolean) : String(it.cat || "").trim() ? [String(it.cat).trim()] : [];
+    const cat = cats.join(", ");
     const body = await bodyFor(it);
     lines.push(`${head} ${++n}. ${name}${cat ? " `" + cat + "`" : ""}`, "");
     lines.push(`- Topic: ${it.topic} (${topicLabel(it.topic)})`);

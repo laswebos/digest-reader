@@ -7,73 +7,61 @@
  "items": [
   {
    "idx": 0,
-   "title": "World > Bitcoin and Ethereum move up from a bad week",
+   "title": "World > Bitcoin slips to $46,411 and ether to $1,541",
    "section": "World",
-   "cat": "",
-   "text": "Bitcoin trades near $46,900, up about 2.3% in 24 hours. Ethereum is near $1,560, up about 2.4%. Solana leads the top ten with about +3.6%. The fear and greed index is at 12, which is \"extreme fear\". Bitcoin is still down 20.7% in seven days and 37.2% in 30 days. Source: [SatoABC market report](https://www.satoabc.com/topics/market-reports/crypto-market-report-2026-12-20), [0x News brief](https://0xzx.com/en/brief/2026-12-20)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin traded at $46,411, down 0.66%, and ether at $1,541, down 1.05%. Source: [WorldTech, 20 Dec](https://worldtech.news/daily/2026-12-20)."
   },
   {
    "idx": 1,
-   "title": "World > Japan raised rates to a 31-year high, and Bitcoin still went up",
+   "title": "World > CryptoQuant's chief says bitcoin waits for a stock-market bottom",
    "section": "World",
-   "cat": "",
-   "text": "Japan raised interest rates to the highest level in 31 years. Bitcoin fell below $45,000 in the middle of the week, then recovered. Traders are watching crypto flows more than rate news right now. Source: [Cointelegraph](https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "CryptoQuant's chief executive said bitcoin is waiting for the S&P 500 to find its macro bottom before it can recover. Source: [WorldTech, 20 Dec](https://worldtech.news/daily/2026-12-20)."
   },
   {
    "idx": 2,
-   "title": "World > Three DeFi projects lost money in one weekend, and all had audits",
+   "title": "World > The EU bans dealings with seven Russian crypto firms",
    "section": "World",
-   "cat": "",
-   "text": "Gala Games lost about $4.5 million from a bridge. Panoptic lost 351,024 USDC from its V2 markets on 18 December. EVAA lost about $1.21 million on 19 December: the attacker put in $90 of collateral and borrowed $1.21 million. All three had passed security audits. Source: [The Block on Gala](https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215), [The Block on Panoptic and EVAA](https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225).\n\nAave may pay up to $53 million from its treasury to cover old bad debt from the Kelp exploit in April. Source: [Cointelegraph](https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt)."
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The European Union banned transactions with seven Russian crypto firms in a new sanctions sweep. Source: [WorldTech, 20 Dec](https://worldtech.news/daily/2026-12-20)."
   },
   {
    "idx": 3,
-   "title": "World > USD1 stablecoin supply fell by half in two months",
+   "title": "World > A court gives the wife of Bitcoin Pharaoh 30 days to hand over keys",
    "section": "World",
-   "cat": "",
-   "text": "USD1, the stablecoin linked to World Liberty Financial, fell from about $4.05 billion to about $2 billion since mid-October. That is a drop of about 51%, per DefiLlama. Justin Sun said on X that holding USD1 \"is simply not safe\", because the issuer can freeze funds. World Liberty CEO Zach Witkoff called him a \"serial liar\". Source: [The Block](https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171)."
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "A court gave the wife of the man known as Bitcoin Pharaoh 30 days to surrender crypto keys and recovery phrases before her release. The court must check the keys first. Source: [WorldTech, 20 Dec](https://worldtech.news/daily/2026-12-20)."
   },
   {
    "idx": 4,
-   "title": "World > US regulator opens the door to tokenized shares",
+   "title": "World > US prosecutors seek to keep $1 million in crypto after a 401(k) scam",
    "section": "World",
-   "cat": "",
-   "text": "The SEC staff sent a no-action letter. It lets Equiniti and Bullish turn normal company shares into tokens. In simple words: shares could trade on crypto rails. Source: [The Block](https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203)."
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "US federal prosecutors are seeking civil forfeiture of about $1 million in seized crypto after a scam that hit a man's 401(k) retirement account. Source: [WorldTech, 20 Dec](https://worldtech.news/daily/2026-12-20)."
   },
   {
    "idx": 5,
-   "title": "World > Networks rush to add protection against quantum computers",
-   "section": "World",
-   "cat": "",
-   "text": "Canton turned on post-quantum signatures 11 days after it started the rollout. Bittensor added them with an emergency kill switch. Ethereum developers dropped 20 other proposals to focus on this work. Base and Arbitrum both plan upgrades for 2027. Source: [The Block](https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221), [Decrypt](https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027).\n\nBitcoin developers published a revised quantum plan called Waystone. They removed the \"Tripwire\" part after community criticism. Source: [The Block](https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053).\n\nTwo old Bitcoin wallets moved coins after 15 years: about $92 million and about $23 million. There is no sign yet that the owner sold. Source: [Decrypt](https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy)."
-  },
-  {
-   "idx": 6,
-   "title": "MENA > Dubai gives WhiteBIT an exchange licence",
+   "title": "MENA > No crypto news from the region on 20 December",
    "section": "MENA",
    "cat": "",
-   "text": "VARA granted an exchange services licence to WhiteBIT's UAE company, WB Fintech Development FZE. The register lists it as active, reference VL/26/12/002, issued 9 December 2026. The licence covers retail clients, qualified investors and institutions. WhiteBIT also applied for a custody licence. It plans to open a Dubai office and start services in early 2027. Source: [dzgnt](https://dzgnt.web.id/en/whitebit-secures-vara-exchange-licence-dubai-2027-launch)."
-  },
-  {
-   "idx": 7,
-   "title": "MENA > Bitget also gets a VARA exchange licence",
-   "section": "MENA",
-   "cat": "",
-   "text": "VARA issued the licence to Bitget's local company, BTGT MENA FZE, on 16 December. The register reference is VL/26/12/003. Bitget will build a MENA innovation hub in Dubai. It has not set a launch date for its UAE platform. Source: [Decentronist](https://decentronist.com/2026/12/18/dubai-grants-bitget-an-exchange-license-uae-platform-launch-date-remains-open/).\n\nIn total, VARA has 63 active licences, and 17 of them include exchange services, as of 17 December. Source: [bitcoin.ae licence list](https://bitcoin.ae/licence/)."
-  },
-  {
-   "idx": 8,
-   "title": "MENA > DIFC brings in new stablecoin rules from 1 January 2027",
-   "section": "MENA",
-   "cat": "",
-   "text": "The DFSA approved the changes on 15 December 2026. From 1 January 2027, a stablecoin must hold reserves only in the currency it is pegged to, or in assets in that currency. The rules also remove the \"privacy token\" definition and widen the \"investment token\" definition to cover tokenized securities and derivatives. Source: [Garant Consulting](https://garant.consulting/en/news/dfsa-crypto-stablecoin-rules-jan-2027/)."
-  },
-  {
-   "idx": 9,
-   "title": "MENA > ADGM says tokenization is a 2027 priority",
-   "section": "MENA",
-   "cat": "",
-   "text": "ADGM's regulator said tokenization is a strategic priority for 2027. It already has rules for stablecoins and fiat-referenced tokens, and it will issue more guidance on tokenized digital securities. Source: [FINTECH.TV](https://cms.fintech.tv/adgm-says-tokenization-is-a-strategic-priority-for-2027/).\n\nLocal bank Mashreq started crypto trading inside its app for UAE customers. Source: [Finance Magnates](https://cryptoattention.com/cluster/mashreq-launches-in-app-crypto-trading-for-uae-customers-1735266)."
+   "cats": [],
+   "text": "No MENA crypto story met the digest rules for this day. The regional market news is in the finance issue. Source: [The Edge, 20 Dec](https://edgeconsultancykw.com/middle-east-market-wrap-20-december-2026/)."
   }
  ]
 }

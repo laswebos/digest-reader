@@ -104,12 +104,13 @@ for (const topic of TOPICS) {
     const items = extractItems(html, { topic, date });
     items.forEach((it, idx) => {
       const domains = domainsOf(it.text);
+      const cats = Array.isArray(it.cats) && it.cats.length ? it.cats : it.cat ? [it.cat] : [];
       searchItems.push({
         date,
         topic,
         idx,
         title: it.title,
-        ...(it.cat ? { cat: it.cat } : {}),
+        ...(cats.length ? { cat: cats[0], cats } : {}),
         ...(it.section ? { section: it.section } : {}),
         ...(domains.length ? { domains } : {}),
         text: it.text,
@@ -134,9 +135,13 @@ for (const topic of TOPICS) {
         lastSection = sec;
         if (sec) md.push("", `## ${sec}`, "");
       }
-      md.push(`### ${idx + 1}. ${it.title.replace(/^\d+[.)]\s+/, "")}${it.cat ? " `" + it.cat + "`" : ""}`, "");
+      const cats = Array.isArray(it.cats) && it.cats.length ? it.cats : it.cat ? [it.cat] : [];
+      md.push(
+        `### ${idx + 1}. ${it.title.replace(/^\d+[.)]\s+/, "")}${cats.length ? " `" + cats.join(", ") + "`" : ""}`,
+        ""
+      );
       if (it.section) md.push(`- Section: ${it.section}`);
-      if (it.cat) md.push(`- Category: ${it.cat}`);
+      if (cats.length) md.push(`- Category: ${cats.join(", ")}`);
       md.push("", it.text || "No text.", "");
     });
     writeFileSync(join("public/data/md", topic, `${date}.md`), md.join("\n").trim() + "\n");
@@ -154,6 +159,7 @@ for (const topic of TOPICS) {
             title: it.title,
             section: it.section,
             cat: it.cat || "",
+            cats: Array.isArray(it.cats) && it.cats.length ? it.cats : it.cat ? [it.cat] : [],
             text: it.text,
           })),
         },
@@ -477,7 +483,8 @@ writeFileSync("public/data/sources.json", JSON.stringify(sourcesFile, null, 1));
 const catCounts = new Map();
 const sectionSet = new Set();
 for (const it of searchItems) {
-  if (it.cat) catCounts.set(it.cat, (catCounts.get(it.cat) || 0) + 1);
+  const cats = Array.isArray(it.cats) && it.cats.length ? it.cats : it.cat ? [it.cat] : [];
+  for (const c of cats) catCounts.set(c, (catCounts.get(c) || 0) + 1);
   if (it.section) sectionSet.add(it.section);
 }
 const dates = Object.keys(days).sort();

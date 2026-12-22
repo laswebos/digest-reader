@@ -1,16 +1,13 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hardware digest — 11 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}h3{font-size:17px;margin:1.2em 0 .3em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
-<h1>Hardware digest — 11 Dec 2026</h1>
-<p>Only your devices: Echo Show 5 and 8 (2nd gen, LineageOS) and your two Keenetic routers.</p>
-<h2>Echo Show 5 and 8 (cronos, athena)</h2>
-<h3>1. New Kiosk Satellite build for the Show 8 adds Bluetooth audio</h3>
-<p>The athena image 2026.12.3 came out on 8 December. Phones can now play sound to the Show over Bluetooth. Before, the link worked but gave no sound. (<a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/athena-2026.12.3">Kiosk Satellite releases</a>)</p>
-<h3>2. Show 5 build fixes a restart bug</h3>
-<p>The cronos image 2026.12.2, from 5 December, fixes a kernel crash in the driver for the microphones. That crash could restart the Show. (<a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/cronos-2026.12.2">Kiosk Satellite releases</a>)</p>
-<p>No new unlock tool version and no new Fire OS block reported today.</p>
-<h2>Keenetic Giga (KN-1011) and Sprinter (KN-3710)</h2>
-<h3>3. KeeneticOS 5.2.1 closes an IPv6 filter hole</h3>
-<p>KeeneticOS 5.2.1 came out on 8 December for both routers. It fixes CVE-2026-139281, a kernel flaw that let IPv6 traffic pass around your filters. It also blocks file uploads to some folders and fixes a login fault with the SSTP VPN server. (<a href="https://support.keenetic.ua/giga/kn-1011/en/9134-latest-preview-release.html">Giga KN-1011 notes</a> · <a href="https://support.keenetic.com/sprinter/kn-3710/en/13061-latest-preview-release.html">Sprinter KN-3710 notes</a>)</p>
-<h2>Watch next</h2>
-<p>If you run IPv6 on the mesh, update both routers. The hole is in the kernel, so a filter rule cannot stop it.</p>
-</body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My hardware digest — 11 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}code{font-size:.95em}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body><h1>My hardware digest — 11 Dec 2026</h1>
+<p>Backfill issue. Short daily news about your own hardware. Only your devices and their mods.</p>
+<h3>1. <span class="cat">Firmware</span> techo5 v1.6.73 lets add-ons bring their own wake words</h3>
+<p>Version 1.6.73 came out at 10:03 UTC on 11 December. An add-on can now bring wake words of its own through a new wake.detect capability, shown in bold when you install it. The words appear in the wake word lists in Home Assistant, on the screen and on the setup page. A wake it hears starts a turn the same way TECHO5's own word does. TECHO5's stop word stays its own. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.73">techo5 v1.6.73</a>.</p>
+<h3>2. <span class="cat">Firmware</span> techo5 v1.6.73 lets you add your own certificate authority</h3>
+<p>You can paste a certificate authority on the setup page under Network. The device then trusts servers it signed for its own HTTPS connections: Home Assistant, Music Assistant, video streams, the wake clip trainer and Tailscale. Updates keep to the public certificates. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.73">techo5 v1.6.73</a>.</p>
+<h3>3. <span class="cat">Fix</span> A quick answer no longer loses its first word</h3>
+<p>In v1.6.73, when Home Assistant asks a question back, the follow-up turn opens as the question finishes sounding. Before, a quick answer could be cut: a German "ausschalten" was heard as "Schalte". Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.73">techo5 v1.6.73</a>.</p>
+<h3>4. <span class="cat">Fix</span> The device keeps the Wi-Fi network you chose last</h3>
+<p>Saved Wi-Fi networks now keep the last network you chose instead of falling back to an older one at the same priority. Installers put the network given with --wifi first. A device updated from an earlier version keeps its old order until you pick your network once more on the setup page. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.73">techo5 v1.6.73</a>.</p>
+<h3>5. <span class="cat">Firmware</span> Weather line moves to spare the screen</h3>
+<p>The weather line on the clock screen now moves a few pixels with the clock, so it no longer sits on the same pixels for hours. The change targets image retention on the panel. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.73">techo5 v1.6.73</a>.</p>

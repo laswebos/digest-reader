@@ -1,37 +1,49 @@
 {
  "topic": "hardware",
  "date": "2026-12-14",
- "title": "Hardware digest — 14 Dec 2026",
+ "title": "My hardware digest — 14 Dec 2026",
  "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-14&topic=hardware",
  "source": "/data/hardware/2026-12-14.html",
  "items": [
   {
    "idx": 0,
-   "title": "Echo Shows > techo5 v1.6.75 is out, released 13 December.",
-   "section": "Echo Shows",
-   "cat": "",
-   "text": "techo5 v1.6.75 is out, released 13 December. This build is for the Show 5 and Show 8 images both. It fixes Wi-Fi: a network join that finishes at the last moment now stays, and a link that joined and then dropped no longer shows as a wrong password ([source](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.75))."
+   "title": "techo5 v1.6.75 shows an add-on's page at once",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The current build is v1.6.75, published at 15:41 UTC on 13 December. A page that an add-on puts up in answer to a voice request, such as a picker list for a voice search, now comes up at once. The turn screen's picture and captions draw over it, and taps go to the page. A follow-up question asked straight after also draws over it. A page you open by hand behaves as before. Source: [techo5 v1.6.75](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.75)."
   },
   {
    "idx": 1,
-   "title": "Echo Shows > Setup page fixes in the same release.",
-   "section": "Echo Shows",
-   "cat": "",
-   "text": "Setup page fixes in the same release. Turning off HTTPS on the setup page now sends the browser to the plain page, and the firewall guard for tailnet-only access is rebuilt if its chain is emptied ([source](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.75))."
+   "title": "Add-ons can now tell when the device needs the speaker",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "A new audio.state message tells an add-on that plays its own sound when the device needs the speaker: during a call, other music, a voice request or an alarm. The add-on can then pause or carry on. Source: [techo5 v1.6.75](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.75)."
   },
   {
    "idx": 2,
-   "title": "Echo Shows > No new amonet or LineageOS release for cronos or athena today.",
-   "section": "Echo Shows",
-   "cat": "",
-   "text": "No new amonet or LineageOS release for cronos or athena today. The newest Kiosk Satellite Edition images are still 2026.12.3, from 8 December ([source](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases))."
+   "title": "The login banner shows kernel, temperature and muted microphones",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The banner on the setup page now shows the kernel, the CPU temperature, whether the microphones are muted, the boot slot and a warning when the device runs a trial kernel. Source: [techo5 v1.6.75](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.75)."
   },
   {
    "idx": 3,
-   "title": "Keenetic > No changes today.",
-   "section": "Keenetic",
-   "cat": "",
-   "text": "No changes today. The newest KeeneticOS is still 5.2.1, released 8 December. It fixes the CVE-2026-139281 kernel bug that let IPv6 traffic skip filtering ([source](https://support.keenetic.ua/hero/kn-1011/en/9188-latest-development-release.html))."
+   "title": "Fixes for Wi-Fi joins and the new setup page security",
+   "section": "",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "A Wi-Fi join that finishes at the last moment is now kept, and a link that joined and then dropped no longer reads as a wrong password. Turning setup page HTTPS off now sends the browser to the plain page instead of a broken connection. The tailnet-only guard is rebuilt if its firewall chain is emptied. Source: [techo5 v1.6.75](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.75)."
   }
  ]
 }

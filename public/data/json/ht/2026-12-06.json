@@ -1,0 +1,25 @@
+{
+ "topic": "ht",
+ "date": "2026-12-06",
+ "title": "HT project digest — 6 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-06&topic=ht",
+ "source": "/data/ht/2026-12-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance USDⓈ-M futures: no new entry",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Nothing is dated 6 December in the change log. Source: [Binance change log](https://developers.binance.com/docs/derivatives/usds-margined-futures/change-log). What it means for HT: No work on the order code today."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit V5: no new entry",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The changelog still ends at 16 December 2025. Source: [Bybit V5 changelog](https://bybit-exchange.github.io/docs/changelog/v5). What it means for HT: Copy trading needs no change."
+  }
+ ]
+}

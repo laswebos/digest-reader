@@ -1,0 +1,49 @@
+{
+ "topic": "hardware",
+ "date": "2026-12-08",
+ "title": "My hardware digest — 8 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-08&topic=hardware",
+ "source": "/data/hardware/2026-12-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "techo5 v1.6.67 makes skins into packs",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Version 1.6.67 came out at 00:19 UTC on 8 December. Every skin is now a pack of colours, fonts, card corners, gradients, textures, outlines, shadows and a background picture or slideshow. Each pack must reach a 4.5:1 contrast ratio before it is used. The ten existing skins became packs, and a new one, Field notes, was added. A Show with a camera can now join Wi-Fi from a QR code on a phone. A weekly trim runs at night while the device is idle to keep the eMMC fast and spread its wear. Auto-brightness now waits three seconds before following a darker room, so a reaching hand no longer dims the screen. Source: [techo5 v1.6.67](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.67)."
+  },
+  {
+   "idx": 1,
+   "title": "techo5 v1.6.68 joins Home Assistant's second wake-word check",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Version 1.6.68 came out at 03:06 UTC. With the Home Assistant 2026.12 next-generation voice preview and the Voice Support app, the device sends the two seconds before a wake word so Home Assistant can check the word again. A wake that was not the word ends quietly. When several satellites hear one wake word, the one that heard it most clearly answers. You set nothing on the device. Home Assistant asks for this only when every wake word on the device is one the app checks: Okay Nabu, Hey Jarvis and Hey Mycroft today. Source: [techo5 v1.6.68](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.68)."
+  },
+  {
+   "idx": 2,
+   "title": "techo5 v1.6.69 lets add-ons take the home screen",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Version 1.6.69 came out at 23:32 UTC. An add-on can now offer its page as the home screen. Pick it at the end of Clock style as \"Name (Add-on)\". Alarms, timers, calls, announcements, Now Playing and night still cover it, and Classic returns if the add-on stops. Add-ons can draw picture layouts with buttons and text, and control the built-in radio. An add-on you allow can listen to the room through the wake word microphone; a small mic mark shows while it listens. Add-ons can also shape sound with up to five filters, and the first one is an EQ add-on with three mid bands. Source: [techo5 v1.6.69](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.69)."
+  },
+  {
+   "idx": 3,
+   "title": "Wi-Fi fix for the Show 5 and Show 8 1st gen in v1.6.69",
+   "section": "",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Version 1.6.69 also fixes the Wi-Fi driver on the Show 5 1st gen, Show 5 2nd gen and Show 8 1st gen. The driver ran a Wi-Fi Direct side that nearby phones flooded with sharing traffic; the developers reproduced it with an iPhone's AirDrop, and Android's Nearby Share and Quick Share send the same frames. The driver now runs without that side. The sign-in hotspot still works, but tapping Sign in switches the driver back first and leaves the device offline for about 15 seconds. Source: [techo5 v1.6.69](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.69)."
+  }
+ ]
+}

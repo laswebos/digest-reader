@@ -1,0 +1,67 @@
+{
+ "topic": "ai",
+ "date": "2026-12-05",
+ "title": "AI coding digest — 5 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-05&topic=ai",
+ "source": "/data/ai/2026-12-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "MCP reference servers fix 32 security advisories",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The reference MCP servers released v2.7.0, a security update that fixes 32 advisories: five critical, 11 high, nine medium and seven low. Twenty are in mcp-server-git, now 2026.12.5, including all five critical ones. A cloned repository's own Git settings, such as gpg.program or submodule filters, could make git_add, git_merge or git_branch run programs. Symlink tricks could read or write outside the repository folder. The release asks users to upgrade. Source: [MCP reference servers v2.7.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0), [ToolTrail, 5 Dec](https://tooltrail.dev/tools/mcp-reference-servers)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenCode 2.4.5 keeps MCP tools through a reconnect",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenCode v2.4.5 keeps MCP tools available when a server drops and reconnects them on the next call. It adds a click-to-answer question interface in Desktop and a Run now button for timer automations. Source: [OpenCode v2.4.5](https://github.com/anomalyco/opencode/releases/tag/v2.4.5), [ToolTrail, 5 Dec](https://tooltrail.dev/new)."
+  },
+  {
+   "idx": 2,
+   "title": "A minimal harness beats Codex and Claude Code in a Microsoft study",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Microsoft Research described Freehand, a bare agent harness. The model gets one bash tool, a prompt of about 200 words and control over its own context. The paper reports higher scores than Codex and Claude Code at about half the cost with frontier models. Source: [AI News on X, 5 Dec](https://ai-on-x.takushio2525.com/en/articles/20261205-microsoft-freehand-minimal-agent-harness/)."
+  },
+  {
+   "idx": 3,
+   "title": "Flutter publishes agent plugins for four coding tools",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The Flutter team released official agent plugins that bundle the Dart and Flutter MCP server, curated Flutter and Dart skills, and rules. Each plugin installs with a command or two in Claude Code, Codex, Cursor or Antigravity. Source: [AI News on X, 5 Dec](https://ai-on-x.takushio2525.com/en/articles/20261205-flutter-official-agent-plugins/)."
+  },
+  {
+   "idx": 4,
+   "title": "A tip to cut Claude Code usage: move fixed steps into scripts",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "A tip shared on X says Claude Code skills waste usage when Claude runs steps that never change. Anthropic's skill-writing guide recommends putting those steps in a bundled script and keeping SKILL.md short. Source: [AI News on X, 5 Dec](https://ai-on-x.takushio2525.com/en/articles/20261205-claude-skills-offload-to-scripts/)."
+  },
+  {
+   "idx": 5,
+   "title": "LocalAI v5.2.0 adds agent automations",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "LocalAI v5.2.0, the self-hosted model server, adds an Agents to Automations feature. It chains agents and add-ons into workflows started by a webhook, a schedule, an event or an incoming file, with branches, loops and a run history. Approval before a step sends or deletes something is off by default. Source: [LocalAI v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0), [ToolSift, 5 Dec](https://toolsift.ai/new/)."
+  }
+ ]
+}

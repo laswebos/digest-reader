@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-12-05",
+ "title": "AI models and offers digest — 5 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-05&topic=models",
+ "source": "/data/models/2026-12-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kimi K2.6 input rose 46.2%",
+   "section": "",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Input went from $0.65 to $0.95, up 46.2%. Output went from $3.41 to $4.00, up 17.3%. Cached input went from $0.15 to $0.16. Source: [AgentCostHub price changes, November to December](https://agentcosthub.com/reports/llm-api-price-changes-nov-dec-2026/)."
+  },
+  {
+   "idx": 1,
+   "title": "Nova 2 Lite rose 10%",
+   "section": "",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Input went from $0.30 to $0.33 and output from $2.50 to $2.75, both up 10%. Source: [AgentCostHub price changes, November to December](https://agentcosthub.com/reports/llm-api-price-changes-nov-dec-2026/)."
+  }
+ ]
+}

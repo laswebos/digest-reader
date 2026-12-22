@@ -1,0 +1,67 @@
+{
+ "topic": "ai",
+ "date": "2026-12-03",
+ "title": "AI coding digest — 3 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-03&topic=ai",
+ "source": "/data/ai/2026-12-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code ships 2.1.335 and 2.1.336 on the same day",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.335 came out at 00:17 UTC. It adds claude mcp add --web, which adds a remote MCP server as a claude.ai connector from the terminal on paid plans. It also adds /claude-api harness-audit, which finds agent wrapper code written for older models and proposes fixes as a diff. A new Interrupt hook fires when a turn is interrupted. Version 2.1.336 came out at 20:16 UTC. It applies hooks and a status line from an organization managed in Anthropic's Enterprise Admin Console, and it adds base URL support on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft platforms. It also fixes a delay of up to 25 seconds before tools from HTTP MCP servers appear. Source: [Claude Code v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335), [Claude Code v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336), [Agent Tools Today, 4 Dec](https://munderdiffl.in/blog/agent-tools-today-2026-12-04)."
+  },
+  {
+   "idx": 1,
+   "title": "GitHub Copilot code review uses several cheaper reviewers",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "GitHub explained how its Copilot reviewer works. It runs several cheaper reviewers side by side, on models from different companies, because each model has its own blind spots. The findings are merged into one review. A vote shows only problems that enough reviewers flag. A slower path sends every finding to another agent, which checks it against the code. Source: [GitHub blog, 3 Dec](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)."
+  },
+  {
+   "idx": 2,
+   "title": "Berkeley benchmark: Claude Opus 5.5 rebuilds 28 of 48 papers",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "FrontierCS 2 removes the key contribution from each of 48 published computer science papers. An agent gets five hours, with no network, to write it back well enough to beat the authors' released code. Claude Opus 5.5 in Claude Code passed 28 of 48. Gemini 4 Carbon and Argon passed 26 each. Below the top eight models, nothing passed more than 11. Source: [arXiv, FrontierCS 2](https://arxiv.org/abs/2610.29932), [AIToolsRecap, 3 Dec](https://aitoolsrecap.com/Blog/ai-news-december-03-2026)."
+  },
+  {
+   "idx": 3,
+   "title": "GitHub trending: Claude-BugHunter adds 1,595 stars",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "elementalsouls/Claude-BugHunter added 1,595 stars in a day to reach 33,585. It is a Claude Code skill bundle for bug bounty and red-team work. obra/superpowers came next; it gives coding agents a development method that starts with requirements and a plan. firecrawl, which lets agents search and read the web, was third. Source: [Global Tech Pulse, 3 Dec](https://darkpulse.kr/2026/12/03/github-trending-claude-bughunter-superpowers-firecrawl)."
+  },
+  {
+   "idx": 4,
+   "title": "Gemini CLI preview gets Windows and security patches",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Google shipped Gemini CLI v0.73.0-preview.2 and a nightly build on 3 December. The patch release adds Windows fixes and security fixes. Source: [DigIntoAI, 3 Dec](https://digintoai.com/en/articles/four-ai-coding-clis-ship-early-december-updates-claude-code-v2-1-335-opencode-v2-c75f24001d99)."
+  },
+  {
+   "idx": 5,
+   "title": "Hacker News: Anthropic and OpenAI should release their internal models",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "A Hacker News thread discussed an essay by Dwarkesh Patel. He argues against a gap between the models labs run internally and the models they ship to the public. Source: [aiBytes, 3 Dec](https://aibytes.io/2026-12-03)."
+  }
+ ]
+}

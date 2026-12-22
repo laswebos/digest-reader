@@ -1,0 +1,35 @@
+{
+ "topic": "ht",
+ "date": "2026-12-01",
+ "title": "HT project digest — 1 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-01&topic=ht",
+ "source": "/data/ht/2026-12-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance USDⓈ-M futures: no new change log entry",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Nothing is dated 1 December in the change log, so no field, tick size or endpoint changed on the order side. Source: [Binance change log](https://developers.binance.com/docs/derivatives/usds-margined-futures/change-log). What it means for HT: No work on the order code today."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit V5: no new entry",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The public changelog still ends at 16 December 2025 with SBE Level 50 for futures. Source: [Bybit V5 changelog](https://bybit-exchange.github.io/docs/changelog/v5). What it means for HT: Spot copy trading needs no change."
+  },
+  {
+   "idx": 2,
+   "title": "WordPress 7.2 release candidate 4 is out",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The fourth release candidate for 7.2 is public and the final release is close. The dashboards run custom PHP templates, so test the upgrade on a copy first. Source: [WordPress news, 1 Dec](https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/). What it means for HT: Plan a test upgrade of the dashboards this week."
+  }
+ ]
+}

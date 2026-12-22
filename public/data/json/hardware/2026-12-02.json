@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-12-02",
+ "title": "My hardware digest — 2 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-02&topic=hardware",
+ "source": "/data/hardware/2026-12-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "techo5 v1.6.59 lets a graphical add-on take the full screen",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "techo5 v1.6.59 came out on 2 December. With your consent, an add-on that has the panel capability can run its own display server full screen on DRM/KMS or /dev/fb0. It can be started by a tap or from Home Assistant. TECHO5 forwards calibrated touches and mixes 48 kHz stereo audio through its volume, ducking, quiet hours and Bluetooth output. Source: [techo5 v1.6.59](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.59)."
+  },
+  {
+   "idx": 1,
+   "title": "techo5 v1.6.60 adds Bluetooth game controllers and a filesystem check",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "techo5 v1.6.60 came out later the same day. The Echo Show 5 and Show 8 kernels now support classic and Bluetooth LE game controllers, with force feedback. The boot scripts check the /data filesystem with e2fsck before mounting it and log any repair. Home Assistant gets a filesystem_errors sensor and a Check filesystem and reboot button. The release also adds custom clock fonts and night-light brightness control. Source: [techo5 v1.6.60](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.60)."
+  }
+ ]
+}

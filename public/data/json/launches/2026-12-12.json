@@ -1,0 +1,109 @@
+{
+ "topic": "launches",
+ "date": "2026-12-12",
+ "title": "Startups and product launches digest — 12 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-12&topic=launches",
+ "source": "/data/launches/2026-12-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Exa Labs raises $500 million in a Series D round",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Exa Labs raised $500 million in a Series D round led by Menlo Ventures, to build search over all world information. Source: [Founder Bureau, week of 7 Dec](https://founderbureau.com/funding/week/2026-w50)."
+  },
+  {
+   "idx": 1,
+   "title": "Rogo raises $400 million in a Series E round",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Rogo raised $400 million at a $3.75 billion valuation, with Bessemer Venture Partners and General Catalyst as co-leads. The company builds AI tools for finance work. Source: [Presspool AI, week of 7 Dec](https://presspool.ai/ai-startup-funding/week-of-2026-12-07)."
+  },
+  {
+   "idx": 2,
+   "title": "Overland AI raises $360 million in a Series A round",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Overland AI raised $360 million in a Series A round led by Benchmark, to expand production of software for military ground vehicles. Source: [Founder Bureau, week of 7 Dec](https://founderbureau.com/funding/week/2026-w50)."
+  },
+  {
+   "idx": 3,
+   "title": "Karman Industries raises $320 million for data centre power",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Karman Industries raised $320 million in a Series B round led by Interlagos and Riot Ventures, to raise output of its power hardware for data centres. Source: [Founder Bureau, week of 7 Dec](https://founderbureau.com/funding/week/2026-w50)."
+  },
+  {
+   "idx": 4,
+   "title": "Mecka raises $126 million and reaches a $14 billion value",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Mecka raised $126 million in a Series C round led by Lightspeed Ventures, which valued it at $14 billion, two months after its last round. The company collects data for robots. Source: [Founder Bureau, week of 7 Dec](https://founderbureau.com/funding/week/2026-w50)."
+  },
+  {
+   "idx": 5,
+   "title": "Uber puts $125 million into Brazil's Mottu",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Uber invested $125 million in Mottu, a Brazilian motorbike rental company, which makes it a unicorn. Source: [Founder Bureau, week of 7 Dec](https://founderbureau.com/funding/week/2026-w50)."
+  },
+  {
+   "idx": 6,
+   "title": "ZaiNar raises $190 million to locate robots and equipment",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "ZaiNar raised $190 million at a $3.5 billion value, with Steve Jurvetson and IfMagic Ventures as co-leads. Its system finds robots and equipment using existing 5G and Wi-Fi signals. Source: [Genztech funding tracker, Dec 2026](https://genztech.blog/funding-tracker/2026-12/)."
+  },
+  {
+   "idx": 7,
+   "title": "DatologyAI raises $100 million for AI training data",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "DatologyAI raised $100 million in a Series B round led by Bain Capital Ventures and New Enterprise Associates. Source: [Presspool AI, week of 7 Dec](https://presspool.ai/ai-startup-funding/week-of-2026-12-07)."
+  },
+  {
+   "idx": 8,
+   "title": "Prime Intellect raises $130 million",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Prime Intellect raised $130 million in a Series A round on 12 December for decentralised AI training. Source: [Just Raised, week of 7 Dec](https://justraised.io/all-rounds/week/2026-12-07)."
+  },
+  {
+   "idx": 9,
+   "title": "Allen AI releases Molmo 3 as an open model",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Allen AI released Molmo 3, an open vision and language model with open weights, code and data. Source: [AI.info, 12 Dec](https://ai.info/news/ai2-molmo-3-spatial-understanding-open-vision-model)."
+  }
+ ]
+}

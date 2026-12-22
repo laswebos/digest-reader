@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-12-14",
+ "title": "AI models and offers digest — 14 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-14&topic=models",
+ "source": "/data/models/2026-12-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "DeepSeek V4.1 Flash 1214 adds computer use",
+   "section": "",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "DeepSeek published a new checkpoint of V4.1 Flash with text, vision and computer use. It is live on the web, the app and the API under the same deepseek-flash name, and billed at the Flash price. Weights are open under MIT. DeepSeek reports 61.1 on Terminal Bench 4.1, 83.3 on OSWorld V2.1 and 65.7 on THU-ResearchMath, its own figures. The model was trained on NVIDIA and Ascend 950DT chips. Source: [DeepSeek API changelog, 14 Dec](https://api-docs.deepseek.com/news/news261214), [BenchLM model page](https://benchlm.ai/models/deepseek-v4-1-flash-1214)."
+  }
+ ]
+}

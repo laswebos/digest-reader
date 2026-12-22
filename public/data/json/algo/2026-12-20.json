@@ -7,45 +7,61 @@
  "items": [
   {
    "idx": 0,
-   "title": "Copy trading: your delay is 15 ms, the broker's is 243 to 866 ms",
+   "title": "AI agents on a trading desk: what the move takes in people and money",
    "section": "",
    "cat": "",
-   "text": "Study, 19 December. Quantex split the time to open a copied trade on three live follower accounts, over 126 orders. Their own side took a median of 15 to 16 ms. The broker took a median of 243 ms at the fastest broker, and 827 ms and 866 ms at the other two. On the account at the same broker as its master, the follower's fill matched the master's price on all 38 orders. Source: [Quantex Research, latency breakdown](https://quantex.com.sg/research/copy-latency-breakdown/)."
+   "cats": [],
+   "text": "What it took to put AI agents on the engineering pipelines of a $2 billion hedge fund: the people and the cost, the specs and tests, and a loss budget for the first week. Source: [Electronic Trading Hub, 20 Dec](https://electronictradinghub.com/ai-agents-trading-desk-people-and-money/)."
   },
   {
    "idx": 1,
-   "title": "20 machine learning models cannot call Bitcoin's next day",
+   "title": "exact simulation of the SABR model, 24 years on",
    "section": "",
    "cat": "Paper",
-   "text": "Paper (arXiv:2612.18797). The authors tried 20 models on 81,393 hourly Binance bars, with 25 price, volatility and order-flow features. Tuned on 2019 to 2022, then run once on 2023 to 2026: test AUC came out between 0.49 and 0.54, and no model beat a constant forecast on log loss. The same features do better at 1 hour and 4 hours, with AUC 0.54 to 0.56. Funding rate, ETH and open interest added nothing. Source: [arXiv 2612.18797](https://arxiv.org/abs/2612.18797)."
+   "cats": [
+    "Paper"
+   ],
+   "text": "SABR was published in 2002, but exact simulation for the general case, with beta not equal to 1 and rho not equal to 0, stayed open. The paper gives a complete method: it builds the Fourier-Laplace transform of the conditional distribution, solves a second-order linear ODE and samples exactly. It covers both absorbing and reflecting boundaries at zero and measures the error sources that earlier work ignored. Source: [arXiv, 20 Dec](https://arxiv.org/abs/2612.15979)."
   },
   {
    "idx": 2,
-   "title": "an agent that writes inspectable trading strategies",
+   "title": "quoting on a bought signal can leak it to informed traders",
    "section": "",
    "cat": "Paper",
-   "text": "Paper (arXiv:2612.17405). An agentic framework turns data into trading rules you can read. On 19 assets, its strategies beat momentum baselines on trade-level Sharpe and drawdown. Source: [arXiv 2612.17405](https://arxiv.org/abs/2612.17405)."
+   "cats": [
+    "Paper"
+   ],
+   "text": "A monopolist market maker cannot tell an informed order from a price-sensitive noise order, but can buy a signal. The paper shows a counter-intuitive result: quoting on the signal leaks information to informed traders, improves their estimate and raises adverse selection. In some cases the leak costs more than the signal earns, so the best choice is not to use it. Source: [arXiv, 20 Dec](https://arxiv.org/abs/2612.18365)."
   },
   {
    "idx": 3,
-   "title": "Liquidity leaves the book before the Fed speaks",
+   "title": "two ways to read expected returns out of financial news",
    "section": "",
-   "cat": "",
-   "text": "Study, 16 December. On Polymarket, resting bid depth within one cent on the winning contract fell from a median of 1.02 million shares, 60 to 5 minutes before the release, to 468 thousand in the last 5 minutes, and to under 900 shares in the final 1.6 seconds. Repricing was fast: the mid made half its move in 2.7 to 2.9 seconds, and 90% in 3.1 to 5.5 seconds. One side of the book then stayed empty for an hour. Source: [Rebellion Research](https://www.rebellionresearch.com/when-the-fed-speaks-liquidity-vanishes-inside-polymarkets-order-book)."
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper builds two economic embeddings for financial news: an off-the-shelf embedding and a regularised interpretable one that scores preset economic attributes. Both give short-horizon return signals that complement each other. Cash-flow news and revisions matter most for next-day returns, and earnings-text surprises predict drift beyond the numbers. Source: [arXiv, 20 Dec](https://arxiv.org/abs/2612.17923)."
   },
   {
    "idx": 4,
-   "title": "What an AI-built market maker gets fast, and what it misses",
+   "title": "a machine-checked proof next to every change in a pricing library",
    "section": "",
-   "cat": "",
-   "text": "Study, 17 December. A pipeline built to trade fast reached a median of about 70 ns from \"event arrives\" to \"quote decision\", with a 99th percentile of about 116 ns. Trade events took about 38 ns. Batched throughput ran at 12 to 15 million events per second on one core. Source: [The Order Book Edge](https://www.theorderbookedge.com/p/inside-an-ai-built-hft-market-maker)."
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors attach a Lean-checked theorem to each change in a pricing engine, stating the value, limit or bound under named assumptions, and submit it apart from the code. They ran nine changes through QuantLib end to end. Formalisation exposed two real problems: a moment-matching approximation for Asian options was really a midpoint, and an American exercise engine quietly relied on the smoothness of an interpolation boundary. Cost ran from 170,000 to 4.5 million output tokens per change. Source: [arXiv, 20 Dec](https://arxiv.org/abs/2612.16166)."
   },
   {
    "idx": 5,
-   "title": "Latency races still set the price on 18.5% of lit US equity volume",
+   "title": "separate entry and exit thresholds for range models",
    "section": "",
-   "cat": "",
-   "text": "Guide, 18 December, with November 2026 figures. Orders that arrive in less than 500 microseconds still fill 18.5% of lit equity volume. Passive orders without protection pay a sniping cost of 1.95 basis points. Sending child orders in a 20 microsecond window across three data centres cut quote fading by 61%. Routing to venues with a 350 microsecond speed bump cut the cost from 1.95 to 0.22 basis points. Source: [QuantCalcTools](https://quantcalctools.com/guides/multi-venue-latency-arbitrage-adverse-selection-math)."
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "HTARR models the high-low range with different entry and exit thresholds, so state changes depend on the path. A single threshold overstates how often the state switches. On daily S&P 500 and Taiwan index ranges, the hysteretic model cut excess switches and forecast better. Source: [arXiv, 20 Dec](https://arxiv.org/abs/2612.23520)."
   }
  ]
 }

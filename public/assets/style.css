@@ -397,7 +397,24 @@ a.btn { text-decoration: none; color: inherit; }
 .sources-bar .search-input { flex: 1; width: auto; min-width: 180px; }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }
 .health-legend { margin: 0 0 10px; }
-.tag.cat { background: #fff0d9; color: #8a4b00; margin-top: 2px; flex: none; }
+.tag.cat { background: #eef1f4; color: #5c6672; margin-top: 2px; flex: none; }
+/* Category colour by label text: green, red, orange, violet; every other label is grey. */
+.tag.cat.cat-gc { background: #e6f4ec; color: #0f7b47; }
+.tag.cat.cat-red { background: #fdeaea; color: #a01818; }
+.tag.cat.cat-orange { background: #ffedd6; color: #9a4f00; }
+.tag.cat.cat-violet { background: #efe8fd; color: #5b21b6; }
+.tag.cat.cat-teal { background: #e0f4f0; color: #0e6e66; }
+.tag.cat.cat-pink { background: #fbe8fb; color: #a21caf; }
+.tag.cat.cat-def { background: #eef1f4; color: #5c6672; }
+@media (prefers-color-scheme: dark) {
+  .tag.cat.cat-gc { background: #12331f; color: #7fd6a0; }
+  .tag.cat.cat-red { background: #3a1616; color: #f0a3a3; }
+  .tag.cat.cat-orange { background: #3a2410; color: #f5b36b; }
+  .tag.cat.cat-violet { background: #2a1f45; color: #c3a6ff; }
+  .tag.cat.cat-teal { background: #10302c; color: #66d4c6; }
+  .tag.cat.cat-pink { background: #3a1738; color: #f0a6e8; }
+  .tag.cat.cat-def { background: #242b33; color: #aab4bf; }
+}
 .item-head { flex-wrap: wrap; }
 .src { font-size: 12px; color: var(--muted); }
 .linkbtn {

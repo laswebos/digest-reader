@@ -1,40 +1,17 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tech news digest — 11 Dec 2026</title>
-<style>
-body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}
-a{color:#0b62d6}
-h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}
-h2{font-size:20px;margin:1.4em 0 .4em}
-h3{font-size:17px;margin:1.2em 0 .3em}
-p{margin:.5em 0}
-ul{margin:.5em 0;padding-left:1.3em}
-@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}
-</style>
-</head>
-<body>
-<h1>Tech news digest — 11 Dec 2026</h1>
-<p>Seven stories from the last day. Every item names its source and links to the original report.</p>
-<h2>1. Old Windows web servers are under mass attack</h2>
-<p>Attackers are hitting a new flaw in Microsoft IIS and ASP.NET. One web request can run code on the server. Microsoft fixed it on 8 Dec. By 10 Dec, Huntress counted 2,261 hacked hosts at 2,064 organizations. Some attacks installed webshells and crypto miners. Bitdefender saw ransomware attempts. Patch now, then change your ASP.NET machine keys. (<a href="https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges">SecurityWeek</a> · <a href="https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet">Huntress</a> · <a href="https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748">Unit 42</a>)</p>
-<h2>2. HashiCorp cloud service still offline after a break-in</h2>
-<p>HashiCorp found an intruder inside HCP Terraform, its hosted service for cloud setup. It shut the service down on 9 Dec. The company says its own products are safe and no releases were changed. This comes days after bad code ran in HashiCorp's build system and stole secrets. (<a href="https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W">HashiCorp status</a> · <a href="https://cybernews.com/security/admins-face-double-crisis-microsoft-terraform/">Cybernews</a>)</p>
-<h2>3. Nvidia's CEO answers questions in Congress</h2>
-<p>Jensen Huang told the Intelligence Committee that his affair with a suspected Chinese spy was "a serious personal mistake". He also said Nvidia plans to keep ownership of systems it supplies to regional clouds, not sell them. Separately, Nvidia's late filing shows 11 risk factors, up from 3, and new lawsuits over its public statements. (<a href="https://www.techmeme.com/261210/p41">CNBC via Techmeme</a> · <a href="https://www.techmeme.com/261210/p40">FT via Techmeme</a>)</p>
-<h2>4. Cloudflare must pull 1.1.1.1 out of Belgium</h2>
-<p>A Belgian court ordered Cloudflare to block pirate sites. Cloudflare says it cannot filter one country, so from 2 Jan 2027 its free DNS service will stop working for Belgian addresses. Fines would be €100,000 a day. (<a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium">Cloudflare blog</a>)</p>
-<h2>5. Plaid prepares to go public</h2>
-<p>Plaid, the company that links bank accounts to apps, hired bankers for an IPO. It could list in Q1 2027 and seek about $15B or more, up from $8B this year. Source: Wall Street Journal, paid story. (<a href="https://www.techmeme.com/261210/p53">WSJ via Techmeme</a>)</p>
-<h2>6. Nasdaq and Cboe move stocks onto the blockchain</h2>
-<p>Nasdaq plans a trading venue for tokenized stocks in Q2 2027. Cboe is working with Ondo to put its listed stocks and ETFs on chain. Both want to sell shares that settle like crypto. (<a href="https://www.techmeme.com/261210/p48">CNBC via Techmeme</a>)</p>
-<h2>7. Apple puts chatbots inside its smart display software</h2>
-<p>Apple released HomeView 27.3. It now runs third-party "conversational apps", such as ChatGPT, Claude and Gemini, on the HomeView device. (<a href="https://www.techmeme.com/261210/p47">9to5Mac via Techmeme</a>)</p>
-<h2>Worth reading</h2>
-<p>The Cloudflare post. It explains in plain words why a court order can break a free public service for a whole country.</p>
-<h2>Watch next</h2>
-<p>Patch the IIS flaw today, and change machine keys if a server may be hit. Also watch HCP Terraform: many teams cannot deploy until it is back.</p>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tech news digest — 11 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}code{font-size:.95em}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body><h1>Tech news digest — 11 Dec 2026</h1>
+<p>Backfill issue. Short daily tech news. 7 items. Each item names its source.</p>
+<h3>1. <span class="cat">Releases</span> <span class="cat">Game changer</span> OpenAI releases GPT-6.3 Astra</h3>
+<p>OpenAI released GPT-6.3 Astra in ChatGPT, Codex and the API. It handles sound and video directly instead of reading transcripts and frames. A persistent mode lets Codex work alone for hours, sometimes more than a day. API prices are unchanged. The system card rates it Critical for cybersecurity and High for biological, chemical and AI self-improvement risk. One evaluation put its misalignment risk at 88.4%, above the 80.9% of the model before it. Source: <a href="https://sixsixai.com/news/2026-12-11-ai-news">SixSix AI, 11 Dec</a>, <a href="https://theworldofai.org/ai-news/day/2026-12-11">The World of AI, 11 Dec</a>.</p>
+<h3>2. <span class="cat">Business</span> Nvidia's Huang proposes leasing systems to cloud providers</h3>
+<p>Jensen Huang, in his third appearance before US Congress in a week, proposed that Nvidia keep ownership of its newest AI systems and lease them to regional cloud providers. He said a cloud provider cannot resell systems it does not own, which would limit smuggling. Source: <a href="https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/daily-buzz-11-december-2026-bmebwrgm">City News Service, 11 Dec</a>.</p>
+<h3>3. <span class="cat">Chips</span> TSMC's November revenue rises 64%</h3>
+<p>TSMC said November revenue rose 64% from a year earlier to T$562 billion, or about $17 billion. It fell 4.3% from October. Revenue for the first 11 months rose 45% to T$5 trillion. Source: <a href="https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/daily-buzz-11-december-2026-bmebwrgm">City News Service, 11 Dec</a>.</p>
+<h3>4. <span class="cat">Business</span> DeepSeek seeks a $250 billion valuation in Shanghai</h3>
+<p>DeepSeek is seeking a valuation of about $250 billion in a Shanghai initial public offering, with documents due in early February, Reuters reported. That would be three times its valuation of a few months ago. Source: <a href="https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/daily-buzz-11-december-2026-bmebwrgm">City News Service, 11 Dec</a>.</p>
+<h3>5. Anthropic says serious AI risks are harder to rule out</h3>
+<p>Anthropic raised its own estimate of catastrophic risk, citing an unreleased internal model called Model 7. It delayed training its next big model to January. Source: <a href="https://anthropic.com/news/risk-report-updates">Anthropic, 11 Dec</a>.</p>
+<h3>6. <span class="cat">Policy</span> The CIA shares Chinese intelligence with US AI companies</h3>
+<p>The Washington Post reported that the CIA set up a unit to share top-secret intelligence with leading US AI companies. The information covers the Chinese AI industry. OpenAI and Anthropic are among the companies that receive it. Source: <a href="https://www.democracynow.org/2026/12/11/headlines">Democracy Now, 11 Dec</a>.</p>
+<h3>7. <span class="cat">Policy</span> Trump orders agencies to use AI for cyber defence</h3>
+<p>President Donald Trump ordered federal agencies to use AI in cyber defence. Source: <a href="https://www.axios.com/politics-policy/2026/12/11">Axios, 11 Dec</a>.</p>

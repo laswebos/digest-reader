@@ -1,0 +1,79 @@
+{
+ "topic": "tech",
+ "date": "2026-12-02",
+ "title": "Tech news digest — 2 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-02&topic=tech",
+ "source": "/data/tech/2026-12-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Amazon releases Ergo, a 1.1-trillion-parameter open-weight model",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Amazon released Ergo, its first frontier open-weight mixture-of-experts model. It has 1.1 trillion total parameters and 55 billion active for each token, with a 1-million-token context. Amazon put MXFP4, MXFP8 and BF16 checkpoints on Hugging Face and made the model generally available on Bedrock. It costs $1 per million input tokens and $3 per million output tokens. Amazon also showed Trainium3SR, which pairs Trainium3 with an SRAM decode chip and runs Ergo at up to 2,200 tokens a second. Source: [AWS, 2 Dec](https://aws.amazon.com/products/ergo), [Amazon, 2 Dec](https://aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)."
+  },
+  {
+   "idx": 1,
+   "title": "Google launches Gemini 4 Live and Gemini 4 Live Translate",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The new audio models replace earlier live voice models. Google says the first reply from Gemini 4 Live arrives in 0.39 seconds, more than three times faster than Gemini 3.8 Live. Translation startup time falls from 3.2 seconds to 1.83 seconds. Gemini 4 Live adds video input and adjustable thinking levels, and the models offer more than 2,000 voice presets. They will run on Google's AI glasses from 10 December. Source: [Google blog, 2 Dec](https://blog.google), [The Decoder, 2 Dec](https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate)."
+  },
+  {
+   "idx": 2,
+   "title": "Jeff Dean's Discovery Loop raises a $1.2 billion seed round",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Discovery Loop, co-founded by former Google chief scientist Jeff Dean, raised $1.2 billion in seed funding. The startup says it will speed up scientific research by automating experimental loops. Its products are not yet public. Source: [TechCrunch, 2 Dec](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed), [Axios, 2 Dec](https://axios.com/2026/12/02/discovery-loop-google-jeff-dean)."
+  },
+  {
+   "idx": 3,
+   "title": "OpenAI reverses its Cursor cutoff after a new deal with SpaceX",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI restored Cursor's access after the two companies reached a new agreement with SpaceX. Source: [TechCrunch, 2 Dec](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)."
+  },
+  {
+   "idx": 4,
+   "title": "Nvidia shows Kyber Galaxy, an AI system built to launch with SpaceX in 2027",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The compact system holds 72 Rubin GPUs and 36 Vera CPUs. Nvidia announced it at GTC in Washington, where it also said Foxconn will build some systems in Houston. Source: [Best Productivity Resources, 2 Dec](https://bestproductivityresources.com/articles/ai-and-tech-news-2-december-2026)."
+  },
+  {
+   "idx": 5,
+   "title": "OpenAI is on track to burn $45 billion in cash this year",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The Information reported that OpenAI will burn about $45 billion in 2026, about 80% more than earlier projections. The company reportedly expects to burn another $40 billion in 2027, against $35 billion of revenue in 2026. Source: [Best Productivity Resources, 2 Dec](https://bestproductivityresources.com/articles/ai-and-tech-news-2-december-2026)."
+  },
+  {
+   "idx": 6,
+   "title": "UK institute: GPT-6.2 Astra solved its hardest cyber range in all 12 runs",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "The UK AI Security Institute said GPT-6 Astra and GPT-6.2 Astra solved its Zero Energy range, a hardened network with no planted attack paths, in every one of 12 runs with safeguards off. The fastest run took 5 hours 18 minutes. The institute said the result does not reflect performance with safeguards on. Source: [UK AI Security Institute, 2 Dec](https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date)."
+  }
+ ]
+}

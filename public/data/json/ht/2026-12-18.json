@@ -1,0 +1,43 @@
+{
+ "topic": "ht",
+ "date": "2026-12-18",
+ "title": "HT project digest — 18 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-18&topic=ht",
+ "source": "/data/ht/2026-12-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bitget wins a full VARA licence in Dubai",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Bitget joins the large exchanges with a full licence in the emirate. Source: [Unlock Blockchain, 18 Dec](https://www.unlock-bc.com/en/bitget-vara-license-big-alphas-dubai). What it means for HT: Confirms the licensing path for a UAE-facing venue."
+  },
+  {
+   "idx": 1,
+   "title": "Circle opens a quantum-resistant key registry across 27 blockchains",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The registry lets issuers publish keys that resist quantum attack. Source: [Unlock Blockchain, 18 Dec](https://www.unlock-bc.com/en/circle-rolls-out-quantum-resistant-key-registry-across-27-blockchains). What it means for HT: Watch this for custody and key management choices."
+  },
+  {
+   "idx": 2,
+   "title": "Carrefour tests USDC for treasury work",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "A large retailer is testing a stablecoin for treasury. Source: [Unlock Blockchain, 18 Dec](https://www.unlock-bc.com/en/carrefour-usdc-transfer-uae-retail-treasury). What it means for HT: Retail treasury use would make stablecoin rails more normal."
+  },
+  {
+   "idx": 3,
+   "title": "Binance USDⓈ-M futures: no new entry",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Nothing is dated 18 December in the change log. Source: [Binance change log](https://developers.binance.com/docs/derivatives/usds-margined-futures/change-log). What it means for HT: No work on the order code today."
+  }
+ ]
+}

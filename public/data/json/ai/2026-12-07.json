@@ -1,0 +1,67 @@
+{
+ "topic": "ai",
+ "date": "2026-12-07",
+ "title": "AI coding digest — 7 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-07&topic=ai",
+ "source": "/data/ai/2026-12-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.339 uses about 40% less memory",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.339 came out on 7 December. Anthropic changed how the program runs, so memory and CPU use fell by about 40% and start-up is 20% faster. The program is 22% smaller. The release adds Haiku 5.5 to /model on Bedrock, Vertex and Foundry. Remote Control, /background and /fork now work in Code Mode, and Remote Control can show live output from running commands. The VS Code extension gets suggested tasks, chat find with Ctrl+F, session renaming and MCP input forms. Source: [Claude Code changelog, 7 Dec](https://code.claude.com/docs/en/changelog), [ClaudeFolio, 21 Dec](https://claudefolio.com/blog/claude-code-uses-40-percent-less-memory)."
+  },
+  {
+   "idx": 1,
+   "title": "Qwen Code 0.29.6 caps extension subagents",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Qwen Code v0.29.6 lets extension subagents declare a maxTurns limit, checked when the extension is built and enforced per turn. Hosted harness fixes close queued prompts at once when a session holder dies and reject late replies. Source: [Qwen Code v0.29.6](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6), [AIBriefs, 7 Dec](https://aibriefs.news/card/30fbfe90-df6e-4213-8248-b03028321e23)."
+  },
+  {
+   "idx": 2,
+   "title": "Anthropic replaced Git with its own system, Scion",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Anthropic replaced Git with an in-house system called Scion. Business Insider reported that daily code changes rose from about 2,500 in May to 30,401. Source: [Calathea, 7 Dec](https://calathea.ai/reads/2026-12-07)."
+  },
+  {
+   "idx": 3,
+   "title": "Microsoft open-sources Freehand",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Microsoft open-sourced Freehand, its minimal agent harness. The model gets one shell tool, a short prompt and control over its own context. Microsoft's tests report higher scores than Claude Code at a lower estimated API cost with Opus 5.5. Source: [WorldTech, 7 Dec](https://worldtech.news/daily/2026-12-07)."
+  },
+  {
+   "idx": 4,
+   "title": "Claude Code for VS Code gets a new chat panel",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The Claude Code extension for VS Code has a redesigned chat panel called New Look. It is on by default for new installs from version 2.1.339. Source: [AIToolTier, 21 Dec](https://aitooltier.com/tools/claude-code)."
+  },
+  {
+   "idx": 5,
+   "title": "Small releases: Gemini CLI, Copilot CLI and goose",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Google shipped Gemini CLI 0.72.1, GitHub shipped Copilot CLI 1.0.122 and Block shipped goose 1.62.0 on 7 December. Source: [Tesseract release list, 7 Dec](https://tesseract.dev/reports/coding-agents/month/2026-12/)."
+  }
+ ]
+}

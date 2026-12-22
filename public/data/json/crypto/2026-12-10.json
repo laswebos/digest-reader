@@ -1,0 +1,77 @@
+{
+ "topic": "crypto",
+ "date": "2026-12-10",
+ "title": "Crypto digest — 10 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-10&topic=crypto",
+ "source": "/data/crypto/2026-12-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin falls 7% and gives back the Fed-day rally",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin closed at $46,899.54, down 6.99% on the day, after trading at $47,629, down 6.2%, earlier. It had reached about $51,100 on Wednesday. About $584 million of crypto positions were liquidated in 24 hours, mostly longs, according to CoinGlass data. Source: [DailyCoin, 10 Dec](https://dailycoin.com/bitcoin-price), [CoinMarketCap, 10 Dec](https://coinmarketcap.com/academy/article/crypto-news-today-dec-10-2026)."
+  },
+  {
+   "idx": 1,
+   "title": "World > The selloff follows shares lower",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "One day after the Fed raised rates, the main US stock averages were each down nearly 3%, including defensive sectors. Bitcoin fell 4.5% to $47,400 by late morning in New York. Bloomberg said the drop reversed much of the recent rebound as worry about AI financing hit risk appetite. Source: [CoinDesk live updates, 10 Dec](https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48000-as-traders-brace-for-cpi-after-fed-hike), [Bloomberg, 10 Dec](https://www.bloomberg.com/news/articles/2026-12-10/bitcoin-s-rebound-to-50-000-falters-as-fed-signals-more-hikes)."
+  },
+  {
+   "idx": 2,
+   "title": "World > US bitcoin funds have their first outflow of the week",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "US spot bitcoin exchange-traded funds lost $40.8 million on 10 December, the only outflow day of the week. They had taken in $214.0 million on 7 December, $418.2 million on 8 December and $177.1 million on 9 December. Source: [Hold My Bitcoin ETF flows, 10 Dec](https://holdmybitcoin.com/etf-flows/)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Google estimates 13 quantum computers could break a bitcoin key in 21 seconds",
+   "section": "World",
+   "cat": "",
+   "cats": [],
+   "text": "Google Quantum AI researchers estimated that 13 networked quantum computers could recover a bitcoin private key in about 21 seconds once its public key is known. Source: [CoinMarketCap, 10 Dec](https://coinmarketcap.com/academy/article/crypto-news-today-dec-10-2026)."
+  },
+  {
+   "idx": 4,
+   "title": "World > The EU agrees a legal framework for the digital euro",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The European Parliament and the Council of the European Union agreed on a legal framework for the digital euro. A European Central Bank pilot is expected in 2027. Source: [CoinMarketCap, 10 Dec](https://coinmarketcap.com/academy/article/crypto-news-today-dec-10-2026)."
+  },
+  {
+   "idx": 5,
+   "title": "World > Bitcoin's bear market passes the length of the last three",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Glassnode data show bitcoin is 431 days into its bear market, longer than each of the previous three cycles took to reach a bottom. At about $47,500 it was roughly 62% below its October 2025 peak of $126,000. Source: [CoinDesk, 10 Dec](https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48000-as-traders-brace-for-cpi-after-fed-hike)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Gulf markets hold up while global shares fall",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Dubai's DFM General Index rose 0.91% and Abu Dhabi's FTSE ADX General 0.23% on the same day US and European shares fell. Saudi Arabia's Tadawul added 0.18%. Source: [The Edge Middle East market wrap, 10 Dec](https://edgeconsultancykw.com/middle-east-market-wrap-10-december-2026/)."
+  }
+ ]
+}

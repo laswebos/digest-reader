@@ -11,7 +11,7 @@ import {
   cleanSyncKey,
 } from "./store.js";
 import { openTagDialog, openTagManager, knownTags, escapeHtml, cleanTag } from "./ui.js";
-import { findItemInfos, findItemElements, itemText } from "./items.js";
+import { findItemInfos, findItemElements, itemText, catList, catBadgeClass } from "./items.js";
 import { dateLabel, buildMarkdown, downloadText } from "./export.js";
 
 const list = document.getElementById("list");
@@ -114,7 +114,7 @@ function matchesQuery(i) {
   if (!q) return true;
   const hay = [
     i.title || "",
-    i.cat || "",
+    ...catList(i),
     ...(i.tags || []),
     i.topic || "",
     topicLabel(i.topic || ""),
@@ -200,7 +200,9 @@ function renderList() {
         <div class="item-head">
           <input type="checkbox" class="pickbox" data-pick="${escapeHtml(it.key)}" ${picked.has(it.key) ? "checked" : ""} aria-label="Select item" />
           <a class="title" href="${href}">${escapeHtml(title)}</a>
-          ${it.cat ? `<span class="tag cat">${escapeHtml(it.cat)}</span>` : ""}
+          ${catList(it)
+            .map((c) => `<span class="${catBadgeClass(c)}">${escapeHtml(c)}</span>`)
+            .join("")}
         </div>
         <div class="meta">
           <span class="tag topic">[${escapeHtml(it.topic)}]</span>
@@ -381,11 +383,15 @@ function cleanBackupItem(it) {
   if (!title) return null;
   const topic = String(it.topic || "").trim().slice(0, 24) || "ai";
   const tags = Array.isArray(it.tags) ? [...new Set(it.tags.map(cleanTag).filter(Boolean))].slice(0, 30) : [];
-  const cat = String(it.cat || "").trim().slice(0, 40);
+  // One or two labels. Old backups have one label in cat.
+  const cats = (Array.isArray(it.cats) && it.cats.length ? it.cats : it.cat ? [it.cat] : [])
+    .map((c) => String(c || "").trim().slice(0, 40))
+    .filter(Boolean)
+    .slice(0, 2);
   return {
     key: it.key,
     title,
-    ...(cat ? { cat } : {}),
+    ...(cats.length ? { cat: cats[0], cats } : {}),
     topic,
     tags,
     sourceTopic: String(it.sourceTopic || topic).trim().slice(0, 24),
@@ -443,9 +449,15 @@ async function enrichTitles() {
           it.title = info.display;
           changed = true;
         }
-        if ((info.cat || "") !== (it.cat || "")) {
-          if (info.cat) it.cat = info.cat;
-          else delete it.cat;
+        const fresh = catList(info);
+        if (fresh.join("|") !== catList(it).join("|")) {
+          if (fresh.length) {
+            it.cat = fresh[0];
+            it.cats = fresh;
+          } else {
+            delete it.cat;
+            delete it.cats;
+          }
           changed = true;
         }
       }

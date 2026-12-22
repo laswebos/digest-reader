@@ -7,73 +7,73 @@
  "items": [
   {
    "idx": 0,
-   "title": "World > The S&P 500 lost 3.2% last week and closed at 7,066.17.",
+   "title": "World > Wall Street gives back early gains and all five main indices fall",
    "section": "World",
-   "cat": "",
-   "text": "The S&P 500 lost 3.2% last week and closed at 7,066.17. It was the worst week since mid-November, after the Fed raised rates and signalled more increases in 2027. Source: [Market Unclouded](https://marketunclouded.com/article-market-week-ahead-dec-14-2026) and [AP](https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Nasdaq 100 lost 1.37% to 25,951.63, the Nasdaq Composite 1.18% to 23,308.75, the S&P 500 1.15% to 6,984.58, the Dow Jones Industrial Average 1.01% to 48,499.55 and the Russell 2000 0.97% to 2,620.58. Each index was up early in the session. Technology fell 1.97%, the worst sector. Source: [The Edge US market wrap, 14 Dec](https://edgeconsultancykw.com/us-market-wrap-14-december-2026/)."
   },
   {
    "idx": 1,
-   "title": "World > The Fed raised its range to 4.00%–4.25% on Wednesday.",
+   "title": "World > Asia rises broadly, with the Nikkei up 1.94%",
    "section": "World",
-   "cat": "",
-   "text": "The Fed raised its range to 4.00%–4.25% on Wednesday. November CPI came in at 3.7% a year earlier, and CME FedWatch showed about a 69% chance of a January rise. Source: [Vistamark](https://vistamark.com/insights/markets-at-a-glance)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Nikkei 225 rose 1.94% to 58,683.56 and won back about half of Friday's 3.76% fall. The Kospi added 1.32%, the Topix 0.96% and the Straits Times 0.93%. Australia's S&P/ASX 200 was the only faller, down 0.10%. Source: [The Edge Asia market wrap, 14 Dec](https://edgeconsultancykw.com/asia-market-wrap-14-december-2026/)."
   },
   {
    "idx": 2,
-   "title": "World > Oil fell to its lowest since August.",
+   "title": "World > Europe ends almost flat",
    "section": "World",
-   "cat": "",
-   "text": "Oil fell to its lowest since August. Brent dropped almost 6% on Friday to about $83–85 a barrel, as the US House voted to limit the Iran war and Israel changed its leader. Source: [The Guardian](https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The DAX rose 0.17% to 25,358.32 and the AEX 0.12%. The FTSE 100 fell 0.31% and the Stoxx Europe 600 0.23%. Source: [The Edge, 14 Dec](https://edgeconsultancykw.com/us-market-wrap-14-december-2026/)."
   },
   {
    "idx": 3,
-   "title": "World > Gold rebounded above $3,700 an ounce on Friday.",
+   "title": "World > All five metals settle lower and silver falls 3.58%",
    "section": "World",
-   "cat": "",
-   "text": "Gold rebounded above $3,700 an ounce on Friday. Spot gold rose as much as 1.5% as the dollar and oil fell. Source: [Reuters via Kitco, 11 Dec 2026](https://www.kitco.com/news/off-the-wire/2026-12-11/gold-rises-softer-oil-and-yields-set-weekly-loss-fed-rate-hike-bets)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Silver for March delivery settled 3.58% below Friday and gold for February 1.45% lower. Nothing The Edge read for the day linked silver's slide to an event. Twelve of 17 contracts finished lower. Source: [The Edge commodities wrap, 14 Dec](https://edgeconsultancykw.com/commodities-wrap-14-december-2026/)."
   },
   {
    "idx": 4,
-   "title": "World > Tesla fell 15% for the week after its merger talks with SpaceX ended.",
+   "title": "World > The VIX rises 5.85% and the dollar firms",
    "section": "World",
-   "cat": "",
-   "text": "Tesla fell 15% for the week after its merger talks with SpaceX ended. Broadcom rose 10.6% on strong results. Source: [Market Unclouded](https://marketunclouded.com/article-market-week-ahead-dec-14-2026)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Cboe Volatility Index closed at 24.61, up 5.85%. The dollar index rose 0.40% to 105.909. The 10-year Treasury yield fell 2 basis points to 4.86%. Source: [The Edge, 14 Dec](https://edgeconsultancykw.com/commodities-wrap-14-december-2026/)."
   },
   {
    "idx": 5,
-   "title": "MENA > Kingdom Holding signed a memo to buy 17% of Riyad Bank from the PIF for SR14.28 billion.",
+   "title": "MENA > Dubai rises 1.47% while Egypt falls 1.26%",
    "section": "MENA",
-   "cat": "",
-   "text": "Kingdom Holding signed a memo to buy 17% of Riyad Bank from the PIF for SR14.28 billion. The proposed price is SR21 a share for 680 million shares. The deal is not binding yet. Source: [Nakoda News](https://news.nakoda.ai/article/kingdom-holding-pif-17-percent-riyad-bank-3-8-billion)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Dubai's DFM General Index closed 1.47% higher. Egypt's main index fell 1.26%, the deepest fall of the nine Middle East markets The Edge read. Source: [The Edge Middle East market wrap, 14 Dec](https://edgeconsultancykw.com/middle-east-market-wrap-14-december-2026/)."
   },
   {
    "idx": 6,
-   "title": "MENA > Saudi and Qatari shares closed lower on Sunday.",
+   "title": "MENA > Al Ghurair offers AED 10 a share for National Cement",
    "section": "MENA",
-   "cat": "",
-   "text": "Saudi and Qatari shares closed lower on Sunday. Tadawul All Share fell 0.48% to 10,097.48 and the Qatar index fell 0.47%. Saudi turnover was SAR1.6 billion, the lowest since January. Source: [B-Empire Finance](https://finance.b-empiremagazine.com/news/gulf-markets-closes-lower-tadawul-all-share-saudi-down-0-48-20261213/) and [Argaam](https://www.argaam.com/en/market-daily-report/3/63781)."
-  },
-  {
-   "idx": 7,
-   "title": "MENA > Luberef signed a 10-year fuel oil supply deal with Saudi Aramco.",
-   "section": "MENA",
-   "cat": "",
-   "text": "Luberef signed a 10-year fuel oil supply deal with Saudi Aramco. The deal was disclosed to the Saudi Exchange on Sunday. Source: [Argaam](https://argaam.com/en/article/articledetail/id/1960596)."
-  },
-  {
-   "idx": 8,
-   "title": "MENA > ADNOC cut its crude prices for January.",
-   "section": "MENA",
-   "cat": "",
-   "text": "ADNOC cut its crude prices for January. The cut follows the fall in world oil prices. Source: [Argaam, from Reuters](https://argaam.com/ar/article/articledetail/id/1960505)."
-  },
-  {
-   "idx": 9,
-   "title": "MENA > Dubai property deals reached AED10 billion in one week.",
-   "section": "MENA",
-   "cat": "",
-   "text": "Dubai property deals reached AED10 billion in one week. Source: [Argaam, from Emirates Today](https://argaam.com/ar/article/articledetail/id/1960532)."
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Al Ghurair Investment offered AED 10.00 a share in cash for 20.8495% of National Cement Company. It already holds 29.1505% and wants a majority. Source: [The Edge, 14 Dec](https://edgeconsultancykw.com/al-ghurair-investment-aed-10-cash-offer-national-cement-company/)."
   }
  ]
 }

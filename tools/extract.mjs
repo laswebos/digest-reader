@@ -47,18 +47,20 @@ function isNewFormat(body, heads) {
   return heads.some((h) => h.tag === "H3" && !NUMBERED.test(h.text));
 }
 
-// Title and category of one new-format h3. The number and the span.cat text are not part of the title.
+// Title and categories of one new-format h3. The number and the span.cat text are not part of
+// the title. Every leading span.cat counts, in order: the type label, then maybe "Game changer".
 function parseNewHeading(h) {
-  let cat = "";
+  const cats = [];
   const inner = h.inner.replace(/<span\b([^>]*)>([\s\S]*?)<\/span>/gi, (all, attrs, body) => {
     if (/\bclass\s*=\s*["'][^"']*\bcat\b/i.test(attrs)) {
-      if (!cat) cat = decodeEntities(stripTags(body)).replace(/\s+/g, " ").trim();
+      const label = decodeEntities(stripTags(body)).replace(/\s+/g, " ").trim();
+      if (label) cats.push(label);
       return " ";
     }
     return all;
   });
   const title = decodeEntities(stripTags(inner)).replace(/\s+/g, " ").trim().replace(NUMBERED, "").trim();
-  return { title, cat };
+  return { title, cats };
 }
 
 // Short section name: no "Part 1:" prefix, no parenthetical model notes, no end punctuation.
@@ -145,7 +147,7 @@ export function extractItems(html, opts = {}) {
         items.push({
           title: displayTitle(parsed.title, section),
           section,
-          cat: parsed.cat,
+          ...(parsed.cats.length ? { cat: parsed.cats[0], cats: parsed.cats } : {}),
           text: headingBody(body, heads, i),
         });
       }

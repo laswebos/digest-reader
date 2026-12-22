@@ -7,66 +7,63 @@
  "items": [
   {
    "idx": 0,
-   "title": "World > Bitcoin aims to end a nine-week slide.",
+   "title": "World > A hacker takes $5.2 million from Solana's Hylo in 12 seconds",
    "section": "World",
-   "cat": "",
-   "text": "1. Bitcoin aims to end a nine-week slide. Bitcoin rose 2.3% to about $47,700 on 12 Dec, more than $2,000 above Friday's low. It must close above $46,492 on Sunday to end nine straight losing weeks. Source: [CoinDesk](https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide)."
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "An attacker took $5.2 million from the Solana protocol Hylo in 12 seconds. The attack burned about 9.86 million hyUSD from Hylo's Earn Pool. Reflect then paused its eHYUSD market, and that product's net asset value fell 78%. Source: [WorldTech, 13 Dec](https://worldtech.news/daily/2026-12-13), [Crypto Briefing, 13 Dec](https://www.cryptobriefing.com/)."
   },
   {
    "idx": 1,
-   "title": "World > Derivatives buyers drove the move.",
+   "title": "World > The Hylo attacker moves 1,428 ETH to Sky",
    "section": "World",
-   "cat": "",
-   "text": "2. Derivatives buyers drove the move. Traders in futures and options pushed the price up. US spot Bitcoin ETFs lost $197.2 million net on Friday, so the rise did not come from funds. Source: [CoinDesk](https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide)."
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "PeckShield said the Hylo exploiter moved 1,428 ether into Sky Ecosystem. Source: [WorldTech, 13 Dec](https://worldtech.news/daily/2026-12-13)."
   },
   {
    "idx": 2,
-   "title": "World > Fear is still extreme.",
+   "title": "World > Bitcoin holders carry a record $355 billion in paper losses",
    "section": "World",
-   "cat": "",
-   "text": "3. Fear is still extreme. The Fear and Greed index read 22 out of 100, up from 15 the day before. The total market was worth $1.76 trillion, up 1.12% in 24 hours. Source: [Crypto Economy](https://crypto-economy.com/crypto-news-today/)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Glassnode said bitcoin holders hold about $355 billion in unrealised losses, a record. That counts coins bought above the current price. Source: [WorldTech, 13 Dec](https://worldtech.news/daily/2026-12-13)."
   },
   {
    "idx": 3,
-   "title": "World > A long queue to leave Ethereum staking.",
+   "title": "World > Trump Media sends 150 more bitcoin to Binance",
    "section": "World",
-   "cat": "",
-   "text": "4. A long queue to leave Ethereum staking. About 1.5 million ETH, worth $2.2 billion, waits to withdraw. Withdrawal requests rose 186% in ten days, and some validators wait 27 days. Source: [CryptoWatchDesk, 11 Dec 2026](https://cryptowatchdesk.com/news/ethereum-staking-exit-queue-1-5-million-eth-three-times-entry-queue-26-day-wait-churn-limit)."
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Trump Media sent another 150 bitcoin to Binance. Its wallet is now 39% smaller. Source: [WorldTech, 13 Dec](https://worldtech.news/daily/2026-12-13)."
   },
   {
    "idx": 4,
-   "title": "World > Zcash finished its NU8 upgrade on testnet.",
+   "title": "World > Bitcoin advocates ask the White House for AI security briefings",
    "section": "World",
-   "cat": "",
-   "text": "5. Zcash finished its NU8 upgrade on testnet. The Zcash Foundation said the upgrade went live on the public testnet on 11 Dec. Source: [Blockchainreporter](https://blockchainreporter.net/crypto-news-today/)."
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Bitcoin advocates asked the White House to open its AI security briefings to them, after big technology firms received private sessions. They cited about $1 trillion in bitcoin wealth and offered to help check developers. Source: [WorldTech, 13 Dec](https://worldtech.news/daily/2026-12-13)."
   },
   {
    "idx": 5,
-   "title": "World > Citi is reported to run stablecoin deposits on Base.",
-   "section": "World",
-   "cat": "",
-   "text": "6. Citi is reported to run stablecoin deposits on Base. Jesse Pollak, who leads Coinbase's Base network, said Citi started the service, per Panewslab. Treat this as a report, not a Citi statement. Source: [BitcoinWorld](https://bitcoinworld.co.in/citi-stablecoin-deposits-base/)."
-  },
-  {
-   "idx": 6,
-   "title": "MENA > Dubai has 63 active crypto licences.",
+   "title": "MENA > UAE markets are shut on Sunday",
    "section": "MENA",
-   "cat": "",
-   "text": "1. Dubai has 63 active crypto licences. VARA's public register shows 63 active VASP licences held by 61 brands. Of these, 38 may serve retail investors and 17 cover exchange services. Twenty-three were issued in 2026. Source: [VASP Tracker](https://vasptracker.com/en/ae/)."
-  },
-  {
-   "idx": 7,
-   "title": "MENA > Kraken is live in the UAE.",
-   "section": "MENA",
-   "cat": "",
-   "text": "2. Kraken is live in the UAE. Kraken started serving UAE clients on 8 Dec through its Dubai entity Payward FZCO. It offers dirham deposits, spot and margin pairs, staking and tokenised US shares, with some services rolling out over the following days. Source: [Fintech News UAE, 9 Dec 2026](https://fintechnews.ae/35627/crypto/kraken-uae-crypto-trading)."
-  },
-  {
-   "idx": 8,
-   "title": "MENA > Tax still applies to crypto firms in the UAE.",
-   "section": "MENA",
-   "cat": "",
-   "text": "3. Tax still applies to crypto firms in the UAE. The 9% corporate tax starts above 375,000 dirhams of profit. The 0% rate covers only qualifying free-zone income, and firms with only initial approval cannot serve clients. Source: [UECN](https://uecn.org/dubai-vara-registers-five-crypto-licences-as-uae-tax-conditions-apply/)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Dubai and Abu Dhabi exchanges do not trade on Sunday. The DFM General Index ended the week at 6,879.78, up 1.78%, its highest close since February 2006. Source: [The Edge, 12 Dec](https://edgeconsultancykw.com/weekly-markets-summary-12-december-2026/)."
   }
  ]
 }

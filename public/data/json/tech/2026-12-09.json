@@ -1,0 +1,75 @@
+{
+ "topic": "tech",
+ "date": "2026-12-09",
+ "title": "Tech news digest — 9 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-09&topic=tech",
+ "source": "/data/tech/2026-12-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Google rolls out its Gemini agent worldwide and adds \"minis\"",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google began a global rollout of its Gemini agent. It also introduced \"minis\", AI co-workers with their own company email addresses, calendars and access to company software. They work across Microsoft 365 and Slack, and Google will support models from OpenAI and Anthropic as well as Gemini. Source: [Notes from the Terminal, 9 Dec](https://notesfromtheterminal.com/story/2026-12-09-google-gemini-minis-agents/)."
+  },
+  {
+   "idx": 1,
+   "title": "Anthropic launches the Claude Duet work agent in more than 150 countries",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic ended the research preview of Claude Duet, its work agent, and removed the waitlist. The standalone app runs on Claude Opus 5.5 and is available in more than 150 countries. Source: [Digest AI, 9 Dec](https://digestai.news/daily/2026-12-09)."
+  },
+  {
+   "idx": 2,
+   "title": "Nano Banana 3 comes to Google Search",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google added Nano Banana 3 to Search, so people can create and edit images without leaving the search page. It supports step-by-step edits and transparent backgrounds. Google calls it its best image model so far. Source: [Google, 9 Dec](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)."
+  },
+  {
+   "idx": 3,
+   "title": "Samsung shares fall after a $14.5 billion cooling deal",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Samsung shares fell after it agreed to buy Modexus for $14.5 billion to expand its AI data-centre cooling business. Source: [CNBC, 9 Dec](https://cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html)."
+  },
+  {
+   "idx": 4,
+   "title": "Meta releases a cheaper small model, Muse Ember 1.1",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Meta released Muse Ember 1.1, the smallest model in its Muse family. Meta says it costs 30% less and is built for the small tasks that agents hand to other models. Source: [MarkTechPost, 9 Dec](https://marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/)."
+  },
+  {
+   "idx": 5,
+   "title": "An OpenAI model claims a result in four-dimensional geometry",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Nature reported that one of OpenAI's models constructed infinitely many exotic four-dimensional spheres. If the work holds, it would show the smooth four-dimensional Poincare conjecture is false. The results were posted on 4 December as six papers and are not independently verified. A mathematician told Nature that one construction appears to have been checked in the Lean proof assistant. Source: [Nature, 9 Dec](https://nature.com/articles/d41586-026-03994-0)."
+  },
+  {
+   "idx": 6,
+   "title": "Mollie says its fraud model catches 27% more card fraud",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The Dutch payments company Mollie showed Chopper, a fraud model built with Nvidia. Against tuned industry models, Chopper found 27% more fraudulent card transactions at the same false-positive rate. Mollie is preparing it for production. Source: [Notes from the Terminal, 9 Dec](https://notesfromtheterminal.com/story/2026-12-09-mollie-chopper-card-fraud-model/)."
+  }
+ ]
+}

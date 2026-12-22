@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-12-10",
+ "title": "AI models and offers digest — 10 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-10&topic=models",
+ "source": "/data/models/2026-12-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Gemini Transcribe 1 and Transcribe Live 1 replace older speech models",
+   "section": "",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google released two speech-to-text models as drop-in upgrades of gemini-3.5-transcribe and its live version. The recorded model handles up to 8 hours of audio with word-level timestamps and speaker labels. The live model runs through the Gemini Live API. Source: [BenchLM, Gemini Transcribe 1](https://benchlm.ai/models/gemini-transcribe-1)."
+  },
+  {
+   "idx": 1,
+   "title": "ZAYA1.5 8B is an open diffusion coding model",
+   "section": "",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Zyphra released ZAYA1.5-8B-Diffusion, an 8 billion parameter open model for coding that uses diffusion rather than left-to-right text generation. Source: [BenchLM model page](https://benchlm.ai/models/zaya1-5-8b-diffusion)."
+  },
+  {
+   "idx": 2,
+   "title": "GLM-5.3 fell 10% at Together AI",
+   "section": "",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $1.40 to $1.26, output from $4.40 to $3.96 and cached input from $0.26 to $0.234. Source: [BroadRouter price changes, week of 7 to 13 December](https://broadrouter.com/llm-api-pricing/changes/2026-w50)."
+  }
+ ]
+}

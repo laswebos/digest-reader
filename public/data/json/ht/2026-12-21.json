@@ -9,21 +9,30 @@
    "idx": 0,
    "title": "Binance lists four USDC-margined TradFi perpetuals today",
    "section": "",
-   "cat": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
    "text": "Binance Futures will list XAGUSDC (silver), XAUUSDC (gold), SOXLUSDC (the Direxion 3x semiconductor ETF) and SNDKUSDC (SanDisk) perpetual contracts on 21 December. Times are 09:30, 09:35, 09:40 and 09:45 UTC. Tick size is 0.01 and settlement is in USDC. What it means for HT: these symbols arrive with a USDC margin asset, so any strategy filter or dashboard that assumes USDT will pick them up with wrong numbers. Source: [Binance announcement, 18 Dec](https://www.binance.com/en/support/announcement/detail/90f7cb4e9bbb44b68611c6cd3e257b26)."
   },
   {
    "idx": 1,
    "title": "Bybit retired its system status endpoints on 17 December",
    "section": "",
-   "cat": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
    "text": "Bybit switched off /v5/system/status and the /v5/public/misc/status WebSocket topic. It gives no replacement yet. What it means for HT: find and remove the status check in the copy-trading monitor. Left in place, it will fail on every cycle and fill the logs with errors. Source: [Bybit API Announcements, 17 Dec](https://t.me/Bybit_API_Announcements/480)."
   },
   {
    "idx": 2,
    "title": "Bybit ends RPI for TradFi pairs on 29 December",
    "section": "",
-   "cat": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
    "text": "Bybit phased out Retail Price Improvement in two batches. The crypto batch went on 15 December. The TradFi batch goes on 29 December. From that date, rpiMakerRebate and rpiMakerFeeRate return an empty string. What it means for HT: if the dashboards or the fee report read the RPI fields, add a fallback to the standard fee rate before 29 December. Source: [Bybit API Announcements](https://t.me/Bybit_API_Announcements/479), [Bybit announcement](https://announcements.bybit.com/en/article/new-fee-structure-rpi-phase-out-passive-liquidity-protection-plan--arta469efa4263c/)."
   }
  ]

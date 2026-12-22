@@ -1,0 +1,77 @@
+{
+ "topic": "crypto",
+ "date": "2026-12-04",
+ "title": "Crypto digest — 4 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-04&topic=crypto",
+ "source": "/data/crypto/2026-12-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin closes at $45,168 and its market value drops below $1 trillion",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin fell 14.75% to $45,168.27 on 4 December, Coin Metrics' daily closing price shows. Over two days it fell 23.33% from the 2 December close. Its market value fell to $908.8 billion. Ether fell 12.57% to $1,414.22. Bitcoin closed 23.25% below its November low and 43.88% below its 4 November high. Source: [The Edge, 5 Dec](https://edgeconsultancykw.com/bitcoin-falls-14-75-percent-to-45-168-extending-two-day-decline-to-23-33-percent/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Bitcoin ETFs lose $715.6 million in a day",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "US spot bitcoin ETFs had net outflows of $715.6 million on Thursday, the most since 27 May. BlackRock's IBIT lost $420.4 million and Fidelity's FBTC $203.6 million. Outflows from bitcoin ETFs this year have reached more than $6.5 billion. Ether ETFs lost $155.3 million. Source: [The Block, 4 Dec](https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147), [CoinDesk, 4 Dec](https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Holders realise a record $4 billion of losses",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Glassnode said bitcoin holders locked in a record $4 billion of losses on Thursday, almost all from coins bought in the past two years. Bitcoin broke below $50,000 for the first time since August 2024, and the Fear and Greed Index fell to 4. Source: [CoinMarketCap, 4 Dec](https://coinmarketcap.com/academy/article/crypto-news-today-dec-4-2026)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Metaplanet may sell up to 15% of its bitcoin",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Metaplanet changed its treasury policy to allow staged bitcoin sales when it needs cash. It set about 15% of its holdings at the revision date as a guideline, roughly 6,600 bitcoin from a stack of 44,000. It withdrew its target of 100,000 bitcoin by the end of 2026 and the 2027 deadline for 210,000. Source: [The Crypto Basic, 4 Dec](https://thecryptobasic.com/2026/12/04/tcb-daily-edition-what-happened-in-crypto-on-december-4-2026), [TheStreet, 5 Dec](https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-44000-in-worst-week-since-ftx)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Trump signs a law on power costs for miners and data centres",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "President Donald Trump signed a law that makes it US policy for crypto mining sites and AI data centres to pay the full cost of the grid power built to serve them. Source: [CoinMarketCap, 4 Dec](https://coinmarketcap.com/academy/article/crypto-news-today-dec-4-2026)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Abu Dhabi sets 9 December for its first crypto ETFs",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The Abu Dhabi Securities Exchange approved the listing of units of the Grayscale Bitcoin Trust ETF (GBTC) and the Grayscale Ethereum Staking ETF (ETHE). Trading starts on 9 December. Both funds stay listed on NYSE Arca and keep their identifiers. OCEANE Global will provide liquidity. Source: [Coin Reporter, 3 Dec](https://www.coinreporter.io/2026/12/abu-dhabi-exchange-first-crypto-etfs-grayscale-december-9), [PAAD weekly, 4 Dec](https://www.paad.co/weekly/2026-12-04)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Binance tells Dubai clients that no action is needed on encryption",
+   "section": "MENA",
+   "cat": "",
+   "cats": [],
+   "text": "Binance, which holds a Dubai licence, told clients on 3 December that recent warnings about cryptography do not require them to move coins. The exchange said it is tracking work on post-quantum signatures. Source: [bitcoin.ae, 3 Dec](https://bitcoin.ae/news/dubai-licensed-binance-tells-clients-no-action-needed-on-encryption/)."
+  }
+ ]
+}

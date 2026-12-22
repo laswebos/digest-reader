@@ -41,6 +41,8 @@ To add or change a topic, edit `public/assets/topics.js` only. `tools/topics.mjs
 
 The order of the digests on the site (the Archive calendars, the All days page, the topic tabs of a digest) is the order of the list in `public/assets/topics.js`. The main copy of that order and of the digest sections is `docs/digest-sections.md` in this repo: we edit that file here. The Google Doc «Разделы и категории дайджестов — справка» is only a copy for reading, and it is not the source of truth. To change the order or the sections, edit `docs/digest-sections.md` and run `node tools/topics-sync.mjs`. The tool reads no network data: it puts `public/assets/topics.js` in the order of the headings `## ...`, keeps the labels, and reports headings with no topic id, topics with no heading, and section names in the new-format digest files that the main copy does not name. Then deploy.
 
+Take every issue from the topic's Drive folder, including a backfill issue. The Drive copy is the source. A file that comes as a chat attachment is not the source: if a repo copy differs from the Drive copy, use the Drive copy.
+
 Use `GOOGLEDRIVE_FIND_FILE` with `folder_id` on the account `googledrive_nose-aias`, `fields: files(id,name)`, `pageSize: 100`.
 Anonymous `https://drive.google.com/uc?export=download&id=...` does **not** work: the files are private.
 

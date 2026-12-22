@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-12-12",
+ "title": "AI models and offers digest — 12 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-12&topic=models",
+ "source": "/data/models/2026-12-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kimi K2.6 input fell 31.6%",
+   "section": "",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $0.95 to $0.65 and output from $4.00 to $3.41. Cached input went from $0.16 to $0.15. Source: [AgentCostHub price changes, November to December](https://agentcosthub.com/reports/llm-api-price-changes-nov-dec-2026/)."
+  },
+  {
+   "idx": 1,
+   "title": "Qwen3.8 Flash input rose 32.7%",
+   "section": "",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Input went from $0.113 to $0.15 and output from $0.382 to $0.47. Cached input went from $0.014 to $0.016. The model had been cut on 8 December, so this move put the price back above its level of 7 December. Source: [AgentCostHub price changes, November to December](https://agentcosthub.com/reports/llm-api-price-changes-nov-dec-2026/)."
+  }
+ ]
+}

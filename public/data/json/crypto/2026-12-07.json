@@ -1,0 +1,77 @@
+{
+ "topic": "crypto",
+ "date": "2026-12-07",
+ "title": "Crypto digest — 7 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-07&topic=crypto",
+ "source": "/data/crypto/2026-12-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin rebounds past $48,000 after a brutal week",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin rose 2% from midnight UTC to about $47,500 and touched a high of $48,727.81. It was last up 2.2% at $47,736.88. Ether rose about 3% to $1,485. The rebound came after bitcoin fell about 23% in its worst week since June 2022. Source: [CoinDesk, 7 Dec](https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse), [CNBC, 7 Dec](https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Bitcoin rises 19% from Saturday's low",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin traded at $47,234, up 1.2% in 24 hours, after rising as much as 19% from Saturday's low of $40,864. The Fear and Greed Index was 3. Source: [CoinMarketCap, 7 Dec](https://coinmarketcap.com/academy/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Bitcoin ETFs lose $1.8 billion in a week",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "US spot bitcoin ETFs had their largest weekly outflow since February 2025, about $1.8 billion. Ether ETFs lost $364.6 million. Source: [Zerocap weekly wrap, 7 Dec](https://zerocap.com/insights/weekly-crypto-market-wrap/weekly-crypto-market-wrap-7-december-2026)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Nine developers make post-quantum signatures their top priority",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Nine Bitcoin Core developers, including Matt Corallo, Pieter Wuille, Jonas Nick and Murch, made post-quantum signatures their top priority. They aim for draft proposals, BIP-360 and BIP-361, by the end of January 2027. They said they know of no concrete attack. Source: [Kaupr Daily, 7 Dec](https://today.kaupr.io/p/bitcoin-steadies-near-48k-developers-rush-quantum-fix-mon-7-dec)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Ethereum Foundation warns on the Tornado Cash curve",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "The Ethereum Foundation said the BN254 curve behind Tornado Cash is now insecure even against ordinary computers, and urged users to withdraw. Source: [Calathea, 7 Dec](https://calathea.ai/reads/2026-12-07)."
+  },
+  {
+   "idx": 5,
+   "title": "World > Old mining coins move, worth about $714 million",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "A bitcoin early mining figure moved coins worth about $714 million, raising questions about exchange flows. Source: [TLT, 7 Dec](https://tlt.ng/news/digest/)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Abu Dhabi Finance Week opens",
+   "section": "MENA",
+   "cat": "",
+   "cats": [],
+   "text": "Abu Dhabi Finance Week opened on 7 December with the Abu Dhabi Economic Forum and the Global Markets Summit. The four-day programme has more than 530 sessions, including a Blockchain Abu Dhabi day on 9 December. Source: [Fintech News UAE, 4 Dec](https://fintechnews.ae/35429/events/abu-dhabi-finance-week-2026-agenda)."
+  }
+ ]
+}

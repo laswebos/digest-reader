@@ -1,0 +1,57 @@
+{
+ "topic": "algo",
+ "date": "2026-12-09",
+ "title": "Algo trading digest — 9 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-09&topic=algo",
+ "source": "/data/algo/2026-12-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "How to get into HFT as a developer in 2026",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Firms posted record 2026 revenue and hire selectively. The post gives first-quarter 2026 trading revenue at Jane Street ($16.1 billion) and Hudson River Trading ($6.4 billion, preliminary), and openings listed in February 2026: 53 at Hudson River Trading, 40 at Citadel Securities and 10 at XTX. It ends with four habits to drop. Source: [Electronic Trading Hub, 9 Dec](https://electronictradinghub.com/getting-into-high-frequency-trading-developer-2026/)."
+  },
+  {
+   "idx": 1,
+   "title": "portfolio variance forecasts rest on a hidden assumption",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper argues that the Markowitz variance matches a real portfolio only when traded volume stays about constant. It proposes a market variance that allows for random volume. It also says risk assessment needs forecasts of traded value, volume and higher moments, and that these forecasts are usually missing. Source: [arXiv, 9 Dec](https://arxiv.org/abs/2612.15702)."
+  },
+  {
+   "idx": 2,
+   "title": "choose cross-section averages and predictors together",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors propose an information criterion that picks the cross-section averages used as factor proxies and the predictors at the same time. It allows for factor approximation error and uncertainty about which base variables to use. The work targets macro forecasting rather than trading strategies. Source: [arXiv, 9 Dec](https://arxiv.org/abs/2612.15204)."
+  },
+  {
+   "idx": 3,
+   "title": "hindsight supervision helps in-sample and fails out of sample",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors train models with privileged information, using the realised future target to refine a sparse latent code, and deploy a causal encoder only. In-sample reconstruction error fell by about 70% for copper, WTI and gold. After deployment the gain disappeared: a matched direct-supervision control won in almost every period, and a simple persistence baseline beat both neural models across 15 futures markets. Source: [arXiv, 9 Dec](https://arxiv.org/abs/2612.14486)."
+  },
+  {
+   "idx": 4,
+   "title": "put credit-risk monotonicity into the network",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Longer-horizon default risk should never be lower than the shorter-horizon risk inside it. Independently trained models often break that rule. HardMonotonicRiskNet uses a three-branch network and a Softplus incremental head, so the constraint holds by design with no clipping afterwards. On Lending Club and a commercial credit set it beat a tuned LightGBM on long horizons with zero violations. The code is public. Source: [arXiv, 9 Dec](https://arxiv.org/abs/2612.19173)."
+  }
+ ]
+}

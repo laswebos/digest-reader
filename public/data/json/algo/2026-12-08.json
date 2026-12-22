@@ -1,0 +1,57 @@
+{
+ "topic": "algo",
+ "date": "2026-12-08",
+ "title": "Algo trading digest — 8 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-08&topic=algo",
+ "source": "/data/algo/2026-12-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "JPMorgan and Hyundai Card ran AI agents through an FX funding trade",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The article sets out the layers of the system, the five checks it uses, what is still untested, and how a trading desk should run it. Source: [Electronic Trading Hub, 8 Dec](https://electronictradinghub.com/jpmorgan-ai-agents-in-fx-the-architecture-the-gaps-and-how-a-desk-should-run-it/)."
+  },
+  {
+   "idx": 1,
+   "title": "can AI cut the risk of anticipatory medium-term trading?",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Anticipatory trading buys before a turning point and earns well when the call is right, but loses when price keeps moving against the position. The authors build a framework for medium-term AI anticipatory trading and use stop-profit and stop-loss rules to limit exposure when the forecast is wrong. Source: [arXiv, 8 Dec](https://arxiv.org/abs/2612.08107)."
+  },
+  {
+   "idx": 2,
+   "title": "predicting an index rebalancing from private inventories",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Index funds must trade before a constituent or weight change takes effect, and front-runners can profit. The paper models two traders who know their own inventory and infer the other's from order flow. They must close their positions after two rounds of trading. Source: [arXiv, 8 Dec](https://arxiv.org/abs/2612.11507)."
+  },
+  {
+   "idx": 3,
+   "title": "a Hawkes model with common shocks, calibrated at several time scales",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The model puts two kinds of dependence in one multivariate point process: outside Poisson-type common shocks with a random delay, and ordinary self-excitement between events. The authors give a multiscale statistical calibration. A Hawkes process models how one trade raises the chance of the next. Source: [arXiv, 8 Dec](https://arxiv.org/abs/2612.11615)."
+  },
+  {
+   "idx": 4,
+   "title": "a survey of look-ahead bias in LLM financial forecasting",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The survey collects point-in-time language models, ways to reduce look-ahead bias in models that are not point-in-time, and tests that detect the bias. It separates three kinds of evidence: what information was available, how a forecast was used, and what effect it had on results. It sets out the trade-off between time validity and model capability. Source: [arXiv, 8 Dec](https://arxiv.org/abs/2612.13003)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My hardware digest — 22 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body><h1>My hardware digest — 22 Dec 2026</h1>
+<p>News for your own devices only: the two Echo Shows, the Keenetic mesh, Xpenology, SmallTV Pro, Yandex Stations and the Fitbit Air. Every item names its source.</p>
+<h3>1. <span class="cat">Firmware</span> techo5 v1.6.86 adds sounds you upload for add-ons</h3>
+<p>An add-on you allow can play your own WAV files, and you upload or delete them on its card on the setup page. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.86">techo5 v1.6.86</a>.</p>
+<h3>2. <span class="cat">Fix</span> v1.6.86 fixes the Bluetooth speaker buttons on 4.9 builds</h3>
+<p>Play, pause and volume now control the Show. It does not work yet on the Echo Show 8 2nd gen, whose kernel lacks the driver. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.86">techo5 v1.6.86</a>.</p>
+<h3>3. <span class="cat">Fix</span> v1.6.86 should make the Show 5 speaker work on Linux 6.18</h3>
+<p>The fix covers the TAS5805M amplifier. The maintainer says he could not test it on that version. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.86">techo5 v1.6.86</a>.</p>
+<h3>4. <span class="cat">Firmware</span> v1.6.85 moves the Show 5 2nd gen to techo5's own Linux 6.18 kernel</h3>
+<p>The GPU draws the screen and video runs in hardware, and the 4.9 system stays on the device beside it. Go back with one command, techo5 tools kernel restore --to-4.9, and a new kernel that fails three starts returns to 4.9 by itself. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.85">techo5 v1.6.85</a>.</p>
+<h3>5. <span class="cat">Firmware</span> v1.6.85 raises the nearest-device limit for a wake word from 16 to 64 devices</h3>
+<p>In a large house the device that hears the word best now answers alone. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.85">techo5 v1.6.85</a>.</p>
+<h3>6. <span class="cat">Firmware</span> v1.6.84 lets you install an add-on of your own</h3>
+<p>The setup page takes the address, shows what it asks for, and installs it after you tick that you trust it. It never runs as root, and your own certificate authority is used for it alone. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.84">techo5 v1.6.84</a>.</p>
+<h3>7. <span class="cat">Firmware</span> v1.6.84 gives the Show 5 2nd gen two mutes</h3>
+<p>A mute from Home Assistant or the screen is now a software mute, like on the Show 8 2nd gen, and the button still works the hardware latch. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.84">techo5 v1.6.84</a>.</p>
+<h2 class="plain">Notes</h2>
+<p class="note">Nothing new for the Keenetic Giga KN-1011 or Sprinter KN-3710, Xpenology, the SmallTV Pro, the Yandex Stations or the Fitbit Air in the last day. No KeeneticOS release for these models appeared. Three techo5 builds came out since 19 December, so this issue covers all three. No general gadget news is included.</p>

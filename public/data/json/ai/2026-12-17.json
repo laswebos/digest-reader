@@ -7,59 +7,49 @@
  "items": [
   {
    "idx": 0,
-   "title": "Claude Code 2.1.349 fixes a crash repeat bug.",
+   "title": "Gemini Titanium helped researchers find more than 100 zero-days",
    "section": "",
    "cat": "",
-   "text": "- Claude Code 2.1.349 fixes a crash repeat bug. If Claude Code crashed in the middle of a reply, a resumed session could run the same command again. Claude is now told the step may have run already. The subagent limit rose from 20 to 64. ([GitHub, Claude Code](https://github.com/anthropics/claude-code/releases/tag/v2.1.349))"
+   "cats": [],
+   "text": "Google says five researchers and research groups found and reported more than 100 zero-days in 48 hours of access to Gemini Titanium, its cybersecurity model. Partners reach it through a new Fairwind Beacon tier with extra checks. Source: [AI.info, 17 Dec](https://ai.info/news/google-gemini-titanium-zero-days-fairwind-beacon)."
   },
   {
    "idx": 1,
-   "title": "Cursor can now build and host apps from one prompt.",
+   "title": "Perplexity releases Hydra 1 Flash, a 321B research model with open weights",
    "section": "",
-   "cat": "",
-   "text": "- Cursor can now build and host apps from one prompt. A cloud agent sets up the app, adds a Postgres database if needed, adds sign-in, and hosts it on a domain you pick. It works with GitHub and Cursor Origin repos. ([Cursor changelog](https://cursor.com/changelog/build-live-apps))"
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Perplexity published Hydra 1 Flash, a 321-billion-parameter open-weight model for web research by one agent or by a team sharing a message board. Perplexity reports higher scores and lower modelled latency when four agents work together on its WANDR test. Source: [AI.info, 17 Dec](https://ai.info/news/perplexity-hydra-1-flash-321b-research-model)."
   },
   {
    "idx": 2,
-   "title": "Copilot removed five models and added Kimi K3.1 Pro.",
+   "title": "Gemini Decision 2 scores and routes long inputs",
    "section": "",
-   "cat": "",
-   "text": "- Copilot removed five models and added Kimi K3.1 Pro. Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon and Grok 4.6 left most Copilot tools on 14 Dec. Kimi K3 leaves on 18 Dec. Kimi K3.1 Pro is now on. ([GitHub Changelog](https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/), [Kimi K3.1 Pro](https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/))"
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google released Gemini Decision 2. It scores fixed questions against text, video or PDFs of up to 256,000 tokens in one request, and can route a task. It is in Google AI Studio and in public preview for Gemini for business. Source: [AI.info, 17 Dec](https://ai.info/news/google-gemini-decision-2-long-context-routing)."
   },
   {
    "idx": 3,
-   "title": "Two coding agents closed a security hole in project files.",
+   "title": "LangChain releases raven-1 to grade agent sessions",
    "section": "",
-   "cat": "",
-   "text": "- Two coding agents closed a security hole in project files. Antigravity CLI 1.5.32 blocks rule files that pull in files from outside the workspace, and adds MDM policy controls. Cline 4.1.29 now asks before loading a folder's hooks and plugins. ([Antigravity CLI](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.32), [Cline](https://github.com/cline/cline/releases/tag/v4.1.29))"
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "LangChain released raven-1, a model that grades agent sessions of up to 5 million tokens. It is free in LangSmith Online Evaluators until 31 December 2026. Source: [AI.info, 17 Dec](https://ai.info/news/langchain-raven-1-agent-trajectory-evaluation)."
   },
   {
    "idx": 4,
-   "title": "Sakana AI open-sourced Sakana Code.",
+   "title": "Cloudflare says bots made 60% of HTML requests on its network",
    "section": "",
    "cat": "",
-   "text": "- Sakana AI open-sourced Sakana Code. The agent is free under Apache 2.0, with a macOS app and a CLI. Its new Fugu Max v2 model routes each job to a different model and claims 72.2% on Terminal-Bench 4.0. ([Agentdex](https://agentdex.app/news/2026-12-16/))"
-  },
-  {
-   "idx": 5,
-   "title": "DeepSeek Flash ties paid rivals on one coding test.",
-   "section": "",
-   "cat": "",
-   "text": "- DeepSeek Flash ties paid rivals on one coding test. The open-weight model matched Claude Sonnet 5.5 and GPT-6 Astra on Requesty's Go coding benchmark. It cost 13 cents per solved task. Requesty ran each model once. ([AI Coding News](https://aicodingnews.si/watch/midday/2026-12-16/))"
-  },
-  {
-   "idx": 6,
-   "title": "GitHub trend: Orca.",
-   "section": "",
-   "cat": "",
-   "text": "- GitHub trend: Orca. Orca runs many agents like Claude Code or Codex at once, each in its own git worktree. It gained about 16,400 stars in 7 days and has 187,000 in total. ([justuse.tech](https://justuse.tech/orca-ide-trending-on-github/))"
-  },
-  {
-   "idx": 7,
-   "title": "Reddit talk: Claude limits feel tighter.",
-   "section": "",
-   "cat": "",
-   "text": "- Reddit talk: Claude limits feel tighter. Users on r/ClaudeCode say a Pro plan now hits its cap after about two days, not a week. Some say they may move to Codex. ([r/ClaudeCode](https://www.reddit.com/r/ClaudeCode/comments/1ykj413/the_limits_have_obviously_dropped/))"
+   "cats": [],
+   "text": "Cloudflare said automated clients made 60% of HTML requests on its network in 2026, as AI agents browse more. Source: [AI.info, 17 Dec](https://ai.info/news/cloudflare-2026-bot-traffic-ai-agents)."
   }
  ]
 }

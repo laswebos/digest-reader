@@ -7,38 +7,33 @@
  "items": [
   {
    "idx": 0,
-   "title": "volatility scaling cuts momentum crashes",
+   "title": "three changes to a DeepLOB-style mid-price model",
    "section": "",
    "cat": "Paper",
-   "text": "The study uses monthly momentum returns from 1990 to April 2026 in developed and emerging markets. In developed markets, momentum returned 6.85% a year with a maximum drawdown of 43.6%. Scaling the position by past momentum variance kept the return near 6.52% and cut volatility from 12.85% to 7.54%. The Sharpe ratio rose from 0.53 to 0.87 and the worst drawdown fell to 10.7%. A more complex rule scored worse: Sharpe 0.82 and a 26.2% drawdown. Source: [Alpha Architect, 18 Dec](https://alphaarchitect.com/volatility-management-momentum-crashes/)."
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper takes DeepLOB, a common baseline for mid-price prediction from the limit order book, and builds one variant for each of its weak points. PVSLOB sends price, volume and derived features through separate paths with their own normalisation. VGLOB gates features on the spread and order-book imbalance. SAL adds sparse attention between the backbone and the recurrent layer. On the FI-2010 test set, PVSLOB reached a macro-F1 of 92.41 for a 100-event window against 89.18 for the baseline. Source: [arXiv, 21 Dec](https://arxiv.org/abs/2612.31148)."
   },
   {
    "idx": 1,
-   "title": "trend following protects a 60/40, at half the claimed size",
+   "title": "residual flow matching for order books that react to an agent",
    "section": "",
-   "cat": "Study",
-   "text": "Fx2Owl rebuilt a 2026 paper on two centuries of defensive strategies. Its simple rule buys a market when it rose over the past year and shorts it when it fell. Trend gained in all seven times a US 60/40 portfolio fell 20% or more since 1929, from +3.6% to +26.4%. The average gain was +10.6%, about half the paper's +19.3%. In 2022 trend made +7.5% while Treasuries lost 13.9%. Source: [Fx2Owl, 18 Dec](https://fx2owl.com/research/trend-following-hedge-60-40)."
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "PAR-FM splits a simulated order book into a random path with no action plus an action-driven residual. Both use the same market history and starting noise, so the response part can be updated alone while the passive generator stays frozen. In the ABIDES test, adapting only the response to four unseen order sizes reached a normalised error of 0.4788 with no drift when idle. Retraining everything scored slightly better at 0.4707 but drifted by 0.3236. Source: [arXiv, 21 Dec](https://arxiv.org/abs/2612.19711)."
   },
   {
    "idx": 2,
-   "title": "six ready-made strategy templates, none passed",
+   "title": "sharing inputs makes model selection under heavy tails far more reliable",
    "section": "",
-   "cat": "Test",
-   "text": "YuRa Trading backtested six of AlgoTradingHub's free templates with spread, overnight swap and 1% risk sizing. The best, Internal Bar Strength on US100, made $153 on $10,000 over four unseen years. Holding the Nasdaq returned 11.4% a year in the same period. In a resampling test, 30% of 10,000 runs lost money. Source: [YuRa Trading, 16 Dec](https://yuratrading.com/blogs/algotradinghub-templates-tested)."
-  },
-  {
-   "idx": 3,
-   "title": "an RSI rule on VIXM adds a hedge to SPY",
-   "section": "",
-   "cat": "Study",
-   "text": "The rule buys VIXM for one day when its RSI crosses 80 or 85, using a 5 or 6 day lookback. Added to a long SPY position from 2011 to September 2026, it raised the Sharpe ratio by more than 0.2 and cut the maximum drawdown. Alone, the rule does not beat SPY. Source: [Quantpedia, 16 Dec](https://quantpedia.com/timing-volatility-with-rsi-a-potential-crisis-hedge-for-equities/)."
-  },
-  {
-   "idx": 4,
-   "title": "where to put the strike on an XLP straddle",
-   "section": "",
-   "cat": "Study",
-   "text": "Since November 2021, XLP rose 1.5% on average in the four weeks after it was below its 100-day average, and was higher in 70% of cases. Each extra 1% of distance came with about 0.4% of move back over four weeks. The author's rule: sell the straddle one strike higher when XLP is up to 5% below the average, and two strikes higher below that. More than half of entries still did not end near the strike. Source: [Nikolai Alexander, 17 Dec](https://nikolai-alexander.com/research/xlp-mean-reversion-straddle-strike.html)."
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "When losses are heavy-tailed, picking a model by expected shortfall with independent samples converges very slowly. The paper proves that scoring every candidate on the same inputs gives a much better minimax rate. In a medical claims test, sharing inputs raised the chance of picking the right model from 0.144 to 0.831 at the same cost. Language-model benchmarks and S&P 500 option-hedging choice improved too. Source: [arXiv, 21 Dec](https://arxiv.org/abs/2612.30107)."
   }
  ]
 }

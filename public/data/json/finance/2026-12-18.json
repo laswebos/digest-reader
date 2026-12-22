@@ -7,73 +7,63 @@
  "items": [
   {
    "idx": 0,
-   "title": "World > US stocks jump as chip shares rally.",
+   "title": "World > All five US indices rise and end the week higher",
    "section": "World",
-   "cat": "",
-   "text": "- US stocks jump as chip shares rally. The S&P 500 rose 3.19% to 7,196.60 on 17 Dec, the Nasdaq gained 4.14% to 24,420.18 and the Dow added 2.21% to 48,973.79. Nvidia closed up 11.75%. ([CEO Economy](https://ceoeconomy.com/article/nyse-market-close-2026-12-17), [CNN, via Techmeme](https://www.techmeme.com/261217/p53))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Nasdaq Composite closed at 24,888.18, up 1.92%, its third straight rise. The Nasdaq 100 added 1.53% to 27,826.76, the S&P 500 1.46% to 7,301.33, the Dow Jones Industrial Average 1.23% to 49,574.63 and the Russell 2000 0.72%. All five ended the week above their 11 December closes. Source: [The Edge US market wrap, 18 Dec](https://edgeconsultancykw.com/us-market-wrap-18-december-2026/)."
   },
   {
    "idx": 1,
-   "title": "World > Bank of Japan raises its rate to 1.5%.",
+   "title": "World > The Nikkei closes above 60,000 for the first time since 8 December",
    "section": "World",
-   "cat": "",
-   "text": "- Bank of Japan raises its rate to 1.5%. The board voted 7 to 2 to lift the rate from 1.25%. This is its third hike in 2026 and the highest rate since 1995. The new rate starts on 21 December. ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989), [Economy Worldwide](https://economyworldwide.com/en/2026-12-18/boj-rate-hike-31-year-high/))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Nikkei 225 closed at 60,482.35, up 1.20%. The Topix added 0.74% and Australia's S&P/ASX 200 0.73%. China's Shenzhen Component was the weakest index, down 0.84%. Source: [The Edge, 18 Dec](https://edgeconsultancykw.com/us-market-wrap-18-december-2026/)."
   },
   {
    "idx": 2,
-   "title": "World > The ECB raises rates and the Bank of England holds.",
+   "title": "World > Every main European index rises, and the AEX leads the week",
    "section": "World",
-   "cat": "",
-   "text": "- The ECB raises rates and the Bank of England holds. The ECB lifted its deposit rate by a quarter point to 2.75%. In London, the Bank of England kept its rate at 4% in a 5 to 4 vote and said a rise in February is possible. ([Ticker Velocity](https://tickervelocity.com/2026/12/17/ecb-raises-boe-holds-december-2026/), [BBC](https://www.bbc.co.uk/news/live/cmd61edqd39yt?post=asset:d79272bb-ca2d-4bbf-abf9-715e4b37a527#post))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The AEX gained 1.33% on Friday and ended the week 1.34% higher, ahead of every other main European index. The DAX added 1.15% to 25,464.88. All nine indices in The Edge's table rose. Source: [The Edge, 18 Dec](https://edgeconsultancykw.com/us-market-wrap-18-december-2026/)."
   },
   {
    "idx": 3,
-   "title": "World > Oil and gold jump on Middle East tanker attacks.",
+   "title": "World > The VIX falls 14.67% to 17.39",
    "section": "World",
-   "cat": "",
-   "text": "- Oil and gold jump on Middle East tanker attacks. Brent settled at $89.66 a barrel, up 4.04%, and WTI at $81.51, up 4.05%. Gold futures rose 2.63% to $3,734.60 an ounce as the dollar fell. ([Goodman Macro](https://www.goodman-macro.com/en/articles/20261218-commodities/))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Cboe Volatility Index closed at 17.39, down 14.67%, as shares rose for a third day. The dollar index added 0.33% to 106.44. Source: [The Edge, 18 Dec](https://edgeconsultancykw.com/us-market-wrap-18-december-2026/)."
   },
   {
    "idx": 4,
-   "title": "World > Micron posts a record quarter.",
+   "title": "World > Micron warns on export controls and China demand",
    "section": "World",
-   "cat": "",
-   "text": "- Micron posts a record quarter. Revenue rose 366% from a year ago to $63.61 billion and net income hit $47.21 billion. Micron expects about $68 billion next quarter, but its shares fell after hours. ([CNBC](https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html), [Micron](http://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx))"
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Micron warned that export controls and slower demand in China are pressing on chip demand. Source: [WorldTech, 18 Dec](https://worldtech.news/daily/2026-12-18)."
   },
   {
    "idx": 5,
-   "title": "World > The US 10-year yield closes at 5.00%.",
-   "section": "World",
-   "cat": "",
-   "text": "- The US 10-year yield closes at 5.00%. It rose about 9 basis points while stocks rallied, and the 2-year yield rose to 4.82%. ([U.S. Treasury daily rates, 18 Dec 2026](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612))"
-  },
-  {
-   "idx": 6,
-   "title": "MENA > PIF says it invested about $49 billion abroad this year.",
+   "title": "MENA > UAE markets are shut on Friday; regional closes are from Thursday",
    "section": "MENA",
-   "cat": "",
-   "text": "- PIF says it invested about $49 billion abroad this year. Governor Yasir Al-Rumayyan said about $42 billion, or 87%, went to the US market. ([Gulf Business](https://gulfbusiness.news/news/pif-says-it-invested-about-49bn-abroad-since-start-of-2026))"
-  },
-  {
-   "idx": 7,
-   "title": "MENA > Khazna closes financing for two UAE data centres.",
-   "section": "MENA",
-   "cat": "",
-   "text": "- Khazna closes financing for two UAE data centres. The deal is worth up to AED 4.9 billion ($1.3 billion). It covers a 30 MW site in Abu Dhabi that can grow to 50 MW, and a 100 MW campus in Ajman for AI work. ([Gulf Business](https://gulfbusiness.news/news/khazna-secures-dh4-9bn-for-ajman-and-abu-dhabi-data-centres), [Enterprise](https://enterpriseam.com/uae/issues/khazna-lines-up-aed-4-9-bn-for-two-uae-data-centers/))"
-  },
-  {
-   "idx": 8,
-   "title": "MENA > Saudi and Egyptian markets rise, Gulf peers slip.",
-   "section": "MENA",
-   "cat": "",
-   "text": "- Saudi and Egyptian markets rise, Gulf peers slip. Saudi Arabia's TASI rose 0.83% to 9,831.03 and Egypt's EGX 30 gained 2.09%, both ending long losing runs. Dubai fell 0.31% to 6,864.24 and Abu Dhabi lost 0.61% to 10,229.12. ([Arab News](https://www.arabnews.com/finance/closing-bell-saudi-main-index-rises-083-to-9831-3016846), [The Edge](https://edgeconsultancykw.com/middle-east-market-wrap-17-december-2026/), [Capital Wire](https://capital-wire.com/en/2026/12/17/uae-markets-close-17-december-2026))"
-  },
-  {
-   "idx": 9,
-   "title": "MENA > Dubai's DFSA plans a lower capital floor for trading firms.",
-   "section": "MENA",
-   "cat": "",
-   "text": "- Dubai's DFSA plans a lower capital floor for trading firms. The DIFC regulator proposes a big cut to the base capital for dealers, but some brokers could pay higher fees. ([Enterprise](https://enterpriseam.com/uae/issues/khazna-lines-up-aed-4-9-bn-for-two-uae-data-centers/))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Dubai and Abu Dhabi exchanges did not trade on Friday. The region's latest closes are from Thursday: Egypt's EGX 30 at 50,029.36, up 2.09%, and Saudi Arabia's Tadawul All Share at 9,831.03, up 0.83%. Dubai closed at 6,864.24, down 0.31%. Source: [The Edge, 18 Dec](https://edgeconsultancykw.com/us-market-wrap-18-december-2026/)."
   }
  ]
 }

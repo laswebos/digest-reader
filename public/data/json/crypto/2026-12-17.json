@@ -7,52 +7,71 @@
  "items": [
   {
    "idx": 0,
-   "title": "World > Bitcoin stays near $44,000 after a weak week.",
+   "title": "World > Bitcoin rises 4.13% to $45,759.05",
    "section": "World",
-   "cat": "",
-   "text": "- Bitcoin stays near $44,000 after a weak week. Bitcoin traded at $43,985 on 17 Dec at 00:06 UTC, down 0.6% in a day and 12.8% in a week. Ether was near $1,344, down about 5% in a day. ([CoinStats](https://coinstats.app/ai/a/latest-news-for-bitcoin), [CipherDesk](https://cipherdesk.co/news/bitcoin-drops-to-about-43-500-as-etf-outflows-mount-ahead-of-uk-and-japan-rate-c))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin traded at $45,759.05, up 4.13%, at The Edge's closing reading, as US shares rallied and the dollar slipped 0.44%. Source: [The Edge US market wrap, 17 Dec](https://edgeconsultancykw.com/us-market-wrap-17-december-2026/)."
   },
   {
    "idx": 1,
-   "title": "World > Bitcoin ETFs lost $777.8 million in four days.",
+   "title": "World > Ethereum Foundation's Justin Drake warns of an unpublished curve attack",
    "section": "World",
-   "cat": "",
-   "text": "- Bitcoin ETFs lost $777.8 million in four days. US spot Bitcoin ETFs had net outflows for four sessions to 15 Dec, on Farside Investors data. The Crypto Fear and Greed Index read 6 out of 100, \"extreme fear\". ([CipherDesk](https://cipherdesk.co/news/bitcoin-drops-to-about-43-500-as-etf-outflows-mount-ahead-of-uk-and-japan-rate-c))"
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Justin Drake warned of an attack on elliptic curves that has not been published. Bitcoin and Ethereum signatures rest on such curves. Source: [WorldTech, 17 Dec](https://worldtech.news/daily/2026-12-17)."
   },
   {
    "idx": 2,
-   "title": "World > Wallets linked to Strategy moved $1.18 billion in bitcoin.",
+   "title": "World > Strategy moves $1.18 billion in bitcoin",
    "section": "World",
-   "cat": "",
-   "text": "- Wallets linked to Strategy moved $1.18 billion in bitcoin. Arkham-linked wallets moved 26,967 BTC on 16 Dec, about 3.2% of the 853,500 BTC Strategy reported on 13 Dec. The move does not confirm a sale. ([The Crypto Basic](https://thecryptobasic.com/2026/12/16/tcb-daily-edition-what-happened-in-crypto-on-december-16-2026/))"
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Strategy moved $1.18 billion of bitcoin between its own wallets. Its shares fell 5.5% during the day. Source: [WorldTech, 17 Dec](https://worldtech.news/daily/2026-12-17)."
   },
   {
    "idx": 3,
-   "title": "World > Coinbase launched 11 tokens that track BlackRock ETFs.",
+   "title": "World > $23.47 billion moves across 100 blocks",
    "section": "World",
-   "cat": "",
-   "text": "- Coinbase launched 11 tokens that track BlackRock ETFs. They track iShares funds including the Bitcoin trust IBIT, each backed by one fund share held with a custodian. Investors outside the US can trade them around the clock on Base. ([The Crypto Basic](https://thecryptobasic.com/2026/12/16/tcb-daily-edition-what-happened-in-crypto-on-december-16-2026/))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "About $23.47 billion of bitcoin moved on chain over 100 blocks during the session. Source: [WorldTech, 17 Dec](https://worldtech.news/daily/2026-12-17)."
   },
   {
    "idx": 4,
-   "title": "World > Initia stopped its blockchain after a theft.",
+   "title": "World > EU bans dealings with Kyrgyz crypto firms",
    "section": "World",
-   "cat": "",
-   "text": "- Initia stopped its blockchain after a theft. The project halted its main chain at 12:56 UTC on 16 Dec after 3.5 million USDC was stolen. ([The Crypto Basic](https://thecryptobasic.com/2026/12/16/tcb-daily-edition-what-happened-in-crypto-on-december-16-2026/))"
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The EU's 22nd sanctions package bans transactions with crypto-asset service providers in Kyrgyzstan. Officials call the country a hub for helping Russia evade sanctions. Source: [WorldTech, 17 Dec](https://worldtech.news/daily/2026-12-17)."
   },
   {
    "idx": 5,
-   "title": "MENA > Triple-A got a full VARA broker-dealer licence.",
-   "section": "MENA",
-   "cat": "",
-   "text": "- Triple-A got a full VARA broker-dealer licence. Dubai's VARA issued the licence to Triple A Technologies FZCO on 9 Dec, and the firm announced it on 16 Dec. It can exchange eligible virtual assets for local currency for retail, qualified and institutional clients. ([BitsDay](https://bitsday.com/en/triple-a-dubai-vara-broker-dealer-licence/), [Unlock Blockchain](https://www.unlock-bc.com/en/triple-a-secures-full-vara-broker-dealer-license))"
+   "title": "World > Binance plans a Ukrainian exchange in 2027",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Binance plans to seek a Ukrainian crypto licence and open a local exchange in 2027. Source: [WorldTech, 17 Dec](https://worldtech.news/daily/2026-12-17)."
   },
   {
    "idx": 6,
-   "title": "MENA > Dubai now requires clear consent before staking client assets.",
+   "title": "MENA > No crypto news from the region on 17 December",
    "section": "MENA",
    "cat": "",
-   "text": "- Dubai now requires clear consent before staking client assets. VARA said providers must get a direct yes from each client before staking their assets. Silence or failure to opt out does not count as consent. The rule is in force now. ([EconoTimes](https://econotimes.com/Dubai-Regulator-Requires-Explicit-Consent-Before-Staking-Client-Assets-1787213))"
+   "cats": [],
+   "text": "No MENA crypto story met the digest rules for this day. The regional market news is in the finance issue. Source: [The Edge, 17 Dec](https://edgeconsultancykw.com/middle-east-market-wrap-17-december-2026/)."
   }
  ]
 }

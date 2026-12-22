@@ -1,0 +1,51 @@
+{
+ "topic": "algo",
+ "date": "2026-12-22",
+ "title": "Algo trading digest — 22 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-22&topic=algo",
+ "source": "/data/algo/2026-12-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "How a team built an FX HFT platform from scratch, from C# to just under 4 microseconds",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "An engagement story: a C# team, a first C++ version that still behaved like C#, order books built from FIX messages, and latency just under 4 microseconds. Source: [Electronic Trading Hub, 22 Dec](https://electronictradinghub.com/how-we-designed-an-hft-platform-for-fx-an-engagement-story/)."
+  },
+  {
+   "idx": 1,
+   "title": "KTD-FIN hides dates and tickers from trading agents",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The benchmark masks identifiers and calendar data in both prompts and tools, so a language model cannot lean on memorised prices when it backtests a past period. It also splits returns into market, style and stock-selection parts, using the same method as Barra risk models. Source: [arXiv, revised 18 Dec](https://arxiv.org/abs/2605.28359)."
+  },
+  {
+   "idx": 2,
+   "title": "A $9.5 billion bitcoin options expiry falls on Christmas Day",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Open interest that size can move spot prices and funding rates around the expiry. Source: [Cointelegraph](https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows)."
+  },
+  {
+   "idx": 3,
+   "title": "Bitcoin fell toward $45,000 on oil and rate fears",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Traders priced another US rate rise for January after Iran promised to break the US naval blockade and oil rose. Source: [Cointelegraph, 22 Dec](https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade)."
+  },
+  {
+   "idx": 4,
+   "title": "Bitcoin ETFs lost $900 million in a week",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Ether ETFs ended 11 weeks of outflows, which changes the flow signal many trend models read. Source: [Cointelegraph](https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows)."
+  }
+ ]
+}

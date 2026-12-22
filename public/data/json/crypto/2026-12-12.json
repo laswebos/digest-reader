@@ -7,59 +7,51 @@
  "items": [
   {
    "idx": 0,
-   "title": "World > Bitcoin fell to about $46,800.",
+   "title": "World > Bitcoin rises 1.42% on a quiet Saturday",
    "section": "World",
-   "cat": "",
-   "text": "1. Bitcoin fell to about $46,800. Bitcoin was down 3.6% in 24 hours at $46,812, and 11% on the week. It traded between $46,418 and $48,590 during the day. Ether fell 2.5% to $1,448. Source: [AltVerdict](https://altverdict.com/wrap/2026-12-11/), data from CoinGecko."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin closed at $47,613.85, up 1.42% on the day, after a week of sharp moves. Ether and the main tokens moved little. Source: [DailyCoin, 12 Dec](https://dailycoin.com/bitcoin-price)."
   },
   {
    "idx": 1,
-   "title": "World > Fear is at an extreme.",
+   "title": "World > Bitcoin ends the week down 1.94%",
    "section": "World",
-   "cat": "",
-   "text": "2. Fear is at an extreme. The total crypto market was worth $1.70 trillion, down 2.9% in 24 hours. Bitcoin dominance was 55.1%. The Fear and Greed index read 5 out of 100 — \"extreme fear\". Source: [The Daily Coins](https://thedailycoins.io/2026/12/crypto-market-today-2026-12-11/)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Edge put bitcoin at $46,700.75 on Friday, down 1.94% from $47,623.40 a week earlier. The week's high was about $51,100 on Wednesday and its low about $40,810 on Saturday 5 December. Source: [The Edge weekly markets summary, 12 Dec](https://edgeconsultancykw.com/weekly-markets-summary-12-december-2026/)."
   },
   {
    "idx": 2,
-   "title": "World > The Fed hike pushed money out of crypto.",
+   "title": "World > Standard Chartered warns on 2 million old bitcoin",
    "section": "World",
    "cat": "",
-   "text": "3. The Fed hike pushed money out of crypto. Bitcoin rose 8% to $51,081 before the Fed decision on 9 Dec, then gave it all back. Markets now put the chance of a January hike at about 80%. US consumer prices fell 0.1% in November. Source: [Crypto Lived](https://cryptolived.com/2026/12/11/bitcoin-falls-4-52-over-24-hours-markets-put-odds-of-a-january-fed-hike-near-80/)."
+   "cats": [],
+   "text": "Standard Chartered warned that about 2 million bitcoin, mostly in self-custody wallets, could be hard to protect against future quantum computers. Old addresses show their public key on chain, which is the part an attacker needs. Source: [Crypto.news, 12 Dec](https://crypto.news/), [WorldTech, 12 Dec](https://worldtech.news/daily/2026-12-12)."
   },
   {
    "idx": 3,
-   "title": "World > Spot Bitcoin ETFs took in money for a third day.",
+   "title": "World > No US fund flows on Saturday",
    "section": "World",
-   "cat": "",
-   "text": "4. Spot Bitcoin ETFs took in money for a third day. US spot Bitcoin ETFs had $177 million of net inflows on 9 Dec, the third day in a row, per SoSoValue. Source: [Crypto Lived](https://cryptolived.com/2026/12/11/bitcoin-falls-4-52-over-24-hours-markets-put-odds-of-a-january-fed-hike-near-80/)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "US spot bitcoin exchange-traded funds do not trade at the weekend, so there were no flows for 12 December. The last reading was an outflow of $197.2 million on Friday. Source: [Hold My Bitcoin ETF flows, 11 Dec](https://holdmybitcoin.com/etf-flows/)."
   },
   {
    "idx": 4,
-   "title": "World > Two coins moved very far from the rest.",
-   "section": "World",
-   "cat": "",
-   "text": "5. Two coins moved very far from the rest. Bitway (BTW) rose about 54% to $3.70. Zcash fell 7.6% and was down 22% on the week. Source: [B-Empire Finance](https://finance.b-empiremagazine.com/news/crypto-daily-bitcoin-down-4-16-at-46-812-bitway-leads-the-top-10-20261211/)."
-  },
-  {
-   "idx": 5,
-   "title": "MENA > Abu Dhabi now lists crypto ETFs.",
+   "title": "MENA > Dubai shares end the week 1.78% higher",
    "section": "MENA",
-   "cat": "",
-   "text": "1. Abu Dhabi now lists crypto ETFs. ADX cross-listed the Grayscale Bitcoin Trust ETF (GBTC) and the Grayscale Ethereum Staking ETF (ETHE) on 9 Dec. They are the exchange's first digital asset funds and bring its ETF list to 30. Source: [Fintech News UAE](https://fintechnews.media/uae/2026/12/ADX-and-Grayscale-Launch-Abu-Dhabi%E2%80%99s-First-Bitcoin-and-Ethereum-Exchange-Traded-Funds)."
-  },
-  {
-   "idx": 6,
-   "title": "MENA > Bybit opened an Abu Dhabi office and holds two UAE permissions.",
-   "section": "MENA",
-   "cat": "",
-   "text": "2. Bybit opened an Abu Dhabi office and holds two UAE permissions. The exchange started its second UAE base on 9 Dec, with federal and Dubai permissions. It plans to hire more than 500 people in the country. Source: [EconoTimes](https://econotimes.com/Bybit-Expands-in-UAE-With-Federal-and-Dubai-Service-Permissions-1785520)."
-  },
-  {
-   "idx": 7,
-   "title": "MENA > ADGM finished its staking rules and wrote new DeFi rules.",
-   "section": "MENA",
-   "cat": "",
-   "text": "3. ADGM finished its staking rules and wrote new DeFi rules. The ADGM regulator finished a framework for virtual asset staking and tightened rules on transfers of virtual assets and fiat-linked tokens. It also asked the market about DeFi risk and about putting virtual assets under its normal rules. Ethereum Institutional opened its first global office in ADGM. Source: [Gulf Business](https://gulfbusiness.news/news/adgm-sets-out-digital-asset-and-ai-measures-at-abu-dhabi-finance-week), and [bitcoin.ae](https://bitcoin.ae/news/ethereum-institutional-opens-first-global-office-in-adgm/)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The DFM General Index closed the week at 6,879.78, up 1.78%, its highest close since February 2006. Abu Dhabi added 0.14% over the week. Source: [The Edge, 12 Dec](https://edgeconsultancykw.com/weekly-markets-summary-12-december-2026/)."
   }
  ]
 }

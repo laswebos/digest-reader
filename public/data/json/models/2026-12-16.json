@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-12-16",
+ "title": "AI models and offers digest — 16 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-16&topic=models",
+ "source": "/data/models/2026-12-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Gemini Live 1 is generally available for voice and video",
+   "section": "",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google made Gemini Live 1 generally available on the free and paid tier through the Live Interactions API over WebRTC and WebSocket. It also rolled out in Gemini Live on mobile. A second model, Gemini Live Duplex 1, is in beta on the same API with caps on concurrency. Source: [BenchLM model page](https://benchlm.ai/models/gemini-live-1)."
+  },
+  {
+   "idx": 1,
+   "title": "Gemini Titanium finds and patches security holes for approved partners",
+   "section": "",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google released a cyber defence model for approved partners in its Fairwind Beacon tier. It finds software flaws, proves they can be exploited and writes patches. Google reports 92.2% on its SEC-bench test. It is not sold as a mainstream Gemini model. Source: [Google, 16 Dec](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/), [BenchLM model page](https://benchlm.ai/models/gemini-titanium)."
+  }
+ ]
+}

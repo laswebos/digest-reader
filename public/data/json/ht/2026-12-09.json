@@ -1,0 +1,35 @@
+{
+ "topic": "ht",
+ "date": "2026-12-09",
+ "title": "HT project digest — 9 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-09&topic=ht",
+ "source": "/data/ht/2026-12-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance USDⓈ-M futures: no new entry",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Nothing is dated 9 December in the change log. Source: [Binance change log](https://developers.binance.com/docs/derivatives/usds-margined-futures/change-log). What it means for HT: No work on the order code today."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit V5: no new entry",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The changelog still ends at 16 December 2025. Source: [Bybit V5 changelog](https://bybit-exchange.github.io/docs/changelog/v5). What it means for HT: Copy trading needs no change."
+  },
+  {
+   "idx": 2,
+   "title": "WordPress 7.2 is the current release",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The new version is a day old. Check the dashboards after the update: menus, forms and the custom PHP templates. Source: [WordPress news, 8 Dec](https://wordpress.org/news/2026/12/vince/). What it means for HT: Check every dashboard page after the update."
+  }
+ ]
+}

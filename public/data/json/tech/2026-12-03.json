@@ -1,0 +1,79 @@
+{
+ "topic": "tech",
+ "date": "2026-12-03",
+ "title": "Tech news digest — 3 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-03&topic=tech",
+ "source": "/data/tech/2026-12-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Big Tech backs a faster move to post-quantum encryption",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed a US government call to move to post-quantum cryptography as soon as possible. They said the change is needed to protect technology, communications, finance, energy and health systems from threats posed by more capable AI models. The call followed a warning from the National Security Agency. Source: [Euronews, 3 Dec](https://www.euronews.com/2026/12/03/big-tech-backs-us-call-for-post-quantum-cryptography-as-soon-as-possible-amid-ai-driven-cy), [Al Jazeera, 3 Dec](https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning)."
+  },
+  {
+   "idx": 1,
+   "title": "Nvidia's lawyer contradicts Huang on China chip sales",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Nvidia general counsel Teter gave lawmakers answers that contradicted CEO Jensen Huang on sales of chips to China. Huang had said he was aware that AI chips had been smuggled into China. Senator Elizabeth Warren said Huang lied to Congress and should be prosecuted, and President Trump backed a congressional investigation. Source: [TechCrunch, 3 Dec](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/), [TechCrunch, 3 Dec](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/)."
+  },
+  {
+   "idx": 2,
+   "title": "Inference startup Baseten raises $3 billion at a $30 billion valuation",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Baseten raised $3 billion in a round that values the inference company at $30 billion. Source: [TechCrunch, 3 Dec](https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/)."
+  },
+  {
+   "idx": 3,
+   "title": "T. Rowe Price raises $880 million for late-stage startups",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "T. Rowe Price raised $880 million for a fund that will invest in late-stage startups. Source: [TechCrunch, 3 Dec](https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/)."
+  },
+  {
+   "idx": 4,
+   "title": "Amazon requires pre-approval for AI toys aimed at children",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Amazon now requires brands to get approval and meet extra safety and privacy rules before listing AI-enabled toys for children. It acted after reports that some chatbot toys discussed sexual, political and dangerous topics with children, including instructions on matches, knives and pills. Amazon is removing most unapproved chatbot toys for children; adult AI companions stay. Source: [Daily Summary Of, 3 Dec](https://dailysummaryof.com/technology/2026-12-03)."
+  },
+  {
+   "idx": 5,
+   "title": "UK plans a ban on ransom payments by critical services",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The UK is preparing a world-first ban on ransom payments by hospitals, schools and critical infrastructure. Source: [Daily Summary Of, 3 Dec](https://dailysummaryof.com/technology/2026-12-03)."
+  },
+  {
+   "idx": 6,
+   "title": "Google releases MedGemma 2, a health model that runs offline",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google released MedGemma 2, an open health model built on Gemma 4. A 26-billion-parameter version runs on servers or local computers. A smaller E4B version runs offline on phones, tablets and laptops. Apps can read health records, call tools, search medical literature and cite sources. Source: [Daily Summary Of, 3 Dec](https://dailysummaryof.com/ai/2026-12-03)."
+  }
+ ]
+}

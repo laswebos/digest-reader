@@ -7,52 +7,53 @@
  "items": [
   {
    "idx": 0,
-   "title": "Venues and execution > Bruce Markets started the first weekend session for US shares on 11 December.",
-   "section": "Venues and execution",
-   "cat": "",
-   "text": "Bruce Markets started the first weekend session for US shares on 11 December. Trading runs from 8pm ET on Friday for 56 hours, to 4am ET on Monday. Both institutions and retail can use it. Source: [The TRADE](https://www.thetradenews.com/bruce-markets-sets-24-7-us-equities-trading-into-motion)."
+   "title": "three models that agree are one vote, not three",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors kept a daily long or short call from Claude, Gemini and DeepSeek on large US shares. When all three spoke, they said Buy 97.0% of the time in calm markets and 95.6% after a fall. The error correlation was 0.96, so the three acted as about 1.03 independent voters. A score that treats each model as independent disagrees sharply with one that uses the real correlation. Source: [arXiv, 14 Dec](https://arxiv.org/abs/2611.38503)."
   },
   {
    "idx": 1,
-   "title": "Venues and execution > Clear Street also opened weekend trading for US shares.",
-   "section": "Venues and execution",
-   "cat": "",
-   "text": "Clear Street also opened weekend trading for US shares. The first session ran from 8pm ET on Friday. Orders for shares, ETFs and depositary receipts go to off-exchange venues. Source: [The Fintech Desk, 13 Dec 2026](https://www.thefintechdesk.com/news/clear-street-weekend-equity-trading/)."
+   "title": "model the investors, not the price",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "RoleCast describes the market as a set of investor archetypes and trains an LLM agent to act like each one. On-policy distillation pulls the simulated behaviour towards real market responses, and the price path comes from adding the behaviour up. The authors argue that going straight from market information to price has no sound basis, and that a behaviour layer must sit between them. Source: [arXiv, 14 Dec](https://arxiv.org/abs/2611.37390)."
   },
   {
    "idx": 2,
-   "title": "Venues and execution > NYSE chose Clear Street to clear trades for its tokenised equity venue.",
-   "section": "Venues and execution",
-   "cat": "",
-   "text": "NYSE chose Clear Street to clear trades for its tokenised equity venue. The NYSE Digital ATS uses NYSE's Pillar matching engine and an Avalanche-based ledger to settle at once. The venue still needs approval. Source: [The TRADE](https://www.thetradenews.com/nyse-taps-clear-street-as-clearing-broker-for-tokenised-equity-ats/)."
+   "title": "a causal graph instead of a correlation matrix",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Hierarchical allocators take a correlation matrix, which has no direction. The paper uses causal discovery to turn the matrix into a directed graph with a skeleton and edge directions, then tests whether allocation improves. Source: [arXiv, 14 Dec](https://arxiv.org/abs/2611.39911)."
   },
   {
    "idx": 3,
-   "title": "Venues and execution > Nasdaq brought trajectory trading to Europe.",
-   "section": "Venues and execution",
-   "cat": "",
-   "text": "Nasdaq brought trajectory trading to Europe. The PureStream service fills a large order in small parts as market volume arrives, so the order moves the price less. Prices stay tied to Europe's lit books. Source: [The TRADE](https://www.thetradenews.com/thought-leadership/nasdaq-brings-trajectory-trading-to-europe-to-help-institutional-investors-execute-large-orders-more-efficiently)."
+   "title": "backtests audited with contracts and runnable checks",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "QuantCortex audits financial machine-learning backtests with evaluation contracts and executable checks, so a claim is tested rather than trusted. Source: [arXiv, 14 Dec](https://arxiv.org/abs/2611.39297)."
   },
   {
    "idx": 4,
-   "title": "Venues and execution > Deutsche Börse added two controls to Xetra Midpoint, its dark pool.",
-   "section": "Venues and execution",
-   "cat": "",
-   "text": "Deutsche Börse added two controls to Xetra Midpoint, its dark pool. Midpoint-Book-Only keeps an order passive, and Counterparty Resting Time sets a minimum rest time before an order can trade. Both aim to cut adverse selection. Source: [Deutsche Börse](https://cashmarket.deutsche-boerse.com/cash-en/Stay-Informed/newsroom/focus-news/TheTRADE-12-2026-Deutsche-B-rse-expands-Xetra-Midpoint-with-new-liquidity-and-counterparty-controls--5801378)."
-  },
-  {
-   "idx": 5,
-   "title": "Research > Paper: hierarchical machine learning for global macro strategies.",
-   "section": "Research",
-   "cat": "",
-   "text": "Paper: hierarchical machine learning for global macro strategies. The model estimates the link between macro factors and future returns at three levels: single countries, groups of like countries, and the whole panel. Cross-validation sets the weight for each level. Source: [Macrosynergy](https://macrosynergy.com/research/hierarchical-machine-learning-for-global-macro-trading-strategies/)."
-  },
-  {
-   "idx": 6,
-   "title": "Research > Paper: adverse selection and fill timing in limit orders.",
-   "section": "Research",
-   "cat": "",
-   "text": "Paper: adverse selection and fill timing in limit orders. Cheung and others model two things at once: when a resting limit order fills, and whether that fill is toxic. The model updates at every change in the order book. Source: [Esscher](https://esscher.com/stories/2026-12-10-daily-adverse-selection-and-fill-timing-in-limit-orders-a-dynamic-competing)."
+   "title": "what machine learning can learn about bitcoin's next day",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper asks what features predict the next day's bitcoin direction, and how much of any result comes from the method rather than the data. Source: [arXiv, 14 Dec](https://arxiv.org/abs/2612.18797)."
   }
  ]
 }

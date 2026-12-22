@@ -1,6 +1,6 @@
 // Archive page: one mini calendar per digest, plus a search over all digest items.
 import { TOPICS, topicLabel } from "./topics.js";
-import { findItemInfos, itemText } from "./items.js";
+import { findItemInfos, itemText, catList, catBadgeClass } from "./items.js";
 import { escapeHtml } from "./ui.js";
 import { dateLabel, buildMarkdown, downloadText } from "./export.js";
 import { relatedSlot, fillRelated, loadRelated, initRelatedSwitch } from "./related.js";
@@ -70,9 +70,9 @@ function renderRecentDays(index, items) {
           .join("")}</div>
         <ul class="day-heads">${heads
           .map(
-            (it) => `<li><a href="/digest.html?date=${date}&topic=${it.topic}&i=${it.idx}">${escapeHtml(it.title)}</a>${
-              it.cat ? ` <span class="tag cat">${escapeHtml(it.cat)}</span>` : ""
-            }</li>`
+            (it) => `<li><a href="/digest.html?date=${date}&topic=${it.topic}&i=${it.idx}">${escapeHtml(it.title)}</a>${catList(it)
+              .map((c) => ` <span class="${catBadgeClass(c)}">${escapeHtml(c)}</span>`)
+              .join("")}</li>`
           )
           .join("")}</ul>
       </article>`;
@@ -83,7 +83,8 @@ function renderRecentDays(index, items) {
 }
 
 function withHay(it) {
-  const hay = `${it.title} ${it.cat || ""} ${it.section || ""} ${(it.domains || []).join(" ")} ${it.text} ${topicLabel(it.topic)} ${it.topic} ${it.date}`;
+  // Every label counts as a search word: "dev tools", "game changer", "ending soon".
+  const hay = `${it.title} ${catList(it).join(" ")} ${it.section || ""} ${(it.domains || []).join(" ")} ${it.text} ${topicLabel(it.topic)} ${it.topic} ${it.date}`;
   return { ...it, hay: hay.toLowerCase() };
 }
 
@@ -132,7 +133,7 @@ async function buildSearchIndex(index) {
             topic: d.topic,
             idx,
             title: it.display,
-            ...(it.cat ? { cat: it.cat } : {}),
+            ...(catList(it).length ? { cat: catList(it)[0], cats: catList(it) } : {}),
             ...(it.section ? { section: it.section } : {}),
             ...(domains.length ? { domains } : {}),
             text: body,
@@ -266,7 +267,7 @@ async function main() {
   const poolFor = (topic) => (topic ? allItems.filter((it) => it.topic === topic) : allItems);
   const fillFilters = (list) => {
     const all = list || allItems;
-    const cats = [...new Set(all.map((it) => it.cat).filter(Boolean))].sort();
+    const cats = [...new Set(all.flatMap((it) => catList(it)))].sort();
     const sections = [...new Set(all.map((it) => it.section).filter(Boolean))].sort();
     const domains = [...new Set(all.flatMap((it) => it.domains || []))].sort();
     const keep = (sel, values) => {
@@ -335,7 +336,9 @@ async function main() {
   const resultCard = (it, words) => `<article class="item">
     <div class="item-head">
       <a class="title" href="/digest.html?date=${it.date}&topic=${it.topic}&i=${it.idx}">${escapeHtml(it.title)}</a>
-      ${it.cat ? `<span class="tag cat">${escapeHtml(it.cat)}</span>` : ""}
+      ${catList(it)
+        .map((c) => `<span class="${catBadgeClass(c)}">${escapeHtml(c)}</span>`)
+        .join("")}
     </div>
     <div class="meta"><span class="tag topic">[${escapeHtml(it.topic)}]</span><span class="src">${escapeHtml(topicLabel(it.topic))} · ${dateLabel(it.date)}${(it.domains || []).length ? ` · ${escapeHtml(it.domains[0])}` : ""}</span></div>
     <p class="snippet">${escapeHtml(snippet(it.text, words))}</p>
@@ -374,7 +377,7 @@ async function main() {
     const words = q.split(/\s+/).filter(Boolean);
     const hits = all
       .filter((it) => (!topic || it.topic === topic) && (!from || it.date >= from) && (!to || it.date <= to))
-      .filter((it) => (!cat || it.cat === cat) && (!section || it.section === section))
+      .filter((it) => (!cat || catList(it).includes(cat)) && (!section || it.section === section))
       .filter((it) => (!src || (it.domains || []).includes(src)))
       .filter((it) => words.every((w) => it.hay.includes(w)))
       .sort((a, b) => b.date.localeCompare(a.date) || a.idx - b.idx || a.topic.localeCompare(b.topic));

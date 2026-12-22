@@ -1,0 +1,69 @@
+{
+ "topic": "ai",
+ "date": "2026-12-02",
+ "title": "AI coding digest — 2 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-02&topic=ai",
+ "source": "/data/ai/2026-12-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex rust-v0.173.0 can block a tool run when a check fails",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Codex rust-v0.173.0 came out on 2 December at 02:16 UTC. Supported synchronous command and MCP tool hooks can set onFailure to block, so a failed PreToolUse check stops the tool from running. Codex now also shares MCP connections by default. Source: [Codex rust-v0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0), [Agent Tools Today, 2 Dec](https://munderdiffl.in/blog/agent-tools-today-2026-12-02/)."
+  },
+  {
+   "idx": 1,
+   "title": "Microsoft open-sources Freehand, a minimal harness that beats first-party ones",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Microsoft Research released Freehand under the MIT licence. It gives a model a shell, its own memory and a cost meter, and leaves every other decision to the model. Across 11 settings it beat each model's own harness (Codex, Claude Code and Gemini CLI) by 5.1 points on average, at 49% lower cost. Rival harnesses also took 17% to 62% longer in controlled reruns. With weaker models, the first-party harnesses win again. Source: [Hugging Face paper, 2 Dec](https://huggingface.co/papers/2612.02442), [microsoft/FreeHand on GitHub](https://github.com/microsoft/FreeHand)."
+  },
+  {
+   "idx": 2,
+   "title": "ty 1.0, a Rust Python type checker, is now the default at OpenAI",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Astral released ty 1.0 on 2 December. OpenAI made it the default Python type checker. Switching cut check times by a median of 24 times. Source: [Astral blog, 2 Dec](https://astral.sh/blog/ty-1.0)."
+  },
+  {
+   "idx": 3,
+   "title": "GitHub trending: Claude-BugHunter leads again with about 1,590 stars",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "elementalsouls/Claude-BugHunter added 1,593 stars in a day, the fastest rise among AI repositories. obra/superpowers added 975, zhouxiaoka/autoclip added 793 and mvanhorn/last30days-skill added 691. HKUDS/CLI-Anything added 578. Cursor published its plugin system in a new repository, cursor/plugins. Source: [AI and Tech Trends, 2 Dec](https://jaskamalkainth.github.io/blog_posts/daily-trends/2026-12-02.html), [GitHub Trending report, 2 Dec](https://luongnv.com/news/trending/reports/2026-12-02.html)."
+  },
+  {
+   "idx": 4,
+   "title": "OpenAI opens its always-on dots agents to ChatGPT Plus worldwide",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI said on Wednesday that dots are now available on ChatGPT Plus worldwide, and on Pro, Business Standard and Business Premium. It also expanded availability to the European Economic Area, the UK and Switzerland. Dots are on by default on ChatGPT Enterprise. Source: [The AI Gazette, 2 Dec](https://luongnv.com/news/reports/2026-12-02-afternoon.html)."
+  },
+  {
+   "idx": 5,
+   "title": "Microsoft drops the Microsoft 365 requirement for Copilot Business",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Microsoft no longer requires a Microsoft 365 licence to buy Copilot Business. Source: [The Defiant, 2 Dec](https://thedefiant.io/frontier/ai/microsoft-drops-365-requirement-for-copilot-business)."
+  }
+ ]
+}

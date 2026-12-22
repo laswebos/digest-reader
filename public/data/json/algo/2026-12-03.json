@@ -1,0 +1,57 @@
+{
+ "topic": "algo",
+ "date": "2026-12-03",
+ "title": "Algo trading digest — 3 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-03&topic=algo",
+ "source": "/data/algo/2026-12-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "HFT architecture guide, Part III: busy spinning, CPU pinning, risk and monitoring",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The 2026 update to Part III of the guide covers busy and wait spinning, pinning threads to CPU cores, position and risk management and monitoring systems. It also lists what changed since 2017. Source: [Electronic Trading Hub, 3 Dec](https://electronictradinghub.com/how-do-i-design-high-frequency-trading-systems-and-its-architecture-part-iii-2026-update/)."
+  },
+  {
+   "idx": 1,
+   "title": "LLM trading raises flash crash risk by 48%",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The study used the public launch of GPT-4 as a shock in 20 major digital assets. It compared assets with heavy news flow to assets with little news during sharp information arrivals. Foundation models narrowed spreads and sped up price discovery, but also raised intraday flash crash tail risk by 48.30%. Cross-asset algorithmic crowding explained 47.22% of that rise. Source: [arXiv, 3 Dec](https://arxiv.org/abs/2612.05866)."
+  },
+  {
+   "idx": 2,
+   "title": "reinforcement learning of active weights instead of full positions",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The agent learns active weights, meaning its deviation from a given benchmark, instead of the next full portfolio. The action space shrinks to the size and direction of the bet against the benchmark. The authors say this improves sample efficiency and makes the policy easier to explain. It fits index-enhanced products, whose targets are tracking error and excess return. Source: [arXiv, 3 Dec](https://arxiv.org/abs/2612.04137)."
+  },
+  {
+   "idx": 3,
+   "title": "portfolio optimisation with causal networks",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Hierarchical allocators usually use only a correlation matrix, which has no direction or cause. The authors use causal discovery to build a directed graph from returns, then split it into a skeleton and directed edges. Weights are allocated along the causal structure instead of symmetric correlation. Source: [arXiv, 3 Dec](https://arxiv.org/abs/2611.39911)."
+  },
+  {
+   "idx": 4,
+   "title": "an audit layer for financial machine learning backtests",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "QuantCortex uses evaluation contracts and executable checks to audit backtests. It runs different accounting assumptions on the same prices and the same portfolio decisions. This separates the effect of portfolio construction from the effect of assumptions, so a difference between backtests can be traced. The authors say the method needs a full decision log. Source: [arXiv, 3 Dec](https://arxiv.org/abs/2611.39297)."
+  }
+ ]
+}

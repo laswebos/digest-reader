@@ -1,0 +1,45 @@
+{
+ "topic": "ht",
+ "date": "2026-12-16",
+ "title": "HT project digest — 16 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-16&topic=ht",
+ "source": "/data/ht/2026-12-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Triple-A gets a full VARA licence for broker-dealer work",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "A second firm wins a full licence in Dubai in two days. Source: [Unlock Blockchain, 16 Dec](https://www.unlock-bc.com/en/triple-a-secures-full-vara-broker-dealer-license). What it means for HT: Shows VARA keeps issuing full licences, which supports the plan."
+  },
+  {
+   "idx": 1,
+   "title": "Bank of England finalises rules for systemic stablecoins",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The rules cover large sterling stablecoins. Source: [Unlock Blockchain, 16 Dec](https://www.unlock-bc.com/en/bank-of-england-finalizes-systemic-stablecoin-rules). What it means for HT: Background for stablecoin rails outside the UAE."
+  },
+  {
+   "idx": 2,
+   "title": "Google Cloud closes two blockchain node services",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The company is ending some managed node products. Source: [Unlock Blockchain, 16 Dec](https://www.unlock-bc.com/en/google-cloud-shuts-down-two-blockchain-services). What it means for HT: Check no HT service depends on those node products."
+  },
+  {
+   "idx": 3,
+   "title": "Bybit V5: no new entry",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The changelog still ends at 16 December 2025. Source: [Bybit V5 changelog](https://bybit-exchange.github.io/docs/changelog/v5). What it means for HT: Copy trading needs no change."
+  }
+ ]
+}

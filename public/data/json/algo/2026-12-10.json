@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-12-10",
+ "title": "Algo trading digest — 10 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-10&topic=algo",
+ "source": "/data/algo/2026-12-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "three independent LLMs act like one voter",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors checked a daily stock-call record from Claude, Gemini and DeepSeek on large US shares. When all three named the same stock in a calm market, 97.0% of the calls were buys. Their errors were highly correlated, at 0.96, so the three voters were worth about 1.03 independent voters. Scoring each call and scoring the portfolio gave opposite conclusions. Source: [arXiv, 10 Dec](https://arxiv.org/abs/2611.38503)."
+  },
+  {
+   "idx": 1,
+   "title": "model the investors, not the price",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "RoleCast stops predicting price from market data. It models the market as a set of investor types, has an LLM agent trade each type's portfolio, and trains the agents with on-policy distillation. Price is the result of how those behaviours interact. Source: [arXiv, 10 Dec](https://arxiv.org/abs/2611.37390)."
+  },
+  {
+   "idx": 2,
+   "title": "make backtest assumptions an auditable contract",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "QuantCortex separates portfolio construction from execution and valuation accounting. It turns the assumptions about trades, cash income and costs into evaluation contracts with executable checks. With the same prices and positions, a different accounting basis can change which model ranks first. Source: [arXiv, 10 Dec](https://arxiv.org/abs/2611.39297)."
+  },
+  {
+   "idx": 3,
+   "title": "one test protocol for market-regime models",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "FinRegimeBench gives self-supervised market-regime identification one shared protocol. The authors find that data sets and evaluation flows in published work are not compatible, so a weak representation and an unfair test look the same. Change the protocol and the same model's conclusion changes. Source: [arXiv, 10 Dec](https://arxiv.org/abs/2611.39172)."
+  }
+ ]
+}

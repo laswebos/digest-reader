@@ -1,44 +1,47 @@
 {
  "topic": "hardware",
  "date": "2026-12-16",
- "title": "Hardware digest — 16 Dec 2026",
+ "title": "My hardware digest — 16 Dec 2026",
  "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-16&topic=hardware",
  "source": "/data/hardware/2026-12-16.html",
  "items": [
   {
    "idx": 0,
-   "title": "Echo Shows > techo5 v1.6.77 for the Echo Show 5",
+   "title": "Echo Shows > No new techo5 build on Wednesday",
    "section": "Echo Shows",
    "cat": "",
-   "text": "Released 15 Dec at 13:42 Dubai time. New in this build:\n\nThe Tessera page draws sensor history as a line, and a vacuum tile opens a sheet to start, pause or dock.\n\nRunning timers show as chips under the clock on Now Playing.\n\nYou can choose which clock faces and add-on home faces the swipe goes through, and step through them every 1, 2, 5, 10 or 30 minutes.\n\nBreaking change for Home Assistant: the slideshow weather art switch is now a select, select.<device>_slideshow_weather_art_mode. Cards and automations that used the old switch need the new entity.\n\nSource: [techo5 v1.6.77 release](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.77)."
+   "cats": [],
+   "text": "There was no new techo5 build on 16 December. The current build is v1.6.77, published at 09:42 UTC on 15 December. Source: [techo5 v1.6.77](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.77)."
   },
   {
    "idx": 1,
-   "title": "Echo Shows > techo5 v1.6.78, same day",
+   "title": "Echo Shows > v1.6.77 draws sensor history and controls a vacuum from its tile",
    "section": "Echo Shows",
-   "cat": "",
-   "text": "Released 15 Dec at 20:45 Dubai time. Changes that matter on your unit:\n\nEcho Show 5 kernel update: a kernel write that stopped halfway now finishes safely on the next try.\n\nSecurity alarm: when a Home Assistant alarm goes to pending or triggered, the keypad now takes the screen from an add-on instead of opening behind it.\n\nEcho Wall Clock: a new last-sync time and a \"Sync now\" button.\n\nFor add-on authors: a new video.stream API sends an add-on's video to the hardware decoder. Today it works only on the Echo Show 5 2nd gen with the 6.18 build.\n\nSource: [techo5 v1.6.78 release](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.78)."
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "On the Tessera page, a sensor tile set to show a graph now draws its history as a line. A vacuum's tile opens a sheet to start, pause and dock it. Media player tiles show the cover of what is playing. A thermostat's setpoint no longer runs into the minus and plus keys on a narrow tile. Source: [techo5 v1.6.77](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.77)."
   },
   {
    "idx": 2,
-   "title": "Echo Shows > Warning: a newer Fire OS build is on some Echo Show 5 units",
+   "title": "Echo Shows > Running timers show as chips under the corner time",
    "section": "Echo Shows",
-   "cat": "",
-   "text": "A write-up from 12 Dec says Fire OS 6575.1 now ships as NS65751/8892 on some Echo Show 5 2nd gen units. There are no unlock reports for 8892 yet. The write-up says the build number is not the deciding factor: the date of the LK bootloader decides. Builds that failed had an LK from April 2026; builds that unlocked had an LK from July 2024. Check the LK date before you start.\n\nSource: [note.com write-up](https://note.com/yuu17343294600/n/n93e13cd3edc2), 12 Dec 2026. Note: one owner's report, not an official page."
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "On Now Playing in the Classic and Modern layouts, running timers appear as chips under the corner time. A tap opens Alarms & Timers. Source: [techo5 v1.6.77](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.77)."
   },
   {
    "idx": 3,
-   "title": "Echo Shows > LineageOS builds: no changes today",
+   "title": "Echo Shows > Intercom now sends the wake word to the right room",
    "section": "Echo Shows",
-   "cat": "",
-   "text": "The newest builds are still cronos v0.6 (1 Nov 2026) and athena v0.1 (17 Oct 2026). The amonet tool has no new commits since 15 Aug 2026. No new unlock reports on the XDA threads today.\n\nSource: [amazon-oss releases](https://github.com/amazon-oss/releases/releases) and [amonet commits](https://github.com/R0rt1z2/amonet/commits/mt8163-cronos)."
-  },
-  {
-   "idx": 4,
-   "title": "Keenetic > Keenetic: no changes today for your two routers",
-   "section": "Keenetic",
-   "cat": "",
-   "text": "KN-1011 Giga: last change is KeeneticOS 5.2.2 preview on 14 December. That is already in yesterday's digest.\n\nKN-3710 Sprinter: the dev channel still shows 5.2.1 from 8 December. No 5.2.2 for this model yet.\n\nNo new mesh fixes for either model in the last day.\n\nOne forum report says WireGuard VPN does not come back after a reboot on 5.2.2 builds. The report names Giga NC-1012 and KN-1012, not your KN-1011. Watch it, do not act on it.\n\nSources: [Sprinter dev channel](https://support.keenetic.ua/sprinter/kn-3710/en/12921-latest-development-release.html) and [Keenetic forum](https://forum.keenetic.ru/topic/31817-ndms-522-%F0%9F%92%94-%D0%BD%D0%B5%D1%82-%D0%B2%D0%BE%D1%81%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-vpn-ascwg-31-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B)."
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Between TECHO5 devices, each end now tells the other when it heard a wake word, so the word goes to the room where it was said. The switch once called setup page over the tailnet only is now named setup page over VPN only, because it covers NetBird as well as Tailscale. Source: [techo5 v1.6.77](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.77)."
   }
  ]
 }

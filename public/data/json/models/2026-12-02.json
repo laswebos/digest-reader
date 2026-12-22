@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-12-02",
+ "title": "AI models and offers digest — 2 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-02&topic=models",
+ "source": "/data/models/2026-12-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Gemini 4 Live and Gemini 4 Live Translate open in preview",
+   "section": "",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google put two real-time voice models in preview for developers. Gemini 4 Live had a time to first audio of 0.39 seconds, which Google says is more than three times faster than the earlier model. Gemini 4 Live also reached Antigravity and the Gemini app. Gemini 4 Live Translate reached the Google Translate app and Google Meet. Source: [BenchLM, Gemini 4 Live](https://benchlm.ai/models/gemini-4-live), [BenchLM, Gemini 4 Live Translate](https://benchlm.ai/models/gemini-4-live-translate)."
+  },
+  {
+   "idx": 1,
+   "title": "GLM 5.3 Flash input rose 321%",
+   "section": "",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Input went from $0.0356 to $0.15 on OpenRouter, a rise of 321%. Source: [AgentDataCo price changes, December](https://agentdataco.com/changes/llm-price-changes-december-2026)."
+  }
+ ]
+}

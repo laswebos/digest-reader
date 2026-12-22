@@ -7,73 +7,71 @@
  "items": [
   {
    "idx": 0,
-   "title": "World > Bitcoin and Ethereum both rose.",
+   "title": "World > Bloomberg links a fake startup to Binance's $6.3 billion hack",
    "section": "World",
-   "cat": "",
-   "text": "- Bitcoin and Ethereum both rose. Bitcoin is at $46,896, up 5.2% in a day. Ethereum is at $1,556, up 9.2%. Sentiment is still weak: the Fear and Greed Index reads 12, which is \"extreme fear\" (source: [Alternative.me](https://alternative.me/crypto/fear-and-greed-index/))."
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Bloomberg linked CITA Lab, a fake blockchain startup, to the $6.3 billion hack at Binance. Source: [WorldTech, 19 Dec](https://worldtech.news/daily/2026-12-19)."
   },
   {
    "idx": 1,
-   "title": "World > US Bitcoin funds lost money for a sixth day.",
+   "title": "World > Binance restricts transfers with 16 providers under EU sanctions",
    "section": "World",
-   "cat": "",
-   "text": "- US Bitcoin funds lost money for a sixth day. Spot Bitcoin funds in the US lost $89.4 million on 17 December, their sixth straight day of outflows. Ether funds in the US took in $49.2 million on the same day (source: [CoinDesk.cc](https://coindesk.cc/story/2026/12/crypto-market-wrap-bitcoin-ether-december), using Farside Investors data)."
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Binance restricted transfers with 16 listed providers, including KuCoin Global, under the EU's new sanctions package. Source: [WorldTech, 19 Dec](https://worldtech.news/daily/2026-12-19)."
   },
   {
    "idx": 2,
-   "title": "World > The FBI named a fake company run by North Korean hackers.",
+   "title": "World > Aptos opens a vote on quantum-resistant keys",
    "section": "World",
-   "cat": "",
-   "text": "- The FBI named a fake company run by North Korean hackers. The FBI said the North Korean group TraderTraitor ran a fake blockchain company called CITA Lab from at least July 2026. It offered jobs to crypto company staff, then asked them to run a \"code review test\" that put malware on their computers. Chainalysis says thieves stole more than $10 billion in crypto this year, and about $8 billion is linked to North Korea (sources: [FBI alert](https://www.ic3.gov/PSA/2026/PSA261217), [The Block](https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080))."
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Aptos opened a vote with 300 million APT that would bring quantum-resistant keys to its mainnet. Source: [WorldTech, 19 Dec](https://worldtech.news/daily/2026-12-19)."
   },
   {
    "idx": 3,
-   "title": "World > Bitcoin developers revised their quantum plan.",
+   "title": "World > Aave DAO considers $53 million to cover an April exploit deficit",
    "section": "World",
-   "cat": "",
-   "text": "- Bitcoin developers revised their quantum plan. Pieter Wuille posted a new version of the \"Waystone\" proposal on 17 December. It removes a rule called \"Tripwire\", which would have let a future change freeze some coins if their security looked weak. Developers said they dropped it after pushback. Waystone has no start date yet, and Bitcoin holders do not need to do anything now (source: [CoinDesk.cc](https://coindesk.cc/story/2026/12/bitcoin-waystone-proposal-drops-tripwire))."
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Aave's DAO is considering a proposal to commit $53 million to close the deficit left by an exploit in April. Source: [WorldTech, 19 Dec](https://worldtech.news/daily/2026-12-19)."
   },
   {
    "idx": 4,
-   "title": "World > Eigen Labs proposed stopping its token issuance.",
+   "title": "World > Hydration says it cleared bad debt from the 3 December exploit",
    "section": "World",
-   "cat": "",
-   "text": "- Eigen Labs proposed stopping its token issuance. Eigen Labs, which builds EigenLayer, proposed to halt the issuance of new EIGEN tokens (source: [ChainCatcher](https://www.chaincatcher.com/en/article/2313877))."
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Hydration said it cleared the bad debt left by an exploit on 3 December. Source: [WorldTech, 19 Dec](https://worldtech.news/daily/2026-12-19)."
   },
   {
    "idx": 5,
-   "title": "World > Paxos moved about $715 million in Bitcoin.",
+   "title": "World > Bitcoin ends the week near $45,759",
    "section": "World",
-   "cat": "",
-   "text": "- Paxos moved about $715 million in Bitcoin. Whale Alert saw Paxos send 15,599 BTC to an unknown wallet (source: [ChainCatcher](https://www.chaincatcher.com/en/article/2313877))."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin's Friday snapshot was $45,758.75, against $46,700.75 on Friday 11 December. The Edge does not calculate a weekly change for bitcoin because it trades around the clock and the two quotes were taken at different times. Source: [The Edge, 19 Dec](https://edgeconsultancykw.com/weekly-markets-summary-19-december-2026/)."
   },
   {
    "idx": 6,
-   "title": "MENA > Dubai gave Bitget a full crypto licence.",
+   "title": "MENA > No crypto news from the region on 19 December",
    "section": "MENA",
    "cat": "",
-   "text": "- Dubai gave Bitget a full crypto licence. Dubai's Virtual Assets Regulatory Authority (VARA) granted a full licence to Bitget's Dubai company, BTGT MENA FZE. The licence covers buying and selling crypto and margin trading up to 5x. Bitget said this on 18 December; the licence was issued on 16 December. It is the third full VARA licence this month (source: [VASPtracker](https://vasptracker.com/en/news/2026-12-18-bitget-secures-dubai-vara-vasp-licence-for-exchange-services/))."
-  },
-  {
-   "idx": 7,
-   "title": "MENA > VARA's register now lists 65 licensed firms.",
-   "section": "MENA",
-   "cat": "",
-   "text": "- VARA's register now lists 65 licensed firms. It includes Triple-A, which got a full VARA licence on 9 December for stablecoin broker-dealer services, and WhiteBIT, which plans to start a UAE platform in early 2027 (sources: [Unlock Blockchain](https://www.unlock-bc.com/en/bitget-vara-license-big-alphas-dubai), [VASPtracker](https://vasptracker.com/en/news/2026-12-18-triple-a-receives-dubai-vara-vasp-licence-for-broker-dealer-services/))."
-  },
-  {
-   "idx": 8,
-   "title": "MENA > UAE crypto inflows rose 32% to $104.8 billion.",
-   "section": "MENA",
-   "cat": "",
-   "text": "- UAE crypto inflows rose 32% to $104.8 billion. That is Chainalysis data for the year to June 2026. Inflows to UAE institutional platforms rose 75% to $11.7 billion (source: [INXEN](https://inxen.news/news/uae-moves-dollar-stablecoins-into-banking-apps-as-digital-dirham-advances), citing Chainalysis)."
-  },
-  {
-   "idx": 9,
-   "title": "MENA > Dubai's financial centre tightened stablecoin rules.",
-   "section": "MENA",
-   "cat": "",
-   "text": "- Dubai's financial centre tightened stablecoin rules. From 1 January 2027, a stablecoin used in the DIFC must keep all reserves in the currency it tracks, or in assets in that currency. The DFSA said all stablecoins it has already approved meet this rule (source: [crypto.news](https://crypto.news/dubais-financial-center-tightens-stablecoin-reserve-rules-for-2027/))."
+   "cats": [],
+   "text": "No MENA crypto story met the digest rules for this day. The regional market news is in the finance issue. Source: [The Edge, 19 Dec](https://edgeconsultancykw.com/weekly-markets-summary-19-december-2026/)."
   }
  ]
 }

@@ -7,52 +7,49 @@
  "items": [
   {
    "idx": 0,
-   "title": "Claude Code 2.1.347 has breaking changes",
+   "title": "Sakana AI releases an open coding agent",
    "section": "",
-   "cat": "",
-   "text": "This release changes three things that can break scripts:\n\nAllow rules like Bash(rm *) and Bash(sed *) no longer cover commands run through xargs.\n\nTLS now rejects certificates that are not from a certificate authority.\n\nCLAUDE_CONFIG_DIR no longer loads instructions from ~/.claude.\n\nIt also refuses to run rm on your home folder, the whole disk or a top-level system folder, even inside a script. And it adds /eval-builder (beta, paid plans) to test /code-review on past pull requests.\n\nSource: [Claude Code changelog](https://code.claude.com/docs/en/changelog), 14-15 Dec 2026."
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Sakana AI released Sakana Code, an open-source coding agent, together with Fugu Max v2. Fugu Max v2 is also on Sakana's paid API. Source: [AI.info, 16 Dec](https://ai.info/news/sakana-code-fugu-max-v2-release)."
   },
   {
    "idx": 1,
-   "title": "Claude Code 2.1.348 adds hooks data and config repair",
+   "title": "Nvidia ships a small decision model for agents",
    "section": "",
-   "cat": "",
-   "text": "New in this build:\n\nUserPromptSubmit hooks now get the images and documents sent with the prompt, with a file path for each image.\n\nCLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP makes claude -p restore a damaged ~/.claude.json from its newest good backup instead of exiting.\n\nFullscreen mode gets keys to select text (Shift+Left) and open a link (Ctrl+]).\n\nSource: [Claude Code changelog](https://code.claude.com/docs/en/changelog), 15 Dec 2026."
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Nvidia released Nemotron 3.5 Decision. The 8-billion-parameter model helps an AI agent choose between options that were defined in advance. Source: [AI.info, 16 Dec](https://ai.info/news/nvidia-nemotron-3-5-decision-model-agents)."
   },
   {
    "idx": 2,
-   "title": "Claude Code gets voice chat",
+   "title": "GitHub says Copilot Fusion used 41% less energy in a test",
    "section": "",
    "cat": "",
-   "text": "You can now talk to Claude in Claude Code on web and desktop. It is beta, on Pro, Max, Ultra and Team plans.\n\nSource: [Claude changelog](https://claude.com/changelog/voice-conversations-in-claude-code), 15 Dec 2026."
+   "cats": [],
+   "text": "GitHub reported that Copilot Fusion used about 41% less estimated energy in its benchmark. Source: [AI.info, 16 Dec](https://ai.info/news/github-copilot-fusion-estimated-energy-benchmark)."
   },
   {
    "idx": 3,
-   "title": "Codex 0.178.0 is stable",
+   "title": "Microsoft finds search training does not close the agent accuracy gap",
    "section": "",
-   "cat": "",
-   "text": "OpenAI shipped Codex 0.178.0 as a normal release on 15 Dec, and the 0.179 and 0.180 alpha builds already came out early on 16 Dec. Check the release notes before you move.\n\nSource: [openai/codex releases](https://github.com/openai/codex/releases/tag/rust-v0.178.0), 15 Dec 2026."
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Microsoft tested whether training an agent to search closes the gap to a stronger model. It did not. Source: [AI.info, 16 Dec](https://ai.info/news/microsoft-agentic-fine-tuning-search-accuracy)."
   },
   {
    "idx": 4,
-   "title": "Xcode 27.3 gets GitHub Copilot",
+   "title": "OpenAI shows a reasoning model adapt an NGINX exploit",
    "section": "",
    "cat": "",
-   "text": "Xcode 27.3 adds Copilot to its coding assistant. In the same week, the Claude Plugins API left beta, with a change to content_scan.reason values. Check these if you use either one.\n\nSource: [OpenTools](https://opentools.ai/news/ai-tool-updates-december-15-am-xcode-27-3-github-copilot), 15 Dec 2026."
-  },
-  {
-   "idx": 5,
-   "title": "Trending GitHub project: Gemini web as a local coding agent",
-   "section": "",
-   "cat": "",
-   "text": "[MCP-SuperAssistant-G](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) uses MCP to turn the Gemini web page and Google AI Studio into a local coding agent. It can read and edit local projects and run commands. About 905 stars since early November.\n\nSource: GitHub search, 16 Dec 2026."
-  },
-  {
-   "idx": 6,
-   "title": "Reddit: watch your agents as robots in an office",
-   "section": "",
-   "cat": "",
-   "text": "A developer built a Windows app that shows your running Claude Code and Codex sessions as robots in a virtual office. You see which one works, which one waits on a permission prompt, and which one failed. It reads only the local session logs and uploads nothing.\n\nSource: r/ClaudeAI post, 15 Dec 2026."
+   "cats": [],
+   "text": "OpenAI showed its GPT-6 Cyber model changing an NGINX exploit at runtime, and said its reasoning model drove a live heap exploit against NGINX. Source: [WorldTech, 16 Dec](https://worldtech.news/daily/2026-12-16)."
   }
  ]
 }

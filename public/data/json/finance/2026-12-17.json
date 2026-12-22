@@ -7,66 +7,73 @@
  "items": [
   {
    "idx": 0,
-   "title": "World > US stocks bounced back on chip shares.",
+   "title": "World > The Nasdaq 100 soars 4.39% as all five US indices rise",
    "section": "World",
-   "cat": "",
-   "text": "- US stocks bounced back on chip shares. The S&P 500 rose 1.17% to 6,974.08, the Nasdaq 1.48% to 23,448.50, and the Dow 0.43% to 47,916.42. Micron jumped 7.87% after an $8.5 billion memory chip deal with Apple. ([AP](https://apnews.com/article/06c2cab741b294aee574c10ebe5e6073), [Reuters via The Straits Times](https://www.straitstimes.com/business/companies-markets/us-stocks-rally-powered-by-tech-shares))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Nasdaq 100 closed at 27,406.30, up 4.39%, the best of 32 indices The Edge tracks that day. The Nasdaq Composite added 4.14%, the S&P 500 3.19% to 7,196.60, the Russell 2000 2.34% and the Dow Jones Industrial Average 2.21% to 48,973.79. The rally grew after midday. Source: [The Edge US market wrap, 17 Dec](https://edgeconsultancykw.com/us-market-wrap-17-december-2026/)."
   },
   {
    "idx": 1,
-   "title": "World > Three central banks decide in 15 hours.",
+   "title": "World > Micron reports record sales",
    "section": "World",
-   "cat": "",
-   "text": "- Three central banks decide in 15 hours. The Bank of England and ECB decide today, and the Bank of Japan on Friday. Markets expect a 25 basis point rise from each: the BoE to 4.25%, the ECB to 2.75%, and the BoJ to 1.50%. ([Interest Rate Decision](https://interestratedecision.com/this-week/), [Capital Street FX](https://www.capitalstreetfx.com/daily-blog/why-three-central-banks-are-expected-to-raise-rates-within-15-hours/))"
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Micron reported record sales. Its shares were 5.08% lower in after-hours trading after the report. Source: [The Edge, 17 Dec](https://edgeconsultancykw.com/us-market-wrap-17-december-2026/)."
   },
   {
    "idx": 2,
-   "title": "World > Oil jumped and gold fell as the dollar rose.",
+   "title": "World > Taiwan gains 3.80% and the Nikkei adds 2.99%",
    "section": "World",
-   "cat": "",
-   "text": "- Oil jumped and gold fell as the dollar rose. WTI crude gained 3.50% to $78.74 and Brent 2.07% to $84.89. Gold fell 1.58% to $3,679.20 an ounce, while the dollar index rose 0.81% to 106.57. ([CEO Economy](https://ceoeconomy.com/article/markets-wrap-2026-12-16))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Taiex closed at 38,267.23, up 3.80%, and the Nikkei 225 at 59,765.96, up 2.99%. The Kospi added 2.26%. Singapore's Straits Times was the weakest of the 32 indices, down 1.41%. Six Asian indices rose and four fell. Source: [The Edge, 17 Dec](https://edgeconsultancykw.com/us-market-wrap-17-december-2026/)."
   },
   {
    "idx": 3,
-   "title": "World > Ramp raised $3 billion at a $78 billion valuation.",
+   "title": "World > Every main European index rises",
    "section": "World",
-   "cat": "",
-   "text": "- Ramp raised $3 billion at a $78 billion valuation. Coatue, Thrive Capital, Founders Fund and TPG led the round, up from $60 billion in October. Ramp says yearly revenue passed $2.5 billion. ([Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/ramp-hits-78-billion-valuation-in-coatue-led-funding-round))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Italy's FTSE MIB gained 2.04%, the Euro Stoxx 50 1.72% and Germany's DAX 1.42% to 25,175.51. The FTSE 100 added 0.95%. All nine indices in The Edge's table rose. Source: [The Edge, 17 Dec](https://edgeconsultancykw.com/us-market-wrap-17-december-2026/)."
   },
   {
    "idx": 4,
-   "title": "World > US retail sales were flat in November.",
+   "title": "World > The VIX falls 14.26% as the dollar slips",
    "section": "World",
-   "cat": "",
-   "text": "- US retail sales were flat in November. The figure matched forecasts and gave no new signal before the January Fed meeting. Money markets still price a January rate rise as likely. ([World Macro News](https://worldmacronews.com/outlook))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Cboe Volatility Index fell to 20.38, down 14.26%. The dollar index lost 0.44% to 106.09 and the euro gained 0.50%. Source: [The Edge, 17 Dec](https://edgeconsultancykw.com/us-market-wrap-17-december-2026/)."
   },
   {
    "idx": 5,
-   "title": "MENA > PIF will merge Electronic Arts into Savvy Entertainment.",
+   "title": "MENA > Egypt gains 2.09% and Saudi Arabia 0.83%",
    "section": "MENA",
-   "cat": "",
-   "text": "- PIF will merge Electronic Arts into Savvy Entertainment. Saudi Arabia's PIF will put EA, Scopely and ESL FACEIT under one games group with EA CEO Andrew Wilson in charge. The EA buyout valued the company at about $55 billion. ([Arab News](https://www.arabnews.com/business/ea-set-for-savvy-entertainment-under-pifs-proposed-reorganization-3016703), [Al Arabiya](https://english.alarabiya.net/News/saudi-arabia/2026/12/16/pif-unveils-savvy-gaming-and-entertainment-expansion))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Egypt's EGX 30 closed at 50,029.36, up 2.09%, and Saudi Arabia's Tadawul All Share at 9,831.03, up 0.83%. Two of eight Middle East indices rose. Source: [The Edge, 17 Dec](https://edgeconsultancykw.com/us-market-wrap-17-december-2026/)."
   },
   {
    "idx": 6,
-   "title": "MENA > Saudi December sukuk sale rose to $1.64 billion.",
+   "title": "MENA > Dubai and Abu Dhabi fall on Thursday",
    "section": "MENA",
-   "cat": "",
-   "text": "- Saudi December sukuk sale rose to $1.64 billion. The National Debt Management Center raised SAR 6.203 billion across five tranches, up 174.8% from November. The 2033 and 2036 tranches took 85.3% of the total. ([Gulf Business](https://gulfbusiness.news/news/saudi-arabia-allocates-sar6-203bn-in-december-domestic-sukuk-sale))"
-  },
-  {
-   "idx": 7,
-   "title": "MENA > Riyadh fell for a fourth day.",
-   "section": "MENA",
-   "cat": "",
-   "text": "- Riyadh fell for a fourth day. TASI lost 1.58% to 9,750.13 and Cairo's EGX 30 fell 1.30% for a seventh straight loss. Dubai's DFM fell 0.50% to 6,885.36, while Abu Dhabi's FADGI rose 0.29% to 10,292.18. ([Capital Wire](https://capital-wire.com/en/2026/12/16/gulf-markets-close-16-december-2026), [The Edge](https://edgeconsultancykw.com/middle-east-market-wrap-16-december-2026/))"
-  },
-  {
-   "idx": 8,
-   "title": "MENA > UAE and Qatar hold about 72% of emerging market digital debt.",
-   "section": "MENA",
-   "cat": "",
-   "text": "- UAE and Qatar hold about 72% of emerging market digital debt. Fitch says the two countries lead outstanding digital bonds and sukuk in emerging markets. GCC issuers also hold about 25% of US dollar digital debt globally. ([TradeArabia](https://tradearabia.com/News/491465/GCC-dominates-digital-debt-securities-market-in-emerging-markets))"
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Dubai's DFM General Index lost 0.31% to 6,864.24 and Abu Dhabi's FTSE ADX General 0.61% to 10,229.12. Qatar, Kuwait, Jordan and Oman also fell. Source: [The Edge, 17 Dec](https://edgeconsultancykw.com/us-market-wrap-17-december-2026/)."
   }
  ]
 }

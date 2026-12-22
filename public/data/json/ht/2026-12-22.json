@@ -1,0 +1,59 @@
+{
+ "topic": "ht",
+ "date": "2026-12-22",
+ "title": "HT project digest — 22 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-22&topic=ht",
+ "source": "/data/ht/2026-12-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance USDⓈ-M futures API: nothing new since 3 December",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The last change log entry added Taiwan equity market sessions to GET /fapi/v1/tradingSchedule and the Trading Session Stream. No new deprecation, field or tick size change in the last 24 hours, so no work is needed on the order code. Source: [Binance change log](https://developers.binance.com/docs/derivatives/usds-margined-futures/change-log)."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit V5 API: no new entry",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The public changelog still ends at 16 December 2025, with SBE Level 50 for futures. Nothing to change on the spot copy trading side. Source: [Bybit V5 changelog](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 2,
+   "title": "WordPress 7.2 \"Vince\" is the current release",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "It shipped on 8 December, and a Firefox browser extension arrived on 17 December. Plan the dashboard upgrade in a test copy first, because the dashboards use custom PHP templates. Source: [WordPress news](https://wordpress.org/news/)."
+  },
+  {
+   "idx": 3,
+   "title": "PHP: no release this week",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The releases page shows no build in the last 24 hours. Nothing to patch yet. Source: [PHP releases](https://www.php.net/releases/)."
+  },
+  {
+   "idx": 4,
+   "title": "Bitget won a full VARA licence in Dubai",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "It joins the large exchanges already licensed in the emirate. The licence shows VARA is still issuing approvals, which supports plans for the Ajman company and a UAE-facing venue. Source: [Unlock Blockchain, 18 Dec](https://www.unlock-bc.com/en/bitget-vara-license-big-alphas-dubai)."
+  },
+  {
+   "idx": 5,
+   "title": "UAE digital dirham crossed a border for the first time",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Abu Dhabi Islamic Bank settled AED 1 million with Azerbaijan through Jisr. Watch this for client funding and payouts in dirhams. Source: [Unlock Blockchain, 21 Dec](https://www.unlock-bc.com/en/digital-dirham-payments-go-live-between-uae-and-azerbaijan)."
+  }
+ ]
+}

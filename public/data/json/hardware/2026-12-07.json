@@ -1,0 +1,17 @@
+{
+ "topic": "hardware",
+ "date": "2026-12-07",
+ "title": "My hardware digest — 7 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-07&topic=hardware",
+ "source": "/data/hardware/2026-12-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "No new builds for your devices on 7 December",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Monday was quiet. There was no new techo5 build, no new TECHO5 Dot build, no new Kiosk Satellite build and no new Arc loader release for Xpenology on 7 December. The current techo5 build is v1.6.66 from late on 6 December. It moves screen drawing to the GPU on the Show 5 and the Show 8 1st gen. Source: [techo5 releases](https://github.com/HuskerMinion/techo5/releases), [Kiosk Satellite releases](https://github.com/jxlarrea/kiosk-satellite/releases), [Arc releases](https://github.com/AuxXxilium/arc/releases)."
+  }
+ ]
+}

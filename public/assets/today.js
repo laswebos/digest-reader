@@ -1,6 +1,6 @@
 // Today page: the newest daily day, with all digests of that day together.
 import { TOPICS, topicLabel } from "./topics.js";
-import { findItemInfos } from "./items.js";
+import { findItemInfos, catList, catBadgeClass } from "./items.js";
 import { escapeHtml } from "./ui.js";
 import { dateLabel } from "./export.js";
 import { relatedSlot, fillRelated, loadRelated, initRelatedSwitch } from "./related.js";
@@ -20,6 +20,7 @@ async function loadDayItems(date, topic) {
     section: it.section,
     title: it.title,
     cat: it.cat || "",
+    cats: it.cats || [],
   }));
 }
 
@@ -33,7 +34,9 @@ function topicBlock(topic, date, items) {
     }
     parts.push(`<div class="today-row"><div class="item-head today-item">
       <a class="title" href="/digest.html?date=${date}&topic=${topic}&i=${it.idx}">${escapeHtml(it.title)}</a>
-      ${it.cat ? `<span class="tag cat">${escapeHtml(it.cat)}</span>` : ""}
+      ${catList(it)
+        .map((c) => `<span class="${catBadgeClass(c)}">${escapeHtml(c)}</span>`)
+        .join("")}
     </div>${relatedSlot(topic, date, it.idx, false)}</div>`);
   }
   return `<section class="today-topic" id="topic-${topic}">

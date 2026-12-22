@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-12-20",
+ "title": "AI models and offers digest — 20 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-20&topic=models",
+ "source": "/data/models/2026-12-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kimi K2.5 rose 20% on Moonshot's own price",
+   "section": "",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Input went from $0.50 to $0.60 and output from $2.50 to $3.00. Cached input was no longer listed at the new price. Source: [AgentCostHub price changes, November to December](https://agentcosthub.com/reports/llm-api-price-changes-nov-dec-2026/)."
+  },
+  {
+   "idx": 1,
+   "title": "DeepSeek V4.1 Flash became much cheaper at three providers",
+   "section": "",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Hyperbolic cut input from $0.30 to $0.07 and output from $1.20 to $0.28, down 76.7%. Inference.net cut input 65.7% and output 40%. Reka cut both sides 30%. Claude Sonnet 5.5 cached input halved to $0.10 at DigitalOcean. Source: [BroadRouter price changes, week of 14 to 20 December](https://broadrouter.com/llm-api-pricing/changes/2026-w51/)."
+  }
+ ]
+}

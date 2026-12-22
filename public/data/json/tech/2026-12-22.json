@@ -1,0 +1,75 @@
+{
+ "topic": "tech",
+ "date": "2026-12-22",
+ "title": "Tech news digest — 22 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-22&topic=tech",
+ "source": "/data/tech/2026-12-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Alibaba's AI revenue passed $4.47 billion a year",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The company hit its financial-year target three months early, helped by its HappyWan video model. Source: [SCMP, via Techmeme](https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target)."
+  },
+  {
+   "idx": 1,
+   "title": "Crypto theft hit a record $10 billion in 2026",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "That is up from $4.34 billion in 2025, across more than 350 incidents. Chainalysis links about $8 billion of it to North Korean attackers. Source: [Chainalysis, via Techmeme](https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/)."
+  },
+  {
+   "idx": 2,
+   "title": "Amazon put AI smart glasses on its delivery drivers",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "It deployed more than 5,000 pairs in 2026 and plans more than 20,000 in 2027. The glasses take doorstep photos and guide drivers. Paid story. Source: [WSJ, via Techmeme](https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1)."
+  },
+  {
+   "idx": 3,
+   "title": "Haveli Investments will take Tecsys private for about $621 million",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The Canadian supply chain software company agreed to $60 a share in cash, in a deal valued at $897 million including debt. Source: [BetaKit, via Techmeme](https://betakit.com/tsx-listed-supply-chain-software-firm-tecsys-to-go-private-in-897-million-deal/)."
+  },
+  {
+   "idx": 4,
+   "title": "A Russian national got 100 months in a US prison",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Artem Revenskii worked with a Russian state-backed group that hacked oil, gas and SCADA systems in the US and Europe. Source: [SecurityWeek, via Techmeme](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/)."
+  },
+  {
+   "idx": 5,
+   "title": "CoreWeave pays about $850 million in interest each quarter",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The cloud company lost $709 million in the third quarter and plans to spend up to $39 billion this fiscal year, three times its expected revenue. Paid story. Source: [NYT, via Techmeme](https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html)."
+  },
+  {
+   "idx": 6,
+   "title": "US air traffic officials want AI to take over some controller duties",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Officials pushed the idea at a November meeting. Source: [NYT, via Techmeme](https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html)."
+  }
+ ]
+}

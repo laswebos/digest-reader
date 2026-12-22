@@ -7,73 +7,71 @@
  "items": [
   {
    "idx": 0,
-   "title": "World > Bank of Japan raises rates to 1.50%, a 31-year high",
+   "title": "World > US markets are shut for the weekend",
    "section": "World",
-   "cat": "",
-   "text": "The vote was 7-2, and the new rate starts on 21 December. It is the third hike of 2026. The yen gave back its gains after the governor said there is no fixed pace for more hikes, and the dollar sits in the upper 161 yen range. Source: [Argus briefing](https://argus.yeomniverse.com/en/archive/2026-12-19/), [BOJ statement](https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "US exchanges did not trade on Sunday. Their last session was Friday, when all five main indices rose and each ended the week higher. Source: [The Edge weekly markets summary, 19 Dec](https://edgeconsultancykw.com/weekly-markets-summary-19-december-2026/)."
   },
   {
    "idx": 1,
-   "title": "World > The ECB raised its deposit rate to 2.75%",
+   "title": "World > What to watch this week",
    "section": "World",
    "cat": "",
-   "text": "The move came on 17 December and starts on 23 December. It is the third ECB hike of 2026. The ECB blamed the energy shock from March, tied to the Iran war and shipping trouble in the Strait of Hormuz. Staff expect inflation at 3.1% in 2026 and in 2027. Source: [World Economy News](https://wangtaiyang.com/en/news/2026-12-20)."
+   "cats": [],
+   "text": "The US Bureau of Economic Analysis publishes its third estimate of third-quarter gross domestic product on Wednesday 23 December at 13:30 GMT. Source: [The Edge, 20 Dec](https://edgeconsultancykw.com/middle-east-market-wrap-20-december-2026/)."
   },
   {
    "idx": 2,
-   "title": "World > Markets now price an 85% chance of a Fed hike in January",
-   "section": "World",
-   "cat": "",
-   "text": "The US 10-year yield is close to 4.98%. Higher US rates are the main reason gold and shares are under pressure. Source: [60 Arabia](https://60arabia.com/en/news/ib5926AJhcT6j9F8AQDl/us-10-year-yield-nears-4-98-while-markets-price-84-chance-of-fed-hike)."
+   "title": "MENA > Riyadh rises 1.29% and every Saudi sector gains",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Tadawul All Share Index closed at 9,957.83, up 1.29%, and every sector of the Saudi market rose. Rising shares far outnumbered falling ones, and shares worth SAR 2.3 billion changed hands. Source: [The Edge Middle East market wrap, 20 Dec](https://edgeconsultancykw.com/middle-east-market-wrap-20-december-2026/)."
   },
   {
    "idx": 3,
-   "title": "World > Brent settled at $90.01 after tanker attacks",
-   "section": "World",
-   "cat": "",
-   "text": "Brent rose 6.2% over the week and WTI settled at $81.25. Refiners fear that cargoes already bought will not reach port on time. Source: [Goodman Macro](https://www.goodman-macro.com/en/articles/20261219-commodities/), [Upstox](https://upstox.com/news/market-news/commodities/crude-oil-tumbles-6-over-the-week-amid-tanker-attacks-in-middle-east-gold-silver-prices-fall-key-factors/article-205318/)."
+   "title": "MENA > Qatar ends a losing run and Egypt adds 0.55%",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Qatar's QE Index gained 0.37% to 10,475.32, ending a losing run. Egypt's EGX 30 closed at 50,302.88, up 0.55%, and Bahrain's All Share added 0.41%. Kuwait was almost flat. Muscat and Amman edged lower. Source: [The Edge, 20 Dec](https://edgeconsultancykw.com/middle-east-market-wrap-20-december-2026/)."
   },
   {
    "idx": 4,
-   "title": "World > Gold heads for its worst year since 2013",
-   "section": "World",
-   "cat": "",
-   "text": "Spot gold fell about 1.1% to $3,673 an ounce and COMEX gold hit $3,644. UBS still sees gold at $5,000, while Goldman cut its target to $4,650. Source: [Business News MEA](https://businessnewsmea.com/dubai-gold-prices-fall-why-uae-shoppers-have-reason-to-cheer/), [60 Arabia](https://60arabia.com/en/news/6pbFsRQfEkb054mTRAjz/ubs-sees-gold-reaching-5-000-while-goldman-cuts-target-to-4-650)."
+   "title": "MENA > Qatari Diar signs EGP 16.04 billion of CityGate contracts",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Qatari Diar signed CityGate contracts worth EGP 16.04 billion with Hassan Allam Construction. Source: [The Edge, 20 Dec](https://edgeconsultancykw.com/qatari-diar-hassan-allam-citygate-contracts-egp-16-04-billion/)."
   },
   {
    "idx": 5,
-   "title": "World > Anthropic reaches a $1.11 trillion value before its Nasdaq-100 debut",
-   "section": "World",
-   "cat": "",
-   "text": "The company joins the index at that valuation. Source: [60 Arabia](https://60arabia.com/en/news/OOBdKlS58dptaLm6OGHP/anthropic-hits-1-11-trillion-valuation-before-nasdaq-100-debut)."
+   "title": "MENA > Oman awards 112 government tenders worth about OMR 804 million",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Oman awarded 112 government tenders in 2026 with a total value of about OMR 804 million. Source: [The Edge, 20 Dec](https://edgeconsultancykw.com/oman-112-government-tenders-awarded-2026-omr-804-million/)."
   },
   {
    "idx": 6,
-   "title": "MENA > UAE shares fell as shipping risk rose",
+   "title": "MENA > Egypt caps private school fee rises at 10%",
    "section": "MENA",
-   "cat": "",
-   "text": "Abu Dhabi's index lost 0.7% and Dubai's fell 0.01% on 18 December. RAKBANK rose 6% after it proposed up to $300 million in bonds. Source: [Nile Atlas MacroLab](https://nileatlasmacro.com/news/2026-12-19)."
-  },
-  {
-   "idx": 7,
-   "title": "MENA > Saudi Arabia had the worst Gulf week",
-   "section": "MENA",
-   "cat": "",
-   "text": "Saudi's index fell 3.1% over the week. Oman led the gainers at 2.09%, Abu Dhabi added 0.12%, Qatar fell 0.70%, Kuwait 0.55% and Dubai 0.24%. Source: [Gulf Brief](https://gulfbrief.news/en/gcc/2026/12/oman-stock-market-gulf-gains)."
-  },
-  {
-   "idx": 8,
-   "title": "MENA > Dubai gold prices fell before the holiday season",
-   "section": "MENA",
-   "cat": "",
-   "text": "24K gold dropped Dh3.75 to Dh442.5 a gram at the Friday open, and 22K to Dh409.75. It lost about Dh15 a gram in two weeks. Source: [Business News MEA](https://businessnewsmea.com/dubai-gold-prices-fall-why-uae-shoppers-have-reason-to-cheer/)."
-  },
-  {
-   "idx": 9,
-   "title": "MENA > China and India want more room in Gulf oil contracts for 2027",
-   "section": "MENA",
-   "cat": "",
-   "text": "Both buyers are asking for wider rights to reject cargoes in next year's contracts, as delivery risk in the Gulf rises. Source: [GCC Economic Times](https://gcceconomictimes.com/en/article/china-india-gulf-oil-supply-contracts-flexibility-2027-dec20)."
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Egypt's education ministry cut the ceiling on yearly fee rises at private and international schools to 10%, from 25%. Schools must post their fees online each March and refund application fees to unsuccessful applicants. Source: [The Edge, 20 Dec](https://edgeconsultancykw.com/egypt-caps-private-international-school-fee-rises/)."
   }
  ]
 }

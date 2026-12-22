@@ -7,73 +7,67 @@
  "items": [
   {
    "idx": 0,
-   "title": "World > Bitcoin is near $48,000 and may end a nine-week losing streak.",
+   "title": "World > Bitcoin ends a nine-week losing streak",
    "section": "World",
-   "cat": "",
-   "text": "Bitcoin is near $48,000 and may end a nine-week losing streak. It rose 0.7% to $47,932 on Sunday. It needed a weekly close above about $46,500. Source: [Nasdaq, from The Motley Fool](https://www.nasdaq.com/articles/crypto-market-today-dec-13-bitcoin-hovers-near-48000-historic-10-week-losing-streak-looms)."
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin stopped a run of nine weekly losses. It traded at $46,286.98 at the time of The Edge's commodities reading, down 0.95% on the day. The dollar index rose 0.40% at the same time. Source: [The Edge, 14 Dec](https://edgeconsultancykw.com/commodities-wrap-14-december-2026/), [WorldTech, 14 Dec](https://worldtech.news/daily/2026-12-14)."
   },
   {
    "idx": 1,
-   "title": "World > Ethereum rose 1.37% to $1,477.",
+   "title": "World > Strategy buys another 500 bitcoin",
    "section": "World",
-   "cat": "",
-   "text": "Ethereum rose 1.37% to $1,477. It is still about 15% up from its 5 December low, but far below its moving averages. Source: [Nasdaq](https://www.nasdaq.com/articles/crypto-market-today-dec-13-bitcoin-hovers-near-48000-historic-10-week-losing-streak-looms) and [Coinpaper](https://coinpaper.com/40308/ethereum-price-prediction-can-eth-recover-as-black-rock-and-fidelity-etf-flows-diverge)."
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Michael Saylor's Strategy bought 500 bitcoin for $24 million. Source: [WorldTech, 14 Dec](https://worldtech.news/daily/2026-12-14)."
   },
   {
    "idx": 2,
-   "title": "World > US spot Bitcoin funds lost $804.2 million in the first nine trading days of December.",
+   "title": "World > Kraken starts onchain dollar loans backed by bitcoin",
    "section": "World",
    "cat": "",
-   "text": "US spot Bitcoin funds lost $804.2 million in the first nine trading days of December. BlackRock's IBIT lost $1.08 billion, while Fidelity's FBTC took in $406.6 million. Source: [BTC Pulse, from Farside Investors](https://btc-pulse.com/bitcoin/bitcoin-etf-flows-december-2026/)."
+   "cats": [],
+   "text": "Kraken started a service that lends USDC onchain against bitcoin as collateral. Source: [WorldTech, 14 Dec](https://worldtech.news/daily/2026-12-14)."
   },
   {
    "idx": 3,
-   "title": "World > Ethereum's staking exit queue neared 1.5 million ETH on 12 December.",
+   "title": "World > South Korea approves its first crypto over-the-counter broker",
    "section": "World",
-   "cat": "",
-   "text": "Ethereum's staking exit queue neared 1.5 million ETH on 12 December. About 444,000 ETH wait to enter, and the exit wait is about 27 days. A long queue does not prove holders will sell. Source: [CoinMarketCap](https://coinmarketcap.com/cmc-ai/ethereum/latest-updates/)."
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "South Korea approved KDAC as its first crypto over-the-counter brokerage. Source: [WorldTech, 14 Dec](https://worldtech.news/daily/2026-12-14)."
   },
   {
    "idx": 4,
-   "title": "World > Trading activity fell sharply after the Bitcoin crash.",
+   "title": "World > Bitcoin block 980,072 sets a second record for transactions",
    "section": "World",
    "cat": "",
-   "text": "Trading activity fell sharply after the Bitcoin crash. Binance spot turnover on 12 December was almost 89% below its 3 December level, and order-book depth was 60–70% below its 90-day median during the fall. Source: [TradingView News, from NewsBTC](https://www.tradingview.com/news/newsbtc:bc3e84d51094b:0-bitcoin-price-crash-what-an-89-drop-in-trading-volume-really-means)."
+   "cats": [],
+   "text": "Block 980,072 carried 11,423 transactions, the second-highest count in a single bitcoin block. Source: [WorldTech, 14 Dec](https://worldtech.news/daily/2026-12-14)."
   },
   {
    "idx": 5,
-   "title": "World > Reflect paused withdrawals after its eHYUSD stablecoin fell 78%.",
+   "title": "World > About $1 billion in old bitcoin moves to quantum-safer addresses",
    "section": "World",
-   "cat": "",
-   "text": "Reflect paused withdrawals after its eHYUSD stablecoin fell 78%. Source: [Bitcoin Sistemi](https://en.bitcoinsistemi.com/live/live-december-13-2026-bitcoin-and-crypto-news-daily-highlights/)."
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Nearly $1 billion of long-dormant bitcoin moved to addresses that use newer signing methods, and not to exchanges. Source: [WorldTech, 14 Dec](https://worldtech.news/daily/2026-12-14)."
   },
   {
    "idx": 6,
-   "title": "MENA > Dubai's VARA register showed 63 active licences on 12 December.",
+   "title": "MENA > No crypto news from the region on 14 December",
    "section": "MENA",
    "cat": "",
-   "text": "Dubai's VARA register showed 63 active licences on 12 December. The list includes Bybit, Kraken's Payward, Rain and Standard Chartered. Source: [EconoTimes](https://econotimes.com/UAE-Crypto-Activity-Rises-as-VARA-Register-Shows-63-Active-Licences-1785965) and [Decentrawise](https://decentrawise.com/guides/is-crypto-legal-in-uae/)."
-  },
-  {
-   "idx": 7,
-   "title": "MENA > The UAE took in $104.8 billion of on-chain value from July 2025 to June 2026.",
-   "section": "MENA",
-   "cat": "",
-   "text": "The UAE took in $104.8 billion of on-chain value from July 2025 to June 2026. That was 32% more than the year before, and second in MENA behind Türkiye at $144.5 billion. Source: [EconoTimes, from Chainalysis](https://econotimes.com/UAE-Crypto-Activity-Rises-as-VARA-Register-Shows-63-Active-Licences-1785965)."
-  },
-  {
-   "idx": 8,
-   "title": "MENA > Kraken went live in the UAE under its VARA licence.",
-   "section": "MENA",
-   "cat": "",
-   "text": "Kraken went live in the UAE under its VARA licence. Clients can trade spot and margin on dirham pairs and fund in dirhams. Source: [LARA on the Block](https://laraontheblock.com/kraken-crypto-exchange-in-uae-for-the-long-term-as-it-goes-live)."
-  },
-  {
-   "idx": 9,
-   "title": "MENA > Bybit opened an Abu Dhabi office on 9 December.",
-   "section": "MENA",
-   "cat": "",
-   "text": "Bybit opened an Abu Dhabi office on 9 December. It now runs from both Dubai and Abu Dhabi and plans more than 500 hires. Source: [UECN, from Finance Magnates](https://uecn.org/bybit-opens-abu-dhabi-office-to-expand-uae-operations-under-dual-domestic-licences/)."
+   "cats": [],
+   "text": "No MENA crypto story met the digest rules for this day. The regional market news is in the finance issue. Source: [The Edge, 14 Dec](https://edgeconsultancykw.com/middle-east-market-wrap-14-december-2026/)."
   }
  ]
 }

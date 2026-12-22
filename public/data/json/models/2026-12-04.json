@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-12-04",
+ "title": "AI models and offers digest — 4 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-04&topic=models",
+ "source": "/data/models/2026-12-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Qwen4-35B-A3B is open and small enough to run locally",
+   "section": "",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Alibaba released a mixture-of-experts model with 35 billion total parameters and 3 billion active. It adds 20 billion parameters of n-gram embeddings and a 2 billion parameter prediction layer, with 256 experts and 8 active plus one shared. It mixes linear attention with sparse attention, takes text, images and video, and has open weights on Hugging Face under Apache 2.0. Source: [BenchLM model page](https://benchlm.ai/models/qwen4-35b-a3b)."
+  }
+ ]
+}

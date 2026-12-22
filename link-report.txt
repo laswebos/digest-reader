@@ -1,3 +1,15 @@
 Digest link check — 2026-12-22
-Checked: 9 links in 1 file
-OK: 9, broken: 0, blocked for bots: 0
+Checked: 56 links in 9 files
+OK: 51, broken: 0, blocked for bots: 5
+
+BLOCKED (open in a browser):
+- 403: https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target
+  tech/2026-12-22 — "Alibaba's AI revenue passed $4.47 billion a year"
+- 401: https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1
+  tech/2026-12-22 — "Amazon put AI smart glasses on its delivery drivers"
+- 403: https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/
+  tech/2026-12-22 — "A Russian national got 100 months in a US prison"
+- 403: https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html
+  tech/2026-12-22 — "CoreWeave pays about $850 million in interest each quarter"
+- 403: https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html
+  tech/2026-12-22 — "US air traffic officials want AI to take over some controller duties"

@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hardware digest — 15 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
-<h1>Hardware digest — 15 Dec 2026</h1>
-<p>Only your own devices: the two Echo Shows and the two Keenetic routers.</p>
-<h2>Keenetic Giga (KN-1011): KeeneticOS 5.2.2 in the Preview channel</h2>
-<p>The build is dated 14 Dec 2026. It is mostly security work. nginx goes to 1.30.9 and the libexpat library to 2.11.0, both to close known holes. The router also stops using the X25519 and secp256 key curves, so check any VPN or SSH client that asks for them by name. The web interface now shows the IPv6 address in a client's details, the Routing page loads faster with custom policies, and you can make a device backup while Fail-Safe mode is on. Source: <a href="https://support.keenetic.com/hero/kn-1011/en/9134-latest-preview-release.html">KeeneticOS release notes for KN-1011, Preview channel</a>.</p>
-<h2>Keenetic Sprinter (KN-3710): not on 5.2.2 yet</h2>
-<p>The Sprinter's Preview page still shows KeeneticOS 5.2.1 from 8 Dec. If it follows the pattern of earlier releases, 5.2.2 comes to it a few days after the Giga. Source: <a href="https://support.keenetic.ua/sprinter/kn-3710/en/13061-latest-preview-release.html">KeeneticOS release notes for KN-3710, Preview channel</a>.</p>
-<h2>Echo Show: no changes today</h2>
-<p>No new LineageOS build for cronos or athena. The newest kiosk images are still 2026.12.3 (cronos on 6 Dec, athena on 8 Dec), and the newest commit on the amonet unlock tool is from 15 Aug. Source: <a href="https://github.com/amazon-oss/releases/releases">amazon-oss releases</a> and <a href="https://github.com/R0rt1z2/amonet/commits/mt8163-cronos">amonet commits</a>.</p>
-<h2>techo5 v1.6.76</h2>
-<p>Released 14 Dec. Alarm panels now appear as dashboard tiles: tap one and you get the arm buttons it supports, plus a number keypad when the panel asks for a code. The code goes straight to Home Assistant and is never stored. After three codes the panel does not accept, the keypad locks for 30 seconds, then doubles up to 5 minutes, and a restart does not clear it. Add-ons can now set the volume and mute the device. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.76">techo5 v1.6.76 release</a>.</p>
-</body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My hardware digest — 15 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body><h1>My hardware digest — 15 Dec 2026</h1>
+<p>Backfill issue. Short daily news about your own hardware. Only your devices and their mods.</p>
+<h2>Keenetic</h2>
+<h3>1. No new techo5 build on Tuesday</h3>
+<p>There was no new techo5 build on 15 December. The current build is v1.6.76, published at 13:03 UTC on 14 December. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.76">techo5 v1.6.76</a>.</p>
+<h3>2. <span class="cat">Firmware</span> v1.6.76 adds alarm panels to the dashboard</h3>
+<p>A tap on an alarm panel's tile opens a card with the arm buttons the panel supports. If the panel asks for a code, a keypad appears. The code goes to Home Assistant and is not stored, logged or shown in a screenshot. After three rejected codes the keypad locks for 30 seconds, doubling up to 5 minutes, and a restart does not reset it. On Tessera, a triggered alarm wakes the screen with a red keypad card. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.76">techo5 v1.6.76</a>.</p>
+<h2>Echo Shows</h2>
+<h3>3. <span class="cat">Firmware</span> Add-ons can now set the volume and mute</h3>
+<p>A new volume.set capability lets an add-on set the speaker level and mute. The level is saved once it settles. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.76">techo5 v1.6.76</a>.</p>
+<h3>4. <span class="cat">Firmware</span> Board hooks for the Lenovo Smart Clock</h3>
+<p>The build now has board hooks for the Lenovo Smart Clock, so you can build TECHO5 for it from the Show build. Dutch translations are filled in again. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.76">techo5 v1.6.76</a>.</p>

@@ -1,0 +1,49 @@
+{
+ "topic": "hardware",
+ "date": "2026-12-03",
+ "title": "My hardware digest — 3 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-03&topic=hardware",
+ "source": "/data/hardware/2026-12-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "techo5 v1.6.61 adds Bluetooth controllers and Arabic text shaping",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "techo5 v1.6.61 came out on 3 December at 00:35 UTC. You can pair classic Bluetooth and Bluetooth LE game controllers and keyboards from Settings, Connections, Bluetooth or from the setup page, including numeric passkey prompts for keyboards. Full-screen panel1 add-ons receive the controller and keyboard input. The release also adds multi-touch for add-ons, a scratch folder for each add-on, Arabic right-to-left shaping, a Catalan word clock, video resume with start_ms, and USB HID gadget support on the Echo Show 8 2nd gen. Source: [techo5 v1.6.61](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.61)."
+  },
+  {
+   "idx": 1,
+   "title": "techo5 v1.6.62 makes a ringing alarm stop by voice",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Version 1.6.62 came out on 3 December. A \"stop\" said over a ringing alarm or timer now cuts the chime at once. A tap on the running timers opens Alarms and Timers. Timers set through Home Assistant get a Stop button when the device has a Home Assistant token and Home Assistant is 2026.12 or later. The Weather clock shows Max and Min for the next 24 hours. The release also makes plain SIP calls ring and supports the 8BitDo Pro 2 controller on the older Shows. Source: [techo5 v1.6.62](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.62)."
+  },
+  {
+   "idx": 2,
+   "title": "techo5 v1.6.63 gives add-ons access to network shares",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Version 1.6.63 came out late on 3 December. You can add a local network share (SMB 2 or 3, such as a NAS, a PC share or Home Assistant Samba) once, under System, Libraries, on the setup page. The password stays on the device and is never given to an add-on. An add-on asks to read up to two folders, and you choose which folder of which library it gets. Kept files use at most 4 GB or a third of free space. The release also lets add-ons add their own look to the Turn screen setting. Source: [techo5 v1.6.63](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.63)."
+  },
+  {
+   "idx": 3,
+   "title": "Kiosk Satellite 2026.12.1 shows a still picture while a camera connects",
+   "section": "",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Kiosk Satellite 2026.12.1 came out on 2 December. Camera tiles now show a still picture while the live stream connects. Plugins can download extra files into storage of their own. Ground Control sessions keep more detail about what happened at the kiosk. Timers missed while Home Assistant was unreachable are caught up. Source: [Kiosk Satellite 2026.12.1](https://github.com/jxlarrea/kiosk-satellite/releases/tag/2026.12.1)."
+  }
+ ]
+}

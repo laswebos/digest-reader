@@ -1,0 +1,81 @@
+{
+ "topic": "review",
+ "date": "2026-12-13",
+ "title": "Week in review — 13 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-13&topic=review",
+ "source": "/data/review/2026-12-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AI coding",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Aikido Security raised $370 million for security work inside developer tools, and Runlayer raised $90 million in a Series B round for AI security. Allen AI released Molmo 3, an open vision and language model with open weights, code and data. Sources: [Recent Funding](https://recentfunding.com/funding/week/2026-11-30), [AI.info, 12 Dec](https://ai.info/news/ai2-molmo-3-spatial-understanding-open-vision-model)."
+  },
+  {
+   "idx": 1,
+   "title": "Models",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Prime Intellect raised $130 million on 12 December for decentralised training of large models. Zyphra published ZAYA1.5, a small open model, on 13 December. Sources: [Just Raised](https://justraised.io/all-rounds/week/2026-12-07), [AI.info, 13 Dec](https://ai.info/news/zyphra-zaya-1-5-8b-diffusion-coding-model)."
+  },
+  {
+   "idx": 2,
+   "title": "Tech",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Funding worries over the artificial intelligence build-out hit chip shares on Thursday. Nvidia lost 5.46%, Intel 7.42% and AMD 6.94%, and no S&P 500 sector rose that day. Tesla fell 10.36% on Monday after its merger talks with SpaceX ended. Source: [The Edge weekly summary, 12 Dec](https://edgeconsultancykw.com/weekly-markets-summary-12-december-2026/)."
+  },
+  {
+   "idx": 3,
+   "title": "Finance",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The Federal Reserve raised its target range by 25 basis points to 4.00% to 4.25% on 9 December and said inflation remains elevated. US consumer prices fell 0.1% in November and were 3.7% higher than a year before. All five main US indices fell: the Dow lost 3.48% and the S&P 500 3.16%. Source: [The Edge weekly summary, 12 Dec](https://edgeconsultancykw.com/weekly-markets-summary-12-december-2026/)."
+  },
+  {
+   "idx": 4,
+   "title": "Investments",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The Investments digest had no issues this week. Its first issue is due on 23 December. Qatar's QE Index rose 2.13%, the best of the 33 indices The Edge tracks, and five of nine Middle East indices gained. Source: [The Edge weekly summary, 12 Dec](https://edgeconsultancykw.com/weekly-markets-summary-12-december-2026/)."
+  },
+  {
+   "idx": 5,
+   "title": "Crypto",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Bitcoin ended Friday at $46,700.75, 1.94% lower than a week before. Taiwan's Taiex fell 10.13% in the week, the deepest fall of any index tracked. Source: [The Edge weekly summary, 12 Dec](https://edgeconsultancykw.com/weekly-markets-summary-12-december-2026/)."
+  },
+  {
+   "idx": 6,
+   "title": "Algo",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "No algo news of my own record survived for this week. The market facts for it are in the Finance and Investments sections above. Source: [The Edge weekly summary, 12 Dec](https://edgeconsultancykw.com/weekly-markets-summary-12-december-2026/)."
+  },
+  {
+   "idx": 7,
+   "title": "Hardware",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "techo5 shipped v1.6.70 to v1.6.73 in the week. Version 1.6.71 fixed a half-written kernel update on the Show 5, which now finishes on the next try. Version 1.6.73 added add-on wake words and a certificate authority of its own. Sources: [techo5 v1.6.71](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.71), [techo5 v1.6.73](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.73)."
+  },
+  {
+   "idx": 8,
+   "title": "HT",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "No HT news was gathered for this backfill. The HT digest pages for these days are already on the site and were not changed."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "topic": "crypto",
+ "date": "2026-12-02",
+ "title": "Crypto digest — 2 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-02&topic=crypto",
+ "source": "/data/crypto/2026-12-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin slips below $60,000 as ETF outflows reach a tenth day",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin fell about 1.5% to $59,484 on Wednesday. US spot Bitcoin funds lost $314.4 million on Tuesday, their tenth straight session of withdrawals. The streak has taken about $4.18 billion out since 17 November. BlackRock's IBIT alone lost $398.4 million. The Crypto Fear and Greed Index stood at 11. Source: [CoinDesk, 2 Dec](https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades), [Bitcoin.com News, 2 Dec](https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-open-december-314m-exit-extend-10-session-slump)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Binance's Teng apologizes for the $6.3 billion October breach",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Binance co-CEO Richard Teng said customer assets taken in the $6.3 billion October breach were replaced with company resources. Outside security firms are auditing Binance systems. Its SAFU customer protection fund holds $500 million in USDC against a $1 billion target, with no date for restoring the balance. Source: [The Crypto Basic, 2 Dec](https://thecryptobasic.com/2026/12/02/tcb-daily-edition-what-happened-in-crypto-on-december-2-2026)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Metaplanet's Bitcoin transfer closes, Superplanet lists on Nasdaq",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Metaplanet and Superplanet said their investment transaction closed on 1 December. Metaplanet contributed 2,100 BTC and $2.5 million in cash. Superplanet now holds 2,155 BTC and is set to start trading under the SUPA ticker on Nasdaq on 3 December. Source: [The Crypto Basic, 2 Dec](https://thecryptobasic.com/2026/12/02/tcb-daily-edition-what-happened-in-crypto-on-december-2-2026)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Trump Media takes a $450 million Bitcoin-backed loan",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Trump Media set out details of $450 million in loans backed by Bitcoin. Source: [The Defiant, 2 Dec](https://thedefiant.io/news/tradfi-and-fintech/trump-media-details-450m-in-bitcoin-backed-loans)."
+  },
+  {
+   "idx": 4,
+   "title": "World > NSA tells security operators to speed up the move to post-quantum cryptography",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The US National Security Agency told owners and operators of national security systems to accelerate their move to post-quantum cryptography. It acted after frontier AI companies disclosed findings that affect some cryptography in use. Source: [The Register, 2 Dec](https://www.theregister.com/security/2026/12/02/nsa_pushes_post_quantum_cryptography_but_quantum_computers_not_the_cause/5314095)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > BitGo executive says the Gulf wants a digital-asset role outside the US",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "A BitGo executive said Gulf markets are looking for a digital-asset role that does not depend on the United States. Source: [TokenPost, 2 Dec](https://www.tokenpost.com/news/people/67180)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Bybit supports the MANTRA network upgrade",
+   "section": "MENA",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Bybit said it will support the MANTRA network upgrade on 2 December. Source: [Bybit announcement, 2 Dec](https://announcements.bybit.com/en-US/article/bybit-to-support-mantra-mantra-network-upgrade-dec-2-2026--art1eb7288ae53e/)."
+  }
+ ]
+}

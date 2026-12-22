@@ -1,0 +1,79 @@
+{
+ "topic": "tech",
+ "date": "2026-12-04",
+ "title": "Tech news digest — 4 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-04&topic=tech",
+ "source": "/data/tech/2026-12-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Nvidia delays its quarterly report and finds weak controls",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Nvidia told the SEC it could not file its report for the quarter ended 25 October on time. It said an investigation by its independent directors covers relationships involving chief executive Jensen Huang and possible breaches of export-control rules. The notice also reports material weaknesses in financial-reporting controls, meaning a major error might not be caught in time. Nvidia said the weaknesses caused no misstatement in earlier accounts and that it will file within the extension period. Its shares fell 7.81%. Source: [The Wall Street Journal, 4 Dec](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645), [Axios, 4 Dec](https://www.axios.com/technology/2026/12/04), [The Edge, 4 Dec](https://edgeconsultancykw.com/us-market-wrap-4-december-2026/)."
+  },
+  {
+   "idx": 1,
+   "title": "Report: OpenAI is behind its fourth-quarter revenue target",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The Wall Street Journal reported that OpenAI was running behind its own internal revenue targets for the fourth quarter. The report added to worries about the AI trade and helped push technology shares lower. Source: [Reuters, 4 Dec](https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/), [The Wall Street Journal, 4 Dec](https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026)."
+  },
+  {
+   "idx": 2,
+   "title": "TSMC breaks ground on its fifth Arizona plant",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "TSMC held a ceremony for its fifth Arizona fab and a new campus in Phoenix. The company said the $100 billion figure mentioned at the event is part of its earlier $265 billion US investment plan, not an extra commitment. The White House gave a different total of $365 billion. The two campuses cover about 2,000 acres and will hold advanced chip making and packaging. Source: [JTXYH daily, 4 Dec](https://www.jtxyh.com/en/daily/2026-12-04/), [Crunchy Tech, 4 Dec](https://crunchy-tech.com/still-crunchy/2026-12-04)."
+  },
+  {
+   "idx": 3,
+   "title": "Anthropic is set to join the Nasdaq-100",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Anthropic is set to enter the Nasdaq-100 under fast-entry rules, two weeks after its record initial public offering. Source: [Daily Summary Of, 4 Dec](https://dailysummaryof.com/ai/2026-12-04)."
+  },
+  {
+   "idx": 4,
+   "title": "MiniMax shares close 17% higher after its M4 model launch",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "MiniMax closed at HK$155.40 in Hong Kong, up 17.19% from HK$132.60, after it unveiled the M4 model. MiniMax describes M4 as a multimodal model with 2.74 trillion total parameters, 66 billion active per token and a one-million-token context window. The company says the design targets chips with less high-bandwidth memory and uses Huawei and T-Head accelerators. Source: [JTXYH daily, 4 Dec](https://www.jtxyh.com/en/daily/2026-12-04/), [Daily Summary Of, 4 Dec](https://dailysummaryof.com/ai/2026-12-04)."
+  },
+  {
+   "idx": 5,
+   "title": "Alibaba releases Qwen4-35B-A3B under Apache 2.0",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Alibaba released Qwen4-35B-A3B, an open multimodal mixture-of-experts model. It handles text, images and video, has a context window of up to one million tokens, and comes under the Apache 2.0 licence. Source: [Hugging Face, 4 Dec](https://huggingface.co/blog/qwen4), [IT BlackBox, 4 Dec](https://it-bbox.com/en/bbnews/2026-12-04)."
+  },
+  {
+   "idx": 6,
+   "title": "EU and eight companies back projects to close the chip gap",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "The European Union and eight companies, including ASML, Airbus, BMW and Siemens, backed eight projects meant to close Europe's chip and AI gap with the US and China. Only one has been named: an industry-funded chip design firm due to deliver its first designs by 2028. The companies estimate the effort could add up to 150 billion euros a year to European output between 2030 and 2035. Source: [Crunchy Tech, 4 Dec](https://crunchy-tech.com/still-crunchy/2026-12-04)."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "topic": "ht",
+ "date": "2026-12-11",
+ "title": "HT project digest — 11 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-11&topic=ht",
+ "source": "/data/ht/2026-12-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "UAE stablecoin USDU wins an award at the MENA Fintech Awards 2026",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "USDU is the first registered US dollar stablecoin in the UAE. Source: [Unlock Blockchain, 11 Dec](https://www.unlock-bc.com/en/usdu-wins-innovation-award-at-mena-fintech-awards-2026). What it means for HT: A regulated dirham and dollar stablecoin pair would suit client funding."
+  },
+  {
+   "idx": 1,
+   "title": "FDIC sets a January 2027 deadline for bank stablecoin rules",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "US banks must file stablecoin plans by then. Source: [Unlock Blockchain, 11 Dec](https://www.unlock-bc.com/en/fdic-sets-january-2027-deadline-for-new-bank-stablecoin-regulations). What it means for HT: Sets the timing for dollar stablecoin rails in the US."
+  },
+  {
+   "idx": 2,
+   "title": "Goldman Sachs withdraws its bitcoin ETF filing after the NEOS deal",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The bank pulled the filing after buying NEOS. Source: [Unlock Blockchain, 11 Dec](https://www.unlock-bc.com/en/goldman-sachs-withdraws-bitcoin-etf-filing-after-neos-acquisition). What it means for HT: Fewer new ETF products can change the flow signals on the dashboards."
+  },
+  {
+   "idx": 3,
+   "title": "Binance USDⓈ-M futures: no new entry",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Nothing is dated 11 December in the change log. Source: [Binance change log](https://developers.binance.com/docs/derivatives/usds-margined-futures/change-log). What it means for HT: No work on the order code today."
+  }
+ ]
+}
