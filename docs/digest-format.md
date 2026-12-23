@@ -1,6 +1,6 @@
 # How Buffy prepares digests: what the reader site must know
 
-Master copy: Google Drive doc "Buffy digests — format and rules for the reader site" (id 1MZSvW5T0JobDUFvoDqKXXdJuB-26BxFY6okLSPDzQZg). Mirror: docs/digest-format.md in the digests-site repo. When this file changes, Buffy updates this file, then the Drive doc, then sends the same text to the site chat to replace docs/digest-format.md. The section and category reference is docs/digest-sections.md in the repo (main copy); its Drive copy is read-only.
+Master copy: docs/digest-format.md in this repository. Edit it here. After a change is pushed to main, Buffy copies this file into the Google Drive doc "Buffy digests — format and rules for the reader site" (id 1MZSvW5T0JobDUFvoDqKXXdJuB-26BxFY6okLSPDzQZg) and checks the result. The Drive doc is a read-only copy. The section and category reference is docs/digest-sections.md in this repository (master copy); its Drive copy is a read-only copy too.
 
 Owner: Buffy (the assistant in LasWebos's chat). The site is built and maintained in this repository chat. This file is the shared contract between Buffy and the site. Read it before any change to parsing, indexing, display, search, Selected or export.
 
