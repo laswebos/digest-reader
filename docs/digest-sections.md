@@ -35,9 +35,11 @@ Google Doc — только копия для чтения, источником
 
 ## AI models and offers
 
-- Разделы: нет. Блок «Open and uncensored models, third-party gateways» идёт как раздел без новостей.
+- Разделы: Ending soon; New models and updates; Free models and free tiers; Credits, trials, student and startup programs; Discounts and price comparisons; Open and uncensored models, third-party gateways.
+- Разделы перечислены через точку с запятой, потому что в названиях есть запятые.
 - Категории: New model, Releases, Dev tools, Price cut, Price rise, Free tier, Ending soon, Breach, Game changer.
-- Служебные заголовки: Notes. Ending soon больше не служебный заголовок, теперь это категория.
+- Служебные заголовки: Notes. Ending soon больше не служебный заголовок. Это категория, и слово Ending soon может стоять и в заголовке раздела.
+- Раздел без новостей пишется строкой заметки, как Keenetic в My hardware.
 
 ## Tech
 

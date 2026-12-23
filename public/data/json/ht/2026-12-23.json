@@ -1,0 +1,79 @@
+{
+ "topic": "ht",
+ "date": "2026-12-23",
+ "title": "HT project digest — 23 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-23&topic=ht",
+ "source": "/data/ht/2026-12-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance changes the tick size of six USDⓈ-M perpetual contracts",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The change is live at 06:30 UTC on 23 December. DYMUSDT, PLUMEUSDT and SPORTFUNUSDT go from 0.00001 to 0.000001. JCTUSDT goes from 0.000001 to 0.0000001. KNCUSDT and FETUSDT go from 0.0001 to 0.00001. Existing orders keep the old tick size, and the API returns the new one in GET /fapi/v1/exchangeInfo. Source: [Binance announcement, 22 Dec](https://www.binance.com/en-PH/support/announcement/detail/764620b5ce504ed8af5bee496cc12ff0). What it means for HT: read tickSize from exchangeInfo at startup and round prices by it, or orders on these pairs will be rejected."
+  },
+  {
+   "idx": 1,
+   "title": "UAE e-invoicing rules now exclude three kinds of transaction",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Ministry of Finance amended Ministerial Decision 243 of 2025. The new exclusions are board member duties, imports through a VAT-registered import agent with a customs value up to AED 1,000 cleared by 30 June 2027, and business done by natural persons who are not VAT taxable. Source: [UAE Ministry of Finance, 21 Dec](https://mof.gov.ae/en/news/ministry-of-finance-issues-a-decision-to-introduce-amendments-to-the-electronic-invoicing-system-provisions-to-address-specific-business-scenarios/). What it means for HT: normal B2B invoices from the Ajman Free Zone company stay in scope, so nothing changes in the billing flow."
+  },
+  {
+   "idx": 2,
+   "title": "VAT return is due 28 December and e-invoicing starts 1 January",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The FTA page lists 28 December 2026 as the final VAT return date and 15 January 2027 for excise. Businesses with revenue of AED 50 million or more must issue e-invoices from 1 January 2027. Source: [uae-einvoicing.com, 22 Dec](https://uae-einvoicing.com/news/ten-days-to-1-january-plan-your-first-working-day-on-e-invoicing). What it means for HT: file the VAT return before the holiday, and check that each entity uses its own TRN, not the group TIN."
+  },
+  {
+   "idx": 3,
+   "title": "PHP fixed 15 flaws, and PHP 8.2 support ends 31 December",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "PHP released 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 on 17 December with 15 fixes, five rated critical. Patchstack says default WordPress sites are not exposed to the critical ones. PHP 8.2 stops getting security fixes on 31 December 2026. Source: [Patchstack, 17 Dec](https://patchstack.com/articles/php-8-6-1-security-release-15-vulnerabilities-default-wordpress-sites-not-exposed/). What it means for HT: move the dashboards off PHP 8.2 before the new year and patch to the current version of your branch."
+  },
+  {
+   "idx": 4,
+   "title": "Attackers are exploiting a Meta Box privilege escalation, if you use it",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Patchstack saw exploitation attempts from 17 December against CVE-2026-13355 in MB Frontend Submission and MB User Profile, both part of Meta Box AIO. The bundle runs on about 600,000 sites. An attacker with no account can create an administrator account. Source: [Patchstack, 22 Dec](https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/). What it means for HT: check the plugin list on the WordPress dashboards. If Meta Box AIO is there, update it today."
+  },
+  {
+   "idx": 5,
+   "title": "Flutter 3.50.4 is the current stable release",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Flutter 3.50.4 shipped on 22 December. Source: [patchletter, 22 Dec](https://patchletter.com/en/software/flutter). What it means for HT: a patch release for max-journal. Test the build before you ship it to users."
+  },
+  {
+   "idx": 6,
+   "title": "VARA updated the definitions in its Company Rulebook",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "VARA published a new version of Schedule 1, Definitions, on 22 December. Source: [Arakan regulatory update, 22 Dec](https://www.arakan.ae/regulatory-updates/vara-2026-029-schedule-1-definitions-company-rulebook). What it means for HT: HT is not a VASP, but UAE clients may ask which definitions changed. Keep the note for compliance talks."
+  }
+ ]
+}

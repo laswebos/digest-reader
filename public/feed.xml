@@ -251,6 +251,69 @@
     <summary>The pendant plus the service costs $999 a month, or $199 a month for the web service alone after 50 free messages. Founder Avi Schiffmann says inference costs run $500 to $900 per active user each month. Source: TechCrunch, 22 Dec.</summary>
   </entry>
   <entry>
+    <title>World &gt; US stocks closed lower as chip shares fell</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=finance&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=finance&amp;i=0</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Markets"/>
+    <summary>The S&amp;P 500 fell 0.42% to 7,318.07. The Nasdaq lost 1.08% to 24,745.98 and the Dow slipped 0.04% to 49,781.23. Chip stocks fell after Congress passed a bill to keep advanced US chips out of China. Nvidia lost 4.6%. Source: Barchart, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; US consumer confidence fell to 92.2 in December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=finance&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=finance&amp;i=1</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Macro data"/>
+    <summary>The Conference Board index dropped from 102.4 in November. Economists expected 103.3. The 10-year Treasury yield stayed near 5.01%. Source: Capitalist Labs, 22 Dec. Why it matters: weaker demand and 5% yields both push back against rate cuts.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Oil jumped more than 3% on new attacks in the Middle East</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=finance&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=finance&amp;i=2</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Markets"/>
+    <summary>WTI crude settled at $84.34 a barrel, up 3.27%. Brent settled at $93.90, up 3.63%. A cargo ship was hit near Iraq and the UAE, and the Houthis said they attacked Saudi energy sites. Source: Investrade, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Gold fell for a third day as yields stayed high</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=finance&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=finance&amp;i=3</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Markets"/>
+    <summary>February gold settled at $3,607.30 an ounce, down 0.79%. Silver fell 2.27% to $41.35. Gold traded between $3,568 and $3,628 during the day. Source: MetalAPI, 23 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Gulf bond and sukuk maturities reach $629.7 billion by 2031</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=finance&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=finance&amp;i=4</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Markets"/>
+    <summary>Kamco Invest puts Saudi Arabia first with $232.6 billion due, of which $140.5 billion is government paper. The UAE is second with $205.6 billion, mostly corporate. Maturities peak at $160.3 billion in 2029. Source: Forbes MENA, 22 Dec. Why it matters: refinancing demand will keep Gulf issuance high in 2027.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; 62% of UAE small businesses say 2026 was better than 2025</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=finance&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=finance&amp;i=5</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Macro data"/>
+    <summary>Ziina surveyed its business users. Payment volumes among registered companies rose 26% year on year in November. Firms with monthly turnover of AED 100,000 to AED 500,000 grew 43%. Source: Trade Arabia, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Riyadh ended flat after a late auction</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=finance&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=finance&amp;i=6</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Markets"/>
+    <summary>The Tadawul All Share Index closed at 9,889.85, up 32.88 points in the closing auction but flat on the day. Value traded was SAR 2.2 billion. Kuwait fell 0.45%, the deepest drop in the region. Source: The Edge, 22 Dec.</summary>
+  </entry>
+  <entry>
     <title>Hedge funds &gt; Blackstone sees a bigger role for hedge funds as bonds stop hedging</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=investments&amp;i=0"/>
     <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=investments&amp;i=0</id>
@@ -413,136 +476,75 @@
     <summary>Firoozye and Treleaven trained a model to track queue position from Level-2 order books, using Level-3 data as the label. Median position error fell from 6.57% with the best fixed rule to 2.98% across 71 US stocks. The model stays inside a sub-microsecond budget for each event. Source: arXiv 2612.36065, 22 Dec. Why it matters: passive fills get easier to model without paying for full order-by-order data.</summary>
   </entry>
   <entry>
-    <title>Anthropic released Rattle, a Rust-like language built for AI-written code</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=ai&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=ai&amp;i=0</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Dev tools"/>
-    <summary>The build process checks the code with formal proofs. Anthropic calls it an unaudited research preview and says it will not maintain it. Source: The New Stack, via Techmeme.</summary>
+    <title>Echo Shows &gt; techo5 v1.6.86 adds speaker button control</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=hardware&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=hardware&amp;i=0</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Fix"/>
+    <summary>Play/Pause and volume on a Bluetooth speaker now control the Show. This works on the 4.9 kernels and the ThinkSmart View. It does not work yet on Linux 6.18, the Echo Show 8 2nd gen or Skylight. The Echo Show 5 2nd gen speaker fix for the TAS5805M amplifier is untested. The installer accepts the signed boot image again, and a Music Assistant announcement no longer lowers the volume each time. Source: techo5 v1.6.86. Why it matters: your Show 5 2nd gen may get sound on the 6.18 kernel, but check </summary>
   </entry>
   <entry>
-    <title>Anthropic will block LLM pretraining research on its next Opus model</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=ai&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=ai&amp;i=1</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="ai"/>
-    <summary>The company says the rule will be unpopular but is right for safety. A critic argues the plan treats AI knowledge as a societal risk. Sources: Anthropic, Interconnects.</summary>
+    <title>Xpenology &gt; Arc loader is at 5.0.15</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=hardware&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=hardware&amp;i=1</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Firmware"/>
+    <summary>Arc 5.0.15 builds on 20 December, with addons and modules from the same date. Since 5.0.13 the loader rebuilds itself and starts DSM after an update, so you no longer build by hand. 5.0.10 fixed a VT-d problem that stopped some models from booting. Source: xpenology.tech and the Arc changelog. Coming from Arc 4.x still means writing a new boot image, not updating in place.</summary>
   </entry>
   <entry>
-    <title>Google says Gemini Helium cuts coding costs by 20% to 30%</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=ai&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=ai&amp;i=2</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Price cut"/>
-    <summary>The model matches Hydrogen&apos;s top score with more than 40% fewer output tokens. Source: CNBC, 18 Dec.</summary>
+    <title>Binance changes the tick size of six USDⓈ-M perpetual contracts</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ht&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ht&amp;i=0</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="ht"/>
+    <category term="Breaking change"/>
+    <summary>The change is live at 06:30 UTC on 23 December. DYMUSDT, PLUMEUSDT and SPORTFUNUSDT go from 0.00001 to 0.000001. JCTUSDT goes from 0.000001 to 0.0000001. KNCUSDT and FETUSDT go from 0.0001 to 0.00001. Existing orders keep the old tick size, and the API returns the new one in GET /fapi/v1/exchangeInfo. Source: Binance announcement, 22 Dec. What it means for HT: read tickSize from exchangeInfo at startup and round prices by it, or orders on these pairs will be rejected.</summary>
   </entry>
   <entry>
-    <title>Vercel added Meta&apos;s Muse Glimmer 1.5 to its AI Gateway</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=ai&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=ai&amp;i=3</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="ai"/>
+    <title>UAE e-invoicing rules now exclude three kinds of transaction</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ht&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ht&amp;i=1</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="ht"/>
+    <category term="Regulation"/>
+    <summary>The Ministry of Finance amended Ministerial Decision 243 of 2025. The new exclusions are board member duties, imports through a VAT-registered import agent with a customs value up to AED 1,000 cleared by 30 June 2027, and business done by natural persons who are not VAT taxable. Source: UAE Ministry of Finance, 21 Dec. What it means for HT: normal B2B invoices from the Ajman Free Zone company stay in scope, so nothing changes in the billing flow.</summary>
+  </entry>
+  <entry>
+    <title>VAT return is due 28 December and e-invoicing starts 1 January</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ht&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ht&amp;i=2</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="ht"/>
+    <category term="Regulation"/>
+    <summary>The FTA page lists 28 December 2026 as the final VAT return date and 15 January 2027 for excise. Businesses with revenue of AED 50 million or more must issue e-invoices from 1 January 2027. Source: uae-einvoicing.com, 22 Dec. What it means for HT: file the VAT return before the holiday, and check that each entity uses its own TRN, not the group TIN.</summary>
+  </entry>
+  <entry>
+    <title>PHP fixed 15 flaws, and PHP 8.2 support ends 31 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ht&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ht&amp;i=3</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="ht"/>
+    <category term="Security"/>
+    <summary>PHP released 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 on 17 December with 15 fixes, five rated critical. Patchstack says default WordPress sites are not exposed to the critical ones. PHP 8.2 stops getting security fixes on 31 December 2026. Source: Patchstack, 17 Dec. What it means for HT: move the dashboards off PHP 8.2 before the new year and patch to the current version of your branch.</summary>
+  </entry>
+  <entry>
+    <title>Attackers are exploiting a Meta Box privilege escalation, if you use it</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ht&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ht&amp;i=4</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="ht"/>
+    <category term="Breach"/>
+    <summary>Patchstack saw exploitation attempts from 17 December against CVE-2026-13355 in MB Frontend Submission and MB User Profile, both part of Meta Box AIO. The bundle runs on about 600,000 sites. An attacker with no account can create an administrator account. Source: Patchstack, 22 Dec. What it means for HT: check the plugin list on the WordPress dashboards. If Meta Box AIO is there, update it today.</summary>
+  </entry>
+  <entry>
+    <title>Flutter 3.50.4 is the current stable release</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ht&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ht&amp;i=5</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="ht"/>
     <category term="Releases"/>
-    <summary>It is a paid model in the gateway, so teams can switch to it without new keys. Source: AI.info, 21 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Databricks now blocks compromised credentials by default</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=ai&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=ai&amp;i=4</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="ai"/>
-    <summary>The setting was optional before, which left leaked keys usable. Source: AI.info, 21 Dec.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI says reviewers caught 51% of Codex&apos;s key decisions</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=ai&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=ai&amp;i=5</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Paper"/>
-    <summary>Researchers asked about the decisions they rated most important and were right about half the time. Source: AI.info, 21 Dec.</summary>
-  </entry>
-  <entry>
-    <title>JetBrains Junie Lite is free until 31 December</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=0</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Ending soon"/>
-    <summary>The Junie coding agent has a free baseline model tier for anyone with a JetBrains account, in JetBrains Air or the Junie CLI. It does not cover API-key use, AI Seats or the AI Assistant. Source: Perq offer page. Why it matters: it ends in nine days.</summary>
-  </entry>
-  <entry>
-    <title>ScaleDown gives all five models free for December</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=1</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Ending soon"/>
-    <summary>ScaleDown offers unlimited free use of its five models for December 2026, with no rate limits and no sales call. The offer ends on 31 December. Source: Perq offer page.</summary>
-  </entry>
-  <entry>
-    <title>Claude Sonnet 5.6 and Opus 5.6 appear in the tracker</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=2</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="New model"/>
-    <summary>Anthropic&apos;s Claude Sonnet 5.6 is listed at $2 input and $10 output. Claude Opus 5.6 is listed at $4 input and $20 output. Source: LLMPrices price changes, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI GPT-6.2 Cyber costs $40 input and $200 output</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=3</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="New model"/>
-    <summary>GPT-6.2 Cyber is the most expensive new model of the day on the tracker. Source: LLMPrices price changes, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>SubQ Savant 1.5 has the largest context window on the tracker</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=4</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="New model"/>
-    <summary>Subquadratic&apos;s SubQ Savant 1.5 costs $0.05 input and $0.25 output. Its context window is 4.19 million tokens. Source: LLMPrices model page.</summary>
-  </entry>
-  <entry>
-    <title>three models get secure enclave listings</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=5</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="New model"/>
-    <summary>Thinking Machines lists Inkling 2 Small in a TEE at $0.30 input and $1 output. Z.ai GLM 5.3 in a TEE costs $1.80 input and $5.75 output. Moonshot Kimi K3.1 Pro in a TEE costs $4 input and $20 output. A TEE is a secure enclave inside the chip. Source: LLMPrices price changes, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>eighteen models are free on the tracker today</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=6</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Free tier"/>
-    <summary>They include Prime Intellect INTELLECT-4, Google Lyria 4, ScaleDown Toolcall Fast and Recursive Flint Latest. Each provider sets its own limits. Source: LLMPrices, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Regolo gives a 30-day trial with 1 million tokens a day</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=7"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=7</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Free tier"/>
-    <summary>New users get the trial across all Core Models, with no card and no application. Source: Perq offer page.</summary>
-  </entry>
-  <entry>
-    <title>OpenRouter keeps free model variants</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=8"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=8</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Free tier"/>
-    <summary>The free variants give 50 requests a day and 20 a minute. After buying 10 credits, the limit is 1,000 requests a day. Source: Perq offer page.</summary>
+    <summary>Flutter 3.50.4 shipped on 22 December. Source: patchletter, 22 Dec. What it means for HT: a patch release for max-journal. Test the build before you ship it to users.</summary>
   </entry>
 </feed>

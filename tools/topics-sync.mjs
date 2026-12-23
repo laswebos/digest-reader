@@ -44,15 +44,18 @@ for (const line of docText.split(/\r?\n/)) {
 }
 
 // The section names of one block, from its "- Разделы: ..." line. "нет" means the digest has none.
+// Names are split at a semicolon when the line has one, so a name may hold a comma;
+// otherwise they are split at a comma, as in the other blocks.
 function sectionsOf(lines) {
   for (const line of lines) {
     const m = line.match(/^-\s+Раздел\S*[^:]*:\s*(.+)$/);
     if (!m) continue;
     const value = m[1].trim();
     if (/^нет\b/i.test(value)) return [];
+    const sep = value.includes(";") ? /[;]+\s*/ : /,\s*/;
     return value
       .replace(/\.\s*$/, "")
-      .split(/,\s*/)
+      .split(sep)
       .map((s) => s.trim())
       .filter(Boolean);
   }
