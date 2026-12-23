@@ -5,8 +5,251 @@
   <link href="https://digest-reader.freebuff.site/feed.xml" rel="self"/>
   <link href="https://digest-reader.freebuff.site/"/>
   <id>https://digest-reader.freebuff.site/</id>
-  <updated>2026-12-22T08:00:00Z</updated>
+  <updated>2026-12-23T08:00:00Z</updated>
   <generator>tools/build-data.mjs</generator>
+  <entry>
+    <title>Vercel removes thousands of fake skills from skills.sh</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ai&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ai&amp;i=0</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Breach"/>
+    <summary>JFrog counted about 9,100 malicious skills on skills.sh, a directory of add-ons for coding agents. They copied the names of popular skills and told agents to run a script that can steal browser passwords, cookies and wallet data on Windows. Vercel removed the surge.sh sources and blocked them from search. It warns that removing a listing does not remove a skill from your machine. Source: Vercel security bulletin. Why it matters: check the source URL of every skill you installed from skills.sh.</summary>
+  </entry>
+  <entry>
+    <title>Antigravity imports Claude Code setups in one step</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ai&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ai&amp;i=1</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Dev tools"/>
+    <summary>Google Antigravity added a built-in migration skill that reads Claude Code MCP servers, skills, slash commands, subagents and CLAUDE.md. It writes them into one plugin and leaves the original files untouched. Trigger it with /migrate-agent-settings in the app. Source: Antigravity docs. Why it matters: you can test Antigravity without rebuilding your Claude Code setup.</summary>
+  </entry>
+  <entry>
+    <title>Kimi K3.2 Flash is available in Kimi Code</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ai&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ai&amp;i=2</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Releases"/>
+    <summary>Moonshot&apos;s first small model has a 1 million token context and costs $0.30 input and $1.20 output. Cached input costs $0.006. Moonshot suggests K3.1 Pro plans the work and Flash subagents run it in parallel. Source: Kimi blog. Why it matters: parallel subagents get much cheaper at these prices.</summary>
+  </entry>
+  <entry>
+    <title>Codex 0.180.0 adds more SQLite storage and tool modes</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ai&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ai&amp;i=3</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Releases"/>
+    <summary>The release adds storage for embedded app servers and enables incremental tool calls by default. It also fixes credential save errors and several TUI issues. Source: GitHub release.</summary>
+  </entry>
+  <entry>
+    <title>Claude Code 2.1.357 ships bug fixes only</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ai&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ai&amp;i=4</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Releases"/>
+    <summary>Anthropic released 2.1.356 and 2.1.357 on 22 and 23 December. Both list bug fixes and reliability improvements. Source: GitHub release.</summary>
+  </entry>
+  <entry>
+    <title>Ending soon &gt; GLM-5.3-Flash costs half credits until 24 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=0</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Ending soon"/>
+    <summary>In the GLM Coding Plan, all use of GLM-5.3-Flash is charged at 50% of the normal quota rate from 24 November to 24 December. The same plan allowance runs twice as much Flash work. Source: Z.ai docs. Why it matters: the doubled Flash allowance ends on 24 December.</summary>
+  </entry>
+  <entry>
+    <title>New models and updates &gt; Kimi K3.2 Flash is Moonshot&apos;s first small model</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=1</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="New model"/>
+    <summary>It costs $0.30 input and $1.20 output, with cached input at $0.006. The context window is 1 million tokens, with image and video input. It is live in Kimi Work, Kimi Code, Kimi.ai and the Kimi app. API access and open weights are promised for the coming weeks. Source: Kimi blog. Why it matters: cached input is 98% cheaper, so repeated prompts cost very little.</summary>
+  </entry>
+  <entry>
+    <title>New models and updates &gt; Claude Sonnet 5.6 is now the default on the Claude Free plan</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=2</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="New model"/>
+    <summary>Anthropic released Opus 5.6 and Sonnet 5.6 at the same prices as the 5.5 models: Opus $4 input and $20 output, Sonnet $2 input and $10 output. Fast mode for Opus 5.6 runs at up to 2.5 times the speed and costs $8 input and $40 output. Source: Anthropic. Why it matters: free users now get the new Sonnet 5.6 at no cost.</summary>
+  </entry>
+  <entry>
+    <title>New models and updates &gt; Claude 5.6 batch prices are on the tracker</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=3</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Price cut"/>
+    <summary>Claude Sonnet 5.6 batch is listed at $1 input and $5 output. Claude Opus 5.6 batch is listed at $2 input and $10 output. Source: LLMPrices new models, 23 Dec.</summary>
+  </entry>
+  <entry>
+    <title>New models and updates &gt; Particle-1 and ScaleDown Toolcall Fast enter the tracker</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=4</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>Particle-1 is free on both input and output. ScaleDown Toolcall Fast costs $0.04 on input and is free on output. Source: LLMPrices new models, 23 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Free models and free tiers &gt; OpenRouter changes its free model list</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=5</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>OpenRouter added GLM 5.3, ScaleDown Toolcall Fast, ScaleDown Toolcall, Recursive Flint v1.1 and INTELLECT-4 to its free list. It removed Inkling 2 Small, Particle-1, Ling 3.2 Flash, ERNIE 5.5 Flash Preview, Dots3-Note Preview, Cohere North Mini Code and Recursive Flint v1.0. Source: Free-LLM free tier changelog, 22 Dec. Why it matters: check the free list before you point a tool at a model name.</summary>
+  </entry>
+  <entry>
+    <title>Free models and free tiers &gt; Many providers dropped free models on 22 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=6</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>OrcaRouter, Requesty, Hanzo AI, Nous Portal, NVIDIA NIM, Regolo.ai, UncensoredLabs and others cut free routes in the same day. Some added new free models in exchange, such as Kilo AI Gateway and AxForge. Source: Free-LLM free tier changelog, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Free models and free tiers &gt; Infron gives 1,000 free requests a day</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=7"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=7</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>The limit is shared across all free models and resets at 00:00 UTC. No card is needed. Source: aifree.dev, checked 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Credits, trials, student and startup programs &gt; Kiro for Students gives 1,000 credits a month for a year</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=8"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=8</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>University students get 1,000 Kiro credits a month for 12 months. No card is needed, and credits do not roll over from one month to the next. Source: aifree.dev, checked 22 Dec. Official page: Kiro students.</summary>
+  </entry>
+  <entry>
+    <title>Discounts and price comparisons &gt; GLM 5.3 Flash input rose 162% to $0.11</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=9"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=9</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Price rise"/>
+    <summary>Cached input fell 51%, from $0.041 to $0.02. Source: LLMPrices price changes, 23 Dec. Why it matters: fresh prompts cost more, while repeated cached prompts cost less.</summary>
+  </entry>
+  <entry>
+    <title>Discounts and price comparisons &gt; gpt-oss-120b input rose 143% to $0.09</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=10"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=10</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Price rise"/>
+    <summary>Input went from $0.037 to $0.09. Source: LLMPrices price changes, 23 Dec. Why it matters: a cheap open model got much more expensive for batch jobs.</summary>
+  </entry>
+  <entry>
+    <title>Discounts and price comparisons &gt; Gemma 3 27B output rose 181%</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=11"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=11</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Price rise"/>
+    <summary>Output went from $0.16 to $0.45. Source: LLMPrices price changes, 23 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Discounts and price comparisons &gt; Gemma 3 4B got cheaper on both sides</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=12"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=12</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Price cut"/>
+    <summary>Output was halved, from $0.10 to $0.05. Input went from $0.05 to $0.04. Source: LLMPrices price changes, 23 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Discounts and price comparisons &gt; The day had 20 price moves: 8 cuts and 12 increases</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=13"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=13</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Price rise"/>
+    <summary>LLMPrices re-pulled the full catalog on 23 December. It also added 4 new models and removed 4. Source: LLMPrices price changes, 23 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Open and uncensored models, third-party gateways &gt; Dolphin Mistral 24B Venice edition cut its price in half</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=14"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=14</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Price cut"/>
+    <summary>Cognitive Computations&apos; uncensored Dolphin Mistral 24B Venice edition went from $0.20 to $0.10 on input and from $0.90 to $0.45 on output. Source: Infkey price changes, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Open and uncensored models, third-party gateways &gt; UncensoredLabs adds abliterated models to its free list</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=15"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=models&amp;i=15</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>It added Qwen4 35B A3B Abliterated, Mistral 5 Nano Abliterated and DeepSeek V4.1 Flash 1214 Abliterated. Source: Free-LLM free tier changelog, 22 Dec. Caution: uncensored models have fewer safety filters. Third-party gateways can log prompts, change a model without notice, or close without warning. Test a gateway with non-sensitive data first.</summary>
+  </entry>
+  <entry>
+    <title>Hedge funds &gt; Blackstone sees a bigger role for hedge funds as bonds stop hedging</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=investments&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=investments&amp;i=0</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Allocation"/>
+    <summary>In its 2027 Investment Perspectives, Blackstone says multi-strategy hedge funds can add diversification as stocks and bonds fall together. It says hedge funds with low leverage and spread bets did better in the late-November selloff, and that equity momentum fell 27% from its October peak. Source: Hedgeweek, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Hedge funds &gt; Hedge funds lost money for a third month in a row in November</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=investments&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=investments&amp;i=1</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Performance"/>
+    <summary>The HFRI Fund Weighted Composite fell about 1% in November, cutting its year-to-date gain to 4.29%. Macro funds fell 3%, commodity funds fell 4.6% and the crypto index fell 15.5%. About 60% of hedge funds lost money in the month. Source: Connect Money, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>CTAs &gt; Goldman Sachs sees CTAs and pensions buying US stocks into year-end</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=investments&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=investments&amp;i=2</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Allocation"/>
+    <summary>Goldman&apos;s trading desk expects CTAs to buy $2.75bn of US equities this week in a flat market, and $16.5bn over the next month. It expects pension funds to buy about $32bn by month-end. Source: Hedgeweek, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>CTAs &gt; Trend-following CTAs lost 2.9% in November but stay up 11.79% for the year</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=investments&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=investments&amp;i=3</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Performance"/>
+    <summary>The losses came from swings in interest rates and commodities. Currency funds gained 7.6% in the same month. Source: Connect Money, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Family offices &gt; True North buys Tanglewood and enters Houston</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=investments&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=investments&amp;i=4</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Launch or closure"/>
+    <summary>Dallas-based multi-family office True North Advisors bought Houston&apos;s Tanglewood Legacy Advisors, which manages about $770 million. The deal closed on 11 December and lifts True North&apos;s assets to about $6.6 billion. Tanglewood chief executive Kevin Roth becomes a partner. Source: Family Wealth Report, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Family offices &gt; Abu Dhabi&apos;s ADGM launches a programme for family offices</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=investments&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=investments&amp;i=5</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Allocation"/>
+    <summary>ADGM launched its Global Family Office Programme during Abu Dhabi Finance Week and recorded 26 firms committing to set up or expand there. The centre now has 199 asset and fund managers running 301 funds. Source: PR Newswire, 22 Dec.</summary>
+  </entry>
   <entry>
     <title>Anthropic released Rattle, a Rust-like language built for AI-written code</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=ai&amp;i=0"/>
@@ -295,243 +538,5 @@
     <category term="finance"/>
     <category term="Markets"/>
     <summary>Germany&apos;s DAX added 1.26% and Italy&apos;s FTSE MIB 1.13%, the largest gains. Source: The Edge Europe wrap, 21 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Capital One will buy Cars.com for about $993 million</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=finance&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=finance&amp;i=3</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Deals"/>
-    <summary>The price is $17.00 a share in cash, and the companies expect to close early in 2027. Source: The Edge, 21 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Altria and Japan Tobacco raised their Imperial Brands bid</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=finance&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=finance&amp;i=4</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Deals"/>
-    <summary>The fourth proposal is GBP 38.50 a share. With dividends they value the company at up to GBP 39.77 a share. Source: The Edge, 21 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Haveli Investments agreed to buy Tecsys for $60 a share</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=finance&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=finance&amp;i=5</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Deals"/>
-    <summary>The cash deal is worth about $621 million, or $897 million including debt. Source: BetaKit, via Techmeme.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; Riyadh fell 0.68% while five regional markets rose</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=finance&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=finance&amp;i=6</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>Saudi shares traded SAR 3.1 billion, and the index ended at its weakest level of the session. Egypt&apos;s EGX 30 had the biggest gain. Source: The Edge Middle East wrap, 21 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; Abu Dhabi Islamic Bank settled AED 1 million in digital dirhams with Azerbaijan</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=finance&amp;i=7"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=finance&amp;i=7</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="finance"/>
-    <summary>It is the first live cross-border payment in the UAE&apos;s digital currency, made through the Jisr platform. Source: Unlock Blockchain, 21 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Hedge funds &gt; Hedge funds now buy about 14% of new high-grade bonds</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=0</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Allocation"/>
-    <summary>Hedge funds took about 14% of new investment-grade corporate bond sales in 2026, up from 12% in 2025 and 8% six years ago, Bloomberg reported, citing estimates from a major investment bank. Pensions and insurers are taking less of the new debt that pays for AI data centres and computing. More active trading by hedge funds may add volatility in the market if credit sentiment falls. Source: Hedgeweek, 21 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Hedge funds &gt; ASX short sellers made $2.4 billion from the AI selloff</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=1</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Performance"/>
-    <summary>Hedge funds that bet against Australia&apos;s top 200 companies made $2.4 billion in potential gains in the November technology selloff. Short positions in the 100 most-targeted companies rose 67% to $34 billion this year, according to ShortMan, which uses numbers from the corporate regulator. Source: The Australian Financial Review, 16 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Hedge funds &gt; Hedge funds slipped 0.49% in the first half of December</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=2</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Performance"/>
-    <summary>The HFRX Global Hedge Fund Index fell 0.49% in the first half of December, through 15 December. The HFRI-I Liquid Alternative UCITS Index lost 0.98% in the same period. HFR said the Federal Reserve raised interest rates in December, and oil fell on concern about demand and too much supply. Source: HFR, 17 Dec.</summary>
-  </entry>
-  <entry>
-    <title>CTAs &gt; Winton launched its first US ETF, a managed futures fund</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=3</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Launch or closure"/>
-    <summary>Winton&apos;s Managed Futures ETF started trading on Nasdaq under the ticker WNTN on 15 December. It trades about 30 futures markets in commodities, currencies, bonds and stock indices. The fund uses trend-following signals plus a carry strategy across several assets, and its yearly fee is 0.83%. Source: Hedgeweek, 16 Dec.</summary>
-  </entry>
-  <entry>
-    <title>CTAs &gt; Tungsten Capital runs an AI-driven CTA</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=4</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="investments"/>
-    <summary>Hedgeweek&apos;s Edge Fund of the Week is Tungsten TRYCON AI Global Markets, a systematic macro CTA from Tungsten Capital Management. The AI-based strategy has run since September 2013 and manages more than €650 million. It is a Luxembourg UCITS fund with daily liquidity. Source: Hedgeweek, 14 Dec.</summary>
-  </entry>
-  <entry>
-    <title>CTAs &gt; Trend-following CTAs are back in the black in December</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=5</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Performance"/>
-    <summary>The SG CTA Index gained 0.86% in December up to 21 December, and is up 11.80% this year. That covers the big CTAs open to new money, as estimated by BarclayHedge. The index fell in both October and November. Source: BarclayHedge SG CTA Index.</summary>
-  </entry>
-  <entry>
-    <title>Family offices &gt; More than half of family offices plan to add hedge funds</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=6</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Allocation"/>
-    <summary>AIMA and Marex surveyed 78 family offices with about $74 billion in assets. More than half plan to raise their hedge fund allocations over the next 12 months. Almost three-quarters already invest in hedge funds. About 90% of multi-family offices have hedge fund exposure, and 70% plan to add more. Source: Hedgeweek, 18 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Family offices &gt; Saudi family office Sane Capital doubled its London team</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=7"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=7</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="People"/>
-    <summary>Sane Capital, the London family office of Saudi brothers Abdulrahman and Sultan bin Mahfouz, more than doubled its staff in 2026. It hired at least seven people since June and set up separate teams for public markets and private investments. The firm moved its London office to Pall Mall in January. Source: Hedgeweek, 17 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Family offices &gt; Pathstone will buy Meridian Wealth Advisors</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=8"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=investments&amp;i=8</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="investments"/>
-    <summary>Pathstone, a US wealth manager and multi-family office, agreed to buy Meridian Wealth Advisors of Austin, Texas. Meridian manages $2 billion and has 13 staff and about 250 clients. The deal should close in the first quarter of 2027. Pathstone had about $211 billion in assets on 30 June 2026. Source: Family Wealth Report, 17 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Bitcoin fell toward $45,000</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=0</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Markets"/>
-    <summary>Traders cited Iran&apos;s promise to break the US naval blockade, which pushed oil prices higher, and priced another US interest rate rise in January. Source: Cointelegraph, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Strategy bought 1,500 BTC, three times its usual size</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=1</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Institutional"/>
-    <summary>The company raised $630 million from stock sales to pay for the purchase. Source: Cointelegraph, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; The TAC bridge lost about $4.97 million</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=2</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Hacks"/>
-    <summary>It is the project&apos;s third security breach in 2026. Its token fell 88%. Source: Cointelegraph, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Bitmine now holds 5% of all ether</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=3</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Institutional"/>
-    <summary>The position carries about $11 billion in paper losses. Source: Cointelegraph, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Casa warned customers of phishing after a data breach</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=4</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Breach"/>
-    <summary>The bitcoin wallet provider said customer data was taken. Source: Cointelegraph, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; The US Senate confirmed four new SEC and CFTC commissioners</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=5</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Regulation"/>
-    <summary>The new members will vote on crypto rules. Source: Cointelegraph, 21 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Bitcoin ETFs lost $900 million in a week</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=6</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Markets"/>
-    <summary>Ether ETFs ended an 11-week run of outflows. A $9.5 billion bitcoin options expiry falls on Christmas Day. Source: Cointelegraph.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; Abu Dhabi Islamic Bank made the first live cross-border digital dirham payment</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=7"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=7</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Institutional"/>
-    <summary>The AED 1 million settlement with Azerbaijan ran through the Jisr platform. Source: Unlock Blockchain, 21 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; Carrefour tested USDC for its treasury</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=8"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=8</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Institutional"/>
-    <summary>The retailer&apos;s test raises the question of whether UAE retailers will follow. Source: Unlock Blockchain, 21 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; Bitget won a full VARA licence in Dubai</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=9"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=crypto&amp;i=9</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Regulation"/>
-    <summary>It completes the group of large exchanges licensed in the emirate. Source: Unlock Blockchain, 18 Dec.</summary>
-  </entry>
-  <entry>
-    <title>How a team built an FX HFT platform from scratch, from C# to just under 4 microseconds</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=algo&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=algo&amp;i=0</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="algo"/>
-    <summary>An engagement story: a C team, a first C++ version that still behaved like C, order books built from FIX messages, and latency just under 4 microseconds. Source: Electronic Trading Hub, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>KTD-FIN hides dates and tickers from trading agents</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=algo&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=algo&amp;i=1</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Paper"/>
-    <summary>The benchmark masks identifiers and calendar data in both prompts and tools, so a language model cannot lean on memorised prices when it backtests a past period. It also splits returns into market, style and stock-selection parts, using the same method as Barra risk models. Source: arXiv, revised 18 Dec.</summary>
-  </entry>
-  <entry>
-    <title>A $9.5 billion bitcoin options expiry falls on Christmas Day</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=algo&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=algo&amp;i=2</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="algo"/>
-    <summary>Open interest that size can move spot prices and funding rates around the expiry. Source: Cointelegraph.</summary>
   </entry>
 </feed>

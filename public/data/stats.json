@@ -1,17 +1,17 @@
 {
- "stamp": "2026-12-22T16:19:24.704Z",
- "generated": "2026-12-22",
+ "stamp": "2026-12-23T05:06:46.876Z",
+ "generated": "2026-12-23",
  "site": "https://digest-reader.freebuff.site",
  "days": {
-  "count": 22,
+  "count": 23,
   "first": "2026-12-01",
-  "last": "2026-12-22",
-  "daily": 22
+  "last": "2026-12-23",
+  "daily": 23
  },
- "files": 204,
- "items": 999,
- "digests": 204,
- "sections": 8,
+ "files": 207,
+ "items": 1026,
+ "digests": 207,
+ "sections": 14,
  "categories": [
   {
    "name": "Markets",
@@ -23,11 +23,11 @@
   },
   {
    "name": "Releases",
-   "count": 62
+   "count": 65
   },
   {
    "name": "Dev tools",
-   "count": 55
+   "count": 56
   },
   {
    "name": "Firmware",
@@ -47,18 +47,30 @@
   },
   {
    "name": "New model",
-   "count": 27
+   "count": 29
   },
   {
    "name": "Allocation",
-   "count": 20
+   "count": 23
   },
   {
    "name": "Institutional",
    "count": 20
   },
   {
+   "name": "Price rise",
+   "count": 17
+  },
+  {
    "name": "Breach",
+   "count": 15
+  },
+  {
+   "name": "Performance",
+   "count": 15
+  },
+  {
+   "name": "Price cut",
    "count": 14
   },
   {
@@ -66,15 +78,7 @@
    "count": 14
   },
   {
-   "name": "Price rise",
-   "count": 13
-  },
-  {
    "name": "Security",
-   "count": 13
-  },
-  {
-   "name": "Performance",
    "count": 13
   },
   {
@@ -86,24 +90,24 @@
    "count": 13
   },
   {
-   "name": "Deals",
+   "name": "Free tier",
    "count": 12
   },
   {
-   "name": "Price cut",
-   "count": 11
+   "name": "Deals",
+   "count": 12
   },
   {
    "name": "Rates",
    "count": 11
   },
   {
-   "name": "Hacks",
+   "name": "Launch or closure",
    "count": 10
   },
   {
-   "name": "Launch or closure",
-   "count": 9
+   "name": "Hacks",
+   "count": 10
   },
   {
    "name": "Macro data",
@@ -118,10 +122,6 @@
    "count": 7
   },
   {
-   "name": "Free tier",
-   "count": 6
-  },
-  {
    "name": "Breaking change",
    "count": 5
   },
@@ -134,12 +134,12 @@
    "count": 3
   },
   {
-   "name": "Earnings",
+   "name": "Ending soon",
    "count": 3
   },
   {
-   "name": "Ending soon",
-   "count": 2
+   "name": "Earnings",
+   "count": 3
   },
   {
    "name": "Open source",
@@ -159,21 +159,21 @@
    "id": "ai",
    "label": "AI coding",
    "weekly": false,
-   "days": 22,
-   "items": 121,
+   "days": 23,
+   "items": 126,
    "first": "2026-12-01",
-   "last": "2026-12-22",
-   "md": 22
+   "last": "2026-12-23",
+   "md": 23
   },
   {
    "id": "models",
    "label": "AI models and offers",
    "weekly": false,
-   "days": 20,
-   "items": 62,
+   "days": 21,
+   "items": 78,
    "first": "2026-12-01",
-   "last": "2026-12-22",
-   "md": 20
+   "last": "2026-12-23",
+   "md": 21
   },
   {
    "id": "tech",
@@ -199,11 +199,11 @@
    "id": "investments",
    "label": "Investments",
    "weekly": false,
-   "days": 21,
-   "items": 74,
+   "days": 22,
+   "items": 80,
    "first": "2026-12-01",
-   "last": "2026-12-22",
-   "md": 21
+   "last": "2026-12-23",
+   "md": 22
   },
   {
    "id": "crypto",
@@ -376,6 +376,11 @@
    "date": "2026-12-22",
    "topics": 9,
    "items": 75
+  },
+  {
+   "date": "2026-12-23",
+   "topics": 3,
+   "items": 27
   }
  ],
  "feed": {
