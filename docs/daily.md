@@ -1,6 +1,6 @@
 # Daily import (LasWebos digests)
 
-Главная копия справки: https://docs.google.com/document/d/1MZSvW5T0JobDUFvoDqKXXdJuB-26BxFY6okLSPDzQZg/edit . Файл docs/digest-format.md — зеркало. Перед работой сверься с главной копией; если она расходится с зеркалом, главная копия важнее, а о расхождении скажи Buffy.
+Главная копия справки — файл docs/digest-format.md в этом репозитории. Правим его здесь, в этом чате. После пуша в main Buffy переносит этот файл в Google Doc https://docs.google.com/document/d/1MZSvW5T0JobDUFvoDqKXXdJuB-26BxFY6okLSPDzQZg/edit и проверяет результат. Google Doc — только копия для чтения. Если копия в Drive и файл в репозитории расходятся, верен файл в репозитории; о расхождении скажи Buffy.
 
 Перед любой правкой разбора дайджестов, данных, поиска, Selected, экспорта или отображения прочитай docs/digest-format.md.
 
