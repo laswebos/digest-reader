@@ -1,0 +1,69 @@
+{
+ "topic": "tech",
+ "date": "2026-12-23",
+ "title": "Tech news digest — 23 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-23&topic=tech",
+ "source": "/data/tech/2026-12-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "SpaceX caught both parts of Starship for the first time",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Flight 16 put the spacecraft in orbit, landed the booster at Starbase, and later brought the ship back to the same tower. SpaceX still has to fly a used ship before full reuse. Source: [TechCrunch, 22 Dec](https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/). Why it matters: lower launch costs depend on reusing the ship, not only the booster."
+  },
+  {
+   "idx": 1,
+   "title": "Dirty Wrap flaw gives local users root on Linux",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "The bug is CVE-2026-145930, rated 7.8 (high). It lets any local user change the cached copy of a file they can only read, then become root. The code dates back to kernel 4.20 in December 2018. A working exploit is public. Source: [Ars Technica, 22 Dec](https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/). Why it matters: patched kernels are out, so update servers and NAS boxes now."
+  },
+  {
+   "idx": 2,
+   "title": "Google deleted a post that admitted AI search cuts clicks",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The Google Cloud post from 15 December said \"far fewer people\" click through to sites cited by AI answers. Google removed it and called the wording an editorial lapse. Source: [The Verge, 22 Dec](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites)."
+  },
+  {
+   "idx": 3,
+   "title": "The Browser Company is shutting down Arc",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Arc goes out of service this week after more than five years. The company points to an AI-driven security race that made bug fixing much harder. Source: [The Verge, 22 Dec](https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy)."
+  },
+  {
+   "idx": 4,
+   "title": "Uber and WeRide take robotaxis to London",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "WeRide will start mapping and testing its GXR vehicles in London in the coming weeks, under the UK government's self-driving pilot. London has no commercial robotaxi service yet. Source: [TechCrunch, 22 Dec](https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/)."
+  },
+  {
+   "idx": 5,
+   "title": "Friend's AI pendant now costs $999 a month",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The pendant plus the service costs $999 a month, or $199 a month for the web service alone after 50 free messages. Founder Avi Schiffmann says inference costs run $500 to $900 per active user each month. Source: [TechCrunch, 22 Dec](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)."
+  }
+ ]
+}

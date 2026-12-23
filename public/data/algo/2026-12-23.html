@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Algo trading digest — 23 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>Algo trading digest — 23 Dec 2026</h1>
+<p>Daily news on algorithmic and quantitative trading. Every item names its source. Papers are marked as papers.</p>
+<h3>1. <span class="cat">Releases</span> Cboe puts its ban on disruptive trading into one rule</h3>
+<p>Cboe filed Rule 8.23 with the SEC on 10 December and the SEC published it for comment on 22 December. The rule names disruptive order and quote entry as one clear ban for market makers and prop firms. The ban already exists across seven Cboe rules. Source: <a href="https://sec.gov/files/rules/sro/cboe/2026/34-107330.pdf">SEC filing, 22 Dec</a>.</p>
+<h3>2. <span class="cat">Breaking change</span> Copy trading and bot disputes lose Financial Commission cover</h3>
+<p>The Financial Commission changed its membership rules for complaints received after 18 December. Disputes now fall outside its protection when another party picks the trades, including copied strategies, signal services and third-party expert advisors. Source: <a href="https://www.financemagnates.com/forex/copy-trading-and-pamm-disputes-fall-outside-financial-commission-protection/">Finance Magnates, 22 Dec</a>. <em>Why it matters: clients who run someone else's bot lose access to the €20,000 fund.</em></p>
+<h3>3. <span class="cat">Data</span> Bruce Markets says weekend volume reached $470 million</h3>
+<p>Apex Fintech CEO Bill Capuzzi said on CNBC that early weekend demand was almost all retail, led by traders in Asia. Hedge funds are starting to enter. He expects overnight and weekend trading to grow from under 1% of US equity volume to about 5% within a year. Source: <a href="https://financemagnates.com/forex/trading-on-christmas-night-apex-ceo-says-bruce-weekend-volume-hit-470m">Finance Magnates, 22 Dec</a>.</p>
+<h3>4. <span class="cat">Releases</span> China's regulator wants security checks before AI agents trade</h3>
+<p>The China Securities Regulatory Commission says security assessments should come before firms deploy or upgrade AI agents in core business. It also plans to act against algorithm bias and AI-made stock tips. Source: <a href="https://www.marketscreener.com/news/china-s-securities-regulator-vows-to-step-up-efforts-against-ai-risks-state-media-says-ce7850d3dc8cf52d">Reuters via MarketScreener, 22 Dec</a>.</p>
+<h3>5. <span class="cat">Paper</span> Queue position can be estimated from Level-2 data at sub-microsecond cost</h3>
+<p>Firoozye and Treleaven trained a model to track queue position from Level-2 order books, using Level-3 data as the label. Median position error fell from 6.57% with the best fixed rule to 2.98% across 71 US stocks. The model stays inside a sub-microsecond budget for each event. Source: <a href="https://arxiv.org/abs/2612.36065">arXiv 2612.36065, 22 Dec</a>. <em>Why it matters: passive fills get easier to model without paying for full order-by-order data.</em></p>
+<h2 class="plain">Strategy idea and best read</h2>
+<p class="note">Read the queue paper before you tune a passive execution model. It shows that matching cancellations against recent additions at the level carries most of the accuracy gain, and that snapshot gaps of 1 to 100 ms quietly break the estimate.</p>
+<h2 class="plain">Notes</h2>
+<p class="note">Source check: The Trade and WatersTechnology had no item in the last day. Quantocracy was not opened.</p>
+</body></html>

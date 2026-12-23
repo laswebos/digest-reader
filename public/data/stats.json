@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-23T05:06:46.876Z",
+ "stamp": "2026-12-23T05:09:34.137Z",
  "generated": "2026-12-23",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,22 +8,22 @@
   "last": "2026-12-23",
   "daily": 23
  },
- "files": 207,
- "items": 1026,
- "digests": 207,
+ "files": 210,
+ "items": 1044,
+ "digests": 210,
  "sections": 14,
  "categories": [
   {
    "name": "Markets",
-   "count": 157
+   "count": 158
   },
   {
    "name": "Paper",
-   "count": 101
+   "count": 102
   },
   {
    "name": "Releases",
-   "count": 65
+   "count": 67
   },
   {
    "name": "Dev tools",
@@ -35,14 +35,14 @@
   },
   {
    "name": "Business",
-   "count": 35
-  },
-  {
-   "name": "Policy",
-   "count": 35
+   "count": 40
   },
   {
    "name": "Regulation",
+   "count": 38
+  },
+  {
+   "name": "Policy",
    "count": 35
   },
   {
@@ -55,7 +55,7 @@
   },
   {
    "name": "Institutional",
-   "count": 20
+   "count": 22
   },
   {
    "name": "Price rise",
@@ -63,7 +63,7 @@
   },
   {
    "name": "Breach",
-   "count": 15
+   "count": 16
   },
   {
    "name": "Performance",
@@ -74,12 +74,12 @@
    "count": 14
   },
   {
-   "name": "Fix",
+   "name": "Security",
    "count": 14
   },
   {
-   "name": "Security",
-   "count": 13
+   "name": "Fix",
+   "count": 14
   },
   {
    "name": "Tech and upgrades",
@@ -123,7 +123,7 @@
   },
   {
    "name": "Breaking change",
-   "count": 5
+   "count": 6
   },
   {
    "name": "People",
@@ -147,6 +147,10 @@
   },
   {
    "name": "Study",
+   "count": 1
+  },
+  {
+   "name": "Data",
    "count": 1
   },
   {
@@ -179,11 +183,11 @@
    "id": "tech",
    "label": "Tech",
    "weekly": false,
-   "days": 22,
-   "items": 151,
+   "days": 23,
+   "items": 157,
    "first": "2026-12-01",
-   "last": "2026-12-22",
-   "md": 22
+   "last": "2026-12-23",
+   "md": 23
   },
   {
    "id": "finance",
@@ -209,21 +213,21 @@
    "id": "crypto",
    "label": "Crypto",
    "weekly": false,
-   "days": 22,
-   "items": 146,
+   "days": 23,
+   "items": 153,
    "first": "2026-12-01",
-   "last": "2026-12-22",
-   "md": 22
+   "last": "2026-12-23",
+   "md": 23
   },
   {
    "id": "algo",
    "label": "Algo trading",
    "weekly": false,
-   "days": 22,
-   "items": 99,
+   "days": 23,
+   "items": 104,
    "first": "2026-12-01",
-   "last": "2026-12-22",
-   "md": 22
+   "last": "2026-12-23",
+   "md": 23
   },
   {
    "id": "hardware",
@@ -379,8 +383,8 @@
   },
   {
    "date": "2026-12-23",
-   "topics": 3,
-   "items": 27
+   "topics": 6,
+   "items": 45
   }
  ],
  "feed": {

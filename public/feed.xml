@@ -197,6 +197,60 @@
     <summary>It added Qwen4 35B A3B Abliterated, Mistral 5 Nano Abliterated and DeepSeek V4.1 Flash 1214 Abliterated. Source: Free-LLM free tier changelog, 22 Dec. Caution: uncensored models have fewer safety filters. Third-party gateways can log prompts, change a model without notice, or close without warning. Test a gateway with non-sensitive data first.</summary>
   </entry>
   <entry>
+    <title>SpaceX caught both parts of Starship for the first time</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=tech&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=tech&amp;i=0</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Business"/>
+    <summary>Flight 16 put the spacecraft in orbit, landed the booster at Starbase, and later brought the ship back to the same tower. SpaceX still has to fly a used ship before full reuse. Source: TechCrunch, 22 Dec. Why it matters: lower launch costs depend on reusing the ship, not only the booster.</summary>
+  </entry>
+  <entry>
+    <title>Dirty Wrap flaw gives local users root on Linux</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=tech&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=tech&amp;i=1</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Security"/>
+    <summary>The bug is CVE-2026-145930, rated 7.8 (high). It lets any local user change the cached copy of a file they can only read, then become root. The code dates back to kernel 4.20 in December 2018. A working exploit is public. Source: Ars Technica, 22 Dec. Why it matters: patched kernels are out, so update servers and NAS boxes now.</summary>
+  </entry>
+  <entry>
+    <title>Google deleted a post that admitted AI search cuts clicks</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=tech&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=tech&amp;i=2</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Business"/>
+    <summary>The Google Cloud post from 15 December said &quot;far fewer people&quot; click through to sites cited by AI answers. Google removed it and called the wording an editorial lapse. Source: The Verge, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>The Browser Company is shutting down Arc</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=tech&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=tech&amp;i=3</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Business"/>
+    <summary>Arc goes out of service this week after more than five years. The company points to an AI-driven security race that made bug fixing much harder. Source: The Verge, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Uber and WeRide take robotaxis to London</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=tech&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=tech&amp;i=4</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Business"/>
+    <summary>WeRide will start mapping and testing its GXR vehicles in London in the coming weeks, under the UK government&apos;s self-driving pilot. London has no commercial robotaxi service yet. Source: TechCrunch, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Friend&apos;s AI pendant now costs $999 a month</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=tech&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=tech&amp;i=5</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Business"/>
+    <summary>The pendant plus the service costs $999 a month, or $199 a month for the web service alone after 50 free messages. Founder Avi Schiffmann says inference costs run $500 to $900 per active user each month. Source: TechCrunch, 22 Dec.</summary>
+  </entry>
+  <entry>
     <title>Hedge funds &gt; Blackstone sees a bigger role for hedge funds as bonds stop hedging</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=investments&amp;i=0"/>
     <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=investments&amp;i=0</id>
@@ -249,6 +303,114 @@
     <category term="investments"/>
     <category term="Allocation"/>
     <summary>ADGM launched its Global Family Office Programme during Abu Dhabi Finance Week and recorded 26 firms committing to set up or expand there. The centre now has 199 asset and fund managers running 301 funds. Source: PR Newswire, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Bitcoin closed up 6.7% at $48,003</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=crypto&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=crypto&amp;i=0</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Markets"/>
+    <summary>Bitcoin traded between $44,670 and $49,227 on 22 December. Ether rose 4.1% to $1,545 and Zcash jumped 27.9% to $781. The total market value was $1.76 trillion, with Bitcoin at 54.6% share. Source: Basis Desk, 23 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Spot Bitcoin ETFs lost about $1.9 billion in December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=crypto&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=crypto&amp;i=1</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Institutional"/>
+    <summary>US spot Bitcoin ETFs had $216.7 million in net withdrawals on Monday. That took December net outflows to about $1.9 billion, SoSoValue data shows. Spot Ether ETFs took in $26.6 million on the same day, their third inflow day in a row. Source: Cointelegraph, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; US lawmakers ask 48 finance groups to move to post-quantum crypto</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=crypto&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=crypto&amp;i=2</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Regulation"/>
+    <summary>A bipartisan group in the US House sent a letter to 48 financial organisations, four of them crypto groups. They want the industry to move fast to encryption that quantum computers cannot break. They call it a &quot;no-fail mission&quot;. Source: Cointelegraph, 23 Dec. Why it matters: banks and crypto firms may have to replace signing keys sooner than planned.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; VanEck opens a fund built for stablecoin reserves</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=crypto&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=crypto&amp;i=3</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Institutional"/>
+    <summary>The tokenized US government money market fund holds only assets that qualify under the GENIUS Act, which starts on 18 January 2027. It charges a 0.20% yearly fee and has a $1,000 minimum. Source: Cointelegraph, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Casa says an intruder read customer emails and plan data</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=crypto&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=crypto&amp;i=4</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Breach"/>
+    <summary>The self-custody provider says the intruder entered its subscription system on 13 December. Emails, plan levels and account dates were exposed. Private keys, seed phrases and vault balances were not. Source: Basis Desk, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Dubai licenses Bitget for exchange services</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=crypto&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=crypto&amp;i=5</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Regulation"/>
+    <summary>VARA lists Bitget&apos;s local company BTGT MENA FZE with licence VL/26/12/003, issued on 16 December. Trading is not live yet. Bitget plans spot and margin trading up to five times, plus deposits in dirhams. Source: Deep Web3, 22 Dec. With this licence, VARA has 65 licensed firms.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; WhiteBIT gets a Dubai licence and plans a local platform in 2027</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=crypto&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=crypto&amp;i=6</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Regulation"/>
+    <summary>VARA granted the licence on 9 December to WB Fintech Development FZE. WhiteBIT has also applied for a custody licence. It cites Chainalysis data: crypto received in the UAE rose 32% to $104.8 billion in the year to June 2026. Source: Forbes MENA, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Cboe puts its ban on disruptive trading into one rule</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=algo&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=algo&amp;i=0</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Releases"/>
+    <summary>Cboe filed Rule 8.23 with the SEC on 10 December and the SEC published it for comment on 22 December. The rule names disruptive order and quote entry as one clear ban for market makers and prop firms. The ban already exists across seven Cboe rules. Source: SEC filing, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Copy trading and bot disputes lose Financial Commission cover</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=algo&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=algo&amp;i=1</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Breaking change"/>
+    <summary>The Financial Commission changed its membership rules for complaints received after 18 December. Disputes now fall outside its protection when another party picks the trades, including copied strategies, signal services and third-party expert advisors. Source: Finance Magnates, 22 Dec. Why it matters: clients who run someone else&apos;s bot lose access to the €20,000 fund.</summary>
+  </entry>
+  <entry>
+    <title>Bruce Markets says weekend volume reached $470 million</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=algo&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=algo&amp;i=2</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Data"/>
+    <summary>Apex Fintech CEO Bill Capuzzi said on CNBC that early weekend demand was almost all retail, led by traders in Asia. Hedge funds are starting to enter. He expects overnight and weekend trading to grow from under 1% of US equity volume to about 5% within a year. Source: Finance Magnates, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>China&apos;s regulator wants security checks before AI agents trade</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=algo&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=algo&amp;i=3</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Releases"/>
+    <summary>The China Securities Regulatory Commission says security assessments should come before firms deploy or upgrade AI agents in core business. It also plans to act against algorithm bias and AI-made stock tips. Source: Reuters via MarketScreener, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Queue position can be estimated from Level-2 data at sub-microsecond cost</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=algo&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=algo&amp;i=4</id>
+    <updated>2026-12-23T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Paper"/>
+    <summary>Firoozye and Treleaven trained a model to track queue position from Level-2 order books, using Level-3 data as the label. Median position error fell from 6.57% with the best fixed rule to 2.98% across 71 US stocks. The model stays inside a sub-microsecond budget for each event. Source: arXiv 2612.36065, 22 Dec. Why it matters: passive fills get easier to model without paying for full order-by-order data.</summary>
   </entry>
   <entry>
     <title>Anthropic released Rattle, a Rust-like language built for AI-written code</title>
@@ -382,161 +544,5 @@
     <category term="models"/>
     <category term="Free tier"/>
     <summary>The free variants give 50 requests a day and 20 a minute. After buying 10 credits, the limit is 1,000 requests a day. Source: Perq offer page.</summary>
-  </entry>
-  <entry>
-    <title>Trial: AI21 gives $10 in credits for 7 days</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=9"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=9</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <summary>New accounts only, with no card needed. Source: Perq offer page.</summary>
-  </entry>
-  <entry>
-    <title>Trial: Cohere gives a trial API key with a monthly cap</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=10"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=10</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <summary>New accounts get 1,000 API calls a month, with rate limits. Source: Perq offer page.</summary>
-  </entry>
-  <entry>
-    <title>DeepSeek V4.1 Flash is the biggest mover today</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=11"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=11</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Price rise"/>
-    <summary>Its input price rose 160%, from $0.05 to $0.13. Output rose 22.9%, from $0.48 to $0.59. The 1214 batch output rose 51.9%, from $0.129 to $0.196. Source: LLMPrices price changes, 22 Dec. Why it matters: check any routing setup that sends bulk work to this model.</summary>
-  </entry>
-  <entry>
-    <title>Gemma 3 4B output doubled</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=12"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=12</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Price rise"/>
-    <summary>Output went from $0.05 to $0.10. Input rose 25%, from $0.04 to $0.05. Source: LLMPrices price changes, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Qwen3 235B rose on both sides</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=13"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=13</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Price rise"/>
-    <summary>Input went from $0.09 to $0.14, up 55.6%. Output went from $0.55 to $0.80, up 45.5%. Source: LLMPrices price changes, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>the day had 28 increases and 12 cuts</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=14"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=14</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Price rise"/>
-    <summary>Smaller rises include Nemotron 3.5 Lightning input up 25%, Kimi K2.5 up 20% and Z.ai GLM 5.3 input up 11%. Source: LLMPrices price changes, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Price comparison: Solar Mini 4.5 is the cheapest paid model</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=15"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=15</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <summary>Upstage&apos;s Solar Mini 4.5 costs $0.01 input and $0.04 output. The median input price across 479 models from 66 providers is $0.50. Source: LLMPrices, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Open and uncensored models, third-party gateways</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=16"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=models&amp;i=16</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="models"/>
-    <summary>No new open or uncensored model release that I can confirm today. Caution still applies to third-party gateways: they can log prompts, change a model without notice, or close without warning. Test a gateway with non-sensitive data first.</summary>
-  </entry>
-  <entry>
-    <title>Alibaba&apos;s AI revenue passed $4.47 billion a year</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=tech&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=tech&amp;i=0</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Business"/>
-    <summary>The company hit its financial-year target three months early, helped by its HappyWan video model. Source: SCMP, via Techmeme.</summary>
-  </entry>
-  <entry>
-    <title>Crypto theft hit a record $10 billion in 2026</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=tech&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=tech&amp;i=1</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="tech"/>
-    <summary>That is up from $4.34 billion in 2025, across more than 350 incidents. Chainalysis links about $8 billion of it to North Korean attackers. Source: Chainalysis, via Techmeme.</summary>
-  </entry>
-  <entry>
-    <title>Amazon put AI smart glasses on its delivery drivers</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=tech&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=tech&amp;i=2</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Releases"/>
-    <summary>It deployed more than 5,000 pairs in 2026 and plans more than 20,000 in 2027. The glasses take doorstep photos and guide drivers. Paid story. Source: WSJ, via Techmeme.</summary>
-  </entry>
-  <entry>
-    <title>Haveli Investments will take Tecsys private for about $621 million</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=tech&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=tech&amp;i=3</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Business"/>
-    <summary>The Canadian supply chain software company agreed to $60 a share in cash, in a deal valued at $897 million including debt. Source: BetaKit, via Techmeme.</summary>
-  </entry>
-  <entry>
-    <title>A Russian national got 100 months in a US prison</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=tech&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=tech&amp;i=4</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="tech"/>
-    <summary>Artem Revenskii worked with a Russian state-backed group that hacked oil, gas and SCADA systems in the US and Europe. Source: SecurityWeek, via Techmeme.</summary>
-  </entry>
-  <entry>
-    <title>CoreWeave pays about $850 million in interest each quarter</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=tech&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=tech&amp;i=5</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Business"/>
-    <summary>The cloud company lost $709 million in the third quarter and plans to spend up to $39 billion this fiscal year, three times its expected revenue. Paid story. Source: NYT, via Techmeme.</summary>
-  </entry>
-  <entry>
-    <title>US air traffic officials want AI to take over some controller duties</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=tech&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=tech&amp;i=6</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Policy"/>
-    <summary>Officials pushed the idea at a November meeting. Source: NYT, via Techmeme.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; All five main US indices rose on Monday</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=finance&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=finance&amp;i=0</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>The S&amp;P 500 closed at 7,349.16, up 0.66%. The Nasdaq Composite added 0.52% to 25,017.28, the Dow 0.45% to 49,799.83, the Russell 2000 0.32% and the Nasdaq 100 0.26% to 27,897.92. Communication services led the sectors, up 1.94%. Source: The Edge US wrap, 21 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Taiwan gained 2.82%, the best of nine rising Asian indices</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=finance&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=finance&amp;i=1</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>Almost every sector in Taipei closed higher. Source: The Edge Asia wrap, 21 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Every main European index rose</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=finance&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-22&amp;topic=finance&amp;i=2</id>
-    <updated>2026-12-22T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>Germany&apos;s DAX added 1.26% and Italy&apos;s FTSE MIB 1.13%, the largest gains. Source: The Edge Europe wrap, 21 Dec.</summary>
   </entry>
 </feed>
