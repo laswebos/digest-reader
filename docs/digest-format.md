@@ -27,8 +27,9 @@ Every HTML file starts with the same head: doctype, `html lang="en"`, utf-8 and 
   `<h3>1. <span class="cat">Paper</span> Volatility scaling cuts momentum crashes</h3>`
   The `<p>` after it holds the text, the source link and the italic "Why it matters" line.
 - An item has one type label from its digest list. It can have a second label, Game changer, after the type label. Two labels example: `<h3>1. <span class="cat">Dev tools</span> <span class="cat">Game changer</span> Anthropic released Rattle...</h3>`. An item with only Game changer can have just that label.
-- `<h2 class="plain">`: a plain heading at the end of a digest: Worth reading, Small moves from the same day, Also on 20 December, Nothing new, What to watch next, Ending soon, Notes. It is not a section and not an item. The text under it is `<p class="note">` and stays out of the item list. In models, Ending soon is a category, not a plain heading.
+- `<h2 class="plain">`: a plain heading at the end of a digest: Worth reading, Small moves from the same day, Also on 20 December, Nothing new, What to watch next, Ending soon, Notes. It is not a section and not an item. The text under it is `<p class="note">` and stays out of the item list. In models, Ending soon is a category, not a plain heading. The word can also be the name of a section there.
 - A digest can have no sections at all. Then the `<h3>` items come right after `<h1>`.
+- Sections of the models digest, in order: Ending soon; New models and updates; Free models and free tiers; Credits, trials, student and startup programs; Discounts and price comparisons; Open and uncensored models, third-party gateways. Two names hold a comma, so write the list of names with a semicolon between them. A section with no item gets one `<p class="note">` under it. The section names of the other digests are in `docs/digest-sections.md`.
 - A section name never repeats in the item title. The section is the nearest non-plain `<h2>` above the item.
 - Category labels are a closed list per digest:
   - ai-coding: Paper, Releases, Dev tools, Breaking change, Price cut, Price rise, Breach, Game changer
@@ -51,7 +52,15 @@ Every HTML file starts with the same head: doctype, `html lang="en"`, utf-8 and 
 
 - Item title: `<h3>` text without the number and without the `<span class="cat">` text.
 - Section prefix: `Section > Title` in Selected, search and export. In the digest itself the heading above already shows the section, so the prefix is hidden there.
-- Each category label shows as its own badge. Colors: Game changer has a green background and green text; Breaking change, Unlock critical and Breach have a red background and red text; all other labels keep the current brown text on yellow background. Colors work in light and dark mode.
+- Each category label shows as its own badge. The badge colour comes from the label text, and each label goes into one colour group:
+  - green: Game changer
+  - red: Breach, Hacks, Breaking change, Unlock critical
+  - orange: Price cut, Price rise, Free tier, Ending soon
+  - violet: Releases, Firmware, Fix
+  - teal: Paper, Study, Test, Data
+  - pink: Policy, Regulation
+  - light grey: every other category
+  Colors work in light and dark mode. Sections and the plain headings stay blue.
 - Search finds an item by its title, its text and every category word ("paper", "free tier", "game changer").
 - Digest view, search index, Selected and export must always give the same items, titles, sections and categories for the same page.
 - Markdown export writes one line `- Category: Dev tools, Game changer` (labels joined with a comma and space).
