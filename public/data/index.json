@@ -1,6 +1,6 @@
 {
- "stamp": "2026-12-23T05:14:01.894Z",
- "generated": "2026-12-23",
+ "stamp": "2026-12-24T05:04:13.189Z",
+ "generated": "2026-12-24",
  "topics": [
   "ai",
   "models",
@@ -273,6 +273,10 @@
    "algo",
    "hardware",
    "ht"
+  ],
+  "2026-12-24": [
+   "crypto",
+   "algo"
   ]
  },
  "titles": {
@@ -414,6 +418,7 @@
   "crypto/2026-12-21": "Crypto digest — 21 Dec 2026",
   "crypto/2026-12-22": "Crypto digest — 22 Dec 2026",
   "crypto/2026-12-23": "Crypto digest — 23 Dec 2026",
+  "crypto/2026-12-24": "Crypto digest — 24 Dec 2026",
   "algo/2026-12-01": "Algo trading digest — 1 Dec 2026",
   "algo/2026-12-02": "Algo trading digest — 2 Dec 2026",
   "algo/2026-12-03": "Algo trading digest — 3 Dec 2026",
@@ -437,6 +442,7 @@
   "algo/2026-12-21": "Algo trading digest — 21 Dec 2026",
   "algo/2026-12-22": "Algo trading digest — 22 Dec 2026",
   "algo/2026-12-23": "Algo trading digest — 23 Dec 2026",
+  "algo/2026-12-24": "Algo trading digest — 24 Dec 2026",
   "hardware/2026-12-01": "My hardware digest — 1 Dec 2026",
   "hardware/2026-12-02": "My hardware digest — 2 Dec 2026",
   "hardware/2026-12-03": "My hardware digest — 3 Dec 2026",

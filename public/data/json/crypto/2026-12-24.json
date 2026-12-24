@@ -1,0 +1,99 @@
+{
+ "topic": "crypto",
+ "date": "2026-12-24",
+ "title": "Crypto digest — 24 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-24&topic=crypto",
+ "source": "/data/crypto/2026-12-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin holds $47,000 after a 9.7% week",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The total crypto market value was $1.72 trillion at 04:00 UTC, down 0.69% in a day. Bitcoin traded at $47,083, up 9.7% in seven days, and held 54.8% of the market. Ether traded at $1,528, up 16.0% in a week. The Fear and Greed Index read 13, still Extreme Fear. Source: [The Daily Coins, 24 Dec](https://thedailycoins.io/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > About $9 billion of options expire over Christmas",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Roughly $9 billion in crypto options expire during the Christmas period. Bitcoin stayed just under $47,000 before the expiry, and year-end portfolio rebalancing added caution. Venice Token rose 12.31% to lead the top 100 coins, and CC fell 7.65%. Source: [CryptoCompass (IT Times), 24 Dec](https://cryptocompass.com/articles/crypto-prices-on-dec-24-btc-slips-0-56-vvv-surges-12-31)."
+  },
+  {
+   "idx": 2,
+   "title": "World > US inflation came in above forecast",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "US PCE inflation was 3.8% year on year against a 3.7% estimate, and core PCE beat its 3.3% forecast. Third-quarter GDP growth held at 4.3% annualised. Bitcoin closed at $47,247 in New York, up 1.07%, on $30.34 billion of volume. Source: [COINOTAG, 24 Dec, citing BEA data](https://en.coinotag.com/bitcoin-btc-spikes-to-49580-then-fades-wednesday)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Spot Bitcoin ETFs lost $77 million on Monday",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "US spot Bitcoin ETFs had $77.34 million of net withdrawals on 22 December. That was a second straight outflow day, Farside Investors tables show. At 20:22 UTC on 23 December, Bitcoin traded at $47,111, up 3.5% in 24 hours and 8.5% in a week. Source: [CoinDesk, 24 Dec](https://coindesk.cc/story/2026/12/bitcoin-holds-gains-ether-rises-fear-extreme)."
+  },
+  {
+   "idx": 4,
+   "title": "World > A research note on quantum-safe wallets drove the rebound",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Anthropic published a research note on 22 December about backup signatures that would protect Bitcoin wallets if quantum computers break current signing. Bitcoin ran from $45,398 to $49,483 that day. Short liquidations reached $224 million in 24 hours, 415% more than the day before. The note is an early study, not a network upgrade. Source: [CoinMarketCap data via Coinreaders, 24 Dec](https://www.coinreaders.com/280915). Why it matters: the move rests on a research idea, so it can fade fast."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Dubai's VARA reaches 64 licences",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "VARA has licensed 64 virtual asset service providers, 23 of them in 2026, Gulf News reported. Licensed firms serve more than 4 million investors, and trading reached about Dh7.43 trillion over 12 months. VARA gave no sign of rule changes after the $6.3 billion Binance hack in October. Source: [Gulf News, 24 Dec](https://gulfnews.com/business/crash-heist-quantum-fears-vara-readies-for-2027-1.500793790)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > RedotX gets VARA in-principle approval",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "VARA gave RedotX (Oasis) FZE in-principle approval on 15 December for lending and borrowing, and for broker-dealer services. RedotPay said on 22 December that RedotX is part of its group. A firm with in-principle approval cannot serve clients until it holds a full licence. Source: [bitcoin.ae, 24 Dec](https://bitcoin.ae/news/redotpay-names-itself-behind-redotx-vara-approval)."
+  },
+  {
+   "idx": 7,
+   "title": "MENA > DIFC stablecoins must match their peg from 1 January",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Dubai Financial Services Authority will require qualifying fiat crypto tokens in the DIFC to hold reserves in the currency they track, or in assets in that currency, from 1 January 2027. The narrower rule may limit which stablecoins local firms can use. Source: [Nakoda News, 23 Dec, citing Khaleej Times](https://news.nakoda.ai/article/difc-stablecoin-reserve-rule-january-1-dfsa)."
+  },
+  {
+   "idx": 8,
+   "title": "MENA > Mashreq puts crypto trading in its banking app",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Mashreq added crypto trading to Mashreq Mobile with Aquanow, a provider regulated by VARA. Eligible UAE customers can open an account inside the app, fund it from their bank account and start from $1. Source: [UAEFMA Markets, 23 Dec](https://uaefmamarkets.com/news/mashreq-brings-cryptocurrency-trading-into-its-mobile-app-through-a-partnership-with-vara-regulated-aquanow)."
+  }
+ ]
+}

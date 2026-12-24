@@ -1,21 +1,21 @@
 {
- "stamp": "2026-12-23T05:14:01.894Z",
- "generated": "2026-12-23",
+ "stamp": "2026-12-24T05:04:13.189Z",
+ "generated": "2026-12-24",
  "site": "https://digest-reader.freebuff.site",
  "days": {
-  "count": 23,
+  "count": 24,
   "first": "2026-12-01",
-  "last": "2026-12-23",
-  "daily": 23
+  "last": "2026-12-24",
+  "daily": 24
  },
- "files": 213,
- "items": 1060,
- "digests": 213,
+ "files": 215,
+ "items": 1076,
+ "digests": 215,
  "sections": 14,
  "categories": [
   {
    "name": "Markets",
-   "count": 163
+   "count": 167
   },
   {
    "name": "Paper",
@@ -23,7 +23,7 @@
   },
   {
    "name": "Releases",
-   "count": 68
+   "count": 70
   },
   {
    "name": "Dev tools",
@@ -35,7 +35,7 @@
   },
   {
    "name": "Regulation",
-   "count": 41
+   "count": 44
   },
   {
    "name": "Business",
@@ -50,12 +50,12 @@
    "count": 29
   },
   {
-   "name": "Allocation",
-   "count": 23
+   "name": "Institutional",
+   "count": 24
   },
   {
-   "name": "Institutional",
-   "count": 22
+   "name": "Allocation",
+   "count": 23
   },
   {
    "name": "Breach",
@@ -114,12 +114,12 @@
    "count": 10
   },
   {
-   "name": "AI",
+   "name": "Breaking change",
    "count": 8
   },
   {
-   "name": "Breaking change",
-   "count": 7
+   "name": "AI",
+   "count": 8
   },
   {
    "name": "Chips",
@@ -127,6 +127,10 @@
   },
   {
    "name": "People",
+   "count": 4
+  },
+  {
+   "name": "Data",
    "count": 4
   },
   {
@@ -142,16 +146,12 @@
    "count": 3
   },
   {
-   "name": "Open source",
+   "name": "Study",
    "count": 2
   },
   {
-   "name": "Study",
-   "count": 1
-  },
-  {
-   "name": "Data",
-   "count": 1
+   "name": "Open source",
+   "count": 2
   },
   {
    "name": "Consumer",
@@ -213,21 +213,21 @@
    "id": "crypto",
    "label": "Crypto",
    "weekly": false,
-   "days": 23,
-   "items": 153,
+   "days": 24,
+   "items": 162,
    "first": "2026-12-01",
-   "last": "2026-12-23",
-   "md": 23
+   "last": "2026-12-24",
+   "md": 24
   },
   {
    "id": "algo",
    "label": "Algo trading",
    "weekly": false,
-   "days": 23,
-   "items": 104,
+   "days": 24,
+   "items": 111,
    "first": "2026-12-01",
-   "last": "2026-12-23",
-   "md": 23
+   "last": "2026-12-24",
+   "md": 24
   },
   {
    "id": "hardware",
@@ -385,6 +385,11 @@
    "date": "2026-12-23",
    "topics": 9,
    "items": 61
+  },
+  {
+   "date": "2026-12-24",
+   "topics": 2,
+   "items": 16
   }
  ],
  "feed": {
