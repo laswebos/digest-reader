@@ -1,0 +1,109 @@
+{
+ "topic": "models",
+ "date": "2026-12-24",
+ "title": "AI models and offers digest — 24 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-24&topic=models",
+ "source": "/data/models/2026-12-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Ending soon > GLM-5.3-Flash half-price use ends today",
+   "section": "Ending soon",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "Z.ai charged GLM-5.3-Flash at half the normal quota rate in the GLM Coding Plan from 24 November to 24 December. The doubled allowance ends today. Source: [Z.ai docs](https://docs.z.ai/devpack/overview). Why it matters: Flash work in the plan costs double quota from tomorrow."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Z.ai opens the weights of GLM-5.4",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Z.ai put GLM-5.4 on Hugging Face on 23 December. The model has about 754 billion parameters and a 1,048,576-token context, and it takes image input. It uses a loop design: some middle layers run twice. The API price is $1.40 input and $4.40 output. Source: [Hugging Face, 23 Dec](https://huggingface.co/zai-org/GLM-5.4). Why it matters: you can now run a flagship open model on your own hardware instead of renting the API."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > MiniCPM-o 5.5 watches, listens and speaks at the same time",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "OpenBMB released a model with 35 billion parameters that activates about 3 billion for each task. It supports live audio and video, reasoning and tool calls, and the team showed it running on an M4 iPad. The licence and the weights are not out yet. Source: [IT之家, 23 Dec](https://ithome.com/1/046/442.htm)."
+  },
+  {
+   "idx": 3,
+   "title": "New models and updates > Nano Banana 3 batch enters the price list",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "LLMPrices lists a batch version of Google's Nano Banana 3 at $0.75 input and $3.75 output. Source: [LLMPrices, 24 Dec](https://llmprices.net/price-changes)."
+  },
+  {
+   "idx": 4,
+   "title": "Free models and free tiers > Two new free providers appear, and Hanzo ends its free API",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "OakLM and dl.new joined the Free-LLM provider list on 23 December. Hanzo AI ended its free API tier on 22 December; its free plan now covers only its chat apps. Source: [Free-LLM changelog, 22-23 Dec](https://github.com/nejib1/Free-LLM/blob/main/FREE-TIER-CHANGELOG.md)."
+  },
+  {
+   "idx": 5,
+   "title": "Discounts and price comparisons > The day had 36 price moves, 23 of them cuts",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "LLMPrices compared 24 December with 23 December and found 36 changes: 23 cuts, 13 rises, one new model and no removals. Source: [LLMPrices, 24 Dec](https://llmprices.net/price-changes)."
+  },
+  {
+   "idx": 6,
+   "title": "Discounts and price comparisons > GLM-5.3-Flash output fell 58.3%",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Output went from $0.60 to $0.25, input from $0.11 to $0.075, and cached input from $0.02 to $0.015. Source: [LLMPrices, 24 Dec](https://llmprices.net/price-changes). Why it matters: Flash work outside the coding plan is now much cheaper."
+  },
+  {
+   "idx": 7,
+   "title": "Discounts and price comparisons > DeepSeek V4.1 Flash cuts cached input by 65%",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "The TEE version of 1017 cut cached input from $0.006 to $0.0021. The TEE version of 1214 cut input from $0.55 to $0.21. Source: [LLMPrices, 24 Dec](https://llmprices.net/price-changes)."
+  },
+  {
+   "idx": 8,
+   "title": "Discounts and price comparisons > Gemma 3 27B output fell back to $0.16",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Output went from $0.45 to $0.16, one day after it rose to $0.45. Source: [LLMPrices, 24 Dec](https://llmprices.net/price-changes)."
+  },
+  {
+   "idx": 9,
+   "title": "Open and uncensored models, third-party gateways > The GLM-5.4 licence asks large service providers for a security review",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The licence allows use, change and commercial use. A provider that sells model access and earns more than $1 billion in 12 months must pass a Z.ai security review before it uses the software. Source: [Hugging Face, 23 Dec](https://huggingface.co/zai-org/GLM-5.4).\n\nCaution: uncensored models have fewer safety filters. Third-party gateways can log prompts, change a model without notice, or close without warning. Test a gateway with non-sensitive data first."
+  }
+ ]
+}

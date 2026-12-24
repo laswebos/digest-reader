@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-24T05:04:13.189Z",
+ "stamp": "2026-12-24T05:09:37.790Z",
  "generated": "2026-12-24",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,9 +8,9 @@
   "last": "2026-12-24",
   "daily": 24
  },
- "files": 215,
- "items": 1076,
- "digests": 215,
+ "files": 219,
+ "items": 1103,
+ "digests": 219,
  "sections": 14,
  "categories": [
   {
@@ -23,7 +23,7 @@
   },
   {
    "name": "Releases",
-   "count": 70
+   "count": 76
   },
   {
    "name": "Dev tools",
@@ -34,12 +34,12 @@
    "count": 54
   },
   {
-   "name": "Regulation",
-   "count": 44
+   "name": "Business",
+   "count": 45
   },
   {
-   "name": "Business",
-   "count": 40
+   "name": "Regulation",
+   "count": 44
   },
   {
    "name": "Policy",
@@ -47,15 +47,19 @@
   },
   {
    "name": "New model",
-   "count": 29
+   "count": 31
+  },
+  {
+   "name": "Allocation",
+   "count": 27
   },
   {
    "name": "Institutional",
    "count": 24
   },
   {
-   "name": "Allocation",
-   "count": 23
+   "name": "Price cut",
+   "count": 18
   },
   {
    "name": "Breach",
@@ -66,11 +70,11 @@
    "count": 17
   },
   {
-   "name": "Security",
-   "count": 15
+   "name": "Performance",
+   "count": 16
   },
   {
-   "name": "Performance",
+   "name": "Security",
    "count": 15
   },
   {
@@ -78,8 +82,8 @@
    "count": 15
   },
   {
-   "name": "Price cut",
-   "count": 14
+   "name": "Free tier",
+   "count": 13
   },
   {
    "name": "Tech and upgrades",
@@ -88,10 +92,6 @@
   {
    "name": "B2B",
    "count": 13
-  },
-  {
-   "name": "Free tier",
-   "count": 12
   },
   {
    "name": "Deals",
@@ -115,6 +115,10 @@
   },
   {
    "name": "Breaking change",
+   "count": 9
+  },
+  {
+   "name": "Chips",
    "count": 8
   },
   {
@@ -122,11 +126,11 @@
    "count": 8
   },
   {
-   "name": "Chips",
-   "count": 7
+   "name": "People",
+   "count": 5
   },
   {
-   "name": "People",
+   "name": "Ending soon",
    "count": 4
   },
   {
@@ -135,10 +139,6 @@
   },
   {
    "name": "Game changer",
-   "count": 3
-  },
-  {
-   "name": "Ending soon",
    "count": 3
   },
   {
@@ -163,31 +163,31 @@
    "id": "ai",
    "label": "AI coding",
    "weekly": false,
-   "days": 23,
-   "items": 126,
+   "days": 24,
+   "items": 131,
    "first": "2026-12-01",
-   "last": "2026-12-23",
-   "md": 23
+   "last": "2026-12-24",
+   "md": 24
   },
   {
    "id": "models",
    "label": "AI models and offers",
    "weekly": false,
-   "days": 21,
-   "items": 78,
+   "days": 22,
+   "items": 88,
    "first": "2026-12-01",
-   "last": "2026-12-23",
-   "md": 21
+   "last": "2026-12-24",
+   "md": 22
   },
   {
    "id": "tech",
    "label": "Tech",
    "weekly": false,
-   "days": 23,
-   "items": 157,
+   "days": 24,
+   "items": 163,
    "first": "2026-12-01",
-   "last": "2026-12-23",
-   "md": 23
+   "last": "2026-12-24",
+   "md": 24
   },
   {
    "id": "finance",
@@ -203,11 +203,11 @@
    "id": "investments",
    "label": "Investments",
    "weekly": false,
-   "days": 22,
-   "items": 80,
+   "days": 23,
+   "items": 86,
    "first": "2026-12-01",
-   "last": "2026-12-23",
-   "md": 22
+   "last": "2026-12-24",
+   "md": 23
   },
   {
    "id": "crypto",
@@ -388,8 +388,8 @@
   },
   {
    "date": "2026-12-24",
-   "topics": 2,
-   "items": 16
+   "topics": 6,
+   "items": 43
   }
  ],
  "feed": {

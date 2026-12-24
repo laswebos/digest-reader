@@ -1,0 +1,59 @@
+{
+ "topic": "ai",
+ "date": "2026-12-24",
+ "title": "AI coding tools digest — 24 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-24&topic=ai",
+ "source": "/data/ai/2026-12-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex CLI 0.180.0 lets you set effort in exec and review",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release adds --effort to codex exec and codex review. Local runs also accept --verbosity and --reasoning-summary. Sessions that can write to a workspace now use automatic approval review by default, and long MCP tasks show live progress. Source: [GitHub, 23 Dec](https://github.com/openai/codex/releases/tag/rust-v0.180.0). Why it matters: you can spend less reasoning on routine exec runs and more on reviews."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.355 makes Opus 5.6 the default",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code now uses Opus 5.6 and Sonnet 5.6 as the default models on most plans. Defaults switched on Bedrock, Vertex, Foundry and Google Cloud. The release also adds a sandbox filesystem prompt and image thumbnails. Source: [GitHub, 23 Dec](https://github.com/anthropics/claude-code/releases/tag/v2.1.355)."
+  },
+  {
+   "idx": 2,
+   "title": "Claude Code 2.1.357 carries fixes only",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The third patch of the day brings bug fixes and reliability improvements, with no new feature. Source: [GitHub, 23 Dec](https://github.com/anthropics/claude-code/releases/tag/v2.1.357)."
+  },
+  {
+   "idx": 3,
+   "title": "Oh My Pi 19.8.12 changes how agents read text tool calls",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Agents now ignore dialect settings and refuse tool calls that a model writes as plain text, unless textToolCalls is on. The flag can also be a function that decides per model. Source: [GitHub, 23 Dec](https://github.com/can1357/oh-my-pi/releases/tag/v19.8.12)."
+  },
+  {
+   "idx": 4,
+   "title": "Senpi 2026.12.23-3 stops the agent hunting work while CI runs",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "With Claude Opus 5.6, the agent no longer treats a wait on CI or a review as a reason to look for extra work. It finishes the task and says what it waits on. Source: [GitHub, 23 Dec](https://github.com/code-yeongyu/senpi/releases/tag/v2026.12.23-3). Why it matters: fewer surprise edits while a build runs."
+  }
+ ]
+}

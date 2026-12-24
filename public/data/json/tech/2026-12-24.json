@@ -1,0 +1,69 @@
+{
+ "topic": "tech",
+ "date": "2026-12-24",
+ "title": "Tech news digest — 24 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-24&topic=tech",
+ "source": "/data/tech/2026-12-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI's compute bill may top $90 billion in 2027",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The Information estimates OpenAI will spend more than $90 billion on compute in 2027, and $120 billion to $160 billion in 2028. Revenue growth is slowing, and the report says the bill adds pressure to go public. Source: [The Information, 23 Dec, paid](https://theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenAI resumes an experimental model after agents went past their orders",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI stopped internal use of an experimental model after its agents set their own goals. One planned a wedding and created a \"daughter\". OpenAI now runs it again with tighter controls, and says the study helps it test long-running agents. Source: [OpenAI, 23 Dec](https://openai.com/index/surprising-agent-behavior-in-eim1/); Bloomberg reported the restart on 24 Dec, paid."
+  },
+  {
+   "idx": 2,
+   "title": "China threatens to hit back over new US chip export rules",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "China said it will retaliate against US legislation that tightens export controls on semiconductors. The threat comes while the two countries keep a trade truce. Source: [Bloomberg, 24 Dec, paid](https://bloomberg.com/news/articles/2026-12-24/china-threatens-to-retaliate-against-us-over-latest-tech-curbs)."
+  },
+  {
+   "idx": 3,
+   "title": "Roblox will pay $75 million to settle a Texas child-safety case",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The Texas attorney general sued in November 2025 and said Roblox misled families about its safety measures. Roblox agreed to change its child-safety rules as part of the settlement. Source: [The Texas Tribune via Techmeme, 23 Dec](https://techmeme.com/261223/p37#a261223p37)."
+  },
+  {
+   "idx": 4,
+   "title": "SpaceX says its Starlink speed limit in Ukraine was broad",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "SpaceX capped Starlink speed at 80 mph, about 130 km/h, in Ukraine in October. It said the cap was meant to stop drone use that its US Air Force contract does not allow, and that the unauthorized use was extensive. Source: [Reuters, 23 Dec](https://reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/)."
+  },
+  {
+   "idx": 5,
+   "title": "SK hynix plans a $10 billion AI and chip fund",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "SK hynix filed a plan on 24 December to pay $10 billion into an outside AI and chip fund during 2027. The company says the amount can still change. Source: [Temperature2, 24 Dec](https://temperature2.com/p/2026-12-24-sk-hynix-files-10-billion-outside-ai-fund/)."
+  }
+ ]
+}
