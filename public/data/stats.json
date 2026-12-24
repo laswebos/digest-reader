@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-24T05:09:37.790Z",
+ "stamp": "2026-12-24T05:16:43.079Z",
  "generated": "2026-12-24",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,14 +8,14 @@
   "last": "2026-12-24",
   "daily": 24
  },
- "files": 219,
- "items": 1103,
- "digests": 219,
+ "files": 222,
+ "items": 1118,
+ "digests": 222,
  "sections": 14,
  "categories": [
   {
    "name": "Markets",
-   "count": 167
+   "count": 171
   },
   {
    "name": "Paper",
@@ -31,7 +31,7 @@
   },
   {
    "name": "Firmware",
-   "count": 54
+   "count": 55
   },
   {
    "name": "Business",
@@ -39,7 +39,7 @@
   },
   {
    "name": "Regulation",
-   "count": 44
+   "count": 45
   },
   {
    "name": "Policy",
@@ -70,6 +70,10 @@
    "count": 17
   },
   {
+   "name": "Fix",
+   "count": 17
+  },
+  {
    "name": "Performance",
    "count": 16
   },
@@ -78,8 +82,12 @@
    "count": 15
   },
   {
-   "name": "Fix",
-   "count": 15
+   "name": "Deals",
+   "count": 14
+  },
+  {
+   "name": "Breaking change",
+   "count": 13
   },
   {
    "name": "Free tier",
@@ -94,16 +102,12 @@
    "count": 13
   },
   {
-   "name": "Deals",
-   "count": 12
+   "name": "Macro data",
+   "count": 11
   },
   {
    "name": "Rates",
    "count": 11
-  },
-  {
-   "name": "Macro data",
-   "count": 10
   },
   {
    "name": "Launch or closure",
@@ -112,10 +116,6 @@
   {
    "name": "Hacks",
    "count": 10
-  },
-  {
-   "name": "Breaking change",
-   "count": 9
   },
   {
    "name": "Chips",
@@ -193,11 +193,11 @@
    "id": "finance",
    "label": "Finance",
    "weekly": false,
-   "days": 23,
-   "items": 148,
+   "days": 24,
+   "items": 156,
    "first": "2026-12-01",
-   "last": "2026-12-23",
-   "md": 23
+   "last": "2026-12-24",
+   "md": 24
   },
   {
    "id": "investments",
@@ -233,21 +233,21 @@
    "id": "hardware",
    "label": "Hardware",
    "weekly": false,
-   "days": 23,
-   "items": 78,
+   "days": 24,
+   "items": 81,
    "first": "2026-12-01",
-   "last": "2026-12-23",
-   "md": 23
+   "last": "2026-12-24",
+   "md": 24
   },
   {
    "id": "ht",
    "label": "HT project",
    "weekly": false,
-   "days": 23,
-   "items": 79,
+   "days": 24,
+   "items": 83,
    "first": "2026-12-01",
-   "last": "2026-12-23",
-   "md": 23
+   "last": "2026-12-24",
+   "md": 24
   },
   {
    "id": "launches",
@@ -388,8 +388,8 @@
   },
   {
    "date": "2026-12-24",
-   "topics": 6,
-   "items": 43
+   "topics": 9,
+   "items": 58
   }
  ],
  "feed": {
