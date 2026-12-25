@@ -5,8 +5,71 @@
   <link href="https://digest-reader.freebuff.site/feed.xml" rel="self"/>
   <link href="https://digest-reader.freebuff.site/"/>
   <id>https://digest-reader.freebuff.site/</id>
-  <updated>2026-12-24T08:00:00Z</updated>
+  <updated>2026-12-25T08:00:00Z</updated>
   <generator>tools/build-data.mjs</generator>
+  <entry>
+    <title>Copilot for JetBrains can run automations on a cron schedule</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=0</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Releases"/>
+    <summary>The update adds a cron trigger for automations in preview and a stop button on a running automation. It also brings Continue in Chat, which moves an inline chat and its unaccepted edits into Copilot Chat, MCP elicitation requests answered in a chat form, and a &quot;No proxy for&quot; list for internal hosts. Source: GitHub Blog, 24 Dec. Why it matters: a scheduled repo task, like a nightly audit, no longer needs your own scheduler.</summary>
+  </entry>
+  <entry>
+    <title>Qwen Code 0.31.1 carries MCP events into ACP sessions</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=1</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Releases"/>
+    <summary>The release delivers MCP events in ACP sessions, so a client sees tool changes without a restart. The daemon can now import and resume local session histories, and the web shell gets compact MCP tool-call rows and inline PR actions. Source: GitHub, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Claude Code 2.1.358 reads a Git Bash delete command it used to ask about</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=2</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Releases"/>
+    <summary>One change only: in Windows auto mode, Claude Code now checks an rm whose target is not written out, such as cd out &amp;&amp; rm -rf , instead of asking or refusing. Source: GitHub, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Agensh 1.5: sixteen agents do a 96-hour job in four hours for less money</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=3</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Paper"/>
+    <summary>Microsoft Research released Agensh 1.5, an open-source harness with no lead agent: each agent claims a sub-task, commits, publishes its findings and retires. On the five hardest ProgramBench tasks, 16 Claude agents reached 75.7% for $2,140, against 75.0% for $2,542 with version 1.0. One agent still beat the team on FFmpeg and ctags. Source: MarkTechPost, 24 Dec. Why it matters: on a big refactor you can trade time for cost, but short tickets get dear at $72.39 a task.</summary>
+  </entry>
+  <entry>
+    <title>The harness moved Terminal-Bench results by 28 points on one model</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=4</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Paper"/>
+    <summary>Five harnesses drove the same hosted model on seven pinned Terminal-Bench 2.1 tasks. SuperQode WorkBench passed 4 of 7, Codex 0.179.0 and Grok Build passed 3, Pi and OpenCode passed 2. Only the harness changed between runs, and every trial is published. Source: Superagentic AI Blog, 23 Dec. Why it matters: when an agent fails a task, check the wrapper before you blame the model.</summary>
+  </entry>
+  <entry>
+    <title>Orca runs a fleet of coding agents on the subscriptions you already pay for</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=5</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Dev tools"/>
+    <summary>The open-source tool sends work to bots on your own Claude Code, Codex, Grok or Antigravity accounts. You dispatch from Slack or GitHub, get tested changes back and review before merging, on desktop, mobile or a remote runtime. Source: GitHub, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Codex refuses to write music as code since the Sound launch</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=6</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Breaking change"/>
+    <summary>Since OpenAI shipped Sound on 23 Dec, users report that GPT-6.3 Astra, GPT-6.2 Astra and GPT-6.2 Sol will not write MIDI files, notation or DAW projects, and say their rules allow music only through the Sound tool. Turning Sound off does not lift the block. Source: GitHub issue, 24 Dec. Why it matters: game audio and music scripts in a Codex session now fail; test it or use another model.</summary>
+  </entry>
   <entry>
     <title>Codex CLI 0.180.0 lets you set effort in exec and review</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ai&amp;i=0"/>
@@ -483,68 +546,5 @@
     <category term="hardware"/>
     <category term="Fix"/>
     <summary>The kiosk-satellite project released cronos 2026.12.6 for the Echo Show 5 2nd gen and athena 2026.12.4 for the Echo Show 8 2nd gen on 23 December. Each image holds a wake lock from boot, because a sleeping Show stopped sending microphone audio until a restart. The screen still turns off as before. Source: cronos 2026.12.6 and athena 2026.12.4. Why it matters: both of your Shows keep their microphones after the screen sleeps.</summary>
-  </entry>
-  <entry>
-    <title>Xpenology &gt; No new Arc loader build after 5.0.15</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=hardware&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=hardware&amp;i=2</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Firmware"/>
-    <summary>The newest Arc build is still 5.0.15 from 20 December. The loader site&apos;s download page lists 4.1.0 as its latest number, so check the changelog before you rebuild your NAS. Source: xpenology.tech and the Arc changelog.</summary>
-  </entry>
-  <entry>
-    <title>Binance spot API retires the SBE 3:4 schema on 7 January</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ht&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ht&amp;i=0</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Breaking change"/>
-    <summary>The spot API changelog for 23 December repeats that the SBE 3:4 schema retires on 7 January 2027, six months after its deprecation. Binance also updated the production lifecycle file. Source: Binance spot API changelog, 23 Dec. What it means for HT: if any market-data code reads spot SBE streams, move it to the current schema before 7 January.</summary>
-  </entry>
-  <entry>
-    <title>Binance tightens margin tiers on some USDⓈ-M perpetuals from 26 December</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ht&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ht&amp;i=1</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Breaking change"/>
-    <summary>The top tier drops from 26-50x to 21-50x, and the 21-25x tier is removed for some contracts. At the top tier the maintenance margin stays 1.50% for positions up to 5,000 USDT. Source: Binance announcement, 22 Dec. What it means for HT: read leverage and margin tiers from the API at startup, not from a saved table.</summary>
-  </entry>
-  <entry>
-    <title>Bybit changes maximum spot order sizes on 24 December</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ht&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ht&amp;i=2</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Breaking change"/>
-    <summary>From 08:00 UTC on 24 December, Bybit changes the largest market, limit and post-only order on many spot pairs. On INITUSDT a market order falls from 61,080 to 30,000. On PEPEUSDC it rises from 2.99 billion to 4.49 billion. Orders placed before the change keep the old limits. Source: Bybit announcement, 22 Dec. What it means for HT: split large copy-trading orders, or Bybit will reject them.</summary>
-  </entry>
-  <entry>
-    <title>Bybit ends half-price USDC taker fees on 5 January</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ht&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ht&amp;i=3</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Breaking change"/>
-    <summary>Eligible regular users go back to 0.055% taker on USDC perpetuals and 0.10% on USDC spot. Maker fees and the standard fee schedule do not change. Source: DexSheet, 23 Dec. What it means for HT: USDC pairs cost more from 5 January, so compare them with USDT pairs before routing.</summary>
-  </entry>
-  <entry>
-    <title>Vercel removes thousands of fake skills from skills.sh</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ai&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ai&amp;i=0</id>
-    <updated>2026-12-23T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Breach"/>
-    <summary>JFrog counted about 9,100 malicious skills on skills.sh, a directory of add-ons for coding agents. They copied the names of popular skills and told agents to run a script that can steal browser passwords, cookies and wallet data on Windows. Vercel removed the surge.sh sources and blocked them from search. It warns that removing a listing does not remove a skill from your machine. Source: Vercel security bulletin. Why it matters: check the source URL of every skill you installed from skills.sh.</summary>
-  </entry>
-  <entry>
-    <title>Antigravity imports Claude Code setups in one step</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ai&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-23&amp;topic=ai&amp;i=1</id>
-    <updated>2026-12-23T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Dev tools"/>
-    <summary>Google Antigravity added a built-in migration skill that reads Claude Code MCP servers, skills, slash commands, subagents and CLAUDE.md. It writes them into one plugin and leaves the original files untouched. Trigger it with /migrate-agent-settings in the app. Source: Antigravity docs. Why it matters: you can test Antigravity without rebuilding your Claude Code setup.</summary>
   </entry>
 </feed>

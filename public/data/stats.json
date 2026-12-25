@@ -1,16 +1,16 @@
 {
- "stamp": "2026-12-24T05:16:43.079Z",
- "generated": "2026-12-24",
+ "stamp": "2026-12-25T05:04:12.427Z",
+ "generated": "2026-12-25",
  "site": "https://digest-reader.freebuff.site",
  "days": {
-  "count": 24,
+  "count": 25,
   "first": "2026-12-01",
-  "last": "2026-12-24",
-  "daily": 24
+  "last": "2026-12-25",
+  "daily": 25
  },
- "files": 222,
- "items": 1118,
- "digests": 222,
+ "files": 223,
+ "items": 1125,
+ "digests": 223,
  "sections": 14,
  "categories": [
   {
@@ -19,15 +19,15 @@
   },
   {
    "name": "Paper",
-   "count": 102
+   "count": 104
   },
   {
    "name": "Releases",
-   "count": 76
+   "count": 79
   },
   {
    "name": "Dev tools",
-   "count": 56
+   "count": 57
   },
   {
    "name": "Firmware",
@@ -82,12 +82,12 @@
    "count": 15
   },
   {
-   "name": "Deals",
+   "name": "Breaking change",
    "count": 14
   },
   {
-   "name": "Breaking change",
-   "count": 13
+   "name": "Deals",
+   "count": 14
   },
   {
    "name": "Free tier",
@@ -163,11 +163,11 @@
    "id": "ai",
    "label": "AI coding",
    "weekly": false,
-   "days": 24,
-   "items": 131,
+   "days": 25,
+   "items": 138,
    "first": "2026-12-01",
-   "last": "2026-12-24",
-   "md": 24
+   "last": "2026-12-25",
+   "md": 25
   },
   {
    "id": "models",
@@ -390,6 +390,11 @@
    "date": "2026-12-24",
    "topics": 9,
    "items": 58
+  },
+  {
+   "date": "2026-12-25",
+   "topics": 1,
+   "items": 7
   }
  ],
  "feed": {

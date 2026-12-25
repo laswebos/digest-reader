@@ -1,0 +1,79 @@
+{
+ "topic": "ai",
+ "date": "2026-12-25",
+ "title": "AI coding tools digest — 25 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-25&topic=ai",
+ "source": "/data/ai/2026-12-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Copilot for JetBrains can run automations on a cron schedule",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The update adds a cron trigger for automations in preview and a stop button on a running automation. It also brings Continue in Chat, which moves an inline chat and its unaccepted edits into Copilot Chat, MCP elicitation requests answered in a chat form, and a \"No proxy for\" list for internal hosts. Source: [GitHub Blog, 24 Dec](https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains). Why it matters: a scheduled repo task, like a nightly audit, no longer needs your own scheduler."
+  },
+  {
+   "idx": 1,
+   "title": "Qwen Code 0.31.1 carries MCP events into ACP sessions",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release delivers MCP events in ACP sessions, so a client sees tool changes without a restart. The daemon can now import and resume local session histories, and the web shell gets compact MCP tool-call rows and inline PR actions. Source: [GitHub, 24 Dec](https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1)."
+  },
+  {
+   "idx": 2,
+   "title": "Claude Code 2.1.358 reads a Git Bash delete command it used to ask about",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "One change only: in Windows auto mode, Claude Code now checks an rm whose target is not written out, such as cd out && rm -rf *, instead of asking or refusing. Source: [GitHub, 24 Dec](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)."
+  },
+  {
+   "idx": 3,
+   "title": "Agensh 1.5: sixteen agents do a 96-hour job in four hours for less money",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Microsoft Research released Agensh 1.5, an open-source harness with no lead agent: each agent claims a sub-task, commits, publishes its findings and retires. On the five hardest ProgramBench tasks, 16 Claude agents reached 75.7% for $2,140, against 75.0% for $2,542 with version 1.0. One agent still beat the team on FFmpeg and ctags. Source: [MarkTechPost, 24 Dec](https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness). Why it matters: on a big refactor you can trade time for cost, but short tickets get dear at $72.39 a task."
+  },
+  {
+   "idx": 4,
+   "title": "The harness moved Terminal-Bench results by 28 points on one model",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Five harnesses drove the same hosted model on seven pinned Terminal-Bench 2.1 tasks. SuperQode WorkBench passed 4 of 7, Codex 0.179.0 and Grok Build passed 3, Pi and OpenCode passed 2. Only the harness changed between runs, and every trial is published. Source: [Superagentic AI Blog, 23 Dec](https://shashikantjagtap.net/benchmarking-superqode-workbench-harness-on-terminal-bench-2-1). Why it matters: when an agent fails a task, check the wrapper before you blame the model."
+  },
+  {
+   "idx": 5,
+   "title": "Orca runs a fleet of coding agents on the subscriptions you already pay for",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The open-source tool sends work to bots on your own Claude Code, Codex, Grok or Antigravity accounts. You dispatch from Slack or GitHub, get tested changes back and review before merging, on desktop, mobile or a remote runtime. Source: [GitHub, 24 Dec](https://github.com/stablyai/orca)."
+  },
+  {
+   "idx": 6,
+   "title": "Codex refuses to write music as code since the Sound launch",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Since OpenAI shipped Sound on 23 Dec, users report that GPT-6.3 Astra, GPT-6.2 Astra and GPT-6.2 Sol will not write MIDI files, notation or DAW projects, and say their rules allow music only through the Sound tool. Turning Sound off does not lift the block. Source: [GitHub issue, 24 Dec](https://github.com/openai/codex/issues/70477). Why it matters: game audio and music scripts in a Codex session now fail; test it or use another model."
+  }
+ ]
+}

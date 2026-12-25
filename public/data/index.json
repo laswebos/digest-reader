@@ -1,6 +1,6 @@
 {
- "stamp": "2026-12-24T05:16:43.079Z",
- "generated": "2026-12-24",
+ "stamp": "2026-12-25T05:04:12.427Z",
+ "generated": "2026-12-25",
  "topics": [
   "ai",
   "models",
@@ -284,6 +284,9 @@
    "algo",
    "hardware",
    "ht"
+  ],
+  "2026-12-25": [
+   "ai"
   ]
  },
  "titles": {
@@ -311,6 +314,7 @@
   "ai/2026-12-22": "AI coding digest — 22 Dec 2026",
   "ai/2026-12-23": "AI coding tools digest — 23 Dec 2026",
   "ai/2026-12-24": "AI coding tools digest — 24 Dec 2026",
+  "ai/2026-12-25": "AI coding tools digest — 25 Dec 2026",
   "models/2026-12-01": "AI models and offers digest — 1 Dec 2026",
   "models/2026-12-02": "AI models and offers digest — 2 Dec 2026",
   "models/2026-12-03": "AI models and offers digest — 3 Dec 2026",

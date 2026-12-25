@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-24T05:16:43.079Z",
+ "stamp": "2026-12-25T05:04:12.427Z",
  "check": {
   "dates": [
    "2026-12-22"
@@ -19,13 +19,13 @@
   "to": "2026-12-22T10:57:29.515Z"
  },
  "summary": {
-  "sources": 288,
-  "items": 1118,
+  "sources": 289,
+  "items": 1125,
   "checked": 256,
   "ok": 216,
   "blocked": 34,
   "broken": 6,
-  "unchecked": 32
+  "unchecked": 33
  },
  "sources": [
   {
@@ -48,8 +48,8 @@
   },
   {
    "host": "github.com",
-   "items": 113,
-   "days": 24,
+   "items": 117,
+   "days": 25,
    "topics": [
     "ai",
     "models",
@@ -57,7 +57,7 @@
     "ht",
     "review"
    ],
-   "last": "2026-12-24",
+   "last": "2026-12-25",
    "checked": 101,
    "ok": 101,
    "broken": 0,
@@ -433,6 +433,21 @@
    "health": "ok"
   },
   {
+   "host": "blog.github.com",
+   "items": 5,
+   "days": 4,
+   "topics": [
+    "ai"
+   ],
+   "last": "2026-12-25",
+   "checked": 8,
+   "ok": 8,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T09:00:33.589Z",
+   "health": "ok"
+  },
+  {
    "host": "blog.google",
    "items": 5,
    "days": 5,
@@ -569,21 +584,6 @@
    "blocked": 5,
    "checkedAt": "2026-12-22T09:00:41.494Z",
    "health": "blocked"
-  },
-  {
-   "host": "blog.github.com",
-   "items": 4,
-   "days": 3,
-   "topics": [
-    "ai"
-   ],
-   "last": "2026-12-08",
-   "checked": 8,
-   "ok": 8,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T09:00:33.589Z",
-   "health": "ok"
   },
   {
    "host": "code.claude.com",
@@ -1677,6 +1677,22 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:27.508Z",
    "health": "ok"
+  },
+  {
+   "host": "marktechpost.com",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "ai",
+    "tech"
+   ],
+   "last": "2026-12-25",
+   "checked": 1,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 1,
+   "checkedAt": "2026-12-22T09:00:37.019Z",
+   "health": "blocked"
   },
   {
    "host": "modelbank.ai",
@@ -3513,21 +3529,6 @@
    "health": "unchecked"
   },
   {
-   "host": "marktechpost.com",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "tech"
-   ],
-   "last": "2026-12-09",
-   "checked": 1,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 1,
-   "checkedAt": "2026-12-22T09:00:37.019Z",
-   "health": "blocked"
-  },
-  {
    "host": "metalapi.com",
    "items": 1,
    "days": 1,
@@ -3886,6 +3887,21 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:45.301Z",
    "health": "ok"
+  },
+  {
+   "host": "shashikantjagtap.net",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "ai"
+   ],
+   "last": "2026-12-25",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
   },
   {
    "host": "simonwillison.net",
