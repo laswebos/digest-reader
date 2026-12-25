@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-25T05:14:40.904Z",
+ "stamp": "2026-12-25T05:17:16.408Z",
  "check": {
   "dates": [
    "2026-12-22"
@@ -19,13 +19,13 @@
   "to": "2026-12-22T10:57:29.515Z"
  },
  "summary": {
-  "sources": 305,
-  "items": 1152,
-  "checked": 258,
-  "ok": 218,
+  "sources": 312,
+  "items": 1173,
+  "checked": 261,
+  "ok": 221,
   "blocked": 34,
   "broken": 6,
-  "unchecked": 47
+  "unchecked": 51
  },
  "sources": [
   {
@@ -87,14 +87,14 @@
   },
   {
    "host": "arxiv.org",
-   "items": 89,
-   "days": 23,
+   "items": 90,
+   "days": 24,
    "topics": [
     "ai",
     "algo",
     "review"
    ],
-   "last": "2026-12-23",
+   "last": "2026-12-25",
    "checked": 72,
    "ok": 72,
    "broken": 0,
@@ -198,6 +198,22 @@
    "health": "ok"
   },
   {
+   "host": "cointelegraph.com",
+   "items": 15,
+   "days": 4,
+   "topics": [
+    "crypto",
+    "algo"
+   ],
+   "last": "2026-12-25",
+   "checked": 12,
+   "ok": 12,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T10:57:29.515Z",
+   "health": "ok"
+  },
+  {
    "host": "bybit-exchange.github.io",
    "items": 14,
    "days": 14,
@@ -207,22 +223,6 @@
    "last": "2026-12-22",
    "checked": 1,
    "ok": 1,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T10:57:29.515Z",
-   "health": "ok"
-  },
-  {
-   "host": "cointelegraph.com",
-   "items": 14,
-   "days": 3,
-   "topics": [
-    "crypto",
-    "algo"
-   ],
-   "last": "2026-12-23",
-   "checked": 12,
-   "ok": 12,
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T10:57:29.515Z",
@@ -246,12 +246,12 @@
   },
   {
    "host": "techcrunch.com",
-   "items": 12,
-   "days": 5,
+   "items": 13,
+   "days": 6,
    "topics": [
     "tech"
    ],
-   "last": "2026-12-23",
+   "last": "2026-12-25",
    "checked": 18,
    "ok": 18,
    "broken": 0,
@@ -398,6 +398,21 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:37.019Z",
+   "health": "ok"
+  },
+  {
+   "host": "theverge.com",
+   "items": 6,
+   "days": 3,
+   "topics": [
+    "tech"
+   ],
+   "last": "2026-12-25",
+   "checked": 3,
+   "ok": 3,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T09:00:43.915Z",
    "health": "ok"
   },
   {
@@ -603,6 +618,22 @@
    "health": "blocked"
   },
   {
+   "host": "bitcoin.ae",
+   "items": 4,
+   "days": 4,
+   "topics": [
+    "crypto",
+    "ht"
+   ],
+   "last": "2026-12-25",
+   "checked": 3,
+   "ok": 3,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T09:00:23.383Z",
+   "health": "ok"
+  },
+  {
    "host": "code.claude.com",
    "items": 4,
    "days": 4,
@@ -630,6 +661,21 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T10:57:29.515Z",
+   "health": "ok"
+  },
+  {
+   "host": "financemagnates.com",
+   "items": 4,
+   "days": 3,
+   "topics": [
+    "algo"
+   ],
+   "last": "2026-12-25",
+   "checked": 3,
+   "ok": 3,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
    "health": "ok"
   },
   {
@@ -756,6 +802,21 @@
    "blocked": 10,
    "checkedAt": "2026-12-22T09:00:59.191Z",
    "health": "blocked"
+  },
+  {
+   "host": "thecryptobasic.com",
+   "items": 4,
+   "days": 3,
+   "topics": [
+    "crypto"
+   ],
+   "last": "2026-12-25",
+   "checked": 3,
+   "ok": 3,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T09:00:23.383Z",
+   "health": "ok"
   },
   {
    "host": "usefulaiwerks.com",
@@ -897,22 +958,6 @@
    "health": "ok"
   },
   {
-   "host": "bitcoin.ae",
-   "items": 3,
-   "days": 3,
-   "topics": [
-    "crypto",
-    "ht"
-   ],
-   "last": "2026-12-24",
-   "checked": 3,
-   "ok": 3,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T09:00:23.383Z",
-   "health": "ok"
-  },
-  {
    "host": "broadrouter.com",
    "items": 3,
    "days": 3,
@@ -974,21 +1019,6 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:12.955Z",
    "health": "broken"
-  },
-  {
-   "host": "financemagnates.com",
-   "items": 3,
-   "days": 2,
-   "topics": [
-    "algo"
-   ],
-   "last": "2026-12-24",
-   "checked": 3,
-   "ok": 3,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-21T13:32:35.224Z",
-   "health": "ok"
   },
   {
    "host": "help.keenetic.com",
@@ -1142,36 +1172,6 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:33.589Z",
-   "health": "ok"
-  },
-  {
-   "host": "thecryptobasic.com",
-   "items": 3,
-   "days": 2,
-   "topics": [
-    "crypto"
-   ],
-   "last": "2026-12-04",
-   "checked": 3,
-   "ok": 3,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T09:00:23.383Z",
-   "health": "ok"
-  },
-  {
-   "host": "theverge.com",
-   "items": 3,
-   "days": 2,
-   "topics": [
-    "tech"
-   ],
-   "last": "2026-12-23",
-   "checked": 3,
-   "ok": 3,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T09:00:43.915Z",
    "health": "ok"
   },
   {
@@ -1359,6 +1359,21 @@
    "health": "blocked"
   },
   {
+   "host": "chartevidence.com",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "crypto"
+   ],
+   "last": "2026-12-25",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T09:00:25.824Z",
+   "health": "ok"
+  },
+  {
    "host": "coast.com.kw",
    "items": 2,
    "days": 1,
@@ -1371,6 +1386,21 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:27.508Z",
+   "health": "ok"
+  },
+  {
+   "host": "coindesk.cc",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "crypto"
+   ],
+   "last": "2026-12-25",
+   "checked": 2,
+   "ok": 2,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
    "health": "ok"
   },
   {
@@ -1476,6 +1506,22 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:59.191Z",
+   "health": "ok"
+  },
+  {
+   "host": "decentronist.com",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "crypto",
+    "ht"
+   ],
+   "last": "2026-12-25",
+   "checked": 2,
+   "ok": 2,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T08:39:35.882Z",
    "health": "ok"
   },
   {
@@ -1585,6 +1631,21 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:30.727Z",
+   "health": "ok"
+  },
+  {
+   "host": "gulfnews.com",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "crypto"
+   ],
+   "last": "2026-12-25",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
    "health": "ok"
   },
   {
@@ -1843,6 +1904,21 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:43.915Z",
+   "health": "ok"
+  },
+  {
+   "host": "quantex.com.sg",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "algo"
+   ],
+   "last": "2026-12-25",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
    "health": "ok"
   },
   {
@@ -2660,21 +2736,6 @@
    "health": "ok"
   },
   {
-   "host": "chartevidence.com",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "crypto"
-   ],
-   "last": "2026-12-05",
-   "checked": 1,
-   "ok": 1,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T09:00:25.824Z",
-   "health": "ok"
-  },
-  {
    "host": "claude.com",
    "items": 1,
    "days": 1,
@@ -2705,6 +2766,21 @@
    "health": "blocked"
   },
   {
+   "host": "cmc.io",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "crypto"
+   ],
+   "last": "2026-12-25",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "cnet.com",
    "items": 1,
    "days": 1,
@@ -2717,21 +2793,6 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:43.915Z",
-   "health": "ok"
-  },
-  {
-   "host": "coindesk.cc",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "crypto"
-   ],
-   "last": "2026-12-24",
-   "checked": 2,
-   "ok": 2,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-21T13:32:35.224Z",
    "health": "ok"
   },
   {
@@ -2912,21 +2973,6 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:25.824Z",
-   "health": "ok"
-  },
-  {
-   "host": "decentronist.com",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "ht"
-   ],
-   "last": "2026-12-20",
-   "checked": 2,
-   "ok": 2,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T08:39:35.882Z",
    "health": "ok"
   },
   {
@@ -3320,18 +3366,18 @@
    "health": "ok"
   },
   {
-   "host": "gulfnews.com",
+   "host": "gulfbusiness.news",
    "items": 1,
    "days": 1,
    "topics": [
-    "crypto"
+    "algo"
    ],
-   "last": "2026-12-24",
-   "checked": 1,
-   "ok": 1,
+   "last": "2026-12-25",
+   "checked": 6,
+   "ok": 6,
    "broken": 0,
    "blocked": 0,
-   "checkedAt": "2026-12-21T13:32:35.224Z",
+   "checkedAt": "2026-12-21T13:35:05.459Z",
    "health": "ok"
   },
   {
@@ -3423,6 +3469,21 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:12.955Z",
    "health": "ok"
+  },
+  {
+   "host": "indianexpress.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "tech"
+   ],
+   "last": "2026-12-25",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
   },
   {
    "host": "insurance-edge.net",
@@ -3618,6 +3679,21 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
+  },
+  {
+   "host": "marketsmedia.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "algo"
+   ],
+   "last": "2026-12-25",
+   "checked": 4,
+   "ok": 4,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
+   "health": "ok"
   },
   {
    "host": "metalapi.com",
@@ -3902,21 +3978,6 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:19.364Z",
-   "health": "ok"
-  },
-  {
-   "host": "quantex.com.sg",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "algo"
-   ],
-   "last": "2026-12-24",
-   "checked": 1,
-   "ok": 1,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-21T13:32:35.224Z",
    "health": "ok"
   },
   {
@@ -4340,6 +4401,21 @@
    "health": "blocked"
   },
   {
+   "host": "thehackernews.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "tech"
+   ],
+   "last": "2026-12-25",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "theinformation.com",
    "items": 1,
    "days": 1,
@@ -4398,6 +4474,21 @@
    "blocked": 1,
    "checkedAt": "2026-12-22T09:00:23.383Z",
    "health": "blocked"
+  },
+  {
+   "host": "thetradenews.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "algo"
+   ],
+   "last": "2026-12-25",
+   "checked": 8,
+   "ok": 8,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
+   "health": "ok"
   },
   {
    "host": "thinkadvisor.com",
@@ -4512,6 +4603,21 @@
     "ht"
    ],
    "last": "2026-12-23",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "uae.scooped.me",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "crypto"
+   ],
+   "last": "2026-12-25",
    "checked": 0,
    "ok": 0,
    "broken": 0,

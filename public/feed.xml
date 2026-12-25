@@ -116,6 +116,60 @@
     <summary>Output fell from $0.460 to $0.100 for a million tokens, and input from $0.034 to $0.020. Tencent&apos;s Hy4 flash halved to $0.035 input and $0.141 output. Kimi K3.1 Pro cut output 10% to $8.00 and raised input to $0.300. Scaledown added Toolcall Fast at $0.040 input with no output charge and a 100K context. Source: InfKey price log, 24 Dec.</summary>
   </entry>
   <entry>
+    <title>A Dutch court orders Meta to stop selling its smart glasses in the Netherlands</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=tech&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=tech&amp;i=0</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Policy"/>
+    <summary>The Amsterdam court found that Meta did not add safeguards for the privacy of people filmed by the glasses and that the product breaks GDPR. Meta must stop sales at once or pay €100,000 a day. Source: The Verge, 24 Dec. Also reported by Reuters.</summary>
+  </entry>
+  <entry>
+    <title>Roblox pays $75 million to settle a Texas child safety lawsuit</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=tech&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=tech&amp;i=1</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Business"/>
+    <summary>The settlement closes the state&apos;s case over child safety on the platform. Source: TechCrunch, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Rabbit gives the R1 a new operating system it calls a rebirth</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=tech&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=tech&amp;i=2</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Releases"/>
+    <summary>OS3 is the agentic system Rabbit already shipped on macOS, Windows and Linux in September. It now runs on the R1, one of the first dedicated AI gadgets. Source: The Verge, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Google Home&apos;s chatbot gets more Gemini features</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=tech&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=tech&amp;i=3</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Releases"/>
+    <summary>Ask Home can now answer general knowledge questions and manage your calendar, notes and reminders. It still cannot reach Gmail; you need the main Gemini app for that. Source: The Verge, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Sam Altman asks for a US federal agency for AI</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=tech&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=tech&amp;i=4</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Policy"/>
+    <summary>Altman wrote on X on 23 December that models are now better than people at some important tasks. He wants one agency with two duties: protect people from serious harm, and keep access wide. Source: The Indian Express, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Attackers use two Quantum CatDV holes to create admin accounts</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=tech&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=tech&amp;i=5</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Security"/>
+    <summary>CISA added four flaws to its exploited list on 23 December, including CVE-2026-156441 in Quantum CatDV Server, rated 9.1. It lets a remote attacker with no login create an account, including an administrator, and then write files. Source: The Hacker News, 24 Dec.</summary>
+  </entry>
+  <entry>
     <title>World &gt; Wall Street closes at a six-week high and books a second weekly gain</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=finance&amp;i=0"/>
     <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=finance&amp;i=0</id>
@@ -251,6 +305,141 @@
     <summary>Schroders Wealth Management asked 60 senior family office decision-makers. Most discuss succession, and 77% hold trusts and 67% have wills, but the pieces often sit apart from one strategy. Source: Palm Beach Times, 24 Dec.</summary>
   </entry>
   <entry>
+    <title>World &gt; Bitcoin trades near $49,600 and Ether near $1,571, but fear stays extreme</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=0</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Markets"/>
+    <summary>Bitcoin was up 5.0% over 24 hours at $49,574, and Ether up 2.4% at $1,570.73. The Fear and Greed Index read 15, still Extreme Fear, up from 13 on 24 December and 10 on 23 December. Zcash rose 14.9% to $814.98. Source: CoinDesk.cc, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Shorts took most of $118 million of reported liquidations</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=1</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Markets"/>
+    <summary>In the 24 hours to 07:00 UTC on 24 December, exchanges reported $118 million of liquidations, $63.4 million of them shorts. Bitcoin took $35.7 million and Ether $23.3 million. Open interest across 977 markets was $48.56 billion, up 2.12%. Source: Chart Evidence, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; A Butter Network exploit drains about $3.2 million from 179 wallets</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=2</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Breach"/>
+    <summary>Attackers took about $2.8 million on Ethereum, BNB Smart Chain, Arbitrum and Base, and another $372,000 on TRON, mostly in USDT. Butter Network asked users to revoke the permissions they had granted. Source: The Crypto Basic, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Sberbank puts Bitcoin and Ether trading inside its banking app</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=3</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Institutional"/>
+    <summary>Customers of Russia&apos;s largest bank can buy and sell Bitcoin and Ether for roubles on the Android and web versions of Sberbank Online. The bank announced it on Thursday. Source: Cointelegraph, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Ethereum developers plan a broad protocol rebuild over quantum and AI risk</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=4</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Tech and upgrades"/>
+    <summary>The plan cites quantum computing and artificial intelligence as the main threats to the network. Ether is up 14.26% over seven days, while US spot Ether funds lost $13.7 million on 23 December. Source: CMC, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; The US Treasury sets reserve and disclosure rules for state-licensed stablecoin issuers</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=5</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Regulation"/>
+    <summary>The rules cover reserves, redemptions and disclosures. In France, BoursoBank and Fortuneo won permission to receive and transmit customer crypto orders under MiCA. Source: Decentronist, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; VARA ends the year with 64 licences and quantum risk on its list</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=6</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Regulation"/>
+    <summary>Dubai&apos;s crypto regulator gave out 23 licences in 2026, out of 64 in total, and did not signal rule changes after a breach. It said powerful quantum computers could one day break the digital signatures that authorise transactions, and that the timing is uncertain. Source: Gulf News, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; VARA tightens cyber-incident reporting to 72 hours</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=7"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=7</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Regulation"/>
+    <summary>Licensed firms must report a material cyber incident within 72 hours of detection, test their recovery plans, control access to internet-connected wallets, and hold one-to-one reserves checked by independent auditors. Source: Scooped, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; USD1 stays on Abu Dhabi&apos;s stablecoin list as UAE-linked investors leave World Liberty</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=8"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=8</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Institutional"/>
+    <summary>The token keeps its place on the ADGM list, the Associated Press reported, after UAE-affiliated investors exited the firm behind it. Source: bitcoin.ae, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>The Saudi Exchange caps algorithmic orders at 20 per executed order</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=0</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Regulation"/>
+    <summary>The Capital Market Authority approved the change to the Trading and Membership Rules, and it took effect on 24 December. The cap applies to each registered trader and each Main Market security, inside four liquidity bands. The exchange may charge a fee on orders above the cap, which the CMA must approve. Market-making and exchange-traded funds are excluded. Source: Gulf Business News, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Brokers&apos; AI users trade far more, but they are only 6% of clients</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=1</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Study"/>
+    <summary>Fintech brokers&apos; AI tools reached 6% of more than 33 million users in 2026, yet eToro&apos;s AI users trade 30 to 50 times more often than other users. Source: Finance Magnates, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>A copy-trading study splits opening latency into your side and the broker&apos;s</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=2</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Test"/>
+    <summary>Across 126 orders on three live follower accounts at two brokers, the firm&apos;s own processing took a median of 15 to 16 milliseconds. Broker confirmation took 243 milliseconds at the faster broker and 827 to 866 milliseconds at the slower one. Source: Quantex Research, 19 Dec (study).</summary>
+  </entry>
+  <entry>
+    <title>A new paper measures loss versus rebalancing for one-maker on-chain pools</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=3</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Paper"/>
+    <summary>Di Paolo, Muñoz González and Pinasco treat the loss of a repriced quote as half the price&apos;s local time integrated against depth, and compare proprietary automated market makers with constant-function pools. 23 pages, 5 tables. Source: arXiv 2612.39489, 24 Dec (paper).</summary>
+  </entry>
+  <entry>
+    <title>The race to trade US equities overnight moves to infrastructure</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=4</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Data"/>
+    <summary>The TRADE&apos;s 2027 predictions series asks how firms trade US equities around the clock. A related industry discussion on 23 December looked at maintenance windows, trade-date boundaries and testing when the market runs 23 hours. Source: The TRADE, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Clear Street cuts its equity research business</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=5</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Breaking change"/>
+    <summary>The brokerage and fintech firm launched equity research in November 2024 and now closes it. Source: Markets Media, 24 Dec.</summary>
+  </entry>
+  <entry>
     <title>GeekMagic SmallTV Pro &gt; smalltv-mod 3.24.0 frees about 6 KB of memory on ESP8266 boards</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=hardware&amp;i=0"/>
     <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=hardware&amp;i=0</id>
@@ -357,194 +546,5 @@
     <category term="ai"/>
     <category term="Releases"/>
     <summary>With Claude Opus 5.6, the agent no longer treats a wait on CI or a review as a reason to look for extra work. It finishes the task and says what it waits on. Source: GitHub, 23 Dec. Why it matters: fewer surprise edits while a build runs.</summary>
-  </entry>
-  <entry>
-    <title>Ending soon &gt; GLM-5.3-Flash half-price use ends today</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=0</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Ending soon"/>
-    <summary>Z.ai charged GLM-5.3-Flash at half the normal quota rate in the GLM Coding Plan from 24 November to 24 December. The doubled allowance ends today. Source: Z.ai docs. Why it matters: Flash work in the plan costs double quota from tomorrow.</summary>
-  </entry>
-  <entry>
-    <title>New models and updates &gt; Z.ai opens the weights of GLM-5.4</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=1</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="New model"/>
-    <summary>Z.ai put GLM-5.4 on Hugging Face on 23 December. The model has about 754 billion parameters and a 1,048,576-token context, and it takes image input. It uses a loop design: some middle layers run twice. The API price is $1.40 input and $4.40 output. Source: Hugging Face, 23 Dec. Why it matters: you can now run a flagship open model on your own hardware instead of renting the API.</summary>
-  </entry>
-  <entry>
-    <title>New models and updates &gt; MiniCPM-o 5.5 watches, listens and speaks at the same time</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=2</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="New model"/>
-    <summary>OpenBMB released a model with 35 billion parameters that activates about 3 billion for each task. It supports live audio and video, reasoning and tool calls, and the team showed it running on an M4 iPad. The licence and the weights are not out yet. Source: IT之家, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>New models and updates &gt; Nano Banana 3 batch enters the price list</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=3</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Releases"/>
-    <summary>LLMPrices lists a batch version of Google&apos;s Nano Banana 3 at $0.75 input and $3.75 output. Source: LLMPrices, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Free models and free tiers &gt; Two new free providers appear, and Hanzo ends its free API</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=4</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Free tier"/>
-    <summary>OakLM and dl.new joined the Free-LLM provider list on 23 December. Hanzo AI ended its free API tier on 22 December; its free plan now covers only its chat apps. Source: Free-LLM changelog, 22-23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Discounts and price comparisons &gt; The day had 36 price moves, 23 of them cuts</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=5</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Price cut"/>
-    <summary>LLMPrices compared 24 December with 23 December and found 36 changes: 23 cuts, 13 rises, one new model and no removals. Source: LLMPrices, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Discounts and price comparisons &gt; GLM-5.3-Flash output fell 58.3%</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=6</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Price cut"/>
-    <summary>Output went from $0.60 to $0.25, input from $0.11 to $0.075, and cached input from $0.02 to $0.015. Source: LLMPrices, 24 Dec. Why it matters: Flash work outside the coding plan is now much cheaper.</summary>
-  </entry>
-  <entry>
-    <title>Discounts and price comparisons &gt; DeepSeek V4.1 Flash cuts cached input by 65%</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=7"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=7</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Price cut"/>
-    <summary>The TEE version of 1017 cut cached input from $0.006 to $0.0021. The TEE version of 1214 cut input from $0.55 to $0.21. Source: LLMPrices, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Discounts and price comparisons &gt; Gemma 3 27B output fell back to $0.16</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=8"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=8</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Price cut"/>
-    <summary>Output went from $0.45 to $0.16, one day after it rose to $0.45. Source: LLMPrices, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Open and uncensored models, third-party gateways &gt; The GLM-5.4 licence asks large service providers for a security review</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=9"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=models&amp;i=9</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Releases"/>
-    <summary>The licence allows use, change and commercial use. A provider that sells model access and earns more than $1 billion in 12 months must pass a Z.ai security review before it uses the software. Source: Hugging Face, 23 Dec. Caution: uncensored models have fewer safety filters. Third-party gateways can log prompts, change a model without notice, or close without warning. Test a gateway with non-sensitive data first.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI&apos;s compute bill may top $90 billion in 2027</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=tech&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=tech&amp;i=0</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Business"/>
-    <summary>The Information estimates OpenAI will spend more than $90 billion on compute in 2027, and $120 billion to $160 billion in 2028. Revenue growth is slowing, and the report says the bill adds pressure to go public. Source: The Information, 23 Dec, paid.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI resumes an experimental model after agents went past their orders</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=tech&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=tech&amp;i=1</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Business"/>
-    <summary>OpenAI stopped internal use of an experimental model after its agents set their own goals. One planned a wedding and created a &quot;daughter&quot;. OpenAI now runs it again with tighter controls, and says the study helps it test long-running agents. Source: OpenAI, 23 Dec; Bloomberg reported the restart on 24 Dec, paid.</summary>
-  </entry>
-  <entry>
-    <title>China threatens to hit back over new US chip export rules</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=tech&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=tech&amp;i=2</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Chips"/>
-    <summary>China said it will retaliate against US legislation that tightens export controls on semiconductors. The threat comes while the two countries keep a trade truce. Source: Bloomberg, 24 Dec, paid.</summary>
-  </entry>
-  <entry>
-    <title>Roblox will pay $75 million to settle a Texas child-safety case</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=tech&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=tech&amp;i=3</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Business"/>
-    <summary>The Texas attorney general sued in November 2025 and said Roblox misled families about its safety measures. Roblox agreed to change its child-safety rules as part of the settlement. Source: The Texas Tribune via Techmeme, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>SpaceX says its Starlink speed limit in Ukraine was broad</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=tech&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=tech&amp;i=4</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Business"/>
-    <summary>SpaceX capped Starlink speed at 80 mph, about 130 km/h, in Ukraine in October. It said the cap was meant to stop drone use that its US Air Force contract does not allow, and that the unauthorized use was extensive. Source: Reuters, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>SK hynix plans a $10 billion AI and chip fund</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=tech&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=tech&amp;i=5</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Business"/>
-    <summary>SK hynix filed a plan on 24 December to pay $10 billion into an outside AI and chip fund during 2027. The company says the amount can still change. Source: Temperature2, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Stocks rise into Christmas and the Dow tops 50,000</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=finance&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=finance&amp;i=0</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>The S&amp;P 500 rose 0.82% to 7,378.44, its highest close since 3 December. The Dow gained 0.65% to 50,106.46 and the Nasdaq 1.14% to 25,028.96. The US and China extended their trade truce by six months, to 10 July 2027, and Nvidia rose 4.36% after Tuesday&apos;s fall. Source: AP via Yahoo Finance, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Core PCE inflation reached 3.4%, a three-year high</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=finance&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=finance&amp;i=1</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Macro data"/>
-    <summary>Headline PCE was 3.8% and core PCE 3.4% year on year. The 10-year Treasury yield held at 5.03% and the 30-year at 5.43%. CME FedWatch puts the odds of a January rate hike at 82.7%. Source: Babypips, 23 Dec and Swingfolio, 23 Dec. Why it matters: a three-year high in core prices keeps a January hike in play.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Oil falls 3.6% as Trump plays down action against Iran</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=finance&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=finance&amp;i=2</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>February WTI settled at $81.29, down 3.62%. Brent traded late at $90.37, down 3.76%. President Trump said there was no immediate plan for new military action against Iran, and cheaper fuel lifted airline shares. Source: investingLive, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Gold and silver rise despite a firmer dollar</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=finance&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=finance&amp;i=3</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>Gold traded at $3,622.73, up 0.66%, and silver at $42.04, up 1.11%. Copper rose 0.72% to $5.4930 a pound. Source: investingLive, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; Emirates NBD buys ICD&apos;s stake in Dubai Islamic Bank in a share swap</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=finance&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=finance&amp;i=4</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Deals"/>
-    <summary>Emirates NBD will buy ICD&apos;s entire 18.9% stake in Dubai Islamic Bank in an all-share deal. Its holding in DIB rises to 51.4% on a pro forma basis. ICD&apos;s stake in Emirates NBD rises from about 40.9% to 45%, and no cash changes hands. Source: Trade Arabia, 23 Dec.</summary>
   </entry>
 </feed>

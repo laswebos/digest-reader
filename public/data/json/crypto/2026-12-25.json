@@ -1,0 +1,99 @@
+{
+ "topic": "crypto",
+ "date": "2026-12-25",
+ "title": "Crypto digest — 25 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-25&topic=crypto",
+ "source": "/data/crypto/2026-12-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin trades near $49,600 and Ether near $1,571, but fear stays extreme",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin was up 5.0% over 24 hours at $49,574, and Ether up 2.4% at $1,570.73. The Fear and Greed Index read 15, still Extreme Fear, up from 13 on 24 December and 10 on 23 December. Zcash rose 14.9% to $814.98. Source: [CoinDesk.cc, 25 Dec](https://coindesk.cc/story/2026/12/bitcoin-ether-rise-fear-stays-extreme)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Shorts took most of $118 million of reported liquidations",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "In the 24 hours to 07:00 UTC on 24 December, exchanges reported $118 million of liquidations, $63.4 million of them shorts. Bitcoin took $35.7 million and Ether $23.3 million. Open interest across 977 markets was $48.56 billion, up 2.12%. Source: [Chart Evidence, 24 Dec](https://chartevidence.com/brief/2026-12-24)."
+  },
+  {
+   "idx": 2,
+   "title": "World > A Butter Network exploit drains about $3.2 million from 179 wallets",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Attackers took about $2.8 million on Ethereum, BNB Smart Chain, Arbitrum and Base, and another $372,000 on TRON, mostly in USDT. Butter Network asked users to revoke the permissions they had granted. Source: [The Crypto Basic, 24 Dec](https://thecryptobasic.com/2026/12/24/tcb-daily-edition-what-happened-in-crypto-on-december-24-2026)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Sberbank puts Bitcoin and Ether trading inside its banking app",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Customers of Russia's largest bank can buy and sell Bitcoin and Ether for roubles on the Android and web versions of Sberbank Online. The bank announced it on Thursday. Source: [Cointelegraph, 24 Dec](https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Ethereum developers plan a broad protocol rebuild over quantum and AI risk",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "The plan cites quantum computing and artificial intelligence as the main threats to the network. Ether is up 14.26% over seven days, while US spot Ether funds lost $13.7 million on 23 December. Source: [CMC, 24 Dec](https://cmc.io/stories/967/ethereum-outlines-broad-protocol-rebuild-citing-quantum-and)."
+  },
+  {
+   "idx": 5,
+   "title": "World > The US Treasury sets reserve and disclosure rules for state-licensed stablecoin issuers",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The rules cover reserves, redemptions and disclosures. In France, BoursoBank and Fortuneo won permission to receive and transmit customer crypto orders under MiCA. Source: [Decentronist, 25 Dec](https://decentronist.com/2026/12/25/us-treasury-issues-rules-for-state-licensed-stablecoin-issuers-two-french-banks-gain-crypto-order-permissions)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > VARA ends the year with 64 licences and quantum risk on its list",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Dubai's crypto regulator gave out 23 licences in 2026, out of 64 in total, and did not signal rule changes after a breach. It said powerful quantum computers could one day break the digital signatures that authorise transactions, and that the timing is uncertain. Source: [Gulf News, 24 Dec](https://gulfnews.com/business/crash-heist-quantum-fears-vara-readies-for-2027-1.500793790)."
+  },
+  {
+   "idx": 7,
+   "title": "MENA > VARA tightens cyber-incident reporting to 72 hours",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Licensed firms must report a material cyber incident within 72 hours of detection, test their recovery plans, control access to internet-connected wallets, and hold one-to-one reserves checked by independent auditors. Source: [Scooped, 24 Dec](https://uae.scooped.me/alert/vara-tightens-cyber-incident-reporting-rules-to-72-hours-1c703328)."
+  },
+  {
+   "idx": 8,
+   "title": "MENA > USD1 stays on Abu Dhabi's stablecoin list as UAE-linked investors leave World Liberty",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The token keeps its place on the ADGM list, the Associated Press reported, after UAE-affiliated investors exited the firm behind it. Source: [bitcoin.ae, 24 Dec](https://bitcoin.ae/news/usd1-stays-on-adgm-list-as-uae-investors-exit-world-liberty/)."
+  }
+ ]
+}
