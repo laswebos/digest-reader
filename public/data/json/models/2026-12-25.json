@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-12-25",
+ "title": "AI models and offers digest — 25 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-25&topic=models",
+ "source": "/data/models/2026-12-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Devin is free for 30 days for anyone with a ChatGPT plan",
+   "section": "",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "The offer gives 30 days of Devin, $200 of Devin Cloud credit and no card. You connect a ChatGPT Go, Plus, Pro or Business plan; the Free plan does not work. Redeem by 3 January 2027. Source: [Devin pricing page, 24 Dec](https://devin.ai/pricing)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Tencent puts Hy4.1 flash on Hugging Face with open weights and a 1M-token context",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Hy4.1 flash is a multimodal mixture-of-experts model with 220 billion total parameters and 12 billion active per token. Tencent reports 74.9% on OSWorld 2.1, up 6.8 points on Hy4 flash, and says the API price does not change. The BF16 weights come as 132 shards. Source: [Hugging Face, 24 Dec](https://huggingface.co/tencent/Hy4.1-flash)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > SenseNova Decision 4B returns JSON answers, not text",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The 4B model takes text, an image or one video and returns probabilities, a true-or-false score, an ordinal score, a bounding box or event times. It is Apache-2.0, and GGUF Q8 and Q4 files went up on 24 December. Source: [NewAIToolsToday, 24 Dec](https://newaitoolstoday.com/today)."
+  },
+  {
+   "idx": 3,
+   "title": "Free models and free tiers > Two free plans moved their end dates on 24 December",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Google's Gemini student page shows the free year of Google AI Pro again, with a redeem date of 31 December 2026. ElevenLabs moved the $1 first month on Starter from 29 December to 12 January 2027; its Free plan keeps 10,000 credits a month. Source: [Which Free AI, 24 Dec](https://whichfreeai.com/changelog)."
+  },
+  {
+   "idx": 4,
+   "title": "Discounts and price comparisons > DeepSeek V4.1 Flash 1214 cuts output price by 76%",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Output fell from $0.460 to $0.100 for a million tokens, and input from $0.034 to $0.020. Tencent's Hy4 flash halved to $0.035 input and $0.141 output. Kimi K3.1 Pro cut output 10% to $8.00 and raised input to $0.300. Scaledown added Toolcall Fast at $0.040 input with no output charge and a 100K context. Source: [InfKey price log, 24 Dec](https://infkey.com/changes/2026-12-24)."
+  }
+ ]
+}

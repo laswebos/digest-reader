@@ -71,6 +71,51 @@
     <summary>Since OpenAI shipped Sound on 23 Dec, users report that GPT-6.3 Astra, GPT-6.2 Astra and GPT-6.2 Sol will not write MIDI files, notation or DAW projects, and say their rules allow music only through the Sound tool. Turning Sound off does not lift the block. Source: GitHub issue, 24 Dec. Why it matters: game audio and music scripts in a Codex session now fail; test it or use another model.</summary>
   </entry>
   <entry>
+    <title>Devin is free for 30 days for anyone with a ChatGPT plan</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=0</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Ending soon"/>
+    <summary>The offer gives 30 days of Devin, $200 of Devin Cloud credit and no card. You connect a ChatGPT Go, Plus, Pro or Business plan; the Free plan does not work. Redeem by 3 January 2027. Source: Devin pricing page, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>New models and updates &gt; Tencent puts Hy4.1 flash on Hugging Face with open weights and a 1M-token context</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=1</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="New model"/>
+    <summary>Hy4.1 flash is a multimodal mixture-of-experts model with 220 billion total parameters and 12 billion active per token. Tencent reports 74.9% on OSWorld 2.1, up 6.8 points on Hy4 flash, and says the API price does not change. The BF16 weights come as 132 shards. Source: Hugging Face, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>New models and updates &gt; SenseNova Decision 4B returns JSON answers, not text</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=2</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="New model"/>
+    <summary>The 4B model takes text, an image or one video and returns probabilities, a true-or-false score, an ordinal score, a bounding box or event times. It is Apache-2.0, and GGUF Q8 and Q4 files went up on 24 December. Source: NewAIToolsToday, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Free models and free tiers &gt; Two free plans moved their end dates on 24 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=3</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>Google&apos;s Gemini student page shows the free year of Google AI Pro again, with a redeem date of 31 December 2026. ElevenLabs moved the $1 first month on Starter from 29 December to 12 January 2027; its Free plan keeps 10,000 credits a month. Source: Which Free AI, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Discounts and price comparisons &gt; DeepSeek V4.1 Flash 1214 cuts output price by 76%</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=4</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Price cut"/>
+    <summary>Output fell from $0.460 to $0.100 for a million tokens, and input from $0.034 to $0.020. Tencent&apos;s Hy4 flash halved to $0.035 input and $0.141 output. Kimi K3.1 Pro cut output 10% to $8.00 and raised input to $0.300. Scaledown added Toolcall Fast at $0.040 input with no output charge and a 100K context. Source: InfKey price log, 24 Dec.</summary>
+  </entry>
+  <entry>
     <title>World &gt; Wall Street closes at a six-week high and books a second weekly gain</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=finance&amp;i=0"/>
     <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=finance&amp;i=0</id>
@@ -150,6 +195,60 @@
     <category term="finance"/>
     <category term="Deals"/>
     <summary>The Saudi developer will build in Riyadh&apos;s freehold zone for foreign buyers. The land purchase is worth SAR 395 million. Source: Argaam, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Hedge funds &gt; Morgan Stanley: the industry returns 2.2% for the year and enters 2027 defensive</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=investments&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=investments&amp;i=0</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Performance"/>
+    <summary>First-half alpha gains were given back in the second half. Seven memory-chip stocks were over 12% of global hedge fund net exposure at the end of June and 2.6% by mid-December, a cut of about four-fifths. Hyperscalers and the Magnificent Seven kept about three-quarters of their positions. Source: BlockBeats, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Hedge funds &gt; Redemption notices reach their 2026 high in December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=investments&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=investments&amp;i=1</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Allocation"/>
+    <summary>The SS&amp;C GlobeOp Forward Redemption Indicator rose to 2.73% from 2.31% in November, a second monthly increase. The 2026 low was 1.26% in April. Source: HedgeCo, 23 Dec.</summary>
+  </entry>
+  <entry>
+    <title>CTAs &gt; Leveraged funds double their net short in the S&amp;P 500 in five days</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=investments&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=investments&amp;i=2</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Allocation"/>
+    <summary>Leveraged funds held a net short of 360,673 S&amp;P 500 contracts on 21 December, against 154,565 on 16 December. About 70% of the move came from expiring longs; gross shorts rose by 60,805 to 492,559, the most since 13 October. Source: COT Insight, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>CTAs &gt; A royal family office backs a $500 million systematic platform in Abu Dhabi</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=investments&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=investments&amp;i=3</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Launch or closure"/>
+    <summary>KSH, the asset arm of a royal family office, and Berkeley Street Capital announced the ADGM-domiciled venture on 22 December. The $500 million is a target to be raised over several closings, not committed capital. Source: Boundary Advisors briefing, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Family offices &gt; Most family offices hold hedge funds, and more than half plan to add</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=investments&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=investments&amp;i=4</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Allocation"/>
+    <summary>US hedge funds held $2.3 trillion at the end of September, a third more than two years earlier, the Federal Reserve says. An AIMA and Marex survey of 78 family offices, which look after about $74 billion, found 72% already invest in hedge funds and more than half plan to add in the next year. Source: PiQ Markets, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Family offices &gt; Only 30% of Asia-Pacific family offices have a written legacy plan</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=investments&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=investments&amp;i=5</id>
+    <updated>2026-12-25T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="People"/>
+    <summary>Schroders Wealth Management asked 60 senior family office decision-makers. Most discuss succession, and 77% hold trusts and 67% have wills, but the pieces often sit apart from one strategy. Source: Palm Beach Times, 24 Dec.</summary>
   </entry>
   <entry>
     <title>GeekMagic SmallTV Pro &gt; smalltv-mod 3.24.0 frees about 6 KB of memory on ESP8266 boards</title>
@@ -447,104 +546,5 @@
     <category term="finance"/>
     <category term="Deals"/>
     <summary>Emirates NBD will buy ICD&apos;s entire 18.9% stake in Dubai Islamic Bank in an all-share deal. Its holding in DIB rises to 51.4% on a pro forma basis. ICD&apos;s stake in Emirates NBD rises from about 40.9% to 45%, and no cash changes hands. Source: Trade Arabia, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; UAE banks lose large-exposure relief on 31 December</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=finance&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=finance&amp;i=5</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Regulation"/>
-    <summary>The Central Bank of the UAE ends its transitional relief for older large exposures on 31 December. The deduction falls from 25% to zero, so every qualifying exposure counts in full. Exposure to one borrower or group is capped at 25% of Tier 1 capital. Source: UECN, 23 Dec, citing Emirates 24|7. Why it matters: some bank balance sheets face a tighter limit from 1 January.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; Gulf markets slip as rate worries weigh</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=finance&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=finance&amp;i=6</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>Saudi Arabia&apos;s Tadawul All Share Index closed 0.52% lower at 9,838.70, on turnover of SAR 2.15 billion. Abu Dhabi&apos;s ADX fell 0.31% to 10,113.07 and Dubai&apos;s DFM 0.10% to 6,824.08. Source: Arab News, 23 Dec and Aletihad, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; Saudi cabinet approves a Citibank branch licence</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=finance&amp;i=7"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=finance&amp;i=7</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Deals"/>
-    <summary>The Saudi Cabinet approved a licence for Citibank to open a branch in the kingdom. Source: Arab News, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Hedge funds &gt; Abu Dhabi opens a $500 million systematic hedge fund platform</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=investments&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=investments&amp;i=0</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Allocation"/>
-    <summary>KSH Investments and Berkeley Street Capital set up an ADGM fund that targets $500 million from institutions. KSH, the manager for the private department of Sheikh Mohammed Bin Khalid Al Nahyan, is the anchor investor. Berkeley runs the strategy and research, and Reem Partners manages the fund. Source: Hedgeweek, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Hedge funds &gt; Elliott studies a £1.5 billion bid for cinema chain Vue</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=investments&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=investments&amp;i=1</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Allocation"/>
-    <summary>Elliott Management is weighing a £1.5 billion bid for Vue, the cinema operator. Source: Hedgeweek, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Hedge funds &gt; Vista Capital turns to XP Asset after a 46% loss</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=investments&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=investments&amp;i=2</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Performance"/>
-    <summary>Brazil&apos;s Vista Capital agreed a strategic partnership with XP Asset Management after its flagship multi-strategy fund lost about 46% in 2026. Vista&apos;s main funds will put their money into XP Global Hedge from 2027. Source: Hedgeweek, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>CTAs &gt; Leveraged funds double their short bet on US stocks</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=investments&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=investments&amp;i=3</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Allocation"/>
-    <summary>Through Monday, leveraged funds sold 149,000 E-mini S&amp;P 500 long contracts and added 40,000 shorts. Their net short more than doubled, to 362,000 contracts from 173,000. They also added 98,000 new 10-year note shorts, lifting that net short to 2.67 million contracts. Source: Lakefront Futures, CFTC data, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Family offices &gt; Kudu names Chris Shin as chief executive</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=investments&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=investments&amp;i=4</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="People"/>
-    <summary>Chris Shin becomes chief executive on 1 January 2027 and keeps his co-chief investment role with Rob Jakacki. Susannah Apuzzo becomes chief operating officer and chief compliance officer. Kudu has stakes in 34 managers whose firms invest about $166 billion. Source: Family Wealth Report, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Family offices &gt; Jersey Finance takes its family office pitch to US families</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=investments&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=investments&amp;i=5</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Allocation"/>
-    <summary>Jersey Finance held events in Miami this month to win US family office and private wealth business. Its Americas lead said more talks are now about complex international structures and tokenized assets. Source: Family Wealth Report, 21 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Bitcoin holds $47,000 after a 9.7% week</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=crypto&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=crypto&amp;i=0</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Markets"/>
-    <summary>The total crypto market value was $1.72 trillion at 04:00 UTC, down 0.69% in a day. Bitcoin traded at $47,083, up 9.7% in seven days, and held 54.8% of the market. Ether traded at $1,528, up 16.0% in a week. The Fear and Greed Index read 13, still Extreme Fear. Source: The Daily Coins, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; About $9 billion of options expire over Christmas</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=crypto&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=crypto&amp;i=1</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Markets"/>
-    <summary>Roughly $9 billion in crypto options expire during the Christmas period. Bitcoin stayed just under $47,000 before the expiry, and year-end portfolio rebalancing added caution. Venice Token rose 12.31% to lead the top 100 coins, and CC fell 7.65%. Source: CryptoCompass (IT Times), 24 Dec.</summary>
   </entry>
 </feed>

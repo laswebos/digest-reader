@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-25T05:07:40.163Z",
+ "stamp": "2026-12-25T05:14:40.904Z",
  "generated": "2026-12-25",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,9 +8,9 @@
   "last": "2026-12-25",
   "daily": 25
  },
- "files": 226,
- "items": 1141,
- "digests": 226,
+ "files": 228,
+ "items": 1152,
+ "digests": 228,
  "sections": 15,
  "categories": [
   {
@@ -47,11 +47,11 @@
   },
   {
    "name": "New model",
-   "count": 31
+   "count": 33
   },
   {
    "name": "Allocation",
-   "count": 27
+   "count": 30
   },
   {
    "name": "Institutional",
@@ -59,7 +59,7 @@
   },
   {
    "name": "Price cut",
-   "count": 18
+   "count": 19
   },
   {
    "name": "Fix",
@@ -78,6 +78,10 @@
    "count": 17
   },
   {
+   "name": "Performance",
+   "count": 17
+  },
+  {
    "name": "Breaking change",
    "count": 16
   },
@@ -86,12 +90,8 @@
    "count": 16
   },
   {
-   "name": "Performance",
-   "count": 16
-  },
-  {
    "name": "Free tier",
-   "count": 13
+   "count": 14
   },
   {
    "name": "Tech and upgrades",
@@ -111,7 +111,7 @@
   },
   {
    "name": "Launch or closure",
-   "count": 10
+   "count": 11
   },
   {
    "name": "Hacks",
@@ -127,11 +127,11 @@
   },
   {
    "name": "People",
-   "count": 5
+   "count": 6
   },
   {
    "name": "Ending soon",
-   "count": 4
+   "count": 5
   },
   {
    "name": "Data",
@@ -173,11 +173,11 @@
    "id": "models",
    "label": "AI models and offers",
    "weekly": false,
-   "days": 22,
-   "items": 88,
+   "days": 23,
+   "items": 93,
    "first": "2026-12-01",
-   "last": "2026-12-24",
-   "md": 22
+   "last": "2026-12-25",
+   "md": 23
   },
   {
    "id": "tech",
@@ -203,11 +203,11 @@
    "id": "investments",
    "label": "Investments",
    "weekly": false,
-   "days": 23,
-   "items": 86,
+   "days": 24,
+   "items": 92,
    "first": "2026-12-01",
-   "last": "2026-12-24",
-   "md": 23
+   "last": "2026-12-25",
+   "md": 24
   },
   {
    "id": "crypto",
@@ -393,8 +393,8 @@
   },
   {
    "date": "2026-12-25",
-   "topics": 4,
-   "items": 23
+   "topics": 6,
+   "items": 34
   }
  ],
  "feed": {
