@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HT project digest — 25 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>HT project digest — 25 Dec 2026</h1>
+<p>News for the HT platform: Binance futures, Bybit spot, the WordPress dashboards, the Flutter app and UAE rules.</p>
+<h3>1. <span class="cat">Breaking change</span> Bybit adds isPLP and speedBumpMs to order and instrument responses</h3>
+<p>The 24 December V5 changelog adds an isPLP field to order history and open and closed orders, and isPlp to the private order stream. Get Instruments Info and Get Account Instruments Info also return isPLP and speedBumpMs. Source: <a href="https://github.com/bybit-exchange/docs/blob/master/docs/changelog/v5.mdx">Bybit V5 changelog, 24 Dec</a>. What it means for HT: if any dashboard parses orders by field position or with a strict schema, accept the new fields before the next copy-trading run.</p>
+<h3>2. <span class="cat">Breaking change</span> PHP 8.2 stops getting security fixes on 31 December</h3>
+<p>After that date the PHP project will not patch holes in PHP 8.2, and some plugins already dropped it. Sites keep working, but they stay exposed. Source: <a href="https://www.phpweekly.com/archive/2026-12-24.html">PHP Weekly, 24 Dec</a>. What it means for HT: move the WordPress and PHP dashboards to PHP 8.3 or later before 1 January.</p>
+<h3>3. <span class="cat">Security</span> Attack code for four WordPress plugins is due out today</h3>
+<p>Public exploit code is expected on 25 December for flaws in WP Time Capsule below 1.22.30, Send PDF for Contact Form 7 below 1.0.3.13, WooCommerce Live Preview below 3.0.0 and PasswordFree below 1.1.8. Popup Maker, Kubio, Essential Addons, WP User Frontend and WP Rocket are already under attack. Source: <a href="https://geekspark.in/blog/wordpress-vulnerability-december-2026">GeekSpark, 24 Dec</a>. What it means for HT: update these plugins now, then check the admin users and the access logs.</p>
+<h3>4. <span class="cat">Security</span> eCommerce Product Catalog 3.7.1 closes a login-free SQL injection</h3>
+<p>Versions up to 3.7.0 let an unauthenticated visitor inject SQL through query_vars (CVE-2026-151991, CVSS 7.5). The same release fixes a stored cross-site scripting flaw for author-level users. Source: <a href="https://rescuephp.com/news/ecommerce-product-catalog-3-7-1-cve-2026-151991-cve-2026-151684-xss">RescuePHP, 24 Dec</a>. What it means for HT: update the plugin on any dashboard that runs it, or remove it.</p>
+<h2 class="plain">What to watch next</h2>
+<p class="note">Bybit's new fields meet your parsers on the next run; run one copy-trading cycle in test mode first. Then do the PHP upgrade before 31 December.</p>
+<h2 class="plain">Notes</h2>
+<p class="note">Source check: the Binance USDⓈ-M futures changelog, Binance announcements, VARA, DFSA, the UAE Federal Tax Authority, the Ministry of Finance, WordPress News and Flutter release notes had nothing new since the last digest. The Binance tick-size notice from 23 December and the margin-tier change for 26 December were already covered.</p>
+</body></html>

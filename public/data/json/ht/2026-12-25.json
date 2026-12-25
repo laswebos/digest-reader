@@ -1,0 +1,49 @@
+{
+ "topic": "ht",
+ "date": "2026-12-25",
+ "title": "HT project digest — 25 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-25&topic=ht",
+ "source": "/data/ht/2026-12-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit adds isPLP and speedBumpMs to order and instrument responses",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The 24 December V5 changelog adds an isPLP field to order history and open and closed orders, and isPlp to the private order stream. Get Instruments Info and Get Account Instruments Info also return isPLP and speedBumpMs. Source: [Bybit V5 changelog, 24 Dec](https://github.com/bybit-exchange/docs/blob/master/docs/changelog/v5.mdx). What it means for HT: if any dashboard parses orders by field position or with a strict schema, accept the new fields before the next copy-trading run."
+  },
+  {
+   "idx": 1,
+   "title": "PHP 8.2 stops getting security fixes on 31 December",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "After that date the PHP project will not patch holes in PHP 8.2, and some plugins already dropped it. Sites keep working, but they stay exposed. Source: [PHP Weekly, 24 Dec](https://www.phpweekly.com/archive/2026-12-24.html). What it means for HT: move the WordPress and PHP dashboards to PHP 8.3 or later before 1 January."
+  },
+  {
+   "idx": 2,
+   "title": "Attack code for four WordPress plugins is due out today",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Public exploit code is expected on 25 December for flaws in WP Time Capsule below 1.22.30, Send PDF for Contact Form 7 below 1.0.3.13, WooCommerce Live Preview below 3.0.0 and PasswordFree below 1.1.8. Popup Maker, Kubio, Essential Addons, WP User Frontend and WP Rocket are already under attack. Source: [GeekSpark, 24 Dec](https://geekspark.in/blog/wordpress-vulnerability-december-2026). What it means for HT: update these plugins now, then check the admin users and the access logs."
+  },
+  {
+   "idx": 3,
+   "title": "eCommerce Product Catalog 3.7.1 closes a login-free SQL injection",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Versions up to 3.7.0 let an unauthenticated visitor inject SQL through query_vars (CVE-2026-151991, CVSS 7.5). The same release fixes a stored cross-site scripting flaw for author-level users. Source: [RescuePHP, 24 Dec](https://rescuephp.com/news/ecommerce-product-catalog-3-7-1-cve-2026-151991-cve-2026-151684-xss). What it means for HT: update the plugin on any dashboard that runs it, or remove it."
+  }
+ ]
+}
