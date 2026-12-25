@@ -22,7 +22,7 @@ Owner: Buffy (the assistant in LasWebos's chat). The site is built and maintaine
 Every HTML file starts with the same head: doctype, `html lang="en"`, utf-8 and viewport meta, title, and the same inline `<style>` block with light and dark rules. The structure is strict on purpose so the site never has to guess.
 
 - `<h1>`: digest title, for example "Crypto digest — 21 Dec 2026".
-- `<h2>`: a section name only, with no number and no other text. Examples: World, MENA, Echo Show 5, Echo Show 8, Echo Shows, Keenetic, Xpenology, GeekMagic SmallTV Pro, Yandex Station, Open and uncensored models, third-party gateways. A section can have no items; then one `<p class="note">` under it says so ("No new ... today.").
+- `<h2>`: a section name only, with no number and no other text. Examples: World, MENA, Echo Show 5, Echo Show 8, Echo Show 5 and 8, Echo Shows, Keenetic, Xpenology, GeekMagic SmallTV Pro, Yandex Station, Fitbit Air, Open and uncensored models, third-party gateways. The joined hardware heading "Echo Show 5 and 8" is allowed when both Echo Shows share one note. A section can have no items; then one `<p class="note">` under it says so ("No new ... today.").
 - `<h3>`: one item. Optional number "1. " (restarts in each section, or runs through the digest when there are no sections), then optional category labels `<span class="cat">Label</span>` (no colon inside the label text), then the item title. Example:
   `<h3>1. <span class="cat">Paper</span> Volatility scaling cuts momentum crashes</h3>`
   The `<p>` after it holds the text, the source link and the italic "Why it matters" line.

@@ -74,7 +74,8 @@ Google Doc — только копия для чтения, источником
 
 ## My hardware
 
-- Разделы по устройствам: Echo Show 5, Echo Show 8, Echo Shows, Keenetic, Xpenology, GeekMagic SmallTV Pro, Yandex Station.
+- Разделы по устройствам: Echo Show 5, Echo Show 8, Echo Show 5 and 8, Echo Shows, Keenetic, Xpenology, GeekMagic SmallTV Pro, Yandex Station, Fitbit Air.
+- Заголовок Echo Show 5 and 8 разрешён: его пишут, когда у обеих моделей Echo Show одна общая заметка.
 - Категории: Firmware, Fix, Breaking change, Unlock critical, Breach, Game changer.
 - Служебные заголовки: Nothing new, What to watch next.
 
