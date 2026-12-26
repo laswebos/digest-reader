@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-11-17",
+ "title": "Algo trading digest — 17 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-17&topic=algo",
+ "source": "/data/algo/2026-11-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Code and libraries for algo trading > CCXT 4.5.93 drops BydFi and speeds up compiled builds",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release removes BydFi after a delist and reduces runtime helper calls in the Go, Java, C# and Rust builds by compiling TypeScript source directly. Market flags become definite booleans. Source: [CCXT v4.5.93, 17 Nov](https://github.com/ccxt/ccxt/releases/tag/v4.5.93)."
+  },
+  {
+   "idx": 1,
+   "title": "Crypto market structure and quant research > The crypto basis trade compresses and shifts to equity perps",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Coin Metrics says BTC perp funding and the 30-day futures basis fell from 20-40% annualised in early 2024 to about 3-5% in 2026. Equity perps average about 11% annualised funding against about 3% for the top crypto perps. Source: [Coin Metrics, 17 Nov](https://coinmetrics.substack.com/p/following-the-funding-the-shift-towards)."
+  },
+  {
+   "idx": 2,
+   "title": "Crypto market structure and quant research > Capitulation losses meet a buyer block between $62K and $66K",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Glassnode says the week's crash pushed realised losses to capitulation levels and flushed leverage. Price holds the block of recent buyers between $62K and $66K, with the largest bids since August at $60K and below. Source: [Glassnode, 17 Nov](https://research.glassnode.com/the-week-onchain-week-46-2026)."
+  }
+ ]
+}

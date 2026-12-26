@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-11-13",
+ "title": "Algo trading digest — 13 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-13&topic=algo",
+ "source": "/data/algo/2026-11-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Audit finds most LLM trading papers ignore costs",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A pre-registered audit of 91 LLM trading papers finds that 51% of the 75 papers with a trading test deduct no trading costs and only 9% model costs from data. The median test window is 12 months, and a quarter are six months or shorter. Source: [arXiv 2611.18934, 13 Nov](https://arxiv.org/abs/2611.18934)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > FinPanel picks a different cast of trader agents for each stock",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "FinPanel selects a panel of named trader personas for each stock from a direction-blind statistical sketch, asks each for an independent daily call, and has a manager commit the trade. Source: [arXiv 2611.18150, 13 Nov](https://arxiv.org/abs/2611.18150)."
+  },
+  {
+   "idx": 2,
+   "title": "Research and strategy ideas > Is the illiquidity premium a short-selling measurement problem?",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Larry Swedroe reviews Greg Leonard's August 2026 paper on the illiquidity premium. It argues that short-sale constraints and stock-borrowing costs shape how much of the premium investors can capture. Source: [Alpha Architect, 13 Nov](https://alphaarchitect.com/illiquidity-premium/)."
+  },
+  {
+   "idx": 3,
+   "title": "Crypto market structure and quant research > Hilbert's bitcoin fund adds an Enigma stat-arb sleeve",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Hilbert's Basis+ Fund allocated 5% of BTC AUM to Enigma Stat Arb, a bitcoin-denominated statistical arbitrage strategy that takes offsetting positions of equal size in stronger and weaker coins. Source: [Hilbert Group, 13 Nov](https://attachment.news.eu.nasdaq.com/a7706c5b5680fb29d257669a24cd0d725)."
+  }
+ ]
+}

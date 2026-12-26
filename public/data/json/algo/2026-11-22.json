@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-11-22",
+ "title": "Algo trading digest — 22 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-22&topic=algo",
+ "source": "/data/algo/2026-11-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > A fast Monte Carlo scheme for the rough Hawkes-Heston model",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper gives a discrete-time Monte Carlo algorithm for the rough Hawkes-Heston model based on a marked integer-valued autoregressive process, with a block FFT scheme for the excitation convolution. It proves convergence of European, Asian and barrier option prices. Source: [arXiv 2611.29565, 22 Nov](https://arxiv.org/abs/2611.29565)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Political orientation and stake size on Polymarket",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Using about 1.14 billion transactions from Polymarket, more than 3.1 million wallet addresses and 764,000 prediction events, the authors build a bipartite user-event network and study how political orientation relates to participation and investment concentration. Source: [arXiv 2611.29576, 22 Nov](https://arxiv.org/abs/2611.29576)."
+  },
+  {
+   "idx": 2,
+   "title": "Crypto market structure and quant research > Resting Kalshi orders were fair pooled, but one in six came with a break",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Pooled, 5,729 graded resting Kalshi fills won 79.7% against 79.5% expected from prices paid, or plus 0.17 cents a contract after fees. One fill in six arrived with a break and lost 9.40 cents while the rest made 2.16. Source: [Pondletter, 22 Nov](https://pondletter.com/kalshi-resting-orders-fill-when-wrong)."
+  }
+ ]
+}

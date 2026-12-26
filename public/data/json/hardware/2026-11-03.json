@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-03",
+ "title": "My hardware digest — 3 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-03&topic=hardware",
+ "source": "/data/hardware/2026-11-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > techo5 v1.6.23 lets you speak right after the wake word",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "With echo cancellation on, the microphones stay open while the wake sound plays. The build adds to-do and shopping lists, a private baby monitor link, your own sounds, separate voice and call volumes, and big text for pop-ups. Source: [techo5 v1.6.23, 3 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.23)."
+  },
+  {
+   "idx": 1,
+   "title": "Xpenology > TinyCore RedPill 1.4.6.4 restores DHCP after an incomplete saved IP setting",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "A blank saved static-IP entry could block DHCP gateway handling and leave the loader offline. The update removes unusable entries, returns to an empty list and renews a DHCP lease when the default route is missing. Source: [TinyCore RedPill v1.4.6.4, 3 Nov](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.6.4)."
+  }
+ ]
+}

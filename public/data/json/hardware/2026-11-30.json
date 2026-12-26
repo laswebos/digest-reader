@@ -1,0 +1,89 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-30",
+ "title": "My hardware digest — 30 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-30&topic=hardware",
+ "source": "/data/hardware/2026-11-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 5 > Kiosk Satellite cronos 2026.11.7 makes the nightly trim run once a night",
+   "section": "Echo Show 5",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Since the trim was turned on, it ran every 10 seconds from 3 AM to 4 AM, about 360 times a night. Android now schedules the next trim for 3 AM the next day. The guide also explains Android Private DNS. Source: [Kiosk Satellite cronos-2026.11.7, 30 Nov](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/cronos-2026.11.7)."
+  },
+  {
+   "idx": 1,
+   "title": "Echo Show 5 > Kiosk Satellite cronos 2026.11.8 stops update and charging sounds",
+   "section": "Echo Show 5",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Android no longer posts the app-updated notification that played a sound after every Kiosk Satellite update. The Show has no battery, so the charging sound is off; Settings can turn it back on. Source: [Kiosk Satellite cronos-2026.11.8, 30 Nov](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/cronos-2026.11.8)."
+  },
+  {
+   "idx": 2,
+   "title": "Echo Show 8 > Kiosk Satellite athena 2026.11.5 makes the nightly trim run once a night",
+   "section": "Echo Show 8",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "The Echo Show 8 2nd gen build fixes the storage trim that ran every 10 seconds from 3 AM to 4 AM. The next trim is scheduled for 3 AM the next day. Source: [Kiosk Satellite athena-2026.11.5, 30 Nov](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/athena-2026.11.5)."
+  },
+  {
+   "idx": 3,
+   "title": "Echo Show 8 > Kiosk Satellite athena 2026.11.6 stops update and charging sounds",
+   "section": "Echo Show 8",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "The Show no longer plays a notification sound after each Kiosk Satellite update, and the charging sound is off because the Show has no battery. Source: [Kiosk Satellite athena-2026.11.6, 30 Nov](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/athena-2026.11.6)."
+  },
+  {
+   "idx": 4,
+   "title": "Echo Shows > techo5 v1.6.57 adds hotel and guest Wi-Fi sign-in from a phone",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "On a network with a sign-in page, the Show offers Sign in with your phone: it opens a short-lived Wi-Fi network shown by QR code, and the phone signs in. The setup page is translated, Now Playing gets a volume slider, and a Weather clock style is new. Source: [techo5 v1.6.57, 30 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.57)."
+  },
+  {
+   "idx": 5,
+   "title": "Keenetic > nfqws2-keenetic 1.4.1 expands DPI bypass strategies",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The update refreshes the default HTTP, TLS and MTProto strategies and raises switchable TLS/MTProto strategies to five. It adds a QUIC fallback with IP fragmentation, widens UDP strategies for Discord, STUN, WireGuard and DHT, and fixes exclusion handling and OpenWrt /tmp permissions. Source: [nfqws2-keenetic v1.4.1, 30 Nov](https://github.com/nfqws/nfqws2-keenetic/releases/tag/v1.4.1)."
+  },
+  {
+   "idx": 6,
+   "title": "Xpenology > Arc 4.2.13 fixes Intel I226 and File Station CIFS mounts",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Intel I226 (igc) works again on 5.10 platforms, drivers load in a fixed order and File Station CIFS mounts work with the custom kernel. DVA models finish setup again, and PAS7700 support is added in beta. Boot no longer hangs on a linked NIC with no address. Source: [Arc 4.2.13, 30 Nov](https://github.com/AuxXxilium/arc/releases/tag/4.2.13)."
+  },
+  {
+   "idx": 7,
+   "title": "Yandex Station > YSE confirms AirPlay 2.1.21 on four models and adds a Station-airplay option",
+   "section": "Yandex Station",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The wiki confirms AirPlay 2.1.21 installs on four stations and adds a Station-airplay receiver with the Luna panel, including model package choice and rollback. A new page covers Yandex Music with Full Music. Source: [YSE, 30 Nov](https://github.com/Marker284/yandex-station-extended/commit/591ec31679b228e85396dfdfa1e8e5be61a47d45), [YSE, 30 Nov](https://github.com/Marker284/yandex-station-extended/commit/2c8d72946478d247071c7dfe6a294306073059d1)."
+  }
+ ]
+}

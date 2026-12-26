@@ -1,0 +1,49 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-20",
+ "title": "My hardware digest — 20 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-20&topic=hardware",
+ "source": "/data/hardware/2026-11-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > KeeneticOS 5.1.10 fixes privilege escalation through command attributes",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The main-channel update fixes command attribute handling that could allow privilege escalation through program execution, and improves input parsing in configuration and commands. It also fixes a DHCP lease log error and a Wi-Fi roaming error. Source: [Keenetic Sprinter KN-3710 release notes, 20 Nov](https://support.keenetic.com/sprinter/kn-3710/en/146088-os-5-1.html#143458-keeneticos5-1-10), [Keenetic Giga KN-1011 release notes, 20 Nov](https://support.keenetic.ua/giga/kn-1011/en/146076-os-5-1.html#143439-keeneticos5-1-10)."
+  },
+  {
+   "idx": 1,
+   "title": "Xpenology > TinyCore RedPill 1.4.7.2 fixes an Alpine OpenSSH CVE and bundles iw",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "The loader requires OpenSSH 10.3_p1-r2 or later for both client and server to cover CVE-2026-123158. New Alpine images include the iw tool for offline Wi-Fi scanning with a supported adapter. Source: [TinyCore RedPill v1.4.7.2, 20 Nov](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.7.2)."
+  },
+  {
+   "idx": 2,
+   "title": "Xpenology > TinyCore RedPill 1.4.7.3 adds junior Wi-Fi setup and an Intel Mac USB fix",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The menu can scan for an access point or take an SSID and save WPA2 credentials for DSM junior. A guarded xHCI correction targets a known Intel MacBookPro11,1 controller state. Gen8 systems hide DSM models that need newer CPU features. Source: [TinyCore RedPill v1.4.7.3, 20 Nov](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.7.3)."
+  },
+  {
+   "idx": 3,
+   "title": "GeekMagic SmallTV Pro > smalltv-mod 3.10.0 reads list elements in theme data replies",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Spec 2 themes can read one element of a list, such as daily.temperature_2m_max.0 from Open-Meteo. A client that stops reading the theme list no longer holds up the web server. ESP32 HTTPS fetches no longer fail when TLS data arrives in more than one record. Source: [smalltv-mod v3.10.0, 20 Nov](https://github.com/giovi321/smalltv-mod/releases/tag/v3.10.0)."
+  }
+ ]
+}

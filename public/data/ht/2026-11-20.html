@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HT project digest — 20 Nov 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>HT project digest — 20 Nov 2026</h1>
+<p>Sources for the HT platform: Binance futures and spot, Bybit V5, the WordPress and PHP dashboards, the Flutter max-journal app, UAE rules and open-source bots.</p>
+<h3>1. <span class="cat">Breaking change</span> Bybit raises maximum order sizes on two USDT perpetuals</h3>
+<p>Bybit changed the maximum market and limit order size on SOXXUSDT and SNDKUSDT. On SOXXUSDT the market cap rises from 95 to 300 coins and the limit cap from 380 to 1,200. On SNDKUSDT the market cap rises from 400 to 3,200 and the limit cap from 1,600 to 12,800. Source: <a href="https://announcements.bybit.com/en/article/changes-of-max-order-size-for-usdt-perpetual-contracts-nov-20-2026--arte1da2b0316fa">Bybit, 20 Nov</a>.</p>
+<p><em>Why it matters for HT: Larger caps help big orders, but check the per-pair limit before sending one.</em></p>
+<h3>2. <span class="cat">Security</span> BuddyBoss Addons allows account takeover without a login</h3>
+<p>BuddyBoss Addons up to 1.2.1 has CVE-2026-80188, scored 9.8. The plugin accepts social login identity tokens without checking them, so an unauthenticated attacker can take over an existing account. Wordfence published the flaw on 20 November and lists a patched version. Source: <a href="https://www.wordfence.com/threat-intel/vulnerabilities/id/9cb4a3f2-af99-473d-b70e-1ea1afca23ff">Wordfence, 20 Nov</a>.</p>
+<p><em>Why it matters for HT: Check whether the dashboards use BuddyBoss; it is common on community sites.</em></p>
+</body></html>

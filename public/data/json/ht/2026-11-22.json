@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-11-22",
+ "title": "HT project digest — 22 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-22&topic=ht",
+ "source": "/data/ht/2026-11-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Someone backdoors six WP connect plugins before WordPress removes them",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "On 22 November an attacker pushed backdoored releases of six plugins from the developer WP connect: Air WP Sync 2.9.1 to 2.9.4, WP Sync for Notion 1.7.4, Add-on Brevo for Gravity Forms 2.6.3, Add-On for Contact Form 7 to Airtable 2.5.4, Add-On for Contact Form 7 to Notion 1.6.4 and Orders Sync to Airtable for WooCommerce 1.0.2. WordPress.org removed the releases, and the flaw is tracked as CVE-2026-135202. The plugins have more than 3,600 installs. Source: [Wordfence, 23 Nov](https://www.wordfence.com/blog/2026/11/supply-chain-compromise-backdoors-six-wp-connect-plugins-blocked-by-wordpress-orgs-release-hold); [The Hacker News, 25 Nov](https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html).\n\nWhy it matters for HT: If a dashboard installed one of these six, assume code ran and rebuild it."
+  }
+ ]
+}

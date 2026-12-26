@@ -1,0 +1,79 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-28",
+ "title": "Crypto digest — 28 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-28&topic=crypto",
+ "source": "/data/crypto/2026-11-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin slips 0.9% to $59,327 as Ether falls to $1,646",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $59,327, down 0.9%. Ethereum ended at $1,646, down 0.9%. The Fear and Greed Index read 10, Extreme Fear. Source: [CoinDesk.cc, 28 Nov](https://coindesk.cc/briefing/2026-11-28)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Bank of Japan official calls for stablecoins tied to central bank money",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Kazushige Kamiyama said stablecoin reserves need regulation and well-designed links to central bank money. He spoke at an IMF seminar and announced no new policy. Source: [CoinDesk.cc, 28 Nov](https://coindesk.cc/story/2026/11/boj-wants-stablecoins-linked-to-central-bank-money)."
+  },
+  {
+   "idx": 2,
+   "title": "World > New York court orders NovaTech founders to pay $1.37 billion",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "A default judgment holds Cynthia and Eddy Petion and their companies liable for a crypto scheme that targeted Haitian immigrant communities. Source: [CoinDesk.cc, 28 Nov](https://coindesk.cc/story/2026/11/new-york-wins-137-billion-judgment-against-novatech-crypto-ponzi-founders)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Binance to add 500 million USDC to SAFU and return 7,500 BTC",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Binance says both legs are internal transfers and no bitcoin will be sold on the market. It cited an unnamed regulatory requirement. Source: [CoinDesk.cc, 28 Nov](https://coindesk.cc/story/2026/11/binance-to-add-500-million-usdc-to-safu-move-7500-btc)."
+  },
+  {
+   "idx": 4,
+   "title": "World > XRP Ledger leads tokenized fund growth with a $1 billion daily rise",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Tokenized fund market value on the XRP Ledger rose close to $1 billion in 24 hours. Ceres Securities accounted for $984.7 million of cross-chain additions, per Token Terminal data. Source: [CoinDesk.cc, 28 Nov](https://coindesk.cc/story/2026/11/over-1-billion-in-24-hours-xrp-ledger-leads-tokenized-fund-market-growth)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Scintilla begins selling tokenised US hotel income tokens in Dubai",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Scintilla Network, licensed by VARA, began selling GRTX tokens tied to the revenue of specific US hotels on 27 November. Tickets start at $100,000 for qualified and institutional investors. Source: [bitcoin.ae, 28 Nov](https://bitcoin.ae/news/scintilla-sells-tokenised-us-hotel-income-in-dubai/)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Binance fully lifts the withdrawal suspension left by the October theft",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Binance said on 26 November that it had fully lifted the withdrawal suspension. Its ADGM companies answer to the FSRA, and it holds an ADGM court order to recover stolen assets. Source: [bitcoin.ae, 28 Nov](https://bitcoin.ae/news/binance-lifts-withdrawal-halt-as-abu-dhabi-case-nears-hearing/)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-11-07",
+ "title": "Algo trading digest — 07 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-07&topic=algo",
+ "source": "/data/algo/2026-11-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > LLM news readers may follow the price move they report",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors build a multi-agent trading system whose agents see only point-in-time stores and typed questions through Jev. They ask whether LLM judgments of web news track the event or follow the price move that the news reports. Source: [arXiv 2611.10414, 7 Nov](https://arxiv.org/abs/2611.10414)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Price-impact decay is not statistically identifiable",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper proves a no-go result: for diffusive prices, propagator estimation returns a fine-tuned, transient impact decay whether or not true impact decays. Asymptotic impact decay cannot be identified from propagator estimates. Source: [arXiv 2611.10574, 7 Nov](https://arxiv.org/abs/2611.10574)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > An options market maker trained on real S&P 500 option data",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A risk-sensitive reinforcement-learning hedge agent is trained in an empirical replay environment on S&P 500 option data from 1996 to 2017 and compared with delta hedging, simple hedge ratios and a simulated-market agent for tail-risk protection. Source: [arXiv 2611.10956, 7 Nov](https://arxiv.org/abs/2611.10956)."
+  }
+ ]
+}

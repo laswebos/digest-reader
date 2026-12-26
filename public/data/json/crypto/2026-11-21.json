@@ -1,0 +1,49 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-21",
+ "title": "Crypto digest — 21 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-21&topic=crypto",
+ "source": "/data/crypto/2026-11-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin rebounds 2.3% to $60,144 as Ether leads with 4.0%",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $60,144, up 2.3%. Ethereum ended at $1,683, up 4.0%. The Fear and Greed Index read 12, unchanged. Source: [CoinDesk.cc, 21 Nov](https://coindesk.cc/briefing/2026-11-21)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Crypto stocks slump as bitcoin hits a two-year low",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Strategy fell about 30% and Coinbase roughly 20% in a week. Bitcoin slid to its lowest since September 2024 amid a wider tech selloff. Source: [CoinDesk.cc, 21 Nov](https://coindesk.cc/story/2026/11/strategy-coinbase-shares-battered-as-bitcoin-price-hits-2-year-low-and-ai-stocks-bleed)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Bitcoin ETFs shed $582 million in a day as BTC falls below $62,000",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "US spot bitcoin ETFs lost about $582 million in a day. Reports cite Fed rate expectations and liquidations. Source: [CoinDesk.cc, 21 Nov](https://coindesk.cc/story/2026/11/bitcoin-etfs-shed-582m-in-a-day-as-btc-drops-below-62k)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Chainflip Ethereum vault drained of $4.86 million",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Chainflip's Ethereum vault lost an estimated $4.86 million. Trackers say a valid signature was used and funds went to Tornado Cash. Source: [CoinDesk.cc, 21 Nov](https://coindesk.cc/story/2026/11/chainflip-vault-loses-486m-in-eth-and-stablecoins)."
+  }
+ ]
+}

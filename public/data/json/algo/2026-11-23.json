@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-11-23",
+ "title": "Algo trading digest — 23 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-23&topic=algo",
+ "source": "/data/algo/2026-11-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > SEC freezes assets in a $560 million alleged FX algo Ponzi",
+   "section": "Industry and regulation",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "The SEC obtained a temporary restraining order on 18 November against Backward Hat Capital and others over an alleged Ponzi scheme. The complaint says they raised about $560 million from more than 2,000 investors for alleged algorithmic high-frequency FX trading and made more than $250 million in Ponzi-like payments. Source: [SEC, 23 Nov](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26694)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Do candlestick charts already contain the value of technical indicators?",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Using daily data for 1,707 Chinese A-share stocks from 2013 to 2025, the paper constructs about 3.36 million stock-window samples and tests whether trading volume and manually built technical indicators add economic value to OHLC candlestick charts in return prediction. Source: [arXiv 2611.30584, 23 Nov](https://arxiv.org/abs/2611.30584)."
+  },
+  {
+   "idx": 2,
+   "title": "Crypto market structure and quant research > Deribit postmortem: messaging overload caused the 20 November halt",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Deribit's 20 November outage came in two halts, starting at 16:09 UTC with trading back 25 minutes later and full derivatives restored by 22:21 UTC. It says a messaging-system overload triggered automatic halts and that this was not a security incident. Source: [Deribit, 23 Nov](https://insights.deribit.com/exchange-updates/a-postmortem-of-our-november-20-2026-derivatives-trading-outage)."
+  },
+  {
+   "idx": 3,
+   "title": "Crypto market structure and quant research > Bitcoin open interest falls to its lowest since early March",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Bitcoin traded near $63K after a weekly slide of about 6%. Futures open interest sits below its low band at its lowest since early March, and the 25-delta skew is at its highest since mid-July. Source: [Glassnode, 23 Nov](https://research.glassnode.com/btc-market-pulse-week-48-2026)."
+  }
+ ]
+}

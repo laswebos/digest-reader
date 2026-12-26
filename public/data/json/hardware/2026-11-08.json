@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-08",
+ "title": "My hardware digest — 8 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-08&topic=hardware",
+ "source": "/data/hardware/2026-11-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > techo5 v1.6.31 fixes wake words, calls and Home Assistant reconnects",
+   "section": "Echo Shows",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "This build fixes wake word handling when a wake sound does not play, call problems reported since the last builds, and a reconnection problem with Home Assistant. Source: [techo5 v1.6.31, 8 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.31)."
+  },
+  {
+   "idx": 1,
+   "title": "Echo Shows > techo5 v1.6.32 adds school and work Wi-Fi and play after a pause",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "New Wi-Fi setup covers school, college and work networks. Music Assistant can play after a pause, and a custom font covers scripts such as Khmer and Thai. Source: [techo5 v1.6.32, 8 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.32)."
+  }
+ ]
+}

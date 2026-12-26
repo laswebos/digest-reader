@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-17",
+ "title": "My hardware digest — 17 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-17&topic=hardware",
+ "source": "/data/hardware/2026-11-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > techo5 v1.6.44 records wake word takes for wakesmith",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "You can record 5 to 50 takes of your wake word and send them to wakesmith as training examples. The night clock shows the next alarm, and the screen follows your language. Source: [techo5 v1.6.44, 17 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.44)."
+  }
+ ]
+}

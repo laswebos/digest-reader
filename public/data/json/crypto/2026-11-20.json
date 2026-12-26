@@ -1,0 +1,69 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-20",
+ "title": "Crypto digest — 20 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-20&topic=crypto",
+ "source": "/data/crypto/2026-11-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin tumbles 5.1% to $58,783 and Ether falls 7.8%",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $58,783, down 5.1%. Ethereum ended at $1,619, down 7.8%. The Fear and Greed Index read 12, up from 10. Source: [CoinDesk.cc, 20 Nov](https://coindesk.cc/briefing/2026-11-20)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Wrapped Monero token XMR1 collapses 99.8% after a $13 million sale",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "A deployer-linked wallet moved about 5.2 million XMR1 and sold it, taking the price from $488 to $1 in about 30 minutes. Reports put the sale at about $13.2 million to $13.3 million; the team blamed a compromised web host, and some researchers disputed a hack. Source: [CoinDesk.cc, 20 Nov](https://coindesk.cc/story/2026/11/has-xmr1-been-hacked)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Coinbase plans in-house prediction markets for US customers in 2027",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bloomberg reports Coinbase aims to offer its own event contracts in the first half of 2027. It would move beyond its current Kalshi partnership. Source: [CoinDesk.cc, 20 Nov](https://coindesk.cc/story/2026/11/coinbase-plans-to-launch-in-house-prediction-markets-for-us-customers-in-2027)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Ethereum's Glamsterdam upgrade could slip to May 2027",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Under current rules Glamsterdam could start in mid-January 2027. Gas-pricing revisions and compatibility concerns could push mainnet activation to May. Source: [CoinDesk.cc, 20 Nov](https://coindesk.cc/story/2026/11/ethereums-glamsterdam-upgrade-could-slip-to-may-2027-over-compatibility-concerns)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Lagarde warns Europe risks a fragmented tokenized securities market",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "ECB President Christine Lagarde said fragmented rules for tokenized securities could leave Europe with disconnected platforms. She urged common rules as the Eurosystem tests settlement. Source: [CoinDesk.cc, 20 Nov](https://coindesk.cc/story/2026/11/lagarde-warns-europe-could-miss-chance-to-unify-tokenized-markets)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Daos Digital Assets Week returns to Dubai with VARA, Coinbase and OKX speakers",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The three-day event at Daos Hub runs from 30 November to 2 December. It covers stablecoins, tokenised assets and venture capital. Source: [Corporate Crypto Times (EINPresswire), 20 Nov](https://www.corporatecryptotimes.com/article/957916608-daos-digital-assets-week-returns-to-dubai-with-vara-coinbase-and-okx-speakers)."
+  }
+ ]
+}

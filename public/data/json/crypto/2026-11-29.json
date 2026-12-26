@@ -1,0 +1,69 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-29",
+ "title": "Crypto digest — 29 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-29&topic=crypto",
+ "source": "/data/crypto/2026-11-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin rebounds to $59,965 as Ether edges up 0.5%",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $59,965, up 1.1%. Ethereum ended at $1,655, up 0.5%. The Fear and Greed Index read 11, up from 10. Source: [CoinDesk.cc, 29 Nov](https://coindesk.cc/briefing/2026-11-29)."
+  },
+  {
+   "idx": 1,
+   "title": "World > XRP open interest on Binance falls 42% as leverage unwinds",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Binance XRP futures open interest fell from about $502 million to $291 million in under a month. XRP stayed below $1. Source: [CoinDesk.cc, 29 Nov](https://coindesk.cc/story/2026/11/xrp-open-interest-drops-42-as-binance-futures-positions-shrink)."
+  },
+  {
+   "idx": 2,
+   "title": "World > KuCoin sets Monero delisting and 31 December withdrawal deadline",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "KuCoin removes four Monero spot pairs on 30 November and closes withdrawals on 31 December. It ends one of XMR's largest exchange venues. Source: [CoinDesk.cc, 29 Nov](https://coindesk.cc/story/2026/11/kucoin-gives-xmr-holders-until-dec-31-to-withdraw-as-monero-loses-its-top-venue)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Franklin Templeton to add Hyperliquid's HYPE to its crypto index ETF",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Franklin Templeton plans to add HYPE on 1 December. It will be the eighth asset in the fund's benchmark. Source: [CoinDesk.cc, 29 Nov](https://coindesk.cc/story/2026/11/franklin-templeton-makes-room-for-hype-in-crypto-index-etf)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Binance sets a 1 December launch for 1,000+ Hong Kong stocks and ETFs",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Binance says eligible users can trade more than 1,000 Hong Kong stocks and ETFs from 1 December, payable in USDC. Selected shares will also be offered as tokenized bStocks. Source: [CoinDesk.cc, 29 Nov](https://coindesk.cc/story/2026/11/binance-sets-dec-1-debut-for-1000-hong-kong-stocks-and-etfs)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > ADGM regulator lists the 11 stablecoins its firms may use",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The FSRA list is dated 25 November and names each accepted stablecoin and the blockchains it is accepted on. No dirham token is on the list. Source: [bitcoin.ae, 29 Nov](https://bitcoin.ae/news/fsra-lists-11-stablecoins-adgm-firms-may-use/)."
+  }
+ ]
+}

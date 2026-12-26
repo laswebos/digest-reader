@@ -1,0 +1,79 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-04",
+ "title": "Crypto digest — 04 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-04&topic=crypto",
+ "source": "/data/crypto/2026-11-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin jumps 3.8% to $80,517 as Ether climbs 6.5%",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $80,517, up 3.8%. Ethereum ended at $2,427, up 6.5%. The Fear and Greed Index read 34, up from 26. Source: [CoinDesk.cc, 4 Nov](https://coindesk.cc/briefing/2026-11-04)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Democrats win Congress; crypto market structure bill faces new uncertainty",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Bitcoin wobbled as Democrats took control of Congress. The crypto market structure bill now faces an uncertain path in Washington. Source: [CoinDesk.cc, 4 Nov](https://coindesk.cc/story/2026/11/bitcoin-price-wobbles-as-democrats-take-congress-crypto-market-structure-bill-faces-uncer)."
+  },
+  {
+   "idx": 2,
+   "title": "World > BitMart loses about $391,000 in suspicious transfers",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Bitquery traced about $391,000 in suspicious transfers from BitMart. Founder Sheldon Xia says restructuring left the exchange's security team short. Source: [CoinDesk.cc, 4 Nov](https://coindesk.cc/story/2026/11/bitmart-hit-by-391k-hack-amid-security-staff-exodus)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Bitcoin's next soft fork may be a consensus cleanup",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Matt Corallo says BIP-54 could act as a rehearsal for future Bitcoin upgrades. Skeptics question whether a maintenance-only fork is worth the work. Source: [CoinDesk.cc, 4 Nov](https://coindesk.cc/story/2026/11/why-bitcoins-next-soft-fork-could-feel-like-a-practice-run)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Mercado Bitcoin promises to cover customer losses after hack",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The Brazilian exchange said users will not bear losses from the 2 November breach. Read-only account access returns first, while trading stays paused. Source: [CoinDesk.cc, 4 Nov](https://coindesk.cc/story/2026/11/mercado-bitcoin-vows-to-cover-customer-losses-after-massive-hack)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > CertiK counts $8.02 million lost by UAE entities in 2026 incidents",
+   "section": "MENA",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "CertiK found five digital asset security incidents involving UAE-registered entities, with documented losses of $8.02 million before one entity's loss is counted. It says under-reporting hides the real total. Source: [LARA on the Block, 4 Nov](https://laraontheblock.com/certik-says-uae-entities-lost-8-02-million-in-digital-asset-security-incidents-in-2026/)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Infinios to launch USDC and EURC cards in Bahrain",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Infinios plans to launch stablecoin cards in Bahrain that let users spend USDC and EURC. Source: [LARA on the Block, 4 Nov](https://laraontheblock.com/infinios-to-launch-usdc-and-eurc-stablecoin-cards-in-bahrain/)."
+  }
+ ]
+}

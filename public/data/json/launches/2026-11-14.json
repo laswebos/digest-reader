@@ -1,0 +1,129 @@
+{
+ "topic": "launches",
+ "date": "2026-11-14",
+ "title": "Startups and product launches digest — 14 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-14&topic=launches",
+ "source": "/data/launches/2026-11-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "SE3 Labs turns real factory and hotel work into RL environments for robots",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "SE3 Labs captures real factory and hotel workflows as repeatable real-world environments for training and testing robot models. Launch: [SE3 Labs on Y Combinator launches](https://www.ycombinator.com/launches/XBQ-se3-labs-real-world-rl-environments-for-robot-models). Maker: [se3labs.ai](https://se3labs.ai). Source: Y Combinator, 09 Nov."
+  },
+  {
+   "idx": 1,
+   "title": "HyperBench gives agents a map of hardware and software",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "HyperBench maps repos, hardware components, interfaces, protocols and test evidence into one system graph, so agents can trace failures and test changes on real hardware. Launch: [HyperBench on Y Combinator launches](https://www.ycombinator.com/launches/XF5-hyperbench-ai-agents-for-hardware-software-co-development). Maker: [hyperbench.ai](https://hyperbench.ai). Source: Y Combinator, 09 Nov."
+  },
+  {
+   "idx": 2,
+   "title": "Ordo Labs is an AI workspace for regulated labs",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Ordo's agents analyze instrument data, apply each lab's QC rules and draft source-linked study reports, with scientists signing off. Launch: [Ordo Labs on Y Combinator launches](https://www.ycombinator.com/launches/X75-ordo-labs-the-ai-native-os-for-regulated-labs). Maker: [ordolabs.ai](https://ordolabs.ai). Source: Y Combinator, 09 Nov."
+  },
+  {
+   "idx": 3,
+   "title": "Axiomat answers data queries with formally verified results",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Axiomat does formally verified data queries, aiming to give answers that AI cannot hallucinate. Launch: [Axiomat on Y Combinator launches](https://www.ycombinator.com/launches/X3M-axiomat-agents-that-cannot-hallucinate). Maker: [axiomat.com](https://www.axiomat.com). Source: Y Combinator, 09 Nov."
+  },
+  {
+   "idx": 4,
+   "title": "Vorflux 2.0 puts AI coworkers inside Slack",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Vorflux 2.0 AutoBots are AI coworkers that live in Slack, watch company data and pick up engineering work. Launch: [Vorflux on Y Combinator launches](https://www.ycombinator.com/launches/XFh-vorflux-2-0-autobots). Maker: [vorflux.ai](https://vorflux.ai). Source: Y Combinator, 10 Nov."
+  },
+  {
+   "idx": 5,
+   "title": "Reific builds RL environments for reasoning over time",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Reific builds reinforcement-learning environments where models must reason over live data streams. Launch: [Reific on Y Combinator launches](https://www.ycombinator.com/launches/Wzf-reific-rl-environments-for-superhuman-reasoning-over-time). Maker: [reific.com](https://www.reific.com/). Source: Y Combinator, 10 Nov."
+  },
+  {
+   "idx": 6,
+   "title": "Elithia reviews medical records for malpractice cases",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Elithia runs AI agents that review medical records for malpractice and injury cases and produce expert-witness medical opinions. Launch: [Elithia on Y Combinator launches](https://www.ycombinator.com/launches/X7B-elithia-agents-that-review-medical-records-for-malpractice-and-injury-cases). Maker: [elithia.com](https://elithia.com). Source: Y Combinator, 10 Nov."
+  },
+  {
+   "idx": 7,
+   "title": "BioDelivera aims to deliver drugs only to diseased cells",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "BioDelivera built a programmable delivery platform called Guided Chimeric Vehicle, designed to carry genetic medicines, RNA or small molecules only to diseased cells. Launch: [BioDelivera on Y Combinator launches](https://www.ycombinator.com/launches/XFd-biodelivera-programmable-drug-delivery-to-enable-cures-for-every-disease). Maker: [biodelivera.ai](https://biodelivera.ai). Source: Y Combinator, 11 Nov."
+  },
+  {
+   "idx": 8,
+   "title": "Summer Engine builds games from a chat",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Summer is an AI game engine where you describe the game you want, it builds it, and you launch it and play with friends. Launch: [Summer Engine on Y Combinator launches](https://www.ycombinator.com/launches/XJ4-summer-engine-make-and-play-games-together-by-chatting-with-ai). Maker: [summerengine.com](https://summerengine.com). Source: Y Combinator, 12 Nov."
+  },
+  {
+   "idx": 9,
+   "title": "Index Law launches Mike-1, an AI legal agent",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Mike-1 reviews and negotiates contracts, handles corporate work and brings in vetted human lawyers when professional judgment is needed. Launch: [Index Law on Y Combinator launches](https://www.ycombinator.com/launches/XP1-meet-mike-1-your-company-s-ai-lawyer). Maker: [indexlaw.com](https://indexlaw.com). Source: Y Combinator, 12 Nov."
+  },
+  {
+   "idx": 10,
+   "title": "Outworld Labs simulates dexterous robot manipulation",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Outworld Labs is building a simulation platform and physics engine for training and evaluating robot foundation models. Launch: [Outworld Labs on Y Combinator launches](https://www.ycombinator.com/launches/XSo-outworld-labs-simulation-for-training-and-evaluating-robot-foundation-models). Maker: [outworldlabs.com](https://outworldlabs.com). Source: Y Combinator, 12 Nov."
+  },
+  {
+   "idx": 11,
+   "title": "Nines builds a robot pit crew for AI data centers",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Nines makes autonomous robots that patch fiber, commission racks and do maintenance such as swapping drives and reseating optics in AI data centers. Launch: [Nines on Y Combinator launches](https://www.ycombinator.com/launches/XRJ-nines-autonomous-robots-for-ai-data-centers). Maker: [ninesrobotics.ai](https://ninesrobotics.ai). Source: Y Combinator, 13 Nov."
+  }
+ ]
+}

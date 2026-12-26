@@ -1,0 +1,69 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-09",
+ "title": "Crypto digest — 09 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-09&topic=crypto",
+ "source": "/data/crypto/2026-11-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin recovers to $75,256 as Ether edges up 0.5%",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $75,256, up 0.9%. Ethereum ended at $2,132, up 0.5%. The Fear and Greed Index read 29, up from 28. Source: [CoinDesk.cc, 9 Nov](https://coindesk.cc/briefing/2026-11-09)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Amundi puts a tokenised European equity fund share class on Ethereum",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Amundi issued a tokenised share class of its Core STOXX Europe 600 fund on public Ethereum with CACEIS. Access and redemption terms were not disclosed. Source: [CoinDesk.cc, 9 Nov](https://coindesk.cc/story/2026/11/amundi-puts-a-european-equity-fund-share-class-on-ethereum)."
+  },
+  {
+   "idx": 2,
+   "title": "World > US sanctions 41 firms accused of keeping Prince Group's scam network running",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "OFAC designated four people and 41 entities on 5 November. Treasury says they sustained Prince Group through offshore structures and hidden ownership. Source: [CoinDesk.cc, 9 Nov](https://coindesk.cc/story/2026/11/us-sanctions-hit-41-companies-accused-of-keeping-prince-groups-scam-network-running)."
+  },
+  {
+   "idx": 3,
+   "title": "World > PNC pilots USDC payments for corporate clients with Coinbase",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Eligible PNC corporate clients can receive USDC on Ethereum. The pilot converts the stablecoin 1:1 into dollars in their PNC accounts. Source: [CoinDesk.cc, 9 Nov](https://coindesk.cc/story/2026/11/pnc-bank-lets-corporate-clients-accept-usdc-payments-in-new-coinbase-powered-pilot)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > Emirates NBD's Liv adds the USDU stablecoin to its banking app",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Liv, Emirates NBD's digital bank, partnered with Universal Digital and Aquanow to bring USDU, the UAE's first CBUAE-registered dollar stablecoin, into its app. A three-month zero-fee trading campaign starts. Source: [LARA on the Block, 9 Nov](https://laraontheblock.com/emirates-nbd-through-liv-offers-usdu-stablecoin-to-customers/)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Lombard Systems raises $4 million for locked tokenized collateral",
+   "section": "MENA",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "The UAE- and US-based firm, formerly SemiLiquid/PCP, raised $4 million to support its Delivery-versus-Lock standard. The standard lets institutions use tokenized assets as collateral without moving them. Source: [LARA on the Block, 9 Nov](https://laraontheblock.com/uae-based-lombard-systems-raises-4-million-for-locked-tokenized-assets-as-collateral/)."
+  }
+ ]
+}

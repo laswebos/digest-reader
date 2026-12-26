@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-11-16",
+ "title": "Algo trading digest — 16 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-16&topic=algo",
+ "source": "/data/algo/2026-11-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Regime-switching pairs trading earns 5.56% a year with beta 0.01",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "QuantConnect implements the Yang, Tsai, Shyu and Chang regime-switching pairs model on the five most closely matched S&P 500 pairs each month. From November 2021 to November 2026 it returned 5.56% a year compounded with a beta of 0.01. Source: [QuantConnect, 16 Nov](https://www.quantconnect.com/research/21678/regime-switching-pairs-trading-in-the-s-amp-p-500)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > A market extremes index hits 98 out of 100",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Quantpedia reviews John McClure's Priced to Perfection. Its six-component Market Extremes Index reaches 98 out of 100 on data through August 2026, and the S&P 500 price-to-sales ratio of 3.78 is about 77% above its dot-com peak. Source: [Quantpedia, 16 Nov](https://quantpedia.com/peak-of-everything)."
+  },
+  {
+   "idx": 2,
+   "title": "Crypto market structure and quant research > Bitcoin futures open interest falls to the bottom of its range",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Bitcoin traded near $64K after a weekly slide of about 13%. Futures open interest fell to the bottom of its range and funding dropped back inside its range after weeks above the high band. Source: [Glassnode, 16 Nov](https://research.glassnode.com/btc-market-pulse-week-47-2026)."
+  }
+ ]
+}

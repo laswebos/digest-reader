@@ -1,0 +1,69 @@
+{
+ "topic": "finance",
+ "date": "2026-11-02",
+ "title": "Finance digest — 2 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-02&topic=finance",
+ "source": "/data/finance/2026-11-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > S&P 500 slips 0.5% as Oracle falls on $20 billion fundraising",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The S&P 500 fell 0.51% to 7,541.40 and the Nasdaq dropped 1.07% to 25,164.32, while the Dow rose 0.41% to 51,983.98 before Tuesday's midterm elections. Oracle slid almost 9% after filings showed plans to raise $20 billion in debt and equity, and energy shares fell 4% as crude tumbled. Source: [Reuters, 2 Nov](https://www.reuters.com/business/media-telecom/wall-street-futures-rise-ai-stocks-catch-their-breath-midterms-focus-2026-11-02)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Apple beats estimates but guides to a thinner holiday margin",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Apple's fiscal fourth-quarter revenue was $114.48 billion against a $113.39 billion estimate, with earnings of $2.10 a share. Gross margin was 47.9%, but Apple guided the December quarter to 45%–46% as memory costs rise. Source: [Reuters, 2 Nov](https://www.reuters.com/business/retail-consumer/apple-results-beat-wall-street-expectations-on-strong-iphone-sales-2026-11-02)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Marvell agrees to buy Lumentum in a $115 billion deal",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Marvell will pay $1,132 a share in stock for Lumentum, a 23.9% premium to the 28 October close, in a deal valued at $115 billion including debt. Lumentum holders will get 4.5 Marvell shares each and about 33% of the combined company. Source: [Reuters, 2 Nov](https://www.reuters.com/legal/transactional/marvell-buy-lumentum-115-billion-deal-ai-data-center-bet-2026-11-02)."
+  },
+  {
+   "idx": 3,
+   "title": "World > US factory gauge rises to 55.5 in October",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The ISM manufacturing PMI rose to 55.5 from 54.5 in September, against forecasts of no change. The prices-paid gauge eased to 75.2 from 77.9. Source: [Reuters, 2 Nov](https://www.reuters.com/world/us/us-manufacturing-picks-up-october-input-prices-stay-high-2026-11-02)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > Dubai and Abu Dhabi snap slides as UAE markets reopen",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Dubai's DFM General rose 0.64% to 5,807.83 and the FTSE ADX General added 0.26% to 9,490.72, ending three-session slides. Saudi's TASI closed 0.45% higher at 9,882.85 and Egypt's EGX 30 lost 0.70% to 48,403.14. Source: [The Edge, 2 Nov](https://edgeconsultancykw.com/middle-east-market-wrap-2-november-2026)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Banque du Caire jumps 6.3% in Cairo debut after $658 million IPO",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Shares rose 6.3% on their Egyptian Exchange debut after a $658 million IPO in which Banque Misr sold a 45% stake. The 6.86 billion shares were priced at EGP 5.30 in the exchange's largest listing by Egyptian pound value. Source: [Forbes Middle East, 2 Nov](https://forbesmiddleeast.com/industry/economy/cairo-bank-shares-rise-63-in-egx-debut-following-$655-million-ipo)."
+  }
+ ]
+}

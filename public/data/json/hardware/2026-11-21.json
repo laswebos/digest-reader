@@ -1,0 +1,39 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-21",
+ "title": "My hardware digest — 21 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-21&topic=hardware",
+ "source": "/data/hardware/2026-11-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > techo5 v1.6.47 wakes you with music and keeps wake words through an update",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "An alarm can wake you with a radio station or a Music Assistant favorite instead of its sound. Wake words no longer show as missing after an update, and built-in NetBird moves to an add-on. Source: [techo5 v1.6.47, 21 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.47)."
+  },
+  {
+   "idx": 1,
+   "title": "Echo Shows > techo5 v1.6.48 adds Valencian on the screen and a smoother photo countdown",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Valencian joins the screen languages, with its own dates, weather words and voice triggers. The screensaver photo countdown moves in small steps, and Music Assistant library tracks name their real service. Source: [techo5 v1.6.48, 21 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.48)."
+  },
+  {
+   "idx": 2,
+   "title": "GeekMagic SmallTV Pro > smalltv-mod 3.11.0 pauses looping theme animations and fixes mDNS resets",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "A looping animation can pause between loops for 0 to 60 seconds. On ESP8266, an mDNS browse with many known answers can no longer reset the chip. Source: [smalltv-mod v3.11.0, 21 Nov](https://github.com/giovi321/smalltv-mod/releases/tag/v3.11.0)."
+  }
+ ]
+}

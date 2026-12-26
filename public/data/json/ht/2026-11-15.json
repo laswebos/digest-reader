@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-11-15",
+ "title": "HT project digest — 15 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-15&topic=ht",
+ "source": "/data/ht/2026-11-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance changes the ANTHROPICUSDT contract size and renames the ticker to ANTUSDT",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance will adjust the contract size of the USDⓈ-M ANTHROPICUSDT pre-IPO perpetual and rename it ANTUSDT from 08:30 UTC on 17 November. The adjustment should finish by 11:00 UTC, followed by a cancel-only phase of up to five minutes. The revised estimated share count is 13,116,075,288. Source: [Binance, 15 Nov](https://www.binance.com/en/support/announcement/detail/0dc9c6bdb729413ba54ba68ca83403e1).\n\nWhy it matters for HT: A saved symbol list that names ANTHROPICUSDT breaks on 17 November at 08:30 UTC."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-11-06",
+ "title": "Algo trading digest — 06 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-06&topic=algo",
+ "source": "/data/algo/2026-11-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > End-of-day reversal still shows up on S&P 500 stocks after 2019",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A pre-registered test reproduces the end-of-day reversal on S&P 500 stocks excluding about 80 heavily traded names. The dollar-volume-weighted reversal is 3.13 bps a day in 2016-2019 and 3.05 bps in 2023-2026, with a wide one-sided bound on the decline. Source: [arXiv 2611.09286, 6 Nov](https://arxiv.org/abs/2611.09286)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Rising ETF correlation as a hedge trigger for SPY",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Quantpedia tests whether a rise in 20-day correlation across US equity ETFs over a 60-day baseline, by a factor from 1.00 to 1.25, works as a trigger to temporarily hedge SPY. Source: [Quantpedia, 6 Nov](https://quantpedia.com/correlation-acceleration-detecting-market-stress-through-rising-etf-correlations)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Loss functions change how an RL market maker manages risk",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper compares profit-maximising and risk-averse loss functions for reinforcement-learning market makers and reports how each formulation shapes inventory and risk behaviour. Source: [arXiv 2611.09012, 6 Nov](https://arxiv.org/abs/2611.09012)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-11-08",
+ "title": "Algo trading digest — 08 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-08&topic=algo",
+ "source": "/data/algo/2026-11-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Fractional Brownian motion changes optimal liquidation",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper revisits Almgren-Chriss liquidation with linear impact when the asset follows fractional Brownian motion. For H not equal to 1/2 the deterministic schedule is no longer optimal, and a neural policy-gradient strategy exploits the correlation in price increments. Source: [arXiv 2611.11373, 8 Nov](https://arxiv.org/abs/2611.11373)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Following Pumpfun teams in hindsight leaves most equity in marks",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Ten Pumpfun windows from April 2024 to September 2026 are rebuilt from real-SOL reserve states. Following teams in hindsight leaves the main account above one SOL in all eight windows with a qualifying team, but free cash clears one SOL in only five, and marks reach 17-94% of equity. Source: [arXiv 2611.11436, 8 Nov](https://arxiv.org/abs/2611.11436)."
+  },
+  {
+   "idx": 2,
+   "title": "Crypto market structure and quant research > Korean brokers prepare near-24-hour US stock trading from 6 December",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "South Korean brokerages plan to offer almost round-the-clock US stock trading from 6 December, combining Nasdaq's 23-hour schedule with Blue Ocean for the remaining hour. The Korea Securities Depository is preparing settlement support. Source: [The Korea Herald, 8 Nov](https://www.koreaherald.com/article/10929666)."
+  }
+ ]
+}

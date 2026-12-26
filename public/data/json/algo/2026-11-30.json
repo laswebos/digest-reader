@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-11-30",
+ "title": "Algo trading digest — 30 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-30&topic=algo",
+ "source": "/data/algo/2026-11-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > Nasdaq brings trajectory trading to European equities",
+   "section": "Industry and regulation",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Nasdaq launched trajectory trading in Europe through PureStream, matching compatible buy and sell interest and executing gradually alongside market activity. The service covers more than 2,000 pan-European stocks through Nasdaq's Nordic venues. Source: [Nasdaq, 30 Nov](https://www.nasdaq.com/newsroom/nasdaq-brings-trajectory-trading-to-europe). Why it matters: large European orders can now hide size from the lit book."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Pairing bias distorts value and liquidity on AMMs",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper names pairing bias in on-chain AMM markets: a token imports its hub's volatility, tokens sharing a hub compete for its liquidity, and buying a token raises its hub's price. On Ethereum, 76.3% of float market cap outside ETH, BTC and stablecoins is priced through a non-USD hub. Source: [arXiv 2611.41622, 30 Nov](https://arxiv.org/abs/2611.41622)."
+  },
+  {
+   "idx": 2,
+   "title": "Code and libraries for algo trading > Freqtrade 2026.11 reworks backtesting and tightens FreqAI file access",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Consumers can request full dataframes from producers, FreqUI gets a reworked backtesting view, and remote pair list and FreqAI security constrain local files to the user_data directory. The release also drops the pre-built armv7 image. Source: [Freqtrade 2026.11, 30 Nov](https://github.com/freqtrade/freqtrade/releases/tag/2026.11)."
+  },
+  {
+   "idx": 3,
+   "title": "Crypto market structure and quant research > BTC takes 72-74% of tracked spot depth, TokenInsight says",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "TokenInsight's November liquidity report covers nine exchanges from 17 October to 8 November. BTC took 72-74% of tracked spot depth, and combined XAU and XAG perpetual depth within 0.03% reached $30.9 million, about four fifths of ETH perpetual depth. Source: [TokenInsight, 30 Nov](https://tokeninsight.com/en/research/reports/crypto-exchange-liquidity-report-nov-2026)."
+  }
+ ]
+}

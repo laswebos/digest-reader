@@ -1,0 +1,79 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-14",
+ "title": "Crypto digest — 14 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-14&topic=crypto",
+ "source": "/data/crypto/2026-11-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin drops 6.0% to $64,152 and Ether falls 8.1%",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $64,152, down 6.0%. Ethereum ended at $1,770, down 8.1%. The Fear and Greed Index read 13, Extreme Fear. Source: [CoinDesk.cc, 14 Nov](https://coindesk.cc/briefing/2026-11-14)."
+  },
+  {
+   "idx": 1,
+   "title": "World > XRP falls below $1 and tests 99-cent support",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "XRP fell below $1 for the first time since August. Analyst Ali Charts warned the token could drop to $0.80 if support fails. Source: [CoinDesk.cc, 14 Nov](https://coindesk.cc/story/2026/11/xrp-price-risks-090-test-that-could-delay-rally-for-months)."
+  },
+  {
+   "idx": 2,
+   "title": "World > FBI warns of North Korean fake video calls tied to $400 million theft",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "The FBI says North Korean hackers staged fake Zoom and Teams calls to record webcams and install malware. The scheme stole about $400 million over 18 months. Source: [CoinDesk.cc, 14 Nov](https://coindesk.cc/story/2026/11/fbi-warns-of-north-korean-fake-video-call-tactics-following-400m-crypto-hack)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Coinbase trust charter finalized as senators press regulators",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Coinbase's national trust company won final OCC approval on 9 November. Senators Warren and Blumenthal are seeking records on crypto trust charters. Source: [CoinDesk.cc, 14 Nov](https://coindesk.cc/story/2026/11/us-regulators-move-ahead-on-crypto-trust-charters-as-senate-scrutiny-grows)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Crypto ETFs lose $1.53 billion in a week as Bitcoin leads outflows",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "US crypto ETFs lost $1.53 billion in the week to 13 November. Bitcoin and Ether funds led the withdrawals. Source: [CoinDesk.cc, 14 Nov](https://coindesk.cc/story/2026/11/crypto-etfs-lose-153b-as-bitcoin-leads-another-week-of-withdrawals)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > UAE central bank starts the operational phase of its Digital Dirham platform",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The Central Bank of the UAE launched a new operational phase of its Digital Dirham Platform. It enables instant settlement of commercial and financial payments using blockchain technology. Source: [IBTimes UAE, 14 Nov](https://ae.ibtimes.com/digital-dirham-business-settlements-119697)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Dubai Police break up an investment fraud network",
+   "section": "MENA",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Dubai Police arrested people who ran an investment fraud scheme that tricked victims into handing over bank accounts and digital wallets. Source: [ARN News Centre, 14 Nov](https://www.arnnewscentre.ae/en/news/uae/dubai-police-dismantles-investment-fraud-network)."
+  }
+ ]
+}

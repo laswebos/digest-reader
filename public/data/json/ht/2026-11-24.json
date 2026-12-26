@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-11-24",
+ "title": "HT project digest — 24 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-24&topic=ht",
+ "source": "/data/ht/2026-11-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance spot adds order book depth levels",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The spot API now supports more levels on the order book through GET /api/v3/depth, the WebSocket depth method and FIX market data. Client code that assumed a fixed number of levels must ask for the levels it needs. Source: [Binance spot changelog, 24 Nov](https://github.com/binance/binance-spot-api-docs/blob/master/CHANGELOG.md).\n\nWhy it matters for HT: A depth reader that assumes a fixed number of levels must ask for the levels it wants."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit publishes pybit 5.18.0",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Bybit released pybit 5.18.0, the first new version of its official Python library since 5.17.2 on 10 November. It is the version to use if the copy-trading service moves off 5.16.0. Source: [pybit, 24 Nov](https://github.com/bybit-exchange/pybit/releases/tag/v5.18.0).\n\nWhy it matters for HT: A new Bybit library version today; test it before the 15 December RPI removal."
+  }
+ ]
+}

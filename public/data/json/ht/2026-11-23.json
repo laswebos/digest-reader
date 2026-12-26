@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-11-23",
+ "title": "HT project digest — 23 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-23&topic=ht",
+ "source": "/data/ht/2026-11-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "VARA licenses Davensi AM FZCO for broker-dealer work",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "VARA's public register lists Davensi AM FZCO with VASP licence VL/26/11/002, issued on 23 November, for Broker-Dealer Services and Management and Investment Services. The conditions let it serve retail, qualified and institutional investors but limit it to crypto-to-crypto business, so clients cannot pay in or withdraw dirhams. The register listed 62 active VASP licences that week. Source: [VARA register, 23 Nov](https://vara.ae/en/licenses-and-register/public-register/davensi-am-fzco/).\n\nWhy it matters for HT: Davensi may only move crypto for crypto, so it cannot hold a client's dirhams."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit adds reduce-only to Move Position",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The V5 endpoint POST /v5/position/move-position now takes an optional reduceOnly parameter, and the move position history returns it. The change is in the 23 November changelog entry. Source: [Bybit V5 changelog, 23 Nov](https://github.com/bybit-exchange/docs/blob/master/docs/changelog/v5.mdx).\n\nWhy it matters for HT: A reduce-only move stops a transfer between accounts from opening new risk."
+  }
+ ]
+}

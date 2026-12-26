@@ -1,0 +1,39 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-09",
+ "title": "My hardware digest — 9 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-09&topic=hardware",
+ "source": "/data/hardware/2026-11-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > techo5 v1.6.33 adds a Music Assistant library browser and the Echo Wall Clock",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "You can browse Music Assistant from the screen and use the Echo Wall Clock. Play after a pause works without a token on the device. Source: [techo5 v1.6.33, 9 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.33)."
+  },
+  {
+   "idx": 1,
+   "title": "Echo Shows > techo5 v1.6.34 fixes Snapcast volume after a Wi-Fi drop and realtime follow-ups",
+   "section": "Echo Shows",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Realtime voice replies now handle follow-ups. Snapcast volume is fixed after a Wi-Fi blip, and play after a pause works when Home Assistant named the Music Assistant player. Source: [techo5 v1.6.34, 9 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.34)."
+  },
+  {
+   "idx": 2,
+   "title": "GeekMagic SmallTV Pro > smalltv-mod 3.5.1 restores the adsb.lol plane radar",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "adsb.lol started refusing the HTTP/1.0 requests the firmware sent with a 426 error. Radar requests to adsb.lol now use HTTP/1.1, so the scope fills again. Source: [smalltv-mod v3.5.1, 9 Nov](https://github.com/giovi321/smalltv-mod/releases/tag/v3.5.1)."
+  }
+ ]
+}

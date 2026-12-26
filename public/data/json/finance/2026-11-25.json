@@ -1,0 +1,59 @@
+{
+ "topic": "finance",
+ "date": "2026-11-25",
+ "title": "Finance digest — 25 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-25&topic=finance",
+ "source": "/data/finance/2026-11-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Fed's preferred inflation gauge accelerates to 3.8% in October",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The PCE price index rose 3.8% from a year earlier, 0.1 point above September, while core PCE came in at 3.3%. Third-quarter GDP grew at a revised 4.3% annualised rate and consumer spending rose 4.2%. Source: [CNBC, 25 Nov](https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html)."
+  },
+  {
+   "idx": 1,
+   "title": "World > USTR proposes tariffs of up to 40% on 14 trading partners",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The US Trade Representative made affirmative Section 301 determinations against 14 economies over excess manufacturing capacity and proposed additional duties. China faces up to 20%, the EU, Japan, Korea, Switzerland and Taiwan up to 15%, and India up to 25%. Source: [Office of the US Trade Representative, 25 Nov](https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural?view=full)."
+  },
+  {
+   "idx": 2,
+   "title": "World > S&P 500 ends 0.3% lower after a 3.2% intraday slide",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The S&P 500 fell 18.31 points, or 0.3%, to 7,182.78 after being down as much as 3.2% earlier, and the Nasdaq Composite lost 0.6% to 23,585.80. The Dow rose 0.3% to 50,182.95. Source: [AP, 25 Nov](https://apnews.com/article/wall-street-stocks-dow-nasdaq-94fdb0ecb060ec65c0b02879ce0d2d09)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > Dubai Islamic Bank approves Emirates Islamic purchase in shares",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "DIB's board approved a share swap to buy 100% of Emirates Islamic Bank from Emirates NBD at 0.642 new DIB shares per Emirates Islamic share. DIB will raise its capital from Dh7.24 billion to about Dh10.73 billion, giving Emirates NBD 32.5% of the enlarged bank. Source: [Gulf Business, 25 Nov](https://gulfbusiness.com/en/2026/news/dubai-islamic-bank-board-approves-acquisition-of-emirates-islamic-in-all-share-deal)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > Cairo and Riyadh slip as Abu Dhabi extends its advance",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Egypt's EGX 30 closed 0.68% lower at 50,538.66 and Riyadh's Tadawul All Share ended 0.63% lower at 9,913.98. Abu Dhabi's FTSE ADX General rose 0.48% to 9,919.59 and Dubai's DFM General added 0.44% to 6,387.77. Source: [The Edge, 25 Nov](https://edgeconsultancykw.com/middle-east-market-wrap-25-november-2026?edition=close)."
+  }
+ ]
+}

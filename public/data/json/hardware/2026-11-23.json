@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-23",
+ "title": "My hardware digest — 23 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-23&topic=hardware",
+ "source": "/data/hardware/2026-11-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > techo5 v1.6.50 fixes Music Assistant album art and early replies on another speaker",
+   "section": "Echo Shows",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Album art that failed with unknown format now shows, because picture parts on the encrypted Sendspin link are put back together. Early replies sent to another speaker start sooner, and a stuck Waiting for Home Assistant screen has a way out. Catalan joins Valencian. Source: [techo5 v1.6.50, 23 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.50)."
+  },
+  {
+   "idx": 1,
+   "title": "Echo Shows > techo5 v1.6.51 sends light level changes less often",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "A room whose light keeps changing now sends its level at most every 15 seconds instead of every two; a single change still shows within seconds. A fix covers early replies on another speaker. Source: [techo5 v1.6.51, 23 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.51)."
+  }
+ ]
+}

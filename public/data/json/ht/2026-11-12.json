@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-11-12",
+ "title": "HT project digest — 12 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-12&topic=ht",
+ "source": "/data/ht/2026-11-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Coinigy says exchange API keys may be exposed and asks users to revoke them",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Coinigy confirmed that an unauthorised party accessed its systems on 12 November and took the platform offline. Exchange API keys and secrets stored on Coinigy may have been copied. Coinigy asked every user to revoke keys at the exchange itself, because deleting a key in Coinigy does not revoke it there. Source: [Coinigy, 12 Nov](https://insights.coinigy.com/urgent-revoke-your-exchange-api-keys-connected-to-coinigy).\n\nWhy it matters for HT: Revoke keys at Binance and Bybit directly; removing them from Coinigy is not enough."
+  }
+ ]
+}

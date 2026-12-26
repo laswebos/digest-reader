@@ -1,0 +1,79 @@
+{
+ "topic": "finance",
+ "date": "2026-11-13",
+ "title": "Finance digest — 13 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-13&topic=finance",
+ "source": "/data/finance/2026-11-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > US wholesale prices rise 6.5% on the year, highest since 2022",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The producer price index rose 0.3% in October after a 1.4% jump in September, and was up 6.5% from a year earlier, the biggest increase since November 2022. Core PPI rose 4.9% over 12 months. Source: [AP, 13 Nov](https://apnews.com/article/producer-prices-inflation-economy-iran-5f427443fd31a4aa2bd2a1b6cebfe549)."
+  },
+  {
+   "idx": 1,
+   "title": "World > S&P 500 slips 0.4% and Nasdaq 0.91% as chip stocks fall",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Nasdaq Composite fell 0.91% to 25,136.27 and the S&P 500 lost 0.40% to 7,561.67, while the Dow added 0.10%. The 10-year Treasury yield rose to 5.15% from 5.13%. Source: [Investopedia, 13 Nov](https://www.investopedia.com/stock-market-today-dow-jones-today-nasdaq-11132026-12252143)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Fed survey finds 87% of contacts flag AI as a stability risk",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Fed's semi-annual Financial Stability Report found 87% of contacts cited AI as a salient risk, up from 50% in May. Advanced computing-related debt issuance reached $680 billion by October. Source: [Reuters, 13 Nov](https://www.reuters.com/5f374b32b07b/business/finance/ai-rockets-top-worries-about-financial-system-latest-fed-survey-2026-11-13)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Anthropic bars mainland China and Hong Kong investors from its IPO",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Institutional investors based in mainland China and Hong Kong were excluded from placing orders in Anthropic's initial public offering, people familiar said. The IPO is set to value the company at up to $1.4 trillion. Source: [Bloomberg, 13 Nov](https://bloomberg.com/news/articles/2026-11-13/anthropic-ipo-share-orders-from-china-are-said-to-be-rebuffed)."
+  },
+  {
+   "idx": 4,
+   "title": "World > IEA says world oil supply returns to surplus in the fourth quarter",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The IEA said supply will average 105 million barrels a day in the fourth quarter, 1.7 million bpd above forecast demand, reversing its prior deficit forecast. It said 71 million barrels from emergency releases would be available by end-February. Source: [Reuters via Euronext, 13 Nov](https://live.euronext.com/en/financial-news/world-oil-market-returning-surplus-gulf-exports-recover-iea-says)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Salik profit falls 8.5% as Dubai and Abu Dhabi indexes each drop 0.6%",
+   "section": "MENA",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Salik's third-quarter net profit fell 8.5% to AED 341.1 million ($92.88 million) on revenue down 5.7%, and its shares lost 2.5%. Emaar Properties fell 4.5% and Air Arabia dropped 1.2% on a 42% fall in quarterly profit. Source: [Reuters via Business Recorder, 13 Nov](https://www.brecorder.com/news/40448775/uae-stocks-decline-on-weak-corporate-earnings)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Talabat weighs acquisitions as net cash reaches $711 million",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Talabat said its balance sheet will allow it to consider new investments and acquisitions to support growth across the Middle East, after building a net cash position of $711 million. Source: [AGBI, 13 Nov](https://www.agbi.com/food-drink/2026/11/talabat-considers-acquisitions-after-cash-reserves-grows)."
+  }
+ ]
+}

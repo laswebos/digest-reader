@@ -1,0 +1,39 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-26",
+ "title": "My hardware digest — 26 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-26&topic=hardware",
+ "source": "/data/hardware/2026-11-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > KeeneticOS 5.2 Beta 5 patches command handling and upgrades nginx to 1.30.7",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The Preview-channel build fixes command attribute handling that could allow privilege escalation, improves input parsing, and stops Captive Portal from writing sensitive data to the system log. nginx moves to 1.30.7 for several CVEs. Source: [Keenetic Sprinter KN-3710 release notes, 26 Nov](https://support.keenetic.com/sprinter/kn-3710/en/13061-latest-preview-release.html#144238-keeneticos5-2-beta-5), [Keenetic Giga KN-1011 release notes, 26 Nov](https://support.keenetic.ua/giga/kn-1011/en/9134-latest-preview-release.html#144230-keeneticos5-2-beta-5)."
+  },
+  {
+   "idx": 1,
+   "title": "Keenetic > nfqws2-keenetic 1.3.4 moves to NFQWS2 1.0.8 binaries",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The Keenetic package ships the NFQWS2 1.0.8 binaries. Source: [nfqws2-keenetic v1.3.4, 26 Nov](https://github.com/nfqws/nfqws2-keenetic/releases/tag/v1.3.4)."
+  },
+  {
+   "idx": 2,
+   "title": "Fitbit Air > fitbit-air 0.4.2 stops a rejected tap from counting as verified",
+   "section": "Fitbit Air",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "A rejected tap now fails with HAPTIC_TAP_FAILED, and a tap whose reply is lost fails with HAPTIC_UNCONFIRMED instead of counting as played. A fresh connection after a silent warm link can now send its first packet. This ships in Air Relay; the package is not republished. Source: [fitbit-air v0.4.2, 26 Nov](https://github.com/ThoreKoritzius/fitbit-air/releases/tag/v0.4.2)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-11-05",
+ "title": "HT project digest — 5 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-05&topic=ht",
+ "source": "/data/ht/2026-11-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance revokes every API key linked to SignalPlus",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Binance removed all API keys connected to SignalPlus after the third-party trading platform reported a possible security issue. Binance said its own systems and customer funds were not affected, and asked SignalPlus users to check positions and open orders on the exchange before reconnecting. Changpeng Zhao told users to revoke SignalPlus keys on other exchanges too. Source: [CoinDesk, 5 Nov](https://www.coindesk.com/tech/2026/11/05/binance-cuts-signalplus-access-after-security-warning-urges-users-to-check-accounts).\n\nWhy it matters for HT: A key that can trade but not withdraw can still lose money, so revoke stale keys."
+  },
+  {
+   "idx": 1,
+   "title": "The DFSA publishes a tokenisation white paper at Dubai Future Finance Week",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The DFSA launched \"Scaling Tokenisation: The Road Ahead\" at the Future Tokenisation Forum. The paper looks at custody, digital settlement, interoperability and cross-border coordination, and it sets no new rules. The regulator says it does not prescribe a technology, a rule or a commercial outcome. Source: [DFSA, 5 Nov](https://www.dfsa.ae/news/dfsa-launches-scaling-tokenisation-road-ahead).\n\nWhy it matters for HT: No rule change today, but custody and settlement are what UAE clients ask about."
+  }
+ ]
+}

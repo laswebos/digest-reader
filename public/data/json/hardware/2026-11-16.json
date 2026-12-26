@@ -1,0 +1,39 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-16",
+ "title": "My hardware digest — 16 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-16&topic=hardware",
+ "source": "/data/hardware/2026-11-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > techo5 v1.6.42 connects to Home Assistant by signing in",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The setup page signs the device in with Home Assistant’s own login, so you no longer create a long-lived token. Clocks and weather move more smoothly, and the music player is better. Source: [techo5 v1.6.42, 16 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.42)."
+  },
+  {
+   "idx": 1,
+   "title": "Echo Shows > techo5 v1.6.43 sends wake clips to a wake word trainer",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The Show can upload each wake word clip it keeps to Tater Trainer, wakesmith or a receiver of your own. The word clock speaks German, and Now Playing is steadier. Source: [techo5 v1.6.43, 16 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.43)."
+  },
+  {
+   "idx": 2,
+   "title": "Xpenology > Arc 4.2.7 updates addons and custom files",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Arc 4.2.7 is a bug-fix build with updated dependencies, addons and custom files dated 16 November. Source: [Arc 4.2.7, 16 Nov](https://github.com/AuxXxilium/arc/releases/tag/4.2.7)."
+  }
+ ]
+}

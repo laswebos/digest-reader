@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-11-11",
+ "title": "Algo trading digest — 11 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-11&topic=algo",
+ "source": "/data/algo/2026-11-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Code and libraries for algo trading > vectorbt 1.2.1 fixes indicator and data selection bugs",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release fixes indicator column selection, data download keyword initialisation and dictionary state on rejected loads, and passes group_by to top_n and bottom_n masks. Source: [vectorbt v1.2.1, 11 Nov](https://github.com/polakowo/vectorbt/releases/tag/v1.2.1)."
+  },
+  {
+   "idx": 1,
+   "title": "Crypto market structure and quant research > Bitcoin slips below the short-term holder cost basis",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Bitcoin slipped below the short-term holder cost basis at $75.6K and traded near $74K. Stablecoin supply is shrinking at its fastest pace since June 2022, ETFs are net sellers, and bids outweigh asks in the order book. Source: [Glassnode, 11 Nov](https://research.glassnode.com/the-week-onchain-week-45-2026/)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-11-14",
+ "title": "Algo trading digest — 14 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-14&topic=algo",
+ "source": "/data/algo/2026-11-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > LLM trading agents earn beta, not alpha, a look-ahead-free test finds",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A look-ahead-free benchmark over three US markets finds two runs of the same model with different random seeds ended 5.2 points apart on average. It argues one live run says little about skill. Source: [arXiv 2611.19530, 14 Nov](https://arxiv.org/abs/2611.19530)."
+  },
+  {
+   "idx": 1,
+   "title": "Crypto market structure and quant research > Crypto liquidations reach $1.66 billion, and longs take 94%",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "MarginPad's feed recorded $1.66 billion liquidated across 285,924 events on 14 November. Longs took 94%, or $1.56 billion; the largest was a $16.2 million ETH long on Binance at 20:54 UTC. Source: [MarginPad, 14 Nov](https://marginpad.io/liquidations/recap/2026-11-14)."
+  },
+  {
+   "idx": 2,
+   "title": "Crypto market structure and quant research > Bitcoin one-week implied volatility jumps 10 points",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Bitcoin one-week at-the-money implied volatility closed at 48.99%, up 10.31 points from the earlier reading. Near-term put premiums widened as short-dated wings became richer. Source: [Derivasys, 14 Nov](https://www.derivasys.com/reports/weekly/2026-11-14)."
+  }
+ ]
+}

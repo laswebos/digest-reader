@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-11-20",
+ "title": "Algo trading digest — 20 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-20&topic=algo",
+ "source": "/data/algo/2026-11-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Do econophysics inputs improve neural covariance forecasts?",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "PINC forecasts next-day realised covariance for 29 Dow Jones stocks from one-minute data over 545 trading days. It tests whether random-matrix cleaning, Tsallis tails, Hawkes intensities and diffusion regularisation add value over simple benchmarks. Source: [arXiv 2611.27616, 20 Nov](https://arxiv.org/abs/2611.27616)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Twelve mean-reversion setups with rules and backtests",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Quantified Strategies collects twelve mean-reversion setups on SPY, QQQ and Nasdaq stocks, with trading rules, costs and position sizes. Its SPY RSI example shows 388 trades, a 77% win rate, a 2.6 profit factor and a 23% maximum drawdown. Source: [Quantified Strategies, 20 Nov](https://quantifiedstrategies.substack.com/p/12-mean-reversion-trading-strategies)."
+  }
+ ]
+}

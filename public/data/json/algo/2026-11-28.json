@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-11-28",
+ "title": "Algo trading digest — 28 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-28&topic=algo",
+ "source": "/data/algo/2026-11-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > LLM trading signals agree far more than independent models should",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "On a live ledger of daily calls from Claude, Gemini and DeepSeek, errors were highly correlated at rho 0.96 and the three models acted as 1.03 effective voters. Unanimous Buys were 97% of calls in calm markets and 95.6% after a fall. Source: [arXiv 2611.38503, 28 Nov](https://arxiv.org/abs/2611.38503)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > A randomness beacon built from high-frequency trade data",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper builds a randomness beacon that draws entropy from trade-to-trade price changes over a configurable window, with a circuit breaker that fails when entropy is too low. Source: [arXiv 2611.38999, 28 Nov](https://arxiv.org/abs/2611.38999)."
+  },
+  {
+   "idx": 2,
+   "title": "Code and libraries for algo trading > vectorbt 1.2.2 adds pain index and Binance futures klines option",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release adds a pain index and pain ratio to the returns accessor and a klines_type option to BinanceData for USD-M futures klines. It also fixes signed OBV integer contributions and single-symbol concat values. Source: [vectorbt v1.2.2, 28 Nov](https://github.com/polakowo/vectorbt/releases/tag/v1.2.2)."
+  }
+ ]
+}

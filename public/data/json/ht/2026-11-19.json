@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-11-19",
+ "title": "HT project digest — 19 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-19&topic=ht",
+ "source": "/data/ht/2026-11-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "PHP 8.6.0 is out, with security releases for 8.4 and 8.5",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "PHP 8.6.0 adds partial function application, default values for readonly properties, a new Io\\Poll API for streams, the clamp() function, a \\Time\\Duration class and a SortDirection enum. The same day PHP published security releases 8.4.28 and 8.5.13. Source: [PHP, 19 Nov](https://www.php.net/news/2026-11-19-5/php-8-6-0-released); [PHP 8.4.28, 19 Nov](https://www.php.net/news/2026-11-19-3/php-8-4-28-released).\n\nWhy it matters for HT: Apply the 8.4 and 8.5 security fixes first; 8.6 can wait for a test cycle."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit changes the funding rate formula for perpetuals",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "From 24 November Bybit scales the funding calculation from an 8-hour basis to each contract's own funding interval. The rollout comes in three batches: 24 contracts on 24 November, 406 on 26 November and 533 on 1 December, including BTCUSDT and ETHUSDT. The interest rate stays on an 8-hour basis. Source: [Bybit, 19 Nov](https://announcements.bybit.com/en/article/update-to-funding-rate-calculation-formula-for-perpetual-contracts--art9f3b40f8766e).\n\nWhy it matters for HT: A backtest that assumes an 8-hour funding rate now misprices these contracts."
+  }
+ ]
+}

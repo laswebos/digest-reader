@@ -1,0 +1,79 @@
+{
+ "topic": "finance",
+ "date": "2026-11-19",
+ "title": "Finance digest — 19 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-19&topic=finance",
+ "source": "/data/finance/2026-11-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Anthropic opens at $111.50 and touches $2 trillion on Nasdaq debut",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Anthropic sold 980 million shares at $83 each, raising $81 billion in the biggest IPO on record, and opened at $111.50, 34% above the offer price. Its market value reached $2 trillion. Source: [Reuters, 19 Nov](https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Dow closes below 50,000 as S&P 500 falls for a sixth session",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Dow fell 2.19% for a fourth straight loss and the S&P 500 dropped 2.02% for a sixth consecutive decline, with no S&P 500 sector higher. The 10-year Treasury yield fell 3 basis points to 5.04%. Source: [The Edge, 19 Nov](https://edgeconsultancykw.com/us-market-wrap-19-november-2026)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Walmart raises outlook as revenue reaches $188.84 billion",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Walmart's fiscal third-quarter revenue rose 5.2% to $188.84 billion, above the $187.27 billion expected, with adjusted earnings of 65 cents a share. Global e-commerce sales rose 17% and it raised its full-year outlook. Source: [CNBC, 19 Nov](https://www.cnbc.com/2026/11/19/walmart-wmt-q3-2026-earnings.html)."
+  },
+  {
+   "idx": 3,
+   "title": "World > JPMorgan, Visa and Mastercard warn of a vendor cyberattack",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "JPMorgan Chase, Visa and Mastercard said some customer information was accessed in a cyberattack on an outside vendor. JPMorgan said hackers accessed marketing data that may include customer names and email addresses. Source: [Bloomberg, 19 Nov](https://www.bloomberg.com/news/articles/2026-11-19/jpmorgan-warned-that-some-vendors-were-hit-by-a-cyberattack)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > Kuwait's All-Share drops 0.70% as Gulf bourses mostly retreat",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Kuwait's All-Share closed at 8,499.43, the region's deepest decline. Abu Dhabi's FTSE ADX General recovered a midday loss to finish almost flat at 9,797.33, 0.25 points lower. Source: [The Edge, 19 Nov](https://edgeconsultancykw.com/middle-east-market-wrap-19-november-2026)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > AMEA Power signs $650 million Egypt wind farm contracts",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "AMEA Power signed contracts for the $650 million Amunet 2 wind farm at Ras Shukeir, with PowerChina units as contractor and Mingyang supplying turbines. AMEA and Mingyang also agreed a turbine factory in the Suez Canal Economic Zone. Source: [The Edge, 19 Nov](https://edgeconsultancykw.com/egypt-amea-power-amunet-2-wind-farm-turbine-factory-contracts)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Saudi US Treasury holdings $135.9 billion, UAE $108.1 billion in September",
+   "section": "MENA",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "US Treasury securities recorded against Saudi Arabia stood at $135.9 billion at end-September and the UAE at $108.1 billion, down from $141.2 billion and $116.1 billion in August. Kuwait's holdings were $71.3 billion. Source: [The Edge, 19 Nov](https://edgeconsultancykw.com/saudi-arabia-uae-us-treasury-holdings-september-2026)."
+  }
+ ]
+}

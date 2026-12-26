@@ -1,0 +1,49 @@
+{
+ "topic": "finance",
+ "date": "2026-11-15",
+ "title": "Finance digest — 15 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-15&topic=finance",
+ "source": "/data/finance/2026-11-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Anthropic IPO draws $26 billion from chip and cloud backers",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC are investing $26 billion at the IPO price, expected at $70 to $78 a share. The listing was positioned as a make-or-break test for the technology industry. Source: [CNBC, 15 Nov](https://cnbc.com/2026/11/15/anthropic-ipo-is-make-or-break-for-the-technology-industry.html)."
+  },
+  {
+   "idx": 1,
+   "title": "World > The week ahead: Nvidia, Anthropic and the Fed",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The coming week was dominated by Nvidia's first quarterly report since Jensen Huang's exit, Anthropic's market debut and the release of Federal Reserve meeting minutes. The 10-year yield stood above 5% and a December hike was priced near-certain. Source: [CNBC Investing Club, 15 Nov](http://www.cnbc.com/investingclub/2026/11/15/3-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Cairo rises 0.31% while Doha's QE Index drops 1.80%",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The EGX 30 closed at 52,187.21, the region's only gain. Doha's QE Index fell 1.80% to 9,847.91, a third straight loss, and Riyadh's Tadawul ended four straight gains to close 0.66% lower at 10,258.22. Source: [The Edge, 15 Nov](https://edgeconsultancykw.com/middle-east-market-wrap-15-november-2026)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > Saudi inflation eases to 1.7% in October as housing costs rise 3.5%",
+   "section": "MENA",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The consumer price index rose 1.7% from a year earlier, down from 1.9% in September, GASTAT data showed. Housing, water, electricity and fuels rose 3.5% and transport 2.3%. Source: [Saudi Gazette, 15 Nov](https://saudigazette.com.sa/article/666265/saudi-arabia/inflation-in-saudi-arabia-reaches-17-in-october)."
+  }
+ ]
+}

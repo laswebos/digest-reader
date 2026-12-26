@@ -1,0 +1,39 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-13",
+ "title": "My hardware digest — 13 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-13&topic=hardware",
+ "source": "/data/hardware/2026-11-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 5 > Kiosk Satellite cronos 2026.11.5 turns on the nightly storage trim and cuts writes",
+   "section": "Echo Show 5",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "The Echo Show 5 2nd gen image now runs the storage trim once a day at 3 AM instead of never. An error report Android wrote every 30 minutes is gone, and the lock sound is off. Source: [Kiosk Satellite cronos-2026.11.5, 13 Nov](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/cronos-2026.11.5)."
+  },
+  {
+   "idx": 1,
+   "title": "Echo Show 8 > Kiosk Satellite athena 2026.11.3 turns on the nightly storage trim",
+   "section": "Echo Show 8",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "The Echo Show 8 2nd gen image now runs the storage trim once a day at 3 AM, which helps the eMMC spread wear. Nothing else changes on the Show. Source: [Kiosk Satellite athena-2026.11.3, 13 Nov](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/athena-2026.11.3)."
+  },
+  {
+   "idx": 2,
+   "title": "Echo Shows > techo5 v1.6.37 adds a keyboard for streamed dashboards",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Tapping a text field on a streamed dashboard brings up the Show’s keyboard. Calls can use your own ring, with an optional ring before a Drop In answers. A wake word now lights a screen that went dark for an empty room. Source: [techo5 v1.6.37, 13 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.37)."
+  }
+ ]
+}

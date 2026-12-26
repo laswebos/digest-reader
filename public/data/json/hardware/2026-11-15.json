@@ -1,0 +1,39 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-15",
+ "title": "My hardware digest — 15 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-15&topic=hardware",
+ "source": "/data/hardware/2026-11-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > techo5 v1.6.40 makes both 2nd gen Shows louder with the Fire OS volume curve",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The Echo Show 5 and Show 8 2nd gen now use the volume curve Fire OS used, read from the unit, so full volume matches Fire OS. The same step is louder from about step 10 up; turn the volume down after updating. Source: [techo5 v1.6.40, 15 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.40)."
+  },
+  {
+   "idx": 1,
+   "title": "Echo Shows > techo5 v1.6.41 plays announcements as they arrive",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Announcements start about a second in instead of waiting for the whole file, and a slow text-to-speech engine no longer fails after 30 seconds. The Echo Wall Clock lasts longer, and first-run setup follows the screen language. Source: [techo5 v1.6.41, 15 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.41)."
+  },
+  {
+   "idx": 2,
+   "title": "Xpenology > Arc 4.2.5 updates addons and LKMs",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Arc 4.2.5 is a bug-fix build with updated dependencies. It ships addons dated 14 November and LKMs dated 9 November. Source: [Arc 4.2.5, 15 Nov](https://github.com/AuxXxilium/arc/releases/tag/4.2.5)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-07",
+ "title": "My hardware digest — 7 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-07&topic=hardware",
+ "source": "/data/hardware/2026-11-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > techo5 v1.6.30 gives every Show a first-run setup",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "A newly installed device walks through first-run setup, so a Show can be given to someone and set itself up. Timers now survive a reconnect. Source: [techo5 v1.6.30, 7 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.30)."
+  },
+  {
+   "idx": 1,
+   "title": "Xpenology > TinyCore RedPill 1.4.7.1 sets a minimum Alpine OpenSSH version",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "The loader now requires OpenSSH 10.3_p1-r2 or later in its Alpine package restore step, while newer compatible versions are still chosen. DSM’s SSH service and settings do not change. Source: [TinyCore RedPill v1.4.7.1, 7 Nov](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.7.1)."
+  },
+  {
+   "idx": 2,
+   "title": "GeekMagic SmallTV Pro > smalltv-mod 3.5.0 locks the web page whenever a password is set",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "A password saved with the ask box unticked used to leave the page open, including settings export and Wi-Fi passwords. That is fixed. ESP8266 boards without Home Assistant get about 6.5 KB more free heap, and the last crash survives a restart. Source: [smalltv-mod v3.5.0, 7 Nov](https://github.com/giovi321/smalltv-mod/releases/tag/v3.5.0)."
+  }
+ ]
+}

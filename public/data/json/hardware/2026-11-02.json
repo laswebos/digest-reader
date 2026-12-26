@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-02",
+ "title": "My hardware digest — 2 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-02&topic=hardware",
+ "source": "/data/hardware/2026-11-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > techo5 v1.6.21 adds voice request details and keeping speech out of history",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Voice request events now carry the wake score and a reason when a request is canceled. A new switch keeps what you say and the reply out of Home Assistant history and logs. Diagnostics are new, and the Show 8 2nd gen gets an opt-in boot layer. Source: [techo5 v1.6.21, 2 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.21)."
+  },
+  {
+   "idx": 1,
+   "title": "Echo Shows > techo5 v1.6.22 adds rain on glass, voice news updates and Wi-Fi quiet hours",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Rain now runs down the weather page and lightning strikes in branches. You can ask for a short news update by voice. Wi-Fi quiet hours are new, and a repeating alarm can skip one morning from its wake light page. Source: [techo5 v1.6.22, 2 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.22)."
+  }
+ ]
+}

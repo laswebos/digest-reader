@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-11-02",
+ "title": "Algo trading digest — 02 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-02&topic=algo",
+ "source": "/data/algo/2026-11-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > On-chain order-flow persistence is mostly racing, not herding",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper separates two reasons consecutive orders move together across accounts: herding on a public signal, and a race for price on a centralized exchange. On Uniswap v3 USDC-WETH the herding share is 0.65-0.86 but the cross-account ratio is only 0.05-0.10; on an on-chain limit order book it is 0.72-0.76. Source: [arXiv 2611.02616, 2 Nov](https://arxiv.org/abs/2611.02616)."
+  }
+ ]
+}

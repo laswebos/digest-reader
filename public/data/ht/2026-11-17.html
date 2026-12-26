@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HT project digest — 17 Nov 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>HT project digest — 17 Nov 2026</h1>
+<p>Sources for the HT platform: Binance futures and spot, Bybit V5, the WordPress and PHP dashboards, the Flutter max-journal app, UAE rules and open-source bots.</p>
+<h3>1. <span class="cat">Breaking change</span> Binance changes the openOrderLoss event for Portfolio Margin</h3>
+<p>From 23 November the openOrderLoss event reports one aggregated account-level loss in USD in the field o. The per-asset array O is gone, so any client that reads O must be updated. Binance also added GET /sapi/v2/portfolio/retail/collateralRate and will retire the older collateral rate endpoint. Source: <a href="https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log">Binance change log, 17 Nov</a>.</p>
+<p><em>Why it matters for HT: If the risk monitor reads field O, it will show nothing after 23 November.</em></p>
+<h3>2. <span class="cat">Releases</span> WordPress 7.2 reaches Release Candidate 1</h3>
+<p>WordPress published the first release candidate for 7.2. It is still under development and WordPress asks for testing on a staging site only. The final release is planned for December. Source: <a href="https://wordpress.org/news/2026/11/wordpress-7-2-release-candidate-1/">WordPress, 17 Nov</a>.</p>
+<p><em>Why it matters for HT: Read the upgrade notes before testing, because 7.2 changes the REST API.</em></p>
+</body></html>

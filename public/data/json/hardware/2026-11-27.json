@@ -1,0 +1,59 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-27",
+ "title": "My hardware digest — 27 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-27&topic=hardware",
+ "source": "/data/hardware/2026-11-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 5 > Kiosk Satellite cronos 2026.11.6 records the raw microphone and changes unlock advice",
+   "section": "Echo Show 5",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Voice capture sources now record the raw microphone, so the Show no longer hears Amazon processed audio after the privacy button is used. The unlocking guide no longer says to update Fire OS; it says to keep the Show off Wi-Fi until unlocked. Source: [Kiosk Satellite cronos-2026.11.6, 27 Nov](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/cronos-2026.11.6)."
+  },
+  {
+   "idx": 1,
+   "title": "Echo Show 8 > Kiosk Satellite athena 2026.11.4 fixes wake word and sound after the privacy button",
+   "section": "Echo Show 8",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Kiosk Satellite moved to Android voice sources while privacy was on, and on this Show they ran Amazon’s voice pipeline, clipping the wake word and blocking sound. Android now records the raw microphone. The unlock guide no longer says to update Fire OS. Source: [Kiosk Satellite athena-2026.11.4, 27 Nov](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/athena-2026.11.4)."
+  },
+  {
+   "idx": 2,
+   "title": "Echo Shows > techo5 v1.6.55 gives add-ons their own screens",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "An add-on you allow can show a page under a new Add-ons tab and a small card over the clock. With Nearest device on, every device that hears the wake word chimes at once and the others go quiet. Source: [techo5 v1.6.55, 27 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.55)."
+  },
+  {
+   "idx": 3,
+   "title": "GeekMagic SmallTV Pro > smalltv-mod 3.14.0 breaks the radar on ESP8266 boards",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Version 3.14.0 reads a local ADS-B receiver such as dump1090 or readsb. The release warns that on ESP8266 no radar request is sent at all, so every poll fails with connect failed and http -2. ESP32 boards are not affected. Use 3.14.1. Source: [smalltv-mod v3.14.0, 27 Nov](https://github.com/giovi321/smalltv-mod/releases/tag/v3.14.0)."
+  },
+  {
+   "idx": 4,
+   "title": "Yandex Station > YSE adds a fix for a station that ignores fast commands and app settings",
+   "section": "Yandex Station",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "The wiki adds a recovery for a station that does not react to quick commands or app settings, for when the owner forgot to restore DNS after a root setup. Source: [YSE, 27 Nov](https://github.com/Marker284/yandex-station-extended/commit/0d04e040d04763962ee470353f219682fd6ac241)."
+  }
+ ]
+}

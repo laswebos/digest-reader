@@ -1,0 +1,59 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-08",
+ "title": "Crypto digest — 08 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-08&topic=crypto",
+ "source": "/data/crypto/2026-11-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin drops to $74,559 and Ether loses 5.2%",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $74,559, down 1.6%. Ethereum ended at $2,121, down 5.2%. The Fear and Greed Index read 28, up from 25. Source: [CoinDesk.cc, 8 Nov](https://coindesk.cc/briefing/2026-11-08)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Keplr disables Google and Apple logins after a Web3Auth key exposure",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Keplr paused social logins after Web3Auth exposed some private keys for wallets created with Google or Apple. Trackers logged $6.01 million in transfers from over 44,000 wallets, though Web3Auth said some were its own recovery moves. Source: [CoinDesk.cc, 8 Nov](https://coindesk.cc/story/2026/11/keplr-halts-google-apple-logins-as-6m-wallet-drain-hits-cosmos)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Buterin says Ethereum should value security over fee burning",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Vitalik Buterin questioned whether fee burning can support ETH's value. He said the network should put decentralisation and security first. Source: [CoinDesk.cc, 8 Nov](https://coindesk.cc/story/2026/11/ethereum-co-founder-vitalik-buterin-defends-anti-data-center-movements)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Binance restores HYPE and APT withdrawals",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Binance reopened HYPE and APT withdrawals as it continues phased recovery from the 29 October breach. Other assets are still waiting for security checks. Source: [CoinDesk.cc, 8 Nov](https://coindesk.cc/story/2026/11/binance-restores-hype-apt-withdrawals-as-post-hack-recovery-continues)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > Dubai's DFSA says tokenisation needs on-chain cash and better links",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The DIFC regulator published a white paper on scaling tokenisation, with input from BlackRock, Ripple, Robinhood and Standard Chartered. It says tokenised securities need trusted digital cash and interoperable platforms. Source: [Nakoda News, 8 Nov](https://news.nakoda.ai/article/dfsa-white-paper-scaling-tokenisation-digital-cash-interoperability)."
+  }
+ ]
+}

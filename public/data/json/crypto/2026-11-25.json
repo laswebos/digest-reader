@@ -1,0 +1,79 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-25",
+ "title": "Crypto digest — 25 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-25&topic=crypto",
+ "source": "/data/crypto/2026-11-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin rises 1.1% to $60,404 and Ether to $1,692",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $60,404, up 1.1%. Ethereum ended at $1,692, up 0.8%. The Fear and Greed Index read 13, up from 11. Source: [CoinDesk.cc, 25 Nov](https://coindesk.cc/briefing/2026-11-25)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Tether invests in Argentina's Lemon to widen USDT and XAUT use",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Tether did not disclose the size or valuation of its investment in Lemon. It says the deal will support digital asset products across Latin America. Source: [CoinDesk.cc, 25 Nov](https://coindesk.cc/story/2026/11/tether-invests-in-argentine-lemon-to-boost-usdt-adoption-across-latin-america)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Braiins warns of hashrate hijacking attacks on bitcoin miners",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Braiins says attackers rerouted miner connections to impostor pools by exploiting Stratum V1 and BGP routing flaws. Sites in Latin America and Europe were affected. Source: [CoinDesk.cc, 25 Nov](https://coindesk.cc/story/2026/11/braiins-warns-of-widespread-bitcoin-hashrate-hijacking-attacks)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Saylor says Strategy aims to buy all remaining bitcoin",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Michael Saylor said Strategy wants to buy the roughly 900,000 BTC still to be mined and push the price to $10 million. Its 851,305 BTC sit $14.6 billion below cost. Source: [CoinDesk.cc, 25 Nov](https://coindesk.cc/story/2026/11/michael-saylor-strategy-will-buy-all-bitcoin-and-drive-btc-to-10m)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Strategic bitcoin reserve bill reaches the House floor",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The House Financial Services Committee reported H.R. 8957. The bill would codify the strategic bitcoin reserve with a 20-year lock-up on reserve coins. Source: [CoinDesk.cc, 25 Nov](https://coindesk.cc/story/2026/11/strategic-bitcoin-reserve-bill-clears-house-committee-heads-to-floor)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > ADGM lists a token tied to BlackRock's bitcoin fund; most UAE residents cannot buy",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "ADGM's FSRA admitted iShares Bitcoin Trust bStocks (IBITB) to its official list on 25 November. Binance opened trading that afternoon, but the token's terms bar buyers in the UAE outside ADGM. Source: [bitcoin.ae, 25 Nov](https://bitcoin.ae/news/adgm-lists-binance-bitcoin-fund-token/)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > VARA keeps bitcoin out of Dubai firms' cash buffers",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "US regulators said on 23 November that bitcoin may count toward exchanges' financial resources. Dubai's VARA still allows only cash and accepted dollar or dirham tokens in the required buffer, as of 25 November. Source: [bitcoin.ae, 25 Nov](https://bitcoin.ae/news/vara-keeps-bitcoin-out-of-cash-buffer/)."
+  }
+ ]
+}

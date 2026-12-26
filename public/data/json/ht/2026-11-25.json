@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-11-25",
+ "title": "HT project digest — 25 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-25&topic=ht",
+ "source": "/data/ht/2026-11-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Attackers start to use the WP Rocket code execution hole",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "WP Rocket before 3.24.2 has CVE-2026-125812, scored 9.8, which lets an unauthenticated attacker write and run PHP on the server. It only affects sites with LazyLoad for CSS background images or Host Fonts Locally switched on. Patchstack says the first exploitation attempt was at 15:27 UTC on 25 November and the volume rose fast after that. WP Rocket does not update itself. Source: [Patchstack, 27 Nov](https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack).\n\nWhy it matters for HT: The dashboards use caching; update WP Rocket by hand because it does not self-update."
+  },
+  {
+   "idx": 1,
+   "title": "Binance suspends all withdrawals for wallet maintenance",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance will suspend withdrawals on all networks from 06:00 UTC on 25 November for wallet maintenance. The exchange expects recovery to take about 60 minutes. Deposits and trading were not named in the notice. Source: [Binance, 24 Nov](https://www.binance.com/en/support/announcement/detail/0a9406ec25f44a97b82747ca199ed942).\n\nWhy it matters for HT: Do not schedule payouts or rebalances in that hour; all withdrawals stop."
+  }
+ ]
+}

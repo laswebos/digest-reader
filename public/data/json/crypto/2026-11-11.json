@@ -1,0 +1,79 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-11",
+ "title": "Crypto digest — 11 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-11&topic=crypto",
+ "source": "/data/crypto/2026-11-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin edges up to $74,034 and Ether to $2,058",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $74,034, up 0.4%. Ethereum ended at $2,058, up 0.5%. The Fear and Greed Index read 29, down from 32. Source: [CoinDesk.cc, 11 Nov](https://coindesk.cc/briefing/2026-11-11)."
+  },
+  {
+   "idx": 1,
+   "title": "World > NYSE picks Avalanche as the settlement ledger for tokenized stocks",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "NYSE plans to use Avalanche for settlement on a 24/7 tokenized securities platform. AVAX led crypto gains, though analysts asked how much token demand the deal creates. Source: [CoinDesk.cc, 11 Nov](https://coindesk.cc/story/2026/11/avalanches-avax-leads-crypto-gains-following-nyse-tokenization-deal)."
+  },
+  {
+   "idx": 2,
+   "title": "World > MSCI deletes Strategy from its USA, World and ACWI indexes",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "MSCI confirmed Strategy will leave its USA, World and ACWI indexes at the 30 November close. The November review also removed Metaplanet. Source: [CoinDesk.cc, 11 Nov](https://coindesk.cc/story/2026/11/strategy-mstr-stock-braces-for-msci-index-verdict-tonight)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Formation Securities notice sets up an Orca-powered Solana stock venue",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "The venue is targeted for early 2027 and would trade tokenized Galaxy Digital, Exodus and Forward Industries shares. It would operate under the SEC's Innovation Exemption. Source: [CoinDesk.cc, 11 Nov](https://coindesk.cc/story/2026/11/galaxy-exodus-tokenized-shares-headed-to-orca-powered-solana-venue-in-2027)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Coinbase wins final OCC approval for a national trust custody charter",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Coinbase's national trust company won final approval from the OCC to run a crypto custody business. Source: [CoinDesk.cc, 11 Nov](https://coindesk.cc/story/2026/11/coinbase-wins-final-federal-approval-to-run-crypto-custody-business-under-national-trust-c)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Commercial Bank of Dubai completes a wholesale Digital Dirham trade with Bank of China",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "CBD sent and received wholesale Digital Dirham with Bank of China through the UAE central bank's Jisr platform. Source: [LARA on the Block, 11 Nov](https://laraontheblock.com/commercial-bank-of-dubai-completes-cbdc-transaction-with-bank-of-china/)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > OpenAssets opens an ADGM base and joins Hub71",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "OpenAssets set up OpenAssets Middle East in ADGM and joined Hub71 in Abu Dhabi. It offers a unified stack for tokenizing and settling assets. Source: [LARA on the Block, 11 Nov](https://laraontheblock.com/uae-based-openassets-offers-unified-tech-stack-to-tokenize-assets-out-of/)."
+  }
+ ]
+}

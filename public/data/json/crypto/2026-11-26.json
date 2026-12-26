@@ -1,0 +1,69 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-26",
+ "title": "Crypto digest — 26 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-26&topic=crypto",
+ "source": "/data/crypto/2026-11-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin holds $60,494 as Ether slips 0.3% to $1,687",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $60,494, up 0.1%. Ethereum ended at $1,687, down 0.3%. The Fear and Greed Index read 11, down from 13. Source: [CoinDesk.cc, 26 Nov](https://coindesk.cc/briefing/2026-11-26)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Spain lets Sepblac freeze crypto accounts without a prior court order",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Royal Decree-Law 44/2026 gives Spain's financial intelligence unit power to suspend crypto accounts and transactions for limited periods. Court review comes afterwards, and the law is due to take effect on 25 January 2027. Source: [CoinDesk.cc, 26 Nov](https://coindesk.cc/story/2026/11/spain-lets-its-financial-intelligence-unit-freeze-crypto-accounts-without-a-court-order)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Sky seeks an emergency vote to move $25 million USDS",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Sky used its emergency response mechanism to speed a planned 25 million USDS transfer to its foundation. stUSDS depositors face more than two weeks of withdrawal limits. Source: [CoinDesk.cc, 26 Nov](https://coindesk.cc/story/2026/11/sky-proposes-emergency-vote-on-25m-transfer-amid-liquidity-stress)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Ethereum ICO whale closes a wallet that turned $31,000 into $87.21 million",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "An early Ethereum buyer sold a final 45,000 ETH on 26 November. The decade-old position returned an estimated 2,800 times cost. Source: [CoinDesk.cc, 26 Nov](https://coindesk.cc/story/2026/11/ethereum-ico-whale-turns-31k-into-87m-a-2800x-return)."
+  },
+  {
+   "idx": 4,
+   "title": "World > KuCoin to delist Monero on 30 November as XMR falls 15%",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "KuCoin will close Monero spot markets on 30 November and withdrawals on 31 December. XMR fell about 15% after the notice and is down 25% on the month. Source: [CoinDesk.cc, 26 Nov](https://coindesk.cc/story/2026/11/monero-xmr-drops-15-as-kucoin-sets-delisting-date)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > ADI Foundation and Hashed sign a term sheet for Asia-MENA market access",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "ADI Foundation and Abu Dhabi-based Hashed signed a non-binding term sheet. They will introduce institutions and portfolio companies in South Korea, Japan, Thailand and the Middle East and Africa to each other. Source: [Chainwire, 26 Nov](https://chainwire.org/2026/11/26/adi-foundation-and-hashed-global-management-limited-collaborate-on-two-way-market-access-in-the-amea-region)."
+  }
+ ]
+}

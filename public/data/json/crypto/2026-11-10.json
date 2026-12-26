@@ -1,0 +1,79 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-10",
+ "title": "Crypto digest — 10 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-10&topic=crypto",
+ "source": "/data/crypto/2026-11-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin falls 2.1% to $73,709 and Ether drops 3.9%",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $73,709, down 2.1%. Ethereum ended at $2,049, down 3.9%. The Fear and Greed Index read 32, up from 29. Source: [CoinDesk.cc, 10 Nov](https://coindesk.cc/briefing/2026-11-10)."
+  },
+  {
+   "idx": 1,
+   "title": "World > BlackRock says security fears are pushing bitcoin whales into IBIT",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "BlackRock's Robbie Mitchnick said large bitcoin holders are converting coins into IBIT shares at a record pace. Security, estate planning and access are cited. Source: [CoinDesk.cc, 10 Nov](https://coindesk.cc/story/2026/11/blackrock-security-fears-are-driving-bitcoin-whales-into-ibit)."
+  },
+  {
+   "idx": 2,
+   "title": "World > China's central bank investigates Solana's Shanghai advertising campaign",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The PBOC will investigate the entities and people behind Solana's Shanghai advertising and mainland events. It is China's latest move against crypto promotion. Source: [CoinDesk.cc, 10 Nov](https://coindesk.cc/story/2026/11/pboc-opens-probe-into-solana-advertising-campaign-in-shanghai)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Initia halts its layer-1 chain again after a $615,000 exploit",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Compromised rollup infrastructure keys let an attacker make unauthorised transfers of about $615,000. It is Initia's second shutdown in under three weeks. Source: [CoinDesk.cc, 10 Nov](https://coindesk.cc/story/2026/11/initia-halts-blockchain-after-615k-exploit-as-init-price-surges-over-60)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Bitcoin slides toward $74,000 as December Fed hike odds hit 96%",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin fell 1.3% after Fed Governor Christopher Waller backed a December rate hike. Implied odds of a hike reached 96%. Source: [CoinDesk.cc, 10 Nov](https://coindesk.cc/story/2026/11/bitcoin-price-eyes-74k-as-fed-rate-hike-bets-hit-96-after-waller-speech)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > VARA and Mastercard sign an MoU on stablecoin payments in Dubai",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Dubai's regulator and Mastercard will work together on payments infrastructure and stablecoin use during Dubai Future Finance Week. Source: [LARA on the Block, 10 Nov](https://laraontheblock.com/vara-and-mastercard-to-develop-stablecoin-and-payments-infrastructure-in-dubai/)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > CFI Financial's CFIX gets VARA in-principle approval",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "CFIX Virtual Assets Broker & Dealer Services received in-principle approval from Dubai's VARA for broker-dealer services. It cannot serve clients until it gets a full licence. Source: [LARA on the Block, 10 Nov](https://laraontheblock.com/cfi-financial-group-officially-moving-into-virtual-assets-space-with-vara-in-principle-approval/)."
+  }
+ ]
+}

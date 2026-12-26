@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-11-27",
+ "title": "HT project digest — 27 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-27&topic=ht",
+ "source": "/data/ht/2026-11-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "The FTA tightens the test for moving tax losses",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The FTA published public clarifications CTP013 and CTP014 on Article 38 of the Corporate Tax Law. CTP013 says the 75% ownership condition needs one common owner, because holdings by several people cannot be added together. CTP014 says the ownership must exist from the start of the tax period in which the loss arises, so a company bought mid-year cannot move losses for that year. Source: [FTA, 27 Nov](https://tax.gov.ae//Datafolder/Files/Pdf/2026/Guide/CTP013.pdf).\n\nWhy it matters for HT: If a UAE tax group claims losses from a new parent, the 75% test is now stricter."
+  },
+  {
+   "idx": 1,
+   "title": "Binance adds algo orders to COIN-M futures",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance enabled algo order endpoints for COIN-M futures: POST /dapi/v1/algoOrder, the matching cancel and query calls, and the WebSocket methods algoOrder.place and algoOrder.cancel. It also added the ALGO_UPDATE and CONDITIONAL_ORDER_TRIGGER_REJECT user data events. Source: [Binance change log, 27 Nov](https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log).\n\nWhy it matters for HT: COIN-M bots get native algo orders; the old conditional path keeps working for now."
+  }
+ ]
+}

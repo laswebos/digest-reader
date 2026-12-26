@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-11-16",
+ "title": "HT project digest — 16 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-16&topic=ht",
+ "source": "/data/ht/2026-11-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "A leaked API key drains about 10.4 million USDC from Lighter",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Lighter paused withdrawals and pool creation after about 10,393,000 USDC left its Ethereum contract. The exchange said the attacker worked out one trader's API keys from signatures made by unofficial signing code that reused nonces. The keys could not withdraw to an outside wallet, so the attacker moved the funds through a public pool instead. Source: [Lighter, 16 Nov](https://x.com/Lighter_xyz/status/2122311006604984497).\n\nWhy it matters for HT: Keys without withdrawal rights can still trade, so the HT signer must never reuse a nonce."
+  },
+  {
+   "idx": 1,
+   "title": "Binance lists HYPEUSDC and TRXUSDC perpetuals",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Futures launched HYPEUSDC at 08:30 UTC and TRXUSDC at 08:35 UTC on 16 November, both with up to 75x leverage and a 5 USDC minimum notional. HYPE settles funding every four hours and TRX every eight. Both contracts join futures copy trading within 24 hours of launch. Source: [Binance, 16 Nov](https://www.binance.com/en/support/announcement/detail/2d89a5966b174a2689ab2c2a15db1757).\n\nWhy it matters for HT: Two new USDC-margined perps need a symbol map that accepts USDC collateral."
+  }
+ ]
+}

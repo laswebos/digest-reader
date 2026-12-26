@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-11-26",
+ "title": "Algo trading digest — 26 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-26&topic=algo",
+ "source": "/data/algo/2026-11-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Order flow gets busier before a liquidation cascade, not quieter",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Across 15,833 liquidation cascades in 149 Hyperliquid perpetuals, taker order flow in the hour before swung 1.13 times its usual level, against 0.84 times at a random moment. Only 47.3% of cascades had a quieter hour before them, against 53.9% from chance. Source: [VYX, 26 Nov](https://vyx.app/research/does-order-flow-go-quiet-before-a-liquidation-cascade)."
+  },
+  {
+   "idx": 1,
+   "title": "Crypto market structure and quant research > What a $5 million trade costs on Hyperliquid",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "A 42-market Hyperliquid study finds a $5 million BTC sweep cost 1.5 bps against mid and $1 million in HYPE cost 8.2 bps. Stock-perp books lost about half their depth outside the underlying cash session and cost 1.7 to 3.7 times more where $5 million still filled. Source: [4pillars, 26 Nov](https://research.4pillars.io/en/research/how-do-you-trade-5million-on-hyperliquid)."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-03",
+ "title": "Crypto digest — 03 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-03&topic=crypto",
+ "source": "/data/crypto/2026-11-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin rises to $77,541 as Ether adds 1.3%",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $77,541, up 1.1%. Ethereum ended at $2,279, up 1.3%. The Fear and Greed Index read 26, down from 37. Source: [CoinDesk.cc, 3 Nov](https://coindesk.cc/briefing/2026-11-03)."
+  },
+  {
+   "idx": 1,
+   "title": "World > BlackRock's IBIT leads $398.6 million of Bitcoin ETF outflows",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "US spot Bitcoin ETFs had $398.6 million in net outflows on Monday. BlackRock's IBIT lost $405.3 million, its largest daily redemption since June. Source: [CoinDesk.cc, 3 Nov](https://coindesk.cc/story/2026/11/blackrocks-ibit-sees-biggest-bitcoin-etf-outflows-since-june)."
+  },
+  {
+   "idx": 2,
+   "title": "World > 1win raises $61 million in a public sale and launches $1WIN on Solana",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "The gaming platform completed its token generation event after a two-week public sale. More than 6,100 investors took part. Source: [CoinDesk.cc, 3 Nov](https://coindesk.cc/story/2026/11/1win-launches-1win-token-on-solana-after-61-million-public-sale)."
+  },
+  {
+   "idx": 3,
+   "title": "World > CFTC opens a path for equity perpetual futures as a crypto bill stalls",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The CFTC approved equity perpetual futures for eligible US exchanges and advanced a crypto registration proposal. Lawmakers in Congress have not passed the market structure bill. Source: [CoinDesk.cc, 3 Nov](https://coindesk.cc/story/2026/11/cftc-opens-regulatory-path-for-crypto-markets-as-us-lawmakers-stall)."
+  },
+  {
+   "idx": 4,
+   "title": "World > NEAR falls 7% after stakers back an issuance cut",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "NEAR's House of Stake approved HSP-029, cutting the maximum annual issuance from 2.5% to 1.6% over 24 months. The token fell about 7% on Tuesday. Source: [CoinDesk.cc, 3 Nov](https://coindesk.cc/story/2026/11/near-price-drops-7-as-token-issuance-cut-proposal-passes)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > FAB completes a two-way digital asset transfer with Komainu",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "First Abu Dhabi Bank moved a portfolio of digital assets into and out of regulated custody through Komainu. The bank says the step brings its digital asset financing into operation. Source: [LARA on the Block, 3 Nov](https://laraontheblock.com/uae-fab-bank-can-now-support-digital-asset-activity-with-komainu/)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Oman and China agree to cooperate on CBDCs and AI",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Oman and China signed an agreement to cooperate on central bank digital currencies and artificial intelligence. Source: [LARA on the Block, 3 Nov](https://laraontheblock.com/oman-and-china-to-cooperate-on-cbdcs-and-ai/)."
+  }
+ ]
+}

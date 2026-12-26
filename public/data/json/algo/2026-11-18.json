@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-11-18",
+ "title": "Algo trading digest — 18 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-18&topic=algo",
+ "source": "/data/algo/2026-11-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Algorithmic market making can create rough volatility",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper models each market maker as a desk moving its quote distances toward targets from an unknown oracle, updating on its own lookback horizon. The resulting order flow has power-law memory and can produce rough volatility, tested on six months of Binance data with about 790 million orders. Source: [arXiv 2611.24028, 18 Nov](https://arxiv.org/abs/2611.24028)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Vibe-Trading keeps an agent's trading state tied to its data snapshot",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Vibe-Trading is an agent-native framework that unifies market research, data, strategy generation, backtesting, portfolio analysis and paper trading, keeping results tied to a time, data snapshot and execution context. Source: [arXiv 2611.24845, 18 Nov](https://arxiv.org/abs/2611.24845)."
+  },
+  {
+   "idx": 2,
+   "title": "Open-source crypto algo projects > Hummingbot 2.18.0 updates exchange connectors and fixes a throttle race",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release fixes a race condition in the API throttler, updates the Lighter SDK to 1.1.2, upgrades Derive spot and perpetual connectors to the v3 API, and allows dYdX v4 perpetual initialisation without a mnemonic. Source: [Hummingbot v2.18.0, 18 Nov](https://github.com/hummingbot/hummingbot/releases/tag/v2.18.0)."
+  },
+  {
+   "idx": 3,
+   "title": "Crypto market structure and quant research > Glassnode adds Book Churn to measure how fast order books are rewritten",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Glassnode introduces Book Churn, a metric that counts how often order-book price levels are revised. It tests the metric as a volatility indicator on Binance BTCUSDT and ETHUSDT perpetuals. Source: [Glassnode, 18 Nov](https://research.glassnode.com/book-churn)."
+  }
+ ]
+}

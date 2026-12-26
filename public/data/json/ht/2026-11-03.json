@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-11-03",
+ "title": "HT project digest — 3 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-03&topic=ht",
+ "source": "/data/ht/2026-11-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "WordPress 7.2 Beta 4 is ready for testing",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The fourth beta of WordPress 7.2 is out. WordPress says to test it on a staging site only, never on a live or mission-critical install. The 7.2 release is still planned for December. Source: [WordPress, 3 Nov](https://wordpress.org/news/2026/11/wordpress-7-2-beta-4/).\n\nWhy it matters for HT: Test the plugins on a staging copy; 7.2 is not for the live dashboards yet."
+  }
+ ]
+}

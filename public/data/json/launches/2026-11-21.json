@@ -1,0 +1,149 @@
+{
+ "topic": "launches",
+ "date": "2026-11-21",
+ "title": "Startups and product launches digest — 21 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-21&topic=launches",
+ "source": "/data/launches/2026-11-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Rakazo is an open-source alternative to hosted AI agents",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Rakazo runs persistent AI teammates on your own machine with your own model keys, readable routines, approval rules and audit logs. Launch: [Rakazo on Product Hunt](https://www.producthunt.com/products/rakazo). Maker: [rakazo.com](https://rakazo.com/). Source: Product Hunt, 15 Nov."
+  },
+  {
+   "idx": 1,
+   "title": "OpenFrame sends AI agents to run IT work",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "OpenFrame from Flamingo ships two agents: Mingo patches devices, writes scripts and fixes drift, and Fae handles employee IT requests. Launch: [OpenFrame on Product Hunt](https://www.producthunt.com/products/openframe-3). Maker: [flamingo.run/openframe](https://www.flamingo.run/openframe). Source: Product Hunt, 16 Nov."
+  },
+  {
+   "idx": 2,
+   "title": "Boost.space AgentOS gives agents shared business context",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "AgentOS gives any AI agent context, skills and tools inside a business, with access to 1,400+ models and 1,500+ tools. Launch: [Boost.space AgentOS on Product Hunt](https://www.producthunt.com/products/boost-space). Maker: [boost.space](https://boost.space). Source: Product Hunt, 16 Nov."
+  },
+  {
+   "idx": 3,
+   "title": "Creatify Max runs ad campaigns from a brief",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Creatify Max drafts video ads from a URL or brief, prepares campaigns for Meta, TikTok, Google and Snap, and reports on results daily. Launch: [Creatify Max on Product Hunt](https://www.producthunt.com/products/creatify). Maker: [creatify.ai](https://creatify.ai/features/agent). Source: Product Hunt, 17 Nov."
+  },
+  {
+   "idx": 4,
+   "title": "RankSpot gives agents an SEO and AI-search execution layer",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "RankSpot connects over MCP so an agent can write and publish articles and pitch backlinks, with pay-as-you-go pricing. Launch: [RankSpot on Product Hunt](https://www.producthunt.com/products/rankspot). Maker: [rankspot.ai](https://www.rankspot.ai). Source: Product Hunt, 17 Nov."
+  },
+  {
+   "idx": 5,
+   "title": "Appxiom gives coding agents production context",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Appxiom supplies coding agents with crashes, memory leaks, failed network calls and broken user journeys across Android, iOS, Flutter, KMP and web. Launch: [Appxiom on Product Hunt](https://www.producthunt.com/products/appxiom). Maker: [appxiom.com](https://www.appxiom.com). Source: Product Hunt, 17 Nov."
+  },
+  {
+   "idx": 6,
+   "title": "S.Space puts a team and all its AI agents in one workspace",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "S.Space brings Claude Code, Codex and other agents from any vendor into one workspace with shared memory and hand-offs. Launch: [S.Space on Product Hunt](https://www.producthunt.com/products/s-space). Maker: [s.space](https://s.space). Source: Product Hunt, 18 Nov."
+  },
+  {
+   "idx": 7,
+   "title": "Bluedot Phone Calls takes notes on calls without a bot",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Bluedot captures audio from your device and now covers phone calls, with a no-bot privacy-first approach. Launch: [Bluedot Phone Calls on Product Hunt](https://www.producthunt.com/products/bluedot-2). Maker: [bluedothq.com](https://www.bluedothq.com). Source: Product Hunt, 18 Nov."
+  },
+  {
+   "idx": 8,
+   "title": "TestSprite 4.0 adds an AI testing agent",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "TestSprite 4.0 covers test planning, code generation, execution and debugging for frontend and backend. Launch: [TestSprite 4.0 on Product Hunt](https://www.producthunt.com/products/testsprite). Maker: [testsprite.com](https://www.testsprite.com). Source: Product Hunt, 19 Nov."
+  },
+  {
+   "idx": 9,
+   "title": "Verse Engine turns 3D assets into a live link",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Verse Engine is a browser-native 3D and XR engine that publishes assets from Blender, Unity or Unreal as a single link and streams only what the viewer sees. Launch: [Verse Engine on Product Hunt](https://www.producthunt.com/products/verse-engine-by-ctruh). Maker: [verse.ctruh.com](https://verse.ctruh.com/). Source: Product Hunt, 19 Nov."
+  },
+  {
+   "idx": 10,
+   "title": "Tripmojo plans, books and runs a trip",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Tripmojo syncs booking emails into one trip and its agent Mojo plans in a group chat, stores boarding passes, flags delays and splits expenses. Launch: [Tripmojo on Product Hunt](https://www.producthunt.com/products/tripmojo). Maker: [tripmojo.ai](https://tripmojo.ai). Source: Product Hunt, 20 Nov."
+  },
+  {
+   "idx": 11,
+   "title": "Codemany runs GitHub Actions on your own machines",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Codemany runs GitHub Actions on your own infrastructure with a fresh VM per job and claims 3x faster runs with no per-minute bill. Launch: [Codemany on Product Hunt](https://www.producthunt.com/products/codemany). Maker: [codemany.com](https://codemany.com). Source: Product Hunt, 21 Nov."
+  },
+  {
+   "idx": 12,
+   "title": "Versine lets an AI agent send money for you",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Versine is an agent-first consumer bank that lets an AI agent connected over MCP send and receive money with passkey approval. Launch: [Versine on Y Combinator launches](https://www.ycombinator.com/launches/X2Q-versine-send-money-with-ai). Maker: [versine.com](https://versine.com). Source: Y Combinator, 17 Nov."
+  },
+  {
+   "idx": 13,
+   "title": "Rezora IO is a self-improving AI receptionist for home services",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Rezora gives home-services businesses an AI voice receptionist that can go live in about 10 minutes. Launch: [Rezora IO on Y Combinator launches](https://www.ycombinator.com/launches/Xi8-rezora-io-the-self-improving-ai-receptionist-actually-built-for-nontechnical-users). Maker: [rezora.io](https://rezora.io/). Source: Y Combinator, 18 Nov."
+  }
+ ]
+}

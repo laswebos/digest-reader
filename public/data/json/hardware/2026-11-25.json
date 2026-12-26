@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-25",
+ "title": "My hardware digest — 25 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-25&topic=hardware",
+ "source": "/data/hardware/2026-11-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > techo5 v1.6.54 casts a phone screen or video to the Show",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The TECHO5 Cast Android app sends video or a whole screen with sound over Wi-Fi, encrypted with a pairing code. The Show asks first, and the feature is off by default. Now Playing gets a Queue button, and you can set a stop word. Source: [techo5 v1.6.54, 25 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.54)."
+  }
+ ]
+}

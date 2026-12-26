@@ -1,0 +1,79 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-17",
+ "title": "Crypto digest — 17 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-17&topic=crypto",
+ "source": "/data/crypto/2026-11-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin holds $64,917 and Ether $1,823 as open interest falls",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day little changed at $64,917. Ethereum ended at $1,823, up 0.1%. The Fear and Greed Index read 12, up from 10. Source: [CoinDesk.cc, 17 Nov](https://coindesk.cc/briefing/2026-11-17)."
+  },
+  {
+   "idx": 1,
+   "title": "World > World Bank teams with Circle and Citi to test stablecoin payments",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The World Bank Group will explore using USDC and Citi banking links for development fund disbursements. It starts in permitted borrower countries. Source: [CoinDesk.cc, 17 Nov](https://coindesk.cc/story/2026/11/world-bank-taps-circle-and-citi-to-test-stablecoins-for-development-payments)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Ether steadies near $1,820 as futures open interest falls to $9.12 billion",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Ethereum futures open interest hit its lowest since October 2024. Whale wallets and BitMine added ETH while spot ETFs shed nearly $400 million. Source: [CoinDesk.cc, 17 Nov](https://coindesk.cc/story/2026/11/ethereum-price-bounce-forecasts-6-drop-as-open-interest-sinks-to-912b)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Solflare adds MoneyGram cash withdrawals for USDC in 170+ markets",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Eligible Solflare users can turn USDC on Solana into local cash at MoneyGram locations in more than 170 markets. Fees are waived through 2026. Source: [CoinDesk.cc, 17 Nov](https://coindesk.cc/story/2026/11/solflare-brings-usdc-cash-withdrawals-to-170-markets-with-moneygram)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > ADI Foundation and Vision Bank explore tokenized deposits",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "ADI Foundation and ADGM-regulated Islamic bank Vision Bank signed an MoU to explore tokenized bank deposits. Source: [LARA on the Block, 17 Nov](https://laraontheblock.com/adi-foundation-and-uae-islamic-bank-vision-to-tokenize-deposits/)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > USDT theft cases rise in Lebanon as police sharpen tracing skills",
+   "section": "MENA",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Crystal Intelligence trained Lebanese authorities in tracing illicit crypto flows. The training follows more police reports of theft and fraud in face-to-face USDT trades. Source: [LARA on the Block, 17 Nov](https://laraontheblock.com/usdt-theft-cases-increase-in-lebanon-as-authorities-sharpen-crypto-tracing-skills-with-crystal-intelligence/)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Abu Dhabi Judicial Department takes on virtual asset rules",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Abu Dhabi Judicial Department is examining virtual asset regulations and laws as courts prepare for digital asset cases. Source: [LARA on the Block, 17 Nov](https://laraontheblock.com/abu-dhabi-judicial-department-takes-on-virtual-asset-regulations-and-laws/)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-11-01",
+ "title": "Algo trading digest — 01 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-01&topic=algo",
+ "source": "/data/algo/2026-11-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Learning AI agents and market makers can make stress last longer",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Irene Aldridge models AI trading agents and automated market makers together on a constant-product AMM. Herd-dominated and arbitrage-dominated markets of equal size have identical return distributions and turnover, yet their stress episodes can differ in length by an unbounded factor. Source: [arXiv 2611.01799, 1 Nov](https://arxiv.org/abs/2611.01799). Why it matters: stress risk can hide inside an AMM even when volatility and volume look normal."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > An AI outage registry built from status pages and on-chain MEV data",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "AIDA collects 5,868 deduplicated outage incidents across 30 AI providers from 2025 to 2026, paired with 5.04 million Ethereum MEV transactions and a 22-month Base panel of 1.1 billion swaps. Active arbitrage addresses quadrupled from late 2024 to late 2026. Source: [arXiv 2611.01656, 1 Nov](https://arxiv.org/abs/2611.01656)."
+  }
+ ]
+}

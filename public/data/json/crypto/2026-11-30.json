@@ -1,0 +1,89 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-30",
+ "title": "Crypto digest — 30 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-30&topic=crypto",
+ "source": "/data/crypto/2026-11-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin ends November at $59,577 as Ether rises 0.5%",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $59,577, down 0.6%. Ethereum ended at $1,663, up 0.5%. The Fear and Greed Index read 19, up from 11. Source: [CoinDesk.cc, 30 Nov](https://coindesk.cc/briefing/2026-11-30)."
+  },
+  {
+   "idx": 1,
+   "title": "World > SpaceX-Tesla merger would put 30,221 bitcoin on one balance sheet",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Filings show SpaceX holds 18,712 BTC and Tesla 11,509 BTC. A reported all-stock merger would create one of the largest corporate bitcoin treasuries. Source: [CoinDesk.cc, 30 Nov](https://coindesk.cc/story/2026/11/how-much-bitcoin-would-a-spacex-tesla-merger-control)."
+  },
+  {
+   "idx": 2,
+   "title": "World > BitMine buys 7,640 ETH and nears 5% of Ethereum supply",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "BitMine added 7,640 ETH in the week to 29 November, lifting holdings to 6.09 million tokens or 4.98% of supply. It valued total assets at $10.9 billion. Source: [CoinDesk.cc, 30 Nov](https://coindesk.cc/story/2026/11/tom-lees-bitmine-buys-7640-ethereum-as-eth-holdings-reach-609-million)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Bitcoin ETFs post a $1.64 billion weekly outflow as a record November ends",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "US spot bitcoin ETFs had a fifth straight losing week. November outflows reached $5.78 billion, on track for a monthly record. Source: [CoinDesk.cc, 30 Nov](https://coindesk.cc/story/2026/11/bitcoin-etfs-see-164b-in-weekly-net-outflows-as-negative-record-looms)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Buda says a breach exposed data of nearly 190,000 people",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The Chile-based exchange says an attacker guessed a collaborator's password to reach its Odoo accounting system. Records of nearly 190,000 users in Chile were exposed. Source: [CoinDesk.cc, 30 Nov](https://coindesk.cc/story/2026/11/buda-crypto-exchange-discloses-data-breach-affecting-nearly-190000-people)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Grayscale bitcoin and ether funds due to list on Abu Dhabi Securities Exchange in December",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Two US funds that hold crypto are expected to start trading on the Abu Dhabi Securities Exchange in December. Source: [bitcoin.ae, 30 Nov](https://bitcoin.ae/news/grayscale-bitcoin-and-ether-etfs-to-list-on-adx/)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Davensi gets a full VARA licence for a crypto-only business in Dubai",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "VARA gave Davensi AM FZCO its full licence on 23 November. It may broker crypto and manage portfolios, but clients cannot pay in or take out dirhams. Source: [bitcoin.ae, 30 Nov](https://bitcoin.ae/news/davensi-gets-vara-licence/)."
+  },
+  {
+   "idx": 7,
+   "title": "MENA > VARA counts 60 licensed firms and $2.02 trillion in yearly trading volume",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Dubai's VARA said licensed providers traded AED 7.43 trillion ($2.02 trillion) in 12 months and serve about 4 million investors. Assets under management reached AED 28 billion. Source: [Economy Middle East, 30 Nov](https://economymiddleeast.com/news/vara-dubais-licensed-virtual-asset-service-providers-record-2-02-trillion-in-trading-volumes-over-12-months)."
+  }
+ ]
+}

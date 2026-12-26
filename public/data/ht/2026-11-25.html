@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HT project digest — 25 Nov 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>HT project digest — 25 Nov 2026</h1>
+<p>What changed for HT: Binance futures and spot APIs, Bybit copy trading, the WordPress and PHP dashboards, the Flutter max-journal app, and UAE rules.</p>
+<h3>1. <span class="cat">Security</span> Attackers start to use the WP Rocket code execution hole</h3>
+<p>WP Rocket before 3.24.2 has CVE-2026-125812, scored 9.8, which lets an unauthenticated attacker write and run PHP on the server. It only affects sites with LazyLoad for CSS background images or Host Fonts Locally switched on. Patchstack says the first exploitation attempt was at 15:27 UTC on 25 November and the volume rose fast after that. WP Rocket does not update itself. Source: <a href="https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack">Patchstack, 27 Nov</a>.</p>
+<p><em>Why it matters for HT: The dashboards use caching; update WP Rocket by hand because it does not self-update.</em></p>
+<h3>2. <span class="cat">Breaking change</span> Binance suspends all withdrawals for wallet maintenance</h3>
+<p>Binance will suspend withdrawals on all networks from 06:00 UTC on 25 November for wallet maintenance. The exchange expects recovery to take about 60 minutes. Deposits and trading were not named in the notice. Source: <a href="https://www.binance.com/en/support/announcement/detail/0a9406ec25f44a97b82747ca199ed942">Binance, 24 Nov</a>.</p>
+<p><em>Why it matters for HT: Do not schedule payouts or rebalances in that hour; all withdrawals stop.</em></p>
+</body></html>

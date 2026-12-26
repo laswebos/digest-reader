@@ -1,0 +1,49 @@
+{
+ "topic": "finance",
+ "date": "2026-11-10",
+ "title": "Finance digest — 10 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-10&topic=finance",
+ "source": "/data/finance/2026-11-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > US consumer prices rise 0.4% in October, above forecast",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The CPI rose 0.4% after 0.6% in September, against a forecast of 0.3%, and core CPI rose 0.3%, the BLS said. The BLS published no annual rate because last year's shutdown prevented October 2025 data collection. Source: [CNBC, 10 Nov](https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html)."
+  },
+  {
+   "idx": 1,
+   "title": "World > S&P 500 slips 0.38% as 10-year Treasury yield hits 4.98%",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Nasdaq Composite fell 0.74% to 25,065.87 and the S&P 500 lost 0.38% to 7,520.93, with Nvidia down more than 5%. The 10-year Treasury yield rose 10 basis points to 4.98% and Brent settled 1.17% lower at $91.49. Source: [The Edge, 10 Nov](https://edgeconsultancykw.com/us-market-wrap-10-november-2026)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Saudi industrial output rises 15.6% from August but falls 10.9% on year",
+   "section": "MENA",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The industrial production index fell 10.9% from a year earlier in September to 101.3, but jumped 15.6% from August, GASTAT said. Non-oil activities rose 0.6% on the month to 134.3, the highest since January 2023. Source: [The Edge, 10 Nov](https://edgeconsultancykw.com/saudi-industrial-production-september-2026)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > Cairo jumps 2.08% and all seven Gulf markets close higher",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The EGX 30 rose to 52,483.46 as Dubai's DFM General added 1.36% to 6,170.20 and Abu Dhabi's FTSE ADX General 0.77% to 9,555.78. Riyadh's Tadawul All Share gained 0.61% to 10,168.10 on SAR 4.91 billion of trading. Source: [The Edge, 10 Nov](https://edgeconsultancykw.com/middle-east-market-wrap-10-november-2026)."
+  }
+ ]
+}

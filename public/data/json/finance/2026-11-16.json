@@ -1,0 +1,79 @@
+{
+ "topic": "finance",
+ "date": "2026-11-16",
+ "title": "Finance digest — 16 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-16&topic=finance",
+ "source": "/data/finance/2026-11-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Nasdaq 100 falls 2.67% as AI shares drag every US index lower",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Nasdaq 100 lost 2.67% to 27,197.15, the S&P 500 1.92% to 7,416.59 and the Dow 1.41% to 51,608.17. The 10-year Treasury yield eased 3 basis points to 5.12%. Source: [The Edge, 16 Nov](https://edgeconsultancykw.com/us-market-wrap-16-november-2026)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Japan's economy shrinks an annualised 0.1% in the third quarter",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "GDP contracted an annualised 0.1% in July–September against a median forecast of 0.3% growth, and fell 0.02% on the quarter. Net external demand subtracted 0.6 percentage point from growth. Source: [The Japan News, 16 Nov](https://japannews.yomiuri.co.jp/news-services/reuters/20261116-359137)."
+  },
+  {
+   "idx": 2,
+   "title": "World > US requires licences for AI chips used from overseas data centers",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Commerce Department's BIS issued an interim final rule requiring licences to export AI chips and servers to data centers that may supply compute to entities in China, Russia and Iran. It applies to networks able to supply more than 12 million total processing performance, and existing operators have 90 days to obtain licences. Source: [TechCrunch, 16 Nov](https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely)."
+  },
+  {
+   "idx": 3,
+   "title": "World > New York factory gauge drops to 7.8 from 25.5 in November",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The New York Fed's Empire State index fell to 7.8 from 25.5 in October, well below the 16.7 consensus. The employees index jumped to its highest since June 2022. Source: [The Wall Street Journal, 16 Nov](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Feconomy%2Fcentral-banking%2Fnew-york-manufacturing-activity-moderates-from-october-surge-4d9db965)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > Doha jumps 2.63% as seven Gulf bourses close higher",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Qatar's QE Index closed at 10,107.00, ending three straight losses, with gainers ahead 46 to 6. Riyadh added 0.06% to 10,264.36 and Dubai 0.23% to 6,212.27. Source: [The Edge, 16 Nov](https://edgeconsultancykw.com/middle-east-market-wrap-16-november-2026)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Egypt non-food inflation slows to 16.1%",
+   "section": "MENA",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The Central Bank of Egypt's October note put annual non-food inflation at 16.1%, down from 18.0%, and services at 19.6% from 24.4%. Headline urban inflation was 12.7% and core 13.1%. Source: [The Edge, 16 Nov](https://edgeconsultancykw.com/egypt-cbe-inflation-note-october-2026-non-food-services)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Oman bank credit rises 13.2% to OMR 39.1 billion",
+   "section": "MENA",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "Outstanding bank credit rose 13.2% from a year earlier, with private-sector credit up 11.7% to OMR 31.5 billion, the Central Bank of Oman said. Total deposits grew 13.3% to OMR 37.5 billion. Source: [The Edge, 16 Nov](https://edgeconsultancykw.com/oman-bank-credit-september-2026)."
+  }
+ ]
+}

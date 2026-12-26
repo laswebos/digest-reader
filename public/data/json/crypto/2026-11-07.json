@@ -1,0 +1,59 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-07",
+ "title": "Crypto digest — 07 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-07&topic=crypto",
+ "source": "/data/crypto/2026-11-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin holds $75,772 as Ether stays at $2,236 and fear deepens",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $75,772, down 0.1%. Ethereum was little changed at $2,236. The Fear and Greed Index fell to 25, Extreme Fear. Source: [CoinDesk.cc, 7 Nov](https://coindesk.cc/briefing/2026-11-07)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Moscow Exchange to start a bitcoin, ether and USDT pilot on 1 December",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Russia's largest exchange will run a pilot market for bitcoin, ether and USDT using its stock-market and clearing systems. Testing and annual purchase limits apply to non-qualified investors. Source: [CoinDesk.cc, 7 Nov](https://coindesk.cc/story/2026/11/bitcoin-adoption-expands-as-moscow-exchange-prepares-december-trading-launch)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Ex-FBI agent pleads guilty to stealing $2.47 million in crypto",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Patrick Yaroch, a former FBI counterintelligence agent, pleaded guilty to stealing about $2.47 million in cryptocurrency from investigations. Source: [CoinDesk.cc, 7 Nov](https://coindesk.cc/story/2026/11/virginia-based-fbi-agent-pleads-guilty-to-stealing-2474380-in-cryptocurrency-from-crime)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Strive posts a $509 million Q3 profit as bitcoin holdings reach $3.25 billion",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The Nasdaq-listed treasury company's profit came mostly from unrealised bitcoin gains. Its holdings reached 43,124 BTC, valued above $3.25 billion. Source: [CoinDesk.cc, 7 Nov](https://coindesk.cc/story/2026/11/strive-posts-509m-q3-profit-as-bitcoin-holdings-surge-to-325-billion)."
+  },
+  {
+   "idx": 4,
+   "title": "World > US sanctions eight Canadian firms over Iran links; MEXC faces FinCEN action",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Treasury sanctioned eight Canadian money-services businesses over Iran links. FinCEN also moved against MEXC over at least $16 billion in illicit transactions. Source: [CoinDesk.cc, 7 Nov](https://coindesk.cc/story/2026/11/us-sanctions-8-canadian-crypto-firms-over-iran-links-as-mexc-faces-16b-crackdown)."
+  }
+ ]
+}

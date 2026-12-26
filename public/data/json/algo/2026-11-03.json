@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-11-03",
+ "title": "Algo trading digest — 03 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-03&topic=algo",
+ "source": "/data/algo/2026-11-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > CFTC opens the door to single-stock perpetual futures",
+   "section": "Industry and regulation",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "CFTC Chairman Michael Selig said perpetual futures on individual equity securities can begin trading on designated contract markets that are also registered with the SEC as notice-registered security futures exchanges. Source: [CFTC, 3 Nov](https://www.cftc.gov/PressRoom/PressReleases/9319-26). Why it matters: a US-regulated path for single-stock perpetuals now exists."
+  },
+  {
+   "idx": 1,
+   "title": "Industry and regulation > QRT and Jump Trading back ETF primary-market platform ETPLink",
+   "section": "Industry and regulation",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "ETPLink raised a round led by Qube Research & Technologies and Jump Trading, bringing total funding to $7 million. The London firm builds an API and distributed-ledger platform for ETF creation and redemption. Source: [ETPLink, 3 Nov](https://etplink.com/announcements/etplink-announces-funding-round-led-by-qrt-andjump-trading-bringing-total-funding-to-7-million)."
+  },
+  {
+   "idx": 2,
+   "title": "Research and strategy ideas > Wallet identity adds signal to Hyperliquid order flow",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Using Hyperliquid's Level-4 record of 17.1 billion messages from 1-27 July 2026, the authors test wallet identity as a feature for short-horizon return prediction. Eleven features from previously scored top-decile wallets raise one-second out-of-sample R-squared from 10.88% to 12.31%. Source: [arXiv 2611.05218, 3 Nov](https://arxiv.org/abs/2611.05218)."
+  }
+ ]
+}

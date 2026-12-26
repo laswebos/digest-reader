@@ -1,0 +1,79 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-12",
+ "title": "Crypto digest — 12 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-12&topic=crypto",
+ "source": "/data/crypto/2026-11-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin drops 3.6% to $71,363 and Ether to $2,017",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $71,363, down 3.6%. Ethereum ended at $2,017, down 2.0%. The Fear and Greed Index read 28, down from 29. Source: [CoinDesk.cc, 12 Nov](https://coindesk.cc/briefing/2026-11-12)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Gemini sells its UK and EU operations to KAST for under $10 million",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Singapore stablecoin payments firm KAST reportedly bought Gemini's UK and European businesses. The deal completes Gemini's retreat from Europe. Source: [CoinDesk.cc, 12 Nov](https://coindesk.cc/story/2026/11/winklevoss-twins-sell-uk-and-europe-gemini-operations-report)."
+  },
+  {
+   "idx": 2,
+   "title": "World > North Korea-linked group used fake meme coins to launder Binance funds",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Elliptic says launderers created new meme tokens and liquidity pools to hide proceeds from the Binance hack. Binance traced the breach to a fake job offer. Source: [CoinDesk.cc, 12 Nov](https://coindesk.cc/story/2026/11/north-korea-is-creating-fake-meme-coins-to-launder-millions-from-the-64b-binance-hack)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Ethlabs proposes a 2027 quantum target for Ethereum",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Ethlabs wants Ethereum ready for quantum and post-AI risks by 2027, ahead of the Ethereum Foundation's 2029 plan. It pulled its Quick Slots proposal from Hegotá. Source: [CoinDesk.cc, 12 Nov](https://coindesk.cc/story/2026/11/ethlabs-proposes-faster-ethereum-quantum-upgrade-over-ai-concerns)."
+  },
+  {
+   "idx": 4,
+   "title": "World > BlackRock's IBIT loses $1.66 billion over seven sessions",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "BlackRock's iShares Bitcoin Trust had $1.66 billion in net outflows over seven sessions. US spot Bitcoin ETF flows turned negative for the year. Source: [CoinDesk.cc, 12 Nov](https://coindesk.cc/story/2026/11/blackrock-ibit-outflows-hit-166b-over-seven-sessions)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Stake receives a VARA licence for crypto broker-dealer work",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Stake RWA FZE, a UAE real estate investment platform, received a broker-dealer licence from VARA as it moves toward tokenized assets. Source: [LARA on the Block, 12 Nov](https://laraontheblock.com/uae-real-estate-investment-platform-stake-receives-vara-license-on-its-road-to-tokenization/)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > CoinMENA restricts crypto trading with MEXC",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "UAE- and Bahrain-regulated CoinMENA joined Binance and OKX in restricting trading with MEXC after FinCEN flagged the exchange. Source: [LARA on the Block, 12 Nov](https://laraontheblock.com/uae-regulated-coinmena-restricts-crypto-trading-with-mexc/)."
+  }
+ ]
+}

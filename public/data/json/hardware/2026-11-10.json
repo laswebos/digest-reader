@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-10",
+ "title": "My hardware digest — 10 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-10&topic=hardware",
+ "source": "/data/hardware/2026-11-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GeekMagic SmallTV Pro > smalltv-mod 3.6.0 lets themes bring their own fonts and show data age",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Spec 2 themes can bundle antialiased fonts compiled from TrueType and display how old each data source is with source.age. An ESP8266 no longer restarts when a large mDNS answer arrives during startup, and a failed upload is refused with a clear message. Source: [smalltv-mod v3.6.0, 10 Nov](https://github.com/giovi321/smalltv-mod/releases/tag/v3.6.0)."
+  },
+  {
+   "idx": 1,
+   "title": "Fitbit Air > Pulse Mobile 0.5.0 records activities with live heart rate from the band",
+   "section": "Fitbit Air",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Start activity shows a live strain dial, heart rate with zones, average and max, calories and a live trace. Heart rate comes only from the band over Bluetooth. Finished activities are saved to Health Connect. Source: [Pulse Mobile 0.5.0, 10 Nov](https://github.com/adityaongit/pulse-mobile/releases/tag/v0.5.0)."
+  }
+ ]
+}

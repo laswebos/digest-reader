@@ -1,0 +1,79 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-16",
+ "title": "Crypto digest — 16 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-16&topic=crypto",
+ "source": "/data/crypto/2026-11-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin holds near $64,896 and Ether near $1,821",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $64,896, down 0.5%. Ethereum ended at $1,821, down 0.7%. The Fear and Greed Index read 10, unchanged. Source: [CoinDesk.cc, 16 Nov](https://coindesk.cc/briefing/2026-11-16)."
+  },
+  {
+   "idx": 1,
+   "title": "World > German Bundestag backs customs powers to freeze crypto of unclear origin",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Bundestag passed a bill letting customs freeze crypto and other assets over €100,000 when lawful origin is implausible. The Bundesrat must still approve it. Source: [CoinDesk.cc, 16 Nov](https://coindesk.cc/story/2026/11/german-lawmakers-back-customs-powers-to-seize-crypto-of-unclear-origin)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Solana drops its beta label with version 1.0",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "The Solana Foundation replaced its six-year-old mainnet beta tag with Solana 1.0, a shared protocol version. User assets are unchanged, and SOL traded near a four-month low. Source: [CoinDesk.cc, 16 Nov](https://coindesk.cc/story/2026/11/solana-10-replaces-beta-label-as-sol-slides-to-four-month-low)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Buterin backs Ethereum's EIP-8037 gas overhaul",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Vitalik Buterin defended higher state-creation gas costs and suggested Merkle-tree airdrops. He flagged compatibility risks ahead of the Glamsterdam upgrade. Source: [CoinDesk.cc, 16 Nov](https://coindesk.cc/story/2026/11/vitalik-buterin-backs-ethereum-gas-overhaul-proposes-changes-to-airdrops)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Gnosis Safe wallet loses $6.45 million in a suspected exploit",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "A Gnosis Safe wallet reportedly lost $6.45 million through Zodiac Roles permissions. Part of the funds was swapped into Monero through Hyperliquid and Wagyu. Source: [CoinDesk.cc, 16 Nov](https://coindesk.cc/story/2026/11/gnosis-safe-wallet-reportedly-drained-of-645m-in-suspected-exploit)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Sokin gets a DFSA licence for AED accounts and stablecoin services",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Sokin received a DFSA licence in DIFC. Businesses can receive dirhams into Sokin AED accounts and use its stablecoin settlement services. Source: [LARA on the Block, 16 Nov](https://laraontheblock.com/sokin-receives-dfsa-license-offering-aed-dirham-account-settlements-and-stablecoin-services/)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > MultiBank Group and Universal to pilot USDU settlement",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "MultiBank signed an MoU with Universal Digital to develop USDU settlement for institutional clients. A pilot is planned on its crypto exchange mb.io. Source: [LARA on the Block, 16 Nov](https://laraontheblock.com/uae-regulated-usdu-stablecoin-accepted-in-multibank-group-and-its-crypto-exchange-mb-io/)."
+  }
+ ]
+}

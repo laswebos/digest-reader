@@ -1,0 +1,69 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-24",
+ "title": "Crypto digest — 24 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-24&topic=crypto",
+ "source": "/data/crypto/2026-11-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin falls 2.4% to $59,766 and Ether to $1,678",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $59,766, down 2.4%. Ethereum ended at $1,678, down 1.8%. The Fear and Greed Index read 11, unchanged. Source: [CoinDesk.cc, 24 Nov](https://coindesk.cc/briefing/2026-11-24)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Bullpen confirms a breach after an Ansem-linked wallet sells tokens",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Bullpen confirmed unauthorised transfers tied to an Ansem-linked wallet after ANSEM fell 60% and funds moved to Arbitrum. Researchers dispute that it was a hack. Source: [CoinDesk.cc, 24 Nov](https://coindesk.cc/story/2026/11/was-ansem-hacked-memecoin-crashes-60-as-215m-moves-to-arbitrum)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Bitcoin ETF outflows set a November record of $4.71 billion",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "US spot bitcoin ETFs lost $4.71 billion in November, a monthly record, with withdrawals in a fifth straight session. IBIT shares still rose. Source: [CoinDesk.cc, 24 Nov](https://coindesk.cc/story/2026/11/bitcoin-etfs-lose-457b-in-30-days-as-withdrawals-persist)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Europol traces €26 million in crypto in an illegal streaming case",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Police in 11 countries disrupted 57 illegal IPTV services and identified 321 websites. Europol says €26 million in crypto was linked to the case, with help from Binance, Coinbase and Chainalysis. Source: [CoinDesk.cc, 24 Nov](https://coindesk.cc/story/2026/11/europol-traces-28m-in-crypto-behind-europes-illegal-streaming-industry)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Ledn launches US custody accounts and moves its US business onshore",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Eligible US clients can hold and trade bitcoin, gold, stablecoins and dollars in one custody account. BitGo provides custody. Source: [CoinDesk.cc, 24 Nov](https://coindesk.cc/story/2026/11/bitcoin-lender-ledn-moves-us-business-onshore-with-custody-accounts-launch)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Backpack may leave the UAE regulatory scene",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Backpack CEO Armani Ferrante said the platform will not run separate international and US businesses, raising questions over whether it will keep its UAE base. Source: [LARA on the Block, 24 Nov](https://laraontheblock.com/will-backpack-be-leaving-the-uae-regulatory-scene-soon/)."
+  }
+ ]
+}

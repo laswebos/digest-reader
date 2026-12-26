@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-12",
+ "title": "My hardware digest — 12 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-12&topic=hardware",
+ "source": "/data/hardware/2026-11-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > techo5 v1.6.35 adds screensaver photo swipes and a music library with podcasts",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Screensaver photos can be swiped with a medium clock and weather. The music library adds podcasts and the queue. A wake check covers TV wakes, and saying thank you ends the conversation. Source: [techo5 v1.6.35, 12 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.35)."
+  },
+  {
+   "idx": 1,
+   "title": "Echo Shows > techo5 v1.6.36 keeps audiobook and podcast place through Music Assistant",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Audiobooks and podcasts keep their place, and Music Assistant’s AirPlay stream now plays. You get songs from your own radio station, Immich albums through Home Assistant, and a QR code scanner. Source: [techo5 v1.6.36, 12 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.36)."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-11-25",
+ "title": "Algo trading digest — 25 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-25&topic=algo",
+ "source": "/data/algo/2026-11-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > FCA warns AI agent providers may need authorisation at launch",
+   "section": "Industry and regulation",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The FCA said firms offering financial AI agents may need authorisation at launch, or when they add features that let agents initiate transactions, move money or make investment decisions. Source: [TradeInformer, 25 Nov](https://tradeinformer.com/regulations/fca-financial-ai-agent-authorisation)."
+  },
+  {
+   "idx": 1,
+   "title": "Industry and regulation > E-mini S&P 500 options halted 10 minutes at the open",
+   "section": "Industry and regulation",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "E-mini S&P 500 options trading halted for 10 minutes starting at 8:31 a.m. Chicago time after a CME risk system kicked in during a volatile open. E-mini futures fell about 0.7% during the halt. Source: [Bloomberg, 25 Nov](https://www.bloomberg.com/news/articles/2026-11-25/cme-e-mini-options-briefly-paused-during-chaotic-opening-session)."
+  },
+  {
+   "idx": 2,
+   "title": "Crypto market structure and quant research > Stablecoin redemptions reach $12 billion in 30 days, Kaiko says",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Kaiko recorded about $12 billion of net stablecoin redemptions across 11 stablecoins in the 30 days to 13 November. Total supply fell just 0.4% after that date, and USDT and USDC each ended the period with about 4% fewer tokens. Source: [Cointelegraph citing Kaiko, 25 Nov](https://cointelegraph.com/markets/stablecoin-cash-out-2022-bear-market)."
+  },
+  {
+   "idx": 3,
+   "title": "Crypto market structure and quant research > Directional crypto funds lose 7% in October, Glassnode reports",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Strategy Watch #10 reports directional digital-asset strategies lost 7.04% and event-driven strategies gave back 16.25%, while market-neutral strategies finished close to flat. Source: [Glassnode, 25 Nov](https://research.glassnode.com/strategy-watch-10-2026)."
+  }
+ ]
+}

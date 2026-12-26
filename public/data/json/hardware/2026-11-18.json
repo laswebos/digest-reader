@@ -1,0 +1,69 @@
+{
+ "topic": "hardware",
+ "date": "2026-11-18",
+ "title": "My hardware digest — 18 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-18&topic=hardware",
+ "source": "/data/hardware/2026-11-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > techo5 v1.6.45 rebuilds the setup page with cards and Find a setting",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The setup page uses cards that open and close and say what they are set to. Find a setting searches all tabs. Settings that can be shared, such as speaker, alarms and screen, can also be saved on your other devices. Source: [techo5 v1.6.45, 18 Nov](https://github.com/HuskerMinion/techo5/releases/tag/v1.6.45)."
+  },
+  {
+   "idx": 1,
+   "title": "Keenetic > KeeneticOS 5.1.9 fixes an authentication bypass in the Remote Configuration Interface",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "KeeneticOS 5.1.9 closes an RCI authentication bypass that could give administrative access, and Captive Portal overflows, including a local denial of service with large packets. Keenetic restricted KeenDNS cloud access to reduce the risk. Source: [Keenetic Sprinter KN-3710 release notes, 18 Nov](https://support.keenetic.com/sprinter/kn-3710/en/146088-os-5-1.html#143324-keeneticos5-1-9), [Keenetic Giga KN-1011 release notes, 18 Nov](https://support.keenetic.ua/giga/kn-1011/en/146076-os-5-1.html#143318-keeneticos5-1-9)."
+  },
+  {
+   "idx": 2,
+   "title": "Keenetic > KeeneticOS 5.2 Beta 4 updates libexpat to 2.10.0",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The 18 November Beta 4 build in the Preview channel updates libexpat to 2.10.0 and adds other security fixes for the Giga KN-1011 and Sprinter KN-3710. Source: [Keenetic Sprinter KN-3710 release notes, 18 Nov](https://support.keenetic.com/sprinter/kn-3710/en/13061-latest-preview-release.html#143373-keeneticos5-2-beta4), [Keenetic Giga KN-1011 release notes, 18 Nov](https://support.keenetic.ua/giga/kn-1011/en/9134-latest-preview-release.html#143367-keeneticos5-2-beta4)."
+  },
+  {
+   "idx": 3,
+   "title": "Xpenology > Arc 4.2.9 updates addons and Apex",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Arc 4.2.9 is a bug-fix build with updated dependencies. It ships the same addons as 4.2.7 and a newer Apex commit. Source: [Arc 4.2.9, 18 Nov](https://github.com/AuxXxilium/arc/releases/tag/4.2.9)."
+  },
+  {
+   "idx": 4,
+   "title": "GeekMagic SmallTV Pro > smalltv-mod 3.7.0 lets themes show or hide layers with rules",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Spec 2 themes can show or hide a layer from fetched values or from the clock, for example a warning above a threshold or a night layer. Source: [smalltv-mod v3.7.0, 18 Nov](https://github.com/giovi321/smalltv-mod/releases/tag/v3.7.0)."
+  },
+  {
+   "idx": 5,
+   "title": "GeekMagic SmallTV Pro > smalltv-mod 3.8.0 parses theme replies as they arrive and retries failed fetches",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Theme data replies are parsed as they arrive and only named fields are kept, so a split heap no longer makes an ESP8266 skip a fetch. A failed fetch is retried after 1, 2, 4 and 8 minutes. Source: [smalltv-mod v3.8.0, 18 Nov](https://github.com/giovi321/smalltv-mod/releases/tag/v3.8.0)."
+  }
+ ]
+}

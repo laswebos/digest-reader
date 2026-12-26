@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-11-02",
+ "title": "HT project digest — 2 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-02&topic=ht",
+ "source": "/data/ht/2026-11-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit cuts maximum spot order sizes on several pairs from 5 November",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Bybit will lower the largest market, limit and post-only order on selected spot pairs from 08:00 UTC on 5 November. On HOMEUSDT the market order cap falls from 445,600 to 201,400 coins and the limit cap from 1,336,800 to 604,200. On A8USDT the market cap falls from 479,000 to 225,400. Bybit said the change keeps trading smooth during recent volatility. Source: [Bybit, 2 Nov](https://announcements.bybit.com/en/article/notice-on-adjustment-to-maximum-spot-trade-quantity--art5a06e98f63ae).\n\nWhy it matters for HT: Copy-trading orders above the new cap will be rejected from 5 November."
+  }
+ ]
+}

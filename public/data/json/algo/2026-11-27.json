@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-11-27",
+ "title": "Algo trading digest — 27 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-27&topic=algo",
+ "source": "/data/algo/2026-11-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > Cboe Clear Europe clears a record 1.5 billion equity trades",
+   "section": "Industry and regulation",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Cboe Clear Europe has cleared more than 1.5 billion client equity trades so far in 2026, beating its previous annual record of 1.49 billion in 2022. It repeats its call for mandatory cash-equities clearing interoperability in the EU. Source: [Markets Media, 27 Nov](https://www.marketsmedia.com/cboe-clear-europe-sets-annual-record-for-client-equity-trades-cleared)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Model the investors, not the price, to forecast returns",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "RoleCast represents the market as investor archetypes, trains an LLM agent to simulate each archetype's portfolio actions from 13F disclosures, and aggregates the simulated demand into a price forecast. Source: [arXiv 2611.37390, 27 Nov](https://arxiv.org/abs/2611.37390)."
+  },
+  {
+   "idx": 2,
+   "title": "Crypto market structure and quant research > OKX Europe trading down for about an hour after an upgrade",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Some customers could not access OKX Europe trading for about an hour on 27 November, starting near 15:45 CET. OKX says an internal upgrade and high trading activity overloaded capacity, services were fully restored at 16:52 CET, and it was not a security incident. Source: [OKX, 27 Nov](https://www.okx.com/en-us/help/nov-27-2026-trading-service-issues-update)."
+  }
+ ]
+}

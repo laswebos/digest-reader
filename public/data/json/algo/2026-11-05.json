@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-11-05",
+ "title": "Algo trading digest — 05 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-05&topic=algo",
+ "source": "/data/algo/2026-11-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > CFTC tells exchanges to drop domestic geographic restrictions",
+   "section": "Industry and regulation",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The CFTC issued an interpretation of the impartial access rule for designated contract markets. Exchanges must stop domestic geographic restrictions that violate the rule within 30 days or explain why they cannot. Source: [CFTC, 5 Nov](https://www.cftc.gov/PressRoom/PressReleases/9323-26)."
+  },
+  {
+   "idx": 1,
+   "title": "Industry and regulation > WFE asks whether best execution survives outside exchanges",
+   "section": "Industry and regulation",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The World Federation of Exchanges published two papers, To Serve and Protect and When is Liquidity?, on how trading moving from multilateral to bilateral execution affects liquidity, price formation and investor protection. Source: [WFE, 5 Nov](https://www.world-exchanges.org/news/articles/without-exchanges-can-best-execution-survive)."
+  },
+  {
+   "idx": 2,
+   "title": "Research and strategy ideas > One execution policy can transfer across stocks and crypto",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Policies trained once on 954 Nasdaq stocks in 2019 transfer unchanged to 1,964 unseen stocks in 2020-21, 2,629 in 2025-26, crypto pairs and a second exchange when inputs are normalised in each asset's own units of time, size and price. Source: [arXiv 2611.08701, 5 Nov](https://arxiv.org/abs/2611.08701)."
+  }
+ ]
+}

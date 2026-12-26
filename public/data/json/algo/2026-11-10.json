@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-11-10",
+ "title": "Algo trading digest — 10 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-10&topic=algo",
+ "source": "/data/algo/2026-11-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > Hedge fund group asks regulators to slow the path to 24/7 trading",
+   "section": "Industry and regulation",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "The Managed Funds Association asked the SEC and CFTC to evaluate 23-hour, five-day equity trading before moving to continuous 24/7 markets. MFA said it supports the 6 December launch but wants a separate review of full round-the-clock trading. Source: [MFA, 10 Nov](https://www.mfaalts.org/press-releases/mfa-urges-regulators-to-evaluate-extended-hours-before-moving-to-24-7-markets)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > A 300M-parameter order-flow model tuned for sub-second forecasts",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A model pretrained on Level-3 order flow from Bitstamp and Bitfinex is fine-tuned to predict microprice return and realised volatility. It beats classical baselines at 200 and 500 milliseconds. Source: [arXiv 2611.14117, 10 Nov](https://arxiv.org/abs/2611.14117)."
+  },
+  {
+   "idx": 2,
+   "title": "Code and libraries for algo trading > NautilusTrader adds Kalshi and prediction-market data adapters",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.0.0rc9 adds a Kalshi adapter with market data, limit-order execution and account reconciliation, and a FinFeedAPI prediction-market data adapter. The release also adds Python 3.15 support. Source: [NautilusTrader v2.0.0rc9, 10 Nov](https://github.com/nautechsystems/nautilus_trader/releases/tag/v2.0.0rc9)."
+  },
+  {
+   "idx": 3,
+   "title": "Open-source crypto algo projects > Hummingbot's first Agent Builders Cup picks its winners",
+   "section": "Open-source crypto algo projects",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "In Hummingbot's Agent Builders Cup Season 1, Cedar's JEV agent placed second of 14 in the 48-hour live race. It traded $1,028,542 for a profit of $7.66, or 0.96%, on an $800 book. Source: [Hummingbot, 10 Nov](https://hummingbot.org/blog/agent-builders-cup-season-1-results-and-winners)."
+  }
+ ]
+}

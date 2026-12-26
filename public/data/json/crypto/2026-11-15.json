@@ -1,0 +1,49 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-15",
+ "title": "Crypto digest — 15 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-15&topic=crypto",
+ "source": "/data/crypto/2026-11-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin rebounds to $65,228 but fear hits a four-month low",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $65,228, up 1.7%. Ethereum ended at $1,833, up 3.6%. The Fear and Greed Index read 10, Extreme Fear. Source: [CoinDesk.cc, 15 Nov](https://coindesk.cc/briefing/2026-11-15)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Coinone data breach exposes customer records through a support contractor",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "South Korea's Coinone says an intrusion at outsourced support provider MetaM may have exposed passwords, IDs, bank details and wallet addresses. Its core systems were not compromised. Source: [CoinDesk.cc, 15 Nov](https://coindesk.cc/story/2026/11/south-koreas-coinone-data-breach-may-expose-passwords-ids-wallet-addresses)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Bitcoin whales sell 34,000 BTC worth $2.6 billion",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Large holders cut exposure by $2.6 billion as price slid below $70,000. Thin weekend liquidity made the selling hit harder. Source: [CoinDesk.cc, 15 Nov](https://coindesk.cc/story/2026/11/bitcoin-whales-sell-34000-btc-worth-26b-as-price-slides-toward-67000)."
+  },
+  {
+   "idx": 3,
+   "title": "World > XRP hits a two-year low as a weekend selloff wipes out $130 billion",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "XRP fell below $1 to a two-year low. The weekend rout erased $130 billion from crypto and triggered $1.71 billion in liquidations. Source: [CoinDesk.cc, 15 Nov](https://coindesk.cc/story/2026/11/ripple-price-analysis-is-the-worst-yet-to-come-as-xrp-dumps-to-a-2-year-low)."
+  }
+ ]
+}

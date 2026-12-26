@@ -1,0 +1,69 @@
+{
+ "topic": "finance",
+ "date": "2026-11-17",
+ "title": "Finance digest — 17 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-17&topic=finance",
+ "source": "/data/finance/2026-11-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > US October retail sales rise 0.2% as the control group gains 0.6%",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "Retail sales rose 0.2% to $748.2 billion after an unrevised 0.8% gain in September and were 6.8% higher from a year earlier. Sales excluding autos rose 0.6%, above the 0.4% expected. Source: [Haver Analytics, 17 Nov](https://www.haver.com/articles/total-u-s-retail-sales-slowed-in-october-but-details-were-strong)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Nvidia revenue doubles to $115.8 billion and guides to $130 billion",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Nvidia reported revenue of $115.84 billion against $109.10 billion expected and adjusted earnings of $2.68 a share against $2.48, in its first report since Jensen Huang's resignation. It guided current-quarter revenue to about $130 billion. Source: [CNBC, 17 Nov](https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Dow drops 1.64% and every S&P 500 sector closes lower",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Dow fell to 50,759.42, the S&P 500 1.03% to 7,340.53 and the Nasdaq Composite 0.74% to 24,328.38, with all 11 S&P sectors lower. The 10-year Treasury yield eased 2 basis points to 5.10%. Source: [The Edge, 17 Nov](https://edgeconsultancykw.com/us-market-wrap-17-november-2026)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Brent settles 0.76% higher at $93.14 on Hormuz tanker attacks",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Brent rose 70 cents to $93.14 a barrel and WTI gained 29 cents to $86.01 as traders weighed attacks in the Strait of Hormuz against a projected supply surplus. Brent was still down 20% in November. Source: [Reuters via Euronext, 17 Nov](https://live.euronext.com/en/financial-news/oil-edges-tanker-attacks-expected-us-crude-drop)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > Abu Dhabi gains 0.91% while Cairo's EGX 30 slips 0.99%",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The FTSE ADX General closed at 9,771.15 for a second straight gain on AED 1.71 billion of turnover, and Dubai's DFM General added 0.58% to 6,248.03. Cairo's EGX 30 fell to 51,681.62 and Riyadh slipped 0.11% to 10,253.20. Source: [The Edge, 17 Nov](https://edgeconsultancykw.com/middle-east-market-wrap-17-november-2026)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Saudi debt centre allocates SAR 2.257 billion in November sukuk",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "The National Debt Management Center closed orders for its November issuance under the SAR-denominated Government Sukuk Programme at SAR 2.257 billion. The sale was split into five tranches maturing from 2031 to 2041. Source: [Argaam, 17 Nov](https://www.argaam.com/en/article/articledetail/id/1954681)."
+  }
+ ]
+}

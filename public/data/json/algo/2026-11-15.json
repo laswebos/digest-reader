@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-11-15",
+ "title": "Algo trading digest — 15 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-15&topic=algo",
+ "source": "/data/algo/2026-11-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > AllocFlow generates portfolio trades straight from market data",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "AllocFlow uses a cross-asset flow-matching Transformer to generate joint signed position weights for all instruments from raw market histories, instead of separate forecasting and portfolio construction steps. Source: [arXiv 2611.19937, 15 Nov](https://arxiv.org/abs/2611.19937)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Do value and momentum still work everywhere?",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors use AQR's public data to test value and momentum everywhere thirteen years after Asness, Moskowitz and Pedersen published the result, and look at what the decay means out of sample. Source: [Alpha Architect, 15 Nov](https://alphaarchitect.com/value-momentum-everywhere/)."
+  }
+ ]
+}

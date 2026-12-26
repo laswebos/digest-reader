@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-11-26",
+ "title": "HT project digest — 26 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-26&topic=ht",
+ "source": "/data/ht/2026-11-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit moves 406 perpetuals to the new funding formula",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Batch two of the Bybit funding change covers 406 contracts, including every inverse perpetual such as BTCUSD, ETHUSD, SOLUSD and XRPUSD, and USDT contracts such as ADAUSDT, ARBUSDT and DOGEUSDT. Each batch is switched before 10:00 UTC on its date. The last batch of 533 contracts follows on 1 December. Source: [Bybit API announcements, 18 Nov](https://tg.me/bybit_api_announcements/476).\n\nWhy it matters for HT: Batch two covers every inverse perpetual, so check funding costs on BTCUSD today."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit sets rules for index changes during a risk event",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Bybit published how it may change index constituents, weights and reference prices during a security incident or another event that restricts transfers and splits spot prices across exchanges. The rules apply when a normal index cannot be trusted. Source: [Bybit, 26 Nov](https://announcements.bybit.com/en/article/announcement-on-index-constituent-and-weight-adjustments-during-special-risk-events--art0e75593a4609/).\n\nWhy it matters for HT: A hedge priced on a Bybit index can move when the index changes, not only the market."
+  }
+ ]
+}

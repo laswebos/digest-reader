@@ -1,0 +1,79 @@
+{
+ "topic": "crypto",
+ "date": "2026-11-27",
+ "title": "Crypto digest — 27 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-27&topic=crypto",
+ "source": "/data/crypto/2026-11-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin falls 1.1% to $59,858 and Ether to $1,661",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin ended the UTC day at $59,858, down 1.1%. Ethereum ended at $1,661, down 1.6%. The Fear and Greed Index read 12, up from 11. Source: [CoinDesk.cc, 27 Nov](https://coindesk.cc/briefing/2026-11-27)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Bitcoin's $60,000 rebound meets whale buying and ETF outflows",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin regained $60,000 in a short bounce as large wallets added 121,117 BTC in Q4. Falling profits and ETF withdrawals still cloud the outlook. Source: [CoinDesk.cc, 27 Nov](https://coindesk.cc/story/2026/11/will-crypto-recover-does-btc-reclaiming-60k-offer-hope)."
+  },
+  {
+   "idx": 2,
+   "title": "World > ASEAN+3 forms a working group on digital payments and crypto rules",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "China, Japan, South Korea and ASEAN agreed a working group on cross-border digital payments and coordinated digital-asset rules. It is to review progress. Source: [CoinDesk.cc, 27 Nov](https://coindesk.cc/story/2026/11/china-japan-south-korea-and-asean-agree-to-advance-digital-payments-and-coordinate-crypt)."
+  },
+  {
+   "idx": 3,
+   "title": "World > China sets a March 2027 start for blockchain identity rules",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Eleven Chinese departments issued rules for voluntary blockchain-based digital identities. Registration starts on 1 March 2027 with data limits. Source: [CoinDesk.cc, 27 Nov](https://coindesk.cc/story/2026/11/china-sets-march-2027-rollout-for-blockchain-identity-regulations)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > UAE Ministry of Finance issues $50 million of digital treasury bonds",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The ministry issued AED 180 million ($50 million) of two-year digital treasury bonds on Euroclear's DLT platform, listed on Nasdaq Dubai. The annual yield is 4.98%. Source: [LARA on the Block, 27 Nov](https://laraontheblock.com/uae-ministry-of-finance-issues-sovereign-debt-on-euroclear-dlt-enabled-platform/)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Zodia Custody reports unauthorised access to client and employee data",
+   "section": "MENA",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The institutional custodian, which has a regulated UAE subsidiary, said an unauthorised party accessed limited client and employee information. It found no unauthorised transactions and restored a suspended connection service. Source: [LARA on the Block, 27 Nov](https://laraontheblock.com/zodia-custody-experiences-client-data-breach/)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Digital MENA launches in the UAE to link industry and policymakers",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Digital MENA is a new member-led platform covering AI, cybersecurity, digital assets and infrastructure. It aims to give the industry a more structured voice with policymakers. Source: [LARA on the Block, 27 Nov](https://laraontheblock.com/mena-digital-economy-leaders-platform-digital-mena-launches-in-uae/)."
+  }
+ ]
+}
