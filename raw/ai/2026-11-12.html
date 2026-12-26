@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI coding tools digest — 12 Nov 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>AI coding tools digest — 12 Nov 2026</h1>
+<p>Backfill issue. Short daily news on AI coding tools. Every item names its source.</p>
+<h3>1. <span class="cat">Breach</span> wfx-loot campaign used 4,800 stolen GitHub accounts to steal cloud keys</h3>
+<p>Aikido researchers found that the wfx-loot campaign used credentials from 4,837 compromised GitHub accounts to probe 61,764 repositories for write access. Attackers opened pull requests titled "docs: dependency audit notes" with a malicious workflow step, and stole secrets from at least 1,835 targets; 92% of the pull requests stayed open. Source: <a href="https://www.bleepingcomputer.com/news/security/hackers-compromise-4-800-github-accounts-to-steal-cloud-credentials">BleepingComputer, 12 Nov</a>. <em>Why it matters: check open pull requests and GitHub Actions secrets on repos your accounts can write to.</em></p>
+<h3>2. <span class="cat">Releases</span> Claude Code 2.1.323 adds Code Mode, where Claude writes JavaScript to call tools</h3>
+<p>Version 2.1.323 adds Code Mode as an experimental opt-in in which Claude writes JavaScript to call its tools, and an organization can turn it off. Plugins can declare engines["claude-code"] so versions outside the range are not installed or loaded, and claude plugin validate now type-checks a plugin's TypeScript hooks module. Source: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.323">Claude Code release, 12 Nov</a>. <em>Why it matters: Code Mode is opt-in, but plugin version ranges can stop an old plugin from loading after an update.</em></p>
+<h3>3. <span class="cat">Releases</span> Copilot CLI 1.0.110 masks passwords and tightens the skill picker</h3>
+<p>Version 1.0.110 adds an experimental masked dialog for git, ssh and sudo password prompts from agent commands. The slash picker no longer runs a skill for a word hidden inside a terminal escape sequence in its description. Source: <a href="https://github.com/github/copilot-cli/releases/tag/v1.0.110">Copilot CLI release, 12 Nov</a>.</p>
+<h3>4. <span class="cat">Releases</span> Crush 0.101.0 adds skill toggles and tool timers</h3>
+<p>Crush 0.101.0 lets you switch skills on and off from the command palette, marks broken skills with a red cross and the reason they failed, and shows how long each tool call has run. Requests to Hyper now use Brotli compression, with Gzip where needed. Source: <a href="https://github.com/charmbracelet/crush/releases/tag/v0.101.0">Crush release, 12 Nov</a>.</p>
+<h2 class="plain">Notes</h2>
+<p class="note">None</p>
+</body></html>
