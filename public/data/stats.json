@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-26T05:12:47.999Z",
+ "stamp": "2026-12-26T06:05:26.629Z",
  "generated": "2026-12-26",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,9 +8,9 @@
   "last": "2026-12-26",
   "daily": 26
  },
- "files": 240,
- "items": 1221,
- "digests": 240,
+ "files": 241,
+ "items": 1236,
+ "digests": 241,
  "sections": 18,
  "categories": [
   {
@@ -27,7 +27,7 @@
   },
   {
    "name": "Dev tools",
-   "count": 59
+   "count": 60
   },
   {
    "name": "Firmware",
@@ -70,6 +70,10 @@
    "count": 21
   },
   {
+   "name": "AI",
+   "count": 20
+  },
+  {
    "name": "Fix",
    "count": 19
   },
@@ -98,11 +102,11 @@
    "count": 14
   },
   {
-   "name": "Launch or closure",
-   "count": 13
+   "name": "B2B",
+   "count": 14
   },
   {
-   "name": "B2B",
+   "name": "Launch or closure",
    "count": 13
   },
   {
@@ -119,10 +123,6 @@
   },
   {
    "name": "Chips",
-   "count": 8
-  },
-  {
-   "name": "AI",
    "count": 8
   },
   {
@@ -150,15 +150,15 @@
    "count": 3
   },
   {
+   "name": "Consumer",
+   "count": 2
+  },
+  {
    "name": "Open source",
    "count": 2
   },
   {
    "name": "Test",
-   "count": 1
-  },
-  {
-   "name": "Consumer",
    "count": 1
   }
  ],
@@ -257,11 +257,11 @@
    "id": "launches",
    "label": "Startups and product launches",
    "weekly": true,
-   "days": 3,
-   "items": 30,
+   "days": 4,
+   "items": 45,
    "first": "2026-12-05",
-   "last": "2026-12-19",
-   "md": 3
+   "last": "2026-12-26",
+   "md": 4
   },
   {
    "id": "review",
@@ -402,8 +402,8 @@
   },
   {
    "date": "2026-12-26",
-   "topics": 9,
-   "items": 48
+   "topics": 10,
+   "items": 63
   }
  ],
  "feed": {

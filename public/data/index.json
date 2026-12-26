@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-26T05:12:47.999Z",
+ "stamp": "2026-12-26T06:05:26.629Z",
  "generated": "2026-12-26",
  "topics": [
   "ai",
@@ -305,7 +305,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "launches"
   ]
  },
  "titles": {
@@ -546,6 +547,7 @@
   "launches/2026-12-05": "Startups and product launches digest — 05 Dec 2026",
   "launches/2026-12-12": "Startups and product launches digest — 12 Dec 2026",
   "launches/2026-12-19": "Startups and product launches digest — 19 Dec 2026",
+  "launches/2026-12-26": "Startups and product launches digest — 26 Dec 2026",
   "review/2026-12-06": "Week in review — 06 Dec 2026",
   "review/2026-12-13": "Week in review — 13 Dec 2026",
   "review/2026-12-20": "Week in review — 20 Dec 2026"

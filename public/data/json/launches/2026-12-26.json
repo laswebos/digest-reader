@@ -1,0 +1,159 @@
+{
+ "topic": "launches",
+ "date": "2026-12-26",
+ "title": "Startups and product launches digest — 26 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-26&topic=launches",
+ "source": "/data/launches/2026-12-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Neutrino-2 fits a 26B reasoning model into 4.8GB",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Fermion Research squeezes a 26.4B model down to 4.8GB and runs 131K tokens of context on a 16GB Mac. It ships with an OpenAI-compatible API and an Apache 2.0 agent command line. Launch: [Neutrino-2 on Product Hunt](https://www.producthunt.com/products/neutrino-2). Maker: [fermionresearch.com](https://www.fermionresearch.com/research/neutrino-2/). Source: Product Hunt, 24 Dec."
+  },
+  {
+   "idx": 1,
+   "title": "Hey Mint puts a voice assistant in the Mac notch",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "It clicks through websites, finds files and writes meeting notes with no bot in the call. You can also approve Claude Code from the notch. Free and open source, and it needs an Apple silicon Mac with your own Gemini key. Launch: [Hey Mint on Product Hunt](https://www.producthunt.com/products/hey-mint). Maker: [hey-mint.pages.dev](https://hey-mint.pages.dev/). Source: Product Hunt, 24 Dec."
+  },
+  {
+   "idx": 2,
+   "title": "Comilla types what your lips say, with the microphone off",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Press a shortcut, mouth a sentence, and the words land at the cursor. The video never leaves the Mac, so it works with the Wi-Fi off. Free, MIT, English only. Launch: [Comilla on Product Hunt](https://www.producthunt.com/products/comilla). Maker: [comilla.app](https://comilla.app/). Source: Product Hunt, 24 Dec."
+  },
+  {
+   "idx": 3,
+   "title": "Skylight brings an open-source island to Windows, Mac and Linux",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "A small bar at the top of the screen shows your Claude Code and Codex limits, music with lyrics, calls and build results. It is written in Rust and takes about 5MB of memory at rest. Launch: [Skylight on Product Hunt](https://www.producthunt.com/products/skylight-5). Maker: [skylight website](https://coppsary.github.io/skylight.website/). Source: Product Hunt, 24 Dec."
+  },
+  {
+   "idx": 4,
+   "title": "PlainReq keeps API requests as plain files in your repo",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The extension works in VS Code, Cursor, Windsurf and code-server. Requests are .http files, secrets stay in the OS key store, and it imports Postman and Thunder Client collections. Free core, Pro is $29 once. Launch: [PlainReq on Product Hunt](https://www.producthunt.com/products/plainreq). Maker: [claspware.com](https://claspware.com/plainreq). Source: Product Hunt, 24 Dec."
+  },
+  {
+   "idx": 5,
+   "title": "21st teaches your coding agent your design taste",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "The launch gives an agent components and inspiration, so it copies your style instead of a default one. Launch: [21st on Y Combinator launches](https://www.ycombinator.com/launches/abI-21st-a-home-for-your-taste). Maker: [21st.dev](https://21st.dev). Source: Y Combinator, 23 Dec."
+  },
+  {
+   "idx": 6,
+   "title": "Realtime Harness adds a voice to an agent you already run",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "It keeps the agent's tools, memory and skills and puts any realtime model on top, through one API. Apache 2.0. Launch: [Realtime Harness on Y Combinator launches](https://www.ycombinator.com/launches/aai-realtime-harness-assemble-voice-agents-like-lego-bricks). Maker: [harnessrouter.ai](https://harnessrouter.ai/). Source: Y Combinator, 23 Dec."
+  },
+  {
+   "idx": 7,
+   "title": "Affogato turns a song into a music video",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "You give the studio your song, and it builds a music video for it. Launch: [Affogato on Y Combinator launches](https://www.ycombinator.com/launches/aYW-affogato-music-video-studio-create-a-music-video-from-your-song). Maker: [affogato.ai](https://affogato.ai). Source: Y Combinator, 23 Dec."
+  },
+  {
+   "idx": 8,
+   "title": "Airgen runs teams of AI agents in your own cloud",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "You write the scope of work in plain words, and the platform holds the agents to it with sandboxes, budgets, guard models and approvals. Agents propose their own changes, and nothing ships without an owner's yes. Launch: [Airgen on Product Hunt](https://www.producthunt.com/products/airgen). Maker: [airgen.ai](https://airgen.ai/). Source: Product Hunt, 23 Dec."
+  },
+  {
+   "idx": 9,
+   "title": "Kilvin builds applications that work together",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "The launch was the most voted YC launch of the week, with 23 votes. Launch: [Kilvin on Y Combinator launches](https://www.ycombinator.com/launches/aR8-kilvin-build-applications-that-work-together). Maker: [kilvin.ai](https://www.kilvin.ai). Source: Y Combinator, 21 Dec."
+  },
+  {
+   "idx": 10,
+   "title": "Pave Robotics builds robots that fix roads",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "The company showed machines that repair road surfaces. Launch: [Pave Robotics on Y Combinator launches](https://www.ycombinator.com/launches/aCD-pave-robotics-robots-that-fix-roads). Maker: [pave-robotics.com](https://pave-robotics.com). Source: Y Combinator, 18 Dec."
+  },
+  {
+   "idx": 11,
+   "title": "Chert lets your AI agents text, call and use iMessage",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "The launch gives agents a way to reach people on messaging apps and by phone call. Launch: [Chert on Y Combinator launches](https://www.ycombinator.com/launches/a1X-chert-let-your-ai-agents-text-call-imessage-and-facetime-people). Maker: [chert.dev](https://chert.dev/). Source: Y Combinator, 17 Dec."
+  },
+  {
+   "idx": 12,
+   "title": "Armorer Decoy traps AI attackers in a decoy",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "In the company's own test, an attacking agent spent more than 24 hours on one decoy. Launch: [Armorer Decoy on Y Combinator launches](https://www.ycombinator.com/launches/ZWe-armorer-decoy-trap-and-detect-ai-attackers-in-our-test-an-artex-agent-spent-over-24-hours-on-one-decoy). Maker: [armorerlabs.com](https://armorerlabs.com). Source: Y Combinator, 17 Dec."
+  },
+  {
+   "idx": 13,
+   "title": "Revyl checks what a cloud agent did before it ships",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "The launch is verification infrastructure for teams that run coding agents in the cloud. Launch: [Revyl on Y Combinator launches](https://www.ycombinator.com/launches/a1Y-revyl-verification-infrastructure-for-cloud-agents). Maker: [revyl.com](https://www.revyl.com). Source: Y Combinator, 16 Dec."
+  },
+  {
+   "idx": 14,
+   "title": "Sotto is a ring you whisper to Claude with",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "You talk into the ring and Claude gets your words. Launch: [Sotto on Y Combinator launches](https://www.ycombinator.com/launches/a4C-sotto-a-ring-you-whisper-to-claude-with). Maker: [sottoring.com](https://sottoring.com). Source: Y Combinator, 16 Dec."
+  }
+ ]
+}

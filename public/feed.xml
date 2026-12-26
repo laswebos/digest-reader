@@ -440,111 +440,111 @@
     <summary>Limited targeted attacks are exploiting the plugin, which is fixed in build 1.9.3.1039. PHP got its December fixes on 17 December, in 8.2.37 through 8.6.1. Source: Volyte, 26 Dec. Why it matters for HT: backups on the hosting account are the one item here already being used in attacks.</summary>
   </entry>
   <entry>
-    <title>Copilot for JetBrains can run automations on a cron schedule</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=0</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Releases"/>
-    <summary>The update adds a cron trigger for automations in preview and a stop button on a running automation. It also brings Continue in Chat, which moves an inline chat and its unaccepted edits into Copilot Chat, MCP elicitation requests answered in a chat form, and a &quot;No proxy for&quot; list for internal hosts. Source: GitHub Blog, 24 Dec. Why it matters: a scheduled repo task, like a nightly audit, no longer needs your own scheduler.</summary>
+    <title>Neutrino-2 fits a 26B reasoning model into 4.8GB</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=0</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="launches"/>
+    <category term="AI"/>
+    <summary>Fermion Research squeezes a 26.4B model down to 4.8GB and runs 131K tokens of context on a 16GB Mac. It ships with an OpenAI-compatible API and an Apache 2.0 agent command line. Launch: Neutrino-2 on Product Hunt. Maker: fermionresearch.com. Source: Product Hunt, 24 Dec.</summary>
   </entry>
   <entry>
-    <title>Qwen Code 0.31.1 carries MCP events into ACP sessions</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=1</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Releases"/>
-    <summary>The release delivers MCP events in ACP sessions, so a client sees tool changes without a restart. The daemon can now import and resume local session histories, and the web shell gets compact MCP tool-call rows and inline PR actions. Source: GitHub, 24 Dec.</summary>
+    <title>Hey Mint puts a voice assistant in the Mac notch</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=1</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="launches"/>
+    <category term="AI"/>
+    <summary>It clicks through websites, finds files and writes meeting notes with no bot in the call. You can also approve Claude Code from the notch. Free and open source, and it needs an Apple silicon Mac with your own Gemini key. Launch: Hey Mint on Product Hunt. Maker: hey-mint.pages.dev. Source: Product Hunt, 24 Dec.</summary>
   </entry>
   <entry>
-    <title>Claude Code 2.1.358 reads a Git Bash delete command it used to ask about</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=2</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Releases"/>
-    <summary>One change only: in Windows auto mode, Claude Code now checks an rm whose target is not written out, such as cd out &amp;&amp; rm -rf , instead of asking or refusing. Source: GitHub, 24 Dec.</summary>
+    <title>Comilla types what your lips say, with the microphone off</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=2</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="launches"/>
+    <category term="AI"/>
+    <summary>Press a shortcut, mouth a sentence, and the words land at the cursor. The video never leaves the Mac, so it works with the Wi-Fi off. Free, MIT, English only. Launch: Comilla on Product Hunt. Maker: comilla.app. Source: Product Hunt, 24 Dec.</summary>
   </entry>
   <entry>
-    <title>Agensh 1.5: sixteen agents do a 96-hour job in four hours for less money</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=3</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Paper"/>
-    <summary>Microsoft Research released Agensh 1.5, an open-source harness with no lead agent: each agent claims a sub-task, commits, publishes its findings and retires. On the five hardest ProgramBench tasks, 16 Claude agents reached 75.7% for $2,140, against 75.0% for $2,542 with version 1.0. One agent still beat the team on FFmpeg and ctags. Source: MarkTechPost, 24 Dec. Why it matters: on a big refactor you can trade time for cost, but short tickets get dear at $72.39 a task.</summary>
+    <title>Skylight brings an open-source island to Windows, Mac and Linux</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=3</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="launches"/>
+    <category term="Consumer"/>
+    <summary>A small bar at the top of the screen shows your Claude Code and Codex limits, music with lyrics, calls and build results. It is written in Rust and takes about 5MB of memory at rest. Launch: Skylight on Product Hunt. Maker: skylight website. Source: Product Hunt, 24 Dec.</summary>
   </entry>
   <entry>
-    <title>The harness moved Terminal-Bench results by 28 points on one model</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=4</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Paper"/>
-    <summary>Five harnesses drove the same hosted model on seven pinned Terminal-Bench 2.1 tasks. SuperQode WorkBench passed 4 of 7, Codex 0.179.0 and Grok Build passed 3, Pi and OpenCode passed 2. Only the harness changed between runs, and every trial is published. Source: Superagentic AI Blog, 23 Dec. Why it matters: when an agent fails a task, check the wrapper before you blame the model.</summary>
-  </entry>
-  <entry>
-    <title>Orca runs a fleet of coding agents on the subscriptions you already pay for</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=5</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="ai"/>
+    <title>PlainReq keeps API requests as plain files in your repo</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=4</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="launches"/>
     <category term="Dev tools"/>
-    <summary>The open-source tool sends work to bots on your own Claude Code, Codex, Grok or Antigravity accounts. You dispatch from Slack or GitHub, get tested changes back and review before merging, on desktop, mobile or a remote runtime. Source: GitHub, 24 Dec.</summary>
+    <summary>The extension works in VS Code, Cursor, Windsurf and code-server. Requests are .http files, secrets stay in the OS key store, and it imports Postman and Thunder Client collections. Free core, Pro is $29 once. Launch: PlainReq on Product Hunt. Maker: claspware.com. Source: Product Hunt, 24 Dec.</summary>
   </entry>
   <entry>
-    <title>Codex refuses to write music as code since the Sound launch</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=6</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Breaking change"/>
-    <summary>Since OpenAI shipped Sound on 23 Dec, users report that GPT-6.3 Astra, GPT-6.2 Astra and GPT-6.2 Sol will not write MIDI files, notation or DAW projects, and say their rules allow music only through the Sound tool. Turning Sound off does not lift the block. Source: GitHub issue, 24 Dec. Why it matters: game audio and music scripts in a Codex session now fail; test it or use another model.</summary>
+    <title>21st teaches your coding agent your design taste</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=5</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="launches"/>
+    <category term="AI"/>
+    <summary>The launch gives an agent components and inspiration, so it copies your style instead of a default one. Launch: 21st on Y Combinator launches. Maker: 21st.dev. Source: Y Combinator, 23 Dec.</summary>
   </entry>
   <entry>
-    <title>Devin is free for 30 days for anyone with a ChatGPT plan</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=0</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Ending soon"/>
-    <summary>The offer gives 30 days of Devin, $200 of Devin Cloud credit and no card. You connect a ChatGPT Go, Plus, Pro or Business plan; the Free plan does not work. Redeem by 3 January 2027. Source: Devin pricing page, 24 Dec.</summary>
+    <title>Realtime Harness adds a voice to an agent you already run</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=6</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="launches"/>
+    <category term="AI"/>
+    <summary>It keeps the agent&apos;s tools, memory and skills and puts any realtime model on top, through one API. Apache 2.0. Launch: Realtime Harness on Y Combinator launches. Maker: harnessrouter.ai. Source: Y Combinator, 23 Dec.</summary>
   </entry>
   <entry>
-    <title>New models and updates &gt; Tencent puts Hy4.1 flash on Hugging Face with open weights and a 1M-token context</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=1</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="New model"/>
-    <summary>Hy4.1 flash is a multimodal mixture-of-experts model with 220 billion total parameters and 12 billion active per token. Tencent reports 74.9% on OSWorld 2.1, up 6.8 points on Hy4 flash, and says the API price does not change. The BF16 weights come as 132 shards. Source: Hugging Face, 24 Dec.</summary>
+    <title>Affogato turns a song into a music video</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=7"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=7</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="launches"/>
+    <category term="AI"/>
+    <summary>You give the studio your song, and it builds a music video for it. Launch: Affogato on Y Combinator launches. Maker: affogato.ai. Source: Y Combinator, 23 Dec.</summary>
   </entry>
   <entry>
-    <title>New models and updates &gt; SenseNova Decision 4B returns JSON answers, not text</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=2</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="New model"/>
-    <summary>The 4B model takes text, an image or one video and returns probabilities, a true-or-false score, an ordinal score, a bounding box or event times. It is Apache-2.0, and GGUF Q8 and Q4 files went up on 24 December. Source: NewAIToolsToday, 24 Dec.</summary>
+    <title>Airgen runs teams of AI agents in your own cloud</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=8"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=8</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="launches"/>
+    <category term="AI"/>
+    <summary>You write the scope of work in plain words, and the platform holds the agents to it with sandboxes, budgets, guard models and approvals. Agents propose their own changes, and nothing ships without an owner&apos;s yes. Launch: Airgen on Product Hunt. Maker: airgen.ai. Source: Product Hunt, 23 Dec.</summary>
   </entry>
   <entry>
-    <title>Free models and free tiers &gt; Two free plans moved their end dates on 24 December</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=3</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Free tier"/>
-    <summary>Google&apos;s Gemini student page shows the free year of Google AI Pro again, with a redeem date of 31 December 2026. ElevenLabs moved the $1 first month on Starter from 29 December to 12 January 2027; its Free plan keeps 10,000 credits a month. Source: Which Free AI, 24 Dec.</summary>
+    <title>Kilvin builds applications that work together</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=9"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=9</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="launches"/>
+    <category term="AI"/>
+    <summary>The launch was the most voted YC launch of the week, with 23 votes. Launch: Kilvin on Y Combinator launches. Maker: kilvin.ai. Source: Y Combinator, 21 Dec.</summary>
   </entry>
   <entry>
-    <title>Discounts and price comparisons &gt; DeepSeek V4.1 Flash 1214 cuts output price by 76%</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=models&amp;i=4</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Price cut"/>
-    <summary>Output fell from $0.460 to $0.100 for a million tokens, and input from $0.034 to $0.020. Tencent&apos;s Hy4 flash halved to $0.035 input and $0.141 output. Kimi K3.1 Pro cut output 10% to $8.00 and raised input to $0.300. Scaledown added Toolcall Fast at $0.040 input with no output charge and a 100K context. Source: InfKey price log, 24 Dec.</summary>
+    <title>Pave Robotics builds robots that fix roads</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=10"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=10</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="launches"/>
+    <category term="B2B"/>
+    <summary>The company showed machines that repair road surfaces. Launch: Pave Robotics on Y Combinator launches. Maker: pave-robotics.com. Source: Y Combinator, 18 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Chert lets your AI agents text, call and use iMessage</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=11"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=launches&amp;i=11</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="launches"/>
+    <category term="AI"/>
+    <summary>The launch gives agents a way to reach people on messaging apps and by phone call. Launch: Chert on Y Combinator launches. Maker: chert.dev. Source: Y Combinator, 17 Dec.</summary>
   </entry>
 </feed>
