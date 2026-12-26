@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI coding digest — 09 Oct 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>AI coding digest — 09 Oct 2026</h1>
+<p>Backfill issue. Short daily news on AI coding tools. Every item names its source.</p>
+<h3>1. <span class="cat">Dev tools</span> Claude Code hooks can now block an action when the hook itself fails</h3>
+<p>Version 2.1.295 gives command and HTTP hooks <code>onFailure: "block"</code>. A hook that cannot start, times out or exits with an unexpected code blocks the action instead of letting it through. Version 2.1.294 fixed a related hole where prompt and agent hooks passed operations they should have stopped. Source: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.295">Claude Code release, 08 Oct</a>. <em>Why it matters: a broken guard rail now stops the run rather than failing open.</em></p>
+<h3>2. <span class="cat">Price cut</span> Sonnet 5.5 cache reads drop to $0.10 per million tokens</h3>
+<p>Version 2.1.296 halves the price of reading a prompt cache for Sonnet 5.5, from $0.20 to $0.10 per million tokens. Cache writes and other rates do not change, and <code>CLAUDE_CODE_WORKFLOW_SUBAGENT_MODEL</code> can now run every workflow agent on one model. Source: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.296">Claude Code release, 09 Oct</a>.</p>
+<h2 class="plain">Also on 09 October</h2>
+<p class="note">Gemini CLI v0.63.0 was a fixes-only stable release with no new feature or setting key, and Codex CLI 0.162.1 fixed a TUI crash and a startup fault with mismatched background-server settings.</p>
+</body></html>
