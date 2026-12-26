@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-26",
+ "title": "AI models and offers digest — 26 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-26&topic=models",
+ "source": "/data/models/2026-11-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Ending soon > Z.ai AutoClaw weekly 50M-token perk ends 29 November",
+   "section": "Ending soon",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "Logging in during the event week gives 50 million tokens (5,000 credits), one claim per account, expiring 29 November at 23:59 UTC+8. Source: [That.promo, 26 Nov](https://that.promo/z-ai-autoclaw-weekly-50m-tokens)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Sber releases GigaChat 4 in 708B-A41B and 37B-A4B sizes",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Sber published GigaChat 4 on its blog on 26 November. Source: [GigaChat, 26 Nov](https://giga.chat/blog/en/posts/gigachat-4)."
+  },
+  {
+   "idx": 2,
+   "title": "Free models and free tiers > Ant Digital lists LingDT Decision Fast 1.0 free on OpenRouter",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The decision model is listed on OpenRouter with free input and output tokens. Source: [BenchLM, 26 Nov](https://benchlm.ai/models/lingdt-decision-fast-1-0)."
+  },
+  {
+   "idx": 3,
+   "title": "Open and uncensored models, third-party gateways > DeepSeek V4 Flash Vision Exp falls 51% on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $0.44 to $0.2156 and output from $1.32 to $0.6468 per million tokens. Source: [AgentDataCo, 26 Nov](https://agentdataco.com/llm/deepseek/deepseek-v4-flash-vision-exp)."
+  },
+  {
+   "idx": 4,
+   "title": "Open and uncensored models, third-party gateways > Xiaomi MiMo-V2.6-Flash-MOPD rises to $0.50 in and $1 out",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Input went from $0.15 to $0.50 and output from $0.42 to $1 per million tokens. Source: [AgentDataCo, 26 Nov](https://agentdataco.com/llm/xiaomi/mimo-v2.6-flash-mopd)."
+  }
+ ]
+}

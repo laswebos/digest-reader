@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-11-24",
+ "title": "AI coding tools digest — 24 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-24&topic=ai",
+ "source": "/data/ai/2026-11-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex CLI 0.172.0 makes optional MCP servers start on first use",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 0.172.0 starts optional stdio MCP servers with cached tool lists on their first tool call by default. Tab completes slash-command arguments, each connected app tool can have its own approval reviewer in config.toml, and codex exec resume restores saved sandbox permissions, working directory and workspace roots. Source: [Codex CLI release, 24 Nov](https://github.com/openai/codex/releases/tag/rust-v0.172.0)."
+  },
+  {
+   "idx": 1,
+   "title": "Gemini CLI 0.71.0 stops PowerShell parsing from freezing the spinner",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 0.71.0 parses PowerShell commands asynchronously and caches shell parse results, so policy checks no longer start external processes again and the spinner stops freezing. Version 0.71.1 adds an HTTP authentication fix for the a2a-server. Source: [Gemini CLI release, 24 Nov](https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Copilot CLI 1.0.115 adds ACP clarification forms and GPT-6.2 Astra",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Copilot CLI 1.0.115 enables structured clarification questions in ACP editors that support forms, adds GPT-6.2 Astra and Gemini 4 Hydrogen to the model picker, and lets you manage custom provider models from /model. Windows sandbox package queries are on by default, with a setting to opt out. Source: [Copilot CLI release, 24 Nov](https://github.com/github/copilot-cli/releases/tag/v1.0.115)."
+  },
+  {
+   "idx": 3,
+   "title": "Antigravity adds MCP Apps so tools can show interactive views",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "In Antigravity App 2.34.0 and later, MCP tools can show interactive HTML views below the tool step in chat. Opening a view in a side panel or full page needs Antigravity-specific settings. In the CLI and IDE the same tools still work as plain text. Source: [Antigravity blog, 24 Nov](https://antigravity.google/blog/mcp-apps-in-antigravity/)."
+  }
+ ]
+}

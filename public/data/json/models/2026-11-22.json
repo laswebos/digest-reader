@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-22",
+ "title": "AI models and offers digest — 22 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-22&topic=models",
+ "source": "/data/models/2026-11-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Sarvam AI publishes Sarvam-105B-1711 with a 65GB NVFP4 checkpoint",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The open-weight checkpoint targets customer support and voice agents. The NVFP4 version runs on one workstation GPU. Source: [Sarvam AI, 22 Nov](https://www.sarvam.ai/blogs/sarvam-105b-1711)."
+  },
+  {
+   "idx": 1,
+   "title": "Credits, trials, student and startup programs > Meta and Cerebral Valley offer $10 in Meta Model API credits for a Muse Ember hackathon",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Selected participants get $10 to build on Muse Ember from 23 November to 2 December. Applications close 30 November or when the 1,000-participant cap is met. Source: [That.promo, 22 Nov](https://that.promo/meta-muse-ember-hackathon-credits)."
+  },
+  {
+   "idx": 2,
+   "title": "Credits, trials, student and startup programs > Hyperbrowser Free plan includes 5,000 credits a month",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The plan is $0 to start and the credits are worth $5 of usage for cloud browsers, sandboxes and web data. Source: [That.promo, 22 Nov](https://that.promo/hyperbrowser-free-plan)."
+  },
+  {
+   "idx": 3,
+   "title": "Open and uncensored models, third-party gateways > Inkling 2 Mini falls to $0.075 in and $0.30 out on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $0.10 to $0.075 and output from $0.40 to $0.30 per million tokens. Qwen3.8 27B also fell to $0.035 input. Source: [AgentDataCo, 22 Nov](https://agentdataco.com/llm/thinkingmachines/inkling-2-mini)."
+  },
+  {
+   "idx": 4,
+   "title": "Open and uncensored models, third-party gateways > MythoMax 13B rises 355% on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Input went from $0.08 to $0.30 and output from $0.11 to $0.50 per million tokens. Source: [AgentDataCo, 22 Nov](https://agentdataco.com/llm/gryphe/mythomax-l2-13b)."
+  }
+ ]
+}

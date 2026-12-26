@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-11-19",
+ "title": "Tech digest — 19 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-19&topic=tech",
+ "source": "/data/tech/2026-11-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic closes up 17% at $97.17 in its Nasdaq debut",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Anthropic's market value reached about $1.3T after opening at $111.50, up 34% from its IPO price. Source: [Reuters, 19 Nov](https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/)."
+  },
+  {
+   "idx": 1,
+   "title": "Intuit agrees to sell Mailchimp to Bending Spoons for $3.68bn",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The price is in cash and stock. Intuit paid $12bn to buy Mailchimp in 2021. Source: [CNBC, 19 Nov](https://www.cnbc.com/2026/11/19/intuit-mailchimp-sale-bending-spoons.html)."
+  },
+  {
+   "idx": 2,
+   "title": "Google gives Gemini for macOS the ability to use your computer",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Gemini can work across apps, files and the web in the background. It is available to US AI Plus, Pro and Ultra users. Source: [TechCrunch, 19 Nov](https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/)."
+  },
+  {
+   "idx": 3,
+   "title": "Nvidia is in advanced talks to buy diffusion AI startup Inception for $500M+",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The talks began before Jensen Huang's resignation, sources said. Inception develops diffusion models for faster AI. Source: [The Information, 19 Nov](https://www.theinformation.com/articles/nvidia-nears-acquisition-diffusion-ai-developer-500-million)."
+  },
+  {
+   "idx": 4,
+   "title": "Apple is developing its own AI agent for device control, apps and coding",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "A job listing shows the agent can browse the web, control apps, navigate devices and coordinate subagents. Apple is working on the agent for users. Source: [Bloomberg, 19 Nov](https://www.bloomberg.com/news/articles/2026-11-19/apple-is-working-on-ai-agent-for-device-control-apps-browsing-and-coding)."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-11-13",
+ "title": "Tech digest — 13 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-13&topic=tech",
+ "source": "/data/tech/2026-11-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Nvidia's board starts the search for a new CEO",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The board says it is in the process of choosing a search firm and has not formally engaged any candidate. Colette Kress is interim CEO after Jensen Huang's resignation. Source: [CNBC, 13 Nov](https://www.cnbc.com/2026/11/13/nvidia-huang-ceo-replacement-search.html)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenAI launches ChatGPT Wallet so its agents can buy things for users",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The feature is available to ChatGPT Pro subscribers in the US who are over 18. It lets OpenAI's dots agents make purchases on the user's behalf. Source: [CNBC, 13 Nov](https://www.cnbc.com/2026/11/13/openai-chatgpt-wallet-dot-purchases.html)."
+  },
+  {
+   "idx": 2,
+   "title": "Nscale's IPO filing shows $5.5bn in debt and closer Nvidia ties",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Debt rose from $137.4M in June to $5.5bn in September. Nvidia committed $2bn of Nscale's $3bn-plus convertible financing, up from $1bn disclosed before. Source: [Bloomberg, 13 Nov](https://www.bloomberg.com/news/articles/2026-11-13/neocloud-nscale-reveals-5-5-billion-debt-and-closer-nvidia-ties-ahead-of-ipo)."
+  },
+  {
+   "idx": 3,
+   "title": "Microsoft restores all Microsoft 365 services after a long outage",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The outage disrupted governments, traders, hospitals and businesses around the world. Microsoft says access to its flagship software is fully restored. Source: [Bloomberg, 13 Nov](https://www.bloomberg.com/news/articles/2026-11-13/microsoft-says-making-progress-fixing-one-of-its-longest-outages)."
+  },
+  {
+   "idx": 4,
+   "title": "OpenAI disbands its standalone robotics team",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI moved the team's researchers to its research and Applied units. The company says models like GPT-6 Astra can now be applied directly to robotics. Source: [Fortune, 13 Nov](https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/)."
+  }
+ ]
+}

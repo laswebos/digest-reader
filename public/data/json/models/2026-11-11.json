@@ -1,0 +1,49 @@
+{
+ "topic": "models",
+ "date": "2026-11-11",
+ "title": "AI models and offers digest — 11 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-11&topic=models",
+ "source": "/data/models/2026-11-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Google launches Gemini Decision 1 at $0.10 input with free output",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "It takes text, images, audio, video and PDFs and answers up to 1,000 questions per request in 150 to 250 milliseconds end to end. Source: [Google, 11 Nov](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > MiniMax releases MiniMax H3-Image as an open-weight image model",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The model comes under a community licence. No USD price was published. Source: [MiniMax, 11 Nov](https://www.minimax.io/blog/minimax-h3-image)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Baidu releases ERNIE 5.5 Flash Preview with a 1M-token context",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The preview is a 280B mixture-of-experts checkpoint with 14B active parameters and yuan-only pricing. Baidu promised the weights. Source: [Baidu ERNIE, 11 Nov](https://ernie.baidu.com/release/ernie-5-5-flash-preview/)."
+  },
+  {
+   "idx": 3,
+   "title": "Discounts and price comparisons > Xiaomi MiMo-V2.5 rises 614% in blended price",
+   "section": "Discounts and price comparisons",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Input went from $0.14 to $0.4 and output from $0.28 to $2 per million tokens. Source: [BenchGecko, 11 Nov](https://benchgecko.ai/model/mimo-v2-5)."
+  }
+ ]
+}

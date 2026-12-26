@@ -1,0 +1,29 @@
+{
+ "topic": "investments",
+ "date": "2026-11-12",
+ "title": "Investments digest — 12 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-12&topic=investments",
+ "source": "/data/investments/2026-11-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hedge funds > Point72 quant claims $30m withheld amid AI code dispute",
+   "section": "Hedge funds",
+   "cat": "People",
+   "cats": [
+    "People"
+   ],
+   "text": "Former Cubist analyst Xin Jin says Point72 is withholding more than $30m in investments and pay. The firm alleges he used Claude Code and OpenAI Codex to extract proprietary research and trading code. Source: [Hedgeweek, 12 Nov](https://hedgeweek.com/news/point72-quant-claims-30m-withheld-amid-ai-code-theft-dispute)."
+  },
+  {
+   "idx": 1,
+   "title": "Family offices > Three family offices back AI chip startup founded by MIT professor",
+   "section": "Family offices",
+   "cat": "Allocation",
+   "cats": [
+    "Allocation"
+   ],
+   "text": "Three family offices and institutional investors have backed an AI semiconductor startup founded by a serial entrepreneur and MIT professor, as demand for energy-efficient chips for AI grows. Source: [Family Capital, 12 Nov](https://famcap.com/2026/11/family-offices-back-semiconductor-maker-founded-by-mit-professor-and-serial-entrepreneur)."
+  }
+ ]
+}

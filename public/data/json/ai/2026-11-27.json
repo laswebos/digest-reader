@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-11-27",
+ "title": "AI coding tools digest — 27 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-27&topic=ai",
+ "source": "/data/ai/2026-11-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Copilot CLI 1.0.117 trusts custom CA certificates in the sandbox",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 1.0.117 adds sandbox.userPolicy.network.extraCaCertificates to trust custom CA certificates through TLS-intercepting proxies, and explicit tool exposure for custom agents. Approving an MCP server's tools for a session no longer approves built-in requests, such as shell commands, when the server name matches a built-in permission type. Source: [Copilot CLI release, 27 Nov](https://github.com/github/copilot-cli/releases/tag/v1.0.117)."
+  },
+  {
+   "idx": 1,
+   "title": "Crush 0.104.0 rebuilds its first-run onboarding",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Crush 0.104.0 always shows onboarding for new installations, even when an API key is found in the environment, and reuses that key without asking for it again. The provider list is taller, and mouse support is better. Source: [Crush release, 27 Nov](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)."
+  }
+ ]
+}

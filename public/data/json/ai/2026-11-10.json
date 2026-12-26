@@ -1,0 +1,59 @@
+{
+ "topic": "ai",
+ "date": "2026-11-10",
+ "title": "AI coding tools digest — 10 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-10&topic=ai",
+ "source": "/data/ai/2026-11-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Grok Build share links expose thousands of users' private projects",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Claroc research found that Grok Build share links are easy to enumerate, letting anyone open live apps and their data. Exposed material included internal business plans, ad proposals, medical exam results, cruise galley checklists and employee ID numbers, including apps built by SpaceXSI itself. Source: [Ars Technica, 10 Nov](https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi). Why it matters: treat a Grok Build share link as public, and remove real user data before you share."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.322 brings fast mode to Vertex AI",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.322 adds fast mode on Google Cloud Vertex AI in the global, us and eu regions. If Vertex refuses the request, Claude Code falls back to standard speed. Source: [Claude Code release, 10 Nov](https://github.com/anthropics/claude-code/releases/tag/v2.1.322)."
+  },
+  {
+   "idx": 2,
+   "title": "Gemini CLI 0.68.0 adds extension validation",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Gemini CLI 0.68.0, stable on 10 November, adds an extension validation command and pre-lock for concurrent extension installs. It fixes rootless Podman with --userns=keep-id, makes root checks case-insensitive on Windows, resolves symlinks in GlobTool, and adds SubagentStop hook mapping. Source: [Gemini CLI release, 10 Nov](https://github.com/google-gemini/gemini-cli/releases/tag/v0.68.0)."
+  },
+  {
+   "idx": 3,
+   "title": "OpenCode 2.2.7 adds GitHub Copilot Auto and matters for SDK users",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenCode 2.2.7 lets Copilot accounts with an Auto pool pick Auto, so Copilot's router chooses the model for each session. It keeps remote MCP logins signed in when servers rotate refresh tokens. Code that imports @opencode/ai directly loses ImageResponse.image. Source: [OpenCode release, 10 Nov](https://github.com/anomalyco/opencode/releases/tag/v2.2.7)."
+  },
+  {
+   "idx": 4,
+   "title": "Gemini 4 Carbon is generally available in GitHub Copilot",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GitHub added Gemini 4 Carbon to the Copilot model picker for Pro+, Max, Business and Enterprise users. Rollout is gradual, and Business and Enterprise administrators may need to enable the model policy. Source: [GitHub Blog, 10 Nov](https://github.blog/changelog/2026-11-10-gemini-4-carbon-in-github-copilot/)."
+  }
+ ]
+}

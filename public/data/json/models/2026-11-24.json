@@ -1,0 +1,49 @@
+{
+ "topic": "models",
+ "date": "2026-11-24",
+ "title": "AI models and offers digest — 24 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-24&topic=models",
+ "source": "/data/models/2026-11-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Cognition releases SWE-2.1 for Devin, trained on Kimi K3",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "It is free in Devin Desktop and the CLI until 8 December and has no public API rate. Cognition reports 50.0 on Terminal-Bench 4.1 against 24.2 for SWE-2. Source: [Cognition, 24 Nov](https://cognition.com/blog/swe-2-1)."
+  },
+  {
+   "idx": 1,
+   "title": "Credits, trials, student and startup programs > Tavily Student Plan gives verified students four months of Project free",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The plan includes 4,000 API credits a month for the web search API for AI agents. Source: [That.promo, 24 Nov](https://that.promo/tavily-student-plan)."
+  },
+  {
+   "idx": 2,
+   "title": "Open and uncensored models, third-party gateways > DeepSeek V4.1 Flash 1017 falls to $0.03 in and $0.20 out on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $0.15 to $0.03 and output from $0.60 to $0.20 per million tokens. Source: [AgentDataCo, 24 Nov](https://agentdataco.com/llm/deepseek/deepseek-v4.1-flash-1017)."
+  },
+  {
+   "idx": 3,
+   "title": "Open and uncensored models, third-party gateways > GLM-5.3 Flash rises to $0.12 in and $0.38 out on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Input went from $0.0399 to $0.12 and output from $0.0784 to $0.38 per million tokens. Source: [AgentDataCo, 24 Nov](https://agentdataco.com/llm/z-ai/glm-5.3-flash)."
+  }
+ ]
+}

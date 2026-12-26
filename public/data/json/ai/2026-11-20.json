@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-11-20",
+ "title": "AI coding tools digest — 20 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-20&topic=ai",
+ "source": "/data/ai/2026-11-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.330 adds enterprise console sign-in and a built-in chart mod",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.330 lets Claude Code sign in to organizations managed in Anthropic's Enterprise Admin Console and apply the organization's settings. It adds easel, a built-in mod that draws charts on request and under MCP metrics results on Pro and Max. Scheduled tasks and /loop can run up to 30 days. Source: [Claude Code release, 20 Nov](https://github.com/anthropics/claude-code/releases/tag/v2.1.330)."
+  },
+  {
+   "idx": 1,
+   "title": "Codex CLI 0.171.0 makes GPT-6.2 Sol the default and turns the TUI workspace on",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 0.171.0 adds GPT-6.2 Sol and Astra to the model catalogs with Sol as the default selection. The TUI workspace is on by default with searchable document previews, image previews and subagent transcripts. codex exec --remote starts or resumes non-interactive sessions on an existing app server. Source: [Codex CLI release, 20 Nov](https://github.com/openai/codex/releases/tag/rust-v0.171.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Copilot code review for Azure Repos is generally available",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Microsoft made Copilot Code Review for Azure Repos generally available, after a private preview in June and a public preview in August. Organization administrators enable it under Organization settings > Repos > Repositories. Source: [Azure DevOps Blog, 20 Nov](https://devblogs.microsoft.com/devops/copilot-code-reviews-for-azure-repos-is-generally-available)."
+  },
+  {
+   "idx": 3,
+   "title": "Kilo Code 7.8.32 stops a held key confirming worktree deletion",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Kilo Code 7.8.32 no longer lets held keys or repeated close commands confirm worktree deletion in Agent Manager. Deletion now needs the Delete confirmation button or a separate Backspace or Delete press. Source: [Kilo Code release, 20 Nov](https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.32)."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-11-22",
+ "title": "Tech digest — 22 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-22&topic=tech",
+ "source": "/data/tech/2026-11-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Tesla rolls out FSD v15 with a photorealistic rendering of its surroundings",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Elon Musk says the rendering is real-time AI video generation without game engines. He compared the update to a video game. Source: [Gizmodo, 22 Nov](https://gizmodo.com/its-like-gta-musk-touts-video-game-like-update-to-tesla-fsd-2000843584)."
+  },
+  {
+   "idx": 1,
+   "title": "AI server makers demand higher prices from buyers, sources say",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Dell, HPE, Lenovo and Supermicro are seeking substantial price increases. The demands come months after contracts were signed. Source: [Financial Times, 22 Nov](https://www.ft.com/content/dd2a6594-6146-4ff1-ac8e-54749c1fc99f)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenAI proposes pacing limits tied to model perplexity",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "OpenAI published its models' perplexity, a measure of how well they predict data. It warns of a possible avalanche of AI gains in 2027. Source: [OpenAI, 22 Nov](https://openai.com/index/perplexity-and-intelligence)."
+  },
+  {
+   "idx": 3,
+   "title": "Anthropic ran an unusually tight IPO process, sources say",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Anthropic limited some banks to four-person teams and used a view-logging file platform. It also sought six-month bans on banks advising rivals. Source: [Reuters, 22 Nov](https://www.reuters.com/world/like-spacex-anthropic-ran-an-unusual-ipo-process-chafing-some-bankers-2026-11-22/)."
+  }
+ ]
+}

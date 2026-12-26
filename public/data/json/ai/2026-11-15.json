@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-11-15",
+ "title": "AI coding tools digest — 15 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-15&topic=ai",
+ "source": "/data/ai/2026-11-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Qwen Code 0.27.4 ships a 98-item release",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Qwen Code 0.27.4 came out on 15 November. Its release page lists 98 changes across the CLI, web shell and daemon. Source: [Qwen Code release, 15 Nov](https://github.com/QwenLM/qwen-code/releases/tag/v0.27.4)."
+  }
+ ]
+}

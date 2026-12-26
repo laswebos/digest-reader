@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-11-15",
+ "title": "Tech digest — 15 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-15&topic=tech",
+ "source": "/data/tech/2026-11-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "The first AI Music Awards were an elaborate performance with technical problems",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The Los Angeles event used AI announcers, lip-syncing and human stand-ins. Technical issues ran through the ceremony. Source: [Variety, 15 Nov](https://variety.com/2026/music/features/inside-first-ai-music-awards-sonic-intelligence-academy-1236947847/)."
+  },
+  {
+   "idx": 1,
+   "title": "TSMC plans a $500M fund to back chip startups and suppliers",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "The fund will invest in chip startups, suppliers and other upstream partners. TSMC says it also wants to support the next Nvidia. Source: [Nikkei Asia, 15 Nov](https://asia.nikkei.com/editor-s-picks/interview/tsmc-seeks-to-back-next-chip-titan-with-new-investment-arm)."
+  },
+  {
+   "idx": 2,
+   "title": "How Nvidia let Chinese firms use AI chips in Southeast Asian data centers, WSJ reports",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Wall Street Journal describes a multibillion-dollar business built on a gap in US sanctions. Large data centers in Southeast Asia provided computing power for Chinese companies. Source: [The Wall Street Journal, 15 Nov](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Ftech%2Fjensen-huang-backdoor-ai-data-centers-a5e4499d)."
+  }
+ ]
+}

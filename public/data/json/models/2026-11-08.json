@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-08",
+ "title": "AI models and offers digest — 8 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-08&topic=models",
+ "source": "/data/models/2026-11-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Free models and free tiers > Maritaca AI makes its S5 model free on the API for a limited time",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "S5-free covers text only, with no Batch API, Flex or built-in tools, and no token charges. Source: [That.promo, 8 Nov](https://that.promo/maritaca-ai-s5-free)."
+  },
+  {
+   "idx": 1,
+   "title": "Credits, trials, student and startup programs > IteraCompute gives up to 30 million free tokens a month until 24 November",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The free Auto route is OpenAI-compatible, needs no card and does not pin a model. The promotion ends at 00:00 Pacific Time on 24 November. Source: [That.promo, 8 Nov](https://that.promo/iteracompute-free-qwen-api)."
+  },
+  {
+   "idx": 2,
+   "title": "Credits, trials, student and startup programs > Anyscale adds $100 in signup credits",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "New accounts can start with $100 in Anyscale Credits on the managed Ray platform. The pricing page does not state a card rule or expiry. Source: [That.promo, 8 Nov](https://that.promo/anyscale-100-signup-credits)."
+  },
+  {
+   "idx": 3,
+   "title": "Open and uncensored models, third-party gateways > DeepSeek V4.1 Flash 1017 input drops 96% to $0.006 on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $0.15 to $0.006 per million tokens and output from $0.60 to $0.50. Source: [AgentDataCo, 8 Nov](https://agentdataco.com/llm/deepseek/deepseek-v4.1-flash-1017). Why it matters: Cached work on the Flash build is now almost free on OpenRouter."
+  },
+  {
+   "idx": 4,
+   "title": "Open and uncensored models, third-party gateways > GLM-5.3 Flash falls to $0.0335 input and $0.083 output on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $0.15 to $0.0335 and output from $0.50 to $0.083 per million tokens. Source: [AgentDataCo, 8 Nov](https://agentdataco.com/llm/z-ai/glm-5.3-flash)."
+  }
+ ]
+}

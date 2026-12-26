@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-11-19",
+ "title": "AI coding tools digest — 19 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-19&topic=ai",
+ "source": "/data/ai/2026-11-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.329 says where a folder's hooks come from",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.329 adds a trust dialog warning that says where a folder's hooks are declared, and warns when hooks in managed settings fail to load. /tasks now lists scheduled tasks, /loop wakeups, the goal and forks, and /mcp shows the JSON-RPC error when a remote HTTP server refuses a connection. Source: [Claude Code release, 19 Nov](https://github.com/anthropics/claude-code/releases/tag/v2.1.329)."
+  },
+  {
+   "idx": 1,
+   "title": "Gemini CLI 0.69.0 and 0.70.0 add a token heatmap and change policy matching",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 0.69.0 adds /stats heatmap for daily token usage, standalone theme.json themes, and model.requestTimeoutMs. Version 0.70.0 keeps ASK_USER for shell commands with unresolved expansion, matches commandPrefix and commandRegex against the top-level command argument, and skips system MCP servers with insecure command permissions. Source: [Gemini CLI release, 19 Nov](https://github.com/google-gemini/gemini-cli/releases/tag/v0.69.0), [Gemini CLI release, 19 Nov](https://github.com/google-gemini/gemini-cli/releases/tag/v0.70.0). Why it matters: allow rules for shell commands can land differently after 0.70.0."
+  },
+  {
+   "idx": 2,
+   "title": "Crush 0.102.0 lets you replace its system prompts",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Crush 0.102.0 lets you replace the system prompts, adds channels for MCP, and hardens server mode. In the same release, a custom prompt can be set per agent, and server mode adds new protections. Source: [Crush release, 19 Nov](https://github.com/charmbracelet/crush/releases/tag/v0.102.0)."
+  },
+  {
+   "idx": 3,
+   "title": "Google Antigravity adds native SSH hosts to its desktop app",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Antigravity App 2.33.0 and later can connect to 64-bit x86_64 or arm64 Linux hosts from the sidebar, the command palette or the ssh-host launch flag. Projects, Git worktrees, agents and MCP tools run on the host, with host-side worktrees and an MCP OAuth relay. Source: [AI Compass, 19 Nov](https://ashutoshai.com/ai-compass/2026/11/19/google-antigravity-native-ssh-support)."
+  }
+ ]
+}

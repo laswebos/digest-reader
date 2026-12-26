@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-11-25",
+ "title": "Tech digest — 25 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-25&topic=tech",
+ "source": "/data/tech/2026-11-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Ladybird browser ships its first downloadable alpha",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The independent browser engine is available on Linux and macOS. Its alpha is more capable than expected, according to a test drive. Source: [Ars Technica, 25 Nov](https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/)."
+  },
+  {
+   "idx": 1,
+   "title": "Search engine Kagi launches an email service",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Kagi's Gmail rival combines privacy promises with AI features. It comes from the maker of the paid search engine Kagi. Source: [Ars Technica, 25 Nov](https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/)."
+  },
+  {
+   "idx": 2,
+   "title": "FCC authorizes SpaceX to deploy 1 million satellites",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The constellation would increase the number of satellites in orbit about 50-fold. SpaceX would need to launch and operate them. Source: [Ars Technica, 25 Nov](https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/)."
+  },
+  {
+   "idx": 3,
+   "title": "Iranian hacking group sabotaged hundreds of supermarket freezers in France",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "France blames an Iranian cyber unit for the attack on commercial freezers. Ars looks at how the group found a new way to cause chaos. Source: [Ars Technica, 25 Nov](https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/)."
+  },
+  {
+   "idx": 4,
+   "title": "Nvidia chip sellers seek new buyers after US curbs China's AI chip access",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Sellers have offered an unusually high volume of Nvidia GPUs for sale since the rule was announced. The rule limits overseas data-center deals that serve China-linked customers. Source: [CNBC, 25 Nov](https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html)."
+  }
+ ]
+}

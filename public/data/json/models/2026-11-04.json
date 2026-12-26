@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-04",
+ "title": "AI models and offers digest — 4 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-04&topic=models",
+ "source": "/data/models/2026-11-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Tencent releases Hy4 flagship with vision and computer use",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Hy4 costs $0.834 input and $2.501 output per million tokens on Tencent Cloud. Artificial Analysis scores it 35, and Tencent has not published the weights. Source: [Tencent, 4 Nov](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Cognition releases SWE-2 Flash for Devin",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The coding model is post-trained from the first Inkling-Small, reports 24.0% on FrontierCode 2.0 and is free in Devin to 4 December, then $0.10 input and $0.50 output. Weights are held back. Source: [Cognition, 4 Nov](https://cognition.com/blog/swe-2-flash)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Ricursive Intelligence previews Ripple-65B, a dense open-weight coding model",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The 65B preview is self-hosted, has no published rate and uses the Apache 2.0 licence. Source: [Ricursive Intelligence, 4 Nov](https://www.ricursive.com/ripple)."
+  },
+  {
+   "idx": 3,
+   "title": "Free models and free tiers > Tencent makes CodeBuddy and WorkBuddy free with Hy4 until 15 November",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Tencent says both the coding assistant and the work agent are free to use from 4 to 15 November. Source: [That.promo, 4 Nov](https://that.promo/tencent-codebuddy-workbuddy-hy4-free-until-nov-15)."
+  },
+  {
+   "idx": 4,
+   "title": "Credits, trials, student and startup programs > Inception gives every new API key 100 million free tokens",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The grant is for Inception's Mercury models, up from 10 million, and free-tier rate limits are 10 times higher. Source: [That.promo, 4 Nov](https://that.promo/inception-mercury-free-tokens)."
+  }
+ ]
+}

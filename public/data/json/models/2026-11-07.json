@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-07",
+ "title": "AI models and offers digest — 7 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-07&topic=models",
+ "source": "/data/models/2026-11-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Free models and free tiers > Liquid AI LFM3-1.7B is free on OpenRouter with a 262K context",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The route supports agents, tool calling and structured outputs at no charge for prompt and completion tokens. Source: [That.promo, 7 Nov](https://that.promo/openrouter-lfm3-1-7b-free)."
+  },
+  {
+   "idx": 1,
+   "title": "Free models and free tiers > Qoder gives a daily free allowance of the Qoduck stealth model",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Individual Qoder International users get the model at zero credits from 7 November, even at the highest thinking level. Source: [That.promo, 7 Nov](https://that.promo/qoder-qoduck-free-access)."
+  },
+  {
+   "idx": 2,
+   "title": "Free models and free tiers > ZenRows gives 5,000 free API credits every month",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The free plan needs no card, covers Fetch, Extract, Crawl, Batch and Browser, and refreshes monthly without rollover. Source: [That.promo, 7 Nov](https://that.promo/zenrows-free-plan)."
+  },
+  {
+   "idx": 3,
+   "title": "Open and uncensored models, third-party gateways > Ling 3.1 Flash input falls 40% on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $0.075 to $0.045 and output from $0.225 to $0.135 per million tokens. Source: [AgentDataCo, 7 Nov](https://agentdataco.com/llm/inclusionai/ling-3.1-flash)."
+  },
+  {
+   "idx": 4,
+   "title": "Open and uncensored models, third-party gateways > Nemotron 3.5 Super VL input eases to $0.175 on the price archive",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input moved from $0.200 to $0.175 per million tokens, with output unchanged at $0.500. Source: [temperature2, 7 Nov](https://temperature2.com/models/nemotron-3-5-super-vl/)."
+  }
+ ]
+}

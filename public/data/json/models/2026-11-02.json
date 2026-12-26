@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-02",
+ "title": "AI models and offers digest — 2 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-02&topic=models",
+ "source": "/data/models/2026-11-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Meituan releases LongCat-2.5",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Meituan published LongCat-2.5 on its blog on 2 November. The multimodal model also ran free for a week on Nous Portal. Source: [LongCat, 2 Nov](https://longcat.ai/blog/longcat-2.5/)."
+  },
+  {
+   "idx": 1,
+   "title": "Free models and free tiers > Deepgram gives new pay-as-you-go accounts $200 in free credit",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The $200 credit needs no card and covers roughly 43,000 minutes of Nova-3 transcription. Source: [That.promo, 2 Nov](https://that.promo/deepgram-free-200-credit)."
+  },
+  {
+   "idx": 2,
+   "title": "Free models and free tiers > StepAudio 3 speech models are free on the StepFun API until 23 November",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The series covers speech recognition, text-to-speech, realtime voice, voice and music generation. Billing starts at list price on 23 November. Source: [That.promo, 2 Nov](https://that.promo/stepfun-stepaudio-3-free-until-nov-8)."
+  },
+  {
+   "idx": 3,
+   "title": "Free models and free tiers > HeyGen Voice Turbo is free on the API through 30 November",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The text-to-speech model is free with no credit card and supports public voices or instant clones. Source: [That.promo, 2 Nov](https://that.promo/heygen-voice-turbo-free-api)."
+  },
+  {
+   "idx": 4,
+   "title": "Discounts and price comparisons > Google deprecates Gemini 2.5 Pro and 2.5 Flash",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google deprecated both models on 2 November. From 1 December 2026 their requests run on Gemini 3.8 Flash and Gemini 3.5 Flash-Lite at those models' rates. Source: [AI Token Price, 2 Nov](https://aitokenprice.com/pricing/gemini-pro)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-11-14",
+ "title": "AI coding tools digest — 14 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-14&topic=ai",
+ "source": "/data/ai/2026-11-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "BleepingComputer: up to 5,000 developers were exposed to the Cursor extension malware",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Reporting on Cursor's incident says attackers pushed malicious Claude Code extension versions that installed persistent SSH backdoors, and that up to 5,000 developers were exposed. Cursor's report says the stolen data included historical agent traces with unredacted credentials, later used against other services. Source: [BleepingComputer, 14 Nov](https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension)."
+  }
+ ]
+}

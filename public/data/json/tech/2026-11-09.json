@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-11-09",
+ "title": "Tech digest — 09 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-09&topic=tech",
+ "source": "/data/tech/2026-11-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hackers accessed Fireworks AI customer datasets and model weights",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "AI infrastructure provider Fireworks says the attackers also reached billing information. Two customers told Forbes they had already moved much of their business away. Source: [Forbes, 9 Nov](https://www.forbes.com/sites/annatong/2026/11/09/fireworks-cyberattack-exposes-customer-data-and-ai-models-as-fallout-widens/)."
+  },
+  {
+   "idx": 1,
+   "title": "France blames Iran's Revolutionary Guards for hacks that knocked out freezers",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "French officials say the cyberattacks knocked out commercial refrigerators and freezers across France in October. Iran's Revolutionary Guards are behind them, officials said. Source: [Reuters, 9 Nov](https://www.reuters.com/world/french-officials-suspect-iran-is-behind-refrigerator-hacks-sources-say-2026-11-09/)."
+  },
+  {
+   "idx": 2,
+   "title": "Apple sells $50 intelligence usage packs for its AI features",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The one-time packs are offered when monthly usage caps are met. They start in Apple's Creator Studio apps. Source: [9to5Mac, 9 Nov](https://9to5mac.com/2026/11/09/apple-launches-50-intelligence-usage-packs-for-select-ai-features/)."
+  },
+  {
+   "idx": 3,
+   "title": "Disney and Adobe sign a multiyear deal for artist-led generative AI models",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Disney will use Adobe Firefly Foundry to build models for its production pipeline. The partnership gives Disney early access to tools for resorts, cruise, ESPN graphics and more. Source: [The Verge, 9 Nov](https://www.theverge.com/tech/1029773/disney-adobe-generative-ai-partnership)."
+  },
+  {
+   "idx": 4,
+   "title": "SpaceX plans a $24bn data center and gas plant in Texas",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "A public hearing notice describes a gas-fired power plant and super-compute facility at Starbase. The figure covers the first phases. Source: [Bloomberg, 9 Nov](https://www.bloomberg.com/news/articles/2026-11-09/spacex-plans-24-billion-data-center-and-gas-plant-in-texas)."
+  }
+ ]
+}

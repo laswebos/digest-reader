@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-01",
+ "title": "AI models and offers digest — 1 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-01&topic=models",
+ "source": "/data/models/2026-11-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Ending soon > Ling 3.1 Flash 1019 is free on Vercel AI Gateway until 3 November",
+   "section": "Ending soon",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "InclusionAI's 1M-token-context model is free on the gateway until 3 November, after which the published price applies. Source: [That.promo, 1 Nov](https://that.promo/vercel-ling-3-1-flash-free-on-ai-gateway). Why it matters: Free calls on Ling 3.1 Flash end in two days."
+  },
+  {
+   "idx": 1,
+   "title": "Free models and free tiers > Google Antigravity free plan includes Gemini Helium and Gemini Hydrogen",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The free plan gives access to both models, unlimited Tab completions, scheduled tasks and the CLI. The quota refreshes each week with no subscription. Source: [That.promo, 1 Nov](https://that.promo/google-antigravity-free-plan)."
+  },
+  {
+   "idx": 2,
+   "title": "Free models and free tiers > Fish Audio lists S2.1-Pro as a free API model under fair use",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The pricing page lists s3-pro-free, the same model as S3 Pro, at $0 for testing, prototyping and development. Source: [That.promo, 1 Nov](https://that.promo/fish-audio-s2-1-pro-free-model)."
+  },
+  {
+   "idx": 3,
+   "title": "Credits, trials, student and startup programs > Nebius AI Builder Program adds $25 each in cloud and Token Factory credit",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Members also get $25 in Tavily credit and $50 in Toloka credit, plus cookbooks and office hours. Source: [That.promo, 1 Nov](https://that.promo/nebius-ai-builder-program)."
+  },
+  {
+   "idx": 4,
+   "title": "Open and uncensored models, third-party gateways > DeepSeek V4 Pro 0813 input falls 83% on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $0.66 to $0.115 per million tokens in the OpenRouter price log on 1 November. Source: [AgentDataCo, 1 Nov](https://agentdataco.com/llm/deepseek/deepseek-v4-pro-0813). Why it matters: The cut makes the Pro build cheaper for high-volume calls on OpenRouter."
+  }
+ ]
+}

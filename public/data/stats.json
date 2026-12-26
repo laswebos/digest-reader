@@ -1,16 +1,16 @@
 {
- "stamp": "2026-12-26T06:05:26.629Z",
+ "stamp": "2026-12-26T08:42:20.280Z",
  "generated": "2026-12-26",
  "site": "https://digest-reader.freebuff.site",
  "days": {
-  "count": 26,
-  "first": "2026-12-01",
+  "count": 56,
+  "first": "2026-11-01",
   "last": "2026-12-26",
-  "daily": 26
+  "daily": 56
  },
- "files": 241,
- "items": 1236,
- "digests": 241,
+ "files": 361,
+ "items": 1693,
+ "digests": 361,
  "sections": 18,
  "categories": [
   {
@@ -18,16 +18,36 @@
    "count": 182
   },
   {
+   "name": "Releases",
+   "count": 179
+  },
+  {
    "name": "Paper",
    "count": 108
   },
   {
-   "name": "Releases",
-   "count": 84
+   "name": "Business",
+   "count": 102
+  },
+  {
+   "name": "Allocation",
+   "count": 77
   },
   {
    "name": "Dev tools",
-   "count": 60
+   "count": 74
+  },
+  {
+   "name": "New model",
+   "count": 71
+  },
+  {
+   "name": "Policy",
+   "count": 67
+  },
+  {
+   "name": "Free tier",
+   "count": 63
   },
   {
    "name": "Firmware",
@@ -35,67 +55,59 @@
   },
   {
    "name": "Regulation",
-   "count": 53
+   "count": 57
   },
   {
-   "name": "Business",
-   "count": 48
+   "name": "Price cut",
+   "count": 49
   },
   {
-   "name": "Policy",
-   "count": 38
+   "name": "Breach",
+   "count": 44
   },
   {
-   "name": "New model",
+   "name": "Price rise",
    "count": 35
   },
   {
-   "name": "Allocation",
-   "count": 32
+   "name": "Launch or closure",
+   "count": 31
+  },
+  {
+   "name": "Security",
+   "count": 30
+  },
+  {
+   "name": "Performance",
+   "count": 30
   },
   {
    "name": "Institutional",
    "count": 27
   },
   {
-   "name": "Breach",
-   "count": 25
-  },
-  {
-   "name": "Price cut",
-   "count": 24
-  },
-  {
-   "name": "Security",
-   "count": 21
+   "name": "Chips",
+   "count": 23
   },
   {
    "name": "AI",
    "count": 20
   },
   {
-   "name": "Fix",
+   "name": "Breaking change",
    "count": 19
   },
   {
-   "name": "Breaking change",
-   "count": 18
-  },
-  {
-   "name": "Price rise",
-   "count": 18
+   "name": "Fix",
+   "count": 19
   },
   {
    "name": "Deals",
    "count": 17
   },
   {
-   "name": "Performance",
+   "name": "People",
    "count": 17
-  },
-  {
-   "name": "Free tier",
-   "count": 15
   },
   {
    "name": "Tech and upgrades",
@@ -104,10 +116,6 @@
   {
    "name": "B2B",
    "count": 14
-  },
-  {
-   "name": "Launch or closure",
-   "count": 13
   },
   {
    "name": "Macro data",
@@ -122,20 +130,12 @@
    "count": 10
   },
   {
-   "name": "Chips",
-   "count": 8
-  },
-  {
-   "name": "People",
-   "count": 6
+   "name": "Ending soon",
+   "count": 9
   },
   {
    "name": "Data",
    "count": 6
-  },
-  {
-   "name": "Ending soon",
-   "count": 5
   },
   {
    "name": "Game changer",
@@ -167,31 +167,31 @@
    "id": "ai",
    "label": "AI coding",
    "weekly": false,
-   "days": 26,
-   "items": 144,
-   "first": "2026-12-01",
+   "days": 55,
+   "items": 233,
+   "first": "2026-11-01",
    "last": "2026-12-26",
-   "md": 26
+   "md": 55
   },
   {
    "id": "models",
    "label": "AI models and offers",
    "weekly": false,
-   "days": 24,
-   "items": 100,
-   "first": "2026-12-01",
+   "days": 54,
+   "items": 240,
+   "first": "2026-11-01",
    "last": "2026-12-26",
-   "md": 24
+   "md": 54
   },
   {
    "id": "tech",
    "label": "Tech",
    "weekly": false,
-   "days": 26,
-   "items": 175,
-   "first": "2026-12-01",
+   "days": 56,
+   "items": 312,
+   "first": "2026-11-01",
    "last": "2026-12-26",
-   "md": 26
+   "md": 56
   },
   {
    "id": "finance",
@@ -207,11 +207,11 @@
    "id": "investments",
    "label": "Investments",
    "weekly": false,
-   "days": 25,
-   "items": 96,
-   "first": "2026-12-01",
+   "days": 55,
+   "items": 187,
+   "first": "2026-11-01",
    "last": "2026-12-26",
-   "md": 25
+   "md": 55
   },
   {
    "id": "crypto",
@@ -275,6 +275,156 @@
   }
  ],
  "byDay": [
+  {
+   "date": "2026-11-01",
+   "topics": 4,
+   "items": 11
+  },
+  {
+   "date": "2026-11-02",
+   "topics": 4,
+   "items": 16
+  },
+  {
+   "date": "2026-11-03",
+   "topics": 4,
+   "items": 15
+  },
+  {
+   "date": "2026-11-04",
+   "topics": 4,
+   "items": 18
+  },
+  {
+   "date": "2026-11-05",
+   "topics": 4,
+   "items": 16
+  },
+  {
+   "date": "2026-11-06",
+   "topics": 4,
+   "items": 18
+  },
+  {
+   "date": "2026-11-07",
+   "topics": 4,
+   "items": 11
+  },
+  {
+   "date": "2026-11-08",
+   "topics": 4,
+   "items": 9
+  },
+  {
+   "date": "2026-11-09",
+   "topics": 4,
+   "items": 18
+  },
+  {
+   "date": "2026-11-10",
+   "topics": 4,
+   "items": 17
+  },
+  {
+   "date": "2026-11-11",
+   "topics": 4,
+   "items": 15
+  },
+  {
+   "date": "2026-11-12",
+   "topics": 4,
+   "items": 16
+  },
+  {
+   "date": "2026-11-13",
+   "topics": 4,
+   "items": 18
+  },
+  {
+   "date": "2026-11-14",
+   "topics": 4,
+   "items": 9
+  },
+  {
+   "date": "2026-11-15",
+   "topics": 4,
+   "items": 10
+  },
+  {
+   "date": "2026-11-16",
+   "topics": 4,
+   "items": 16
+  },
+  {
+   "date": "2026-11-17",
+   "topics": 4,
+   "items": 18
+  },
+  {
+   "date": "2026-11-18",
+   "topics": 4,
+   "items": 19
+  },
+  {
+   "date": "2026-11-19",
+   "topics": 4,
+   "items": 18
+  },
+  {
+   "date": "2026-11-20",
+   "topics": 4,
+   "items": 17
+  },
+  {
+   "date": "2026-11-21",
+   "topics": 4,
+   "items": 15
+  },
+  {
+   "date": "2026-11-22",
+   "topics": 4,
+   "items": 12
+  },
+  {
+   "date": "2026-11-23",
+   "topics": 4,
+   "items": 18
+  },
+  {
+   "date": "2026-11-24",
+   "topics": 4,
+   "items": 17
+  },
+  {
+   "date": "2026-11-25",
+   "topics": 4,
+   "items": 17
+  },
+  {
+   "date": "2026-11-26",
+   "topics": 4,
+   "items": 19
+  },
+  {
+   "date": "2026-11-27",
+   "topics": 4,
+   "items": 15
+  },
+  {
+   "date": "2026-11-28",
+   "topics": 4,
+   "items": 11
+  },
+  {
+   "date": "2026-11-29",
+   "topics": 4,
+   "items": 13
+  },
+  {
+   "date": "2026-11-30",
+   "topics": 4,
+   "items": 15
+  },
   {
    "date": "2026-12-01",
    "topics": 9,

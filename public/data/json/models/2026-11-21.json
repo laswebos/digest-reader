@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-21",
+ "title": "AI models and offers digest — 21 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-21&topic=models",
+ "source": "/data/models/2026-11-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Free models and free tiers > CCode free plan gives $5 of usage a month on eight open models",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The terminal coding agent works with many models and the plan needs no card. Source: [That.promo, 21 Nov](https://that.promo/ccode-free-plan)."
+  },
+  {
+   "idx": 1,
+   "title": "Free models and free tiers > Searlo signup gives a key with 3,000 free SERP credits and no card",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The API returns live Google web, news, maps and shopping results as JSON and has an MCP server. Source: [That.promo, 21 Nov](https://that.promo/searlo-free-credits)."
+  },
+  {
+   "idx": 2,
+   "title": "Open and uncensored models, third-party gateways > Gemini 4 Argon returns to $4 in and $20 out on the price archive",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Medium and High variants moved from $2.00 input and $10 output back to $4.00 and $20 per million tokens. Source: [temperature2, 21 Nov](https://temperature2.com/models/prices/2026-11)."
+  },
+  {
+   "idx": 3,
+   "title": "Open and uncensored models, third-party gateways > Inkling 2 Mini arrives on OpenRouter at $0.10 in and $0.40 out",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Thinking Machines' open-weight model is listed on the gateway at $0.10 input and $0.40 output per million tokens. Source: [AgentDataCo, 21 Nov](https://agentdataco.com/llm/thinkingmachines/inkling-2-mini)."
+  },
+  {
+   "idx": 4,
+   "title": "Open and uncensored models, third-party gateways > Qwen3.5 27B rises to $0.26 in and $2.60 out on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Input went from $0.195 to $0.26 and output from $1.56 to $2.60 per million tokens. Source: [AgentDataCo, 21 Nov](https://agentdataco.com/llm/qwen/qwen3.5-27b)."
+  }
+ ]
+}

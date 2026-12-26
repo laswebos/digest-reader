@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-11-29",
+ "title": "Tech digest — 29 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-29&topic=tech",
+ "source": "/data/tech/2026-11-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Samsung shows a humanoid robot prototype to its board, plans a CES debut",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Samsung presented the prototype last week with a focus on full-body control. It plans to show the robot at CES in January. Source: [Reuters, 29 Nov](https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/)."
+  },
+  {
+   "idx": 1,
+   "title": "Google DeepMind credits self-improving AI for its recent Gemini leap",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Koray Kavukcuoglu says the lab released four Gemini models in recent months. He says progress in recursive self-improvement drove the gains. Source: [Financial Times, 29 Nov](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1)."
+  },
+  {
+   "idx": 2,
+   "title": "UK plans to charge streaming subscribers the BBC licence fee, report says",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Culture Secretary plans to announce the change before Christmas, sources told The Times. Netflix viewers would pay the fee even if they do not watch BBC programs. Source: [The Times, 29 Nov](https://www.thetimes.com/uk/media/article/netflix-viewers-pay-bbc-licence-fee-8jzj0ql68)."
+  }
+ ]
+}

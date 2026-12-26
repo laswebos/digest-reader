@@ -1,0 +1,49 @@
+{
+ "topic": "models",
+ "date": "2026-11-13",
+ "title": "AI models and offers digest — 13 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-13&topic=models",
+ "source": "/data/models/2026-11-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Ending soon > Tencent CodeBuddy and WorkBuddy free with Hy4 end 15 November",
+   "section": "Ending soon",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "Tencent made both products free from 4 to 15 November alongside the Hy4 launch. Source: [That.promo, 13 Nov](https://that.promo/tencent-codebuddy-workbuddy-hy4-free-until-nov-15)."
+  },
+  {
+   "idx": 1,
+   "title": "Credits, trials, student and startup programs > Vercel v0 gives new free users $5 in one-time credits",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The credits do not renew. Existing free users keep their monthly credits. Source: [That.promo, 13 Nov](https://that.promo/vercel-v0-free-credits)."
+  },
+  {
+   "idx": 2,
+   "title": "Discounts and price comparisons > Kimi K3.1 Pro input falls 88% on OpenRouter",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $2 to $0.2375 per million tokens, with output at $8.4114. Source: [AgentDataCo, 13 Nov](https://agentdataco.com/llm/moonshotai/kimi-k3.1-pro). Why it matters: The open-weight Pro model now costs a tenth of its old input price on OpenRouter."
+  },
+  {
+   "idx": 3,
+   "title": "Discounts and price comparisons > Gemma 4 26B A4B IT cached input rises 760%",
+   "section": "Discounts and price comparisons",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Cached input went from $0.005 to $0.043 per million tokens. Input rose from $0.010 to $0.077 and output from $0.030 to $0.255. Source: [AI Calculator Pro, 13 Nov](https://aicalculatorpro.com/models/google/gemma-4-26b-a4b-it/)."
+  }
+ ]
+}

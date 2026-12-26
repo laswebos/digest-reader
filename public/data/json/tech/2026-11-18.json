@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-11-18",
+ "title": "Tech digest — 18 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-18&topic=tech",
+ "source": "/data/tech/2026-11-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic prices its IPO at $83 a share, above the marketed range",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The price would put Anthropic's valuation above the $1.4T it had targeted. The marketed range was $70 to $78. Source: [CNBC, 18 Nov](https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html)."
+  },
+  {
+   "idx": 1,
+   "title": "Palo Alto Networks to buy Applied Compute for $4.5bn in stock",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Applied Compute helps companies customize open-weight AI models. The startup was founded last year by former OpenAI researchers and was valued at $3.25bn this month. Source: [The Wall Street Journal, 18 Nov](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Ftech%2Fai%2Fpalo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion-39193611)."
+  },
+  {
+   "idx": 2,
+   "title": "Newsom proposes broad powers for California to regulate AI",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The proposal would give the state wide authority over the AI industry. It stops short of requiring kill switches. Source: [Politico, 18 Nov](https://www.politico.com/news/2026/11/18/newsom-ai-plan-01172739)."
+  },
+  {
+   "idx": 3,
+   "title": "Google rebrands Gemini Spark agent as Tasks and makes it free in six countries",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "In the US, the agent can call businesses and buy items with Google Pay. The agent was previously called Gemini Spark. Source: [The Verge, 17 Nov](https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free)."
+  },
+  {
+   "idx": 4,
+   "title": "Xint finds remote code flaws in Nginx using GPT models",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "The DARPA-backed security company used GPT 6.1 Sol and GPT-6 Luna to find the flaws. Wiz says it had separately found the same Nginx bugs. Source: [Forbes, 18 Nov](https://www.forbes.com/sites/thomasbrewster/2026/11/18/ai-finds-major-web-security-flaws/)."
+  }
+ ]
+}

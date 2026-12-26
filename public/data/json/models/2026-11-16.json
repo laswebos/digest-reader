@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-16",
+ "title": "AI models and offers digest — 16 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-16&topic=models",
+ "source": "/data/models/2026-11-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Alibaba launches Qwen4-Max at $1.50 in and $4.50 out, 25% under Qwen3.8-Max",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The multimodal flagship has 2.4 trillion total parameters and about 71 billion active per token, with a 1M-token context. It is API-only. Source: [Alibaba Cloud, 16 Nov](https://www.alibabacloud.com/blog/alibaba-unveils-qwen4-max-new-ai-teammate-for-work-creativity-and-discovery_603783). Why it matters: The flagship lands 25% cheaper on both input and output than Qwen3.8-Max."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Tencent releases Hy4 flash at $0.07 in and $0.281 out",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The 224B mixture-of-experts model has 12B active parameters, a 1M-token context and is distilled from Hy4. Tencent says it will open-source the weights later. Source: [Tencent, 16 Nov](https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/). Why it matters: Hy4 flash is the cheapest per-token chat model of the month."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Liquid AI adds d1.2 and d1.2-ultra decision models",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Liquid AI published the d1.2 launch on its blog on 16 November. Source: [Liquid AI, 16 Nov](https://www.liquid.ai/blog/d1-2)."
+  },
+  {
+   "idx": 3,
+   "title": "Credits, trials, student and startup programs > AMD Token Lab gives program members 5 free points for open-model API access",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The points last 30 days after activation and cover models such as DeepSeek V4, GLM-5.3, Qwen3.8 and Gemma 4 on AMD GPUs. Source: [That.promo, 16 Nov](https://that.promo/amd-token-lab-free-api-access)."
+  },
+  {
+   "idx": 4,
+   "title": "Discounts and price comparisons > Nano Banana 2.1 output falls 75% to $7.50",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Output went from $30.00 to $7.50 per million tokens. Qwen3.5 9B cached input fell 86% to $0.008 in the same round. Source: [AI Calculator Pro, 16 Nov](https://aicalculatorpro.com/models/google/gemini-nano-banana-2.1)."
+  }
+ ]
+}

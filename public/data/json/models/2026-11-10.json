@@ -1,0 +1,49 @@
+{
+ "topic": "models",
+ "date": "2026-11-10",
+ "title": "AI models and offers digest — 10 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-10&topic=models",
+ "source": "/data/models/2026-11-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Google makes Gemini 4 Carbon generally available at introductory $2 in and $10 out",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The rate runs until 30 November, then returns to $4 input and $20 output. Carbon is the most capable Gemini model and has no free tier. Source: [Google, 10 Nov](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/). Why it matters: The introductory price doubles on 1 December, so budget at $4 and $20."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > ElevenLabs releases Scribe v3 and Scribe v3 Live at $0.20 and $0.22 per audio hour",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The speech-to-text models cover 102 languages and cut word errors on FLEURS from 16.94% to 12.38%. Source: [ElevenLabs, 10 Nov](https://elevenlabs.io/blog/scribe-v3)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Fish Audio releases Live 3 voice model",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Fish Audio introduced Live 3 on its blog on 10 November. Source: [Fish Audio, 10 Nov](https://fish.audio/blog/introducing-live-3/)."
+  },
+  {
+   "idx": 3,
+   "title": "Open and uncensored models, third-party gateways > GLM-5.3 Flash input jumps from $0.0335 to $0.15 on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Output rose from $0.083 to $0.50 per million tokens in the same move. Source: [AgentDataCo, 10 Nov](https://agentdataco.com/llm/z-ai/glm-5.3-flash)."
+  }
+ ]
+}

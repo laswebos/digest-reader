@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-11-11",
+ "title": "Tech digest — 11 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-11&topic=tech",
+ "source": "/data/tech/2026-11-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New York says T-Mobile illegally capped low-income home internet at 50GB",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "State prosecutors say the law requires 25Mbps home internet. T-Mobile lowers speed to 600Kbps after 50GB on the plan. Source: [Ars Technica, 11 Nov](https://arstechnica.com/tech-policy/2026/11/t-mobile-illegally-imposed-50-gb-cap-on-low-income-home-internet-plan-ny-says/)."
+  },
+  {
+   "idx": 1,
+   "title": "Trump administration loses fight to spy on journalists' LinkedIn messages",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "A court ruled that confidential sources are the lifeblood of a free press. The case concerned access to the LinkedIn direct messages of reporters. Source: [Ars Technica, 11 Nov](https://arstechnica.com/tech-policy/2026/11/trump-admin-loses-fight-to-spy-on-random-journalists-linkedin-dms/)."
+  },
+  {
+   "idx": 2,
+   "title": "Apple is shutting down its 28-year-old online community forum",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Apple has already made the forum read-only. The company is closing a community that ran for 28 years. Source: [Ars Technica, 11 Nov](https://arstechnica.com/gadgets/2026/11/apple-is-shuttering-its-28-year-old-online-community-forum/)."
+  },
+  {
+   "idx": 3,
+   "title": "IBM plans access to a dual-processor quantum system in 2027",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "IBM plans to link two 520-qubit chips before the end of next year. Customers will be able to use the combined system. Source: [Ars Technica, 11 Nov](https://arstechnica.com/science/2026/11/ibm-to-offer-access-to-a-dual-processor-quantum-system-in-2027/)."
+  },
+  {
+   "idx": 4,
+   "title": "Google DeepMind formally verified key parts of the Signal protocol with AI",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Researchers used the AlphaProof Code framework in a four-week project. The work suggests AI could make formal security verification more practical. Source: [Ars Technica, 11 Nov](https://arstechnica.com/ai/2026/11/signals-encryption-just-passed-an-ai-powered-mathematical-checkup/); [Wired, 11 Nov](https://www.wired.com/story/a-new-ai-tool-from-google-deepmind-formally-verified-the-signal-protocol/)."
+  }
+ ]
+}

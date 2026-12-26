@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-11-04",
+ "title": "Tech digest — 04 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-04&topic=tech",
+ "source": "/data/tech/2026-11-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Figma Q3 revenue rises 43% to $391.4M and the company lifts its 2026 outlook",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Revenue beat estimates, while gross margin of 80% came in just below the 81% estimate. Figma shares fell more than 6% after hours. Source: [Reuters, 4 Nov](https://www.reuters.com/technology/figma-banking-ai-credits-in-house-model-lift-margins-2026-11-04/)."
+  },
+  {
+   "idx": 1,
+   "title": "Arm Q2 revenue rises 27% to $1.44bn on data center demand",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Licensing revenue rose 50% to $773M, while royalty revenue of $670M missed estimates. Arm beat the $1.38bn revenue estimate. Source: [Reuters, 4 Nov](https://www.reuters.com/business/arm-beats-second-quarter-revenue-estimates-ai-data-center-demand-2026-11-04/)."
+  },
+  {
+   "idx": 2,
+   "title": "Qualcomm Q4 revenue falls 8% as handset sales slide 26%",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Revenue was $10.3bn and handset revenue $5.14bn. Qualcomm gave a lackluster profit forecast and its shares fell more than 5% after hours. Source: [Bloomberg, 4 Nov](https://www.bloomberg.com/news/articles/2026-11-04/qualcomm-s-push-into-new-markets-helps-make-up-for-phone-slump)."
+  },
+  {
+   "idx": 3,
+   "title": "Apple will check public iCloud links for harmful content in iOS 27.3",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Apple says items shared to Anyone with the link will be checked for harmful content in the 27.3 OS versions. It may delete the content or disable accounts. Source: [9to5Mac, 4 Nov](https://9to5mac.com/2026/11/04/with-ios-27-3-apple-will-start-checking-icloud-public-links-for-harmful-content/)."
+  },
+  {
+   "idx": 4,
+   "title": "Meta acquires Conductor, which runs parallel AI coding agents",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Conductor lets software engineers manage several coding agents at the same time. Its team will join Meta Superintelligence Labs. Source: [Axios, 4 Nov](https://www.axios.com/2026/11/04/meta-acquires-ai-coding-startup-conductor)."
+  }
+ ]
+}

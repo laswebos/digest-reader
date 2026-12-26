@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-11-07",
+ "title": "AI coding tools digest — 07 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-07&topic=ai",
+ "source": "/data/ai/2026-11-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kilo Code 7.8.28 exposes hosted workspace profiles to clients",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Kilo Code 7.8.28 lets Session Host API clients create an empty hosted workspace without an initial prompt, list personal and organization profiles with their default flags, and set or clear the personal default profile. It also skips plugin tools whose arguments cannot be converted to JSON Schema instead of failing every prompt. Source: [Kilo Code release, 07 Nov](https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.28), [Kilo Code release, 05 Nov](https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.27)."
+  }
+ ]
+}

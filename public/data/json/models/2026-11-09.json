@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-09",
+ "title": "AI models and offers digest — 9 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-09&topic=models",
+ "source": "/data/models/2026-11-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Anthropic launches Claude Fable 5.2 and Claude Mythos 5.2 at $8 in and $40 out",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Fable 5.2 replaces Fable 5.1 at 20% less, with a 1M-token context, 128K max output and cache reads at $0.20. Mythos 5.2 is the same model with fewer safeguards for verified organizations. Source: [Anthropic, 9 Nov](https://www.anthropic.com/claude-fable-and-mythos-5-2). Why it matters: The frontier price falls 20% on every line of the rate card."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Meta adds Muse Ember at $0.10 in and $0.50 out",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The smallest Muse model has a 1M-token context and up to 512K output tokens. It costs $0.30 input and $1.50 output above 200K input tokens. Source: [Meta, 9 Nov](https://research.meta.ai/blog/muse-ember). Why it matters: Muse Ember matches the cheapest Haiku-class rate at $0.10 and $0.50."
+  },
+  {
+   "idx": 2,
+   "title": "Free models and free tiers > Stripe makes the Queries API free for every account through 31 January 2027",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Claude, Cursor and other agents can read Stripe revenue and subscription data through Stripe MCP or the Queries API. The Reports API stays free. Source: [That.promo, 9 Nov](https://that.promo/stripe-queries-api-free-until-2027)."
+  },
+  {
+   "idx": 3,
+   "title": "Credits, trials, student and startup programs > AMD AI Developer Program gives $100 in MI300X cloud credits",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Approved developers get the credit in AMD Developer Cloud on Instinct MI300X GPUs. Source: [That.promo, 9 Nov](https://that.promo/amd-ai-developer-program-100-mi300x-credits)."
+  },
+  {
+   "idx": 4,
+   "title": "Open and uncensored models, third-party gateways > gpt-oss-120b input rises 500% on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Input went from $0.025 to $0.15 and output from $0.092 to $0.60 per million tokens. Source: [AgentDataCo, 9 Nov](https://agentdataco.com/llm/openai/gpt-oss-120b)."
+  }
+ ]
+}

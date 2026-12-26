@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-11-03",
+ "title": "AI coding tools digest — 03 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-03&topic=ai",
+ "source": "/data/ai/2026-11-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.317 asks before web or shell calls send your email",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.317 adds a check that asks before a web or shell tool call sends your account email address to the network. It also warns when a new cloud scheduled task gets connectors you did not ask for, and adds onFailure: \"block\" for Agent SDK hook callbacks. Source: [Claude Code release, 03 Nov](https://github.com/anthropics/claude-code/releases/tag/v2.1.317)."
+  },
+  {
+   "idx": 1,
+   "title": "GitHub Copilot is now available in JetBrains Air",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Copilot appears in the JetBrains Air agent picker over the Agent Client Protocol. It runs local tasks in the JetBrains IDE and cloud tasks through Air Teams, all billed to the existing Copilot subscription rather than JetBrains AI credits. Source: [GitHub Blog, 03 Nov](https://github.blog/changelog/2026-11-03-github-copilot-is-now-available-in-jetbrains-air/)."
+  }
+ ]
+}

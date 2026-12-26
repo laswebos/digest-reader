@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-11-10",
+ "title": "Tech digest — 10 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-10&topic=tech",
+ "source": "/data/tech/2026-11-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "TSMC plans to invest up to $1bn in Anthropic and OpenAI",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "TSMC plans to buy up to $500M in Anthropic stock at its IPO price and up to $500M in OpenAI preferred stock. Source: [Reuters, 10 Nov](https://www.reuters.com/world/china/tsmc-invest-up-1-billion-anthropic-openai-2026-11-10/)."
+  },
+  {
+   "idx": 1,
+   "title": "Alibaba's chip design unit T-Head files for a Hong Kong listing",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Alibaba says T-Head filed on September 11 after exchange clearance. T-Head is set to remain a subsidiary. Source: [Bloomberg, 10 Nov](https://www.bloomberg.com/news/articles/2026-11-10/alibaba-s-chip-design-unit-t-head-files-for-hong-kong-listing)."
+  },
+  {
+   "idx": 2,
+   "title": "Adobe adds new Firefly AI tools to Creative Cloud at Adobe Max",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The update includes a new Generative Remove tool in Premiere and other changes to Photoshop. Adobe says the tools make design and editing easier. Source: [The Verge, 10 Nov](https://www.theverge.com/tech/1030653/adobe-max-2026-photoshop-premiere-removal-updates)."
+  },
+  {
+   "idx": 3,
+   "title": "Microsoft lobbies Trump to stop a planned FCC ban on Chinese optical transceivers",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Microsoft is among a group of companies asking the administration to halt the FCC plan. The ban would cover imports of Chinese data center transceivers. Source: [Reuters, 10 Nov](https://www.reuters.com/business/media-telecom/microsoft-presses-trump-scuttle-expected-ban-chinese-data-center-technology-2026-11-10/)."
+  },
+  {
+   "idx": 4,
+   "title": "Anthropic's IPO price range of $70 to $78 implies a valuation of up to $1.405T",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "A filing showed the top valuation on a fully diluted basis. That is up from the $965B valuation in the $65B Series H round in May. Source: [CNBC, 10 Nov](https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html)."
+  }
+ ]
+}

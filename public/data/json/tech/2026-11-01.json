@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-11-01",
+ "title": "Tech digest — 01 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-01&topic=tech",
+ "source": "/data/tech/2026-11-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Saudi Aramco buys a 49% stake in AI firm Humain for about $2.6bn",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Saudi Aramco will contribute about $2.6bn in cash in 2026 plus AI, compute and digital assets. Saudi Arabia's Public Investment Fund keeps the other 51%. Source: [GamesBeat, 1 Nov](https://gamesbeat.com/saudi-arabias-aramco-buy-49-stake-in-ai-firm-humain-for-2-6b/)."
+  },
+  {
+   "idx": 1,
+   "title": "DeepSeek open-sources Super-Agent, a research prototype coding agent",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "DeepSeek says the agent monitors developer group chats for coding problems and suggests fixes. It is a prototype aimed at tools like Claude Code. Source: [Bloomberg, 1 Nov](https://www.bloomberg.com/news/articles/2026-11-01/deepseek-drops-enhanced-coding-agent-with-aim-to-rival-anthropic)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenAI plans a policy push after the US midterms",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "OpenAI plans to push for mandatory speed limits for powerful AI and to call its data centers AI compute campuses. The campaign starts after Tuesday's midterm elections. Source: [Axios, 1 Nov](https://www.axios.com/2026/11/01/scoop-openai-post-midterm-policy)."
+  },
+  {
+   "idx": 3,
+   "title": "Binance starts resuming withdrawals after the $6.3bn hack",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Binance restarted withdrawals in phases, starting with BTC and ETH, after covering 95% of the tokens stolen in the TraderTraitor hack. Source: [Reuters, 1 Nov](https://www.reuters.com/legal/government/binance-resume-withdrawals-after-recovering-bulk-6-billion-stolen-funds-2026-11-01/)."
+  }
+ ]
+}

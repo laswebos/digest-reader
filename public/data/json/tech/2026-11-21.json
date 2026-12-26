@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-11-21",
+ "title": "Tech digest — 21 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-21&topic=tech",
+ "source": "/data/tech/2026-11-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Researchers find AI routers leaking secret data and keys",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "They planted 2 million canary credentials in requests sent through AI routers such as OpenRouter and Vercel. Privacy was often broken even under zero-data-retention policies. Source: [Ars Technica, 20 Nov](https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/)."
+  },
+  {
+   "idx": 1,
+   "title": "Amazon is nearing a $7.5bn deal to buy AI startup Decart, sources say",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Talks are at an advanced stage. A deal could come together as soon as next week. Source: [Financial Times, 21 Nov](https://www.ft.com/content/dc7749dc-0f40-44a6-80bc-7f747d383616)."
+  },
+  {
+   "idx": 2,
+   "title": "Microsoft will retire To Do on June 30, 2027",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Work and school accounts can move to Planner. Personal accounts get no replacement. Source: [GeekWire, 21 Nov](https://www.geekwire.com/2026/microsoft-to-do-users-make-a-big-to-do-over-popular-task-apps-retirement/)."
+  },
+  {
+   "idx": 3,
+   "title": "Ubisoft launches Motherbrain for AI-driven game worlds",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The new subsidiary will develop smart NPCs with memory and AI game masters. Motherbrain will manage large-scale systemic worlds. Source: [GamesIndustry.biz, 21 Nov](https://www.gamesindustry.biz/ubisoft-launches-motherbrain-a-new-subsidiary-focused-on-ai-driven-gameplay-innovation)."
+  },
+  {
+   "idx": 4,
+   "title": "New US export rules reach beyond AI chips to consumer electronics, insiders say",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Industry insiders say the rules affect a broader range of chips, including systems-on-chip used in consumer devices. Source: [Nikkei Asia, 21 Nov](https://asia.nikkei.com/business/tech/semiconductors/chip-supply-chain-warns-of-broader-disruption-from-new-us-export-controls)."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-11-24",
+ "title": "Tech digest — 24 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-24&topic=tech",
+ "source": "/data/tech/2026-11-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "US Treasury's FinCEN investigates a cyber incident with unauthorized access",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "FinCEN says the incident resulted in unauthorized access to a limited subset of its systems. The agency is investigating. Source: [The Verge, 25 Nov](https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident)."
+  },
+  {
+   "idx": 1,
+   "title": "Amazon says hackers' AI agents found and exploited a 0-day with little human input",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The Cairn AI framework is proving useful to both defenders and attackers. Amazon says the agents found and used the flaw with little human involvement. Source: [Ars Technica, 24 Nov](https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/)."
+  },
+  {
+   "idx": 2,
+   "title": "US jury finds Huawei guilty of stealing trade secrets",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Huawei was convicted of conspiracy to steal trade secrets and bank fraud. It was acquitted of the most severe charge of racketeering conspiracy. Source: [Associated Press, 24 Nov](https://apnews.com/article/huawei-racketeering-trial-verdict-b39ac780e2e31140015a1be02f0329ab)."
+  },
+  {
+   "idx": 3,
+   "title": "Dell Q3 revenue rises 103% to $54.94bn on AI server demand",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The result beat the $49.32bn estimate. Dell raised its annual revenue and profit forecasts for the third time this year. Source: [Reuters, 24 Nov](https://www.reuters.com/business/dell-lifts-annual-forecasts-after-record-quarter-surging-ai-server-demand-2026-11-24/)."
+  },
+  {
+   "idx": 4,
+   "title": "Tidal will ban fully AI-generated music on December 9",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Tidal says AI songs are about 6.3% of its catalog. More than 60% of new tracks uploaded on November 6 were fully AI-generated. Source: [The Hollywood Reporter, 24 Nov](https://www.hollywoodreporter.com/music/music-industry-news/tidal-bans-wholly-ai-generated-music-1236762171/)."
+  }
+ ]
+}

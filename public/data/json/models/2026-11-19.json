@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-19",
+ "title": "AI models and offers digest — 19 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-19&topic=models",
+ "source": "/data/models/2026-11-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > OpenAI adds GPT-Live-1.1 to the Live API",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "It improves pronunciation, accent consistency and transcription in multilingual voice conversations, and adds a standby mode that pauses inference when nobody speaks. Source: [BenchLM, 19 Nov](https://benchlm.ai/models/gpt-live-1-1)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Genie 4 reaches the paid Gemini API",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "It costs $1.50 per million input tokens, $9 per million text output tokens and $17.50 per million video output tokens. Google estimates about $0.10 per second of video. Source: [Google, 19 Nov](https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Ideogram releases Ideogram 4.6",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Ideogram listed the hosted image model on its site on 19 November. Source: [Ideogram, 19 Nov](https://ideogram.ai/models/4.6/)."
+  },
+  {
+   "idx": 3,
+   "title": "Open and uncensored models, third-party gateways > DeepSeek V4.1 Flash rises 488% to $0.30 in and $1.20 out on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Input went from $0.051 to $0.30 and output from $0.567 to $1.20 per million tokens. Source: [AgentDataCo, 19 Nov](https://agentdataco.com/llm/deepseek/deepseek-v4.1-flash)."
+  },
+  {
+   "idx": 4,
+   "title": "Open and uncensored models, third-party gateways > Gemma 3 27B output falls 64% to $0.16 on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Output went from $0.45 to $0.16 per million tokens, with input unchanged at $0.08. Source: [AgentDataCo, 19 Nov](https://agentdataco.com/llm/google/gemma-3-27b-it)."
+  }
+ ]
+}

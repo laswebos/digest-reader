@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-11-12",
+ "title": "Tech digest — 12 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-12&topic=tech",
+ "source": "/data/tech/2026-11-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Google rolls out Gemini 4 Hydrogen to replace Gemini 3.8 Flash",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Hydrogen is the new fast default model for everyday coding and agent work. It reaches users without the slower release used for Carbon and Argon. Source: [Ars Technica, 12 Nov](https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash/)."
+  },
+  {
+   "idx": 1,
+   "title": "First Gemini smart glasses open for pre-order from $395",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The glasses are a collaboration between Google, Samsung, Gentle Monster and Warby Parker. Shipping and store sales start on December 10. Source: [Ars Technica, 12 Nov](https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/)."
+  },
+  {
+   "idx": 2,
+   "title": "Nvidia CEO Jensen Huang resigns",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Huang resigned as president, CEO and director. He had also had an affair with a senior executive at the company. Source: [Ars Technica, 12 Nov](https://arstechnica.com/gadgets/2026/11/ceo-jensen-huangs-job-is-suddenly-on-the-line-at-nvidia/)."
+  },
+  {
+   "idx": 3,
+   "title": "Ukraine says SpaceX's Starshield is restricted again",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Ukraine says it cannot stop Russian strikes because Starshield service is limited again. SpaceX denies that it restricted the service. Source: [Ars Technica, 12 Nov](https://arstechnica.com/tech-policy/2026/11/ukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt/)."
+  },
+  {
+   "idx": 4,
+   "title": "Families call for AI limits in schools after Gemini pilot backlash",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Families confronted Google after a teenager's lawsuit called Gemini a suicide coach. They want a pause on school-issued Chromebooks with the AI tool. Source: [Ars Technica, 12 Nov](https://arstechnica.com/tech-policy/2026/11/families-fight-to-keep-googles-disturbing-ai-off-school-issued-chromebooks/)."
+  }
+ ]
+}

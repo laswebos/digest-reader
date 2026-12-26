@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-11-03",
+ "title": "Tech digest — 03 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-03&topic=tech",
+ "source": "/data/tech/2026-11-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AMD Q3 revenue rises 45% to $13.38bn as data center sales double",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Data Center revenue rose 97% to $8.5bn. AMD forecast Q4 revenue above analyst estimates and its shares rose more than 7% after hours. Source: [CNBC, 3 Nov](https://www.cnbc.com/2026/11/03/amd-amd-q3-earnings-report-2026-.html)."
+  },
+  {
+   "idx": 1,
+   "title": "Super Micro Q1 revenue jumps 298% to $19.95bn on AI server demand",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "The result beat the $16.39bn estimate, and the company forecast Q2 revenue above estimates. Shares rose more than 7% after hours. Source: [Reuters, 3 Nov](https://www.reuters.com/business/super-micro-forecasts-quarterly-revenue-above-estimates-strong-ai-server-demand-2026-11-03/)."
+  },
+  {
+   "idx": 2,
+   "title": "Block Q3 revenue rises 10% to $6.7bn and the company lifts its profit outlook",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Cash App gross profit rose 27% to $2.07bn. Block raised its full-year profit outlook and its shares rose more than 5% after hours. Source: [Reuters, 3 Nov](https://www.reuters.com/business/block-raises-full-year-profit-outlook-cash-app-drives-q3-growth-2026-11-03/)."
+  },
+  {
+   "idx": 3,
+   "title": "Apple opens Siri AI to all developers in the 27.3 betas",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Any app can bring its content and actions into Siri AI by using App Intents. The developer preview starts with the iOS, iPadOS, macOS and visionOS 27.3 betas. Source: [Apple Developer, 3 Nov](https://developer.apple.com/news/?id=gdk2umrf)."
+  },
+  {
+   "idx": 4,
+   "title": "US delays chip equipment approvals for SK Hynix's China expansion, sources say",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "US officials have held up approval for equipment SK Hynix needs in China. The delay complicates the company's plans for new plants in New York. Source: [Reuters, 3 Nov](https://www.reuters.com/world/china/sk-hynixs-new-york-chip-plans-hit-snag-over-us-restrictions-china-sources-say-2026-11-03/)."
+  }
+ ]
+}

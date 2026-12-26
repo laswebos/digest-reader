@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-26T06:05:26.629Z",
+ "stamp": "2026-12-26T08:42:20.280Z",
  "generated": "2026-12-26",
  "topics": [
   "ai",
@@ -15,6 +15,186 @@
   "review"
  ],
  "days": {
+  "2026-11-01": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-02": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-03": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-04": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-05": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-06": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-07": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-08": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-09": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-10": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-11": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-12": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-13": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-14": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-15": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-16": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-17": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-18": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-19": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-20": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-21": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-22": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-23": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-24": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-25": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-26": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-27": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-28": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-29": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
+  "2026-11-30": [
+   "ai",
+   "models",
+   "tech",
+   "investments"
+  ],
   "2026-12-01": [
    "ai",
    "models",
@@ -310,6 +490,36 @@
   ]
  },
  "titles": {
+  "ai/2026-11-01": "AI coding tools digest — 01 Nov 2026",
+  "ai/2026-11-02": "AI coding tools digest — 02 Nov 2026",
+  "ai/2026-11-03": "AI coding tools digest — 03 Nov 2026",
+  "ai/2026-11-04": "AI coding tools digest — 04 Nov 2026",
+  "ai/2026-11-05": "AI coding tools digest — 05 Nov 2026",
+  "ai/2026-11-06": "AI coding tools digest — 06 Nov 2026",
+  "ai/2026-11-07": "AI coding tools digest — 07 Nov 2026",
+  "ai/2026-11-08": "AI coding tools digest — 08 Nov 2026",
+  "ai/2026-11-09": "AI coding tools digest — 09 Nov 2026",
+  "ai/2026-11-10": "AI coding tools digest — 10 Nov 2026",
+  "ai/2026-11-11": "AI coding tools digest — 11 Nov 2026",
+  "ai/2026-11-12": "AI coding tools digest — 12 Nov 2026",
+  "ai/2026-11-13": "AI coding tools digest — 13 Nov 2026",
+  "ai/2026-11-14": "AI coding tools digest — 14 Nov 2026",
+  "ai/2026-11-15": "AI coding tools digest — 15 Nov 2026",
+  "ai/2026-11-16": "AI coding tools digest — 16 Nov 2026",
+  "ai/2026-11-17": "AI coding tools digest — 17 Nov 2026",
+  "ai/2026-11-18": "AI coding tools digest — 18 Nov 2026",
+  "ai/2026-11-19": "AI coding tools digest — 19 Nov 2026",
+  "ai/2026-11-20": "AI coding tools digest — 20 Nov 2026",
+  "ai/2026-11-21": "AI coding tools digest — 21 Nov 2026",
+  "ai/2026-11-22": "AI coding tools digest — 22 Nov 2026",
+  "ai/2026-11-23": "AI coding tools digest — 23 Nov 2026",
+  "ai/2026-11-24": "AI coding tools digest — 24 Nov 2026",
+  "ai/2026-11-25": "AI coding tools digest — 25 Nov 2026",
+  "ai/2026-11-26": "AI coding tools digest — 26 Nov 2026",
+  "ai/2026-11-27": "AI coding tools digest — 27 Nov 2026",
+  "ai/2026-11-28": "AI coding tools digest — 28 Nov 2026",
+  "ai/2026-11-29": "AI coding tools digest — 29 Nov 2026",
+  "ai/2026-11-30": "AI coding tools digest — 30 Nov 2026",
   "ai/2026-12-01": "AI coding digest — 1 Dec 2026",
   "ai/2026-12-02": "AI coding digest — 2 Dec 2026",
   "ai/2026-12-03": "AI coding digest — 3 Dec 2026",
@@ -336,6 +546,36 @@
   "ai/2026-12-24": "AI coding tools digest — 24 Dec 2026",
   "ai/2026-12-25": "AI coding tools digest — 25 Dec 2026",
   "ai/2026-12-26": "AI coding tools digest — 26 Dec 2026",
+  "models/2026-11-01": "AI models and offers digest — 1 Nov 2026",
+  "models/2026-11-02": "AI models and offers digest — 2 Nov 2026",
+  "models/2026-11-03": "AI models and offers digest — 3 Nov 2026",
+  "models/2026-11-04": "AI models and offers digest — 4 Nov 2026",
+  "models/2026-11-05": "AI models and offers digest — 5 Nov 2026",
+  "models/2026-11-06": "AI models and offers digest — 6 Nov 2026",
+  "models/2026-11-07": "AI models and offers digest — 7 Nov 2026",
+  "models/2026-11-08": "AI models and offers digest — 8 Nov 2026",
+  "models/2026-11-09": "AI models and offers digest — 9 Nov 2026",
+  "models/2026-11-10": "AI models and offers digest — 10 Nov 2026",
+  "models/2026-11-11": "AI models and offers digest — 11 Nov 2026",
+  "models/2026-11-12": "AI models and offers digest — 12 Nov 2026",
+  "models/2026-11-13": "AI models and offers digest — 13 Nov 2026",
+  "models/2026-11-14": "AI models and offers digest — 14 Nov 2026",
+  "models/2026-11-15": "AI models and offers digest — 15 Nov 2026",
+  "models/2026-11-16": "AI models and offers digest — 16 Nov 2026",
+  "models/2026-11-17": "AI models and offers digest — 17 Nov 2026",
+  "models/2026-11-18": "AI models and offers digest — 18 Nov 2026",
+  "models/2026-11-19": "AI models and offers digest — 19 Nov 2026",
+  "models/2026-11-20": "AI models and offers digest — 20 Nov 2026",
+  "models/2026-11-21": "AI models and offers digest — 21 Nov 2026",
+  "models/2026-11-22": "AI models and offers digest — 22 Nov 2026",
+  "models/2026-11-23": "AI models and offers digest — 23 Nov 2026",
+  "models/2026-11-24": "AI models and offers digest — 24 Nov 2026",
+  "models/2026-11-25": "AI models and offers digest — 25 Nov 2026",
+  "models/2026-11-26": "AI models and offers digest — 26 Nov 2026",
+  "models/2026-11-27": "AI models and offers digest — 27 Nov 2026",
+  "models/2026-11-28": "AI models and offers digest — 28 Nov 2026",
+  "models/2026-11-29": "AI models and offers digest — 29 Nov 2026",
+  "models/2026-11-30": "AI models and offers digest — 30 Nov 2026",
   "models/2026-12-01": "AI models and offers digest — 1 Dec 2026",
   "models/2026-12-02": "AI models and offers digest — 2 Dec 2026",
   "models/2026-12-03": "AI models and offers digest — 3 Dec 2026",
@@ -362,6 +602,36 @@
   "models/2026-12-24": "AI models and offers digest — 24 Dec 2026",
   "models/2026-12-25": "AI models and offers digest — 25 Dec 2026",
   "models/2026-12-26": "AI models and offers digest — 26 Dec 2026",
+  "tech/2026-11-01": "Tech digest — 01 Nov 2026",
+  "tech/2026-11-02": "Tech digest — 02 Nov 2026",
+  "tech/2026-11-03": "Tech digest — 03 Nov 2026",
+  "tech/2026-11-04": "Tech digest — 04 Nov 2026",
+  "tech/2026-11-05": "Tech digest — 05 Nov 2026",
+  "tech/2026-11-06": "Tech digest — 06 Nov 2026",
+  "tech/2026-11-07": "Tech digest — 07 Nov 2026",
+  "tech/2026-11-08": "Tech digest — 08 Nov 2026",
+  "tech/2026-11-09": "Tech digest — 09 Nov 2026",
+  "tech/2026-11-10": "Tech digest — 10 Nov 2026",
+  "tech/2026-11-11": "Tech digest — 11 Nov 2026",
+  "tech/2026-11-12": "Tech digest — 12 Nov 2026",
+  "tech/2026-11-13": "Tech digest — 13 Nov 2026",
+  "tech/2026-11-14": "Tech digest — 14 Nov 2026",
+  "tech/2026-11-15": "Tech digest — 15 Nov 2026",
+  "tech/2026-11-16": "Tech digest — 16 Nov 2026",
+  "tech/2026-11-17": "Tech digest — 17 Nov 2026",
+  "tech/2026-11-18": "Tech digest — 18 Nov 2026",
+  "tech/2026-11-19": "Tech digest — 19 Nov 2026",
+  "tech/2026-11-20": "Tech digest — 20 Nov 2026",
+  "tech/2026-11-21": "Tech digest — 21 Nov 2026",
+  "tech/2026-11-22": "Tech digest — 22 Nov 2026",
+  "tech/2026-11-23": "Tech digest — 23 Nov 2026",
+  "tech/2026-11-24": "Tech digest — 24 Nov 2026",
+  "tech/2026-11-25": "Tech digest — 25 Nov 2026",
+  "tech/2026-11-26": "Tech digest — 26 Nov 2026",
+  "tech/2026-11-27": "Tech digest — 27 Nov 2026",
+  "tech/2026-11-28": "Tech digest — 28 Nov 2026",
+  "tech/2026-11-29": "Tech digest — 29 Nov 2026",
+  "tech/2026-11-30": "Tech digest — 30 Nov 2026",
   "tech/2026-12-01": "Tech news digest — 1 Dec 2026",
   "tech/2026-12-02": "Tech news digest — 2 Dec 2026",
   "tech/2026-12-03": "Tech news digest — 3 Dec 2026",
@@ -414,6 +684,36 @@
   "finance/2026-12-24": "Finance digest — 24 Dec 2026",
   "finance/2026-12-25": "Finance digest — 25 Dec 2026",
   "finance/2026-12-26": "Finance digest — 26 Dec 2026",
+  "investments/2026-11-01": "Investments digest — 1 Nov 2026",
+  "investments/2026-11-02": "Investments digest — 2 Nov 2026",
+  "investments/2026-11-03": "Investments digest — 3 Nov 2026",
+  "investments/2026-11-04": "Investments digest — 4 Nov 2026",
+  "investments/2026-11-05": "Investments digest — 5 Nov 2026",
+  "investments/2026-11-06": "Investments digest — 6 Nov 2026",
+  "investments/2026-11-07": "Investments digest — 7 Nov 2026",
+  "investments/2026-11-08": "Investments digest — 8 Nov 2026",
+  "investments/2026-11-09": "Investments digest — 9 Nov 2026",
+  "investments/2026-11-10": "Investments digest — 10 Nov 2026",
+  "investments/2026-11-11": "Investments digest — 11 Nov 2026",
+  "investments/2026-11-12": "Investments digest — 12 Nov 2026",
+  "investments/2026-11-13": "Investments digest — 13 Nov 2026",
+  "investments/2026-11-14": "Investments digest — 14 Nov 2026",
+  "investments/2026-11-15": "Investments digest — 15 Nov 2026",
+  "investments/2026-11-16": "Investments digest — 16 Nov 2026",
+  "investments/2026-11-17": "Investments digest — 17 Nov 2026",
+  "investments/2026-11-18": "Investments digest — 18 Nov 2026",
+  "investments/2026-11-19": "Investments digest — 19 Nov 2026",
+  "investments/2026-11-20": "Investments digest — 20 Nov 2026",
+  "investments/2026-11-21": "Investments digest — 21 Nov 2026",
+  "investments/2026-11-22": "Investments digest — 22 Nov 2026",
+  "investments/2026-11-23": "Investments digest — 23 Nov 2026",
+  "investments/2026-11-24": "Investments digest — 24 Nov 2026",
+  "investments/2026-11-25": "Investments digest — 25 Nov 2026",
+  "investments/2026-11-26": "Investments digest — 26 Nov 2026",
+  "investments/2026-11-27": "Investments digest — 27 Nov 2026",
+  "investments/2026-11-28": "Investments digest — 28 Nov 2026",
+  "investments/2026-11-29": "Investments digest — 29 Nov 2026",
+  "investments/2026-11-30": "Investments digest — 30 Nov 2026",
   "investments/2026-12-01": "Investments digest — 1 Dec 2026",
   "investments/2026-12-02": "Investments digest — 2 Dec 2026",
   "investments/2026-12-03": "Investments digest — 3 Dec 2026",

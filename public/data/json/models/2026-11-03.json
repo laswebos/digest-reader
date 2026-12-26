@@ -1,0 +1,49 @@
+{
+ "topic": "models",
+ "date": "2026-11-03",
+ "title": "AI models and offers digest — 3 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-03&topic=models",
+ "source": "/data/models/2026-11-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Free models and free tiers > SambaNova Cloud gives 200,000 free tokens a day per model without a card",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Accounts with no payment method get the Free Tier on gpt-oss-120b and gemma-4-31B-it. Source: [That.promo, 3 Nov](https://that.promo/sambanova-free-tier)."
+  },
+  {
+   "idx": 1,
+   "title": "Free models and free tiers > Fireworks makes Muse Glimmer 30B free to fine-tune through 7 December",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The offer covers SFT, DPO and RL training and starts Fireworks' Free Weights Club. Source: [That.promo, 3 Nov](https://that.promo/fireworks-ai-muse-glimmer-free-fine-tuning)."
+  },
+  {
+   "idx": 2,
+   "title": "Free models and free tiers > Modal Starter plan includes $30 of free compute each month",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The plan has no monthly fee, up to three seats and 10 GPU concurrency. Source: [That.promo, 3 Nov](https://that.promo/modal-starter-free-credits)."
+  },
+  {
+   "idx": 3,
+   "title": "Discounts and price comparisons > Mistral Large 4 (High) list price falls 49%",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $1.36 to $0.70 and output from $4.18 to $2.10 per million tokens. The change was first seen in the archive on 3 November. Source: [temperature2, 3 Nov](https://temperature2.com/models/mistral-large-4/)."
+  }
+ ]
+}

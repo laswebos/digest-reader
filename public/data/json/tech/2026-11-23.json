@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-11-23",
+ "title": "Tech digest — 23 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-23&topic=tech",
+ "source": "/data/tech/2026-11-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Nvidia's board reinstates Jensen Huang as CEO",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The board also said it is creating a new Chief Compliance Officer position. Huang returns a week after his resignation over his affairs. Source: [Reuters, 23 Nov](https://www.reuters.com/technology/nvidia-reinstates-jensen-huang-ceo-2026-11-23/)."
+  },
+  {
+   "idx": 1,
+   "title": "US adds Megaspeed to its trade blacklist",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Commerce Department added the company at the center of the Nvidia scandal on Monday. US firms now need a license to sell chips to Megaspeed. Source: [Semafor, 23 Nov](https://www.semafor.com/article/11/23/2026/commerce-to-add-megaspeed-to-trade-blacklist)."
+  },
+  {
+   "idx": 2,
+   "title": "Anthropic unveils Claude Ship to review and approve GitHub pull requests",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude can review, fix and approve pull requests based on team policies. The tool is in beta for Claude Team and Enterprise tiers. Source: [ZDNET, 23 Nov](https://www.zdnet.com/innovation/claude-ship-code-how-to-try/)."
+  },
+  {
+   "idx": 3,
+   "title": "HPE Q4 revenue rises 50% to $14.5bn on AI server sales",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Revenue beat the $14.3bn estimate. Its Q1 forecast came in above average estimates but below the highest estimate, and shares fell more than 6% after hours. Source: [Bloomberg, 23 Nov](https://www.bloomberg.com/news/articles/2026-11-23/hpe-gives-forecast-that-falls-short-of-most-optimistic-estimates)."
+  },
+  {
+   "idx": 4,
+   "title": "US seeks to forfeit more than $1bn stolen from Binance by North Korea-linked hackers",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The Justice Department filed a forfeiture action over cryptocurrency taken from Binance. The hackers are linked to North Korea. Source: [Bloomberg, 23 Nov](https://www.bloomberg.com/news/articles/2026-11-23/us-seeks-to-recover-more-than-1-billion-from-binance-hack)."
+  }
+ ]
+}

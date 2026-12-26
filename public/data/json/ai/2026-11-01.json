@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-11-01",
+ "title": "AI coding tools digest — 01 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-01&topic=ai",
+ "source": "/data/ai/2026-11-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Qwen Code 0.26.5 turns Generated UI on by default",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Qwen Code 0.26.5 came out on 1 November. It enables Generated UI by default and adds an experimental one-command Helm deployment for Managed Agent. The release notes list 110 changes. Source: [Qwen Code release, 01 Nov](https://github.com/QwenLM/qwen-code/releases/tag/v0.26.5)."
+  }
+ ]
+}

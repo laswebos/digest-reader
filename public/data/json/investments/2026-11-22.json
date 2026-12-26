@@ -1,0 +1,29 @@
+{
+ "topic": "investments",
+ "date": "2026-11-22",
+ "title": "Investments digest — 22 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-22&topic=investments",
+ "source": "/data/investments/2026-11-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hedge funds > Goldman traders see entry point in US stocks but warn of risks",
+   "section": "Hedge funds",
+   "cat": "Allocation",
+   "cats": [
+    "Allocation"
+   ],
+   "text": "Goldman Sachs prime brokerage data show hedge funds sold global equities for a third straight week, with short sales outpacing long purchases 1.5 to 1. Fundamental long-short funds cut net leverage to 42.3%, the lowest in a year. Source: [Bloomberg, 22 Nov](https://www.bloomberg.com/news/articles/2026-11-22/goldman-traders-see-entry-point-in-us-stocks-but-warn-of-risks)."
+  },
+  {
+   "idx": 1,
+   "title": "CTAs > Goldman: CTAs could sell up to $80.6bn more US stocks this week",
+   "section": "CTAs",
+   "cat": "Allocation",
+   "cats": [
+    "Allocation"
+   ],
+   "text": "Goldman Sachs' trading desk estimates CTAs sold about $57bn of US equities over the past month and could sell up to $80.6bn more this week if stocks keep falling. It sees $65.8bn of selling in a flat market and $28.6bn even if stocks rise. Source: [Audited Traders, 22 Nov](https://auditedtraders.com/stocks/goldman-sachs-cta-selling-80-billion)."
+  }
+ ]
+}

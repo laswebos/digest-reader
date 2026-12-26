@@ -1,0 +1,49 @@
+{
+ "topic": "models",
+ "date": "2026-11-17",
+ "title": "AI models and offers digest — 17 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-17&topic=models",
+ "source": "/data/models/2026-11-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > OpenAI launches GPT-6.2 Astra and GPT-6.2 Sol",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Astra costs $8 input and $40 output per million tokens, 20% below GPT-6 Astra, with cached input at $0.40. Sol keeps GPT-6.1 Sol's $2 and $10 rates. Both have a 1.05M-token context. Source: [OpenAI, 17 Nov](https://openai.com/index/introducing-gpt-6-2-astra-sol/). Why it matters: Astra cuts the top frontier rate 20% and Sol brings it to $2 and $10."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Microsoft launches MAI Code 2 and MAI Code 2 Flash for GitHub Copilot",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Code 2 bills $0.50 input and $2.50 output per million tokens, and Flash $0.05 and $0.25, both promotional rates. Flash is on every Copilot plan including Free. Source: [Microsoft AI, 17 Nov](https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/)."
+  },
+  {
+   "idx": 2,
+   "title": "Open and uncensored models, third-party gateways > GLM 5.3 Prime falls 40% to $1.68 in and $5.28 out on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $2.80 to $1.68 and output from $8.80 to $5.28 per million tokens. Source: [AgentDataCo, 17 Nov](https://agentdataco.com/llm/z-ai/glm-5.3-prime)."
+  },
+  {
+   "idx": 3,
+   "title": "Open and uncensored models, third-party gateways > Qwen3.8 27B input falls 59% to $0.045 on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $0.11 to $0.045 and output from $0.781 to $0.32 per million tokens. Source: [Inference Hub, 17 Nov](https://inferencehub.org/price-changes/2026-11-17)."
+  }
+ ]
+}

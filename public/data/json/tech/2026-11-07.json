@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-11-07",
+ "title": "Tech digest — 07 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-07&topic=tech",
+ "source": "/data/tech/2026-11-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "British soldier was blackmailed after ignoring an order to remove his SIM card",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "The soldier was told repeatedly to lock down devices before deployment. He was later sextorted and court-martialed. Source: [Ars Technica, 7 Nov](https://arstechnica.com/security/2026/11/british-soldier-ignored-order-to-pull-his-sim-card-then-got-blackmailed/)."
+  },
+  {
+   "idx": 1,
+   "title": "US Treasury moves to cut crypto exchange MEXC off from the US financial system",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Treasury alleges MEXC handled more than $16bn in illicit flows, including sanctions evasion. It seeks to cut the exchange off from US banks. Source: [CoinDesk, 7 Nov](https://www.coindesk.com/business/2026/11/07/u-s-treasury-moves-to-cut-off-crypto-exchange-mexc-over-usd16-billion-in-alleged-illicit-flows)."
+  },
+  {
+   "idx": 2,
+   "title": "Huawei unveils desktop PCs built entirely from Chinese-made components",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "The Qinyun HM650 series runs HarmonyOS and targets enterprise and government users. Huawei says it uses no Intel or Qualcomm parts. Source: [South China Morning Post, 7 Nov](https://smry.ai/proxy?url=https%3A%2F%2Fwww.scmp.com%2Ftech%2Ftech-trends%2Farticle%2F3373435%2Fno-intel-no-qualcomm-huawei-unveils-desktop-built-entirely-china-made-components)."
+  },
+  {
+   "idx": 3,
+   "title": "Axon invests $1.2bn in drone maker Skydio",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The investment values Skydio at $5.2bn before the money. Its autonomous drones are used by public safety agencies, the US military and 32 allied nations. Source: [Resilience Media, 7 Nov](https://resiliencemedia.co/axon-invests-1-2bn-in-skydio-after-companies-reject-acquisition/)."
+  }
+ ]
+}

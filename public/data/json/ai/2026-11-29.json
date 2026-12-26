@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-11-29",
+ "title": "AI coding tools digest — 29 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-29&topic=ai",
+ "source": "/data/ai/2026-11-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenCode 2.4.3 puts automations in a desktop page",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenCode 2.4.3 adds an Automations page in the desktop app, opened from the sidebar or Home, that shows scheduled and event-driven automations across your servers and lets you pause, resume or delete them. It also adds 11 themes and calibrates the 35 existing non-default themes for WCAG 2.2 contrast. Source: [OpenCode release, 29 Nov](https://github.com/anomalyco/opencode/releases/tag/v2.4.3)."
+  },
+  {
+   "idx": 1,
+   "title": "Qwen Code 0.29.1 changes how the hosted Harness claims sessions",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Qwen Code 0.29.1 lets the hosted Harness claim released sessions over a work poll instead of round-robin placement, with hardened polling and an opt-in setting that is off by default. Sessions can also reuse a shared resident external workspace with read-only concurrent dispatch. Source: [Qwen Code release, 29 Nov](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1)."
+  },
+  {
+   "idx": 2,
+   "title": "Antigravity CLI 1.5.20 compacts idle saved conversations",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Antigravity CLI 1.5.20 adds agy conversations compact to shrink idle saved conversations by deduplicating repeated turn metadata and keeping the original files as backups, with --dry-run, --yes, --undo and --delete-backups. Source: [Antigravity CLI release, 29 Nov](https://tesseract.dev/reports/coding-agents/antigravity-cli/1.5.20/)."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-11-06",
+ "title": "AI coding tools digest — 06 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-06&topic=ai",
+ "source": "/data/ai/2026-11-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.319 drops the fallback in auto mode behind gateways",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.319 changes auto mode when telemetry or feature flags are off, including behind an LLM gateway: calls the server cannot check are asked about or denied, with no fallback to the built-in classifier. Bedrock, Vertex and Foundry are unchanged. It also adds permissions.denyInsteadOfPrompting and MCP tasks in the terminal. Source: [Claude Code release, 06 Nov](https://github.com/anthropics/claude-code/releases/tag/v2.1.319). Why it matters: unattended runs no longer stall on a prompt, but gateway users may see more denials."
+  },
+  {
+   "idx": 1,
+   "title": "Codex CLI 0.167.0 opens an agent command center",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Codex CLI 0.167.0 adds codex agents --no-daemon to open the agent command center, with unread results marked in the command center and session picker. It also lets you switch connected backends without losing drafts, preview local images while composing, and set up Google Cloud Vertex AI with a wizard. Source: [Codex CLI release, 06 Nov](https://github.com/openai/codex/releases/tag/rust-v0.167.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Copilot CLI 1.0.107 opens the session in VS Code",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GitHub Copilot CLI published 1.0.106 and 1.0.107 on 6 November. Version 1.0.107 adds /code to open the current session in VS Code, session management tools, a Fusion tier setting and a sandbox option for extension processes. Source: [Copilot CLI release, 06 Nov](https://github.com/github/copilot-cli/releases/tag/v1.0.107)."
+  },
+  {
+   "idx": 3,
+   "title": "OpenCode 2.2.6 pools shared MCP connections",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenCode 2.2.6 adds optional connection pooling for an MCP server, so projects with the same setup share one process and start faster. GUI plugins gain colour themes, code-block actions and native settings components, and mobile gets a new composer dock. Source: [OpenCode release, 06 Nov](https://github.com/anomalyco/opencode/releases/tag/v2.2.6)."
+  }
+ ]
+}

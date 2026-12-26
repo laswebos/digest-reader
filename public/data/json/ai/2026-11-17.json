@@ -1,0 +1,59 @@
+{
+ "topic": "ai",
+ "date": "2026-11-17",
+ "title": "AI coding tools digest — 17 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-17&topic=ai",
+ "source": "/data/ai/2026-11-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI adds GPT-6.2 Astra and GPT-6.2 Sol to Codex on the same day",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI released GPT-6.2 Astra for hard projects and GPT-6.2 Sol for everyday work. Both are available to Plus, Pro, Enterprise and Edu users in Codex. Astra costs $8 input and $40 output per million tokens with a 60% cache discount; Sol keeps $2 and $10. Ultrafast reaches Pro 200 subscribers with Sol. Source: [OpenAI, 17 Nov](https://openai.com/index/introducing-gpt-6-2-astra-sol), [GitHub Blog, 17 Nov](https://github.blog/changelog/2026-11-18-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available). Why it matters: Sol costs a fifth of Astra per token and becomes the Codex default in the next CLI release."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.327 reads MCP server JSON from stdin to keep tokens off the command line",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.327 adds claude mcp add-json - to read a server's JSON from stdin, outside a Claude Code session. It adds a confirmation before /install-github-app changes a repository, and lists broken skills, settings and hook matchers in /status. Source: [Claude Code release, 17 Nov](https://github.com/anthropics/claude-code/releases/tag/v2.1.327)."
+  },
+  {
+   "idx": 2,
+   "title": "GitHub Copilot can use your browser from CLI, app, VS Code and JetBrains",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Browser use is in public preview in Copilot CLI, the Copilot app, VS Code and JetBrains when paired with the GitHub Copilot Chrome extension. It runs in an isolated tab group in Chromium browsers. Copilot CLI 1.0.113 also lets administrators disable browser use with features.browserUse. Source: [GitHub Blog, 17 Nov](https://blog.github.com/changelog/2026-11-17-let-github-copilot-interact-with-your-browser), [Copilot CLI release, 17 Nov](https://github.com/github/copilot-cli/releases/tag/v1.0.113)."
+  },
+  {
+   "idx": 3,
+   "title": "Copilot code review gains adaptive effort, cross-repo context and secret detection",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Copilot code review now picks Lite, Balanced or Max effort from each pull request's complexity and risk, draws on related repositories, and flags exposed secrets before they reach the main branch. The three features are in public preview for Pro, Pro+, Max, Business and Enterprise plans. Source: [GitHub Blog, 17 Nov](https://blog.github.com/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more)."
+  },
+  {
+   "idx": 4,
+   "title": "Bitdefender finds 22 GitHub links that plant malware through AI agent files",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Bitdefender Labs found 22 malicious GitHub links that abuse agent instruction files, session-start hooks, MCP configs and editor tasks. The payload can steal developer credentials, cloud secrets, CI/CD tokens, browser data and password-manager data, and plant new instructions to spread. Source: [Bitdefender Labs, 17 Nov](https://www.bitdefender.com/en-us/blog/labs/how-ai-agents-become-new-targets-in-github-malware-campaign). Why it matters: review hooks and MCP configs in cloned repos before you let an agent start."
+  }
+ ]
+}

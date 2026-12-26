@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-06",
+ "title": "AI models and offers digest — 6 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-06&topic=models",
+ "source": "/data/models/2026-11-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Salesforce previews Koa Decisions model",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Salesforce announced Koa Decisions in preview on 6 November. Source: [Salesforce, 6 Nov](https://www.salesforce.com/news/stories/koa-decisions-salesforce-decision-models/)."
+  },
+  {
+   "idx": 1,
+   "title": "Free models and free tiers > Parallel Decisions Fast is free on OpenRouter",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The web-grounded model researches the live web and returns typed answers with citations at $0. Source: [That.promo, 6 Nov](https://that.promo/openrouter-parallel-decisions-fast-free)."
+  },
+  {
+   "idx": 2,
+   "title": "Free models and free tiers > Crouton Alpha is a free stealth model on OpenRouter with a 1M-token context",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "OpenRouter does not charge for prompt or completion tokens on the model. Source: [That.promo, 6 Nov](https://that.promo/openrouter-crouton-alpha-free)."
+  },
+  {
+   "idx": 3,
+   "title": "Free models and free tiers > Nous Portal hosts LongCat-2.5 free for a week",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Nous Research listed Meituan's multimodal model as LongCat-2.5:Free. The X post said one week. Source: [That.promo, 6 Nov](https://that.promo/nous-research-longcat-2-5-free-week)."
+  },
+  {
+   "idx": 4,
+   "title": "Free models and free tiers > fal gives free FLUX 3 Max video generations through 9 November",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Users get 3 generations a day signed out, 4 signed in and 5 with a verified payment method, up to 15 seconds at 720p with sound. Source: [That.promo, 6 Nov](https://that.promo/fal-flux-3-max-free-generations)."
+  }
+ ]
+}

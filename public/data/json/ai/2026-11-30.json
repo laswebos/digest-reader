@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-11-30",
+ "title": "AI coding tools digest — 30 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-30&topic=ai",
+ "source": "/data/ai/2026-11-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.333 adds REVIEW.md to /code-review and finer workflow control",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.333 makes local /code-review runs follow the root REVIEW.md on the repository's default branch. Claude can now stop one running agent of a workflow while the others continue. Gateway responses gain an error_code of spend_limit_reached, /plugin gains a Built-in tab, and claude plugin validate lists the commands and servers a plugin names. Source: [Claude Code release, 30 Nov](https://github.com/anthropics/claude-code/releases/tag/v2.1.333). Why it matters: reviews can now follow one repo-level REVIEW.md, but workflow agents can be stopped one by one."
+  },
+  {
+   "idx": 1,
+   "title": "Qwen Code finishes November with 17 stable releases",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Qwen Code published 17 stable releases in November, from 0.26.5 to 0.29.1. The month brought Generated UI on by default, a move to the Harness kernel and hosted Harness recovery after broker failover. Source: [Qwen Code release, 29 Nov](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1)."
+  }
+ ]
+}

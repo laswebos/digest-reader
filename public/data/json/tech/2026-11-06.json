@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-11-06",
+ "title": "Tech digest — 06 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-06&topic=tech",
+ "source": "/data/tech/2026-11-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI closes about $11bn in new funding at a $1.25 trillion valuation",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The round could grow to as much as $20bn in total, sources told Bloomberg. Source: [Bloomberg, 6 Nov](https://www.bloomberg.com/news/articles/2026-11-06/openai-completes-11-billion-portion-of-funding-at-1-25-trillion-value)."
+  },
+  {
+   "idx": 1,
+   "title": "Fox closes its $22bn Roku acquisition early",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The deal closed well ahead of the expected 2027 date. Roku's Anthony Wood joins Fox's board and will co-chair a new unit with Tubi, Fox One and Roku. Source: [Variety, 6 Nov](https://variety.com/2026/tv/news/fox-closes-roku-acquisition-1236941275/)."
+  },
+  {
+   "idx": 2,
+   "title": "EU says TikTok broke the DSA by failing to stop harmful rabbit holes",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Preliminary findings say TikTok did not prevent its recommendation algorithm from trapping users in harmful content. The European Commission announced the finding on Friday. Source: [The Record, 6 Nov](https://therecord.media/eu-accuses-tiktok-of-rabbit-hole-DSA-violation)."
+  },
+  {
+   "idx": 3,
+   "title": "US charges three men over a $129M AI impersonation fraud scheme",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Prosecutors say the suspects used AI to pose as chief executives and lawyers at major international law firms. They are accused of persuading employees to send money. Source: [NBC News, 6 Nov](https://www.nbcnews.com/news/us-news/3-foreign-nationals-allegedly-used-ai-mimic-ceos-129m-scheme-doj-says-rcna607818)."
+  },
+  {
+   "idx": 4,
+   "title": "Google spent about $548M to buy around 3 million Qualcomm shares",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Google Ventures bought the shares as Qualcomm pushes into chips for AI data centers, a filing showed. Source: [The Information, 6 Nov](https://www.theinformation.com/briefings/google-buys-548-million-qualcomm-shares)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-11-28",
+ "title": "Tech digest — 28 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-28&topic=tech",
+ "source": "/data/tech/2026-11-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Google will require AI agents to use MCP servers for Workspace apps",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Starting in February, agents will need MCP servers instead of the REST API to reach Gmail and other Workspace apps. Developers pushed back on the change. Source: [The Information, 28 Nov](https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps)."
+  },
+  {
+   "idx": 1,
+   "title": "US aerospace and defense firms struggle to get memory chips, power and factory space",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Boeing and leading defense contractors face ballooning backlogs and competition from the AI data center boom. They are wrestling with shortages of memory chips, labor, land and power. Source: [Financial Times, 28 Nov](https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467)."
+  },
+  {
+   "idx": 2,
+   "title": "Embo emerges from stealth with a $110M seed for robot world models",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Embo is building world models for robotics trained on large amounts of internet video. Andreessen Horowitz led the seed round. Source: [Embo, 28 Nov](https://embo.com/introducing-embo)."
+  }
+ ]
+}

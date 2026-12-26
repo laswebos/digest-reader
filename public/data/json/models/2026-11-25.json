@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-25",
+ "title": "AI models and offers digest — 25 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-25&topic=models",
+ "source": "/data/models/2026-11-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Free models and free tiers > Qoder makes the HungerG stealth model free through 30 November",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Individual Qoder International users, including Free plan users, can call HungerG at no credit cost from 23 to 30 November Singapore time, subject to a daily fair-use limit. Source: [That.promo, 25 Nov](https://that.promo/qoder-hungerg-free)."
+  },
+  {
+   "idx": 1,
+   "title": "Credits, trials, student and startup programs > AI21 gives new accounts $10 in API credits for 7 days with no card",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The trial covers Jamba foundation models through the API, SDK and playground. Source: [That.promo, 25 Nov](https://that.promo/ai21-labs-free-api-credits)."
+  },
+  {
+   "idx": 2,
+   "title": "Discounts and price comparisons > Muse Glimmer (High) returns to $0.300 in and $1.20 out",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Meta's model moved down from $0.325 input and $1.35 output per million tokens after 10 days at the higher price. Source: [temperature2, 25 Nov](https://temperature2.com/models/muse-glimmer/)."
+  },
+  {
+   "idx": 3,
+   "title": "Open and uncensored models, third-party gateways > DeepSeek V4.1 Flash 1017 returns to $0.15 in and $0.60 out on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Input went from $0.03 to $0.15 and output from $0.20 to $0.60 per million tokens. Source: [AgentDataCo, 25 Nov](https://agentdataco.com/llm/deepseek/deepseek-v4.1-flash-1017)."
+  },
+  {
+   "idx": 4,
+   "title": "Open and uncensored models, third-party gateways > Ling 3.0 Flash falls 65% on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $0.06 to $0.021 and output from $0.18 to $0.063 per million tokens. Source: [AgentDataCo, 25 Nov](https://agentdataco.com/llm/inclusionai/ling-3.0-flash)."
+  }
+ ]
+}

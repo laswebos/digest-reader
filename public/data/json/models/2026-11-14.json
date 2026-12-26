@@ -1,0 +1,49 @@
+{
+ "topic": "models",
+ "date": "2026-11-14",
+ "title": "AI models and offers digest — 14 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-14&topic=models",
+ "source": "/data/models/2026-11-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Free models and free tiers > Inkling 2 Small is free on OpenRouter with a 1,048,576-token context",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Thinking Machines serves the free endpoint, limited to agentic harnesses and rate limits. The model accepts text and image input and supports tool calling. Source: [That.promo, 14 Nov](https://that.promo/openrouter-inkling-2-small-free)."
+  },
+  {
+   "idx": 1,
+   "title": "Credits, trials, student and startup programs > Runloop gives new accounts a $50 Pro trial credit with no card",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The trial is for its sandbox cloud for coding agents. There is no automatic charge when the trial ends. Source: [That.promo, 14 Nov](https://that.promo/runloop-free-pro-trial-credits)."
+  },
+  {
+   "idx": 2,
+   "title": "Discounts and price comparisons > DeepSeek V4 Pro 0813 (High) rises 264%",
+   "section": "Discounts and price comparisons",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Input went from $0.435 to $1.32 and output from $0.870 to $3.96 per million tokens. Source: [temperature2, 14 Nov](https://temperature2.com/models/prices/2026-11)."
+  },
+  {
+   "idx": 3,
+   "title": "Open and uncensored models, third-party gateways > Ripple-65B Preview halves to $0.10 in and $0.30 out on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $0.2 to $0.1 and output from $0.6 to $0.3 per million tokens. Source: [AgentDataCo, 14 Nov](https://agentdataco.com/llm/ricursiveai/ripple-65b-preview)."
+  }
+ ]
+}

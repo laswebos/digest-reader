@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-11-16",
+ "title": "AI coding tools digest — 16 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-16&topic=ai",
+ "source": "/data/ai/2026-11-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.326 turns Code Mode on together with agent teams",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.326 supports turning on Code Mode while agent teams are enabled; sessions with teams on now start in Code Mode if it was already enabled. It adds a startup warning for malformed --allowedTools, --disallowedTools and --tools entries, and explains when an administrator adds managed-mcp.json during a session. Source: [Claude Code release, 16 Nov](https://github.com/anthropics/claude-code/releases/tag/v2.1.326)."
+  },
+  {
+   "idx": 1,
+   "title": "Kilo Code 7.8.30 retires Mercury Edit 2 autocomplete models",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Kilo Code 7.8.30 retires the Mercury Edit 2 autocomplete models and Next Edit. Codestral becomes the default autocomplete model, saved Mercury or Inception selections move to Codestral, and the SDK drops client.kilo.edit. Source: [Kilo Code release, 16 Nov](https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.30)."
+  }
+ ]
+}

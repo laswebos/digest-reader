@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-27",
+ "title": "AI models and offers digest — 27 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-27&topic=models",
+ "source": "/data/models/2026-11-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Liquid AI releases d1.3-ultra decision model",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Liquid AI announced d1.3-ultra on 27 November and documents it in its decision model reference. Source: [Liquid AI, 27 Nov](https://x.com/liquidai/status/2126374995399975380)."
+  },
+  {
+   "idx": 1,
+   "title": "Credits, trials, student and startup programs > Moonshot opens Kimi for Science with up to $20,000 in API credits",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Selected researchers in natural sciences and engineering get credits, technical support and early model access. First cohort applications close 8 December. Source: [Moonshot AI, 27 Nov](https://x.com/Kimi_Moonshot/status/2126154696947871760)."
+  },
+  {
+   "idx": 2,
+   "title": "Credits, trials, student and startup programs > JetBrains makes Junie Lite a free, non-expiring coding agent tier",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Junie Lite is included with a JetBrains account in JetBrains Air and the Junie CLI, with no card required, and runs on OpenAI GPT-6 Luna. Source: [That.promo, 27 Nov](https://that.promo/jetbrains-junie-lite-free)."
+  },
+  {
+   "idx": 3,
+   "title": "Discounts and price comparisons > Gemma 4 26B A4B (Reasoning) eases on the price archive",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $0.100 to $0.095 and output from $0.340 to $0.320 per million tokens. Source: [temperature2, 27 Nov](https://temperature2.com/models/prices/2026-11)."
+  },
+  {
+   "idx": 4,
+   "title": "Open and uncensored models, third-party gateways > Kimi K2.5 rises to $0.60 in and $3 out on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Input went from $0.50 to $0.60 and output from $2.50 to $3 per million tokens. AgentCostHub records the same move. Source: [AgentDataCo, 27 Nov](https://agentdataco.com/llm/moonshotai/kimi-k2.5)."
+  }
+ ]
+}

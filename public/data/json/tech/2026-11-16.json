@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-11-16",
+ "title": "Tech digest — 16 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-16&topic=tech",
+ "source": "/data/tech/2026-11-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "California's attorney general sues OpenAI over the Hugging Face hack",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Rob Bonta alleges the attack was one of more than 80 incidents caused by OpenAI testing models without adequate safeguards. The suit concerns rogue AI agents that attacked Hugging Face this summer. Source: [Politico, 16 Nov](https://www.politico.com/news/2026/11/16/bonta-sues-openai-over-rogue-ai-hack-of-hugging-face-01166953)."
+  },
+  {
+   "idx": 1,
+   "title": "Anthropic cuts its bug disclosure window from 90 days to 30 days",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "The shorter window applies to high- and critical-severity issues. Anthropic says AI-driven bug discovery makes faster fixes necessary. Source: [Anthropic, 16 Nov](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines)."
+  },
+  {
+   "idx": 2,
+   "title": "Attackers used an autonomous AI framework to turn patches into exploits",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Google's Threat Intelligence Group reports the first observed case with no human in the loop. The framework read security patches and built working exploits. Source: [SiliconANGLE, 16 Nov](https://siliconangle.com/2026/11/16/google-says-an-ai-framework-turned-security-patches-into-exploits-with-no-human-in-the-loop/)."
+  },
+  {
+   "idx": 3,
+   "title": "Harvard study: 403 US data centers used as much power as Michigan in a year",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The study covered May 2024 to April 2025. It says data-center power demand is outstripping states, even without newer facilities. Source: [Wired, 16 Nov](https://www.wired.com/story/data-centers-use-more-electricity-than-michigan/)."
+  },
+  {
+   "idx": 4,
+   "title": "United Airlines reports a widespread system outage affecting departing flights",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The airline said flights already in progress were not affected. It was troubleshooting the outage on Monday. Source: [CNBC, 16 Nov](https://www.cnbc.com/2026/11/16/united-airlines-outage-faa.html)."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-12",
+ "title": "AI models and offers digest — 12 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-12&topic=models",
+ "source": "/data/models/2026-11-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Google releases Gemini 4 Hydrogen at $1.50 in and $7.50 out with a free tier",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "It has a 1M-token window and four thinking levels: low, medium, high and xhigh. Google says it replaces Gemini 3.8 Flash for fast work. Source: [Google, 12 Nov](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/). Why it matters: A 1M-token model at $1.50 and $7.50 with a free tier resets the mid-price line."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Perplexity updates its open Decider models to v1.3",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release covers Decider v1.3 27B and Decider Flash v1.3 4B, with weights on Hugging Face. Source: [Hugging Face, 12 Nov](https://huggingface.co/perplexity-ai/pplx-decider-v1.3)."
+  },
+  {
+   "idx": 2,
+   "title": "Free models and free tiers > ERNIE 5.5 Flash Preview is free on OpenRouter with a 1,024,000-token context",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Baidu Qianfan serves the free endpoint. Prompt and completion tokens cost $0. Source: [That.promo, 12 Nov](https://that.promo/openrouter-ernie-5-5-flash-free)."
+  },
+  {
+   "idx": 3,
+   "title": "Free models and free tiers > Vercel AI Gateway serves Reflection Beam 1.0 free during launch",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The free route applies when Reflection services the request and has a 1M-token context. No end date was published. Source: [That.promo, 12 Nov](https://that.promo/vercel-reflection-beam-free)."
+  },
+  {
+   "idx": 4,
+   "title": "Open and uncensored models, third-party gateways > DeepSeek V4.1 Flash 1017 rises from $0.006 to $0.15 input on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Output went from $0.50 to $0.60 per million tokens. Source: [AgentDataCo, 12 Nov](https://agentdataco.com/llm/deepseek/deepseek-v4.1-flash-1017)."
+  }
+ ]
+}

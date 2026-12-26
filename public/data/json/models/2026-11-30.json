@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-30",
+ "title": "AI models and offers digest — 30 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-30&topic=models",
+ "source": "/data/models/2026-11-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Ai2 releases the Olmicro family of base models from 275M to 2.7B",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The family has five base sizes: 275M, 450M, 810M, 1.4B and 2.7B. Ai2 published them on Hugging Face. Source: [Hugging Face, 30 Nov](https://huggingface.co/blog/allenai/olmicro)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > ByteDance releases Seed Audio 1.5",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "ByteDance Seed published Seed Audio 1.5 on its site on 30 November. Source: [ByteDance Seed, 30 Nov](https://seed.bytedance.com/en/seedaudio1_5)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Mistral releases Multimodal Embed (Clipstral) with Apache 2.0 weights",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Mistral published the launch post and Apache 2.0 weights for the 1B model on Hugging Face. Source: [Mistral AI, 30 Nov](https://mistral.ai/news/mistral-multimodal-embed)."
+  },
+  {
+   "idx": 3,
+   "title": "Credits, trials, student and startup programs > Firmable gives developers $100 in starter credit and $10 each month",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "New developer accounts get the credit with no card for the B2B company and people data API and MCP. Source: [That.promo, 30 Nov](https://that.promo/firmable-developer-free-credits)."
+  },
+  {
+   "idx": 4,
+   "title": "Open and uncensored models, third-party gateways > GLM-5.3 Flash falls 30% to $0.105 in and $0.34 out on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input went from $0.15 to $0.105 and output from $0.50 to $0.34 per million tokens. Source: [AgentDataCo, 30 Nov](https://agentdataco.com/llm/z-ai/glm-5.3-flash)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-11-22",
+ "title": "AI coding tools digest — 22 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-22&topic=ai",
+ "source": "/data/ai/2026-11-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Qwen Code 0.28.4 adds a workspace artifact library to Web Shell",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Qwen Code 0.28.4 adds a workspace artifact library page to Web Shell local daemon mode, with progressive scanning and streaming updates. Web Shell chat gets a shared chat surface, Continue badges, suggestion chips and mobile layout fixes. Source: [Qwen Code release, 22 Nov](https://github.com/QwenLM/qwen-code/releases/tag/v0.28.4)."
+  }
+ ]
+}

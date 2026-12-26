@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-11-25",
+ "title": "AI coding tools digest — 25 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-25&topic=ai",
+ "source": "/data/ai/2026-11-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.332 lets MCP servers provide skills",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.332 adds skills from MCP servers in beta, shown as server:skill in the slash menu. It adds a PreSkillShellCommand hook that can refuse inline shell commands as a skill loads, makes Sonnet 5.5 the default on Microsoft Foundry, and falls back to an older model when the default is unavailable. Source: [Claude Code release, 25 Nov](https://github.com/anthropics/claude-code/releases/tag/v2.1.332)."
+  },
+  {
+   "idx": 1,
+   "title": "Copilot CLI 1.0.116 adds an environment setting for every process",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 1.0.116 adds an env setting that sets environment variables for every process Copilot starts, including shell commands, LSP and MCP servers, hooks and extensions. It also warns when a plugin and a standalone MCP server connect to the same endpoint, and shows the command being authorized in ACP shell approvals. Source: [Copilot CLI release, 25 Nov](https://github.com/github/copilot-cli/releases/tag/v1.0.116)."
+  },
+  {
+   "idx": 2,
+   "title": "goose 1.61.0 adds Gemini 4 Neon and imports MCP server.json",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "goose 1.61.0 adds Gemini 4 Neon to its model catalog, imports the MCP server.json format into goose config, and treats all headers as secret in mcpServers configs sent over ACP. Source: [goose release, 25 Nov](https://github.com/aaif-goose/goose/releases/tag/v1.61.0)."
+  }
+ ]
+}

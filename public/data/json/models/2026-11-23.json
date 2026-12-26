@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-11-23",
+ "title": "AI models and offers digest — 23 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-23&topic=models",
+ "source": "/data/models/2026-11-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Z.ai launches GLM-5.4 on the GLM Coding Plan",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "It is Z.ai's first Loop Transformer model. The API started in early December at $1.40 input and $4.40 output per million tokens, the same as GLM-5.3. Source: [Z.ai, 23 Nov](https://z.ai/blog/glm-5.4)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Alibaba adds qwen-audio-3.1-live realtime voice model to Model Studio",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The model keeps talking to the user while a background model works on a task. Source: [BenchLM, 23 Nov](https://benchlm.ai/models/qwen-audio-3-1-live)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > InclusionAI publishes Ling 3.2 Air open weights",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "InclusionAI published the open weights on Hugging Face on 23 November. Source: [Hugging Face, 23 Nov](https://huggingface.co/inclusionAI/Ling-3.2-air)."
+  },
+  {
+   "idx": 3,
+   "title": "New models and updates > LlamaIndex releases OCRia-nano-1",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "LlamaIndex announced OCRia-nano-1 on its blog on 23 November. Source: [LlamaIndex, 23 Nov](https://www.llamaindex.ai/blog/introducing-ocria-nano-1)."
+  },
+  {
+   "idx": 4,
+   "title": "Credits, trials, student and startup programs > Mistral gives builders in Europe one month of Vibe Pro free",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The offer applies to the Vibe coding agent and Mistral models and is redeemed with a code. Source: [That.promo, 23 Nov](https://that.promo/mistral-ai-vibe-pro-free-month)."
+  }
+ ]
+}

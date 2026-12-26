@@ -1,0 +1,59 @@
+{
+ "topic": "ai",
+ "date": "2026-11-26",
+ "title": "AI coding tools digest — 26 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-26&topic=ai",
+ "source": "/data/ai/2026-11-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Cline drops deprecated OpenAI model IDs in 4.1.28 and CLI 3.0.76",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cline 4.1.28 and CLI 3.0.76 refresh the model catalog and remove OpenAI IDs the upstream catalog marks deprecated, including gpt-4o, gpt-4.1, gpt-5, gpt-5-mini, gpt-5.1, gpt-5.3-codex, o3 and o3-pro. They add the Concentrate and Prima Labs providers, and gpt-5.3-codex-spark is no longer listed for ChatGPT subscriptions. Source: [Cline release, 26 Nov](https://github.com/cline/cline/releases/tag/v4.1.28), [Cline CLI release, 26 Nov](https://github.com/cline/cline/releases/tag/cli-v3.0.76)."
+  },
+  {
+   "idx": 1,
+   "title": "Crush 0.103.0 restores a session after the terminal restarts",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Crush 0.103.0 can return to the same session and project folder after a terminal that supports OSC 7577 restarts, crashes or reboots. It also adds live bash and job output while commands run, model and reasoning changes during a run, and caps large MCP tool output. Source: [Crush release, 26 Nov](https://github.com/charmbracelet/crush/releases/tag/v0.103.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Qwen Code 0.28.6 and 0.28.7 move the CLI onto the Harness kernel",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 0.28.7 puts the Qwen Code CLI on the Harness kernel, with usage statistics off unless privacy.usageStatisticsEnabled is true. Version 0.28.6 lets managed sessions suspend while waiting for tool approvals or background work and cold-recover after a Harness crash. Repeated tool-call rejections now explain the cause and suggest /compress or /clear. Source: [Qwen Code release, 26 Nov](https://github.com/QwenLM/qwen-code/releases/tag/v0.28.7), [Qwen Code release, 26 Nov](https://github.com/QwenLM/qwen-code/releases/tag/v0.28.6)."
+  },
+  {
+   "idx": 3,
+   "title": "Kilo Code 7.8.36 escapes invisible text in permission cards",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Kilo Code 7.8.36 shows permission-card descriptions, paths, commands and diff file names in an escaped form. Control characters, bidi marks and overrides, and invisible format characters now appear as literal escapes. Source: [Kilo Code release, 26 Nov](https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.36)."
+  },
+  {
+   "idx": 4,
+   "title": "OpenCode 2.4.2 writes a GPT-6.2 system prompt and restores unsent text with Esc",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenCode 2.4.2 gives GPT-6.2 Sol, Astra and the gpt-latest aliases a system prompt written for GPT-6.2. Pressing Esc in an empty composer while a response has not produced text or a tool call removes the message and puts it back in the composer, images included. Source: [OpenCode release, 26 Nov](https://github.com/anomalyco/opencode/releases/tag/v2.4.2)."
+  }
+ ]
+}

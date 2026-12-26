@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-11-28",
+ "title": "AI coding tools digest — 28 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-28&topic=ai",
+ "source": "/data/ai/2026-11-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Antigravity CLI 1.5.19 adds conversation list and clean commands",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Antigravity CLI 1.5.19 adds agy conversations list to show saved conversations and their disk usage, and agy conversations clean to delete old or oversized conversations with their subagents. Clean supports --dry-run, --older-than, --keep-recent and --min-size. Source: [Antigravity CLI release, 28 Nov](https://tesseract.dev/reports/coding-agents/antigravity-cli/1.5.19/)."
+  },
+  {
+   "idx": 1,
+   "title": "Qwen Code 0.29.0 recovers interrupted turns after broker failover",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Qwen Code 0.29.0 makes the Hosted Harness recover interrupted turns after a broker failover, resuming the original turn once its result and checkpoint are verified. Web Shell archived conversations gain local search, type and sort filters, workspace filtering and per-workspace pagination. Source: [Qwen Code release, 28 Nov](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0)."
+  }
+ ]
+}

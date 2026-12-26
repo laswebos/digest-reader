@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-11-27",
+ "title": "Tech digest — 27 Nov 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-11-27&topic=tech",
+ "source": "/data/tech/2026-11-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "SAP confirms a cyberattack, with source code reportedly compromised",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "SAP found suspicious activity on GitHub. Hackers reportedly used stolen employee tokens to copy and alter source code. Source: [SecurityWeek, 27 Nov](https://smry.ai/proxy?url=https%3A%2F%2Fwww.securityweek.com%2Fsap-confirms-cyberattack-source-code-reportedly-compromised%2F)."
+  },
+  {
+   "idx": 1,
+   "title": "Hackers breached the US Air Force's Cloud One platform, sources say",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Cloud One combines Microsoft, Amazon, Oracle and Google clouds to run Air Force applications. The breach was recently discovered. Source: [Reuters, 27 Nov](https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenAI countersues Apple over trade secrets and supplier pressure",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI accuses Apple of stealing trade secrets through a staffer who returned to Apple. It also accuses Apple of coercing and threatening suppliers that work with both companies. Source: [Financial Times, 27 Nov](https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4); [Bloomberg, 27 Nov](https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices)."
+  },
+  {
+   "idx": 3,
+   "title": "Verizon is in talks to buy broadband operator Fidium for about $6bn",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Fidium is owned by Searchlight Capital and Canada's BCI. Verizon aims to expand its network to 50 million US homes and businesses. Source: [Financial Times, 27 Nov](https://www.ft.com/content/19c8508b-0dc6-492c-9f68-497da516a398)."
+  },
+  {
+   "idx": 4,
+   "title": "US smartphone shipments fell 9% in Q3 as memory costs squeezed Android makers",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Apple's share rose from 50% to 57% while Samsung held at 25%, Counterpoint says. Rising memory costs hit low-end Android phones hardest. Source: [Counterpoint Research, 27 Nov](http://www.counterpointresearch.com/en/insights/us-smartphone-shipments-fell-9-percent-yoy-as-memory-costs-squeeze-android)."
+  }
+ ]
+}
