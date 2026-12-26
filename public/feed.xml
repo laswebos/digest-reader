@@ -5,8 +5,224 @@
   <link href="https://digest-reader.freebuff.site/feed.xml" rel="self"/>
   <link href="https://digest-reader.freebuff.site/"/>
   <id>https://digest-reader.freebuff.site/</id>
-  <updated>2026-12-25T08:00:00Z</updated>
+  <updated>2026-12-26T08:00:00Z</updated>
   <generator>tools/build-data.mjs</generator>
+  <entry>
+    <title>OpenAI resets Codex limits twice for the holiday weekend</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=0</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Price cut"/>
+    <summary>Thibault Sottiaux of OpenAI confirmed that the Christmas Day limit reset has reached most accounts, and that a second global reset lands by 16:00 PST on 26 December. The extra capacity covers the CLI, the IDE extensions and cloud agent runs. Source: AICrier, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Copilot CLI ships three patches in a day to fix startup speed</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=1</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Releases"/>
+    <summary>Versions 1.0.130-7 to 1.0.130-9 came out within 24 hours. They speed up CLI start when the package cache is empty, and tune the default judge for Assisted Permissions so long automatic reviews use fewer AI credits. Source: GitHub, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Codex CLI moves to 0.181.0 alphas</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=2</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Releases"/>
+    <summary>Two alpha builds, 0.181.0-alpha.21 and 0.181.0-alpha.22, came out on 25 December. Nothing in them is stable yet, so keep 0.180.0 for daily work. Source: Codex CLI release, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Orca keeps the top spot: 18,897 stars gained in a week</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=3</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Dev tools"/>
+    <summary>The fleet tool for coding agents now has 213,337 stars, up 18,897 in the seven days to 26 December. It runs bots on your own subscriptions and takes orders from Slack and GitHub. Source: What&apos;s Trending, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Flowith cuts its monthly plan from $19.90 to $9.99</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=4</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Price cut"/>
+    <summary>The change was recorded on 25 December. In the same snapshot, the Layer plan went the other way, from $10 to $60 a month. Source: AgentGid, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Claude Code&apos;s creator says 95% of his work now runs in Projects and the cloud</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=5</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Dev tools"/>
+    <summary>Boris Cherny told an interviewer that he delegates almost everything to Claude Code Projects, runs agents in the cloud and leaves auto mode on. He keeps one thread per task. Source: ChainCatcher, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Trump says he will sign the chip export bill; China promises to hit back</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=0</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Policy"/>
+    <summary>Trump told NBC News he will not veto the Export Controls Modernization Act, which passed the House 331 to 0. He had not signed it by 02:00 UTC on 26 December. China&apos;s Commerce Ministry said it will &quot;resolutely take countermeasures&quot;. Source: CBS News, 24 Dec; Tickerline, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>A year-old backdoor shipped in the Debian anacron package and in Ubuntu 26.10</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=1</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Breach"/>
+    <summary>Google found hidden code in anacron versions 2.3-46 to 2.3-53, added in December 2025. It lets a local user run a 4 KB payload as root. Debian fixed it in 2.3-53.1; Kali imported the fix on 25 December, and Ubuntu 26.10 pushed a patch the same day. Debian 13 and Ubuntu LTS are not affected. Source: BleepingComputer, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Payment processor CSG Forte is still down for some customers after a cyberattack</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=2</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Breach"/>
+    <summary>CSG Forte, which handles billing for Comcast, Spectrum, Dish and F1 TV, was hit on 16 December. On 25 December, 7 of its 30 services were still degraded and CSG said recovery will run through the holiday weekend. F1 TV stopped new sign-ups and account changes. Source: The Verge, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>China is set to ship more than 50,000 humanoid robots, but fewer than 20% do real work</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=3</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Business"/>
+    <summary>Research firm Interact Analysis told the Financial Times that fewer than 20% of shipped robots work in factories or logistics; the rest go to shows, schools and research. Nearly 30 humanoid robot makers have closed in two years. Unitree shares are about 30% below their August peak. Source: Crypto Briefing, 24 Dec, citing the Financial Times.</summary>
+  </entry>
+  <entry>
+    <title>DAZN explores a sale and talks to Disney</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=4</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Business"/>
+    <summary>The sports streaming service DAZN is looking at a sale and has held early talks with Disney, Reuters reported. A deal would add live sport to Disney&apos;s streaming business. Source: The Next Web, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>North Korean hackers tied to $400 million in crypto theft used US AI tools, WSJ finds</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=5</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Breach"/>
+    <summary>The group behind the FaceStealer scheme used American AI tools to write malware and to lure targets, the Wall Street Journal reported. The FBI links the group to more than $400 million in stolen crypto. Source: Wall Street Journal, 25 Dec (paid).</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Bitcoin holds near $49,900 after touching $50,705; Ether at $1,589</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=0</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Markets"/>
+    <summary>Bitcoin was up 1.4% over 24 hours at $49,907, with a high of $50,705 and a low of $49,100. Ether was up 1.8% at $1,589.23. The Fear and Greed Index read 14, still Extreme Fear. On the 25 December close, Monero rose 6.9% to $410.93 and Bitcoin&apos;s market share was 55.8%. Source: ChainCatcher, 26 Dec; Basis Desk, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Coinbase says a deposit bug let thieves take company cash; trackers count $80 million to $86 million</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=1</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Breach"/>
+    <summary>Coinbase found a bug in its deposit processing on Friday morning and says someone used it to take a small amount of company cash. On-chain trackers counted $80 million to $86 million leaving Coinbase wallets, mostly in USDC and cbBTC, then swapped into ETH and DAI. Coinbase says customer funds were not touched and the bug is fixed. Source: Cointelegraph, 25 Dec; CryptoSlate, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Gno.land loses 1 million GNOT in a contract exploit</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=2</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Breach"/>
+    <summary>Attackers used a hole in the wugnot contract of Gno.land, the project of Cosmos founder Jae Kwon, to take 1 million GNOT from the contract&apos;s reserves and sent them to a centralised exchange. GovDAO suspended GNOT transfers and froze the attacker&apos;s address. Source: ChainCatcher, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Onyx stops 99.85% of a 6 billion XCN exploit, about $29,200 gets out</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=3</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Breach"/>
+    <summary>Onyx Protocol blocked almost all of an attack that tried to move more than 6 billion XCN through its bridge. About $29,200 reached Ethereum and will be repaid. The bridge, public RPC and staking withdrawals are still suspended. Source: CryptoNews, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Lido node operator Launchnodes exits its validators after a security breach</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=4</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Breach"/>
+    <summary>Launchnodes will stop its Ethereum validators for Lido and move most of the ETH to other operators, which should take about 20 days. An on-chain analysis says validators holding $289 million in Ether stopped doing their duties two days before Lido disclosed the breach. Source: Cointelegraph, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; UAE exchanges must collect tax residence details from 1 January under CARF</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=5</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Regulation"/>
+    <summary>From 1 January 2027, crypto service providers in the UAE must collect a tax residence declaration from each user. Exchanges will report trades, staking income, airdrops and transfers to personal wallets to the Ministry of Finance under the OECD&apos;s Crypto-Asset Reporting Framework. Source: Dalka Times, 25 Dec; Inception, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; UAE royal-backed investor exits a Trump-linked crypto bank stake</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=6</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Institutional"/>
+    <summary>An Emirati investor called the &quot;spy sheikh&quot; in the media sold his 49% stake in a crypto bank project planned with the Trump family, CNBC reported. The amount and the reasons were not disclosed. Source: CNBC, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Industry and regulation &gt; India&apos;s SEBI bars 12 firms and people who sold algo software with stock tips</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=0</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Regulation"/>
+    <summary>SEBI passed an interim order on 23 December after 55 investor complaints. It barred six businesses and six people who sold algorithmic trading software while giving entry levels, quantities and targets, and impounded ₹47.59 crore in fees traced through 18 bank accounts. None of them was registered as an adviser. Source: India Fintech, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Industry and regulation &gt; Holiday broker outages left bots with no way out for days</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=1</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Data"/>
+    <summary>tastytrade was down for 10 hours and 2 minutes, some Charles Schwab clients waited more than two days, EasyEquities in South Africa was offline about a week, and Daiki Securities in Japan stopped desktop FX and CFD servers for four days. A bot that cannot reach the venue holds an open position with no stop. Source: Broker Tested Reviews, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Research and strategy ideas &gt; A market world model beats direct training on ten years of backtests</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=2</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Paper"/>
+    <summary>The authors train a latent model of the market and put a small policy head on top. This beat direct policy training and return forecasting across ten years of backtests, using less training compute. Source: arXiv 2612.41421, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Research and strategy ideas &gt; An agent pipeline prices corporate bonds by routing through broader cohorts</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=3</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Paper"/>
+    <summary>SHARP sends each bond to a hierarchy of pricing agents that stop when confidence passes a threshold, and each agent picks its own lookback from trade density. The test uses TRACE corporate bond trades. Source: arXiv 2612.37911, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Research and strategy ideas &gt; Pricing algorithms can leak demand information without talking to each other</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=4</id>
+    <updated>2026-12-26T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Paper"/>
+    <summary>Reinforcement-learning experiments show that competing pricing algorithms reveal demand information through prices alone. Short-sighted rivals leave traces that look much like collusion to an outside observer. Source: arXiv 2612.37828, 24 Dec.</summary>
+  </entry>
   <entry>
     <title>Copilot for JetBrains can run automations on a cron schedule</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ai&amp;i=0"/>
@@ -330,221 +546,5 @@
     <category term="crypto"/>
     <category term="Breach"/>
     <summary>Attackers took about $2.8 million on Ethereum, BNB Smart Chain, Arbitrum and Base, and another $372,000 on TRON, mostly in USDT. Butter Network asked users to revoke the permissions they had granted. Source: The Crypto Basic, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Sberbank puts Bitcoin and Ether trading inside its banking app</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=3</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Institutional"/>
-    <summary>Customers of Russia&apos;s largest bank can buy and sell Bitcoin and Ether for roubles on the Android and web versions of Sberbank Online. The bank announced it on Thursday. Source: Cointelegraph, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Ethereum developers plan a broad protocol rebuild over quantum and AI risk</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=4</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Tech and upgrades"/>
-    <summary>The plan cites quantum computing and artificial intelligence as the main threats to the network. Ether is up 14.26% over seven days, while US spot Ether funds lost $13.7 million on 23 December. Source: CMC, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; The US Treasury sets reserve and disclosure rules for state-licensed stablecoin issuers</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=5</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Regulation"/>
-    <summary>The rules cover reserves, redemptions and disclosures. In France, BoursoBank and Fortuneo won permission to receive and transmit customer crypto orders under MiCA. Source: Decentronist, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; VARA ends the year with 64 licences and quantum risk on its list</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=6</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Regulation"/>
-    <summary>Dubai&apos;s crypto regulator gave out 23 licences in 2026, out of 64 in total, and did not signal rule changes after a breach. It said powerful quantum computers could one day break the digital signatures that authorise transactions, and that the timing is uncertain. Source: Gulf News, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; VARA tightens cyber-incident reporting to 72 hours</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=7"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=7</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Regulation"/>
-    <summary>Licensed firms must report a material cyber incident within 72 hours of detection, test their recovery plans, control access to internet-connected wallets, and hold one-to-one reserves checked by independent auditors. Source: Scooped, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; USD1 stays on Abu Dhabi&apos;s stablecoin list as UAE-linked investors leave World Liberty</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=8"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=crypto&amp;i=8</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Institutional"/>
-    <summary>The token keeps its place on the ADGM list, the Associated Press reported, after UAE-affiliated investors exited the firm behind it. Source: bitcoin.ae, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>The Saudi Exchange caps algorithmic orders at 20 per executed order</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=0</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Regulation"/>
-    <summary>The Capital Market Authority approved the change to the Trading and Membership Rules, and it took effect on 24 December. The cap applies to each registered trader and each Main Market security, inside four liquidity bands. The exchange may charge a fee on orders above the cap, which the CMA must approve. Market-making and exchange-traded funds are excluded. Source: Gulf Business News, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Brokers&apos; AI users trade far more, but they are only 6% of clients</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=1</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Study"/>
-    <summary>Fintech brokers&apos; AI tools reached 6% of more than 33 million users in 2026, yet eToro&apos;s AI users trade 30 to 50 times more often than other users. Source: Finance Magnates, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>A copy-trading study splits opening latency into your side and the broker&apos;s</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=2</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Test"/>
-    <summary>Across 126 orders on three live follower accounts at two brokers, the firm&apos;s own processing took a median of 15 to 16 milliseconds. Broker confirmation took 243 milliseconds at the faster broker and 827 to 866 milliseconds at the slower one. Source: Quantex Research, 19 Dec (study).</summary>
-  </entry>
-  <entry>
-    <title>A new paper measures loss versus rebalancing for one-maker on-chain pools</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=3</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Paper"/>
-    <summary>Di Paolo, Muñoz González and Pinasco treat the loss of a repriced quote as half the price&apos;s local time integrated against depth, and compare proprietary automated market makers with constant-function pools. 23 pages, 5 tables. Source: arXiv 2612.39489, 24 Dec (paper).</summary>
-  </entry>
-  <entry>
-    <title>The race to trade US equities overnight moves to infrastructure</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=4</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Data"/>
-    <summary>The TRADE&apos;s 2027 predictions series asks how firms trade US equities around the clock. A related industry discussion on 23 December looked at maintenance windows, trade-date boundaries and testing when the market runs 23 hours. Source: The TRADE, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Clear Street cuts its equity research business</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=algo&amp;i=5</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Breaking change"/>
-    <summary>The brokerage and fintech firm launched equity research in November 2024 and now closes it. Source: Markets Media, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>GeekMagic SmallTV Pro &gt; smalltv-mod 3.24.0 frees about 6 KB of memory on ESP8266 boards</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=hardware&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=hardware&amp;i=0</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Firmware"/>
-    <summary>The theme engine now keeps its status messages in flash, and the web server serves its routes from one table instead of one object per route. A standard ESP8266 went from 18.1 KB to about 23.6 KB of free heap. A TLS connection that gets no answer no longer holds about 1 KB for 38 minutes. Update from the System tab; settings and installed themes carry over. Source: GitHub, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Keenetic &gt; nfqws2-keenetic 1.6.3 stops nfqws2 from failing at router boot</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=hardware&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=hardware&amp;i=1</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Fix"/>
-    <summary>The package now checks that its rules exist after install, because KeeneticOS can reset the netfilter tables at the same moment. It also re-installs firewall rules after the router&apos;s network-event handler restarts. Source: GitHub, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Xpenology &gt; Arc loader 5.0.16 ships newer addons and modules</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=hardware&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=hardware&amp;i=2</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Firmware"/>
-    <summary>Version 5.0.16 moves addons and custom files to 26.12.23, modules to 26.12.22 and LKMs to 26.12.23. The build is dated 23 December. Source: GitHub, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Bybit adds isPLP and speedBumpMs to order and instrument responses</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ht&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ht&amp;i=0</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Breaking change"/>
-    <summary>The 24 December V5 changelog adds an isPLP field to order history and open and closed orders, and isPlp to the private order stream. Get Instruments Info and Get Account Instruments Info also return isPLP and speedBumpMs. Source: Bybit V5 changelog, 24 Dec. What it means for HT: if any dashboard parses orders by field position or with a strict schema, accept the new fields before the next copy-trading run.</summary>
-  </entry>
-  <entry>
-    <title>PHP 8.2 stops getting security fixes on 31 December</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ht&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ht&amp;i=1</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Breaking change"/>
-    <summary>After that date the PHP project will not patch holes in PHP 8.2, and some plugins already dropped it. Sites keep working, but they stay exposed. Source: PHP Weekly, 24 Dec. What it means for HT: move the WordPress and PHP dashboards to PHP 8.3 or later before 1 January.</summary>
-  </entry>
-  <entry>
-    <title>Attack code for four WordPress plugins is due out today</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ht&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ht&amp;i=2</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Security"/>
-    <summary>Public exploit code is expected on 25 December for flaws in WP Time Capsule below 1.22.30, Send PDF for Contact Form 7 below 1.0.3.13, WooCommerce Live Preview below 3.0.0 and PasswordFree below 1.1.8. Popup Maker, Kubio, Essential Addons, WP User Frontend and WP Rocket are already under attack. Source: GeekSpark, 24 Dec. What it means for HT: update these plugins now, then check the admin users and the access logs.</summary>
-  </entry>
-  <entry>
-    <title>eCommerce Product Catalog 3.7.1 closes a login-free SQL injection</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ht&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-25&amp;topic=ht&amp;i=3</id>
-    <updated>2026-12-25T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Security"/>
-    <summary>Versions up to 3.7.0 let an unauthenticated visitor inject SQL through queryvars (CVE-2026-151991, CVSS 7.5). The same release fixes a stored cross-site scripting flaw for author-level users. Source: RescuePHP, 24 Dec. What it means for HT: update the plugin on any dashboard that runs it, or remove it.</summary>
-  </entry>
-  <entry>
-    <title>Codex CLI 0.180.0 lets you set effort in exec and review</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ai&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ai&amp;i=0</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Releases"/>
-    <summary>The release adds --effort to codex exec and codex review. Local runs also accept --verbosity and --reasoning-summary. Sessions that can write to a workspace now use automatic approval review by default, and long MCP tasks show live progress. Source: GitHub, 23 Dec. Why it matters: you can spend less reasoning on routine exec runs and more on reviews.</summary>
-  </entry>
-  <entry>
-    <title>Claude Code 2.1.355 makes Opus 5.6 the default</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ai&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ai&amp;i=1</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Releases"/>
-    <summary>Claude Code now uses Opus 5.6 and Sonnet 5.6 as the default models on most plans. Defaults switched on Bedrock, Vertex, Foundry and Google Cloud. The release also adds a sandbox filesystem prompt and image thumbnails. Source: GitHub, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Claude Code 2.1.357 carries fixes only</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ai&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ai&amp;i=2</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Releases"/>
-    <summary>The third patch of the day brings bug fixes and reliability improvements, with no new feature. Source: GitHub, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Oh My Pi 19.8.12 changes how agents read text tool calls</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ai&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ai&amp;i=3</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Breaking change"/>
-    <summary>Agents now ignore dialect settings and refuse tool calls that a model writes as plain text, unless textToolCalls is on. The flag can also be a function that decides per model. Source: GitHub, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Senpi 2026.12.23-3 stops the agent hunting work while CI runs</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ai&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-24&amp;topic=ai&amp;i=4</id>
-    <updated>2026-12-24T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Releases"/>
-    <summary>With Claude Opus 5.6, the agent no longer treats a wait on CI or a review as a reason to look for extra work. It finishes the task and says what it waits on. Source: GitHub, 23 Dec. Why it matters: fewer surprise edits while a build runs.</summary>
   </entry>
 </feed>

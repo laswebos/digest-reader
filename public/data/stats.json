@@ -1,33 +1,33 @@
 {
- "stamp": "2026-12-25T05:17:16.408Z",
- "generated": "2026-12-25",
+ "stamp": "2026-12-26T05:07:59.608Z",
+ "generated": "2026-12-26",
  "site": "https://digest-reader.freebuff.site",
  "days": {
-  "count": 25,
+  "count": 26,
   "first": "2026-12-01",
-  "last": "2026-12-25",
-  "daily": 25
+  "last": "2026-12-26",
+  "daily": 26
  },
- "files": 231,
- "items": 1173,
- "digests": 231,
- "sections": 15,
+ "files": 235,
+ "items": 1197,
+ "digests": 235,
+ "sections": 17,
  "categories": [
   {
    "name": "Markets",
-   "count": 177
+   "count": 178
   },
   {
    "name": "Paper",
-   "count": 105
+   "count": 108
   },
   {
    "name": "Releases",
-   "count": 81
+   "count": 83
   },
   {
    "name": "Dev tools",
-   "count": 57
+   "count": 59
   },
   {
    "name": "Firmware",
@@ -35,15 +35,15 @@
   },
   {
    "name": "Regulation",
-   "count": 51
+   "count": 53
   },
   {
    "name": "Business",
-   "count": 46
+   "count": 48
   },
   {
    "name": "Policy",
-   "count": 37
+   "count": 38
   },
   {
    "name": "New model",
@@ -55,15 +55,15 @@
   },
   {
    "name": "Institutional",
-   "count": 26
-  },
-  {
-   "name": "Price cut",
-   "count": 19
+   "count": 27
   },
   {
    "name": "Breach",
-   "count": 18
+   "count": 25
+  },
+  {
+   "name": "Price cut",
+   "count": 21
   },
   {
    "name": "Security",
@@ -130,11 +130,11 @@
    "count": 6
   },
   {
-   "name": "Ending soon",
-   "count": 5
+   "name": "Data",
+   "count": 6
   },
   {
-   "name": "Data",
+   "name": "Ending soon",
    "count": 5
   },
   {
@@ -167,11 +167,11 @@
    "id": "ai",
    "label": "AI coding",
    "weekly": false,
-   "days": 25,
-   "items": 138,
+   "days": 26,
+   "items": 144,
    "first": "2026-12-01",
-   "last": "2026-12-25",
-   "md": 25
+   "last": "2026-12-26",
+   "md": 26
   },
   {
    "id": "models",
@@ -187,11 +187,11 @@
    "id": "tech",
    "label": "Tech",
    "weekly": false,
-   "days": 25,
-   "items": 169,
+   "days": 26,
+   "items": 175,
    "first": "2026-12-01",
-   "last": "2026-12-25",
-   "md": 25
+   "last": "2026-12-26",
+   "md": 26
   },
   {
    "id": "finance",
@@ -217,21 +217,21 @@
    "id": "crypto",
    "label": "Crypto",
    "weekly": false,
-   "days": 25,
-   "items": 171,
+   "days": 26,
+   "items": 178,
    "first": "2026-12-01",
-   "last": "2026-12-25",
-   "md": 25
+   "last": "2026-12-26",
+   "md": 26
   },
   {
    "id": "algo",
    "label": "Algo trading",
    "weekly": false,
-   "days": 25,
-   "items": 117,
+   "days": 26,
+   "items": 122,
    "first": "2026-12-01",
-   "last": "2026-12-25",
-   "md": 25
+   "last": "2026-12-26",
+   "md": 26
   },
   {
    "id": "hardware",
@@ -399,6 +399,11 @@
    "date": "2026-12-25",
    "topics": 9,
    "items": 55
+  },
+  {
+   "date": "2026-12-26",
+   "topics": 4,
+   "items": 24
   }
  ],
  "feed": {

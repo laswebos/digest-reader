@@ -1,0 +1,69 @@
+{
+ "topic": "ai",
+ "date": "2026-12-26",
+ "title": "AI coding digest — 26 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-26&topic=ai",
+ "source": "/data/ai/2026-12-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI resets Codex limits twice for the holiday weekend",
+   "section": "",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Thibault Sottiaux of OpenAI confirmed that the Christmas Day limit reset has reached most accounts, and that a second global reset lands by 16:00 PST on 26 December. The extra capacity covers the CLI, the IDE extensions and cloud agent runs. Source: [AICrier, 25 Dec](https://aicrier.com/post/v74eneg1yetuqj9ckidr)."
+  },
+  {
+   "idx": 1,
+   "title": "Copilot CLI ships three patches in a day to fix startup speed",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Versions 1.0.130-7 to 1.0.130-9 came out within 24 hours. They speed up CLI start when the package cache is empty, and tune the default judge for Assisted Permissions so long automatic reviews use fewer AI credits. Source: [GitHub, 25 Dec](https://github.com/datnguyenquy94/news-radar/issues/1497)."
+  },
+  {
+   "idx": 2,
+   "title": "Codex CLI moves to 0.181.0 alphas",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Two alpha builds, 0.181.0-alpha.21 and 0.181.0-alpha.22, came out on 25 December. Nothing in them is stable yet, so keep 0.180.0 for daily work. Source: [Codex CLI release, 25 Dec](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22)."
+  },
+  {
+   "idx": 3,
+   "title": "Orca keeps the top spot: 18,897 stars gained in a week",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The fleet tool for coding agents now has 213,337 stars, up 18,897 in the seven days to 26 December. It runs bots on your own subscriptions and takes orders from Slack and GitHub. Source: [What's Trending, 26 Dec](https://whatstrending.ai/repos/stablyai/orca)."
+  },
+  {
+   "idx": 4,
+   "title": "Flowith cuts its monthly plan from $19.90 to $9.99",
+   "section": "",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "The change was recorded on 25 December. In the same snapshot, the Layer plan went the other way, from $10 to $60 a month. Source: [AgentGid, 25 Dec](https://agentgid.com/charts)."
+  },
+  {
+   "idx": 5,
+   "title": "Claude Code's creator says 95% of his work now runs in Projects and the cloud",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Boris Cherny told an interviewer that he delegates almost everything to Claude Code Projects, runs agents in the cloud and leaves auto mode on. He keeps one thread per task. Source: [ChainCatcher, 24 Dec](https://www.chaincatcher.com/en/article/2315320)."
+  }
+ ]
+}

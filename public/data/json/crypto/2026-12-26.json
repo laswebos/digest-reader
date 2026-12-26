@@ -1,0 +1,79 @@
+{
+ "topic": "crypto",
+ "date": "2026-12-26",
+ "title": "Crypto digest — 26 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-26&topic=crypto",
+ "source": "/data/crypto/2026-12-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin holds near $49,900 after touching $50,705; Ether at $1,589",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin was up 1.4% over 24 hours at $49,907, with a high of $50,705 and a low of $49,100. Ether was up 1.8% at $1,589.23. The Fear and Greed Index read 14, still Extreme Fear. On the 25 December close, Monero rose 6.9% to $410.93 and Bitcoin's market share was 55.8%. Source: [ChainCatcher, 26 Dec](https://www.chaincatcher.com/en/article/2315519); [Basis Desk, 26 Dec](https://basisdesk.news/news/crypto-market-close-december-25-2026)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Coinbase says a deposit bug let thieves take company cash; trackers count $80 million to $86 million",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Coinbase found a bug in its deposit processing on Friday morning and says someone used it to take a small amount of company cash. On-chain trackers counted $80 million to $86 million leaving Coinbase wallets, mostly in USDC and cbBTC, then swapped into ETH and DAI. Coinbase says customer funds were not touched and the bug is fixed. Source: [Cointelegraph, 25 Dec](https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe); [CryptoSlate, 25 Dec](https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Gno.land loses 1 million GNOT in a contract exploit",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Attackers used a hole in the wugnot contract of Gno.land, the project of Cosmos founder Jae Kwon, to take 1 million GNOT from the contract's reserves and sent them to a centralised exchange. GovDAO suspended GNOT transfers and froze the attacker's address. Source: [ChainCatcher, 25 Dec](https://www.chaincatcher.com/en/article/2315508)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Onyx stops 99.85% of a 6 billion XCN exploit, about $29,200 gets out",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Onyx Protocol blocked almost all of an attack that tried to move more than 6 billion XCN through its bridge. About $29,200 reached Ethereum and will be repaid. The bridge, public RPC and staking withdrawals are still suspended. Source: [CryptoNews, 25 Dec](https://cryptonews.com/news/onyx-xcn-exploit-bridge-99-85-contained/)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Lido node operator Launchnodes exits its validators after a security breach",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Launchnodes will stop its Ethereum validators for Lido and move most of the ETH to other operators, which should take about 20 days. An on-chain analysis says validators holding $289 million in Ether stopped doing their duties two days before Lido disclosed the breach. Source: [Cointelegraph, 25 Dec](https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > UAE exchanges must collect tax residence details from 1 January under CARF",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "From 1 January 2027, crypto service providers in the UAE must collect a tax residence declaration from each user. Exchanges will report trades, staking income, airdrops and transfers to personal wallets to the Ministry of Finance under the OECD's Crypto-Asset Reporting Framework. Source: [Dalka Times, 25 Dec](https://www.dalkatimes.com/uae-crypto-platforms-tax-details-january-1); [Inception, 25 Dec](https://blog.incpt.fi/en/uae-to-start-collecting-staking-and-airdrop-data-from-exchanges-in)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > UAE royal-backed investor exits a Trump-linked crypto bank stake",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "An Emirati investor called the \"spy sheikh\" in the media sold his 49% stake in a crypto bank project planned with the Trump family, CNBC reported. The amount and the reasons were not disclosed. Source: [CNBC, 24 Dec](https://cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html)."
+  }
+ ]
+}

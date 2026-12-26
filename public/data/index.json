@@ -1,6 +1,6 @@
 {
- "stamp": "2026-12-25T05:17:16.408Z",
- "generated": "2026-12-25",
+ "stamp": "2026-12-26T05:07:59.608Z",
+ "generated": "2026-12-26",
  "topics": [
   "ai",
   "models",
@@ -295,6 +295,12 @@
    "algo",
    "hardware",
    "ht"
+  ],
+  "2026-12-26": [
+   "ai",
+   "tech",
+   "crypto",
+   "algo"
   ]
  },
  "titles": {
@@ -323,6 +329,7 @@
   "ai/2026-12-23": "AI coding tools digest — 23 Dec 2026",
   "ai/2026-12-24": "AI coding tools digest — 24 Dec 2026",
   "ai/2026-12-25": "AI coding tools digest — 25 Dec 2026",
+  "ai/2026-12-26": "AI coding digest — 26 Dec 2026",
   "models/2026-12-01": "AI models and offers digest — 1 Dec 2026",
   "models/2026-12-02": "AI models and offers digest — 2 Dec 2026",
   "models/2026-12-03": "AI models and offers digest — 3 Dec 2026",
@@ -373,6 +380,7 @@
   "tech/2026-12-23": "Tech news digest — 23 Dec 2026",
   "tech/2026-12-24": "Tech news digest — 24 Dec 2026",
   "tech/2026-12-25": "Tech news digest — 25 Dec 2026",
+  "tech/2026-12-26": "Tech news digest — 26 Dec 2026",
   "finance/2026-12-01": "Finance digest — 1 Dec 2026",
   "finance/2026-12-02": "Finance digest — 2 Dec 2026",
   "finance/2026-12-03": "Finance digest — 3 Dec 2026",
@@ -448,6 +456,7 @@
   "crypto/2026-12-23": "Crypto digest — 23 Dec 2026",
   "crypto/2026-12-24": "Crypto digest — 24 Dec 2026",
   "crypto/2026-12-25": "Crypto digest — 25 Dec 2026",
+  "crypto/2026-12-26": "Crypto digest — 26 Dec 2026",
   "algo/2026-12-01": "Algo trading digest — 1 Dec 2026",
   "algo/2026-12-02": "Algo trading digest — 2 Dec 2026",
   "algo/2026-12-03": "Algo trading digest — 3 Dec 2026",
@@ -473,6 +482,7 @@
   "algo/2026-12-23": "Algo trading digest — 23 Dec 2026",
   "algo/2026-12-24": "Algo trading digest — 24 Dec 2026",
   "algo/2026-12-25": "Algo trading digest — 25 Dec 2026",
+  "algo/2026-12-26": "Algo trading digest — 26 Dec 2026",
   "hardware/2026-12-01": "My hardware digest — 1 Dec 2026",
   "hardware/2026-12-02": "My hardware digest — 2 Dec 2026",
   "hardware/2026-12-03": "My hardware digest — 3 Dec 2026",

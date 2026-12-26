@@ -1,0 +1,69 @@
+{
+ "topic": "tech",
+ "date": "2026-12-26",
+ "title": "Tech news digest — 26 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-26&topic=tech",
+ "source": "/data/tech/2026-12-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Trump says he will sign the chip export bill; China promises to hit back",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Trump told NBC News he will not veto the Export Controls Modernization Act, which passed the House 331 to 0. He had not signed it by 02:00 UTC on 26 December. China's Commerce Ministry said it will \"resolutely take countermeasures\". Source: [CBS News, 24 Dec](https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law); [Tickerline, 26 Dec](https://tickerline.io/us-chip-export-controls-modernization-act-what-it-does)."
+  },
+  {
+   "idx": 1,
+   "title": "A year-old backdoor shipped in the Debian anacron package and in Ubuntu 26.10",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Google found hidden code in anacron versions 2.3-46 to 2.3-53, added in December 2025. It lets a local user run a 4 KB payload as root. Debian fixed it in 2.3-53.1; Kali imported the fix on 25 December, and Ubuntu 26.10 pushed a patch the same day. Debian 13 and Ubuntu LTS are not affected. Source: [BleepingComputer, 25 Dec](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux)."
+  },
+  {
+   "idx": 2,
+   "title": "Payment processor CSG Forte is still down for some customers after a cyberattack",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "CSG Forte, which handles billing for Comcast, Spectrum, Dish and F1 TV, was hit on 16 December. On 25 December, 7 of its 30 services were still degraded and CSG said recovery will run through the holiday weekend. F1 TV stopped new sign-ups and account changes. Source: [The Verge, 25 Dec](https://www.theverge.com/tech/1062711/formula-1-comcast-dish-spectrum-and-other-services-are-experiencing-issues-after-a-payment-processor-was-hacked)."
+  },
+  {
+   "idx": 3,
+   "title": "China is set to ship more than 50,000 humanoid robots, but fewer than 20% do real work",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Research firm Interact Analysis told the Financial Times that fewer than 20% of shipped robots work in factories or logistics; the rest go to shows, schools and research. Nearly 30 humanoid robot makers have closed in two years. Unitree shares are about 30% below their August peak. Source: [Crypto Briefing, 24 Dec, citing the Financial Times](https://cryptobriefing.com/china-humanoid-robots-50000-shipments-few-factory)."
+  },
+  {
+   "idx": 4,
+   "title": "DAZN explores a sale and talks to Disney",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The sports streaming service DAZN is looking at a sale and has held early talks with Disney, Reuters reported. A deal would add live sport to Disney's streaming business. Source: [The Next Web, 25 Dec](https://thenextweb.com/news/dazn-explores-sale-merger-disney-talks)."
+  },
+  {
+   "idx": 5,
+   "title": "North Korean hackers tied to $400 million in crypto theft used US AI tools, WSJ finds",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The group behind the FaceStealer scheme used American AI tools to write malware and to lure targets, the Wall Street Journal reported. The FBI links the group to more than $400 million in stolen crypto. Source: [Wall Street Journal, 25 Dec (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Ftech%2Fcybersecurity%2Fnorth-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b)."
+  }
+ ]
+}
