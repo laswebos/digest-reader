@@ -319,7 +319,15 @@ async function main() {
     calBar.hidden = false;
   }
 
-  renderMonth(new URLSearchParams(location.search).get("month") || newestMonth);
+  // A link to a month with no files falls back to the newest month, and the link drops the stale value.
+  const wantMonth = new URLSearchParams(location.search).get("month") || "";
+  renderMonth(wantMonth || newestMonth);
+  if (wantMonth && wantMonth !== month) {
+    const p = new URLSearchParams(location.search);
+    p.delete("month");
+    const s = p.toString();
+    history.replaceState(null, "", s ? `?${s}` : location.pathname);
+  }
 
   const missing = TOPICS.filter((t) => !perTopic.has(t.id));
   if (missing.length) {
