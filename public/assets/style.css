@@ -54,6 +54,30 @@ h1 { font-size: 24px; margin: 0 0 4px; }
 h2 { font-size: 18px; }
 .lead { color: var(--muted); margin: 0 0 20px; font-size: 15px; }
 
+/* Archive: month picker above the calendars */
+.cal-bar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+  margin: 0 0 14px;
+}
+.cal-bar[hidden] { display: none; }
+.cal-bar #cal-month { flex: 1 1 180px; min-width: 0; font-weight: 600; }
+.cal-bar #cal-hint { flex: 1 1 100%; }
+.cal-step {
+  padding: 6px 12px;
+  font-size: 18px;
+  line-height: 1.1;
+  min-width: 40px;
+}
+.cal-step:disabled { color: var(--muted); cursor: default; opacity: 0.5; }
+.calendar .cal-empty { margin: 0; font-size: 13px; color: var(--muted); }
+
 /* Archive: one mini calendar per digest */
 .calendars {
   display: grid;
@@ -78,15 +102,6 @@ h2 { font-size: 18px; }
   text-transform: none;
   letter-spacing: 0;
   font-weight: 400;
-}
-.cal-month + .cal-month { margin-top: 12px; }
-.cal-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  margin-bottom: 6px;
-  font-size: 13px;
-  color: var(--muted);
 }
 .cal-grid {
   display: grid;

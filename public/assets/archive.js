@@ -17,6 +17,7 @@ function firstWeekday(y, m) {
   return (d + 6) % 7; // Monday first
 }
 
+// One month grid for one topic. The month name sits in the picker above, so the grid starts at the week row.
 function monthCalendar(topic, y, m, dateSet) {
   const cell = [];
   for (let i = 0; i < firstWeekday(y, m); i++) cell.push('<span class="day"></span>');
@@ -29,18 +30,20 @@ function monthCalendar(topic, y, m, dateSet) {
     );
   }
   return `<div class="cal-month">
-    <div class="cal-head"><span>${MONTHS[m - 1]} ${y}</span></div>
     <div class="cal-grid">${DOW.map((d) => `<span class="dow">${d}</span>`).join("")}${cell.join("")}</div>
   </div>`;
 }
 
-// One calendar per month that has files, newest month first. Weekly digests can span months.
-function miniCalendar(topic, dateSet) {
-  const dates = [...dateSet].sort();
-  const months = [...new Set(dates.map((d) => d.slice(0, 7)))].reverse();
-  return `<section class="calendar">
-    <h3>${topicLabel(topic)} <span class="cal-count">${dateSet.size} day${dateSet.size === 1 ? "" : "s"}</span></h3>
-    ${months.map((ym) => monthCalendar(topic, Number(ym.slice(0, 4)), Number(ym.slice(5, 7)), dateSet)).join("")}
+// One calendar for one month. A topic with no issue in that month gets a quiet card.
+function miniCalendar(topic, dateSet, ym) {
+  const count = [...dateSet].filter((d) => d.slice(0, 7) === ym).length;
+  return `<section class="calendar${count ? "" : " is-quiet"}">
+    <h3>${topicLabel(topic)} <span class="cal-count">${count} day${count === 1 ? "" : "s"}</span></h3>
+    ${
+      count
+        ? monthCalendar(topic, Number(ym.slice(0, 4)), Number(ym.slice(5, 7)), dateSet)
+        : `<p class="cal-empty">No issue this month.</p>`
+    }
   </section>`;
 }
 
@@ -252,9 +255,71 @@ async function main() {
     }
   }
 
-  box.innerHTML = TOPICS.filter((t) => perTopic.has(t.id))
-    .map((t) => miniCalendar(t.id, perTopic.get(t.id)))
-    .join("");
+  // Calendar month picker: one month at a time, with the newest month that has issues as the default.
+  const calBar = document.getElementById("cal-bar");
+  const monthSel = document.getElementById("cal-month");
+  const prevBtn = document.getElementById("cal-prev");
+  const nextBtn = document.getElementById("cal-next");
+  const monthHint = document.getElementById("cal-hint");
+  const monthLabel = (ym) => `${MONTHS[Number(ym.slice(5, 7)) - 1]} ${ym.slice(0, 4)}`;
+  const months = [...new Set(allDates.map((d) => d.slice(0, 7)))].sort();
+  const haveMonth = new Set(months);
+  const newestMonth = months[months.length - 1] || "";
+  let month = newestMonth;
+
+  // Every month from the oldest to the newest is in the list. A gap month stays visible and disabled,
+  // so the list grows by itself when older months arrive.
+  if (months.length) {
+    const range = [];
+    let y = Number(months[0].slice(0, 4));
+    let m = Number(months[0].slice(5, 7));
+    const endY = Number(newestMonth.slice(0, 4));
+    const endM = Number(newestMonth.slice(5, 7));
+    while (y < endY || (y === endY && m <= endM)) {
+      range.push(`${y}-${String(m).padStart(2, "0")}`);
+      m += 1;
+      if (m > 12) {
+        m = 1;
+        y += 1;
+      }
+    }
+    monthSel.innerHTML = [...new Set(range.map((ym) => ym.slice(0, 4)))]
+      .map(
+        (year) => `<optgroup label="${year}">${range
+          .filter((ym) => ym.slice(0, 4) === year)
+          .map((ym) =>
+            haveMonth.has(ym)
+              ? `<option value="${ym}">${monthLabel(ym)}</option>`
+              : `<option value="${ym}" disabled>${monthLabel(ym)} — no issues</option>`
+          )
+          .join("")}</optgroup>`
+      )
+      .join("");
+  }
+
+  function renderMonth(ym) {
+    month = haveMonth.has(ym) ? ym : newestMonth;
+    if (!month) return;
+    monthSel.value = month;
+    const prev = months.filter((x) => x < month).pop();
+    const next = months.find((x) => x > month);
+    prevBtn.disabled = !prev;
+    nextBtn.disabled = !next;
+    prevBtn.dataset.month = prev || "";
+    nextBtn.dataset.month = next || "";
+    const known = TOPICS.filter((t) => perTopic.has(t.id));
+    const live = known.filter((t) => [...perTopic.get(t.id)].some((d) => d.slice(0, 7) === month));
+    const quiet = known.filter((t) => !live.includes(t));
+    box.innerHTML =
+      live.map((t) => miniCalendar(t.id, perTopic.get(t.id), month)).join("") +
+      quiet.map((t) => miniCalendar(t.id, perTopic.get(t.id), month)).join("");
+    monthHint.textContent = `${monthLabel(month)}: ${live.length} of ${known.length} topics have an issue.${
+      quiet.length ? ` No issue this month: ${quiet.map((t) => t.label).join(", ")}.` : ""
+    }`;
+    calBar.hidden = false;
+  }
+
+  renderMonth(new URLSearchParams(location.search).get("month") || newestMonth);
 
   const missing = TOPICS.filter((t) => !perTopic.has(t.id));
   if (missing.length) {
@@ -318,7 +383,7 @@ async function main() {
   let current = { hits: [], q: "", topic: "", from: "", to: "", cat: "", section: "", src: "" };
   let timer = null;
 
-  const writeUrl = () => {
+  const writeUrl = (push = false) => {
     const p = new URLSearchParams();
     const q = searchInput.value.trim();
     if (q) p.set("q", q);
@@ -329,9 +394,22 @@ async function main() {
     if (sectionSel.value) p.set("section", sectionSel.value);
     if (srcSel.value) p.set("src", srcSel.value);
     if (!groupBox.checked) p.set("group", "0");
+    if (month && month !== newestMonth) p.set("month", month);
     const s = p.toString();
-    history.replaceState(null, "", s ? `?${s}` : location.pathname);
+    const url = s ? `?${s}` : location.pathname;
+    if (push) history.pushState(null, "", url);
+    else history.replaceState(null, "", url);
   };
+
+  // The chosen month goes in the link, so a month can be shared and Back/Forward steps through months.
+  const stepMonth = (ym, push = false) => {
+    if (!ym || ym === month) return;
+    renderMonth(ym);
+    writeUrl(push);
+  };
+  monthSel.addEventListener("change", () => stepMonth(monthSel.value, true));
+  prevBtn.addEventListener("click", () => stepMonth(prevBtn.dataset.month, true));
+  nextBtn.addEventListener("click", () => stepMonth(nextBtn.dataset.month, true));
 
   const resultCard = (it, words) => `<article class="item">
     <div class="item-head">
@@ -406,6 +484,23 @@ async function main() {
     }
     fillRelated(results);
   };
+
+  // Back/Forward goes back to the month and the filters of that link.
+  window.addEventListener("popstate", () => {
+    const p = new URLSearchParams(location.search);
+    renderMonth(p.get("month") || newestMonth);
+    searchInput.value = p.get("q") || "";
+    const t = p.get("topic") || "";
+    searchTopic.value = TOPICS.some((x) => x.id === t) ? t : "";
+    searchFrom.value = p.get("from") || "";
+    searchTo.value = p.get("to") || "";
+    groupBox.checked = p.get("group") !== "0";
+    if (allItems.length) fillFilters(poolFor(searchTopic.value));
+    catSel.value = p.get("cat") || "";
+    sectionSel.value = p.get("section") || "";
+    srcSel.value = p.get("src") || "";
+    runSearch();
+  });
 
   searchInput.addEventListener("input", () => {
     clearTimeout(timer);
