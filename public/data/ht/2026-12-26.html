@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HT project digest — 26 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>HT project digest — 26 Dec 2026</h1>
+<p>What changed for HT: Binance USDⓈ-M futures, Bybit spot, the WordPress dashboards and the Flutter max-journal. Every item names its source.</p>
+<h3>1. <span class="cat">Breaking change</span> Binance stops deposit and withdrawal support for five tokens on named networks</h3>
+<p>From 25 December Binance no longer supports EUL on BNB Smart Chain, Arbitrum and Base, HYPER, MAV and ZBT on their networks, and ACE on Endurance. A deposit sent over a dropped network is not credited. Source: <a href="https://www.binance.com/en/square/post/402598496610598">Binance Square, 25 Dec</a>.</p>
+<p><em>Why it matters for HT: if any withdrawal route in the dashboards names one of these networks, the transfer will not arrive.</em></p>
+<h3>2. <span class="cat">Security</span> Binance Wallet blocks Butter Network's Router V3 after an approval exploit</h3>
+<p>An attacker used token approvals users had already granted to move assets. Binance Wallet blocked its accounts from the contract and says no user lost assets. The block does not revoke existing approvals. Source: <a href="https://decentronist.com/2026/12/25/binance-wallet-blocks-interactions-with-butter-networks-router-v3-after-attack">Decentronist, 25 Dec</a>.</p>
+<p><em>Why it matters for HT: a wallet that ever approved Router V3 still has that permission and must revoke it itself.</em></p>
+<h3>3. <span class="cat">Releases</span> Binance Wallet sets aside $1 million for bridge losses</h3>
+<p>The Cross-Chain Bridge Protection Program covers users who lose assets when a third-party bridge inside Binance Wallet is exploited. The detailed rules are still to come. Source: <a href="https://dexsheet.com/changes/2026-12-25-binance-wallet-sets-aside-1-million-for-bridge-exploit-losses/">DexSheet, 25 Dec</a>.</p>
+<p><em>Why it matters for HT: it only helps money moved through Binance Wallet, not through the exchange's own bridge.</em></p>
+<h3>4. <span class="cat">Security</span> Two WordPress plugins have CSRF holes fixed on 25 December</h3>
+<p>LeadConnector below 4.0.10 has CVE-2026-157153 and Abandoned Cart Lite for WooCommerce below 7.0.1 has CVE-2026-152469. Both let a request forged by another site act as a logged-in user. Source: <a href="https://cvefeed.io/vuln/detail/CVE-2026-157153">CVE Feed, 25 Dec</a>; <a href="https://w3develops.org/news/posts/2026-12-25-software">w3Develops, 25 Dec</a>.</p>
+<p><em>Why it matters for HT: update both if the dashboards use them; neither is in the default WordPress install.</em></p>
+<h3>5. <span class="cat">Security</span> The Acronis Backup plugin for cPanel is under targeted attack</h3>
+<p>Limited targeted attacks are exploiting the plugin, which is fixed in build 1.9.3.1039. PHP got its December fixes on 17 December, in 8.2.37 through 8.6.1. Source: <a href="https://volyte.com/blog/php-nginx-security-updates-december-2026">Volyte, 26 Dec</a>.</p>
+<p><em>Why it matters for HT: backups on the hosting account are the one item here already being used in attacks.</em></p>
+<h2 class="plain">Notes</h2>
+<p class="note">Source check: Bybit posted no API changelog entry after 24 December, and the VARA register showed no new licence for 25 December.</p>
+</body></html>

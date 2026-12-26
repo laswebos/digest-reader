@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-26T05:07:59.608Z",
+ "stamp": "2026-12-26T05:12:47.999Z",
  "generated": "2026-12-26",
  "topics": [
   "ai",
@@ -298,9 +298,14 @@
   ],
   "2026-12-26": [
    "ai",
+   "models",
    "tech",
+   "finance",
+   "investments",
    "crypto",
-   "algo"
+   "algo",
+   "hardware",
+   "ht"
   ]
  },
  "titles": {
@@ -329,7 +334,7 @@
   "ai/2026-12-23": "AI coding tools digest — 23 Dec 2026",
   "ai/2026-12-24": "AI coding tools digest — 24 Dec 2026",
   "ai/2026-12-25": "AI coding tools digest — 25 Dec 2026",
-  "ai/2026-12-26": "AI coding digest — 26 Dec 2026",
+  "ai/2026-12-26": "AI coding tools digest — 26 Dec 2026",
   "models/2026-12-01": "AI models and offers digest — 1 Dec 2026",
   "models/2026-12-02": "AI models and offers digest — 2 Dec 2026",
   "models/2026-12-03": "AI models and offers digest — 3 Dec 2026",
@@ -355,6 +360,7 @@
   "models/2026-12-23": "AI models and offers digest — 23 Dec 2026",
   "models/2026-12-24": "AI models and offers digest — 24 Dec 2026",
   "models/2026-12-25": "AI models and offers digest — 25 Dec 2026",
+  "models/2026-12-26": "AI models and offers digest — 26 Dec 2026",
   "tech/2026-12-01": "Tech news digest — 1 Dec 2026",
   "tech/2026-12-02": "Tech news digest — 2 Dec 2026",
   "tech/2026-12-03": "Tech news digest — 3 Dec 2026",
@@ -406,6 +412,7 @@
   "finance/2026-12-23": "Finance digest — 23 Dec 2026",
   "finance/2026-12-24": "Finance digest — 24 Dec 2026",
   "finance/2026-12-25": "Finance digest — 25 Dec 2026",
+  "finance/2026-12-26": "Finance digest — 26 Dec 2026",
   "investments/2026-12-01": "Investments digest — 1 Dec 2026",
   "investments/2026-12-02": "Investments digest — 2 Dec 2026",
   "investments/2026-12-03": "Investments digest — 3 Dec 2026",
@@ -431,6 +438,7 @@
   "investments/2026-12-23": "Investments digest — 23 Dec 2026",
   "investments/2026-12-24": "Investments digest — 24 Dec 2026",
   "investments/2026-12-25": "Investments digest — 25 Dec 2026",
+  "investments/2026-12-26": "Investments digest — 26 Dec 2026",
   "crypto/2026-12-01": "Crypto digest — 1 Dec 2026",
   "crypto/2026-12-02": "Crypto digest — 2 Dec 2026",
   "crypto/2026-12-03": "Crypto digest — 3 Dec 2026",
@@ -508,6 +516,7 @@
   "hardware/2026-12-23": "My hardware digest — 23 Dec 2026",
   "hardware/2026-12-24": "My hardware digest — 24 Dec 2026",
   "hardware/2026-12-25": "My hardware digest — 25 Dec 2026",
+  "hardware/2026-12-26": "My hardware digest — 26 Dec 2026",
   "ht/2026-12-01": "HT project digest — 1 Dec 2026",
   "ht/2026-12-02": "HT project digest — 2 Dec 2026",
   "ht/2026-12-03": "HT project digest — 3 Dec 2026",
@@ -533,6 +542,7 @@
   "ht/2026-12-23": "HT project digest — 23 Dec 2026",
   "ht/2026-12-24": "HT project digest — 24 Dec 2026",
   "ht/2026-12-25": "HT project digest — 25 Dec 2026",
+  "ht/2026-12-26": "HT project digest — 26 Dec 2026",
   "launches/2026-12-05": "Startups and product launches digest — 05 Dec 2026",
   "launches/2026-12-12": "Startups and product launches digest — 12 Dec 2026",
   "launches/2026-12-19": "Startups and product launches digest — 19 Dec 2026",

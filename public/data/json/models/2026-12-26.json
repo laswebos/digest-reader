@@ -1,0 +1,79 @@
+{
+ "topic": "models",
+ "date": "2026-12-26",
+ "title": "AI models and offers digest — 26 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-26&topic=models",
+ "source": "/data/models/2026-12-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Ending soon > Mistral 5 Flash and Nano are half price on OpenRouter until 31 December",
+   "section": "Ending soon",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Both models run at 50% off until the end of the month. Flash can build a explorable 3D browser scene from a one-line prompt. Source: [OpenRouter, 25 Dec](https://x.com/OpenRouter/status/2136237446836998519)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Kimi K3.2 Flash lands on OpenRouter at $0.30 in and $1.20 out per million tokens",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Moonshot's first Flash model takes a 1M-token context and reads images and video. It is built for coding, reasoning and agent work. Source: [OpenRouter, 25 Dec](https://openrouter.ai/moonshotai/kimi-k3.2-flash)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > InclusionAI releases Ling 3.3 Flash: 560B parameters, 25B active, MIT weights",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The multimodal mixture-of-experts model has a 1M-token context and scores 41 on the Artificial Analysis index, up from 30 for 3.2 Flash. List price is $0.35 in and $1.40 out per million tokens on third-party platforms. Source: [CodingPlans, 25 Dec](https://codingplans.dev/vendors/inclusionai/)."
+  },
+  {
+   "idx": 3,
+   "title": "Free models and free tiers > Tencent makes Hy4.1 Flash free on OpenCode and WorkBuddy",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Tencent called it a year-end gift to the open-source community. The model went out as open weights a day earlier, so you can also run it yourself. Source: [Tencent, 25 Dec](https://x.com/TencentAI_News/status/2136367879746621931)."
+  },
+  {
+   "idx": 4,
+   "title": "Discounts and price comparisons > Gemma 4 31B output falls 63% to $0.148 per million tokens",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Input fell from $0.20 to $0.089 in the same move. One provider's catalogue compares 22 price moves between 25 and 26 December: 9 cuts and 13 increases. Source: [LLMPrices, 26 Dec](https://llmprices.net/models/google/gemma-4-31b-it)."
+  },
+  {
+   "idx": 5,
+   "title": "Discounts and price comparisons > Kimi K3 goes up 26% and GLM 5.3 input rises more than five times",
+   "section": "Discounts and price comparisons",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Kimi K3 with trusted execution rose from $1.85 to $2.30 input and from $9.50 to $12.00 output. GLM 5.3 input went from $0.077 to $0.45, with output up from $1.55 to $2.00. Source: [LLMPrices, 26 Dec](https://picksbymodel.com/models/moonshotai-kimi-k3-tee/)."
+  },
+  {
+   "idx": 6,
+   "title": "Open and uncensored models, third-party gateways > OrcaRouter sells GLM-5.4 for 25% less than Z.ai",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "The gateway lists the model at $1.05 per million input tokens and $3.30 per million output, against the maker's own price. Source: [LLM Digest, 25 Dec](https://llm-digest.com/story/a4947e6d72cc96af)."
+  }
+ ]
+}
