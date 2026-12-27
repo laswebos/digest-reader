@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-04-23",
+ "title": "Finance digest — 23 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-23&topic=finance",
+ "source": "/data/finance/2026-04-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > S&P 500 touches a record but ends lower as tech sells off",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The S&P 500 hit an intraday record but closed lower along with the Dow and Nasdaq as investors sold tech stocks. Tesla fell after its earnings report. President Trump said a ceasefire in the Iran war could come with no timeline. Source: [MarketWatch, 23 Apr](https://www.marketwatch.com/livecoverage/s-p-500-nasdaq-dow-jones-record-highs-close-donald-trump-cease-fire-iran-war-no-timeline)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > First Abu Dhabi Bank profit tops Dh5 billion as assets pass $400 billion",
+   "section": "MENA",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "First Abu Dhabi Bank reported first-quarter net profit of Dh5.01 billion and operating income of Dh9.34 billion, up 6% year on year. Operating profit rose 5% to Dh7.22 billion. Total assets passed $400 billion for the first time, reaching Dh1.49 trillion. Source: [Khaleej Times, 23 Apr](https://www.khaleejtimes.com/business/finance/first-abu-dhabi-bank-profit-tops-dh5b-as-assets-cross-400b-milestone)."
+  }
+ ]
+}

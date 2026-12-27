@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-04-28",
+ "title": "Finance digest — 28 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-28&topic=finance",
+ "source": "/data/finance/2026-04-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Dow drops a fourth day as concerns about OpenAI hit tech",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Dow ended down for a fourth straight session, and the Nasdaq and S&P 500 fell as concerns about OpenAI weighed on tech stocks. Reports said President Trump was unhappy with Iran's proposal to end the war, adding to caution. Source: [MarketWatch, 28 Apr](https://www.marketwatch.com/livecoverage/s-p-500-nasdaq-dow-jones-donald-trump-unhappy-iran-proposal-end-war)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > UAE to leave OPEC and OPEC+ from 1 May",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The UAE said it will exit OPEC and OPEC+ on 1 May 2026 after a review of its production policy and future capacity. The government said the move serves the national interest and lets it invest faster in domestic energy output. It said the UAE will keep working to meet market needs. Source: [Gulf News, 28 Apr](https://gulfnews.com/business/energy/uae-announces-decision-to-exit-opec-opec-1.500522017)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > UAE targets oil output of 5 million barrels a day by 2027",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Energy Minister Suhail Mohamed Al Mazrouei said the UAE is moving ahead with a plan to raise production capacity to 5 million barrels a day by 2027. He told Al Etihad News Centre that the country wants to remain a responsible producer able to fill supply gaps. The target comes one day after the UAE announced its exit from OPEC and OPEC+. Source: [Gulf News, 28 Apr](https://gulfnews.com/business/energy/uae-targets-5m-bpd-output-after-exit-from-opec-minister-says-1.500522415)."
+  }
+ ]
+}

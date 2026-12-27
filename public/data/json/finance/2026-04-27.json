@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-04-27",
+ "title": "Finance digest — 27 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-27&topic=finance",
+ "source": "/data/finance/2026-04-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Dow falls a third day while S&P 500 and Nasdaq set records",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Dow posted a third straight daily loss, but the S&P 500 and Nasdaq closed at record highs. President Trump was weighing a new proposal from Iran to end the war after canceling a planned round of talks in Islamabad. Source: [MarketWatch, 27 Apr](https://www.marketwatch.com/livecoverage/s-p-500-dow-jones-nasdaq-oil-prices-donald-trump-cancels-envoy-islamabad-peace-talks)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Al Rajhi Capital and S&P Global launch a Saudi construction index",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Al Rajhi Capital and S&P Global launched the Al Rajhi Capital Saudi Construction Index, a high-frequency gauge of business conditions in the sector. It tracks new orders, activity, input costs, supplier delivery times and subcontractor availability. The index also has breakdowns for residential, non-residential and infrastructure work. Source: [Zawya, 27 Apr](https://www.zawya.com/en/projects/construction/al-rajhi-sp-global-launch-new-saudi-construction-index-345969)."
+  }
+ ]
+}

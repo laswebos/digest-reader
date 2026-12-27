@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T09:03:22.205Z",
+ "stamp": "2026-12-27T09:51:52.903Z",
  "check": {
   "dates": [
    "2026-12-22"
@@ -20,7 +20,7 @@
  },
  "summary": {
   "sources": 1134,
-  "items": 9297,
+  "items": 9362,
   "checked": 305,
   "ok": 253,
   "blocked": 45,
@@ -367,6 +367,23 @@
    "health": "ok"
   },
   {
+   "host": "gulfnews.com",
+   "items": 105,
+   "days": 53,
+   "topics": [
+    "finance",
+    "crypto",
+    "review"
+   ],
+   "last": "2026-12-25",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
+   "health": "ok"
+  },
+  {
    "host": "worldtech.news",
    "items": 91,
    "days": 11,
@@ -419,23 +436,6 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T10:57:29.515Z",
    "health": "broken"
-  },
-  {
-   "host": "gulfnews.com",
-   "items": 77,
-   "days": 29,
-   "topics": [
-    "finance",
-    "crypto",
-    "review"
-   ],
-   "last": "2026-12-25",
-   "checked": 1,
-   "ok": 1,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-21T13:32:35.224Z",
-   "health": "ok"
   },
   {
    "host": "theguardian.com",
@@ -655,6 +655,25 @@
    "health": "ok"
   },
   {
+   "host": "khaleejtimes.com",
+   "items": 42,
+   "days": 24,
+   "topics": [
+    "finance",
+    "investments",
+    "crypto",
+    "ht",
+    "review"
+   ],
+   "last": "2026-09-06",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "laraontheblock.com",
    "items": 41,
    "days": 21,
@@ -722,25 +741,6 @@
    "blocked": 0,
    "checkedAt": "2026-12-21T13:32:35.224Z",
    "health": "ok"
-  },
-  {
-   "host": "khaleejtimes.com",
-   "items": 35,
-   "days": 17,
-   "topics": [
-    "finance",
-    "investments",
-    "crypto",
-    "ht",
-    "review"
-   ],
-   "last": "2026-09-06",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
   },
   {
    "host": "wired.com",
@@ -826,6 +826,26 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T10:57:29.515Z",
    "health": "ok"
+  },
+  {
+   "host": "marketwatch.com",
+   "items": 27,
+   "days": 24,
+   "topics": [
+    "ai",
+    "models",
+    "tech",
+    "finance",
+    "investments",
+    "review"
+   ],
+   "last": "2026-06-21",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
   },
   {
    "host": "tesseract.dev",
@@ -1127,6 +1147,22 @@
    "health": "ok"
   },
   {
+   "host": "aljazeera.com",
+   "items": 16,
+   "days": 16,
+   "topics": [
+    "tech",
+    "finance"
+   ],
+   "last": "2026-12-13",
+   "checked": 2,
+   "ok": 2,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T09:00:45.301Z",
+   "health": "ok"
+  },
+  {
    "host": "live.euronext.com",
    "items": 16,
    "days": 14,
@@ -1285,25 +1321,6 @@
     "review"
    ],
    "last": "2026-06-28",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
-  },
-  {
-   "host": "marketwatch.com",
-   "items": 12,
-   "days": 9,
-   "topics": [
-    "ai",
-    "models",
-    "tech",
-    "investments",
-    "review"
-   ],
-   "last": "2026-06-21",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -3765,22 +3782,6 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
-  },
-  {
-   "host": "aljazeera.com",
-   "items": 2,
-   "days": 2,
-   "topics": [
-    "tech",
-    "finance"
-   ],
-   "last": "2026-12-13",
-   "checked": 2,
-   "ok": 2,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T09:00:45.301Z",
-   "health": "ok"
   },
   {
    "host": "alphaarchitect.com",
@@ -8074,6 +8075,21 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
+  },
+  {
+   "host": "zawya.com",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "finance"
+   ],
+   "last": "2026-11-14",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
+   "health": "ok"
   },
   {
    "host": "zerocap.com",
@@ -17525,21 +17541,6 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
-  },
-  {
-   "host": "zawya.com",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "finance"
-   ],
-   "last": "2026-11-14",
-   "checked": 1,
-   "ok": 1,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-21T13:32:35.224Z",
-   "health": "ok"
   },
   {
    "host": "zdnet.com",

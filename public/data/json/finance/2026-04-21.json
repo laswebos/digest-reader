@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-04-21",
+ "title": "Finance digest — 21 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-21&topic=finance",
+ "source": "/data/finance/2026-04-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Stocks fall as Trump extends the ceasefire but peace talks stall",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Dow fell nearly 300 points, and the S&P 500 and Nasdaq also closed lower on doubts about the next round of U.S.-Iran peace talks. President Trump did extend the ceasefire. Kevin Warsh, the nominee to lead the Fed, testified to the Senate the same day. Source: [MarketWatch, 21 Apr](https://www.marketwatch.com/livecoverage/s-p-500-dow-jones-nasdaq-iran-war-peace-talks-pakistan-islamabad)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > DIFC plans to become the first AI-native financial centre",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Dubai International Financial Centre said it will build artificial intelligence into its legal frameworks, regulation, talent systems and infrastructure. The Native AI programme is expected to bring $3.5 billion in economic benefits and about 25,000 jobs. Chief executive Arif Amiri said the plan is not about small AI trials but about embedding AI across the centre. Source: [Gulf News, 21 Apr](https://gulfnews.com/business/banking/difc-targets-25000-jobs-in-bid-to-become-worlds-first-ai-native-financial-centre-1.500513943)."
+  }
+ ]
+}

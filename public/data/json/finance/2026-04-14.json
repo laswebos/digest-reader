@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-04-14",
+ "title": "Finance digest — 14 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-14&topic=finance",
+ "source": "/data/finance/2026-04-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Wholesale inflation hits a three-year high",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "U.S. producer prices jumped 0.5% in March, the fourth big rise in a row. The annual rate reached 4%, the highest in three years, and economists expect more increases as war-related energy costs spread through the supply chain. Source: [MarketWatch, 14 Apr](https://www.marketwatch.com/story/wholesale-inflation-jumps-to-highest-level-in-three-years-b48ed28b)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Saudi Arabia brings a new financial control law into force",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Saudi Arabia's new Financial Control Law took effect, replacing the old Financial Representatives Law. The rules widen oversight of public spending and bring digital and self-audit systems into government finance. The Council of Ministers said the law supports Vision 2030 goals for transparency and efficiency. Source: [Gulf News, 14 Apr](https://gulfnews.com/business/markets/saudi-arabia-enforces-new-financial-control-law-across-public-sector-1.500506468)."
+  }
+ ]
+}
