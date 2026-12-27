@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-05-19",
+ "title": "AI models and offers digest — 19 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-19&topic=models",
+ "source": "/data/models/2026-05-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Gemini 3.5 Flash becomes the default agent model",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google opened I/O with 3.5 Flash, priced at $1.50 per million input tokens and $9 for output with a 1M-token context. It scores 76.2% on Terminal-Bench 2.1, 55.1% on SWE-Bench Pro and 83.6% on MCP Atlas, all above Gemini 3.1 Pro. It is free in the Gemini app, AI Studio and Antigravity within a compute limit, and 3.5 Pro is due in June. Source: [Google, 19 May](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/)."
+  },
+  {
+   "idx": 1,
+   "title": "Credits, trials, student and startup programs > Google adds a $100 AI Ultra plan and cuts the top tier",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "The new $100 plan gives five times the tokens of the $20 Pro plan, and the old $250 Ultra plan drops to $200 for twenty times Pro. Google also merged the separate Flash and Pro quotas into one limit that draws down at API prices. AI credits leave the base plans, and Ultra users get $100 in bonus credits until 25 May. Source: [Google Antigravity, 19 May](https://antigravity.google/blog/changes-to-antigravity-plans)."
+  }
+ ]
+}

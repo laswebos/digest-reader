@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-05-02",
+ "title": "AI coding digest — 2 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-02&topic=ai",
+ "source": "/data/ai/2026-05-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenCode ships two patches in one day",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenCode published 1.14.32 and 1.14.33 within hours of each other on 2 May. They were the first of 35 stable releases the project made in May, the busiest schedule of any agent tracked. Both are bug-fix builds, not feature drops. Source: [GitHub, 2 May](https://github.com/anomalyco/opencode/releases/tag/v1.14.33)."
+  }
+ ]
+}

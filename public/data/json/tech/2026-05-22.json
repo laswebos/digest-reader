@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-05-22",
+ "title": "Tech news digest — 22 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-22&topic=tech",
+ "source": "/data/tech/2026-05-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Google appeals the ruling that it is a search monopolist",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Google asked a federal appeals court to overturn the finding that it broke antitrust law in search. It also wants to remove the order to share some data with rivals. The appeal keeps the case alive for another year. Source: [New York Times, 22 May](https://smry.ai/proxy?url=https%3A%2F%2Fwww.nytimes.com%2F2026%2F05%2F22%2Ftechnology%2Fgoogle-appeals-search-case.html)."
+  },
+  {
+   "idx": 1,
+   "title": "AMD asks Taiwan partners for more CPU capacity",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Chief executive Lisa Su said demand for CPUs is outstripping supply as agentic AI raises processor use. AMD is working with Taiwanese partners to add capacity every quarter and much more in 2027. China is about 20% of AMD's revenue. Source: [Reuters, 22 May](https://www.reuters.com/world/asia-pacific/amd-asking-partners-ramp-up-production-ceo-says-2026-05-22)."
+  },
+  {
+   "idx": 2,
+   "title": "Musk loses his suit against OpenAI",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "A jury rejected Elon Musk's claims over OpenAI's shift to a capped-profit structure. The verdict removes a legal cloud over the company's plans. Musk's xAI remains a competitor in the same market. Source: [TechTarget, 22 May](https://www.techtarget.com/news/Weekly-tech-news-Musk-lawsuit-verdict-Anthropic-acquisition-Meta-layoffs-and-billions-for-quantum/846537)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-05-10",
+ "title": "AI coding digest — 10 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-10&topic=ai",
+ "source": "/data/ai/2026-05-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Qwen Code 0.15.10 adds 20 changes on a Sunday",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Qwen Code shipped 0.15.10 with 20 notes, one of only a few Sunday builds in May. The project made nine stable releases that month and logged 101 additions against 112 fixes. OpenCode also patched twice that day. Source: [Tesseract AI, 10 May](https://tesseract.dev/reports/coding-agents/qwen-code/0.15.10/)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenCode 1.14.45 keeps the daily patch rhythm",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenCode's 1.14.45 was one of two builds on 10 May and part of a run of 35 releases in the month. The project ships most days and rarely batches changes into a large release. Its versions moved from 1.14.31 to 1.15.13 between 1 May and 30 May. Source: [GitHub, 10 May](https://github.com/anomalyco/opencode/releases/tag/v1.14.45)."
+  }
+ ]
+}

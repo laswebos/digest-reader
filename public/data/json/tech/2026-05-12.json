@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-05-12",
+ "title": "Tech news digest — 12 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-12&topic=tech",
+ "source": "/data/tech/2026-05-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Google previews Android 17 AI features before Apple's Siri update",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google showed a set of Android 17 features built around Gemini weeks before Apple is due to announce its own iOS changes. The timing puts the two phone platforms on a collision course over assistant features. Details will come with the full release later in the year. Source: [Bloomberg, 12 May](https://www.bloomberg.com/news/articles/2026-05-12/google-unveils-android-ai-updates-ahead-of-apple-s-siri-revamp)."
+  },
+  {
+   "idx": 1,
+   "title": "Foxconn confirms an attack after a gang claims Apple and Nvidia files",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Foxconn confirmed a cyber attack after the Nitrogen group said it stole data linked to Apple and Nvidia projects. The case points at the supply chain, where one contractor holds designs from several customers. Foxconn did not confirm the contents of the stolen files. Source: [The Register, 12 May](https://www.theregister.com/cyber-crime/2026/05/12/foxconn-confirms-cyberattack-after-nitrogen-claims-apple-nvidia-data-theft/5239144)."
+  }
+ ]
+}

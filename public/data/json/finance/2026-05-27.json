@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-05-27",
+ "title": "Finance digest — 27 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-27&topic=finance",
+ "source": "/data/finance/2026-05-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Snowflake signs a $6 billion AWS agreement",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "The five-year deal centres on AWS's Arm-based Graviton processors. CPU demand is rising as agents take on routine work. Snowflake also gains access to AWS AI chip capacity. Source: [Reuters, 27 May](https://www.reuters.com/business/retail-consumer/snowflake-signs-6-billion-deal-with-aws-tied-ai-infrastructure-2026-05-27)."
+  },
+  {
+   "idx": 1,
+   "title": "World > ECB warns banks on AI-era cyber risk",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Vice-president Luis de Guindos said banks must understand what new models can do to software flaws. He called for more spending and faster patching. The warning followed attacks that used AI to find holes. Source: [Reuters, 27 May](https://www.reuters.com/legal/litigation/euro-zone-banks-need-tighter-cyber-security-amid-ai-risk-ecb-says-2026-05-27)."
+  }
+ ]
+}

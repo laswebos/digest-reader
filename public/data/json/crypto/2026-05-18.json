@@ -1,0 +1,19 @@
+{
+ "topic": "crypto",
+ "date": "2026-05-18",
+ "title": "Crypto digest — 18 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-18&topic=crypto",
+ "source": "/data/crypto/2026-05-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "MENA > ADI Chain adds a tokenisation stack for ADGM securities",
+   "section": "MENA",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "ADI Foundation and SettleMint built a system that creates, records and services tokenised securities on ADI Chain. SettleMint supplies an ERC-3643 implementation and ADI the settlement ledger. The partners say the setup fits the ADGM rulebook. Source: [EIN Presswire, 18 May](https://www.einpresswire.com/article/913399868/adi-foundation-and-settlemint-bring-capital-markets-tokenization-to-the-uae)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-05-07",
+ "title": "AI models and offers digest — 7 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-07&topic=models",
+ "source": "/data/models/2026-05-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > OpenAI adds three voice models to the API",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "GPT-Realtime-2 is the first voice model with GPT-5-class reasoning, so it can take harder requests and keep context across a long call. GPT-Realtime-Translate converts 70+ input languages into 13 output languages, and GPT-Realtime-Whisper streams speech to text. Prices are $32 per million audio input tokens and $64 for output, or $0.034 and $0.017 per minute for the other two. Source: [OpenAI, 7 May](https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api)."
+  }
+ ]
+}

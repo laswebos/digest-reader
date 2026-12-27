@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-05-07",
+ "title": "HT project digest — 7 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-07&topic=ht",
+ "source": "/data/ht/2026-05-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "PHP ships security releases for all supported branches",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "PHP 8.2.31, 8.3.31, 8.4.21 and 8.5.6 came out on 7 May as security releases. The advisories cover SQL injection, cross-site scripting and remote denial of service. What it means for HT: check the PHP version on the WordPress dashboards and the hedgenow.ai and triority.tech hosts, then move to the matching build. Source: [PHP, 7 May](https://github.com/php/php-src/releases/tag/php-8.4.21)."
+  }
+ ]
+}

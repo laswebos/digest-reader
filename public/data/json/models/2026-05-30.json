@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-05-30",
+ "title": "AI models and offers digest — 30 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-30&topic=models",
+ "source": "/data/models/2026-05-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Grok Build 0.1 opens on the xAI API for $1 per million tokens",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "xAI put the model behind its terminal agent into public beta on the API at $1 per million input tokens and $2 per million output. It has a 256K context and is tuned for agentic coding loops. It is the same model that drives Grok Build. Source: [xAI on X, 30 May](https://x.com/xai/status/2060392249402552457)."
+  }
+ ]
+}

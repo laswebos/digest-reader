@@ -1,0 +1,19 @@
+{
+ "topic": "tech",
+ "date": "2026-05-15",
+ "title": "Tech news digest — 15 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-15&topic=tech",
+ "source": "/data/tech/2026-05-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Arm faces an FTC antitrust probe over licensing",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The US Federal Trade Commission is investigating whether Arm breaks competition law in how it licenses chip designs. Investigators are looking at whether Arm degrades licences for CPU blueprints while building its own chips. Arm has not commented on the confidential probe. Source: [Bloomberg, 15 May](https://www.bloomberg.com/news/articles/2026-05-15/arm-holdings-said-to-face-us-antitrust-probe-over-chip-tech)."
+  }
+ ]
+}

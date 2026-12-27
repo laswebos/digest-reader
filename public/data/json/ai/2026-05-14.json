@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-05-14",
+ "title": "AI coding digest — 14 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-14&topic=ai",
+ "source": "/data/ai/2026-05-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex comes to the ChatGPT phone app",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI put Codex into the ChatGPT mobile app in preview. The phone connects to a laptop, a Mac mini or a managed environment and shows live threads, approvals and plugins. Users can review output, approve changes and start tasks away from the desk. Source: [OpenAI, 14 May](https://openai.com/index/work-with-codex-from-anywhere)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.142 adds 24 changes",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The 14 May build followed the record batch by one day with 24 notes. Anthropic's changelog pattern that week was one build a day. The pace matched OpenAI's Codex CLI, which shipped twice in the same window. Source: [Tesseract AI, 14 May](https://tesseract.dev/reports/coding-agents/claude-code/2.1.142/)."
+  }
+ ]
+}

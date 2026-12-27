@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-05-24",
+ "title": "Algo trading digest — 24 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-24&topic=algo",
+ "source": "/data/algo/2026-05-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Risk-sensitive market making with an entropy term that still converges",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Tenghan Zhong studies a dealer with finite inventory under exponential utility and inventory penalties. The paper builds a discrete entropy-regularised Bellman operator that applies the log-sum-exp to certainty-equivalent scores, not to a risk-neutral reward. It proves uniform convergence to the continuous-time value at a stated rate. Source: [arXiv, 24 May](https://arxiv.org/abs/2605.24878)."
+  }
+ ]
+}

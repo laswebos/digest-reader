@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-05-13",
+ "title": "HT project digest — 13 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-13&topic=ht",
+ "source": "/data/ht/2026-05-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance rejects a position-mode change when the coin-margined side is open",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The USDⓈ-M endpoint POST /fapi/v1/positionSide/dual now syncs the coin-margined account too. If that account holds any open position or order, the call fails with error -4531. Binance says the code is temporary and goes away when coin-margined futures enter Guard. What it means for HT: the mode switch in the dashboard must handle -4531 and tell the user to close the other side first. Source: [Binance, 13 May](https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log)."
+  }
+ ]
+}

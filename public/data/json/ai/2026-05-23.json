@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-05-23",
+ "title": "AI coding digest — 23 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-23&topic=ai",
+ "source": "/data/ai/2026-05-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Qwen Code 0.16.1 fixes the 0.16 line",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The 23 May patch carried ten changes, mostly repairs to the large 0.16.0 build two days earlier. Qwen Code's own notes for the week describe a parallel-agent panel and memory on by default in 0.16.2. The project ended May at 0.17.0. Source: [Tesseract AI, 23 May](https://tesseract.dev/reports/coding-agents/qwen-code/0.16.1/)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenCode 1.15.10 is one of nine builds in three days",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenCode published 1.15.8 to 1.15.10 between 22 and 23 May. The project made 35 stable releases in May, more than any other agent tracked. Most are small repairs pushed the day they are written. Source: [GitHub, 23 May](https://github.com/anomalyco/opencode/releases/tag/v1.15.10)."
+  }
+ ]
+}

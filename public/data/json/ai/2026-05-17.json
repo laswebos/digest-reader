@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-05-17",
+ "title": "AI coding digest — 17 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-17&topic=ai",
+ "source": "/data/ai/2026-05-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenCode 1.15.4 fixes LSP and file-watcher routing",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 1.15.4 repaired project-scoped events so file watchers and update notices reach the right instance. Custom LSP servers now send refresh events after they start. Background subagent instructions stay hidden unless the experimental mode is on. Source: [GitHub, 17 May](https://github.com/anomalyco/opencode/releases/tag/v1.15.4)."
+  }
+ ]
+}

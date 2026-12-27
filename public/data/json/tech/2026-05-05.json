@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-05-05",
+ "title": "Tech news digest — 5 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-05&topic=tech",
+ "source": "/data/tech/2026-05-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AMD starts 2026 with a 38% revenue jump",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "AMD reported $10.3 billion of revenue for the first quarter, up 38% from a year earlier, with net income of $1.4 billion. Data centre sales reached $5.8 billion, 57% higher, on EPYC processors and Instinct GPUs. Gross margin came in at 53%. Source: [AMD, 5 May](https://ir.amd.com/news-events/press-releases/detail/1284/amd-reports-first-quarter-2026-financial-results)."
+  },
+  {
+   "idx": 1,
+   "title": "US test lab signs pre-release deals with three AI labs",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Center for AI Standards and Innovation at NIST agreed with Google DeepMind, Microsoft and xAI to test frontier models before release. The deals let the government run national-security evaluations, and labs may remove safeguards for those tests. CAISI says it has completed more than 40 such reviews. Source: [Bloomberg, 5 May](https://www.bloomberg.com/news/articles/2026-05-05/ai-firms-agree-to-give-us-early-access-to-evaluate-their-models)."
+  },
+  {
+   "idx": 2,
+   "title": "PayPal cuts about a fifth of its staff",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "PayPal is removing 4,760 jobs, about 20% of its workforce, after a fall in profit. The company put the move as a cost programme rather than a product change. It was the largest tech layoff of the first week of May. Source: [Quartz, 6 May](http://qz.com/paypal-layoffs-ceo-turnaround-cost-cutting-050626)."
+  }
+ ]
+}

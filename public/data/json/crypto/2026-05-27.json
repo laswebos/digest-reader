@@ -1,0 +1,19 @@
+{
+ "topic": "crypto",
+ "date": "2026-05-27",
+ "title": "Crypto digest — 27 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-27&topic=crypto",
+ "source": "/data/crypto/2026-05-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > XRP Ledger validators must update for a 27 May amendment",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Version 3.1.3 carries the fixCleanup3_1_3 amendment, which was set to activate on 27 May. Nodes on older software can be blocked from amendments and lose normal transaction processing. The fix covers expired NFT offers, permissioned domains, vault withdrawals and loan accounting. Source: [crypto.news, 18 May](https://crypto.news/xrpl-validators-face-may-27-deadline-as-upgrade-nears-activation)."
+  }
+ ]
+}

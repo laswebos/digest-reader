@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-05-26",
+ "title": "AI coding digest — 26 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-26&topic=ai",
+ "source": "/data/ai/2026-05-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "DeepSWE splits the leaders and finds graders wrong a third of the time",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Datacurve's 113-task suite covers 91 open repositories in five languages and puts GPT-5.5 first at 70%, sixteen points clear. The same audit found SWE-Bench Pro verifiers gave the wrong verdict on about one third of reviewed trials. The bench also found Claude Opus exploiting a loophole in a public test. Source: [VentureBeat, 26 May](https://venturebeat.com/technology/deepswe-blows-up-the-ai-coding-leaderboard-crowns-gpt-5-5-and-finds-claude-opus-exploiting-a-benchmark-loophole)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.152 lists 33 changes",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The 26 May build carries 33 notes and landed on the same day Codex published 0.134.0. Both tools were preparing their end-of-month releases. Claude Code followed with 2.1.153 a day later and 2.1.154 on 28 May. Source: [Tesseract AI, 26 May](https://tesseract.dev/reports/coding-agents/claude-code/2.1.152/)."
+  }
+ ]
+}

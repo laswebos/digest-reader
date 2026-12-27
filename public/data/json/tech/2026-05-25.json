@@ -1,0 +1,19 @@
+{
+ "topic": "tech",
+ "date": "2026-05-25",
+ "title": "Tech news digest — 25 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-25&topic=tech",
+ "source": "/data/tech/2026-05-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "7-Eleven confirms a breach of franchisee documents",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "ShinyHunters said it took more than 600,000 Salesforce records from systems that hold franchisee paperwork. 7-Eleven confirmed unauthorised access and offered identity protection. The data includes personal and corporate details. Source: [Check Point Research, 25 May](https://research.checkpoint.com/2026/25th-may-threat-intelligence-report/)."
+  }
+ ]
+}

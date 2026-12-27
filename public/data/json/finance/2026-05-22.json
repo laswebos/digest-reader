@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-05-22",
+ "title": "Finance digest — 22 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-22&topic=finance",
+ "source": "/data/finance/2026-05-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Jury rejects Musk's claims against OpenAI",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The verdict ends a case that questioned OpenAI's move to a capped-profit structure. It removes a legal risk before the company's next funding round. Musk's xAI remains a rival in the same market. Source: [TechTarget, 22 May](https://www.techtarget.com/news/Weekly-tech-news-Musk-lawsuit-verdict-Anthropic-acquisition-Meta-layoffs-and-billions-for-quantum/846537)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Google appeals the search monopoly ruling",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Google asked a federal appeals court to reverse the finding that it broke antitrust law in search. It also challenged the order to share data with rivals. The appeal keeps the remedy on hold. Source: [New York Times, 22 May](https://smry.ai/proxy?url=https%3A%2F%2Fwww.nytimes.com%2F2026%2F05%2F22%2Ftechnology%2Fgoogle-appeals-search-case.html)."
+  }
+ ]
+}

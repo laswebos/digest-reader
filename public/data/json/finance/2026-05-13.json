@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-05-13",
+ "title": "Finance digest — 13 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-13&topic=finance",
+ "source": "/data/finance/2026-05-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Cerebras prices its IPO at $185 a share",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "The chipmaker sold 30 million shares to raise about $5.55 billion, with an option for 4.5 million more. Trading under CBRS began on Nasdaq on 14 May. It is the largest AI hardware listing of the year. Source: [Cerebras, 13 May](https://investors.cerebras.ai/news-releases/news-release-details/cerebras-systems-announces-pricing-initial-public-offering)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Cisco removes about 4,000 roles",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "The cut is roughly 5% of the workforce and comes with a new operating model. Cisco is moving spending toward AI and security products. It kept its dividend and buyback plans. Source: [Cisco, 13 May](https://blogs.cisco.com/news/our-path-forward)."
+  },
+  {
+   "idx": 2,
+   "title": "World > OPEC reports a $108.79 April basket",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The OPEC reference basket averaged $108.79 a barrel in April, down $7.57 from March. Brent averaged $102.46 and WTI $98.67, both higher over the month. Oman crude fell $20.65 to $103.91. Source: [OPEC, 13 May](https://www.opec.org/assets/assetdb/momr-may-2026.pdf)."
+  }
+ ]
+}

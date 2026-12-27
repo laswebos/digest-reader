@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-05-28",
+ "title": "AI models and offers digest — 28 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-28&topic=models",
+ "source": "/data/models/2026-05-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Opus 4.8 keeps the price and adds an honesty push",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Claude Opus 4.8 keeps the $5 and $25 per million token rates of 4.7 and adds a 1M-token context with 128K output. It scores 69.2% on SWE-bench Pro, up from 64.3%, and 57.9% on Humanity's Last Exam with tools. Anthropic says it misses hidden bugs in its own code four times less often. Source: [Anthropic, 28 May](https://www.anthropic.com/news/claude-opus-4-8)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > JetBrains opens Mellum2 for code completion",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Mellum2 12B-A2.5B comes in thinking and instruct builds under an open licence. JetBrains trained it for coding inside its tools, where a small local model cuts latency and keeps code on the machine. The weights are on Hugging Face. Source: [BenchLM, 28 May](https://benchlm.ai/models/mellum2-12b-a2-5b-thinking)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Liquid AI's LFM2.5 runs an 8B model on one billion active parameters",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "LFM2.5-8B-A1B uses a mixture-of-experts design with 8B total and 1B active parameters and a 32K context. It targets laptops and small servers where memory is tight. Liquid AI published the weights for free. Source: [BenchLM, 28 May](https://benchlm.ai/models/lfm2-5-8b-a1b)."
+  }
+ ]
+}

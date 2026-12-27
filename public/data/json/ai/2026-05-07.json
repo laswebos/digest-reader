@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-05-07",
+ "title": "AI coding digest — 7 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-07&topic=ai",
+ "source": "/data/ai/2026-05-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex CLI 0.129.0 starts a seven-release month",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI published Codex CLI 0.129.0 on 7 May, the first of seven stable command-line builds in May. The same month brought Goal Mode to the app and three CLI releases in four days. Codex ended May at 0.135.0. Source: [GitHub, 7 May](https://github.com/openai/codex/releases/tag/rust-v0.129.0)."
+  },
+  {
+   "idx": 1,
+   "title": "Copilot's Rubber Duck now works both ways across model families",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The second-opinion agent in Copilot CLI can now call a Claude critic when the session runs on a GPT model. For Claude sessions GitHub moved the reviewer to GPT-5.5. The feature stays behind /experimental and is meant to catch design faults and cross-file conflicts. Source: [GitHub, 7 May](https://github.blog/changelog/2026-05-07-rubber-duck-in-github-copilot-cli-now-supports-more-models)."
+  },
+  {
+   "idx": 2,
+   "title": "Qwen Code 0.15.7 lands 56 changes",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The open-source Qwen Code agent shipped 0.15.7 with 56 notes, its heaviest build of the first half of May. It was followed the same day by 0.15.8. Qwen Code went on to add Qwen3.6 support in 0.16.0 on 21 May. Source: [Tesseract AI, 7 May](https://tesseract.dev/reports/coding-agents/qwen-code/0.15.7/)."
+  }
+ ]
+}

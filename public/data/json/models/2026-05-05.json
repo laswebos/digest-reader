@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-05-05",
+ "title": "AI models and offers digest — 5 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-05&topic=models",
+ "source": "/data/models/2026-05-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Grok 4.3 goes live with a 1M-token window",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "xAI put Grok 4.3 on its API at $1.25 per million input tokens and $2.50 per million output. The model takes a 1M-token context and xAI says it leads two Artificial Analysis boards for tool calling and instruction following. It also ranks first on Vals AI tests for case law and corporate finance. Source: [SpaceXAI on X, 5 May](https://x.com/SpaceXSI/status/2051703217697010103)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > GPT-5.5 Instant reaches Microsoft Foundry as GPT-chat-latest",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The chat model, built on GPT-5.4 and GPT-5.3-chat, is now sold in Foundry with better factual accuracy and tool calling. Pricing is $5 per million input tokens, $0.50 for cached input and $30 for output. It is a chat model, so it does not replace the coding models in Codex. Source: [Microsoft, 5 May](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-openais-newest-chat-model-in-microsoft-foundry/4516848)."
+  }
+ ]
+}

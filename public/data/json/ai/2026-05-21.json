@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-05-21",
+ "title": "AI coding digest — 21 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-21&topic=ai",
+ "source": "/data/ai/2026-05-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Qwen Code 0.16.0 brings Qwen3.6 and 106 changes",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The 21 May release is Qwen Code's largest of the month and the first to name Qwen3.6. The project logged 101 additions and 112 fixes across May. Nine stable builds took it from 0.15.7 to 0.17.0. Source: [Tesseract AI, 21 May](https://tesseract.dev/reports/coding-agents/qwen-code/0.16.0/)."
+  },
+  {
+   "idx": 1,
+   "title": "Codex app adds Appshots and remote computer use",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "App release 26.519 lets Codex watch and drive a locked Mac desktop from a remote session. Appshots capture an app window as context, and Business plans can share plugins through a marketplace. Goal Mode stopped being a preview in the same build. Source: [Authority AI Tools, 21 May](https://authorityaitools.com/blog/openai-codex-may-2026-cli-0131-0133-appshots-goal-mode)."
+  },
+  {
+   "idx": 2,
+   "title": "Codex iOS gets turn alerts and /fork",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The first week of Codex in ChatGPT brought push alerts when a task finishes or asks for input. OpenAI fixed a sign-in bug that hit accounts using Sign in with Apple. It also added /fork and said /side was coming. Source: [9to5Mac, 21 May](https://9to5mac.com/2026/05/21/openai-improves-codex-ios-experience-with-turn-completion-alerts-new-commands-more)."
+  }
+ ]
+}

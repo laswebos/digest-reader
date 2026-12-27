@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-05-12",
+ "title": "Crypto digest — 12 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-12&topic=crypto",
+ "source": "/data/crypto/2026-05-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > CleanSpark loses $378 million as mining margins turn negative",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The miner posted a net loss of $378.3 million for the quarter to 31 March, against $138.8 million a year before. Revenue fell 25% to $136.4 million even as the firm doubled the power it has under contract. Shares fell more than 9% before the open, and the company is shifting sites toward AI and high-performance computing. Source: [CoinDesk, 12 May](https://www.coindesk.com/business/2026/05/12/cleanspark-s-stocks-slides-9-as-firm-reports-usd378-3-million-quarterly-loss)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Solana's Alpenglow consensus goes live for community testing",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Anza put the new consensus code on a public test cluster so outside validators can run it. Alpenglow replaces TowerBFT and Proof-of-History with Votor and Rotor and aims to cut finality from about 12.8 seconds to around 150 milliseconds. Mainnet is possible next quarter if the tests hold. Source: [Unchained, 12 May](https://unchainedcrypto.com/solanas-alpenglow-goes-live-for-community-testing-as-mainnet-target-moves-to-next-quarter)."
+  }
+ ]
+}

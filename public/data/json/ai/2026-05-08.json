@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-05-08",
+ "title": "AI coding digest — 8 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-08&topic=ai",
+ "source": "/data/ai/2026-05-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.136 carries 52 changes",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The 8 May build is the second-largest Claude Code batch of the month. Anthropic shipped 27 stable Claude Code releases in May and listed 404 fixes across them. Most of those notes are repairs to existing commands rather than new features. Source: [Tesseract AI, 8 May](https://tesseract.dev/reports/coding-agents/claude-code/2.1.136/)."
+  }
+ ]
+}

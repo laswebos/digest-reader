@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-05-06",
+ "title": "AI coding digest — 6 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-06&topic=ai",
+ "source": "/data/ai/2026-05-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AWS puts 40 skills behind one Agent Toolkit",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The Agent Toolkit for AWS replaces the separate MCP servers, plugins and skills that lived in AWS Labs. It starts with more than 40 skills for infrastructure as code, storage, analytics, serverless, containers and AI services, each tested on agent tasks. AWS says database, network and IAM skills come next. Source: [AWS, 6 May](https://aws.amazon.com/about-aws/whats-new/2026/05/agent-toolkit)."
+  },
+  {
+   "idx": 1,
+   "title": "Anthropic doubles Claude Code rate limits and drops the peak cap",
+   "section": "",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "From 6 May, Anthropic doubled the five-hour limits on Claude Code for Pro, Max and Team plans and removed the peak-hours cut for Pro and Max. It also raised API rate limits for Opus models. Anthropic tied the change to new compute from its SpaceX deal. Source: [Anthropic, 6 May](https://www.anthropic.com/news/higher-limits-spacex)."
+  },
+  {
+   "idx": 2,
+   "title": "Copilot in VS Code gets semantic search in every workspace",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GitHub's April round-up for VS Code made semantic indexing work in all workspaces and added grep-style search across repositories and orgs. Agents gained inline diffs, terminal read and write, and remote steering of CLI sessions from GitHub.com or the phone app. Bring-your-own-key also reached Business and Enterprise. Source: [GitHub, 6 May](https://github.blog/changelog/2026-05-06-github-copilot-in-visual-studio-code-april-releases)."
+  }
+ ]
+}

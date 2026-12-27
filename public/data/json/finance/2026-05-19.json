@@ -1,0 +1,49 @@
+{
+ "topic": "finance",
+ "date": "2026-05-19",
+ "title": "Finance digest — 19 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-19&topic=finance",
+ "source": "/data/finance/2026-05-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > UK inflation falls to 2.8%",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The CPI dropped from 3.3% in March to 2.8% in April, and core CPI from 3.1% to 2.5%. Services inflation fell to 3.2% from 4.5%. Goods inflation ticked up to 2.4%. Source: [ONS, 19 May](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/april2026)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Japan grows 2.1% annualised in the first quarter",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "Real GDP rose 0.5% on the quarter against a 0.4% forecast, and 2.1% annualised against 1.7%. Consumption and capital spending each added 0.3%. Net exports added 0.3 points. Source: [Reuters, 19 May](https://www.reuters.com/world/asia-pacific/japans-economy-expands-annualised-21-q1-above-forecast-2026-05-19)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Blackstone backs a Google-chip cloud company with $5 billion",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Blackstone will hold the majority of a new AI cloud business built on Google's tensor chips. Leverage takes the total investment to about $25 billion. The venture competes with neoclouds such as CoreWeave. Source: [Bloomberg, 19 May](https://www.bloomberg.com/news/articles/2026-05-19/google-to-create-ai-cloud-business-with-blackstone-wsj-says)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Meta begins 8,000 job cuts",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Meta told staff across Asia and the US that about 10% of roles would go. The company says the savings fund AI investment. It is the largest tech layoff round of May. Source: [Bloomberg, 19 May](https://www.bloomberg.com/news/articles/2026-05-19/meta-begins-job-cuts-in-efficiency-push-spurred-on-by-ai)."
+  }
+ ]
+}

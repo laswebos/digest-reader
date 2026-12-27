@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-05-28",
+ "title": "Crypto digest — 28 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-28&topic=crypto",
+ "source": "/data/crypto/2026-05-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > BlackRock's bitcoin fund loses $528 million in a day",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "IBIT shed $527.84 million on 27 May, its second-largest daily outflow since launch. The eleven US spot funds lost $733.43 million together, taking more than $2 billion out in two weeks as bitcoin fell below $73,000. A $1.29 billion block trade in IBIT the day before pointed to institutions cutting exposure. Source: [CoinDesk, 28 May](https://www.coindesk.com/markets/2026/05/28/blackrock-s-bitcoin-etf-sheds-usd528-million-the-second-largest-daily-outflow-on-record)."
+  },
+  {
+   "idx": 1,
+   "title": "World > French regulator threatens unlicensed crypto firms with court",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The AMF said firms without a MiCA licence by 30 June can be blacklisted and sued. It has already warned that some companies have not answered requests for a wind-down plan. The deadline applies across the EU. Source: [Reuters, 28 May](https://www.reuters.com/business/finance/crypto-companies-without-eu-licences-face-prosecution-french-regulator-warns-2026-05-28)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Gemini puts a Grok-powered feed inside its app",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Command Center gives users live signals, summaries and predictions, shaped by what they follow. It was built with SpaceXAI and runs on Grok. The exchange is pushing beyond spot trading into derivatives and prediction markets. Source: [The Block, 28 May](https://www.theblock.co/news/web3/2026-05-28-gemini-crypto-exchange-launches-ai-data-feed-powered-grok-402961)."
+  }
+ ]
+}

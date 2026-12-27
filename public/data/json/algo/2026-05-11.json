@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-05-11",
+ "title": "Algo trading digest — 11 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-11&topic=algo",
+ "source": "/data/algo/2026-05-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Code and libraries for algo trading > Binance blocks a position-mode change when the coin-margined side is open",
+   "section": "Code and libraries for algo trading",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "A change to dual-side position mode on USDⓈ-M futures now syncs the coin-margined account too. If that account holds an open position or order, the request fails with error -4531. The rule takes effect on 13 May, so bots that flip modes must check both books first. Source: [Binance, 11 May](https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log)."
+  },
+  {
+   "idx": 1,
+   "title": "Code and libraries for algo trading > Binance adds a block-trade stream to its spot WebSocket",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The new channel @blockTrade pushes large privately negotiated trades. It went out at about 07:00 UTC on 12 May. Market makers often miss these prints in the tape, so the stream gives them a direct feed. Source: [Binance, 11 May](https://developers.binance.com/docs/binance-spot-api-docs)."
+  }
+ ]
+}

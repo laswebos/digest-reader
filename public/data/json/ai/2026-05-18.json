@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-05-18",
+ "title": "AI coding digest — 18 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-18&topic=ai",
+ "source": "/data/ai/2026-05-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Cursor Composer 2.5 jumps to 49% on SWE-Bench Pro",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Composer 2.5 is built on Moonshot's open Kimi K2.5, with about 85% of the work done by Cursor's own fine-tuning. It scores 49% on SWE-Bench Pro against 12% for Composer 2. Standard pricing is $0.50 per million input tokens and $2.50 per million output. Source: [Cursor, 18 May](https://cursor.com/blog/composer-2-5)."
+  },
+  {
+   "idx": 1,
+   "title": "Codex CLI 0.131.0 opens the Goal Mode run",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI shipped 0.131.0 on 18 May, then 0.132.0 and 0.133.0 within three days. The run made Goals the default and restructured remote control as a foreground command. A plugin marketplace and permission profiles with inheritance came with it. Source: [GitHub, 18 May](https://github.com/openai/codex/releases/tag/rust-v0.131.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Claude Code 2.1.144 lists 50 changes",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The 18 May build carried 50 notes, the fourth time in May that a Claude Code release passed 50 changes. Anthropic published 27 stable builds that month, and only a handful were larger than this one. The changelog shows no new top-level command. Source: [Tesseract AI, 18 May](https://tesseract.dev/reports/coding-agents/claude-code/2.1.144/)."
+  }
+ ]
+}

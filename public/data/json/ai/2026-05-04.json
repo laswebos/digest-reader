@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-05-04",
+ "title": "AI coding digest — 4 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-04&topic=ai",
+ "source": "/data/ai/2026-05-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.128 opens a heavy week",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.128 arrived on 4 May with 37 changes in its notes. It started a week in which Anthropic shipped five builds, the largest run of the month. The release is a maintenance build: the notes are mostly fixes and behaviour changes, not new commands. Source: [Tesseract AI, 4 May](https://tesseract.dev/reports/coding-agents/claude-code/2.1.128/)."
+  }
+ ]
+}

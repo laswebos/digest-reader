@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-05-20",
+ "title": "AI models and offers digest — 20 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-20&topic=models",
+ "source": "/data/models/2026-05-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Qwen 3.7-Max is built for long autonomous runs",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Alibaba announced Qwen 3.7-Max at its cloud summit with a 1M-token context and a focus on stability over hours of work. In one demo the model optimised a GPU kernel for 35 hours and made more than 1,100 tool calls. It costs $2.50 per million input tokens and $7.50 for output. Source: [Qwen, 20 May](https://qwen.ai/blog?id=qwen3.7)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Cohere opens Command A+ at 218B parameters",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Command A+ is Cohere's first mixture-of-experts model, with 218B total and 25B active parameters under Apache 2.0. It takes text and images and runs on two H100s or one Blackwell GPU at 4-bit. Weights are on Hugging Face in 16, 8 and 4-bit forms. Source: [Cohere, 20 May](https://cohere.com/blog/command-a-plus)."
+  },
+  {
+   "idx": 2,
+   "title": "Discounts and price comparisons > OpenRouter halves the price of Qwen 3.7-Max at launch",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "The gateway listed Qwen 3.7-Max at $1.25 per million input tokens and $3.75 for output, half the list price from Alibaba. The discount is a launch promotion, not a permanent rate. It makes the long-context model cheaper per token than several smaller rivals for a short time. Source: [OpenRouter, 20 May](https://openrouter.ai/qwen/qwen3.7-max)."
+  }
+ ]
+}

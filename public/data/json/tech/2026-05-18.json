@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-05-18",
+ "title": "Tech news digest — 18 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-18&topic=tech",
+ "source": "/data/tech/2026-05-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic buys Stainless, the SDK generator used by rivals",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Anthropic acquired Stainless, a startup that turns API specifications into SDKs and integration code. OpenAI and Google were among its customers, so the deal takes a shared supplier into one camp. Anthropic says the tools will support agents and enterprise integrations. Source: [Anthropic, 18 May](https://www.anthropic.com/news/anthropic-acquires-stainless)."
+  },
+  {
+   "idx": 1,
+   "title": "Intel says 18A yields are improving fast",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Chief executive Lip-Bu Tan said the 18A process was in poor shape when he took over and now improves by 7% to 8% a month. He expects commitments from several foundry customers in the second half of the year. Yields decide whether Intel can win outside business. Source: [CNBC, 18 May](https://www.cnbc.com/2026/05/18/intel-ceo-says-foundry-is-gaining-momentum-as-customer-interest-grows.html)."
+  },
+  {
+   "idx": 2,
+   "title": "Apple readies grammar checks and a new Shortcuts app for iOS 27",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Apple is preparing AI writing tools, a grammar checker and a rebuilt Shortcuts app for the next iPhone and iPad systems. Custom wallpapers and new shortcut actions are also in test. The work aims to close the gap with rival assistants. Source: [Bloomberg, 18 May](https://www.bloomberg.com/news/articles/2026-05-18/apple-ios-27-ai-writing-grammar-help-new-shortcuts-app-custom-wallpapers)."
+  }
+ ]
+}

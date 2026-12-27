@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-05-31",
+ "title": "Algo trading digest — 31 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-31&topic=algo",
+ "source": "/data/algo/2026-05-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Open-source crypto algo projects > freqtrade 2026.5 requires longer JWT secrets and ships a new UI",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The monthly release adds PairInformationFilter for screening pairs on market data and raises the minimum JWT token length to 32 characters, which may break existing configs. The Docker image is slightly smaller. FreqUI 3.0.0 moves to Nuxt UI with a reworked chart tooltip. Source: [GitHub, 31 May](https://github.com/freqtrade/freqtrade/releases/tag/2026.5)."
+  }
+ ]
+}

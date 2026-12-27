@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-05-22",
+ "title": "AI coding digest — 22 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-22&topic=ai",
+ "source": "/data/ai/2026-05-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Gemini CLI 0.43.0 keeps to small builds",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 0.43.0 lists three changes, the same size as 0.41.0 and 0.42.0. Google kept the client on a weekly rhythm in May with seven stable releases. The larger jump to Antigravity CLI was announced later, with Gemini CLI to end for free users on 18 June. Source: [Tesseract AI, 22 May](https://tesseract.dev/reports/coding-agents/gemini-cli/0.43.0/)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.149 lists 26 changes",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The 22 May build is a normal repair release with 26 notes. It landed between two larger builds, 2.1.147 on 21 May and 2.1.152 on 26 May. Anthropic's month ended with 27 stable releases and 404 fixes in total. Source: [Tesseract AI, 22 May](https://tesseract.dev/reports/coding-agents/claude-code/2.1.149/)."
+  }
+ ]
+}

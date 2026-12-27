@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-05-18",
+ "title": "AI models and offers digest — 18 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-18&topic=models",
+ "source": "/data/models/2026-05-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Composer 2.5 puts Opus-class coding at a fifth of the price",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Cursor trained Composer 2.5 on top of Moonshot's open Kimi K2.5, with permission, and reports 79.8% on SWE-Bench Multilingual. Standard pricing is $0.50 per million input tokens and $2.50 for output; the fast tier costs $3 and $15. On SWE-Bench Pro it scores 49%, up from 12% for Composer 2. Source: [Cursor, 18 May](https://cursor.com/blog/composer-2-5)."
+  }
+ ]
+}

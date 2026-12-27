@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-05-02",
+ "title": "Algo trading digest — 2 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-02&topic=algo",
+ "source": "/data/algo/2026-05-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Order-book state beats raw flow as a toxicity signal on BTC perps",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Lawrence Chang tests whether local book conditions predict short-horizon returns and adverse selection for passive buyers. Using Binance level-2 snapshots joined to trades, he builds a flow-adjusted bid-absorption proxy. It carries more information than directional flow alone, and heavier selling against thin best-bid depth predicts worse passive-buy outcomes. Source: [SSRN, 2 May](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6693260)."
+  }
+ ]
+}

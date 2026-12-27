@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-05-20",
+ "title": "Finance digest — 20 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-20&topic=finance",
+ "source": "/data/finance/2026-05-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Nvidia profit reaches $58.3 billion",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Revenue for the quarter to 26 April was $81.62 billion against $78.86 billion expected, and adjusted earnings were $1.87 a share. Net income of $58.3 billion was up 211% from a year earlier. The shares fell after the call. Source: [SEC filing, 20 May](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Target posts its first same-store gain in five quarters",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Comparable sales rose 5.6% against a 2.5% forecast and digital sales 8.9%. Earnings per share were $1.71. Target doubled its full-year sales growth target to about 4%, but the shares fell nearly 4%. Source: [Reuters, 20 May](https://www.reuters.com/business/target-doubles-annual-sales-growth-forecast-turnaround-starts-pay-off-2026-05-20)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Intuit cuts 17% of its workforce",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "About 3,000 people leave, with US staff going on 31 July and 16 weeks of pay plus two weeks per year of service. Intuit says the change simplifies operations and funds AI work. It had 18,200 staff. Source: [Reuters, 20 May](https://www.reuters.com/business/world-at-work/intuit-cut-17-global-jobs-streamline-operations-memo-shows-2026-05-20)."
+  }
+ ]
+}

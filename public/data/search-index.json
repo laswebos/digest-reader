@@ -1,7 +1,12 @@
 {
- "stamp": "2026-12-27T05:17:50.210Z",
- "count": 8723,
+ "stamp": "2026-12-27T07:02:38.406Z",
+ "count": 9053,
  "months": [
+  {
+   "month": "2026-05",
+   "count": 322,
+   "file": "/data/search/2026-05.json"
+  },
   {
    "month": "2026-06",
    "count": 4426,
@@ -34,7 +39,7 @@
   },
   {
    "month": "2026-12",
-   "count": 1307,
+   "count": 1315,
    "file": "/data/search/2026-12.json"
   }
  ]

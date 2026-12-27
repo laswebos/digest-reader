@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-05-14",
+ "title": "My hardware digest — 14 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-14&topic=hardware",
+ "source": "/data/hardware/2026-05-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > KeeneticOS 5.1 Beta 2 adds modem scanning on extenders",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Extenders with a built-in 5G or 4G modem can now scan mobile networks. The build also shows connection details for clients wired to an extender and reworks the Traffic Monitor card on the dashboard. It is a beta, so it can carry the segment bugs reported earlier in the month. Source: [Keenetic support, 14 May](https://support.keenetic.com/titan/kn-1811/en/100598-os-5-1.html)."
+  }
+ ]
+}

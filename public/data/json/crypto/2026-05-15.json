@@ -1,0 +1,59 @@
+{
+ "topic": "crypto",
+ "date": "2026-05-15",
+ "title": "Crypto digest — 15 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-15&topic=crypto",
+ "source": "/data/crypto/2026-05-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin slips under $79,000 for its first down week since March",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin fell as much as 3.4% to about $78,600 on 15 May, its lowest in two weeks. Ether lost nearly 4% to $2,200. The drop came with falls in stock and bond markets as inflation and oil prices worried investors. Source: [Bloomberg, 15 May](https://www.bloomberg.com/news/articles/2026-05-15/bitcoin-dips-below-79-000-as-inflation-fears-hit-risk-assets)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Georgia passes its own stablecoin licensing law",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Governor Brian Kemp signed HB 1272 on 11 May, giving the state Department of Banking and Finance power to license payment stablecoin issuers. Issuers must hold one-to-one reserves, publish monthly reserve reports and sign them off. The law starts on 18 January 2027 or 120 days after the federal GENIUS Act rules are final. Source: [Orrick, 15 May](https://infobytes.orrick.com/2026-05-15/georgia-enacts-state-licensing-regime-for-payment-stablecoin-issuers)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > A Saudi firm says it holds $12.5 billion of tokenisation mandates",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Faisal Monai, who helped build Saudi payment rails, now chairs droppRWA and targets tokenised real estate first. He says stablecoin settlement for property will be live by late 2026. His longer plan is a national tokenised system by 2030. Source: [CoinDesk, 15 May](https://www.coindesk.com/business/2026/05/15/saudi-arabia-is-tokenizing-its-multi-trillion-dollar-economy-to-protect-its-wealth-from-global-shocks)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > Qatar Financial Centre and Commercial Bank link firms to banking",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The two signed a memorandum to give QFC-licensed firms faster access to bank accounts. The deal also covers joint work on fintech, tokenisation tests in the QFC Digital Assets Lab, events and hackathons. New licensees get banking services at once. Source: [LARA on the Block, 15 May](https://laraontheblock.com/qfc-and-commercial-bank-of-qatar-to-support-fintech-and-digital-asset-firms)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > Fasset raises $51 million with Gulf money in the round",
+   "section": "MENA",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "The UAE-regulated exchange and banking platform closed a Series B led by SBI Group, with Investcorp, ArPortfoy and several family offices. The money goes to its Los Angeles stablecoin-based neobank and cross-border payment rails. Source: [LARA on the Block, 15 May](https://laraontheblock.com/bahrain-investcorp-participates-in-51-million-investment-in-fasset)."
+  }
+ ]
+}

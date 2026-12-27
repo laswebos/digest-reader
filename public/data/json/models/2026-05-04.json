@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-05-04",
+ "title": "AI models and offers digest — 4 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-04&topic=models",
+ "source": "/data/models/2026-05-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Cartesia ships a faster speech model, Sonic 3.5",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Cartesia put Sonic 3.5 into its line of text-to-speech models. The release is a voice model, not a chat model, and it is sold per audio token through the Cartesia API. It was one of the few model launches in the first week of May. Source: [BenchLM, 4 May](https://benchlm.ai/models/cartesia-sonic-3-5)."
+  }
+ ]
+}

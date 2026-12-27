@@ -1,0 +1,19 @@
+{
+ "topic": "tech",
+ "date": "2026-05-14",
+ "title": "Tech news digest — 14 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-14&topic=tech",
+ "source": "/data/tech/2026-05-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "TSMC raises its 2030 chip market forecast to $1.5 trillion",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "TSMC now expects the global semiconductor market to pass $1.5 trillion by 2030, up from its earlier $1 trillion call. AI and high-performance computing should take 55% of that, with phones at 20% and cars at 10%. The company plans nine phases of fabs and packaging work in 2026. Source: [Reuters, 14 May](https://www.reuters.com/world/asia-pacific/tsmc-says-global-chip-market-hit-15-trillion-by-2030-ai-drives-growth-2026-05-14)."
+  }
+ ]
+}

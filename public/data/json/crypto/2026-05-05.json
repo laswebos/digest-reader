@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-05-05",
+ "title": "Crypto digest — 5 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-05&topic=crypto",
+ "source": "/data/crypto/2026-05-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Drift sets out a recovery plan after a $295 million exploit",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Drift lost $295.4 million on 1 April in an attack it links to a North Korea-backed group named by Mandiant. The plan issues recovery tokens tied to verified user losses and fills a pool that starts near $3.8 million and could reach about $151 million from revenue, Tether support and partners. The protocol also put a 10% bounty on recovered assets and wants to relaunch in the second quarter. Source: [CoinDesk, 5 May](https://www.coindesk.com/business/2026/05/05/drift-outlines-a-recovery-plan-for-users-after-usd295-million-dprk-linked-exploit)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Bitcoin ETFs take in $532 million in one session",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "US spot bitcoin funds added $532.2 million on 4 May, a third straight day of inflows. BlackRock's IBIT brought $335.5 million and Fidelity's FBTC $184.6 million. Bitcoin traded near $80,630 when the note was written. Source: [The Block, 5 May](https://www.theblock.co/news/markets/2026-05-05-us-spot-bitcoin-etfs-draw-532-million-as-inflows-extend-to-a-third-day-led-by-blackrock-and-fidelity-399990)."
+  }
+ ]
+}

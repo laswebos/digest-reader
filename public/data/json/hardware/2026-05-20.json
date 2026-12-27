@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-05-20",
+ "title": "My hardware digest — 20 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-20&topic=hardware",
+ "source": "/data/hardware/2026-05-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > KeeneticOS 5.1 Beta 3 fixes VLAN 0 handling in the switch",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The build repairs 802.1Q frames with VLAN ID 0 in the Ethernet switch and adds support for six-digit mobile network operator codes. It also fixes the Firewall Rule editor and Wireless ISP connections to networks whose names contain special characters. Both fixes matter on a mesh with tagged segments. Source: [Keenetic support, 20 May](https://support.keenetic.com/titan/kn-1811/en/100598-os-5-1.html)."
+  }
+ ]
+}

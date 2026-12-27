@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-05-22",
+ "title": "AI models and offers digest — 22 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-22&topic=models",
+ "source": "/data/models/2026-05-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Mistral makes Medium 3.5 the default in Vibe",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Mistral Medium 3.5 is a 128B dense model with a 256k context that merges instruction following, reasoning and coding, and it ships as open weights under a modified MIT licence. It is now the default model in the Vibe coding tool, with cloud agents that run tasks in the background. API pricing is $1.50 per million input tokens and $7.50 for output. Source: [Mistral, 22 May](https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5)."
+  },
+  {
+   "idx": 1,
+   "title": "Discounts and price comparisons > DeepSeek makes the 75% V4-Pro discount permanent",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "V4-Pro now costs $0.435 per million input tokens and $0.87 for output, the promotional rate made standard. The model has a 1M-token context and open weights under MIT. DeepSeek also serves V4-Flash at a lower rate for cheaper work. Source: [DeepSeek, 22 May](https://api-docs.deepseek.com/quick_start/pricing)."
+  }
+ ]
+}

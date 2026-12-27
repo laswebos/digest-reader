@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-05-23",
+ "title": "AI models and offers digest — 23 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-23&topic=models",
+ "source": "/data/models/2026-05-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Ending soon > Google's $100 Antigravity credit ends on 25 May",
+   "section": "Ending soon",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "Ultra subscribers can claim $100 in bonus AI credits for Antigravity, used only when a plan quota runs out. The offer closes on 25 May 2026. Google says the credits are an overage tool, because AI credits left the base plans. Source: [Google Antigravity, 19 May](https://antigravity.google/blog/changes-to-antigravity-plans)."
+  },
+  {
+   "idx": 1,
+   "title": "Open and uncensored models, third-party gateways > Google posts a 12B Gemma 4 assistant build",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The gemma-4-12B-it-assistant card appeared on Hugging Face with no launch blog. It is an instruction-tuned member of the Gemma 4 family, which Google shipped earlier in 2026. The weights are free to download and run locally. Source: [Hugging Face, 23 May](https://huggingface.co/google/gemma-4-12B-it-assistant)."
+  }
+ ]
+}

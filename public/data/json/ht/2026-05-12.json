@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-05-12",
+ "title": "HT project digest — 12 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-12&topic=ht",
+ "source": "/data/ht/2026-05-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit adds a level system for TradFi copy traders",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "From 12 May, a master trader on Bybit copy trading gets a level based on return, maximum drawdown and account balance. Higher levels raise the profit-share ratio to as much as 30% and lift the follower limit. What it means for HT: the spot copy-trading side now has a visible ranking that does not depend only on returns. Source: [Bybit, 12 May](https://announcements.bybit.com/en/article/-tradfi-blt6af292dd81d696fd)."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit cuts risk limits on selected perpetuals from 13 May",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The new risk limits and leverage apply from about 07:30 UTC on 13 May to contracts including 1000000MOGUSDT and AIGENSYNUSDT. They also apply to positions inside copy trading and trading bots, and a bot places no new orders during the buffer period. What it means for HT: check bot positions on these symbols and add margin or stop the bot before the window closes. Source: [Bybit, 12 May](https://announcements.bybit.com/en/article/risk-limit-adjustment-for-selected-perpetual-contracts-1000000mogusdt-aigensynusdt-may-13-2026--blt1c012c8cb52ed5c5)."
+  }
+ ]
+}

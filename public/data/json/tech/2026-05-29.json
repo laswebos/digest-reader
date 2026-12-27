@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-05-29",
+ "title": "Tech news digest — 29 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-29&topic=tech",
+ "source": "/data/tech/2026-05-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "BCD Travel investigates a claim of 396,000 stolen accounts",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "ShinyHunters published 396,000 email addresses and said they came from the travel agency. BCD Travel opened an investigation but has not confirmed the source. The case follows other Salesforce data thefts this month. Source: [Security.nl, 29 May](https://security.nl/posting/939498/Vermeend+datalek+zakenreisbureau+BCD+Travel+betreft+396_000+accounts)."
+  },
+  {
+   "idx": 1,
+   "title": "Health software vendor RXNT reports 353,844 affected people",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The breach notice filed in Washington state covers more than 350,000 people. RXNT sells practice software to clinics, so patient records from many offices may sit in one system. The company did not say how the attacker got in. Source: [CyberOutages, 29 May](https://cyberoutages.com/incident/wa-ag-24222)."
+  },
+  {
+   "idx": 2,
+   "title": "Texas Capital Bank tells 86,000 Texans of a breach",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The bank reported the incident to the state and began notifying customers in Texas. It did not say which systems the attacker reached. The notice adds to a heavy week of financial-sector disclosures. Source: [Now Hacked, 29 May](https://now-hacked.com/en/incidents/21405)."
+  }
+ ]
+}

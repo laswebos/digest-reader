@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-05-06",
+ "title": "AI models and offers digest — 6 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-06&topic=models",
+ "source": "/data/models/2026-05-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > SubQ claims a 12M-token window at a fraction of the cost",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Subquadratic launched SubQ 1M-Preview on a sparse attention design where compute grows with context length, not the square of it. The company reports a 12M-token research result and says a run costs about a fifth of frontier models. It opened early access through an API and a coding agent called SubQ Code. Source: [eWeek, 6 May](https://www.eweek.com/news/subquadratic-subq-12m-token-llm-neuron)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-05-23",
+ "title": "Crypto digest — 23 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-23&topic=crypto",
+ "source": "/data/crypto/2026-05-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin falls to $74,305 as two weeks of ETF selling bites",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The price hit its lowest level since 20 April, about 10% under the $82,500 high of 6 May. US spot funds lost $1.26 billion in the week after about $1 billion the week before, for $2.26 billion over two weeks. Rising government bond yields pulled money out of assets that pay no income. Source: [CoinDesk, 23 May](https://www.coindesk.com/markets/2026/05/23/bitcoin-tanks-to-usd74-300-as-spot-etfs-bleed-usd2-26-billion-in-two-weeks)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Ether ETFs post a tenth straight session of outflows",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The nine US spot ether funds lost $216 million in the week and have now bled for ten sessions, the longest run since March 2025. Cumulative inflows are down to $11.62 billion against $11.84 billion in net assets. Bitcoin funds had their worst week since late January, losing $1.26 billion. Source: [The Block, 23 May](https://www.theblock.co/news/markets/2026-05-23-spot-bitcoin-etfs-shed-1-26-billion-in-worst-week-since-late-january-as-ether-funds-see-10-day-outflow-streak-402420)."
+  }
+ ]
+}

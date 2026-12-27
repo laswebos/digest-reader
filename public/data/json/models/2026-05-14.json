@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-05-14",
+ "title": "AI models and offers digest — 14 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-14&topic=models",
+ "source": "/data/models/2026-05-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Thinking Machines Lab ships a model for live conversation",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Interaction Models is a 276B-parameter mixture-of-experts model with 12B active parameters, trained from scratch for speech, video and text at the same time. It answers in about 0.40 seconds and scores 77.8 on FD-bench v1.5. The demo reacts when a person walks into the camera frame. Source: [Thinking Machines Lab, 14 May](https://thinkingmachines.ai/blog/interaction-models)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Krea 2 is Krea's first image model trained from scratch",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Krea built its own foundation image model over six to seven months with nearly half the company on it. It takes up to four reference images for style control and generates in about 15 seconds. The focus is on varied aesthetics and moodboard workflows rather than raw resolution. Source: [Krea, 14 May](https://krea.ai/krea-2)."
+  }
+ ]
+}

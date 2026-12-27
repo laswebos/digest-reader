@@ -1,0 +1,59 @@
+{
+ "topic": "algo",
+ "date": "2026-05-21",
+ "title": "Algo trading digest — 21 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-21&topic=algo",
+ "source": "/data/algo/2026-05-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > IOSCO asks whether closing auctions carry too much of the day's volume",
+   "section": "Industry and regulation",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The consultation looks at how liquidity moves through the trading day and why so much activity gathers at the close. It also covers extended trading hours for equity venues. Regulators want evidence before they change rules for closing auctions. Source: [IOSCO, 21 May](https://www.iosco.org/news/pdf/IOSCONEWS795.pdf)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > An LLM loop evolves bitcoin strategies better than a fixed search",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "MadEvolve, a general optimiser built for cosmology, is applied to trading. The authors use large language models to propose and refine feature sets, signals and rules on bitcoin data. They report gains on every task in their simulation and backtest setup. Source: [arXiv, 21 May](https://arxiv.org/abs/2605.23007)."
+  },
+  {
+   "idx": 2,
+   "title": "Code and libraries for algo trading > Crypto.com puts DCA, TWAP, grid and funding-arbitrage bots behind the API",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The exchange added a Trading Bot API with calls to create, pause, resume, update and stop a bot, plus a call for its executions. Bot types are DCA, TWAP, GRID and FUNDING_ARBITRAGE. The same release added product_type to the instruments response. Source: [Crypto.com, 21 May](https://exchange-developer.crypto.com/exchange-non-us/v1/docs/api/rest-change-log)."
+  },
+  {
+   "idx": 3,
+   "title": "Code and libraries for algo trading > BitMEX exposes which book a trade came from",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Execution history and the execution WebSocket topic now carry a tradePool field set to Primary or Secondary. Order edits accept millisecond expiryTime, while the api-expires fallback stays at one-second resolution. DMMReprice is no longer allowed on secondary-pool orders. Source: [BitMEX, 21 May](https://www.bitmex.com/app/static/md/en-US/apiChangelog)."
+  },
+  {
+   "idx": 4,
+   "title": "Crypto market structure and quant research > OKX removes the order-book checksum in June",
+   "section": "Crypto market structure and quant research",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The checksum field goes from WebSocket order book channels on 2 June in the demo environment and 23 June in production. OKX says the field costs feed efficiency. Clients that compare checksums to spot a lost message must find another check. Source: [OKX, 21 May](https://www.okx.com/en-gb/help/okx-order-book-channels-checksum-field-deprecation)."
+  }
+ ]
+}

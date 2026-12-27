@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-05-15",
+ "title": "AI coding digest — 15 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-15&topic=ai",
+ "source": "/data/ai/2026-05-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.143 brings 33 changes",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The 15 May build lists 33 notes. On the same day OpenCode reached 1.15.0 and Roo Code made its only release of the month, 3.54.0. Kilo Code also moved to 7.3.0, the start of a run that ended at 7.3.18. Source: [Tesseract AI, 15 May](https://tesseract.dev/reports/coding-agents/claude-code/2.1.143/)."
+  }
+ ]
+}

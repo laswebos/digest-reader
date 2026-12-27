@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-05-25",
+ "title": "Algo trading digest — 25 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-25&topic=algo",
+ "source": "/data/algo/2026-05-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > Johannesburg Stock Exchange proposes tighter algo and access rules",
+   "section": "Industry and regulation",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The JSE published draft rule changes that make brokers and other trading-service providers directly control and monitor market access. The aim is to lower the risk of a rogue algorithm or a trading error disrupting the market. The proposals are open for comment. Source: [Bloomberg, 25 May](https://www.bloomberg.com/news/articles/2026-05-25/top-africa-bourse-to-tighten-algo-trading-market-access-rules)."
+  },
+  {
+   "idx": 1,
+   "title": "Industry and regulation > IOSCO issues a supervisory toolkit for AI in capital markets",
+   "section": "Industry and regulation",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The report maps how regulators should supervise AI use by firms and exchanges, from record keeping to testing. It notes that most members still have no AI-specific rulebook. Where they do act, they lean on existing algo-trading duties under MiFID and similar regimes. Source: [IOSCO, 25 May](https://www.iosco.org/library/pubdocs/pdf/IOSCOPD823.pdf)."
+  },
+  {
+   "idx": 2,
+   "title": "Code and libraries for algo trading > Bybit lets API takers reach retail price improvement liquidity",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Clients can set rpiTakerAccess=true to hit RPI maker orders that rest outside the visible book. At the same price the standard pool fills first, and the RPI pool is used when it prices better or the standard size runs out. The flag defaults to false, so existing code is unchanged. Source: [Bybit, 25 May](https://announcements.bybit.com/en/article/rpi-liquidity-now-available-to-api-taker-orders-bltb943887bfa4c4d17)."
+  },
+  {
+   "idx": 3,
+   "title": "Crypto market structure and quant research > Group-normalised policy gradients beat Q-learning on order flow",
+   "section": "Crypto market structure and quant research",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors pair an order-flow state with policy-gradient methods for high-frequency trading. They compare PPO with GRPO and GSPO variants that normalise updates across a group and shape the downside. On AMZN, AAPL and GOOG backtests with spread-scaled rewards, the group-aware policies improve net PnL and drawdown over a Q-learning baseline. Source: [arXiv, 25 May](https://arxiv.org/abs/2605.25527)."
+  }
+ ]
+}

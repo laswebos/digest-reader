@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-05-20",
+ "title": "Algo trading digest — 20 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-20&topic=algo",
+ "source": "/data/algo/2026-05-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > EU energy regulator flags algo controls in power and gas trading",
+   "section": "Industry and regulation",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "ACER's quarterly REMIT report restates the duty on firms that use algorithmic trading in energy markets. They must keep effective systems and risk controls, apply thresholds that stop bad orders, and have a plan for system failure. The report also covers testing and monitoring duties. Source: [ACER, 20 May](https://www.acer.europa.eu/sites/default/files/REMIT/REMIT%20Reports%20and%20Recommendations/REMIT%20Quarterly/ACER-REMIT-Quarterly-Q1-2026.pdf)."
+  },
+  {
+   "idx": 1,
+   "title": "Code and libraries for algo trading > OKX moves its REST base URL to a new domain",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "openapi.okx.com now serves global REST traffic and is the recommended address. The old okx.com address still works and is not being retired. WebSocket hosts stay the same. Source: [OKX, 20 May](https://www.okx.com/docs-v5/log_en)."
+  }
+ ]
+}

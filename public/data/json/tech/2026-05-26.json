@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-05-26",
+ "title": "Tech news digest — 26 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-26&topic=tech",
+ "source": "/data/tech/2026-05-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Lithuania reports a leak of 600,000 register entries",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Attackers used credentials from authorised institutions to pull more than 600,000 records on property and legal entities. The government called it the work of a foreign country. Registers stayed online while access was tightened. Source: [Euronews, 25 May](https://www.euronews.com/2026/05/25/lithuania-warns-mass-data-leak-was-work-of-foreign-country)."
+  },
+  {
+   "idx": 1,
+   "title": "DentaQuest hack affects more than 15 million people",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The dental benefits company disclosed a breach that exposed personal and health data of over 15 million people. It is one of the largest health leaks of the year. Notification letters went out at the end of May. Source: [Now Hacked, 26 May](https://now-hacked.com/en/incidents/21349)."
+  },
+  {
+   "idx": 2,
+   "title": "CrowdStrike and Google take down the Glassworm botnet",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "CrowdStrike, Google and the Shadowserver Foundation disabled the command servers of Glassworm at the same time. The network infected developer tools, VS Code extensions and npm and PyPI packages to steal credentials. The takedown removes the control channel, not the already infected machines. Source: [CrowdStrike, 26 May](https://www.crowdstrike.com/en-us/blog/inside-crowdstrike-takedown-of-a-developer-targeting-botnet/)."
+  }
+ ]
+}

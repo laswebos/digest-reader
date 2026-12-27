@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-05-14",
+ "title": "HT project digest — 14 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-14&topic=ht",
+ "source": "/data/ht/2026-05-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance lists PHAROSUSDT and STARUSDT perpetuals",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "PHAROSUSDT opened at 05:15 UTC on 14 May with up to 20x leverage, and STARUSDT at 05:30 UTC with up to 3x. Both settle in USDT with a 5 USDT minimum notional. What it means for HT: two new symbols for the scanner, with a low leverage cap on STAR that limits grid spacing. Source: [Binance, 14 May](https://www.binance.com/en/support/announcement/detail/12bcf9092e9c46358de3e49f8ef17f88)."
+  }
+ ]
+}

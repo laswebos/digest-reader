@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-05-20",
+ "title": "HT project digest — 20 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-20&topic=ht",
+ "source": "/data/ht/2026-05-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "WordPress 7.0 \"Armstrong\" is out",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release brings an AI abilities hub, a new admin theme and new blocks and design tools. Real-time collaboration is not in it. What it means for HT: the two dashboard sites should be tested on a staging copy first, then updated, because the admin theme and block changes touch custom PHP and CSS. Source: [WordPress, 20 May](https://wordpress.org/news/2026/05/armstrong/)."
+  },
+  {
+   "idx": 1,
+   "title": "Flutter 3.44 turns on Vulkan for Impeller and WASM for DevTools",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The 3.44 write-up says Impeller's Vulkan backend is now the default on Android, and DevTools uses WASM by default. It also adds Agentic Hot Reload and Dart and Flutter Agent Skills for AI tools. What it means for HT: max-journal gains from faster DevTools, but the Android renderer change is worth a test on older phones. Source: [Flutter, 20 May](https://flutter.dev/blog/whats-new-in-flutter-3-44)."
+  }
+ ]
+}

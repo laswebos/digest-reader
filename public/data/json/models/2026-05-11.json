@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-05-11",
+ "title": "AI models and offers digest — 11 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-11&topic=models",
+ "source": "/data/models/2026-05-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Open and uncensored models, third-party gateways > Alibaba Cloud starts serving DeepSeek V4-Pro",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Model Studio added deepseek-v4-pro for international text generation and reasoning. Alibaba lists 1.6 trillion parameters with 49 billion active and a context of up to one million tokens. The listing makes the open-weight model available without a DeepSeek account. Source: [Alibaba Cloud, 11 May](https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models)."
+  }
+ ]
+}

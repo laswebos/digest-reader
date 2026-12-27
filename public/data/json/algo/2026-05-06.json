@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-05-06",
+ "title": "Algo trading digest — 6 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-06&topic=algo",
+ "source": "/data/algo/2026-05-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Code and libraries for algo trading > Binance adds a shutdown warning to its WebSocket feeds",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The spot API now sends a serverShutdown event ten minutes before a disconnect, on both the WebSocket API and the stream feeds. Binance also changed the PERCENT_PRICE, PERCENT_PRICE_BY_SIDE, MIN_NOTIONAL and NOTIONAL filters. The deploy started at 06:00 UTC on 8 May and could take hours. Source: [Binance, 6 May](https://developers.binance.com/docs/binance-spot-api-docs)."
+  },
+  {
+   "idx": 1,
+   "title": "Crypto market structure and quant research > Deribit publishes the first Starbase API release",
+   "section": "Crypto market structure and quant research",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Starbase v1.0 sets out the timetable for the exchange's new low-latency gateway. Member and API key creation opens on 13 July with four SBE order entry endpoints for testing. Full order entry for all derivatives goes live on 20 July. Source: [Deribit, 6 May](https://docs.deribit.com/changelogs/starbase)."
+  }
+ ]
+}

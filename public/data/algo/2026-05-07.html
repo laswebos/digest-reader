@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Algo trading digest — 7 May 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>Algo trading digest — 7 May 2026</h1>
+<p>Algo trading news, research and tooling. Every item names its source.</p>
+<h2>Industry and regulation</h2>
+<p class="note">No new item in this section today.</p>
+<h2>Research and strategy ideas</h2>
+<h3>1. <span class="cat">Paper</span> A closed-form rule for when to cancel and reroute an order</h3>
+<p>Ben Duncanson models routing in a fragmented market as a threshold on queue position. The value of a resting order falls as its place in the queue slips, and the paper derives a cancellation threshold that rises with rerouting cost. In simulation the rule lifts the fill rate to 100% against 63.3% for best-price routing when the queue position is already poor. Source: <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6730443">SSRN, 7 May</a>.</p>
+<h2>Quant</h2>
+<p class="note">No new item in this section today.</p>
+<h2>Code and libraries for algo trading</h2>
+<h3>1. <span class="cat">Releases</span> Kraken lets partner brokers tag their orders</h3>
+<p>Spot REST added a broker parameter to AddOrder and AddOrderBatch for firms in the API Partner Program. It is a small change, but it lets a broker attribute flow it sends for clients. The parameter is optional and old calls keep working. Source: <a href="https://docs.kraken.com/exchange/changelog">Kraken, 7 May</a>.</p>
+<h3>2. <span class="cat">Breaking change</span> Crypto.com resolves attached-order type from the instrument</h3>
+<p>The Advanced Order Management API now picks SPOT_ATTACH or DERIV_ATTACH from the instrument instead of the call. DerivAttach gained isolation_id, leverage and isolated_margin_amount on the primary leg. Standalone take-profit and stop-loss orders no longer need an isolation_id. Source: <a href="https://exchange-docs.crypto.com/exchange/v1/rest-ws/index.html">Crypto.com, 7 May</a>.</p>
+<h3>3. <span class="cat">Releases</span> OKX adds a demo balance endpoint</h3>
+<p>The new endpoint changes the balance of a demo trading account, so a test run can start from a set amount. OKX limits it to the demo environment. It is useful for replaying a strategy with the same starting capital each time. Source: <a href="https://www.okx.com/docs-v5/log_en">OKX, 7 May</a>.</p>
+<h2>Open-source crypto algo projects</h2>
+<p class="note">No new item in this section today.</p>
+<h2>Crypto market structure and quant research</h2>
+<p class="note">No new item in this section today.</p>
+</body></html>

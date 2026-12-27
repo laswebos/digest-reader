@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-05-22",
+ "title": "Algo trading digest — 22 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-22&topic=algo",
+ "source": "/data/algo/2026-05-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Optimal quoting of every limit order, not just the trading speed",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Fenghui Yu solves for how each limit order in a metaorder should be quoted over time. The model carries signal drift, price impact, inventory risk and fill risk, with fills arriving as point processes that depend on the quotes. It gives explicit solutions for four objectives, including CARA utility with an inventory penalty. Source: [arXiv, 22 May](https://arxiv.org/abs/2605.24242)."
+  },
+  {
+   "idx": 1,
+   "title": "Code and libraries for algo trading > Bybit sells a dedicated route to brokers and heavy API users",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Broker Dedicated Connection uses private routing to cut latency swings seen on the public API. It covers SBE order entry, private WebSocket pushes, BBO and level-50 books. Spot, linear and inverse futures and options are all supported. Source: [Bybit, 22 May](https://announcements.bybit.com/en/article/broker-dedicated-connection-is-now-live-bltc962852a596a5d80)."
+  },
+  {
+   "idx": 2,
+   "title": "Code and libraries for algo trading > The Coinbase Python client accepts Ed25519 keys",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "coinbase-advanced-py 1.8.3 adds EdDSA keys beside the older ECDSA ones. The client detects the key type from the secret and takes SEC1 PEM, PKCS8 PEM or raw base64. Users can move to keys issued by the Coinbase developer portal. Source: [GitHub, 22 May](https://github.com/coinbase/coinbase-advanced-py/blob/master/CHANGELOG.md)."
+  },
+  {
+   "idx": 3,
+   "title": "Code and libraries for algo trading > OKX adds a custody filter to asset bills",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Asset bills details now take an optional thirdPartyType parameter for master accounts bound to several custody providers. If the caller leaves it out, the API answers for Copper, as before. The change keeps old queries working. Source: [OKX, 22 May](https://www.okx.com/docs-v5/log_en)."
+  }
+ ]
+}

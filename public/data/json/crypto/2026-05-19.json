@@ -1,0 +1,49 @@
+{
+ "topic": "crypto",
+ "date": "2026-05-19",
+ "title": "Crypto digest — 19 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-19&topic=crypto",
+ "source": "/data/crypto/2026-05-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Echo Protocol loses about $77 million in an eBTC minting attack",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "An attacker used a compromised admin key to mint about 1,000 eBTC on Monad, then borrowed $3.45 million of wrapped bitcoin against part of it and sent funds through Tornado Cash. Echo regained the keys and burned the 955 eBTC the attacker still held. PeckShield flagged the attack. Source: [CoinDesk, 19 May](https://www.coindesk.com/business/2026/05/19/echo-protocol-suffers-usd76-million-exploit-in-ebtc-minting-attack-on-monad)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Trump orders a review of fintech access to payment rails",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The executive order signed on 19 May tells federal regulators to name rules that block fintech firms from partnering with banks, within three months. They must then act within six months. Crypto firms have long said bank access is their main barrier in the US. Source: [Lowenstein Sandler, 21 May](https://www.lowenstein.com/news-insights/newsletters/crypto-brief-may-21-2026)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Two bridge and cross-chain attacks cost about $4.7 million",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "BlockSec counted three incidents in the week: Transit Finance lost about $1.88 million on TRON through a deprecated bridge that still had live approvals, and TAC lost about $2.8 million through a deposit flow that did not check the wallet. A Uniswap V4 hook protocol lost about $46,750 to price manipulation. Source: [BlockSec, 19 May](https://blocksec.com/blog/weekly-web3-security-roundup-2026-05-17)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > Standard Chartered will bank Rain in Bahrain and the UAE",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The multi-jurisdiction agreement covers segregated client money accounts, fiat settlement and correspondent banking. Rain can settle in dirhams, Bahraini dinars and dollars for retail and institutional clients. Rain holds licences in both countries. Source: [LARA on the Block, 19 May](https://laraontheblock.com/standard-chartered-to-serve-rain-crypto-brokerage-customers)."
+  }
+ ]
+}

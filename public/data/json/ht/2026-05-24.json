@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-05-24",
+ "title": "HT project digest — 24 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-24&topic=ht",
+ "source": "/data/ht/2026-05-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance opens copy trading on TradFi futures pairs",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The feature works in the app from version 3.14 and on the web, with a filter for TradFi pairs. A campaign that began on 11 May pays lead traders up to 2,000 USDT and gives copiers a 2 USDT voucher at 200 USDT of volume. What it means for HT: the Bybit spot copy model now has a Binance futures cousin, and the same trader-level data may be worth tracking. Source: [Traders Union, 24 May](https://tradersunion.com/news/brokers-news/show/2119945-binance-launches-tradfi-futures-copy)."
+  }
+ ]
+}

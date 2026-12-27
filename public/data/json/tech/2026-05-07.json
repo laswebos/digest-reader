@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-05-07",
+ "title": "Tech news digest — 7 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-07&topic=tech",
+ "source": "/data/tech/2026-05-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "EU governments and Parliament agree to water down AI Act",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "After nine hours of talks, member states and lawmakers agreed to delay the high-risk rules to 2 December 2027 from August this year. Machinery leaves the act because other rules already cover it, and a ban on sexualised deepfakes goes in. The deal still needs formal approval. Source: [Reuters, 7 May](https://www.reuters.com/world/eu-countries-lawmakers-strike-provisional-deal-watered-down-ai-rules-2026-05-07)."
+  },
+  {
+   "idx": 1,
+   "title": "Cloudflare cuts 1,100 jobs as it rebuilds around AI",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Cloudflare will remove about 20% of its staff, more than 1,100 people, and take charges of $140 million to $150 million. Revenue guidance for the second quarter came in just under expectations at $664 million to $665 million. The shares fell about 19% after hours. Source: [Reuters, 7 May](https://www.reuters.com/business/world-at-work/cloudflare-cut-over-1100-jobs-2026-05-07)."
+  }
+ ]
+}

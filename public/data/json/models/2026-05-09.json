@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-05-09",
+ "title": "AI models and offers digest — 9 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-09&topic=models",
+ "source": "/data/models/2026-05-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Baidu cuts ERNIE 5.1 to a third of the old size",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "ERNIE 5.1 keeps the ERNIE 5.0 training base but uses about one third of the total parameters and half the active parameters. Baidu says pre-training cost fell to about 6% of comparable models. It scored 1,223 on the Arena Search board on 9 May, fourth overall and first among Chinese models. Source: [Baidu, 9 May](https://ernie.baidu.com/blog/posts/ernie-5.1-0508-release)."
+  },
+  {
+   "idx": 1,
+   "title": "Discounts and price comparisons > Nous Portal gives $20 off to its first 200 new users",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "The code came with the launch of Nous Portal, a subscription that puts more than 300 models from several labs behind one key. The Portal also bundles web search, scraping, image generation, a browser and code execution. The offer covers the first 200 new accounts only. Source: [Nous Research on X, 9 May](https://x.com/NousResearch/status/2053205916640592325)."
+  }
+ ]
+}

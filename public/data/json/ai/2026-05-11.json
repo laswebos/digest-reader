@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-05-11",
+ "title": "AI coding digest — 11 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-11&topic=ai",
+ "source": "/data/ai/2026-05-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code gets a /goal command that loops until done",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "/goal takes a completion condition and keeps Claude working across turns until the condition is true. It became generally available on 11 May in the CLI. The command moves the stopping rule from the prompt to a check the agent repeats. Source: [Claude, 11 May](https://claude.com/changelog/claude-code-goal-command)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.139 ships 50 changes",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic published 2.1.139 on 11 May with 50 notes. It came three days after 2.1.136 and two days before the month's largest batch. The pair shows how fast the command line tool now moves between feature and repair builds. Source: [Tesseract AI, 11 May](https://tesseract.dev/reports/coding-agents/claude-code/2.1.139/)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-05-06",
+ "title": "HT project digest — 6 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-06&topic=ht",
+ "source": "/data/ht/2026-05-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance rewrites margin tiers for eight TradFi perpetuals on 8 May",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "From 04:00 UTC on 8 May, the leverage and margin tiers change for TSLAUSDT, SNDKUSDT, MUUSDT, CRCLUSDT, INTCUSDT, MSTRUSDT, NVDAUSDT and PLTRUSDT. For example, the lowest tier moves to 16x to 20x up to a $5,000 notional. Existing positions are affected and running grids can expire. What it means for HT: any futures grid on these symbols needs its size and liquidation maths rechecked before the change. Source: [Binance, 6 May](https://www.binance.com/en/support/announcement/detail/e2563decc21c49c79f9a45e577c37b46)."
+  }
+ ]
+}

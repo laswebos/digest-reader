@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-05-05",
+ "title": "Finance digest — 5 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-05&topic=finance",
+ "source": "/data/finance/2026-05-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > AMD beats and guides above estimates",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "AMD reported revenue of $10.25 billion against $9.89 billion expected, with adjusted earnings of $1.37 a share. Data centre sales rose 57% to $5.8 billion. The company guided the second quarter to about $11.2 billion, and the stock rose 16% the next day. Source: [CNBC, 5 May](https://www.cnbc.com/2026/05/05/amd-q1-2026-earnings-report.html)."
+  },
+  {
+   "idx": 1,
+   "title": "World > PayPal plans to cut about 20% of its staff",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "New chief executive Enrique Lores set out a two-to-three-year plan to remove about 4,760 roles and save at least $1.5 billion a year. The cuts came with weaker first-quarter profit. PayPal had 23,800 employees at the end of 2025. Source: [Quartz, 6 May](http://qz.com/paypal-layoffs-ceo-turnaround-cost-cutting-050626)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Turkey's inflation jumps to 32.4%",
+   "section": "MENA",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "April inflation rose from 30.9% in March and beat forecasts. The central bank is now expected to slow its easing, with the policy rate seen near 33% by December instead of much lower. Energy and fertiliser costs add to the risk. Source: [MUFG Research, 5 May](https://mufgresearch.com/macro/middle-east-daily-05-may-2026)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-05-31",
+ "title": "Finance digest — 31 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-31&topic=finance",
+ "source": "/data/finance/2026-05-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > China's factory PMI slips to the 50 line",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The official manufacturing index fell from 50.3 in April to 50.0 in May, the lowest in three months. New export orders contracted while input costs stayed high. The non-manufacturing index rose to 50.1. Source: [Reuters, 31 May](https://www.reuters.com/world/china/china-factory-activity-stalls-may-demand-weakens-2026-05-31)."
+  },
+  {
+   "idx": 1,
+   "title": "World > US tightens chip licence rules for Chinese units abroad",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Bureau of Industry and Security said licences are needed for advanced chips sent to entities headquartered in China, even outside the country. Hundreds of thousands of chips may have reached such units. Owners do not have to stop using them. Source: [Reuters, 31 May](https://www.reuters.com/world/china/us-takes-step-halt-nvidia-ai-chip-shipments-chinese-firms-outside-china-2026-05-31)."
+  }
+ ]
+}

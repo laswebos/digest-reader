@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-05-21",
+ "title": "My hardware digest — 21 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-21&topic=hardware",
+ "source": "/data/hardware/2026-05-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Yandex Station > YandexStation 3.21.1 adds wav streaming to the speakers",
+   "section": "Yandex Station",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "The 21 May patch lets the integration stream wav audio to a Station. That helps when you send your own sounds or voice prompts instead of a Yandex answer. It is a small fix on top of 3.21.0. Source: [GitHub, 21 May](https://github.com/AlexxIT/YandexStation/releases/tag/v3.21.1)."
+  }
+ ]
+}

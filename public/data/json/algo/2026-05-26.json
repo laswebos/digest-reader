@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-05-26",
+ "title": "Algo trading digest — 26 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-26&topic=algo",
+ "source": "/data/algo/2026-05-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Code and libraries for algo trading > WhiteBIT adds a retail flag to limit orders",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Create Limit Order and Bulk Limit Order now take a retail flag. The change lets the exchange route or report those orders separately. The API changelog also notes that the flag is optional. Source: [WhiteBIT, 26 May](https://docs.whitebit.com/changelog)."
+  }
+ ]
+}

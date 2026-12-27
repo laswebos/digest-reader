@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-05-12",
+ "title": "AI coding digest — 12 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-12&topic=ai",
+ "source": "/data/ai/2026-05-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Gemini CLI 0.42.0 adds an Auto Memory Inbox",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 0.42.0 collects, sorts and surfaces facts an agent should keep for later sessions. It builds on tiered memory files and auto memory from the releases before it. The client lists three changes in the notes. Source: [Tesseract AI, 12 May](https://tesseract.dev/reports/coding-agents/gemini-cli/0.42.0/)."
+  }
+ ]
+}

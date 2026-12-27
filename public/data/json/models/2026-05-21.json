@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-05-21",
+ "title": "AI models and offers digest — 21 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-21&topic=models",
+ "source": "/data/models/2026-05-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Gemini Omni edits video by conversation",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google DeepMind's Omni is a video editor that takes text, images and video and keeps a scene consistent across many edits. It works like Nano Banana but for moving pictures, and each change builds on the last. It is live in the Gemini app, Google Flow and YouTube, with API access to come. Source: [Google DeepMind, 21 May](https://deepmind.google/models/gemini-omni)."
+  },
+  {
+   "idx": 1,
+   "title": "Credits, trials, student and startup programs > Google opens an agent contest with $500 of credits",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The Google for Startups AI Agents Challenge is open to founders and developers worldwide. Each entrant gets $500 in cloud credits and access to the Agent Platform, and the prize pool is $90,000. Winners are judged on working agents, not pitches. Source: [Google Cloud, 21 May](https://cloud.google.com/blog/topics/startups/startup-news-from-io-and-what-it-means-to-founders)."
+  }
+ ]
+}

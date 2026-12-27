@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-05-15",
+ "title": "HT project digest — 15 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-15&topic=ht",
+ "source": "/data/ht/2026-05-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Flutter 3.44.0 ships with Swift Package Manager as the iOS default",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The 15 May stable release makes Swift Package Manager the default for iOS and macOS and adds Hybrid Composition++ on Android. It also previews multi-window desktop support and starts moving Material and Cupertino out of the core framework. What it means for HT: max-journal can stay on its current channel, but a later upgrade will change iOS build settings and may touch Material imports. Source: [GitHub, 15 May](https://github.com/flutter/flutter/releases/tag/3.44.0)."
+  }
+ ]
+}

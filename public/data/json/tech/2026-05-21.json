@@ -1,0 +1,19 @@
+{
+ "topic": "tech",
+ "date": "2026-05-21",
+ "title": "Tech news digest — 21 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-21&topic=tech",
+ "source": "/data/tech/2026-05-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AMD starts making its Venice server chip on TSMC 2nm",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "AMD began the production ramp of its sixth-generation EPYC processor, codenamed Venice, on TSMC's 2nm process in Taiwan. Later output will come from TSMC's Arizona plant. It is the first server CPU family on that node. Source: [AMD, 21 May](https://ir.amd.com/news-events/press-releases/detail/1287/amd-announces-production-ramp-of-next-generation-amd-epyc-processor-venice-on-tsmc-2nm-process-technology)."
+  }
+ ]
+}

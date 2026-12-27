@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-05-27",
+ "title": "Algo trading digest — 27 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-27&topic=algo",
+ "source": "/data/algo/2026-05-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Open-source crypto algo projects > ccxt 4.5.56 fixes MEXC swap order parsing",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release repairs how createswaporder responses are parsed on MEXC. It also restores a release file that had gone missing and skips the Go build for that tag. Small patch releases like this are how the library keeps up with venue changes. Source: [ccxt, 27 May](https://github.com/ccxt/ccxt/releases/tag/v4.5.56)."
+  }
+ ]
+}

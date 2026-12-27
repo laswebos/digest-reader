@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-05-31",
+ "title": "Tech news digest — 31 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-31&topic=tech",
+ "source": "/data/tech/2026-05-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "US closes a loophole on Nvidia chips sold to Chinese units abroad",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Bureau of Industry and Security said licence rules apply to entities headquartered in China even when they sit outside the country. Industry sources say hundreds of thousands of advanced chips may have reached such units. Current owners do not have to stop using the hardware. Source: [Reuters, 31 May](https://www.reuters.com/world/china/us-takes-step-halt-nvidia-ai-chip-shipments-chinese-firms-outside-china-2026-05-31)."
+  },
+  {
+   "idx": 1,
+   "title": "TSMC puts Nvidia AI to work inside its fabs",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "TSMC is using Nvidia CUDA-X libraries for lithography, process simulation and fab control. Its defect inspection runs on Nvidia Metropolis and TAO, which cut repeated labelling and retraining. Nvidia says GPU lithography improves cost or cycle time by 20% to 50%. Source: [NVIDIA, 31 May](https://nvidianews.nvidia.com/news/nvidia-and-tsmc-bring-ai-into-fabs-to-advance-semiconductor-design-and-manufacturing)."
+  }
+ ]
+}
