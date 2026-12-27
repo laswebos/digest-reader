@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-04-01",
+ "title": "Algo trading digest — 1 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-01&topic=algo",
+ "source": "/data/algo/2026-04-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > Forecasting durations in a limit order book with a self-exciting process",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper proposes a self-exciting point process for forecasting the time between events in a limit order book. The model keeps the self-exciting and decay structure while matching the heavy tails seen in high-frequency data. The authors prove stability conditions for the process and report strong forecasts on ultra-high-frequency trading data. Source: [arXiv, 1 Apr](https://arxiv.org/abs/2604.00346)."
+  }
+ ]
+}

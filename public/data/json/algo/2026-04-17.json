@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-04-17",
+ "title": "Algo trading digest — 17 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-17&topic=algo",
+ "source": "/data/algo/2026-04-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Mean reversion on Polymarket binary contracts",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Quantpedia studies mean-reversion trades on three Polymarket binary contracts with different risk profiles: one close to a sure payout and two volatile contracts. The research asks whether systematic reversion trades can earn risk-adjusted returns once the trader already has a view on the mispricing. It finds that returns hold with limit orders but fall once transaction costs are included. Source: [Quantpedia, 17 Apr](https://quantpedia.com/exploiting-mean-reversion-in-decentralized-prediction-markets-evidence-from-polymarket-binary-contracts/)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Quantpylib adds Databento live market data",
+   "section": "Quant",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "HangukQuant added Databento's live market data to quantpylib, with the same initialise, subscribe and handler sequence used for other feeds. The post links the docs and notes that order tracking in the OMS utility library has improved. It also points to a tutorial on market making in about 300 lines of code. Source: [HangukQuant Research, 17 Apr](https://www.research.hangukquant.com/p/quantpylib-rwa-integration-databento)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Databento data comes to QuantConnect's LEAN engine",
+   "section": "Quant",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Databento released an integration with LEAN, QuantConnect's open-source trading engine. Users can pull Databento's CME futures data into LEAN for downloads, backtests, research notebooks and live trading without writing a custom data connector. The setup needs a Databento API key, and live data needs an active plan and licence. Source: [Databento blog, 17 Apr](https://databento.com/blog/quantconnect-lean-integration)."
+  }
+ ]
+}

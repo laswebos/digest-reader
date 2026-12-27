@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-04-22",
+ "title": "Algo trading digest — 22 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-22&topic=algo",
+ "source": "/data/algo/2026-04-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Arbitrage in Polymarket NBA markets is rare and short-lived",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors rebuild market states from more than 75 million limit order book snapshots over 173 NBA games on Polymarket. They find very few single-market arbitrage chances: seven executable episodes, each lasting a median of 3.6 seconds. Cross-market, or combinatorial, gaps were more common, with 290 episodes mostly in the last minutes of live play. Source: [arXiv, 22 Apr](https://arxiv.org/abs/2605.00864)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Replication test of an agent-based model of latency arbitrage",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors try to replicate Wah and Wellman's 2016 agent-based model of latency arbitrage across fragmented markets. They find faithful replication hard because the original paper lacks implementation details and quantitative reporting, and more complex scenarios align less well. Running more simulations lets them build bootstrap confidence intervals, but they still reject quantitative alignment. Source: [arXiv, 22 Apr](https://arxiv.org/abs/2604.20067)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Detecting hidden stress in limit order books before it shows",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper models limit order books with three states: stable, a hidden buildup phase and stress. It shows that the hidden phase can be identified and gives conditions for positive expected warning time. In 200 simulations, a trigger-based detector using several signal channels gave an average lead time of 18.6 timesteps before visible stress. Source: [arXiv, 22 Apr](https://arxiv.org/abs/2604.20949)."
+  }
+ ]
+}

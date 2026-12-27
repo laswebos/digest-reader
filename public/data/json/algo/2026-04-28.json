@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-04-28",
+ "title": "Algo trading digest — 28 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-28&topic=algo",
+ "source": "/data/algo/2026-04-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > A volume-price-adjusted MACD rule tested on US indices",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors add volume, volatility and intraday price structure to the standard MACD indicator and add a sensitivity parameter for earlier entries. They test the volume-price-adjusted MACD on the S&P 500, Nasdaq-100 and Dow Jones Industrial Average. The model is calibrated on 2018 to 2022 data and tested out of sample from 2023 to February 2026, where it usually beat the baseline MACD on profit, risk-adjusted return and downside risk. Source: [arXiv, 28 Apr](https://arxiv.org/abs/2604.26063)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Quantpylib adds the Lighter exchange",
+   "section": "Quant",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Quantpylib now supports the Lighter exchange with example scripts, documentation and gateway compatibility. HangukQuant says the wrapper has a new interface over the official Lighter SDK and works with the library's market-making features. The post links the code and docs. Source: [HangukQuant Research, 28 Apr](https://www.research.hangukquant.com/p/quantpylib-lighter-integration)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > LEAN adds eToro, information coefficient indicators and ObjectStore helpers",
+   "section": "Quant",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "QuantConnect published LEAN release notes for versions 18216 to 18297. The update adds eToro brokerage integration, time-series and cross-sectional information coefficient indicators and Interactive Brokers FIX Financial Advisor settings. It also expands extended-hours order support and adds Python helpers for saving data in ObjectStore. Source: [QuantConnect, 28 Apr](https://www.quantconnect.com/lean/21836/etoro-integration-information-coefficient-indicators-objectstore-enhancements/)."
+  }
+ ]
+}

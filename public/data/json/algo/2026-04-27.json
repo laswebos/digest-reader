@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-04-27",
+ "title": "Algo trading digest — 27 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-27&topic=algo",
+ "source": "/data/algo/2026-04-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Prediction market prices as a focal point for coordination",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper argues that prediction market prices can act as a coordination point, not only as forecasts. Using transaction-level data from the 2024 US presidential election, it says a market signal matters more when it persists, when many types of traders react, and when platforms agree. It proposes a Signal Credibility Index built from these parts. Source: [arXiv, 27 Apr](https://arxiv.org/abs/2604.24147)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > A state-dependent Hawkes process for limit order books",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors propose an extended state-dependent Hawkes process for limit order books that allows states to disappear, which happens often in high-frequency trading. They prove the maximum likelihood estimate stays separable and give an efficient two-step procedure. On three months of tick data for Mitsubishi UFJ Financial Group, the model reproduces the upward slope of the volatility signature plot. Source: [arXiv, 27 Apr](https://arxiv.org/abs/2604.23961)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Eight facts about the Polymarket order book",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors study Polymarket's order book with 30 billion tick-level events over 52 days, joined to on-chain trades, across 600 pre-registered markets. They report eight facts, including a longshot spread premium, a depth curve closer to uniform than to top-of-book, spreads that differ by category and a median wash-trade share of 1% with a 22% upper tail. Median delay in the archive feed was under 50 milliseconds, with a tail of several seconds. Source: [arXiv, 27 Apr](https://arxiv.org/abs/2604.24366)."
+  }
+ ]
+}

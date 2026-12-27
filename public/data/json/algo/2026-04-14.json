@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-04-14",
+ "title": "Algo trading digest — 14 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-14&topic=algo",
+ "source": "/data/algo/2026-04-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Which speakers move stocks after an earnings call",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors use FinBERT to score 6.5 million sentences from 16,428 S&P 500 earnings call transcripts from 2015 to 2025. They weight sentiment by speaker, with analysts at 49%, CFOs at 30% and executives at 16%, and find that not every speaker moves the stock after earnings. The weighted signal gave an out-of-sample Spearman IC of 0.142 and a monthly long-short alpha of 2.03% after controls. Source: [arXiv, 14 Apr](https://arxiv.org/abs/2604.13260)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > When AI trading agents share the same view of the market",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper models AI trading agents with a two-layer decision structure: a nonlinear layer that maps market states to features and an adaptive linear layer that turns them into return forecasts. It separates representation homogeneity, how similarly agents encode states, from forecast overlap, how similar their forecasts are. The model is calibrated to high-frequency market moments to study when shared representations may cause systemic instability. Source: [arXiv, 14 Apr](https://arxiv.org/abs/2604.22818)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > No trading algorithm can win in every market",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors prove that no trading algorithm can guarantee a profit in every market. For each deterministic program, they construct a price path on which every active position loses and staying out earns nothing. They also show the conditions under which a computable trader can profit at every step and discuss limits on learning market rules and certifying future events. Source: [arXiv, 14 Apr](https://arxiv.org/abs/2604.13334)."
+  }
+ ]
+}

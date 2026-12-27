@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-04-07",
+ "title": "Algo trading digest — 7 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-07&topic=algo",
+ "source": "/data/algo/2026-04-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Momentum signals for switching between emerging market and US equities",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Quantpedia tests whether momentum and trend signals can time the choice between Emerging Market and US equities. The study builds a dynamic allocation model from the EM-USA spread and runs backtests from 1997 to 2026. It argues that relative performance is not random and moves in persistent cycles. Source: [Quantpedia, 7 Apr](https://quantpedia.com/systematic-tactical-allocation-in-emerging-markets-vs-u-s-a-momentum-based-approach/)."
+  }
+ ]
+}

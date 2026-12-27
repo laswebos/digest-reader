@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-04-09",
+ "title": "Algo trading digest — 9 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-09&topic=algo",
+ "source": "/data/algo/2026-04-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Language model traders range from stable to speculative bubbles",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors simulate a financial market with 15 language models of different sizes and providers to see how they behave as traders. The models range from stable coordination on fundamental value to human-like speculative bubbles, which does not fit rational expectations. In markets with mixed agent types, outcomes varied widely across repeated runs. Source: [arXiv, 9 Apr](https://arxiv.org/abs/2604.18602)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Quantpedia opens an API for its Screener and strategy data",
+   "section": "Quant",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Quantpedia summed up March 2026, including an API that gives external users access to its Screener and individual strategy data. The recap also lists the next Uncorrelated alternative investment events and a reminder about the Quantpedia Awards 2026, with a $25,000 prize pool. It closes with updates to Quantpedia Premium. Source: [Quantpedia, 9 Apr](https://quantpedia.com/quantpedia-in-march-2026/)."
+  }
+ ]
+}

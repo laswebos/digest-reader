@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-04-29",
+ "title": "Algo trading digest — 29 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-29&topic=algo",
+ "source": "/data/algo/2026-04-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > For the love of the game: data mining and vibe quanting",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Robot Wealth argues that data mining and 'vibe quanting', where an AI tries many rules until one works, are the same thing. The post says both try to skip the hard question: who pays you, and why do they keep paying? It gives an example of a forced rebalance by a wealth manager near month-end, where the flows are predictable and not driven by price. Source: [Robot Wealth, 29 Apr](https://robotwealth.com/for-the-love-of-the-game/)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Constrained language model agents search for crypto factors",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors use constrained language model agents to search for cryptocurrency factors under a fixed protocol. The agent reads a record of past experiments, proposes testable factor ideas and maps them to recipes, while a deterministic engine enforces data splits, selection rules, transaction costs and portfolio tests. A portfolio trained on 2020 to 2022 data returned 44.55% a year with a Sharpe ratio of 1.55 out of sample in 2024 to 2026, after a 5 basis point one-way cost. Source: [arXiv, 29 Apr](https://arxiv.org/abs/2604.26747)."
+  },
+  {
+   "idx": 2,
+   "title": "Research and strategy ideas > A diagnostic for how much a prediction market price move can be trusted",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "This paper turns the Signal Credibility Index from earlier work into a stand-alone diagnostic for prediction market price moves. It adds a persistence ratio on logit prices, a weighted form that includes trade-flow concentration, and a time-varying version for real-time monitoring. Monte Carlo tests cover an out-of-distribution stress case, coordinated multi-wallet manipulation and a comparison with logistic regression. Source: [arXiv, 29 Apr](https://arxiv.org/abs/2604.27041)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-04-03",
+ "title": "Algo trading digest — 3 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-03&topic=algo",
+ "source": "/data/algo/2026-04-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Fine-tuning reduces extrapolation bias in language model forecasts",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors fine-tune open language models with LoRA on instruction data built from rational benchmark forecasts to reduce extrapolation bias. In controlled forecasting tests and in cross-sectional stock return prediction, fine-tuning corrected the bias out of sample. They describe the method as a low-cost and general way to debias language models. Source: [arXiv, 3 Apr](https://arxiv.org/abs/2604.02921)."
+  }
+ ]
+}

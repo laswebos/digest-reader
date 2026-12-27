@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-04-23",
+ "title": "Algo trading digest — 23 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-23&topic=algo",
+ "source": "/data/algo/2026-04-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > The Order Book Edge: retail traders play a different game",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The Order Book Edge argues that retail traders lose money mainly because they play a different game from institutions. Institutions use forward-looking data, futures, options and deep research, while retail traders react to spot prices, news and lagging indicators. The post presents AI-generated trading bots and Python code as a way to close that gap. Source: [The Order Book Edge, 23 Apr](https://www.theorderbookedge.com/p/the-trading-game-has-fundamentally)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Pricing merger contracts when the broker's trades move the price",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors study how a broker should execute and price contracts used in mergers and acquisitions, including total return swaps, collars and TWAP-based contracts. They derive optimal execution and fees for cash-settled and physically delivered contracts when trades have linear price impact. They find linear cash-settled contracts cost more and are more open to manipulation or statistical arbitrage by the broker, while nonlinear and Asian contracts are also exposed. Source: [arXiv, 23 Apr](https://arxiv.org/abs/2604.21581)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Profit and loss of liquidity providers in concentrated pools on Base",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors rebuild the profit and loss of liquidity providers in WETH/USD pools on the Base chain across Uniswap, Aerodrome, PancakeSwap and SushiSwap. They study providers who do not hedge inventory risk or earn outside rewards, and they build a measure that tracks both final capital and its path over time. They estimate the share of profitable providers and sort positions into 15 types. Source: [arXiv, 23 Apr](https://arxiv.org/abs/2604.22069)."
+  }
+ ]
+}

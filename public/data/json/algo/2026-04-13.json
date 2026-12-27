@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-04-13",
+ "title": "Algo trading digest — 13 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-13&topic=algo",
+ "source": "/data/algo/2026-04-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Market losses used as a training signal for language model agents",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors put language model agents into live financial markets and treat real losses as a negative signal for alignment. Their 20-month study follows a system from a high-turnover baseline to a more robust, liquidity-aware structure that pays attention to execution costs and slippage. They call the method Out-of-Money Reinforcement Learning. Source: [arXiv, 13 Apr](https://arxiv.org/abs/2604.11477)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Rank correlation, not average error, predicts battery trading value",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors test how forecast quality affects earnings from a battery storage system trading in German and Swiss power markets from 2020 to 2025. They find rank correlation, not mean absolute error, predicts the value of intraday dispatch. Forecasts with Kendall tau about 0.85 to 0.95 captured up to 97% to 100% of the revenue from perfect foresight. Source: [arXiv, 13 Apr](https://arxiv.org/abs/2604.12082)."
+  }
+ ]
+}

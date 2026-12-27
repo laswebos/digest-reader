@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-04-12",
+ "title": "Algo trading digest — 12 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-12&topic=algo",
+ "source": "/data/algo/2026-04-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > Cutting Hyperliquid order signing from 2.5 ms to under 0.1 ms",
+   "section": "Quant",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "HangukQuant describes changes to quantpylib's Hyperliquid wrapper that cut order signing time from about 2.4 to 2.6 milliseconds to under 0.1 milliseconds. The post explains how the EIP-712 signing path repeatedly hashes static parts of the payload and which parts can be moved out of the hot path. It frames the work as reducing latency for market makers. Source: [HangukQuant Research, 12 Apr](https://www.research.hangukquant.com/p/optimising-the-hyperliquid-python)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-04-11",
+ "title": "Algo trading digest — 11 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-11&topic=algo",
+ "source": "/data/algo/2026-04-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > How to measure the effect of institutional liquidity on prediction markets",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper sets out a research design for what happens when institutional liquidity enters prediction markets. It asks whether spreads tighten, price discovery improves and gains reach the slowest traders, and it lists the identification problems in live venue data. A synthetic microstructure model tests the measurement pipeline; the authors say market-maker coverage, incentives and automation need not work through the same channel. Source: [arXiv, 11 Apr](https://arxiv.org/abs/2604.10005)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Mandatory disclosure helps more when market making is less competitive",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors build a multi-period Kyle-type model with mandatory disclosure of informed trades and imperfect competition among market makers. They show that disclosure lowers trading costs by reducing price impact and that the benefit is larger when competition is weak. They check this with the 2002 Sarbanes-Oxley Act and find that spreads fell more for stocks with fewer active market makers. Source: [arXiv, 11 Apr](https://arxiv.org/abs/2604.10194)."
+  }
+ ]
+}

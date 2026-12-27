@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-04-02",
+ "title": "Algo trading digest — 2 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-02&topic=algo",
+ "source": "/data/algo/2026-04-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Reinforcement learning for speculative trading with an exploratory objective",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors study when to enter and exit a speculative trade under an exploratory reinforcement learning framework. They model entry and exit times as jump times of Cox processes and add an entropy term to the objective. The paper derives closed-form optimal policies and shows the learning objective converges to the value function of the original stopping problem. Source: [arXiv, 2 Apr](https://arxiv.org/abs/2604.02035)."
+  }
+ ]
+}
