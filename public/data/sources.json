@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T11:26:04.816Z",
+ "stamp": "2026-12-27T11:54:41.080Z",
  "check": {
   "dates": [
    "2026-12-22"
@@ -19,13 +19,13 @@
   "to": "2026-12-22T10:57:29.515Z"
  },
  "summary": {
-  "sources": 1142,
-  "items": 9508,
+  "sources": 1144,
+  "items": 9536,
   "checked": 306,
   "ok": 254,
   "blocked": 45,
   "broken": 7,
-  "unchecked": 836
+  "unchecked": 838
  },
  "sources": [
   {
@@ -42,6 +42,27 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:43.915Z",
+   "health": "ok"
+  },
+  {
+   "host": "github.com",
+   "items": 848,
+   "days": 233,
+   "topics": [
+    "ai",
+    "models",
+    "algo",
+    "hardware",
+    "ht",
+    "launches",
+    "review"
+   ],
+   "last": "2026-12-27",
+   "checked": 101,
+   "ok": 101,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T10:57:29.515Z",
    "health": "ok"
   },
   {
@@ -62,27 +83,6 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:43.915Z",
-   "health": "ok"
-  },
-  {
-   "host": "github.com",
-   "items": 831,
-   "days": 231,
-   "topics": [
-    "ai",
-    "models",
-    "algo",
-    "hardware",
-    "ht",
-    "launches",
-    "review"
-   ],
-   "last": "2026-12-27",
-   "checked": 101,
-   "ok": 101,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T10:57:29.515Z",
    "health": "ok"
   },
   {
@@ -2333,6 +2333,21 @@
    "health": "unchecked"
   },
   {
+   "host": "xpenology.com",
+   "items": 5,
+   "days": 5,
+   "topics": [
+    "hardware"
+   ],
+   "last": "2026-04-27",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "aicalculatorpro.com",
    "items": 4,
    "days": 4,
@@ -2599,6 +2614,21 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T09:01:18.234Z",
    "health": "ok"
+  },
+  {
+   "host": "forum.keenetic.com",
+   "items": 4,
+   "days": 4,
+   "topics": [
+    "hardware"
+   ],
+   "last": "2026-04-24",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
   },
   {
    "host": "inceptionlabs.ai",
@@ -3719,6 +3749,21 @@
    "broken": 0,
    "blocked": 3,
    "checkedAt": "2026-12-22T10:57:29.515Z",
+   "health": "blocked"
+  },
+  {
+   "host": "xdaforums.com",
+   "items": 3,
+   "days": 3,
+   "topics": [
+    "hardware"
+   ],
+   "last": "2026-11-19",
+   "checked": 4,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 4,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
    "health": "blocked"
   },
   {
@@ -17572,21 +17617,6 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
-  },
-  {
-   "host": "xdaforums.com",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "hardware"
-   ],
-   "last": "2026-11-19",
-   "checked": 4,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 4,
-   "checkedAt": "2026-12-21T13:32:35.224Z",
-   "health": "blocked"
   },
   {
    "host": "xwiki.com",

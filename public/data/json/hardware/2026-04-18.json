@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-04-18",
+ "title": "My hardware digest — 18 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-18&topic=hardware",
+ "source": "/data/hardware/2026-04-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 5 > LineageOS 18.1 Build 2 arrives for cronos as v0.2",
+   "section": "Echo Show 5",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Build 2 of LineageOS 18.1 for the Echo Show 5 second gen (cronos) is published as v0.2. It fixes random Wi-Fi disconnects, wrong light sensor readings and microphone problems on some units. The build also adds double-tap to wake in the always-on display, ADB over the network, a Bluetooth A2DP sink and OTA support, and it syncs the latest LineageOS security patches. Source: [GitHub, 18 Apr](https://github.com/amazon-oss/releases/releases/tag/lineage-18.1-cronos-v0.2)."
+  },
+  {
+   "idx": 1,
+   "title": "Xpenology > Arc changes its patch logic and refreshes the tree code",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Arc changes its patch logic in include/functions.sh and updates the tree code the same day. Both commits are small edits to the loader scripts and carry no release tag. Source: [GitHub, 18 Apr](https://github.com/AuxXxilium/arc/commit/477827c1823915121f065d1e93aa5110088148e5)."
+  }
+ ]
+}

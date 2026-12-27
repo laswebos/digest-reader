@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-04-14",
+ "title": "My hardware digest — 14 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-14&topic=hardware",
+ "source": "/data/hardware/2026-04-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > Tinycore Redpill v1.2.9.0 starts HBA controller support",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Tinycore Redpill v1.2.9.0 brings the first HBA controller support. The release starts with Geminilake on DS920+, R1000 on DS923+ and V1000 on DS1621+. Source: [GitHub, 14 Apr](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.2.9.0)."
+  }
+ ]
+}

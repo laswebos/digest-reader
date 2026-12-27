@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-04-03",
+ "title": "My hardware digest — 3 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-03&topic=hardware",
+ "source": "/data/hardware/2026-04-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > Tinycore Redpill v1.2.8.8 fixes missing firmware in the PML method",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Tinycore Redpill v1.2.8.8 fixes missing firmware files in the PML build method. The initrd-dsm file grows by about 60 to 100 MB in this release, so the loader image is larger. Source: [GitHub, 3 Apr](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.2.8.8)."
+  }
+ ]
+}

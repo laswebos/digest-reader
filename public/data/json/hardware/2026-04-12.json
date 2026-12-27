@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-04-12",
+ "title": "My hardware digest — 12 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-12&topic=hardware",
+ "source": "/data/hardware/2026-04-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > Tinycore Redpill v1.2.8.9 splits kernel modules by platform and DSM",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Tinycore Redpill v1.2.8.9 starts to separate and stabilize the lkm and redpill.ko modules by platform and DSM version. The release is a step toward more stable kernel modules for each supported build. Source: [GitHub, 12 Apr](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.2.8.9)."
+  }
+ ]
+}

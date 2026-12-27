@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-04-08",
+ "title": "My hardware digest — 8 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-08&topic=hardware",
+ "source": "/data/hardware/2026-04-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GeekMagic SmallTV Pro > User asks for simple weather clock faces from the Ultra",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "A user asks for a choice of clock faces on the SmallTV Pro like the ones on the Ultra. They single out the simple weather clock as their favourite. The request is closed. Source: [GitHub, 8 Apr](https://github.com/GeekMagicClock/smalltv-pro/issues/183)."
+  }
+ ]
+}

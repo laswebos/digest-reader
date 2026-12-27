@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-04-19",
+ "title": "My hardware digest — 19 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-19&topic=hardware",
+ "source": "/data/hardware/2026-04-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 5 > Owner gets cronos touch input to work by raising the zoom level",
+   "section": "Echo Show 5",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "One owner reports that touch input started to work after they raised the zoom level in display settings. The post does not explain why the trick helps, and the developer has not confirmed it. It is still a quick test for other Echo Show 5 owners. Source: [XDA, 19 Apr](https://xdaforums.com/t/rom-unofficial-11-cronos-lineageos-18-1-for-the-amazon-echo-show-5-2021.4772598/post-90567542)."
+  },
+  {
+   "idx": 1,
+   "title": "Xpenology > Tinycore Redpill v1.2.9.1 fixes HBA disk data and firmware version display",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Tinycore Redpill v1.2.9.1 fixes the display of the firmware version on HBA disks. It also fixes a failure when the loader writes HBA syno_block_info data. Source: [GitHub, 19 Apr](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.2.9.1)."
+  }
+ ]
+}

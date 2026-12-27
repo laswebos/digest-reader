@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-04-17",
+ "title": "My hardware digest — 17 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-17&topic=hardware",
+ "source": "/data/hardware/2026-04-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > Owner on TCRP asks about a jump from DSM 7.1 to 7.3",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "An owner on TCRP and DSM 7.1 asks if a direct update to DSM 7.3 is safe on a DS920+ build. The reply suggests writing the RR 26.3.3 loader to a new USB stick and installing as DS425+ instead of an in-place jump. The thread also notes that DSM 7.2.x is the oldest branch that still gets security updates. Source: [Xpenology forum, 17 Apr](https://xpenology.com/forum/topic/71626-update-from-dsm-71-42661-update-1-to-73-latest/?do=findComment&comment=487139)."
+  },
+  {
+   "idx": 1,
+   "title": "GeekMagic SmallTV Pro > User wants a manual IP address to stop address conflicts",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "A user asks for a way to set a static IP address by hand. Their SmallTV Pro took the address that was already assigned to their laptop. The request is still open. Source: [GitHub, 17 Apr](https://github.com/GeekMagicClock/smalltv-pro/issues/185)."
+  }
+ ]
+}

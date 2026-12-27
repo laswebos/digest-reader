@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-04-23",
+ "title": "My hardware digest — 23 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-23&topic=hardware",
+ "source": "/data/hardware/2026-04-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GeekMagic SmallTV Pro > World clock screen requested for the SmallTV Pro",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "A user requests a world clock screen that shows several time zones at once. The request is open. Source: [GitHub, 23 Apr](https://github.com/GeekMagicClock/smalltv-pro/issues/187)."
+  }
+ ]
+}

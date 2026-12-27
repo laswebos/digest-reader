@@ -1,0 +1,39 @@
+{
+ "topic": "hardware",
+ "date": "2026-04-21",
+ "title": "My hardware digest — 21 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-21&topic=hardware",
+ "source": "/data/hardware/2026-04-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > KeeneticOS 5.1 Beta 1 preview adds a custom IPv6 DNS choice",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The first preview build of KeeneticOS 5.1 Beta 1 lets you choose the connection used for a custom IPv6 DNS server. It fixes the IPv6 firewall for OPKG tunnel interfaces and the 2.4 GHz channel width display on MT7628 and MT7603 chips. Small fixes also land for the Application Filter column and File Browser navigation. Source: [Keenetic forum, 21 Apr](https://forum.keenetic.com/topic/24363-changelog-51/#findComment-203360)."
+  },
+  {
+   "idx": 1,
+   "title": "Xpenology > Arc unlocks lkm selection, then reverts it and renames rp to redpill",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Arc unlocks the lkm selection in arc.sh and evo.sh, then reverts that change two days later. The revert lands on 21 April, and a ramdisk commit on the same day renames rp to redpill. No release tag is attached to either change. Source: [GitHub, 21 Apr](https://github.com/AuxXxilium/arc/commit/4757620cfdd01e5ac88b6faebbd21de649506f45)."
+  },
+  {
+   "idx": 2,
+   "title": "GeekMagic SmallTV Pro > User asks for a Lua runtime and an app store",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "A user asks for an embedded Lua interpreter and an app store so other people can add apps to the device. The request is closed with two comments. Source: [GitHub, 21 Apr](https://github.com/GeekMagicClock/smalltv-pro/issues/186)."
+  }
+ ]
+}
