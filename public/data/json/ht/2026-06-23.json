@@ -1,0 +1,69 @@
+{
+ "topic": "ht",
+ "date": "2026-06-23",
+ "title": "HT project digest — 23 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-23&topic=ht",
+ "source": "/data/ht/2026-06-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-06-29)",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-06-29). Source: [Binance, 23 Jun](https://www.binance.com/en/support/announcement/ba04ce1272df4bdf8d2595ccb0e1954b)."
+  },
+  {
+   "idx": 1,
+   "title": "Binance Margin Will Add New Pairs",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Margin Will Add New Pairs. Source: [Binance, 23 Jun](https://www.binance.com/en/support/announcement/3af18ad98b3048a3b959ef1405b9d45b)."
+  },
+  {
+   "idx": 2,
+   "title": "Binance Exchange Adds bStocks Advanced Micro Devices (AMDB), iShares MSCI South Korea ETF (EWYB), Intel (INTCB) and Strategy (MSTRB) Trading Pair(s) on Binance Spot",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Exchange Adds bStocks Advanced Micro Devices (AMDB), iShares MSCI South Korea ETF (EWYB), Intel (INTCB) and Strategy (MSTRB) Trading Pair(s) on Binance Spot. Source: [Binance, 23 Jun](https://www.binance.com/en/support/announcement/d1343e10bc2648cd8302c83a5b1223a9)."
+  },
+  {
+   "idx": 3,
+   "title": "Notice of Removal of Spot Trading Pairs",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Notice of Removal of Spot Trading Pairs. Source: [Binance, 23 Jun](https://www.binance.com/en/support/announcement/f91d022b57e549a19bab454148082694)."
+  },
+  {
+   "idx": 4,
+   "title": "Get Coin Delta Amount [NEW] New endpoint to query coin delta amount details for institutional loan hedge",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Get Coin Delta Amount [NEW] New endpoint to query coin delta amount details for institutional loan hedge product. Source: [Bybit V5 changelog, 23 Jun](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 5,
+   "title": "Get Product Info [UPDATE] Add new response field productType ( 0 : Default, 1 : CTA, 2 : Hedge)",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Get Product Info [UPDATE] Add new response field productType ( 0 : Default, 1 : CTA, 2 : Hedge). Source: [Bybit V5 changelog, 23 Jun](https://bybit-exchange.github.io/docs/changelog/v5)."
+  }
+ ]
+}

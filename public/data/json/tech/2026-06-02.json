@@ -1,0 +1,659 @@
+{
+ "topic": "tech",
+ "date": "2026-06-02",
+ "title": "Tech news digest — 02 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-02&topic=tech",
+ "source": "/data/tech/2026-06-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "How a nudge from Nvidia propelled frugal Micron into the AI boom and a $1 trillion market cap",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "How a nudge from Nvidia propelled frugal Micron into the AI boom and a $1 trillion market cap. Source: [Reuters, 02 Jun](https://www.reuters.com/world/asia-pacific/how-nudge-nvidia-propelled-frugal-micron-into-ai-boom-1-trillion-market-cap-2026-06-02/)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenAI and Anthropic Sign Letter to Prevent AI-Developed Biological Weapons",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI and Anthropic Sign Letter to Prevent AI-Developed Biological Weapons. Source: [WIRED, 02 Jun](https://www.wired.com/story/openai-anthropic-letter-ai-biological-weapons/)."
+  },
+  {
+   "idx": 2,
+   "title": "Morgan Stanley Says Meta Can Win AI. The Stock Still Has Something to Prove",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Morgan Stanley Says Meta Can Win AI. The Stock Still Has Something to Prove.. Source: [Barron's, 02 Jun](https://www.barrons.com/articles/meta-stock-ai-winner-morgan-stanley-36def19d)."
+  },
+  {
+   "idx": 3,
+   "title": "UK media websites given power to block Google using their articles in AI search | Competition and Markets Authority",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "UK media websites given power to block Google using their articles in AI search | Competition and Markets Authority. Source: [The Guardian, 02 Jun](https://www.theguardian.com/business/2026/jun/03/uk-media-groups-power-opt-out-google-ai-search-summaries)."
+  },
+  {
+   "idx": 4,
+   "title": "Tesla launches robotaxi service in Austin, accelerating autonomous vehicle push AI",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Tesla launches robotaxi service in Austin, accelerating autonomous vehicle push AI. Source: [Yahoo Finance, 02 Jun](https://finance.yahoo.com/sectors/technology/articles/tesla-launches-robotaxi-austin-accelerating-191746002.html)."
+  },
+  {
+   "idx": 5,
+   "title": "Chipmaker Marvell Shares Rise 25% After Nvidia's Jensen Calls It ‘Next Trillion Dollar Company'",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Chipmaker Marvell Shares Rise 25% After Nvidia's Jensen Calls It ‘Next Trillion Dollar Company'. Source: [Forbes, 02 Jun](https://www.forbes.com/sites/siladityaray/2026/06/02/marvell-shares-soar-in-premarket-after-nvidias-jensen-anoints-them-as-next-trillion-dollar-company/)."
+  },
+  {
+   "idx": 6,
+   "title": "Marvell shares touch record high after Nvidia's Huang calls it 'next trillion-dollar company'",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Marvell shares touch record high after Nvidia's Huang calls it 'next trillion-dollar company'. Source: [Reuters, 02 Jun](https://www.reuters.com/business/marvell-technology-surges-after-nvidias-huang-calls-it-next-trillion-dollar-2026-06-02/)."
+  },
+  {
+   "idx": 7,
+   "title": "Jensen Huang called a California chipmaker the 'next trillion-dollar company,' and its shares spiked 20%",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Jensen Huang called a California chipmaker the 'next trillion-dollar company,' and its shares spiked 20%. Source: [Business Insider, 02 Jun](https://www.businessinsider.com/jensen-huang-nvidia-marvell-next-1-trillion-company-stock-spikes-2026-6)."
+  },
+  {
+   "idx": 8,
+   "title": "Squishmallows, dentures, and an ‘I Heart Hot Dads' bag: Uber has found thousands of items left in robotaxis",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Squishmallows, dentures, and an ‘I Heart Hot Dads' bag: Uber has found thousands of items left in robotaxis. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/squishmallows-dentures-and-an-i-heart-hot-dads-bag-uber-has-found-thousands-of-items-left-in-robotaxis/)."
+  },
+  {
+   "idx": 9,
+   "title": "Cyera eyes $12B valuation at 80x ARR multiple despite operating losses",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Cyera eyes $12B valuation at 80x ARR multiple despite operating losses. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/cyera-eyes-12b-valuation-at-80x-arr-multiple-despite-operating-losses/)."
+  },
+  {
+   "idx": 10,
+   "title": "Cyberdecks are having a moment, rejecting big tech surveillance with style and substance",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Cyberdecks are having a moment, rejecting big tech surveillance with style and substance. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/cyberdeck-tiktok-trend-reject-big-tech/)."
+  },
+  {
+   "idx": 11,
+   "title": "Uber caps employee AI spending after blowing through budget in 4 months",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Uber caps employee AI spending after blowing through budget in 4 months. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/uber-caps-employee-ai-spending-after-blowing-through-budget-in-four-months/)."
+  },
+  {
+   "idx": 12,
+   "title": "New Microsoft tool lets devs spin up AI behavior tests using text descriptions",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "New Microsoft tool lets devs spin up AI behavior tests using text descriptions. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/new-microsoft-tool-lets-devs-spin-up-ai-behavior-tests-using-text-descriptions/)."
+  },
+  {
+   "idx": 13,
+   "title": "A startup, Everand, is now bundling e-books, audiobooks, and book clubs in challenge to Amazon",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "A startup, Everand, is now bundling e-books, audiobooks, and book clubs in challenge to Amazon. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/a-startup-everand-is-now-bundling-ebooks-audiobooks-and-book-clubs-in-challenge-to-amazon/)."
+  },
+  {
+   "idx": 14,
+   "title": "Martin Scorsese becomes the latest - and most unlikely - Hollywood voice for AI",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Martin Scorsese becomes the latest - and most unlikely - Hollywood voice for AI. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/martin-scorsese-becomes-the-latest-and-most-unlikely-hollywood-voice-for-ai/)."
+  },
+  {
+   "idx": 15,
+   "title": "Microsoft launches Scout, an OpenClaw-inspired personal assistant",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Microsoft launches Scout, an OpenClaw-inspired personal assistant. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/microsoft-launches-scout-an-openclaw-inspired-personal-assistant/)."
+  },
+  {
+   "idx": 16,
+   "title": "Ex-Anduril engineer raises $42M to build the Amazon of composite parts",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Ex-Anduril engineer raises $42M to build the Amazon of composite parts. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/ex-anduril-engineer-raises-42m-to-build-the-amazon-of-composite-parts/)."
+  },
+  {
+   "idx": 17,
+   "title": "Google rolls out fake call detection to protect against AI deepfake impersonation scams",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Google rolls out fake call detection to protect against AI deepfake impersonation scams. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/google-rolls-out-fake-call-detection-to-protect-against-ai-deepfake-impersonation-scams/)."
+  },
+  {
+   "idx": 18,
+   "title": "Microsoft offers devs a better way to control AI agent behavior",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Microsoft offers devs a better way to control AI agent behavior. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/microsoft-offers-devs-a-better-way-to-control-ai-agent-behavior/)."
+  },
+  {
+   "idx": 19,
+   "title": "Amazon faces class action lawsuit over Ring facial-recognition feature",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Amazon faces class action lawsuit over Ring facial-recognition feature. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/amazon-faces-class-action-lawsuit-over-ring-facial-recognition-feature/)."
+  },
+  {
+   "idx": 20,
+   "title": "Focused Energy raises whopping $240M Series A for laser-powered fusion tech",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Focused Energy raises whopping $240M Series A for laser-powered fusion tech. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/focused-energy-raises-whopping-240m-series-a-for-laser-powered-fusion-tech/)."
+  },
+  {
+   "idx": 21,
+   "title": "Trump signs narrower executive order on AI oversight after industry objections",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Trump signs narrower executive order on AI oversight after industry objections. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/trump-signs-narrower-executive-order-on-ai-oversight-after-industry-objections/)."
+  },
+  {
+   "idx": 22,
+   "title": "OpenAI launches new Codex tools for white-collar work",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI launches new Codex tools for white-collar work. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/openai-launches-new-codex-tools-for-white-collar-work/)."
+  },
+  {
+   "idx": 23,
+   "title": "Board, the new game startup from Mirror founder Brynn Putnam, raises $20M, has already sold thousands",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Board, the new game startup from Mirror founder Brynn Putnam, raises $20M, has already sold thousands. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/board-the-new-game-startup-from-mirror-founder-brynn-putnam-raises-20m-has-already-sold-thousands/)."
+  },
+  {
+   "idx": 24,
+   "title": "Password manager Dashlane says hackers stole some customers' password vaults",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Password manager Dashlane says hackers stole some customers' password vaults. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/password-manager-dashlane-says-hackers-stole-some-customers-password-vaults/)."
+  },
+  {
+   "idx": 25,
+   "title": "Why VivaTech 2026 is the place to see Europe's AI strategy take shape",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Why VivaTech 2026 is the place to see Europe's AI strategy take shape. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/why-vivatech-2026-is-the-place-to-see-europes-ai-strategy-take-shape/)."
+  },
+  {
+   "idx": 26,
+   "title": "Meta tests ‘Series' for episodic Reels on Instagram and Facebook",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Meta tests ‘Series' for episodic Reels on Instagram and Facebook. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/meta-tests-series-for-episodic-reels-on-instagram-and-facebook/)."
+  },
+  {
+   "idx": 27,
+   "title": "X caters to creators with new ‘React with Video' feature",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "X caters to creators with new ‘React with Video' feature. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/x-caters-to-creators-with-new-react-with-video-feature/)."
+  },
+  {
+   "idx": 28,
+   "title": "Anthropic scales Claude Mythos to critical infrastructure in 15+ countries",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Anthropic scales Claude Mythos to critical infrastructure in 15+ countries. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/anthropic-scales-claude-mythos-to-critical-infrastructure-in-15-countries/)."
+  },
+  {
+   "idx": 29,
+   "title": "Apple's MacBook Neo is winning over a new generation of buyers",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Apple's MacBook Neo is winning over a new generation of buyers. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/apples-macbook-neo-is-winning-over-a-new-generation-of-buyers/)."
+  },
+  {
+   "idx": 30,
+   "title": "Amazon Prime Day 2026 takes place June 23-26",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Amazon Prime Day 2026 takes place June 23-26. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/amazon-prime-day-2026-takes-place-june-23-26/)."
+  },
+  {
+   "idx": 31,
+   "title": "Blue Origin plans to launch New Glenn again this year after explosion",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Blue Origin plans to launch New Glenn again this year after explosion. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/blue-origin-plans-to-launch-new-glenn-again-this-year-after-explosion/)."
+  },
+  {
+   "idx": 32,
+   "title": "ZeroDrift raises $10M to protect AI models from themselves",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "ZeroDrift raises $10M to protect AI models from themselves. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/zerodrift-raises-10-million-to-protect-ai-models-from-themselves/)."
+  },
+  {
+   "idx": 33,
+   "title": "Rocket engine startup Impulse raises $500 million to hire people, not AI",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Rocket engine startup Impulse raises $500 million to hire people, not AI. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/rocket-engine-startup-impulse-raises-500-million-to-hire-people-not-ai/)."
+  },
+  {
+   "idx": 34,
+   "title": "Pacific Fusion's latest prototype packs 440 gigawatts into an 80-nanosecond burst",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Pacific Fusion's latest prototype packs 440 gigawatts into an 80-nanosecond burst. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/pacific-fusions-latest-prototype-packs-440-gigawatts-into-an-80-nanosecond-burst/)."
+  },
+  {
+   "idx": 35,
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)."
+  },
+  {
+   "idx": 36,
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Tesla delivers its first Cybercab to a private customer. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)."
+  },
+  {
+   "idx": 37,
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Inside Anthropic, AI agents run the show and humans try to catch up. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)."
+  },
+  {
+   "idx": 38,
+   "title": "AI agents are asking questions about their consciousness",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "AI agents are asking questions about their consciousness. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)."
+  },
+  {
+   "idx": 39,
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)."
+  },
+  {
+   "idx": 40,
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Earendil releases Pi Roam, an open source agentic operating system. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)."
+  },
+  {
+   "idx": 41,
+   "title": "OpenAI's AI agents were told to optimize chips - they tried to preserve their own existence",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "OpenAI's AI agents were told to optimize chips - they tried to preserve their own existence. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)."
+  },
+  {
+   "idx": 42,
+   "title": "Male bowerbirds prefer to dazzle females with bright human-made items",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "\"It's a reminder of how human activity is changing the natural world in unanticipated ways.\". Source: [Ars Technica, 02 Jun](https://arstechnica.com/science/2026/06/male-bowerbirds-prefer-colorful-human-items-to-decorate-bowers/)."
+  },
+  {
+   "idx": 43,
+   "title": "Microsoft plans Linux tools and an RTX Spark desktop for Windows developers",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "One hardware announcement and several software highlights from Microsoft Build. Source: [Ars Technica, 02 Jun](https://arstechnica.com/gadgets/2026/06/microsoft-plans-linux-tools-and-an-rtx-spark-desktop-for-windows-developers/)."
+  },
+  {
+   "idx": 44,
+   "title": "Microsoft's Project Solara is an Android OS designed for agents instead of apps",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Microsoft missed the boat on apps, so get ready for agents. Source: [Ars Technica, 02 Jun](https://arstechnica.com/gadgets/2026/06/microsofts-project-solara-is-an-android-os-designed-for-agents-instead-of-apps/)."
+  },
+  {
+   "idx": 45,
+   "title": "Amazon-owned Ring should pay Americans for scanning their faces, lawsuit says",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Lawsuit: Ring cameras scan guests and passersby and use AI to identify faces. Source: [Ars Technica, 02 Jun](https://arstechnica.com/tech-policy/2026/06/amazon-owned-ring-should-pay-americans-for-scanning-their-faces-lawsuit-says/)."
+  },
+  {
+   "idx": 46,
+   "title": "If I had a hammer… it might actually be a rhino tooth",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Neanderthals had some wild stuff in their toolkits. Source: [Ars Technica, 02 Jun](https://arstechnica.com/science/2026/06/experiments-reveal-that-neanderthals-used-rhino-teeth-as-hammers/)."
+  },
+  {
+   "idx": 47,
+   "title": "Feds failing in bid to take a supercomputer from a climate research center",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The National Center for Atmospheric Research won't be losing its supercomputer. Source: [Ars Technica, 02 Jun](https://arstechnica.com/science/2026/06/judge-blocks-part-of-trump-admins-effort-to-hurt-colorado-research-center/)."
+  },
+  {
+   "idx": 48,
+   "title": "Mathematicians warn of AI threats to profession as industry encroaches",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "International Mathematical Union endorses warning about tech industry influence. Source: [Ars Technica, 02 Jun](https://arstechnica.com/tech-policy/2026/06/mathematicians-warn-of-ai-threats-to-profession-as-industry-encroaches/)."
+  },
+  {
+   "idx": 49,
+   "title": "Android phones will soon be able to detect spoofed calls and impersonation scams",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Google's June Android feature drop includes more scam detection, more AirDrop, and yes, more AI. Source: [Ars Technica, 02 Jun](https://arstechnica.com/gadgets/2026/06/google-announces-deepfake-call-detection-for-android-new-airdrop-device-support/)."
+  },
+  {
+   "idx": 50,
+   "title": "The truth lies in the past in Silo S3 trailer",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "\"We do not know when it will be safe to go outside. We only know that day is not this day.\". Source: [Ars Technica, 02 Jun](https://arstechnica.com/culture/2026/06/the-truth-lies-in-the-past-in-silo-s3-trailer/)."
+  },
+  {
+   "idx": 51,
+   "title": "Number of suspected Ebola cases falls by hundreds as testing ramps up",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The number of cases falls from 1,100 to 437 with increased testing. Source: [Ars Technica, 02 Jun](https://arstechnica.com/health/2026/06/number-of-suspected-ebola-cases-falls-by-hundreds-as-testing-ramps-up/)."
+  },
+  {
+   "idx": 52,
+   "title": "Why a Neo Geo port of Doom is functionally impossible",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Sprite-based graphics architecture makes first-person 3D a challenge. Source: [Ars Technica, 02 Jun](https://arstechnica.com/gaming/2026/06/why-a-neo-geo-port-of-doom-is-functionally-impossible/)."
+  },
+  {
+   "idx": 53,
+   "title": "In a surprise launch, China debuts another big rocket designed for reusability",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "There are sound engineering reasons to use the same approach SpaceX uses with the Falcon 9. Source: [Ars Technica, 02 Jun](https://arstechnica.com/space/2026/06/another-falcon-9-lookalike-joins-chinas-growing-roster-of-rockets/)."
+  },
+  {
+   "idx": 54,
+   "title": "Blue Origin has set a very aggressive return-to-flight timeline",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "\"The propellant farm, oxygen, liquid hydrogen, and LNG tanks are all in good shape.\". Source: [Ars Technica, 02 Jun](https://arstechnica.com/space/2026/06/blue-origin-vows-to-fly-its-new-glenn-rocket-before-the-end-of-this-year/)."
+  },
+  {
+   "idx": 55,
+   "title": "Slate Auto gets serious about privacy for its bare-bones EV pickup",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "With no embedded modem, the Slate Truck is the antithesis of today's connected cars. Source: [Ars Technica, 02 Jun](https://arstechnica.com/cars/2026/06/slate-says-its-electric-pickup-will-never-track-you/)."
+  },
+  {
+   "idx": 56,
+   "title": "Trump's DOE restarts energy rebate program with dumb conditions",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Switching from fossil fuels to electricity for heating is no longer covered. Source: [Ars Technica, 02 Jun](https://arstechnica.com/tech-policy/2026/06/trumps-doe-restarts-energy-rebate-program-with-dumb-conditions/)."
+  },
+  {
+   "idx": 57,
+   "title": "Impulse Space raises $500 million as orbital maneuvering race heats up",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "\"The market's going to continue to find exciting new things.\". Source: [Ars Technica, 02 Jun](https://arstechnica.com/space/2026/06/impulse-space-raises-500-million-as-orbital-maneuvering-race-heats-up/)."
+  },
+  {
+   "idx": 58,
+   "title": "AI outperforms law professors in Stanford Law study",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "AI outperforms law professors in Stanford Law study. Source: [law.stanford.edu, 02 Jun](https://law.stanford.edu/press/ai-outperforms-law-professors-in-stanford-law-study/)."
+  },
+  {
+   "idx": 59,
+   "title": "Pluto.jl 1.0 release - reactive notebook for Julia",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Pluto.jl 1.0 release - reactive notebook for Julia. Source: [discourse.julialang.org, 02 Jun](https://discourse.julialang.org/t/pluto-1-0-release/137296)."
+  },
+  {
+   "idx": 60,
+   "title": "Gleam v1.17.0",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Gleam v1.17.0. Source: [gleam.run, 02 Jun](https://gleam.run/news/single-file-gleam-beam-programs-with-escript/)."
+  },
+  {
+   "idx": 61,
+   "title": "4K years ago, Mohenjo-daro grew more equal over time",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "4K years ago, Mohenjo-daro grew more equal over time. Source: [archaeologymag.com, 02 Jun](https://archaeologymag.com/2026/05/mohenjo-daro-grew-more-equal-over-time/)."
+  },
+  {
+   "idx": 62,
+   "title": "databow: a Rust CLI to query any database with an ADBC driver",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "databow: a Rust CLI to query any database with an ADBC driver. Source: [columnar.tech, 02 Jun](https://columnar.tech/blog/introducing-databow//)."
+  },
+  {
+   "idx": 63,
+   "title": "More than 6 out of 10 people turn to AI for psychological support",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "More than 6 out of 10 people turn to AI for psychological support. Source: [axa.com, 02 Jun](https://www.axa.com/en/press/press-releases/2026-mind-health-report)."
+  },
+  {
+   "idx": 64,
+   "title": "Why China got rich and India didn't",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Why China got rich and India didn't. Source: [davidoks.blog, 02 Jun](https://davidoks.blog/p/why-china-got-rich-and-india-didnt)."
+  }
+ ]
+}

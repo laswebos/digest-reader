@@ -1,0 +1,159 @@
+{
+ "topic": "algo",
+ "date": "2026-06-22",
+ "title": "Algo trading digest — 22 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-22&topic=algo",
+ "source": "/data/algo/2026-06-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Continuous Hidden Markov Models for Equity Returns: Heavy-Tail Emission Families and Regime-Conditional Value-at-Risk",
+   "section": "Research and strategy ideas",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Synthetic generators of daily equity returns let practitioners stress test, backtest, and design scenarios that a single realized market history cannot supply, but only if the generator reproduces the stylized facts of real returns: heavy tails,... Source: [arXiv, 22 Jun](https://arxiv.org/abs/2606.23492)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > When Staking Rewards Compound: Measuring the Impact of Ethereum's Pectra Upgrade",
+   "section": "Research and strategy ideas",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Ethereum's beacon chain hosts over 920,000 active validators, a number inflated by the legacy 32 ETH stake cap. Source: [arXiv, 22 Jun](https://arxiv.org/abs/2606.23337)."
+  },
+  {
+   "idx": 2,
+   "title": "Research and strategy ideas > Asymmetry PRISM: A CPU/GPU Portfolio Optimization Engine for Deadline-Bounded Institutional Rebalancing",
+   "section": "Research and strategy ideas",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Institutional rebalancing is a batched optimization workload with a hard operating deadline: hundreds of accounts need new weights under budget, turnover, exposure, exclusion, and tax-aware controls before trading can proceed. Source: [arXiv, 22 Jun](https://arxiv.org/abs/2606.23367)."
+  },
+  {
+   "idx": 3,
+   "title": "Research and strategy ideas > Anatomy of the Market: A Body-Tail Test of Factor Models",
+   "section": "Research and strategy ideas",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "In an ideal stochastic discount factor, zero pricing errors and maximum Sharpe ratio coincide; in a low-dimensional approximation they need not. Source: [arXiv, 22 Jun](https://arxiv.org/abs/2606.23596)."
+  },
+  {
+   "idx": 4,
+   "title": "Research and strategy ideas > IPO Finance Agent: Benchmark of LLM Financial Analysts Beyond Finance Agent v2, with Automated Rubric Generation, on the SpaceX (SPCX) IPO",
+   "section": "Research and strategy ideas",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Finance Agent v2 (by Vals AI) has emerged as the reference benchmark for evaluating both Anthropic Claude and OpenAI ChatGPT frontier language models on financial tasks. Source: [arXiv, 22 Jun](https://arxiv.org/abs/2606.23032)."
+  },
+  {
+   "idx": 5,
+   "title": "Quant > Endogenous Randomness from Adversarial Market Learning",
+   "section": "Quant",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "The authors propose a deterministic adversarial market model in which apparent randomness emerges endogenously from the interaction between a market mechanism and a population of predictive traders. Source: [arXiv, 22 Jun](https://arxiv.org/abs/2606.22743)."
+  },
+  {
+   "idx": 6,
+   "title": "Quant > Empirical Confirmation of the Square-Root Law of Market Impact in a U.S. Large-Cap Equity",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors test the square-root law (SRL) of market impact on a single U.S. large-capitalisation equity, Apple Inc. Source: [arXiv, 22 Jun](https://arxiv.org/abs/2606.24019)."
+  },
+  {
+   "idx": 7,
+   "title": "Quant > Enhancing the Black-Scholes Model for Option Valuation via Lévy Processes and Malliavin Calculus",
+   "section": "Quant",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "The Black-Scholes model has been extensively used for option pricing, but exhibits limitations in its reliance on geometric Brownian motion and fixed volatility assumptions. Source: [arXiv, 22 Jun](https://arxiv.org/abs/2606.22796)."
+  },
+  {
+   "idx": 8,
+   "title": "Quant > Relaxation Times for Nonextensive Systems Using Gradient Flow for the Maximization of Tsallis Entropy: An Application to Financial Market Dynamics",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "In this work, we develop a method to estimate the relaxation time (the time required to reach equilibrium) of a nonextensive system such as financial market dynamics, using a Euclidean Gradient Flow (EGF) framework for the maximization of Tsallis... Source: [arXiv, 22 Jun](https://arxiv.org/abs/2606.23873)."
+  },
+  {
+   "idx": 9,
+   "title": "Quant > Monotonicity of Normalized Implied-Volatility Coordinates under No-Arbitrage",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "For a fixed maturity, an arbitrage-free option smile induces natural normalized strike coordinates. Source: [arXiv, 22 Jun](https://arxiv.org/abs/2606.23883)."
+  },
+  {
+   "idx": 10,
+   "title": "Quant > Pareto Optimal Centralized Risk Sharing with Multiple Agents: Inclusivity and Fairness",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper studies centralized risk sharing with endogenous prices. Multiple policyholders transfer risks to a central insurer through indemnity decisions, while prices are determined by pricing functionals applied to ceded risks. Source: [arXiv, 22 Jun](https://arxiv.org/abs/2606.22956)."
+  },
+  {
+   "idx": 11,
+   "title": "Quant > Path-dependent Affine Processes",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors extend the classical theory of affine processes to a path-dependent setting by introducing path-dependent coefficients and provide analytic formulas for their Fourier--Laplace transform in terms of generalized Riccati-type equations. Source: [arXiv, 22 Jun](https://arxiv.org/abs/2606.23099)."
+  },
+  {
+   "idx": 12,
+   "title": "Quant > Financial Frequency Combs",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Frequency combs are discrete, equally spaced, phase-coherent spectral lines that emerge from nonlinear mode coupling in physical systems. Source: [arXiv, 22 Jun](https://arxiv.org/abs/2606.23142)."
+  },
+  {
+   "idx": 13,
+   "title": "Quant > Universal Value-at-Risk superadditivity",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Value-at-Risk (VaR) is a standard regulatory risk measure, and its failure of subadditivity is well known. Source: [arXiv, 22 Jun](https://arxiv.org/abs/2606.22884)."
+  },
+  {
+   "idx": 14,
+   "title": "Crypto market structure and quant research > Mitigating Adverse Selection in Concentrated Liquidity AMMs with Dynamic Fees: An Agent-Based Model Approach",
+   "section": "Crypto market structure and quant research",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Automated Market Makers based on concentrated liquidity, such as Uniswap v3, significantly improve capital efficiency but expose Liquidity Providers (LPs) to adverse selection costs, formalized as Loss-Versus-Rebalancing (LVR). Source: [arXiv, 22 Jun](https://arxiv.org/abs/2606.23070)."
+  }
+ ]
+}

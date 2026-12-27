@@ -1,0 +1,169 @@
+{
+ "topic": "ai",
+ "date": "2026-06-02",
+ "title": "AI coding digest — 02 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-02&topic=ai",
+ "source": "/data/ai/2026-06-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kilo Code 7.3.21 released",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 7.3.21 of Kilo Code is out. Source: [Kilo Code release, 02 Jun](https://github.com/Kilo-Org/kilocode/releases/tag/v7.3.21)."
+  },
+  {
+   "idx": 1,
+   "title": "Kilo Code 7.3.22 released",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 7.3.22 of Kilo Code is out. Source: [Kilo Code release, 02 Jun](https://github.com/Kilo-Org/kilocode/releases/tag/v7.3.22)."
+  },
+  {
+   "idx": 2,
+   "title": "Claude Code 2.1.160: Added a prompt before writing to shell startup files (.zshenv, .zlogin,",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.160 of Claude Code adds this change: Added a prompt before writing to shell startup files (.zshenv, .zlogin, .bash_login) and ~/.config/git/, which could otherwise lead to unintended command execution. Source: [Claude Code release, 02 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.160)."
+  },
+  {
+   "idx": 3,
+   "title": "Claude Code 2.1.161: OTEL_RESOURCE_ATTRIBUTES values are now included as labels on metric",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.161 of Claude Code adds this change: OTEL_RESOURCE_ATTRIBUTES values are now included as labels on metric datapoints, so you can slice usage metrics by custom dimensions like team or repo. Source: [Claude Code release, 02 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.161)."
+  },
+  {
+   "idx": 4,
+   "title": "Gemini CLI 0.45.0-nightly.20260602.g665228e98: Transition to flash GA model when experiment flag is present. by @DavidAPierce",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.45.0-nightly.20260602.g665228e98 of Gemini CLI adds this change: Transition to flash GA model when experiment flag is present. by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/27570. Source: [Gemini CLI release, 02 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.45.0-nightly.20260602.g665228e98)."
+  },
+  {
+   "idx": 5,
+   "title": "Exclusive: Office workers embrace OpenAI's Codex",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Exclusive: Office workers embrace OpenAI's Codex. Source: [Axios, 02 Jun](https://www.axios.com/2026/06/02/openai-codex-knowledge-workers)."
+  },
+  {
+   "idx": 6,
+   "title": "OpenAI launches new Codex tools for white-collar work",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI launches new Codex tools for white-collar work. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/openai-launches-new-codex-tools-for-white-collar-work/)."
+  },
+  {
+   "idx": 7,
+   "title": "Uber Caps Usage of AI Tools Like Claude Code to Cut Costs",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Uber Caps Usage of AI Tools Like Claude Code to Cut Costs. Source: [Bloomberg, 02 Jun](https://www.bloomberg.com/news/articles/2026-06-02/uber-caps-usage-of-ai-tools-like-claude-code-to-cut-costs)."
+  },
+  {
+   "idx": 8,
+   "title": "Microsoft unveils new AI models to lessen reliance on OpenAI and lower costs for developers",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Microsoft unveils new AI models to lessen reliance on OpenAI and lower costs for developers. Source: [CNBC, 02 Jun](https://www.cnbc.com/2026/06/02/microsoft-unveils-new-ai-models-lessen-reliance-on-openai-lower-costs.html)."
+  },
+  {
+   "idx": 9,
+   "title": "Uber caps employee AI spending after blowing through budget in 4 months",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Uber caps employee AI spending after blowing through budget in 4 months. Source: [TechCrunch, 02 Jun](https://techcrunch.com/2026/06/02/uber-caps-employee-ai-spending-after-blowing-through-budget-in-four-months/)."
+  },
+  {
+   "idx": 10,
+   "title": "Inside OpenAI's Decision to Combine Codex and ChatGPT",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Inside OpenAI's Decision to Combine Codex and ChatGPT. Source: [The Information, 02 Jun](https://www.theinformation.com/articles/inside-openais-decision-combine-codex-chatgpt)."
+  },
+  {
+   "idx": 11,
+   "title": "GitHub Copilot users get a rude awakening as new AI pricing goes into effect",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "GitHub Copilot users get a rude awakening as new AI pricing goes into effect. Source: [Business Insider, 02 Jun](https://www.businessinsider.com/github-copilot-token-uage-pricing-change-reaction-2026-6)."
+  },
+  {
+   "idx": 12,
+   "title": "OpenAI expands Codex with role-specific plugins to build a general-purpose app for non-developers",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI is expanding Codex with role-specific plugins for data analysis, sales, and investment banking. Source: [The Decoder, 02 Jun](https://the-decoder.com/openai-expands-codex-with-role-specific-plugins-to-build-a-general-purpose-app-for-non-developers/)."
+  },
+  {
+   "idx": 13,
+   "title": "Anthropic scales Project Glasswing to 150 partners across 15 countries to hunt critical software flaws",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Anthropic is scaling up Project Glasswing with 150 new partners across more than 15 countries, all using Claude Mythos Preview to scan critical infrastructure for security flaws. Source: [The Decoder, 02 Jun](https://the-decoder.com/anthropic-scales-project-glasswing-to-150-partners-across-15-countries-to-hunt-critical-software-flaws/)."
+  },
+  {
+   "idx": 14,
+   "title": "OpenAI models now available on Amazon Web Services",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI is making GPT-5.5, GPT-5.4, and Codex available through Amazon Bedrock at the same prices as OpenAI's own platform. Source: [The Decoder, 02 Jun](https://the-decoder.com/openai-models-now-available-on-amazon-web-services/)."
+  },
+  {
+   "idx": 15,
+   "title": "Show HN: Paseo - Beautiful open-source coding agent interface",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Show HN: Paseo - Beautiful open-source coding agent interface. Source: [GitHub, 02 Jun](https://github.com/getpaseo/paseo)."
+  }
+ ]
+}

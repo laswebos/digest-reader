@@ -1,0 +1,139 @@
+{
+ "topic": "models",
+ "date": "2026-06-23",
+ "title": "AI models and offers digest — 23 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-23&topic=models",
+ "source": "/data/models/2026-06-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > ByteDance's Seedance 2.5 breaks the 30-second barrier for AI video generation",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "ByteDance introduced five new AI models at Volcano Engine's FORCE conference. The centerpiece is Seedance 2.5, a video model set to launch in early July. Source: [The Decoder, 23 Jun](https://the-decoder.com/bytedances-seedance-2-5-breaks-the-30-second-barrier-for-ai-video-generation/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Cursor announces its own AI model, a new Git platform, and a mobile app",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cursor has revealed new details about its first AI model trained entirely in-house and announced two new products. Source: [The Decoder, 23 Jun](https://the-decoder.com/cursor-announces-its-own-ai-model-a-new-git-platform-and-a-mobile-app/)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > OpenAI says new GPT-5.5-Cyber outperforms Anthropic's Mythos on cybersecurity benchmark",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI is expanding its Daybreak cybersecurity initiative with an updated Codex Security plugin, the full GPT-5.5-Cyber model, and a partner network with more than 25 security firms and several governments. Source: [The Decoder, 23 Jun](https://the-decoder.com/openai-says-new-gpt-5-5-cyber-outperforms-anthropics-mythos-on-cybersecurity-benchmark/)."
+  },
+  {
+   "idx": 3,
+   "title": "New models and updates > Sakana AI's Fugu orchestrates multiple LLMs to match Anthropic's Fable and Mythos benchmarks",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Japanese AI startup Sakana AI is launching Fugu, a system that coordinates multiple AI models on the fly to compete with leaders like Anthropic's Fable 5. Source: [The Decoder, 23 Jun](https://the-decoder.com/sakana-ais-fugu-orchestrates-multiple-llms-to-match-anthropics-fable-and-mythos-benchmarks/)."
+  },
+  {
+   "idx": 4,
+   "title": "New models and updates > Anthropic's Mythos model found vulnerabilities in classified U.S. government systems, official says: AP",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic's Mythos model found vulnerabilities in classified U.S. government systems, official says: AP. Source: [CNBC, 23 Jun](https://www.cnbc.com/2026/06/23/anthropics-mythos-model-found-vulnerabilities-in-classified-us-government-systems-official-says.html)."
+  },
+  {
+   "idx": 5,
+   "title": "New models and updates > Anthropic launches Claude Tag, a tool that works like a virtual employee within Slack",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Anthropic launches Claude Tag, a tool that works like a virtual employee within Slack. Source: [Fortune, 23 Jun](https://fortune.com/2026/06/23/anthropic-claude-tag-virtual-employee-tool-slack/)."
+  },
+  {
+   "idx": 6,
+   "title": "New models and updates > Google delays Gemini 3.5 Pro launch to July as it tweaks its new frontier AI model",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google delays Gemini 3.5 Pro launch to July as it tweaks its new frontier AI model. Source: [Business Insider, 23 Jun](https://www.businessinsider.com/google-3-5-pro-july-release-tokens-ai-agents-model-2026-6)."
+  },
+  {
+   "idx": 7,
+   "title": "New models and updates > How AI Customers Are Lowering Their Anthropic and OpenAI Bills",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "How AI Customers Are Lowering Their Anthropic and OpenAI Bills. Source: [The Information, 23 Jun](https://www.theinformation.com/articles/ai-customers-lowering-anthropic-openai-bills)."
+  },
+  {
+   "idx": 8,
+   "title": "New models and updates > An AI startup is suing the US government for taking away Anthropic's new model",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "An AI startup is suing the US government for taking away Anthropic's new model. Source: [Business Insider, 23 Jun](https://www.businessinsider.com/legion-ai-startup-suing-us-government-new-anthropic-model-fable5-2026-6)."
+  },
+  {
+   "idx": 9,
+   "title": "New models and updates > DeepSeek's Harness team rushes to join the global AI agent race",
+   "section": "New models and updates",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "DeepSeek's Harness team rushes to join the global AI agent race. Source: [South China Morning Post, 23 Jun (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.scmp.com%2Ftech%2Fbig-tech%2Farticle%2F3358077%2Fdeepseeks-harness-team-races-recruit-talent-booming-ai-agent-market)."
+  },
+  {
+   "idx": 10,
+   "title": "New models and updates > Anthropic Accuses Alibaba Of Illicit Access To Claude AI Models - Notifies White House",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic Accuses Alibaba Of Illicit Access To Claude AI Models - Notifies White House. Source: [Yahoo Finance, 23 Jun](https://finance.yahoo.com/technology/ai/articles/anthropic-accuses-alibaba-illicit-access-233109079.html)."
+  },
+  {
+   "idx": 11,
+   "title": "New models and updates > OpenAI reveals its first AI processor: Jalapeño",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI reveals its first AI processor: Jalapeño. Source: [The Verge, 23 Jun](https://www.theverge.com/ai-artificial-intelligence/955939/openai-reveals-its-first-ai-processor-jalapeno)."
+  },
+  {
+   "idx": 12,
+   "title": "Discounts and price comparisons > Alibaba slashes Qwen AI model price during US working hours in fight for users",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Alibaba slashes Qwen AI model price during US working hours in fight for users. Source: [South China Morning Post, 23 Jun (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.scmp.com%2Ftech%2Ftech-war%2Farticle%2F3358224%2Falibaba-cuts-qwen-ai-model-costs-qoder-coding-platform-capture-us-workday-demand)."
+  }
+ ]
+}

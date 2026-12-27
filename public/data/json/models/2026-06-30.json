@@ -1,0 +1,329 @@
+{
+ "topic": "models",
+ "date": "2026-06-30",
+ "title": "AI models and offers digest — 30 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-30&topic=models",
+ "source": "/data/models/2026-06-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Anthropic's new Claude Sonnet 5 closes the gap to Opus model series",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic released Claude Sonnet 5, which beats its predecessor Sonnet 4.6 across all benchmarks and even edges past the larger Opus 4.8 on the GDPval-AA v2 knowledge work test with a score of 1,618. Source: [The Decoder, 30 Jun](https://the-decoder.com/anthropics-new-claude-sonnet-5-closes-the-gap-to-the-pricier-opus-model-series/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Anthropic launches Claude Science, an AI workspace built specifically for researchers",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Anthropic released Claude Science, an AI workbench for researchers. Source: [The Decoder, 30 Jun](https://the-decoder.com/anthropic-launches-claude-science-an-ai-workspace-built-specifically-for-researchers/)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Google launches Nano Banana 2 Lite for fast AI images and Gemini Omni Flash for video via API",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google adds two new generative AI models. Nano Banana 2 Lite generates images in four seconds at $0.034 a pop. Source: [The Decoder, 30 Jun](https://the-decoder.com/google-launches-nano-banana-2-lite-for-fast-ai-images-and-gemini-omni-flash-for-video-via-api/)."
+  },
+  {
+   "idx": 3,
+   "title": "New models and updates > Meituan's LongCat-2.0 shows China can train massive AI models without Nvidia",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Meituan trains a 1.6 trillion parameter AI model entirely on Chinese chips, no Nvidia required. Source: [The Decoder, 30 Jun](https://the-decoder.com/meituans-longcat-2-0-shows-china-can-train-massive-ai-models-without-nvidia/)."
+  },
+  {
+   "idx": 4,
+   "title": "New models and updates > Meta secretly tested ChatGPT, Gemini, and Character.AI with thousands of minor-perspective crisis prompts",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Meta reportedly had hundreds of contractors pose as minors and send suicide, sex, and drug-related prompts to chatbots from OpenAI, Google, and Character.AI. Source: [The Decoder, 30 Jun](https://the-decoder.com/meta-secretly-tested-chatgpt-gemini-and-character-ai-with-thousands-of-minor-perspective-crisis-prompts/)."
+  },
+  {
+   "idx": 5,
+   "title": "New models and updates > Anthropic's Claude Science bets on workflow, not a new model, to win over scientists",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Anthropic's Claude Science bets on workflow, not a new model, to win over scientists. Source: [TechCrunch, 30 Jun](https://techcrunch.com/2026/06/30/anthropics-claude-science-bets-on-workflow-not-a-new-model-to-win-over-scientists/)."
+  },
+  {
+   "idx": 6,
+   "title": "New models and updates > US removes curbs on Anthropic's latest Fable and Mythos AI models",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "US removes curbs on Anthropic's latest Fable and Mythos AI models. Source: [Reuters, 30 Jun](https://www.reuters.com/business/us-lift-export-controls-anthropics-fable-ai-model-tuesday-source-says-2026-06-30/)."
+  },
+  {
+   "idx": 7,
+   "title": "New models and updates > Trump administration's AI crackdown opens door for China to close gap",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Trump administration's AI crackdown opens door for China to close gap. Source: [CNBC, 30 Jun](https://www.cnbc.com/2026/06/30/white-house-ai-china-crackdown.html)."
+  },
+  {
+   "idx": 8,
+   "title": "New models and updates > Trump lifts limits on Anthropic's Fable and Mythos models",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Trump lifts limits on Anthropic's Fable and Mythos models. Source: [Politico, 30 Jun](https://www.politico.com/news/2026/06/30/anthropic-wh-lifting-export-limits-00980865)."
+  },
+  {
+   "idx": 9,
+   "title": "New models and updates > Anthropic says Trump admin has lifted export controls on Claude Fable 5 and Mythos 5",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic says Trump admin has lifted export controls on Claude Fable 5 and Mythos 5. Source: [CNBC, 30 Jun](https://www.cnbc.com/2026/06/30/anthropic-says-trump-admin-has-lifted-export-controls-on-claude-fable-5-and-mythos-5.html)."
+  },
+  {
+   "idx": 10,
+   "title": "New models and updates > Anthropic's New AI Workbench Mapped My Field For $26. Now Imagine It Aimed At The Rest Of Science",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic's New AI Workbench Mapped My Field For $26. Now Imagine It Aimed At The Rest Of Science. Source: [Forbes, 30 Jun](https://www.forbes.com/sites/johndrake/2026/06/30/anthropics-new-ai-workbench-mapped-my-field-for-26-now-imagine-it-aimed-at-the-rest-of-science/)."
+  },
+  {
+   "idx": 11,
+   "title": "New models and updates > Trump drops restrictions on Anthropic's Mythos and Fable models",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Trump drops restrictions on Anthropic's Mythos and Fable models. Source: [TechCrunch, 30 Jun](https://techcrunch.com/2026/06/30/trump-drops-restrictions-on-anthropics-mythos-and-fable-models/)."
+  },
+  {
+   "idx": 12,
+   "title": "New models and updates > Anthropic unveils 'Claude Science' for scientific research",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Anthropic unveils 'Claude Science' for scientific research. Source: [Reuters, 30 Jun](https://www.reuters.com/science/anthropic-unveils-claude-science-ai-platform-scientific-research-2026-06-30/)."
+  },
+  {
+   "idx": 13,
+   "title": "New models and updates > What the Saga Over Anthropic's Mythos Tells Us About the Cyber Risks From AI",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "What the Saga Over Anthropic's Mythos Tells Us About the Cyber Risks From AI. Source: [Bloomberg, 30 Jun](https://www.bloomberg.com/news/articles/2026-06-30/what-the-saga-over-anthropic-s-mythos-tells-us-about-the-cyber-risks-from-ai)."
+  },
+  {
+   "idx": 14,
+   "title": "New models and updates > Neon to Release the OpenAI Film That Amazon Dropped",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Neon to Release the OpenAI Film That Amazon Dropped. Source: [Bloomberg, 30 Jun](https://www.bloomberg.com/news/articles/2026-06-30/neon-to-release-the-openai-film-that-amazon-dropped)."
+  },
+  {
+   "idx": 15,
+   "title": "New models and updates > After spooking Trump into safety testing, Anthropic AI models get global release",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "After spooking Trump into safety testing, Anthropic AI models get global release. Source: [Ars Technica, 30 Jun](https://arstechnica.com/tech-policy/2026/07/after-spooking-trump-into-safety-testing-anthropic-ai-models-get-global-release/)."
+  },
+  {
+   "idx": 16,
+   "title": "New models and updates > White House accelerates plans for AI model standards",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "White House accelerates plans for AI model standards. Source: [Financial Times, 30 Jun](https://www.ft.com/content/0bb7e2f9-007b-4577-9c4a-858948ee969a?syn-25a6b1a6=1)."
+  },
+  {
+   "idx": 17,
+   "title": "New models and updates > Anthropic restoring access to its most powerful AI models signals a necessary truce with the U.S. government",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic restoring access to its most powerful AI models signals a necessary truce with the U.S. government. Source: [Fortune, 30 Jun](https://fortune.com/2026/07/01/anthropic-fable-mythos-ai-models-restored-trump-administration-export-controls/)."
+  },
+  {
+   "idx": 18,
+   "title": "New models and updates > Anthropic says US has lifted export controls on Fable and Mythos AI models after security fears | AI (artificial intelligence)",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic says US has lifted export controls on Fable and Mythos AI models after security fears | AI (artificial intelligence). Source: [The Guardian, 30 Jun](https://www.theguardian.com/technology/2026/jul/01/anthropic-fable-mythos-ai-models-us-export-controls-lifted)."
+  },
+  {
+   "idx": 19,
+   "title": "New models and updates > US in talks with AI companies for voluntary model standards, FT reports",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "US in talks with AI companies for voluntary model standards, FT reports. Source: [Reuters, 30 Jun](https://www.reuters.com/business/retail-consumer/us-talks-with-ai-companies-voluntary-model-standards-ft-reports-2026-07-02/)."
+  },
+  {
+   "idx": 20,
+   "title": "New models and updates > White House Lifts Restrictions On Anthropic's Mythos And Fable AI Models",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "White House Lifts Restrictions On Anthropic's Mythos And Fable AI Models. Source: [Forbes, 30 Jun](https://www.forbes.com/sites/siladityaray/2026/07/01/trump-administration-lifts-export-controls-on-anthropics-mythos-5-and-fable-5-ai-models/)."
+  },
+  {
+   "idx": 21,
+   "title": "New models and updates > Anthropic launches Claude Science in push for pharma revenue",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Anthropic launches Claude Science in push for pharma revenue. Source: [Financial Times, 30 Jun](https://www.ft.com/content/50c10721-bda6-439e-a6c3-755311e4b505?syn-25a6b1a6=1)."
+  },
+  {
+   "idx": 22,
+   "title": "New models and updates > Anthropic restores access to Fable 5 after negotiations with White House",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic restores access to Fable 5 after negotiations with White House. Source: [Business Insider, 30 Jun](https://www.businessinsider.com/anthropic-restores-fable-5-mythos-access-trump-white-house-talks-2026-6)."
+  },
+  {
+   "idx": 23,
+   "title": "New models and updates > TabFM: A zero-shot foundation model for tabular data",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "TabFM: A zero-shot foundation model for tabular data. Source: [research.google, 30 Jun](https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data/)."
+  },
+  {
+   "idx": 24,
+   "title": "New models and updates > Anthropic restoring access to Claude Fable 5 and Mythos 5 from tomorrow",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic restoring access to Claude Fable 5 and Mythos 5 from tomorrow. Source: [twitter.com, 30 Jun](https://twitter.com/AnthropicAI/status/2072106151890809341)."
+  },
+  {
+   "idx": 25,
+   "title": "Discounts and price comparisons > OpenAI reportedly cut response costs for guest ChatGPT users by more than half",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "According to a report by The Information, OpenAI has cut inference costs for its AI models by more than half. Source: [The Decoder, 30 Jun](https://the-decoder.com/openai-reportedly-cut-response-costs-for-guest-chatgpt-users-by-more-than-half/)."
+  },
+  {
+   "idx": 26,
+   "title": "Discounts and price comparisons > San Francisco's AI boom is pricing out six-figure tech workers who can't find rent under $5,000",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "San Francisco's AI boom is driving up the cost of living so fast that even couples earning $365,000 a year can't find an affordable apartment. Source: [The Decoder, 30 Jun](https://the-decoder.com/san-franciscos-ai-boom-is-pricing-out-six-figure-tech-workers-who-cant-find-rent-under-5000/)."
+  },
+  {
+   "idx": 27,
+   "title": "Discounts and price comparisons > Deepseek's DSpark boosts AI speed by up to 85 percent, a strategic win under tightening US export controls",
+   "section": "Discounts and price comparisons",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Deepseek's new DSpark framework boosts per-user response speed by 60 to 85 percent. A small model proposes token candidates that the larger model checks in batches, squeezing more performance out of fewer chips. Source: [The Decoder, 30 Jun](https://the-decoder.com/deepseeks-dspark-boosts-ai-speed-by-up-to-85-percent-a-strategic-win-under-tightening-us-export-controls/)."
+  },
+  {
+   "idx": 28,
+   "title": "Discounts and price comparisons > Anthropic launches Claude Sonnet 5 as a cheaper way to run agents",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Anthropic launches Claude Sonnet 5 as a cheaper way to run agents. Source: [TechCrunch, 30 Jun](https://techcrunch.com/2026/06/30/anthropic-launches-claude-sonnet-5-as-a-cheaper-way-to-run-agents/)."
+  },
+  {
+   "idx": 29,
+   "title": "Discounts and price comparisons > Palantir's Karp bashes OpenAI, Anthropic token model: 'Something has gone completely wrong'",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Palantir's Karp bashes OpenAI, Anthropic token model: 'Something has gone completely wrong'. Source: [CNBC, 30 Jun](https://www.cnbc.com/2026/07/01/palantir-karp-open-ai-anthropic-tokens.html)."
+  },
+  {
+   "idx": 30,
+   "title": "Discounts and price comparisons > Anthropic launches cheaper Claude Sonnet 5 model, as tech searches for AI savings",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Anthropic launches cheaper Claude Sonnet 5 model, as tech searches for AI savings. Source: [Yahoo Finance, 30 Jun](https://finance.yahoo.com/technology/article/anthropic-launches-cheaper-claude-sonnet-5-model-as-tech-searches-for-ai-savings-180000821.html)."
+  },
+  {
+   "idx": 31,
+   "title": "Discounts and price comparisons > DeepSeek bucks China's AI price war with peak-hour surcharges for API services",
+   "section": "Discounts and price comparisons",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "DeepSeek bucks China's AI price war with peak-hour surcharges for API services. Source: [South China Morning Post, 30 Jun (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.scmp.com%2Ftech%2Fbig-tech%2Farticle%2F3358868%2Fafter-triggering-price-war-deepseek-reverses-course-surcharge-peak-hour-api-use)."
+  }
+ ]
+}

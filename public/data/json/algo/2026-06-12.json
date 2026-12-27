@@ -1,0 +1,79 @@
+{
+ "topic": "algo",
+ "date": "2026-06-12",
+ "title": "Algo trading digest — 12 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-12&topic=algo",
+ "source": "/data/algo/2026-06-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Battery Bidding under Price Uncertainty in Wholesale Electricity Markets",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Grid-scale batteries increasingly influence outcomes in wholesale electricity markets, but their observed bid patterns remain difficult to interpret. Source: [arXiv, 12 Jun](https://arxiv.org/abs/2606.14050)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Discovery under Hypothesis Redundancy: A Geometric Theory of Discovery Bottlenecks",
+   "section": "Research and strategy ideas",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Scientific discovery saturates when new hypotheses cease to provide independent information, even if the nominal hypothesis space remains large. Source: [arXiv, 12 Jun](https://arxiv.org/abs/2606.14386)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > An Actuarial Cost and Revenue Model for Helicopter Emergency Medical Services: Estimating Population-Based Coverage and Sustainability Thresholds",
+   "section": "Quant",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Helicopter emergency medical services (HEMS) provide rapid access to critical care but are costly to operate and difficult to sustain financially. Source: [arXiv, 12 Jun](https://arxiv.org/abs/2606.13981)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > Group Quantization and Mellin Representations of the Heston Model",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors develop an Affine Holonomy Group Quantization framework for the Heston stochastic volatility model. Source: [arXiv, 12 Jun](https://arxiv.org/abs/2606.13992)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > Pricing Excess-of-Loss Reinsurance and CAT Bonds under Climate Uncertainty: A Cox Process Framework with Temperature-Dependent Stochastic Intensity",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper develops a climate-aware pricing framework for excess-of-loss (XL) reinsurance contracts and catastrophe (CAT) bonds under non-stationary catastrophe risk. Source: [arXiv, 12 Jun](https://arxiv.org/abs/2606.14830)."
+  },
+  {
+   "idx": 5,
+   "title": "Quant > Quantum Horizon: An evaluation of quantum computing as a threat to Bitcoin and Ethereum",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Quantum computing poses a real, broad-based, but bounded and substantially mitigable threat to Bitcoin and Ethereum. Source: [arXiv, 12 Jun](https://arxiv.org/abs/2606.14484)."
+  },
+  {
+   "idx": 6,
+   "title": "Crypto market structure and quant research > Correlation emergence and the Epps effect in two coupled limit order books",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors give a unified analytic account of correlation emergence and the Epps effect in two coupled limit order books. Source: [arXiv, 12 Jun](https://arxiv.org/abs/2606.14182)."
+  }
+ ]
+}

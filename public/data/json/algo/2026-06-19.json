@@ -1,0 +1,59 @@
+{
+ "topic": "algo",
+ "date": "2026-06-19",
+ "title": "Algo trading digest — 19 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-19&topic=algo",
+ "source": "/data/algo/2026-06-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > A Censored Transformed Model for Proportional Outcomes with Boundary Mass and an Application to Loss Given Default Modeling",
+   "section": "Research and strategy ideas",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "The authors introduce the zero-one censored transformed normal (ZOC-TN) model for proportional responses with potential probability mass at the boundaries 0 and 1. Source: [arXiv, 19 Jun](https://arxiv.org/abs/2606.21515)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Optimal Dynamic Fees for Automated Market Makers: A Stochastic Control Approach to Loss-Versus-Rebalancing",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors study the fee policy of a liquidity provider (LP) in a constant-product automated market maker (AMM) whose fee can be adjusted continuously, as enabled by programmable hooks. Source: [arXiv, 19 Jun](https://arxiv.org/abs/2606.21769)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > KineticSim: A Lightweight, High-Performance Execution Engine for Real-Time Market Simulators",
+   "section": "Quant",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Simulating financial markets at scale with multi-agent (Agent-Based) models is critical for market design, regulatory stress-testing, and reinforcement learning, but traditional CPU simulators are bottlenecked by sequential processing while... Source: [arXiv, 19 Jun](https://arxiv.org/abs/2606.21784)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > Attributing Forecast Gaps to Component Models in Complex Model Suites",
+   "section": "Quant",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Complex model suites composed of multiple interacting component models are widely used in financial forecasting and risk management. Source: [arXiv, 19 Jun](https://arxiv.org/abs/2606.21539)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > Absolute Continuity of Monotone Aggregations under Positive Regression Dependence",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper we provide sufficient conditions for the absolute continuity of one-dimensional push-forwards of dependent random vectors. Source: [arXiv, 19 Jun](https://arxiv.org/abs/2606.21042)."
+  }
+ ]
+}

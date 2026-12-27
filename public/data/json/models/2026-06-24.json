@@ -1,0 +1,189 @@
+{
+ "topic": "models",
+ "date": "2026-06-24",
+ "title": "AI models and offers digest — 24 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-24&topic=models",
+ "source": "/data/models/2026-06-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > OpenAI says ChatGPT Instant now better understands what users actually want",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI is updating GPT-5.5 Instant, its most-used ChatGPT model. Source: [The Decoder, 24 Jun](https://the-decoder.com/openai-says-chatgpt-instant-now-better-understands-what-users-actually-want/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > OpenAI and Broadcom unveil \"Jalapeño,\" a custom chip built for LLM inference",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "OpenAI is adding custom hardware to its tech stack. The \"Jalapeño\" chip, developed with Broadcom, is tailored for large language model inference and is set to run at scale by late 2026. Source: [The Decoder, 24 Jun](https://the-decoder.com/openai-and-broadcom-unveil-jalapeno-a-custom-chip-built-for-llm-inference/)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Claude Tag embeds Anthropic's AI in Slack, already writes 65 percent of internal code, company says",
+   "section": "New models and updates",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Claude Tag lets teams bring Anthropic's AI into Slack by tagging @Claude in any channel and assigning it tasks. Source: [The Decoder, 24 Jun](https://the-decoder.com/claude-tag-embeds-anthropics-ai-in-slack-already-writes-65-percent-of-internal-code-company-says/)."
+  },
+  {
+   "idx": 3,
+   "title": "New models and updates > Mistral's new OCR model beats competitors in 72 percent of blind test cases, company says",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Mistral AI has released OCR 4, a new model that reads text from documents like PDFs, Word files, and PowerPoint presentations. Source: [The Decoder, 24 Jun](https://the-decoder.com/mistrals-new-ocr-model-beats-competitors-in-72-percent-of-blind-test-cases-company-says/)."
+  },
+  {
+   "idx": 4,
+   "title": "New models and updates > Anthropic's Mythos model found vulnerabilities in classified US government systems, AP reports",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic's Mythos model found vulnerabilities in classified US government systems, AP reports. Source: [Reuters, 24 Jun](https://www.reuters.com/business/anthropics-mythos-model-found-vulnerabilities-classified-us-government-systems-2026-06-24/)."
+  },
+  {
+   "idx": 5,
+   "title": "New models and updates > Anthropic accuses Alibaba of campaign to 'brazenly' and 'illicitly' extract AI capabilities",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic accuses Alibaba of campaign to 'brazenly' and 'illicitly' extract AI capabilities. Source: [CNBC, 24 Jun](https://www.cnbc.com/2026/06/24/anthropic-alibaba-distillation-campaign.html)."
+  },
+  {
+   "idx": 6,
+   "title": "New models and updates > China's 360 says it has developed tools to match Anthropic's Mythos",
+   "section": "New models and updates",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "China's 360 says it has developed tools to match Anthropic's Mythos. Source: [Reuters, 24 Jun](https://www.reuters.com/legal/litigation/chinas-360-says-it-has-developed-tools-match-anthropics-mythos-2026-06-24/)."
+  },
+  {
+   "idx": 7,
+   "title": "New models and updates > Anthropic sends Congress letter accusing Alibaba of illicitly accessing AI models",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic sends Congress letter accusing Alibaba of illicitly accessing AI models. Source: [CNBC, 24 Jun](https://www.cnbc.com/video/2026/06/24/anthropic-sends-congress-letter-accusing-alibaba-of-ai-model-illicit-access.html)."
+  },
+  {
+   "idx": 8,
+   "title": "New models and updates > Grok's Traffic Heavily Driven By NSFW Content, Report Says",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Grok's Traffic Heavily Driven By NSFW Content, Report Says. Source: [Forbes, 24 Jun](https://www.forbes.com/sites/maryroeloffs/2026/06/24/groks-traffic-is-mostly-driven-by-adult-content-report-says/)."
+  },
+  {
+   "idx": 9,
+   "title": "New models and updates > Behind the Curtain: America's AI lead, security in peril",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Behind the Curtain: America's AI lead, security in peril. Source: [Axios, 24 Jun](https://www.axios.com/2026/06/24/ai-security-america-china-mythos-deepseek)."
+  },
+  {
+   "idx": 10,
+   "title": "New models and updates > OpenAI unveils custom chip it designed with Broadcom to boost its AI infrastructure",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "OpenAI unveils custom chip it designed with Broadcom to boost its AI infrastructure. Source: [Reuters, 24 Jun](https://www.reuters.com/world/asia-pacific/openai-unveils-custom-chip-it-designed-with-broadcom-boost-its-ai-infrastructure-2026-06-24/)."
+  },
+  {
+   "idx": 11,
+   "title": "New models and updates > Anthropic says Alibaba illicitly extracted Claude AI model capabilities",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic says Alibaba illicitly extracted Claude AI model capabilities. Source: [Reuters, 24 Jun](https://www.reuters.com/world/china/anthropic-says-alibaba-illicitly-extracted-claude-ai-model-capabilities-2026-06-24/)."
+  },
+  {
+   "idx": 12,
+   "title": "New models and updates > Trump Administration Asks OpenAI to Stagger Release of New Model Over Security Concerns",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Trump Administration Asks OpenAI to Stagger Release of New Model Over Security Concerns. Source: [The Information, 24 Jun](https://www.theinformation.com/articles/trump-administration-asks-openai-stagger-release-new-model-security-concerns)."
+  },
+  {
+   "idx": 13,
+   "title": "New models and updates > Google delays Gemini 3.5 Pro launch to July as it tweaks its new frontier AI model",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google delays Gemini 3.5 Pro launch to July as it tweaks its new frontier AI model. Source: [Business Insider, 24 Jun](https://www.businessinsider.com/google-3-5-pro-july-release-tokens-ai-agents-model-2026-6)."
+  },
+  {
+   "idx": 14,
+   "title": "Discounts and price comparisons > Snowflake CEO finds GLM-5.2 competitive with Opus 4.7 at a fraction of the cost",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Zhipu AI's GLM-5.2 nearly matches Claude Opus 4.7 in a Snowflake benchmark with 103 coding tasks at one-fifth the cost per output token. Source: [The Decoder, 24 Jun](https://the-decoder.com/snowflake-ceo-finds-glm-5-2-competitive-with-opus-4-7-at-a-fraction-of-the-cost/)."
+  },
+  {
+   "idx": 15,
+   "title": "Discounts and price comparisons > OpenAI's deployment chief on Codex growth, falling AI prices, and the ROI question",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI deployment chief Arnaud Fournier explains in an interview how DeployCo wants to embed AI deep inside large corporations using its own engineers. Source: [The Decoder, 24 Jun](https://the-decoder.com/openais-deployment-chief-on-codex-growth-falling-ai-prices-and-the-roi-question/)."
+  },
+  {
+   "idx": 16,
+   "title": "Discounts and price comparisons > OpenAI, Broadcom Unveil Chip to Run Models Faster, Cheaper",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "OpenAI, Broadcom Unveil Chip to Run Models Faster, Cheaper. Source: [Bloomberg, 24 Jun](https://www.bloomberg.com/news/articles/2026-06-24/openai-and-broadcom-unveil-ai-chip-to-run-models-faster-cheaper)."
+  },
+  {
+   "idx": 17,
+   "title": "Discounts and price comparisons > Alibaba slashes Qwen AI model price during US working hours in fight for users",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Alibaba slashes Qwen AI model price during US working hours in fight for users. Source: [South China Morning Post, 24 Jun (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.scmp.com%2Ftech%2Ftech-war%2Farticle%2F3358224%2Falibaba-cuts-qwen-ai-model-costs-qoder-coding-platform-capture-us-workday-demand)."
+  }
+ ]
+}

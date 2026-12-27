@@ -1,0 +1,79 @@
+{
+ "topic": "ai",
+ "date": "2026-06-19",
+ "title": "AI coding digest — 19 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-19&topic=ai",
+ "source": "/data/ai/2026-06-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kilo Code 7.3.50: Show a BYOK badge for Kilo Gateway models that can use an enabled personal or",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 7.3.50 of Kilo Code: Show a BYOK badge for Kilo Gateway models that can use an enabled personal or organization provider key. Source: [Kilo Code release, 19 Jun](https://github.com/Kilo-Org/kilocode/releases/tag/v7.3.50)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.183: Improved auto mode safety: destructive git commands (git reset --hard, git",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.183 of Claude Code adds this change: Improved auto mode safety: destructive git commands (git reset --hard, git checkout -- ., git clean -fd, git stash drop) are now blocked when you didn't ask to discard. Source: [Claude Code release, 19 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.183)."
+  },
+  {
+   "idx": 2,
+   "title": "Cline cli-v3.0.28: Added a ClinePass onboarding flow with selectable ClinePass models, plus",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release cli-v3.0.28 of Cline adds this change: Added a ClinePass onboarding flow with selectable ClinePass models, plus improved ClinePass error handling. Source: [Cline release, 19 Jun](https://github.com/cline/cline/releases/tag/cli-v3.0.28)."
+  },
+  {
+   "idx": 3,
+   "title": "How SpaceX benefits from its Cursor acquisition",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "How SpaceX benefits from its Cursor acquisition. Source: [Yahoo Finance, 19 Jun](https://finance.yahoo.com/technology/article/how-spacex-benefits-from-its-cursor-acquisition-123000466.html)."
+  },
+  {
+   "idx": 4,
+   "title": "Social media declared Cursor dead. Then SpaceX handed the AI startup a $60 billion lifeline",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Social media declared Cursor dead. Then SpaceX handed the AI startup a $60 billion lifeline.. Source: [MarketWatch, 19 Jun](https://www.marketwatch.com/story/social-media-declared-cursor-dead-then-spacex-handed-the-ai-startup-a-60-billion-lifeline-50454e29)."
+  },
+  {
+   "idx": 5,
+   "title": "SpaceX (SPCX) Is Up 14.9% After Record IPO And $60 Billion Cursor AI Deal - What's Changed",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "SpaceX (SPCX) Is Up 14.9% After Record IPO And $60 Billion Cursor AI Deal - What's Changed. Source: [Yahoo Finance, 19 Jun](https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-14-9-record-091606982.html)."
+  },
+  {
+   "idx": 6,
+   "title": "Forget Prompts: 'Loop Engineering' Is All the Rage Now",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Forget Prompts: 'Loop Engineering' Is All the Rage Now. Source: [Business Insider, 19 Jun](https://www.businessinsider.com/what-are-loops-ai-engineering-tips-2026-6)."
+  }
+ ]
+}

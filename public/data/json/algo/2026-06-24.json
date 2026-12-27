@@ -1,0 +1,69 @@
+{
+ "topic": "algo",
+ "date": "2026-06-24",
+ "title": "Algo trading digest — 24 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-24&topic=algo",
+ "source": "/data/algo/2026-06-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > A Two-Stage Decision Support System for Sustainability-Aware Long Short Portfolio Optimization",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper proposes a two-stage decision support system for long-short portfolio optimization under environmental, social, and governance (ESG) considerations. Source: [arXiv, 24 Jun](https://arxiv.org/abs/2606.25696)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Hierarchical Graph Learning for Calendar Spread Strategies in Commodity Futures Markets",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Commodity futures can be represented hierarchically, with underlying assets at the upper level and individual futures contracts at the lower level. Source: [arXiv, 24 Jun](https://arxiv.org/abs/2606.25811)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > The Inference-Compute Frontier for Limit Order Book Prediction",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors identify an empirical inference-compute frontier for limit order book prediction on FI-2010. Source: [arXiv, 24 Jun](https://arxiv.org/abs/2606.25986)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > Geometrically convex return risk measures on AM-algebras",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Monetary risk measures quantify the risk of uncertain monetary payoffs (or losses), whereas in time series analysis risk is typically assessed using logarithmic returns. Source: [arXiv, 24 Jun](https://arxiv.org/abs/2606.26031)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > Equilibrium singular dividend control under ambiguity aggregation of heterogeneous discount rates",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper studies a singular dividend control problem for a firm with heterogeneous shareholders whose discount rates follow a given distribution. Source: [arXiv, 24 Jun](https://arxiv.org/abs/2606.25461)."
+  },
+  {
+   "idx": 5,
+   "title": "Crypto market structure and quant research > Time-dependent weighted directed networks of cryptocurrency interaction from high-frequency returns",
+   "section": "Crypto market structure and quant research",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors investigate the evolving structure of interactions in cryptocurrency markets using a network-based framework constructed from high-frequency price data spanning 2020-2025. Source: [arXiv, 24 Jun](https://arxiv.org/abs/2606.25466)."
+  }
+ ]
+}

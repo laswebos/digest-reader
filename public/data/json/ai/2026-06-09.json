@@ -1,0 +1,149 @@
+{
+ "topic": "ai",
+ "date": "2026-06-09",
+ "title": "AI coding digest — 09 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-09&topic=ai",
+ "source": "/data/ai/2026-06-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kilo Code 7.3.41: Show Terminal Bench completion scores and per-attempt costs in supported model",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 7.3.41 of Kilo Code: Show Terminal Bench completion scores and per-attempt costs in supported model details. Source: [Kilo Code release, 09 Jun](https://github.com/Kilo-Org/kilocode/releases/tag/v7.3.41)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.170: Introducing Claude Fable 5: a Mythos-class model that we've made safe for",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.170 of Claude Code adds this change: Introducing Claude Fable 5: a Mythos-class model that we've made safe for general use. Fable's capabilities exceed those of any model we've ever made generally. Source: [Claude Code release, 09 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.170)."
+  },
+  {
+   "idx": 2,
+   "title": "Cline cli-v3.0.21: Added a global auto-update setting that controls automatic updates on CLI",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release cli-v3.0.21 of Cline adds this change: Added a global auto-update setting that controls automatic updates on CLI startup. Source: [Cline release, 09 Jun](https://github.com/cline/cline/releases/tag/cli-v3.0.21)."
+  },
+  {
+   "idx": 3,
+   "title": "Cline cli-v3.0.22: Added support for the Claude Fable 5 model",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release cli-v3.0.22 of Cline adds this change: Added support for the Claude Fable 5 model. Source: [Cline release, 09 Jun](https://github.com/cline/cline/releases/tag/cli-v3.0.22)."
+  },
+  {
+   "idx": 4,
+   "title": "Cline 3.89.0: Add Claude Fable 5 model support",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 3.89.0 of Cline: Add Claude Fable 5 model support. Source: [Cline release, 09 Jun](https://github.com/cline/cline/releases/tag/v3.89.0)."
+  },
+  {
+   "idx": 5,
+   "title": "Gemini CLI 0.45.3: fix(patch): cherry-pick f08b4af to release/v0.45.2-pr-27749 to patch version",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.45.3 of Gemini CLI adds this change: fix(patch): cherry-pick f08b4af to release/v0.45.2-pr-27749 to patch version v0.45.2 and create version 0.45.3 by @gemini-cli-robot in. Source: [Gemini CLI release, 09 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.45.3)."
+  },
+  {
+   "idx": 6,
+   "title": "Gemini CLI 0.46.0-preview.3: fix(patch): cherry-pick f08b4af to release/v0.46.0-preview.2-pr-27749 to patch",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.46.0-preview.3 of Gemini CLI adds this change: fix(patch): cherry-pick f08b4af to release/v0.46.0-preview.2-pr-27749 to patch version v0.46.0-preview.2 and create version 0.46.0-preview.3 by @gemini-cli-robot in. Source: [Gemini CLI release, 09 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.46.0-preview.3)."
+  },
+  {
+   "idx": 7,
+   "title": "Gemini CLI 0.47.0-nightly.20260609.g0567b25a2: update the max amount of times the Antigravity transition banner can be",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.47.0-nightly.20260609.g0567b25a2 of Gemini CLI adds this change: update the max amount of times the Antigravity transition banner can be displayed. by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/27676. Source: [Gemini CLI release, 09 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.47.0-nightly.20260609.g0567b25a2)."
+  },
+  {
+   "idx": 8,
+   "title": "AI coding startup Cursor, courted by SpaceX, picks London as European hub",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "AI coding startup Cursor, courted by SpaceX, picks London as European hub. Source: [Reuters, 09 Jun](https://www.reuters.com/business/ai-coding-startup-cursor-courted-by-spacex-picks-london-european-hub-2026-06-09/)."
+  },
+  {
+   "idx": 9,
+   "title": "The man behind Claude Code says you're comparing AI costs to the wrong thing",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The man behind Claude Code says you're comparing AI costs to the wrong thing. Source: [Fortune, 09 Jun](https://fortune.com/2026/06/09/boris-cherny-claude-code-says-comparing-ai-costs-to-wrong-thing-anthropic/)."
+  },
+  {
+   "idx": 10,
+   "title": "Businesses Race to Hire Claude Code Specialists As Demand Surges 938%",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Businesses Race to Hire Claude Code Specialists As Demand Surges 938%. Source: [Yahoo Finance, 09 Jun](https://finance.yahoo.com/sectors/technology/articles/businesses-race-hire-claude-code-125000099.html)."
+  },
+  {
+   "idx": 11,
+   "title": "Anthropic releases Claude Fable 5 and Mythos 5 with major gains in coding and science",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Anthropic ships two new models, Claude Fable 5 and Mythos 5, that claim to blow past the current Opus generation, especially in coding and research. Source: [The Decoder, 09 Jun](https://the-decoder.com/anthropic-releases-claude-fable-5-and-mythos-5-with-major-gains-in-coding-and-science/)."
+  },
+  {
+   "idx": 12,
+   "title": "If Claude Fable stops helping you, you'll never know",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "If Claude Fable stops helping you, you'll never know. Source: [jonready.com, 09 Jun](https://jonready.com/blog/posts/claude-fable5-is-allowed-to-sabotage-your-app-if-youre-a-competitor.html)."
+  },
+  {
+   "idx": 13,
+   "title": "Claude Fable 5 will sabotage \"frontier LLM research\" tasks",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Claude Fable 5 will sabotage \"frontier LLM research\" tasks. Source: [twitter.com, 09 Jun](https://twitter.com/eliebakouch/status/2064399902684139852)."
+  }
+ ]
+}

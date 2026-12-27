@@ -1,0 +1,59 @@
+{
+ "topic": "ai",
+ "date": "2026-06-27",
+ "title": "AI coding digest — 27 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-27&topic=ai",
+ "source": "/data/ai/2026-06-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Cline cli-v3.0.31: Show when request cost is covered by your Cline subscription",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release cli-v3.0.31 of Cline adds this change: Show when request cost is covered by your Cline subscription. Source: [Cline release, 27 Jun](https://github.com/cline/cline/releases/tag/cli-v3.0.31)."
+  },
+  {
+   "idx": 1,
+   "title": "SpaceX Looks to Reshuffle the Deck in the Enterprise Coding Market With Its $60 Billion Deal for Cursor",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "SpaceX Looks to Reshuffle the Deck in the Enterprise Coding Market With Its $60 Billion Deal for Cursor. Source: [Yahoo Finance, 27 Jun](https://finance.yahoo.com/technology/ai/articles/spacex-looks-reshuffle-deck-enterprise-212000586.html)."
+  },
+  {
+   "idx": 2,
+   "title": "AI writes a lot of software. Now, human code review is starting to disappear",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "AI writes a lot of software. Now, human code review is starting to disappear.. Source: [Business Insider, 27 Jun](https://www.businessinsider.com/ai-coding-agents-cursor-human-review-2026-6)."
+  },
+  {
+   "idx": 3,
+   "title": "Half of Claude users say AI can already handle half their work according to Anthropic survey",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "About half of Claude users say AI can already handle 50 percent or more of their work tasks, according to a survey of roughly 9,700 users by Anthropic. Source: [The Decoder, 27 Jun](https://the-decoder.com/half-of-claude-users-say-ai-can-already-handle-half-their-work-according-to-anthropic-survey/)."
+  },
+  {
+   "idx": 4,
+   "title": "Anthropic gets US approval to bring back Claude Mythos 5",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Anthropic has US approval to redeploy Claude Mythos 5 for organizations running critical infrastructure. Source: [The Decoder, 27 Jun](https://the-decoder.com/anthropic-gets-us-approval-to-bring-back-claude-mythos-5/)."
+  }
+ ]
+}

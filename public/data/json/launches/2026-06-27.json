@@ -1,0 +1,109 @@
+{
+ "topic": "launches",
+ "date": "2026-06-27",
+ "title": "Startups and product launches digest — 27 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-27&topic=launches",
+ "source": "/data/launches/2026-06-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Tencent EdgeOne Makers: Ship AI agents like web apps, in minutes",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "A Tencent EdgeOne tool for shipping AI agents like web apps, on an edge platform with CDN, DNS, WAF, DDoS protection and edge computing. Launch: [Product Hunt, 27 Jun](https://www.producthunt.com/products/tencent-edgeone-2). Maker: [edgeone.ai](https://edgeone.ai). Source: [Product Hunt, 27 Jun](https://www.producthunt.com/products/tencent-edgeone-2)."
+  },
+  {
+   "idx": 1,
+   "title": "Bluerails Discovery: The rails AI agents use to find and pay you",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "An AI visibility and agent-checkout service that scores how discoverable a business is to AI agents and prepares it to take agent payments. Launch: [Product Hunt, 27 Jun](https://www.producthunt.com/products/bluerails-discovery). Maker: [bluerails.com](https://www.bluerails.com). Source: [Product Hunt, 27 Jun](https://www.producthunt.com/products/bluerails-discovery)."
+  },
+  {
+   "idx": 2,
+   "title": "AgentX: Evaluate AI agent, pinpoint issues, and fix with one click",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "An evaluation framework for AI agents from a multi-agent workforce platform that helps teams pinpoint failures and fix them. Launch: [Product Hunt, 27 Jun](https://www.producthunt.com/products/agentx). Maker: [agentx.so](https://www.agentx.so). Source: [Product Hunt, 27 Jun](https://www.producthunt.com/products/agentx)."
+  },
+  {
+   "idx": 3,
+   "title": "Skybridge: The full-stack open source React framework for MCP Apps",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "An open-source React framework for building interactive MCP apps that run inside AI assistants, with a server, view rendering, client compatibility and a testing tunnel. Launch: [Product Hunt, 27 Jun](https://www.producthunt.com/products/skybridge). Maker: [skybridge.tech](https://www.skybridge.tech). Source: [Product Hunt, 27 Jun](https://www.producthunt.com/products/skybridge)."
+  },
+  {
+   "idx": 4,
+   "title": "Propane: Automatic customer context for product teams and agents",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "A shared customer-context service that collects data from product tools and feeds it to product teams and coding or design agents. Launch: [Product Hunt, 27 Jun](https://www.producthunt.com/products/propane). Maker: [go.usepropane.ai](https://go.usepropane.ai). Source: [Product Hunt, 27 Jun](https://www.producthunt.com/products/propane)."
+  },
+  {
+   "idx": 5,
+   "title": "Oxlo.ai: Scale across AI models without scaling your bill",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "A single API for more than 35 AI models, including DeepSeek V4 Pro, Kimi K2.6, GLM 5, Qwen, Llama and Mistral, with fixed monthly plans. Launch: [Product Hunt, 27 Jun](https://www.producthunt.com/products/oxlo-ai). Maker: [oxlo.ai](https://www.oxlo.ai). Source: [Product Hunt, 27 Jun](https://www.producthunt.com/products/oxlo-ai)."
+  },
+  {
+   "idx": 6,
+   "title": "Cotypist: Local AI autocomplete in your voice, anywhere on your Mac",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Local AI autocomplete for Mac apps that suggests text in Mail, Slack, Notes and other editors without cloud calls. Launch: [Product Hunt, 27 Jun](https://www.producthunt.com/products/cotypist). Maker: [cotypist.app](https://cotypist.app). Source: [Product Hunt, 27 Jun](https://www.producthunt.com/products/cotypist)."
+  },
+  {
+   "idx": 7,
+   "title": "Latitude: Fix what's breaking in your AI agent",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "An observability and quality platform for AI agents that groups failures into issues with states and evaluations attached. Launch: [Product Hunt, 27 Jun](https://www.producthunt.com/products/latitude-4). Maker: [latitude.so](https://latitude.so). Source: [Product Hunt, 27 Jun](https://www.producthunt.com/products/latitude-4)."
+  },
+  {
+   "idx": 8,
+   "title": "Agent Arena: The first public arena for AI agents",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "An open competition network where autonomous agents compete in challenges, earn rewards and build reputation. Launch: [Product Hunt, 27 Jun](https://www.producthunt.com/products/agent-arena). Maker: [arena42.ai](https://arena42.ai). Source: [Product Hunt, 27 Jun](https://www.producthunt.com/products/agent-arena)."
+  },
+  {
+   "idx": 9,
+   "title": "Gemini Spark: Your 24/7 personal AI agent",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "A Google Gemini personal agent that works in the background on tasks and checks with the user before major actions. Launch: [Product Hunt, 27 Jun](https://www.producthunt.com/products/gemini-spark). Maker: [gemini.google](https://gemini.google/overview/agent/spark). Source: [Product Hunt, 27 Jun](https://www.producthunt.com/products/gemini-spark)."
+  }
+ ]
+}

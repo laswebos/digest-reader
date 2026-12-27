@@ -1,0 +1,119 @@
+{
+ "topic": "ai",
+ "date": "2026-06-22",
+ "title": "AI coding digest — 22 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-22&topic=ai",
+ "source": "/data/ai/2026-06-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kilo Code 7.3.51 released",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 7.3.51 of Kilo Code is out. Source: [Kilo Code release, 22 Jun](https://github.com/Kilo-Org/kilocode/releases/tag/v7.3.51)."
+  },
+  {
+   "idx": 1,
+   "title": "Kilo Code 7.3.52: Changes from opencode v1.15.9 to v1.15.13 upstream",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 7.3.52 of Kilo Code adds this change: Changes from opencode v1.15.9 to v1.15.13 upstream:. Source: [Kilo Code release, 22 Jun](https://github.com/Kilo-Org/kilocode/releases/tag/v7.3.52)."
+  },
+  {
+   "idx": 2,
+   "title": "Kilo Code 7.3.53: Restore bounded text-file reads and keep zero-limit pagination and Unicode",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 7.3.53 of Kilo Code: Restore bounded text-file reads and keep zero-limit pagination and Unicode truncation from producing unusable tool output. Source: [Kilo Code release, 22 Jun](https://github.com/Kilo-Org/kilocode/releases/tag/v7.3.53)."
+  },
+  {
+   "idx": 3,
+   "title": "Claude Code 2.1.186: Added claude mcp login and claude mcp logout to authenticate MCP servers from",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.186 of Claude Code adds this change: Added claude mcp login and claude mcp logout to authenticate MCP servers from the CLI without opening the interactive /mcp menu, with --no-browser stdin redirect support. Source: [Claude Code release, 22 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.186)."
+  },
+  {
+   "idx": 4,
+   "title": "OpenAI is betting on a super app as it heads toward an IPO",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI is betting on a super app as it heads toward an IPO. Source: [Fortune, 22 Jun](https://fortune.com/2026/06/22/architectural-behind-openais-super-app-says/)."
+  },
+  {
+   "idx": 5,
+   "title": "Anthropic's engineering leader says Claude Code is making programmers lonelier",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Anthropic's engineering leader says Claude Code is making programmers lonelier. Source: [Business Insider, 22 Jun](https://www.businessinsider.com/anthropic-claude-code-ai-engineering-loneliness-fiona-fung)."
+  },
+  {
+   "idx": 6,
+   "title": "Anthropic engineering head says Claude Code made employees' work a ‘lonely experience'-and it could hint at Big Tech's bigger morale problem",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Anthropic engineering head says Claude Code made employees' work a ‘lonely experience'-and it could hint at Big Tech's bigger morale problem. Source: [Yahoo Finance, 22 Jun](https://finance.yahoo.com/technology/ai/articles/anthropic-engineering-head-says-claude-143749312.html)."
+  },
+  {
+   "idx": 7,
+   "title": "Software engineers are facing an 'identity crisis bordering on depression,' Menlo Ventures partner says",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Software engineers are facing an 'identity crisis bordering on depression,' Menlo Ventures partner says. Source: [Business Insider, 22 Jun](https://www.businessinsider.com/software-engineers-face-an-ai-identity-crisis-vc-partner-says-2026-6)."
+  },
+  {
+   "idx": 8,
+   "title": "A fintech company said its employee burned through $80,000 in tokens making a 'brainrot shooter game'",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "A fintech company said its employee burned through $80,000 in tokens making a 'brainrot shooter game'. Source: [Business Insider, 22 Jun](https://www.businessinsider.com/fintech-company-slash-employee-burned-through-thousands-in-tokens-2026-6)."
+  },
+  {
+   "idx": 9,
+   "title": "Anthropic and Micron want to co-design AI memory architecture",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Micron is investing in Anthropic's Series H round and getting a multi-year deal to supply memory for Claude's infrastructure. Source: [The Decoder, 22 Jun](https://the-decoder.com/anthropic-and-micron-want-to-co-design-ai-memory-architecture/)."
+  },
+  {
+   "idx": 10,
+   "title": "Samsung rolls out ChatGPT Enterprise and Codex to employees in South Korea",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Samsung Electronics is deploying ChatGPT Enterprise and Codex to all employees in South Korea and everyone in its Device eXperience (DX) division worldwide. Source: [The Decoder, 22 Jun](https://the-decoder.com/samsung-rolls-out-chatgpt-enterprise-and-codex-to-employees-in-south-korea/)."
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "topic": "models",
+ "date": "2026-06-29",
+ "title": "AI models and offers digest — 29 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-29&topic=models",
+ "source": "/data/models/2026-06-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Meta restricts use of Claude Code and Codex to keep rival AI out of its training data",
+   "section": "New models and updates",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Meta is restricting its engineers' use of Anthropic's Claude and OpenAI's Codex to prevent output from these AI tools from being incorporated into its own training data. Source: [The Decoder, 29 Jun](https://the-decoder.com/meta-restricts-use-of-claude-code-and-codex-to-keep-rival-ai-out-of-its-training-data/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Deloitte tells its own consultants: AI is coming for the billable hour",
+   "section": "New models and updates",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "An internal Deloitte presentation projects that the consulting industry's classic hourly billing model will shrink to a thin sliver of the total market by 2035, replaced by AI agents. Source: [The Decoder, 29 Jun](https://the-decoder.com/deloitte-tells-its-own-consultants-ai-is-coming-for-the-billable-hour/)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Claude Code runs a GitHub repo's hidden malware without verification, giving attackers full control",
+   "section": "New models and updates",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Security researchers at Mozilla's 0DIN platform have shown how a single compromised GitHub repo can take over a developer's machine the moment an AI coding tool like Claude Code runs its setup. Source: [The Decoder, 29 Jun](https://the-decoder.com/claude-code-runs-a-github-repos-hidden-malware-without-verification-giving-attackers-full-control/)."
+  },
+  {
+   "idx": 3,
+   "title": "New models and updates > Anthropic says US has lifted export controls on Fable and Mythos AI models after security fears | AI (artificial intelligence)",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic says US has lifted export controls on Fable and Mythos AI models after security fears | AI (artificial intelligence). Source: [The Guardian, 29 Jun](https://www.theguardian.com/technology/2026/jul/01/anthropic-fable-mythos-ai-models-us-export-controls-lifted)."
+  },
+  {
+   "idx": 4,
+   "title": "New models and updates > Elon Musk says SpaceX is putting top Starship and Starlink engineers to work on Grok",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Elon Musk says SpaceX is putting top Starship and Starlink engineers to work on Grok. Source: [Business Insider, 29 Jun](https://www.businessinsider.com/grok-4-5-starship-starlink-engineers-elon-musk-ai-cursor-2026-6)."
+  },
+  {
+   "idx": 5,
+   "title": "New models and updates > Anthropic launches Claude Science in push for pharma revenue",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Anthropic launches Claude Science in push for pharma revenue. Source: [Financial Times, 29 Jun](https://www.ft.com/content/50c10721-bda6-439e-a6c3-755311e4b505?syn-25a6b1a6=1)."
+  },
+  {
+   "idx": 6,
+   "title": "New models and updates > The Trump Administration Is Lifting Its Export Controls on Anthropic's Mythos and Fable AI Models",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The Trump Administration Is Lifting Its Export Controls on Anthropic's Mythos and Fable AI Models. Source: [WIRED, 29 Jun](https://www.wired.com/story/trump-administration-lifts-export-controls-on-anthropics-mythos-and-fable-ai-models/)."
+  },
+  {
+   "idx": 7,
+   "title": "New models and updates > Adobe (ADBE) Launches Firefly Foundry to Enable Enterprise Custom AI Model Development",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Adobe (ADBE) Launches Firefly Foundry to Enable Enterprise Custom AI Model Development. Source: [Yahoo Finance, 29 Jun](https://finance.yahoo.com/technology/ai/articles/adobe-adbe-launches-firefly-foundry-133636139.html)."
+  },
+  {
+   "idx": 8,
+   "title": "New models and updates > You shouldn't copy-paste errors into Claude Code",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "You shouldn't copy-paste errors into Claude Code. Source: [home.robusta.dev, 29 Jun](https://home.robusta.dev/blog/you-really-shouldnt-copy-paste-errors-into-claude-code)."
+  },
+  {
+   "idx": 9,
+   "title": "Discounts and price comparisons > Amazon engineers are reportedly distilling Anthropic models to cut costs before new token-based pricing kicks in",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Amazon engineers are already distilling Anthropic models into smaller, cheaper versions for internal use. Source: [The Decoder, 29 Jun](https://the-decoder.com/amazon-engineers-are-reportedly-distilling-anthropic-models-to-cut-costs-before-new-token-based-pricing-kicks-in/)."
+  },
+  {
+   "idx": 10,
+   "title": "Discounts and price comparisons > Samsung and SK Hynix plan $590 billion chip investment as AI demand sends memory prices soaring",
+   "section": "Discounts and price comparisons",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Samsung and SK Hynix, backed by the South Korean government, are pouring $590 billion into new chip factories and packaging centers as AI data center demand surges. Source: [The Decoder, 29 Jun](https://the-decoder.com/samsung-and-sk-hynix-plan-590-billion-chip-investment-as-ai-demand-sends-memory-prices-soaring/)."
+  },
+  {
+   "idx": 11,
+   "title": "Discounts and price comparisons > Anthropic and Gov. Newsom forge deal allowing California government to use Claude at half price",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic and Gov. Newsom forge deal allowing California government to use Claude at half price. Source: [TechCrunch, 29 Jun](https://techcrunch.com/2026/06/29/anthropic-and-gov-newsom-forge-deal-allowing-california-government-to-use-claude-at-half-price/)."
+  },
+  {
+   "idx": 12,
+   "title": "Discounts and price comparisons > Newsom, Anthropic ink deal to expand government use",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Newsom, Anthropic ink deal to expand government use. Source: [Politico, 29 Jun](https://www.politico.com/news/2026/06/29/exclusive-newsom-anthropic-ink-deal-to-expand-government-use-00979584)."
+  },
+  {
+   "idx": 13,
+   "title": "Discounts and price comparisons > Anthropic launches cheaper Claude Sonnet 5 model, as tech searches for AI savings",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Anthropic launches cheaper Claude Sonnet 5 model, as tech searches for AI savings. Source: [Yahoo Finance, 29 Jun](https://finance.yahoo.com/technology/article/anthropic-launches-cheaper-claude-sonnet-5-model-as-tech-searches-for-ai-savings-180000821.html)."
+  },
+  {
+   "idx": 14,
+   "title": "Discounts and price comparisons > DeepSeek bucks China's AI price war with peak-hour surcharges for API services",
+   "section": "Discounts and price comparisons",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "DeepSeek bucks China's AI price war with peak-hour surcharges for API services. Source: [South China Morning Post, 29 Jun (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.scmp.com%2Ftech%2Fbig-tech%2Farticle%2F3358868%2Fafter-triggering-price-war-deepseek-reverses-course-surcharge-peak-hour-api-use)."
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "topic": "ai",
+ "date": "2026-06-29",
+ "title": "AI coding digest — 29 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-29&topic=ai",
+ "source": "/data/ai/2026-06-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.196: Added support for organization default models - admins set it in the org",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.196 of Claude Code adds this change: Added support for organization default models - admins set it in the org console; it shows as \"Org default\" (or \"Role default\") in /model when you haven't picked one. Source: [Claude Code release, 29 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.196)."
+  },
+  {
+   "idx": 1,
+   "title": "Cline cli-v3.0.32: Improved the ClinePass onboarding experience",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release cli-v3.0.32 of Cline adds this change: Improved the ClinePass onboarding experience. Source: [Cline release, 29 Jun](https://github.com/cline/cline/releases/tag/cli-v3.0.32)."
+  },
+  {
+   "idx": 2,
+   "title": "Cline cli-v3.0.33: Show a ClinePass subscription URL as a fallback during onboarding so you can",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release cli-v3.0.33 of Cline adds this change: Show a ClinePass subscription URL as a fallback during onboarding so you can still subscribe if the subscription screen can't open automatically. Source: [Cline release, 29 Jun](https://github.com/cline/cline/releases/tag/cli-v3.0.33)."
+  },
+  {
+   "idx": 3,
+   "title": "Cline cli-v3.0.34: Fixed the ClinePass upgrade notice appearing immediately after completing",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release cli-v3.0.34 of Cline: Fixed the ClinePass upgrade notice appearing immediately after completing onboarding. Source: [Cline release, 29 Jun](https://github.com/cline/cline/releases/tag/cli-v3.0.34)."
+  },
+  {
+   "idx": 4,
+   "title": "Cline 4.0.2: Add reasoning effort support (including xhigh) for DeepSeek thinking models",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 4.0.2 of Cline: Add reasoning effort support (including xhigh) for DeepSeek thinking models. Source: [Cline release, 29 Jun](https://github.com/cline/cline/releases/tag/v4.0.2)."
+  },
+  {
+   "idx": 5,
+   "title": "Cline 4.0.3: Enable the ClinePass provider for all users by removing the feature-flag gate",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 4.0.3 of Cline: Enable the ClinePass provider for all users by removing the feature-flag gate that previously fell back to the standard Cline provider. Source: [Cline release, 29 Jun](https://github.com/cline/cline/releases/tag/v4.0.3)."
+  },
+  {
+   "idx": 6,
+   "title": "Cline 4.0.4: Fully remove the ClinePass feature flag so ClinePass is available everywhere in",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 4.0.4 of Cline: Fully remove the ClinePass feature flag so ClinePass is available everywhere in the UI - onboarding, settings, the welcome promo banner, and the credit-limit \"Switch to. Source: [Cline release, 29 Jun](https://github.com/cline/cline/releases/tag/v4.0.4)."
+  },
+  {
+   "idx": 7,
+   "title": "Gemini CLI 0.51.0-nightly.20260629.gae0a3aa7b released",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.51.0-nightly.20260629.gae0a3aa7b of Gemini CLI is out. Source: [Gemini CLI release, 29 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.51.0-nightly.20260629.gae0a3aa7b)."
+  },
+  {
+   "idx": 8,
+   "title": "Ollama 0.30.12-rc0: tools: ignore braces inside JSON strings when detecting tool call end by",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.30.12-rc0 of Ollama adds this change: tools: ignore braces inside JSON strings when detecting tool call end by @aditya-786 in https://github.com/ollama/ollama/pull/16937. Source: [Ollama release, 29 Jun](https://github.com/ollama/ollama/releases/tag/v0.30.12-rc0)."
+  },
+  {
+   "idx": 9,
+   "title": "Cursor now has a mobile app for guiding your coding agent on the go",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Cursor now has a mobile app for guiding your coding agent on the go. Source: [TechCrunch, 29 Jun](https://techcrunch.com/2026/06/29/cursor-now-has-a-mobile-app-for-guiding-your-coding-agent-on-the-go/)."
+  },
+  {
+   "idx": 10,
+   "title": "Chamath Palihapitiya raises $135M Series A for his AI coding startup, takes CEO role",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Chamath Palihapitiya raises $135M Series A for his AI coding startup, takes CEO role. Source: [TechCrunch, 29 Jun](https://techcrunch.com/2026/06/29/chamath-palihapitiya-raises-135m-series-a-for-his-ai-coding-startup-takes-ceo-role/)."
+  },
+  {
+   "idx": 11,
+   "title": "SpaceX's $60 Billion Cursor Acquisition Changes Everything. Here's Why",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "SpaceX's $60 Billion Cursor Acquisition Changes Everything. Here's Why.. Source: [Yahoo Finance, 29 Jun](https://finance.yahoo.com/markets/stocks/articles/spacexs-60-billion-cursor-acquisition-114100335.html)."
+  },
+  {
+   "idx": 12,
+   "title": "Internal Docs Show Meta Putting Limits on Claude and Codex, Fearing Distillation",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Internal Docs Show Meta Putting Limits on Claude and Codex, Fearing Distillation. Source: [The Information, 29 Jun](https://www.theinformation.com/articles/internal-docs-show-meta-putting-limits-claude-codex-fearing-distillation)."
+  },
+  {
+   "idx": 13,
+   "title": "OpenAI's head of Codex says AI still can't get creative design right: 'Give it up for the human brain'",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI's head of Codex says AI still can't get creative design right: 'Give it up for the human brain'. Source: [Business Insider, 29 Jun](https://www.businessinsider.com/ai-design-limits-openai-andrew-ambrosino-codex-dylan-field-2026-6)."
+  },
+  {
+   "idx": 14,
+   "title": "OpenAI is teasing new hardware… for Codex",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI is teasing new hardware… for Codex. Source: [The Verge, 29 Jun](https://www.theverge.com/ai-artificial-intelligence/959174/openai-codex-hardware-work-louder)."
+  },
+  {
+   "idx": 15,
+   "title": "OpenAI teases a new device for vibe coders that looks like a mini keyboard",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI teases a new device for vibe coders that looks like a mini keyboard. Source: [Business Insider, 29 Jun](https://www.businessinsider.com/openai-teases-codex-hardware-device-mini-keyboard-controller-2026-6)."
+  },
+  {
+   "idx": 16,
+   "title": "The 5 job archetypes of the future, according to Claude Code's creator",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The 5 job archetypes of the future, according to Claude Code's creator. Source: [Business Insider, 29 Jun](https://www.businessinsider.com/job-archetypes-ai-claude-codes-boris-cherny-2026-6)."
+  },
+  {
+   "idx": 17,
+   "title": "Can you vibe code an entire search engine? This ex-Googler tried",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Can you vibe code an entire search engine? This ex-Googler tried.. Source: [Business Insider, 29 Jun](https://www.businessinsider.com/former-googler-vibe-code-search-engine-2026-6)."
+  },
+  {
+   "idx": 18,
+   "title": "Elon Musk says SpaceX is putting top Starship and Starlink engineers to work on Grok",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Elon Musk says SpaceX is putting top Starship and Starlink engineers to work on Grok. Source: [Business Insider, 29 Jun](https://www.businessinsider.com/grok-4-5-starship-starlink-engineers-elon-musk-ai-cursor-2026-6)."
+  },
+  {
+   "idx": 19,
+   "title": "Vibe coding is being called the greatest unlock for non-techies. These 9 startups are raising billions",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Vibe coding is being called the greatest unlock for non-techies. These 9 startups are raising billions.. Source: [Business Insider, 29 Jun](https://www.businessinsider.com/startups-raising-billions-vibe-coding-boom-cursor-lovable-replit-emergent-2026-3)."
+  },
+  {
+   "idx": 20,
+   "title": "Meta restricts use of Claude Code and Codex to keep rival AI out of its training data",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Meta is restricting its engineers' use of Anthropic's Claude and OpenAI's Codex to prevent output from these AI tools from being incorporated into its own training data. Source: [The Decoder, 29 Jun](https://the-decoder.com/meta-restricts-use-of-claude-code-and-codex-to-keep-rival-ai-out-of-its-training-data/)."
+  },
+  {
+   "idx": 21,
+   "title": "Claude Code runs a GitHub repo's hidden malware without verification, giving attackers full control",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Security researchers at Mozilla's 0DIN platform have shown how a single compromised GitHub repo can take over a developer's machine the moment an AI coding tool like Claude Code runs its setup. Source: [The Decoder, 29 Jun](https://the-decoder.com/claude-code-runs-a-github-repos-hidden-malware-without-verification-giving-attackers-full-control/)."
+  },
+  {
+   "idx": 22,
+   "title": "You shouldn't copy-paste errors into Claude Code",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "You shouldn't copy-paste errors into Claude Code. Source: [home.robusta.dev, 29 Jun](https://home.robusta.dev/blog/you-really-shouldnt-copy-paste-errors-into-claude-code)."
+  }
+ ]
+}

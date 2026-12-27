@@ -1,0 +1,69 @@
+{
+ "topic": "algo",
+ "date": "2026-06-27",
+ "title": "Algo trading digest — 27 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-27&topic=algo",
+ "source": "/data/algo/2026-06-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > Balancing Shareholder Value and Financial Stability under a Reduced-Form Liquidation Model",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Modern resolution and prudential regimes increasingly wind up a distressed firm not at a single hard threshold but through a graduated, state-dependent process. Source: [arXiv, 27 Jun](https://arxiv.org/abs/2606.28706)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Hedging Maturity-Specific Risk in Forward Curve Derivatives under Stochastic Volatility",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors study the variance-optimal hedging of European contingent claims written on forwards. Source: [arXiv, 27 Jun](https://arxiv.org/abs/2606.28891)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > The Fundamental Theorem of Asset Pricing, Formalized in Lean 4",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The Fundamental Theorem of Asset Pricing, Formalized in Lean 4. Source: [arXiv, 27 Jun](https://arxiv.org/abs/2606.28990)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > A General Theory of Paths: Signatures, Jump Lifts, and Expected Signatures of Self-Exciting Processes",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper develops a path-first theory using the signature as a universal coordinate for deterministic paths, rough paths, jump streams, and path-valued random variables. Source: [arXiv, 27 Jun](https://arxiv.org/abs/2606.28869)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > Liquidity-Based Audit of Algorithmic Trading Strategies",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors show that net demand for liquidity by algo strategies is identifiable from its trade and price history alone, with no knowledge of its signal or optimization problem. Source: [arXiv, 27 Jun](https://arxiv.org/abs/2606.29018)."
+  },
+  {
+   "idx": 5,
+   "title": "Open-source crypto algo projects > ccxt 4.5.61: chore(build): make protobufjs an optional peer dependency by @carlotestor in",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 4.5.61 of ccxt: chore(build): make protobufjs an optional peer dependency by @carlotestor in https://github.com/ccxt/ccxt/pull/29011. Source: [ccxt release, 27 Jun](https://github.com/ccxt/ccxt/releases/tag/v4.5.61)."
+  }
+ ]
+}

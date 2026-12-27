@@ -1,0 +1,109 @@
+{
+ "topic": "ai",
+ "date": "2026-06-12",
+ "title": "AI coding digest — 12 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-12&topic=ai",
+ "source": "/data/ai/2026-06-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kilo Code 7.3.44: Use embedded LanceDB as the default semantic search vector store so indexing",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 7.3.44 of Kilo Code: Use embedded LanceDB as the default semantic search vector store so indexing works without a separate Qdrant server. Existing Qdrant users and Intel Mac users can select. Source: [Kilo Code release, 12 Jun](https://github.com/Kilo-Org/kilocode/releases/tag/v7.3.44)."
+  },
+  {
+   "idx": 1,
+   "title": "Kilo Code 7.3.45: Support choosing an agent autonomy preset during VS Code onboarding",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 7.3.45 of Kilo Code: Support choosing an agent autonomy preset during VS Code onboarding. Source: [Kilo Code release, 12 Jun](https://github.com/Kilo-Org/kilocode/releases/tag/v7.3.45)."
+  },
+  {
+   "idx": 2,
+   "title": "Claude Code 2.1.174: Added wheelScrollAccelerationEnabled setting to disable mouse-wheel scroll",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.174 of Claude Code adds this change: Added wheelScrollAccelerationEnabled setting to disable mouse-wheel scroll acceleration in fullscreen mode. Source: [Claude Code release, 12 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.174)."
+  },
+  {
+   "idx": 3,
+   "title": "Claude Code 2.1.175: Added enforceAvailableModels managed setting - when enabled, the",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.175 of Claude Code adds this change: Added enforceAvailableModels managed setting - when enabled, the availableModels allowlist also constrains the Default model (a Default that would resolve to a. Source: [Claude Code release, 12 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.175)."
+  },
+  {
+   "idx": 4,
+   "title": "Claude Code 2.1.176: Session titles are now generated in the language of your conversation (set the",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.176 of Claude Code adds this change: Session titles are now generated in the language of your conversation (set the language setting to pin a specific language). Source: [Claude Code release, 12 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.176)."
+  },
+  {
+   "idx": 5,
+   "title": "Ollama 0.30.8: Fixed ollama launch selecting the wrong provider in some cases",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.30.8 of Ollama adds this change: Fixed ollama launch selecting the wrong provider in some cases. Source: [Ollama release, 12 Jun](https://github.com/ollama/ollama/releases/tag/v0.30.8)."
+  },
+  {
+   "idx": 6,
+   "title": "OpenCode 1.17.4: Added cwd support for local MCP servers so they can start from a",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 1.17.4 of OpenCode adds this change: Added cwd support for local MCP servers so they can start from a workspace-relative directory. (@Grantmartin2002). Source: [OpenCode release, 12 Jun](https://github.com/anomalyco/opencode/releases/tag/v1.17.4)."
+  },
+  {
+   "idx": 7,
+   "title": "OpenAI kicks off the AI price wars with flexible rate-limit resets for its Codex coding agent",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI now lets Codex users bank their rate-limit resets and trigger them manually instead of watching them expire on a fixed schedule. Source: [The Decoder, 12 Jun](https://the-decoder.com/openai-kicks-off-the-ai-price-wars-with-flexible-rate-limit-resets-for-its-codex-coding-agent/)."
+  },
+  {
+   "idx": 8,
+   "title": "Anthropic's Claude Fable 5 costs twice as much for 5.7 percent more performance",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Claude Fable 5 tops the Artificial Analysis Intelligence Index with 64.9 points and sets records in five of ten benchmarks. Source: [The Decoder, 12 Jun](https://the-decoder.com/anthropics-claude-fable-5-costs-twice-as-much-for-5-7-percent-more-performance/)."
+  },
+  {
+   "idx": 9,
+   "title": "OpenAI buys Ona to push Codex toward long-running, autonomous coding tasks",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI is acquiring Ona, previously known as Gitpod, a startup founded in Kiel, Germany in 2020 that specializes in AI agents and secure cloud development environments for software development. Source: [The Decoder, 12 Jun](https://the-decoder.com/openai-buys-ona-to-push-codex-toward-long-running-autonomous-coding-tasks/)."
+  }
+ ]
+}

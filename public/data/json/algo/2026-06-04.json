@@ -1,0 +1,99 @@
+{
+ "topic": "algo",
+ "date": "2026-06-04",
+ "title": "Algo trading digest — 04 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-04&topic=algo",
+ "source": "/data/algo/2026-06-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Multi-Scale Markov Switching GARCH",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Financial volatility exhibits substantial non-stationarity, making single-regime models inadequate for characterising changing market conditions. Source: [arXiv, 04 Jun](https://arxiv.org/abs/2606.06190)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Forecasting of volatility and risk premia in electricity markets",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors study forecasting of the realized covariation in electricity markets. Source: [arXiv, 04 Jun](https://arxiv.org/abs/2606.05991)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Market Informedness and Market-Maker Profitability: The Trade-Off Between Adverse Selection and Price Discovery",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper studies how market informedness affects market makers' profitability in a computational market environment with heterogeneous learning agents. Source: [arXiv, 04 Jun](https://arxiv.org/abs/2606.05882)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > Competition in Dealer Markets with Internalisation and Externalisation",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors model a market with multiple dealers who compete for client order flow by dynamically updating their bid and ask quotes for a risky asset. Source: [arXiv, 04 Jun](https://arxiv.org/abs/2606.06413)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > Beyond Marginal Risk: ESG and Multidimensional Fragility in Equity Markets",
+   "section": "Quant",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Do ESG characteristics provide financial resilience beyond conventional risk, and is that inference stable to the financial state and ESG score being measured? Source: [arXiv, 04 Jun](https://arxiv.org/abs/2606.05631)."
+  },
+  {
+   "idx": 5,
+   "title": "Quant > Derivative-Informed Operator Learning for Finance: On-the-Fly Greeks, Surfaces, Hedging, and Control",
+   "section": "Quant",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Financial decision systems require fast surrogate models for pricing, calibration, hedging, XVA, stress testing, and portfolio optimization. Source: [arXiv, 04 Jun](https://arxiv.org/abs/2606.05900)."
+  },
+  {
+   "idx": 6,
+   "title": "Quant > Leveraging LLMs for Unstructured Claims Data Analysis",
+   "section": "Quant",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Actuaries rely primarily on structured numerical data for reserving and ratemaking, while valuable predictive information in unstructured text including medical records, adjuster notes, and call transcripts remains largely unused. Source: [arXiv, 04 Jun](https://arxiv.org/abs/2606.06089)."
+  },
+  {
+   "idx": 7,
+   "title": "Quant > Fast-excursion limit of the Heston model",
+   "section": "Quant",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "This article introduces an unconventional model for price processes in finance that emerges from the classical Heston model under Mechkov's fast-reversion limit. Source: [arXiv, 04 Jun](https://arxiv.org/abs/2606.06737)."
+  },
+  {
+   "idx": 8,
+   "title": "Quant > Bankruptcy Prediction from 10-K Narratives: Evidence from Interpretable Text Scores and Accounting Baselines",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Bankruptcy is a low-frequency but high-impact corporate event, making early risk identification important for creditors, investors, regulators, and risk managers. Source: [arXiv, 04 Jun](https://arxiv.org/abs/2606.05623)."
+  }
+ ]
+}

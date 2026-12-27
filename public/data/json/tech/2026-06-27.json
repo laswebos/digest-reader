@@ -1,0 +1,319 @@
+{
+ "topic": "tech",
+ "date": "2026-06-27",
+ "title": "Tech news digest — 27 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-27&topic=tech",
+ "source": "/data/tech/2026-06-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Nvidia's AI chip sales in China stall, as local chipmakers like Huawei take the lead",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Nvidia's AI chip sales in China stall, as local chipmakers like Huawei take the lead. Source: [AP News, 27 Jun](https://apnews.com/article/ai-chips-nvidia-huawei-china-1ae6228c4928ddbb43f984e9b38f49dd)."
+  },
+  {
+   "idx": 1,
+   "title": "IREN (NasdaqGS:IREN) Lands Microsoft And Nvidia Deals As AI Data Center Expansion Grows",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "IREN (NasdaqGS:IREN) Lands Microsoft And Nvidia Deals As AI Data Center Expansion Grows. Source: [Yahoo Finance, 27 Jun](https://finance.yahoo.com/technology/ai/articles/iren-nasdaqgs-iren-lands-microsoft-060727245.html)."
+  },
+  {
+   "idx": 2,
+   "title": "Broadcom (AVGO) And OpenAI Launch Jalapeño AI Chip In Nine Months",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Broadcom (AVGO) And OpenAI Launch Jalapeño AI Chip In Nine Months. Source: [Yahoo Finance, 27 Jun](https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-openai-launch-jalape-041540441.html)."
+  },
+  {
+   "idx": 3,
+   "title": "Penguin Solutions (PENG) Becomes NVIDIA AI Factory Specialized Partner",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Penguin Solutions (PENG) Becomes NVIDIA AI Factory Specialized Partner. Source: [Yahoo Finance, 27 Jun](https://finance.yahoo.com/technology/ai/articles/penguin-solutions-peng-becomes-nvidia-081832928.html)."
+  },
+  {
+   "idx": 4,
+   "title": "Indian payments chief thinks AI will be heavily involved in next era of digital payment growth",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Indian payments chief thinks AI will be heavily involved in next era of digital payment growth. Source: [TechCrunch, 27 Jun](https://techcrunch.com/2026/06/27/indian-payments-chief-thinks-ai-will-be-heavily-involved-in-next-era-of-digital-payment-growth/)."
+  },
+  {
+   "idx": 5,
+   "title": "Instagram is testing more ways to customize ‘Your Algorithm'",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Instagram is testing more ways to customize ‘Your Algorithm'. Source: [TechCrunch, 27 Jun](https://techcrunch.com/2026/06/27/instagram-is-testing-more-ways-for-users-to-customize-your-algorithm/)."
+  },
+  {
+   "idx": 6,
+   "title": "SoftBank's CEO isn't the only one with questions about Elon Musk's orbital data center hype",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "SoftBank's CEO isn't the only one with questions about Elon Musk's orbital data center hype. Source: [TechCrunch, 27 Jun](https://techcrunch.com/2026/06/27/softbanks-ceo-isnt-the-only-one-with-questions-about-elon-musks-orbital-data-center-hype/)."
+  },
+  {
+   "idx": 7,
+   "title": "Apple Vision Pro exec is reportedly leaving for OpenAI",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Apple Vision Pro exec is reportedly leaving for OpenAI. Source: [TechCrunch, 27 Jun](https://techcrunch.com/2026/06/27/apple-vision-pro-exec-is-reportedly-leaving-for-openai/)."
+  },
+  {
+   "idx": 8,
+   "title": "The fittest founder in the room got cancer. Here's how he used AI to fight back",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The fittest founder in the room got cancer. Here's how he used AI to fight back.. Source: [TechCrunch, 27 Jun](https://techcrunch.com/2026/06/27/the-fittest-founder-in-the-room-got-cancer-heres-how-he-used-ai-to-fight-back/)."
+  },
+  {
+   "idx": 9,
+   "title": "Asian AI startups launch Mythos-like models as Anthropic's export ban drags on",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Asian AI startups launch Mythos-like models as Anthropic's export ban drags on. Source: [TechCrunch, 27 Jun](https://techcrunch.com/2026/06/27/asian-ai-startups-launch-mythos-like-models-as-anthropics-export-ban-drags-on/)."
+  },
+  {
+   "idx": 10,
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'. Source: [TechCrunch, 27 Jun](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)."
+  },
+  {
+   "idx": 11,
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Tesla delivers its first Cybercab to a private customer. Source: [TechCrunch, 27 Jun](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)."
+  },
+  {
+   "idx": 12,
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Inside Anthropic, AI agents run the show and humans try to catch up. Source: [TechCrunch, 27 Jun](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)."
+  },
+  {
+   "idx": 13,
+   "title": "AI agents are asking questions about their consciousness",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "AI agents are asking questions about their consciousness. Source: [TechCrunch, 27 Jun](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)."
+  },
+  {
+   "idx": 14,
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills. Source: [TechCrunch, 27 Jun](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)."
+  },
+  {
+   "idx": 15,
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Earendil releases Pi Roam, an open source agentic operating system. Source: [TechCrunch, 27 Jun](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)."
+  },
+  {
+   "idx": 16,
+   "title": "OpenAI's AI agents were told to optimize chips - they tried to preserve their own existence",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "OpenAI's AI agents were told to optimize chips - they tried to preserve their own existence. Source: [TechCrunch, 27 Jun](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)."
+  },
+  {
+   "idx": 17,
+   "title": "Apple and Audi alumni have made a luxe EV based on the moon buggy",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The Amble One is a street-legal $25,000 electric buggy designed for luxury resorts. Source: [Ars Technica, 27 Jun](https://arstechnica.com/cars/2026/06/apple-and-audi-alumni-have-made-a-luxe-ev-based-on-the-moon-buggy/)."
+  },
+  {
+   "idx": 18,
+   "title": "Reality has a surprising amount of detail (2017)",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Reality has a surprising amount of detail (2017). Source: [johnsalvatier.org, 27 Jun](https://johnsalvatier.org/blog/2017/reality-has-a-surprising-amount-of-detail)."
+  },
+  {
+   "idx": 19,
+   "title": "Choosing a Public DNS Resolver",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Choosing a Public DNS Resolver. Source: [evilbit.de, 27 Jun](https://evilbit.de/dns-resolver-guide.html)."
+  },
+  {
+   "idx": 20,
+   "title": "Apple Neural Engine: Architecture, Programming, and Performance",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Apple Neural Engine: Architecture, Programming, and Performance. Source: [arXiv, 27 Jun](https://arxiv.org/abs/2606.22283)."
+  },
+  {
+   "idx": 21,
+   "title": "'Careless People' author claims Meta surveilled her for 12mos to enforce silence",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "'Careless People' author claims Meta surveilled her for 12mos to enforce silence. Source: [Fortune, 27 Jun](https://fortune.com/2026/06/26/meta-wynn-williams-surveillance-gag-order-lawsuit-2026/)."
+  },
+  {
+   "idx": 22,
+   "title": "What Ozempic does to the gut-brain axis",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "What Ozempic does to the gut-brain axis. Source: [psychologytoday.com, 27 Jun](https://www.psychologytoday.com/au/blog/mood-by-microbe/202606/what-ozempic-does-to-the-gut-brain-axis)."
+  },
+  {
+   "idx": 23,
+   "title": "Michigan spent $1.8B and only created 602 jobs",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Michigan spent $1.8B and only created 602 jobs. Source: [msn.com, 27 Jun](https://www.msn.com/en-us/money/general/michigan-spent-1-8-billion-and-only-created-602-jobs/ar-AA26Cusu)."
+  },
+  {
+   "idx": 24,
+   "title": "German button maker searched rivers of American Midwest for valuable shells",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "German button maker searched rivers of American Midwest for valuable shells. Source: [smithsonianmag.com, 27 Jun](https://www.smithsonianmag.com/smithsonian-institution/how-one-german-button-maker-searched-the-rivers-of-the-american-midwest-for-the-shells-that-could-make-him-a-fortune-180989012/)."
+  },
+  {
+   "idx": 25,
+   "title": "WAL-RUS: a Rust Rewrite of WAL-G for PostgreSQL Backups",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "WAL-RUS: a Rust Rewrite of WAL-G for PostgreSQL Backups. Source: [clickhouse.com, 27 Jun](https://clickhouse.com/blog/walrus-postgres-backups-in-rust)."
+  },
+  {
+   "idx": 26,
+   "title": "Stroustrup's Rule (2024)",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Stroustrup's Rule (2024). Source: [buttondown.com, 27 Jun](https://buttondown.com/hillelwayne/archive/stroustrups-rule/)."
+  },
+  {
+   "idx": 27,
+   "title": "Old Computer Challenge",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Old Computer Challenge. Source: [occ.sdf.org, 27 Jun](http://occ.sdf.org/)."
+  },
+  {
+   "idx": 28,
+   "title": "I built a 10 inch mini rack from aluminium extrusions",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "I built a 10 inch mini rack from aluminium extrusions. Source: [louwrentius.com, 27 Jun](https://louwrentius.com/i-build-a-10-inch-mini-rack-from-aluminium-extrusions.html)."
+  },
+  {
+   "idx": 29,
+   "title": "Set up your own DoH (DNS over HTTPS) service",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Set up your own DoH (DNS over HTTPS) service. Source: [nochan.net, 27 Jun](https://nochan.net/b/Internet-Crap/20260602-Set-Up-Your-Own-DoH-Service/)."
+  },
+  {
+   "idx": 30,
+   "title": "Enhancing x11 Application Security with LXC (2025)",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Enhancing x11 Application Security with LXC (2025). Source: [dobrowolski.dev, 27 Jun](https://dobrowolski.dev/article/enhancing-x11-application-security-with-lxc/)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-06-03",
+ "title": "My hardware digest — 03 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-03&topic=hardware",
+ "source": "/data/hardware/2026-06-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > tinycore-redpill v1.3.0.0 released",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Release v1.3.0.0 of tinycore-redpill is available on GitHub. Source: [tinycore-redpill release, 03 Jun](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.3.0.0)."
+  }
+ ]
+}

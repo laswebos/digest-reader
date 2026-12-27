@@ -1,0 +1,39 @@
+{
+ "topic": "ht",
+ "date": "2026-06-11",
+ "title": "HT project digest — 11 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-11&topic=ht",
+ "source": "/data/ht/2026-06-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance Exchange Adds bStocks Tokenized Securities Trading Pair(s) & Trading Bots Services on Binance Spot",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Exchange Adds bStocks Tokenized Securities Trading Pair(s) & Trading Bots Services on Binance Spot. Source: [Binance, 11 Jun](https://www.binance.com/en/support/announcement/5646e3f9ea6b4c989cb76aa18bd99245)."
+  },
+  {
+   "idx": 1,
+   "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-06-11)",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-06-11). Source: [Binance, 11 Jun](https://www.binance.com/en/support/announcement/f622c1f2a1a94ba1894d9a9e265fb4b9)."
+  },
+  {
+   "idx": 2,
+   "title": "Get Tickers [UPDATE] Added single side open interest fields, singleOpenInterest , singleOpenInterestValue",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Get Tickers [UPDATE] Added single side open interest fields, singleOpenInterest , singleOpenInterestValue. Source: [Bybit V5 changelog, 11 Jun](https://bybit-exchange.github.io/docs/changelog/v5)."
+  }
+ ]
+}

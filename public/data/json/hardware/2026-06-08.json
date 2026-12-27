@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-06-08",
+ "title": "My hardware digest — 08 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-08&topic=hardware",
+ "source": "/data/hardware/2026-06-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > tinycore-redpill v1.3.0.1: selection to custom-modules only (all 4 platforms). custom-modules now",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Release v1.3.0.1 of tinycore-redpill: selection to custom-modules only (all 4 platforms). custom-modules now supported on all platforms. Source: [tinycore-redpill release, 08 Jun](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.3.0.1)."
+  }
+ ]
+}

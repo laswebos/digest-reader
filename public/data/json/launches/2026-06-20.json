@@ -1,0 +1,109 @@
+{
+ "topic": "launches",
+ "date": "2026-06-20",
+ "title": "Startups and product launches digest — 20 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-20&topic=launches",
+ "source": "/data/launches/2026-06-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Upstream: The inbox designed for humans and agents",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "An email client where agents sort messages, draft replies and clear routine work. Launch: [Product Hunt, 20 Jun](https://www.producthunt.com/products/upstream-3). Maker: [upstream.do](https://www.upstream.do). Source: [Product Hunt, 20 Jun](https://www.producthunt.com/products/upstream-3)."
+  },
+  {
+   "idx": 1,
+   "title": "Goldfish: Press Option. It knows your work and replies like you",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "A Mac writing assistant that remembers recent work privately and drafts replies, summarises threads and recalls details from any app. Launch: [Product Hunt, 20 Jun](https://www.producthunt.com/products/goldfish-early-access). Maker: [goldfish.sh](https://goldfish.sh). Source: [Product Hunt, 20 Jun](https://www.producthunt.com/products/goldfish-early-access)."
+  },
+  {
+   "idx": 2,
+   "title": "Honestly: See what Reddit and TikTok think about your product",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "A free Chrome extension that shows opinions from Reddit, TikTok, YouTube and Instagram on product pages and labels ads and AI posts. Launch: [Product Hunt, 20 Jun](https://www.producthunt.com/products/honestly). Maker: [shop.usehonestly.com](https://shop.usehonestly.com/). Source: [Product Hunt, 20 Jun](https://www.producthunt.com/products/honestly)."
+  },
+  {
+   "idx": 3,
+   "title": "Framer 3.0: With Agents, Branching, Community, and a new design",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "A new version of Framer with an AI design agent, a freeform canvas and branching, plus CMS, analytics and hosting. Launch: [Product Hunt, 20 Jun](https://www.producthunt.com/products/framer). Maker: [framer.com](https://www.framer.com). Source: [Product Hunt, 20 Jun](https://www.producthunt.com/products/framer)."
+  },
+  {
+   "idx": 4,
+   "title": "Invoko: A little hand on your Mac",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "An AI desktop helper for Mac that sits beside the screen and runs tasks across apps by voice or text. Launch: [Product Hunt, 20 Jun](https://www.producthunt.com/products/invoko). Maker: [invoko.ai](https://invoko.ai). Source: [Product Hunt, 20 Jun](https://www.producthunt.com/products/invoko)."
+  },
+  {
+   "idx": 5,
+   "title": "Claude Code Artifacts: Preview and share your coding work live as it happens",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "A redesigned Claude Code desktop app for parallel agentic coding, with sessions across repos, diff review and live artifacts. Launch: [Product Hunt, 20 Jun](https://www.producthunt.com/products/claude-redesigned). Maker: [claude.com](https://claude.com/blog/claude-code-desktop-redesign). Source: [Product Hunt, 20 Jun](https://www.producthunt.com/products/claude-redesigned)."
+  },
+  {
+   "idx": 6,
+   "title": "Swytchcode CLI: Give agents reliable access to 2,000+ APIs with durable state",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "A CLI that connects AI agents to more than 2,000 APIs with durable state, policy controls and an audit trail. Launch: [Product Hunt, 20 Jun](https://www.producthunt.com/products/swytchcode). Maker: [swytchcode.com](https://swytchcode.com). Source: [Product Hunt, 20 Jun](https://www.producthunt.com/products/swytchcode)."
+  },
+  {
+   "idx": 7,
+   "title": "Jesse: Stop building Apollo/Clay lists. Search the live internet.",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "A live-web search engine for sales and marketing teams that finds fresh prospects from plain-English queries instead of stored lists. Launch: [Product Hunt, 20 Jun](https://www.producthunt.com/products/jesse-2). Maker: [agentjesse.ai](https://agentjesse.ai). Source: [Product Hunt, 20 Jun](https://www.producthunt.com/products/jesse-2)."
+  },
+  {
+   "idx": 8,
+   "title": "MakersClaw: Hire AI employees that live in your Slack, Teams, Telegram",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "A platform that builds and runs AI agents and automations for go-to-market work inside Slack, Teams and Telegram. Launch: [Product Hunt, 20 Jun](https://www.producthunt.com/products/makersclaw). Maker: [makersclaw.com](https://www.makersclaw.com). Source: [Product Hunt, 20 Jun](https://www.producthunt.com/products/makersclaw)."
+  },
+  {
+   "idx": 9,
+   "title": "Novu Connect: Ship agents where your users already work",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Agent messaging infrastructure from Novu that routes email, SMS, push and in-app notifications through one workflow. Launch: [Product Hunt, 20 Jun](https://www.producthunt.com/products/novu). Maker: [novu.co](https://novu.co). Source: [Product Hunt, 20 Jun](https://www.producthunt.com/products/novu)."
+  }
+ ]
+}

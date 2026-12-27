@@ -1,0 +1,59 @@
+{
+ "topic": "algo",
+ "date": "2026-06-16",
+ "title": "Algo trading digest — 16 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-16&topic=algo",
+ "source": "/data/algo/2026-06-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > Model Validation of Agentic AI Systems: A POMDP-Based Framework for Belief-State, Forecast, and Policy Validation",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Agentic artificial intelligence systems introduce a new class of model risk. Source: [arXiv, 16 Jun](https://arxiv.org/abs/2606.17383)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Conformal Prediction Intervals with Tail-Specific Guarantees",
+   "section": "Quant",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "The paper extends classical conformal frameworks for constructing prediction intervals with global marginal coverage $1-\\alpha$ to intervals that provide explicitly calibrated guarantees for the upper and lower tails separately. Source: [arXiv, 16 Jun](https://arxiv.org/abs/2606.18199)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > The Gini-Bayes Connection: The CAP Slope as Bayes' Theorem, with Applications to Weight of Evidence, Somers' $D$, and Calibration",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The probabilistic reading of the cumulative accuracy profile (CAP) has a long industry lineage. Source: [arXiv, 16 Jun](https://arxiv.org/abs/2606.18545)."
+  },
+  {
+   "idx": 3,
+   "title": "Open-source crypto algo projects > ccxt 4.5.59: feat(rspack): use rspack instead of webpack for bundling by @frosty00 in",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 4.5.59 of ccxt: feat(rspack): use rspack instead of webpack for bundling by @frosty00 in https://github.com/ccxt/ccxt/pull/28851. Source: [ccxt release, 16 Jun](https://github.com/ccxt/ccxt/releases/tag/v4.5.59)."
+  },
+  {
+   "idx": 4,
+   "title": "Open-source crypto algo projects > hummingbot 2.15.0: feat: default rate oracle source to gate_io instead of binance by @fengtality",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.15.0 of hummingbot: feat: default rate oracle source to gate_io instead of binance by @fengtality in https://github.com/hummingbot/hummingbot/pull/8294. Source: [hummingbot release, 16 Jun](https://github.com/hummingbot/hummingbot/releases/tag/v2.15.0)."
+  }
+ ]
+}

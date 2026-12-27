@@ -1,0 +1,119 @@
+{
+ "topic": "ht",
+ "date": "2026-06-16",
+ "title": "HT project digest — 16 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-16&topic=ht",
+ "source": "/data/ht/2026-06-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance Margin: New Convert Option for Close Position",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Margin: New Convert Option for Close Position. Source: [Binance, 16 Jun](https://www.binance.com/en/support/announcement/568b96e7109548048ba17f67a231defd)."
+  },
+  {
+   "idx": 1,
+   "title": "Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-06-17)",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-06-17). Source: [Binance, 16 Jun](https://www.binance.com/en/support/announcement/60b48c91060a42df97240dba45cca2e9)."
+  },
+  {
+   "idx": 2,
+   "title": "Notice of Removal of Spot Trading Pairs",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Notice of Removal of Spot Trading Pairs. Source: [Binance, 16 Jun](https://www.binance.com/en/support/announcement/965d2d68914b4f95b57ac426ea9e497e)."
+  },
+  {
+   "idx": 3,
+   "title": "Get Futures Leverage [NEW] Add a new endpoint to get futures leverage in one request",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Get Futures Leverage [NEW] Add a new endpoint to get futures leverage in one request. Source: [Bybit V5 changelog, 16 Jun](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 4,
+   "title": "Get Coupon List [NEW] New endpoint to query interest-rate coupons and Dual Assets reward cards",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Get Coupon List [NEW] New endpoint to query interest-rate coupons and Dual Assets reward cards. Source: [Bybit V5 changelog, 16 Jun](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 5,
+   "title": "Stake / Redeem [UPDATE] Add new optional request parameter interestCard (interest bonus card, only",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Stake / Redeem [UPDATE] Add new optional request parameter interestCard (interest bonus card, only applicable to FlexibleSaving Stake orders). Source: [Bybit V5 changelog, 16 Jun](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 6,
+   "title": "Execute LP Stake [NEW]",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Execute LP Stake [NEW]. Source: [Bybit V5 changelog, 16 Jun](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 7,
+   "title": "Execute LP Redeem [NEW]",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Execute LP Redeem [NEW]. Source: [Bybit V5 changelog, 16 Jun](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 8,
+   "title": "Get LP Order List [NEW]",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Get LP Order List [NEW]. Source: [Bybit V5 changelog, 16 Jun](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 9,
+   "title": "Get LP Pay Token Price [NEW]",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Get LP Pay Token Price [NEW]. Source: [Bybit V5 changelog, 16 Jun](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 10,
+   "title": "Get LP Pool Info [NEW]",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Get LP Pool Info [NEW]. Source: [Bybit V5 changelog, 16 Jun](https://bybit-exchange.github.io/docs/changelog/v5)."
+  }
+ ]
+}

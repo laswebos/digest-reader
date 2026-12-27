@@ -1,0 +1,109 @@
+{
+ "topic": "algo",
+ "date": "2026-06-29",
+ "title": "Algo trading digest — 29 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-29&topic=algo",
+ "source": "/data/algo/2026-06-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Heads, Not Backbones: Output Heads Dominate Architectures on Fat-Tailed Returns",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "In a deep forecasting pipeline for fat-tailed financial returns at short horizons, which matters more - the backbone architecture or the output head? Source: [arXiv, 29 Jun](https://arxiv.org/abs/2606.30037)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > CLQT: A Closed-Loop, Cost-Aware, Strategy-Consistent Benchmark for Diagnostic Evaluation of LLM Portfolio-Management Agents",
+   "section": "Research and strategy ideas",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "LLM agents are increasingly cast as autonomous portfolio managers, yet the dominant evaluation idiom, a leaderboard of returns over a fixed window, certifies neither the soundness of an agent's process nor the durability of its edge: one period's... Source: [arXiv, 29 Jun](https://arxiv.org/abs/2606.29771)."
+  },
+  {
+   "idx": 2,
+   "title": "Research and strategy ideas > Fund2Persona: A Framework for Building and Refining Financial Advisor Personas from Fund Disclosure Data",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Demand for personalized financial advice is growing, yet current LLM-based advisors often fail to provide consistent and specialized guidance. Source: [arXiv, 29 Jun](https://arxiv.org/abs/2606.29793)."
+  },
+  {
+   "idx": 3,
+   "title": "Research and strategy ideas > The Cross-Section of Stock Returns and AI Exposure",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors study 380 trillion tokens of realized AI consumption across more than four hundred LLMs. Source: [arXiv, 29 Jun](https://arxiv.org/abs/2606.30583)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > Financial Resilience Evaluation: From Conditional Expectations to Dynamic Convex Risk Measures",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Financial resilience concerns whether, and how rapidly, a risky position recovers or deteriorates at a future time $t$, given the information available at time $s\\leq t$. Source: [arXiv, 29 Jun](https://arxiv.org/abs/2606.30070)."
+  },
+  {
+   "idx": 5,
+   "title": "Quant > Hidden Dependence and Aggregate Tail Risk",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors study risk aggregation problems for arbitrary non-decreasing aggregation functions and tail risk measures under dependence uncertainty. Source: [arXiv, 29 Jun](https://arxiv.org/abs/2606.30193)."
+  },
+  {
+   "idx": 6,
+   "title": "Quant > Strategic Risk Reduction: Self-Protection and Self-Insurance",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper studies how a risk holder should combine self-protection and self-insurance strategies when market insurance is absent. Source: [arXiv, 29 Jun](https://arxiv.org/abs/2606.30363)."
+  },
+  {
+   "idx": 7,
+   "title": "Quant > Pareto Efficient Insurance with Multiple Policyholders, Multiple Insurers, and Multiple Indemnity Environments",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper proves a sum-minimization characterization of Pareto efficient insurance with multiple policyholders, multiple insurers, and multiple indemnity environments. Source: [arXiv, 29 Jun](https://arxiv.org/abs/2606.30779)."
+  },
+  {
+   "idx": 8,
+   "title": "Code and libraries for algo trading > freqtrade 2026.6: Backtesting performance improvements (in combination with --timeframe-detail)",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2026.6 of freqtrade: Backtesting performance improvements (in combination with --timeframe-detail). Source: [freqtrade release, 29 Jun](https://github.com/freqtrade/freqtrade/releases/tag/2026.6)."
+  },
+  {
+   "idx": 9,
+   "title": "Open-source crypto algo projects > ccxt 4.5.62: test: fix undefined networks by @ttodua in",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 4.5.62 of ccxt: test: fix undefined networks by @ttodua in https://github.com/ccxt/ccxt/pull/29022. Source: [ccxt release, 29 Jun](https://github.com/ccxt/ccxt/releases/tag/v4.5.62)."
+  }
+ ]
+}

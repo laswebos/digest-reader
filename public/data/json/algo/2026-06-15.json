@@ -1,0 +1,69 @@
+{
+ "topic": "algo",
+ "date": "2026-06-15",
+ "title": "Algo trading digest — 15 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-15&topic=algo",
+ "source": "/data/algo/2026-06-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Crashing Together, Rallying Apart: Dynamic Conditional Tail Dependence in Cryptocurrency Markets",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Cryptocurrency markets are prone to violent, synchronised drawdowns, challenging the claim that a basket of crypto-assets offers genuine internal diversification. Source: [arXiv, 15 Jun](https://arxiv.org/abs/2606.16840)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Sharpe Ratio and Return-VaR Ratio Maximization for Option Portfolios with Skew-Elliptical $t$ Underlying Returns",
+   "section": "Research and strategy ideas",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "The authors provide a formulation for optimal option portfolios under Sharpe Ratio maximization when the underlying returns follow a skew-elliptical t-distribution. Source: [arXiv, 15 Jun](https://arxiv.org/abs/2606.17032)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Revisiting Trade-sign Long-memory and Square-root Law price impact",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Starting with a coupled discrete reaction--diffusion formulation for the lit and latent order books with non-uniformly sampled event times and meta-order source terms we show how two familiar market-microstructure regularities can emerge from... Source: [arXiv, 15 Jun](https://arxiv.org/abs/2606.16269)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > Forward Hedging Reshapes Incentive Provision",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors study how forward hedging reshapes incentive provision inside the firm. Source: [arXiv, 15 Jun](https://arxiv.org/abs/2606.16493)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > Expanding the rough Heston model in $H$",
+   "section": "Quant",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "The authors study the dependence of the fractional Riccati equation in the rough Heston model on the Hurst parameter $H$. Source: [arXiv, 15 Jun](https://arxiv.org/abs/2606.16619)."
+  },
+  {
+   "idx": 5,
+   "title": "Quant > Gaming-Resistant Insurance Contracts for Autonomous AI Agents: Strategy-Proof Toll Mechanism Design",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Paper A defines a time-consistent actuarial runtime that prices each side-effect-bearing action against a contractually fixed safe default and gates execution against a reserve budget. Source: [arXiv, 15 Jun](https://arxiv.org/abs/2606.16326)."
+  }
+ ]
+}

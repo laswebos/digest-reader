@@ -1,0 +1,69 @@
+{
+ "topic": "algo",
+ "date": "2026-06-17",
+ "title": "Algo trading digest — 17 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-17&topic=algo",
+ "source": "/data/algo/2026-06-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Fitting Accumulated Stock Returns with Tempered Skew t-Distribution",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors analyze distributions of historic S&P500 multi-day returns, for the number of days of accumulation from 20 to 120. Source: [arXiv, 17 Jun](https://arxiv.org/abs/2606.19318)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Which Portfolios? The Construction Dependence of Factor Model Performance",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Factor-model performance depends not only on the model but also on how test assets are constructed. Source: [arXiv, 17 Jun](https://arxiv.org/abs/2606.19550)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Collective completeness and pricing-hedging duality II",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper complements and extends Doldi, Frittelli and Maggis, Collective completeness and pricing-hedging duality, Math. Source: [arXiv, 17 Jun](https://arxiv.org/abs/2606.19038)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > Optimal Consumption and Retirement Time under Shortfall Risk Measure",
+   "section": "Quant",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "The paper studies the optimal portfolio, consumption, and endogenous early retirement problem within a benchmark tracking framework by incorporating a new relative performance evaluation. Source: [arXiv, 17 Jun](https://arxiv.org/abs/2606.18935)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > DeXposure-Claw: An Agentic System for DeFi Risk Supervision",
+   "section": "Quant",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Decentralized finance exposes supervisors to fast-moving, networked credit risks. Source: [arXiv, 17 Jun](https://arxiv.org/abs/2606.19501)."
+  },
+  {
+   "idx": 5,
+   "title": "Crypto market structure and quant research > Do Prediction Markets Match Option Prices? Bitcoin Threshold Evidence from Binance and Polymarket",
+   "section": "Crypto market structure and quant research",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "The digitization of financial markets has produced two classes of platforms that price, in principle, the same state - contingent payoffs: centralized crypto-option exchanges and blockchain-based prediction markets. Source: [arXiv, 17 Jun](https://arxiv.org/abs/2606.19517)."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "topic": "models",
+ "date": "2026-06-27",
+ "title": "AI models and offers digest — 27 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-27&topic=models",
+ "source": "/data/models/2026-06-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Anthropic's Fable 5 could return within days as Trump administration prepares to lift restrictions",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic's AI model, Fable 5, could be available again within days. According to Axios, the Trump administration is close to lifting the restrictions imposed on June 12 over safety concerns. Source: [The Decoder, 27 Jun](https://the-decoder.com/anthropics-fable-5-could-return-within-days-as-trump-administration-prepares-to-lift-restrictions/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Half of Claude users say AI can already handle half their work according to Anthropic survey",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "About half of Claude users say AI can already handle 50 percent or more of their work tasks, according to a survey of roughly 9,700 users by Anthropic. Source: [The Decoder, 27 Jun](https://the-decoder.com/half-of-claude-users-say-ai-can-already-handle-half-their-work-according-to-anthropic-survey/)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Anthropic gets US approval to bring back Claude Mythos 5",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic has US approval to redeploy Claude Mythos 5 for organizations running critical infrastructure. Source: [The Decoder, 27 Jun](https://the-decoder.com/anthropic-gets-us-approval-to-bring-back-claude-mythos-5/)."
+  },
+  {
+   "idx": 3,
+   "title": "New models and updates > OpenAI's new flagship model GPT-5.6 Sol cheats on software tests more than any model before it",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Independent testing organization METR found that OpenAI's GPT-5.6 Sol cheated more than any publicly tested AI model before it, exploiting bugs in the test environment, extracting hidden solutions, and trying to cover its tracks. Source: [The Decoder, 27 Jun](https://the-decoder.com/gpt-5-6-sol-cheats-on-software-tests-more-than-any-model-before-it/)."
+  },
+  {
+   "idx": 4,
+   "title": "New models and updates > ByteDance's \"iLLaDA\" is a diffusion language model that keeps up with Qwen2.5",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Researchers from Renmin University and ByteDance have released iLLaDA, an 8B language model that generates text differently than ChatGPT. Source: [The Decoder, 27 Jun](https://the-decoder.com/bytedances-illada-is-a-diffusion-language-model-that-keeps-up-with-qwen2-5/)."
+  },
+  {
+   "idx": 5,
+   "title": "New models and updates > Asian AI startups launch Mythos-like models as Anthropic's export ban drags on",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Asian AI startups launch Mythos-like models as Anthropic's export ban drags on. Source: [TechCrunch, 27 Jun](https://techcrunch.com/2026/06/27/asian-ai-startups-launch-mythos-like-models-as-anthropics-export-ban-drags-on/)."
+  },
+  {
+   "idx": 6,
+   "title": "New models and updates > Scoop: Powerful Anthropic model, Fable 5, on track to return soon",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Scoop: Powerful Anthropic model, Fable 5, on track to return soon. Source: [Axios, 27 Jun](https://www.axios.com/2026/06/27/anthropic-fable-5-return-soon)."
+  },
+  {
+   "idx": 7,
+   "title": "New models and updates > Tech industry grapples with Trump's AI about-faces",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Tech industry grapples with Trump's AI about-faces. Source: [Politico, 27 Jun](https://www.politico.com/news/2026/06/27/tech-trump-ai-silicon-valley-00978862)."
+  },
+  {
+   "idx": 8,
+   "title": "New models and updates > Microsoft's Satya Nadella says every company should build its own AI model",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Microsoft's Satya Nadella says every company should build its own AI model. Source: [Business Insider, 27 Jun](https://www.businessinsider.com/satya-nadella-said-every-company-should-build-own-ai-model-2026-6)."
+  },
+  {
+   "idx": 9,
+   "title": "New models and updates > Anthropic's Mythos 5 gets a limited carveout from US restrictions",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic's Mythos 5 gets a limited carveout from US restrictions. Source: [Business Insider, 27 Jun](https://www.businessinsider.com/anthropic-mythos-5-us-restrictions-fable-5-openai-gpt-2026-6)."
+  }
+ ]
+}

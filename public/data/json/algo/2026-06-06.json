@@ -1,0 +1,69 @@
+{
+ "topic": "algo",
+ "date": "2026-06-06",
+ "title": "Algo trading digest — 06 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-06&topic=algo",
+ "source": "/data/algo/2026-06-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > A Structural Matrix Autoregressive Model for the Joint Dynamics of Volume, Volatility, and Returns",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper proposes a Structural Matrix Autoregressive (SMAR) model for the joint analysis of asset returns, realized volatility, and trading volume in a large-dimensional setting. Source: [arXiv, 06 Jun](https://arxiv.org/abs/2606.08141)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Execution Realism and Reproducibility in LLM-Based Trading Systems: A Systematic Scoping Review and Evidence Audit",
+   "section": "Quant",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Execution realism remains weakly standardized in research on large-language-model-based trading systems, limiting comparison and reproduction across backtests, simulations, and portfolio benchmarks. Source: [arXiv, 06 Jun](https://arxiv.org/abs/2606.08285)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Markets Are Not Random, They Are Hard to Predict",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Financial returns are often called ``random,'' but the word conflates ontic chance, epistemic ignorance, strategic feedback, and model instability. Source: [arXiv, 06 Jun](https://arxiv.org/abs/2606.08209)."
+  },
+  {
+   "idx": 3,
+   "title": "Crypto market structure and quant research > Post-Rejection Follow-up Sampling: Measuring Outcomes of Rejected Decisions in Algorithmic DEX Trading",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Note (Oct 2026): data were collected by a tracker with a 10-minute sweep, 24-hour cap and one record per token, not the PRFS schedule of v1-v2; headline counts unchanged. Source: [arXiv, 06 Jun](https://arxiv.org/abs/2606.08228)."
+  },
+  {
+   "idx": 4,
+   "title": "Crypto market structure and quant research > Hour-Aware Adaptive Risk Management for Autonomous Memecoin Trading on Solana DEXs: Evidence, Theory, and Design Lessons from a 15-Day Deployment",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors report a 15-day paper-traded autonomous memecoin trading deployment on Solana decentralised exchanges (DEXs), designed as a controlled measurement of three microstructure questions on which classical equity theory offers well-defined... Source: [arXiv, 06 Jun](https://arxiv.org/abs/2606.08232)."
+  },
+  {
+   "idx": 5,
+   "title": "Crypto market structure and quant research > Macro Economists in the Machine: A Multi-Agent LLM Framework for Commodity-Related ETF Portfolio Construction",
+   "section": "Crypto market structure and quant research",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors test whether large language models (LLMs) add value in commodity portfolio construction when the information set and implementation rules are held fixed across strategies. Source: [arXiv, 06 Jun](https://arxiv.org/abs/2606.08283)."
+  }
+ ]
+}

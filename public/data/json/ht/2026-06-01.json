@@ -1,0 +1,39 @@
+{
+ "topic": "ht",
+ "date": "2026-06-01",
+ "title": "HT project digest — 01 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-01&topic=ht",
+ "source": "/data/ht/2026-06-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-06-02)",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-06-02). Source: [Binance, 01 Jun](https://www.binance.com/en/support/announcement/ed2c6a6160c64eb397b534af90b9d66a)."
+  },
+  {
+   "idx": 1,
+   "title": "Notice of Removal of Margin Trading Pairs",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Notice of Removal of Margin Trading Pairs. Source: [Binance, 01 Jun](https://www.binance.com/en/support/announcement/af69ba2e070e48a29fcc12515fc60742)."
+  },
+  {
+   "idx": 2,
+   "title": "Laracon US 2026",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Laracon US 2026. Source: [PHP release archive, 01 Jun](https://www.php.net/archive/2026.php)."
+  }
+ ]
+}

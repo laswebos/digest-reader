@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-06-11",
+ "title": "My hardware digest — 11 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-11&topic=hardware",
+ "source": "/data/hardware/2026-06-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Yandex Station > YandexStation v3.21.2: Исправлена поддержка датчика климата для Яндекс Станции 3 #779 (4e8de683)",
+   "section": "Yandex Station",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Release v3.21.2 of YandexStation: Исправлена поддержка датчика климата для Яндекс Станции 3 #779 (4e8de683). Source: [YandexStation release, 11 Jun](https://github.com/AlexxIT/YandexStation/releases/tag/v3.21.2)."
+  }
+ ]
+}

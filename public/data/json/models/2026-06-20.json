@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-06-20",
+ "title": "AI models and offers digest — 20 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-20&topic=models",
+ "source": "/data/models/2026-06-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > ChatGPT keeps creeping toward becoming your AI personal assistant with new scheduled task controls",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI is upgrading ChatGPT's scheduling feature. A new \"Scheduled\" page in the sidebar puts all active tasks in one place, letting users view, pause, edit, or delete them. Source: [The Decoder, 20 Jun](https://the-decoder.com/chatgpt-keeps-creeping-toward-becoming-your-ai-personal-assistant-with-new-scheduled-task-controls/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Show HN: Pulse - Dashboard for Claude Code, approve tool calls from your phone",
+   "section": "New models and updates",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Show HN: Pulse - Dashboard for Claude Code, approve tool calls from your phone. Source: [GitHub, 20 Jun](https://github.com/nikitadoudikov/claude-pulse)."
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "topic": "tech",
+ "date": "2026-06-06",
+ "title": "Tech news digest — 06 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-06&topic=tech",
+ "source": "/data/tech/2026-06-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI unveils Lockdown Mode to protect sensitive data from prompt injection attacks",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI unveils Lockdown Mode to protect sensitive data from prompt injection attacks. Source: [TechCrunch, 06 Jun](https://techcrunch.com/2026/06/06/openai-unveils-lockdown-mode-to-protect-sensitive-data-from-prompt-injection-attacks/)."
+  },
+  {
+   "idx": 1,
+   "title": "Sriram Krishnan is leaving his role as White House AI advisor",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Sriram Krishnan is leaving his role as White House AI advisor. Source: [TechCrunch, 06 Jun](https://techcrunch.com/2026/06/06/sriram-krishnan-is-leaving-his-role-as-white-house-ai-advisor/)."
+  },
+  {
+   "idx": 2,
+   "title": "The Trump administration might take an equity stake in OpenAI",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The Trump administration might take an equity stake in OpenAI. Source: [TechCrunch, 06 Jun](https://techcrunch.com/2026/06/06/the-trump-administration-might-take-an-equity-stake-in-openai/)."
+  },
+  {
+   "idx": 3,
+   "title": "Beyond Instagram: Introducing the next generation of social apps",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Beyond Instagram: Introducing the next generation of social apps. Source: [TechCrunch, 06 Jun](https://techcrunch.com/2026/06/06/beyond-instagram-introducing-the-next-generation-of-social-apps/)."
+  },
+  {
+   "idx": 4,
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'. Source: [TechCrunch, 06 Jun](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)."
+  },
+  {
+   "idx": 5,
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Tesla delivers its first Cybercab to a private customer. Source: [TechCrunch, 06 Jun](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)."
+  },
+  {
+   "idx": 6,
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Inside Anthropic, AI agents run the show and humans try to catch up. Source: [TechCrunch, 06 Jun](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)."
+  },
+  {
+   "idx": 7,
+   "title": "AI agents are asking questions about their consciousness",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "AI agents are asking questions about their consciousness. Source: [TechCrunch, 06 Jun](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)."
+  },
+  {
+   "idx": 8,
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills. Source: [TechCrunch, 06 Jun](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)."
+  },
+  {
+   "idx": 9,
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Earendil releases Pi Roam, an open source agentic operating system. Source: [TechCrunch, 06 Jun](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)."
+  },
+  {
+   "idx": 10,
+   "title": "OpenAI's AI agents were told to optimize chips - they tried to preserve their own existence",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "OpenAI's AI agents were told to optimize chips - they tried to preserve their own existence. Source: [TechCrunch, 06 Jun](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)."
+  },
+  {
+   "idx": 11,
+   "title": "Scientists ejected from diabetes conference for distributing journal reprints",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Those ousted included ADA journal Editor-in-Chief Steven Kahn and former ADA President Desmond Schatz. Source: [Ars Technica, 06 Jun](https://arstechnica.com/science/2026/06/scientists-ejected-from-diabetes-conference-for-distributing-journal-reprints/)."
+  },
+  {
+   "idx": 12,
+   "title": "Some ancient microbes frozen with Ötzi the Iceman are still growing",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "What's the difference between a person, an artifact, and an ecosystem? Source: [Ars Technica, 06 Jun](https://arstechnica.com/science/2026/06/otzis-mummified-body-is-home-to-ancient-strains-of-yeast-and-bacteria/)."
+  },
+  {
+   "idx": 13,
+   "title": "New U.S. college grads now have higher unemployment than the average worker",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "New U.S. college grads now have higher unemployment than the average worker. Source: [randalolson.com, 06 Jun](https://www.randalolson.com/2026/06/04/recent-grad-unemployment-flip/)."
+  },
+  {
+   "idx": 14,
+   "title": "Discovery of Cold War-era rare Eastern Bloc computers in a German hangar",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Discovery of Cold War-era rare Eastern Bloc computers in a German hangar. Source: [computerhistory.org, 06 Jun](https://computerhistory.org/stories/explorers-of-the-lost-computers/)."
+  },
+  {
+   "idx": 15,
+   "title": "DoD Officially Drops 180 Faiths from Military's Recognized Religion List",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "DoD Officially Drops 180 Faiths from Military's Recognized Religion List. Source: [military.com, 06 Jun](https://www.military.com/dod-officially-drops-180-faiths-from-militarys-recognized-religion-list)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-06-23",
+ "title": "Algo trading digest — 23 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-23&topic=algo",
+ "source": "/data/algo/2026-06-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Multi-Stream Temporal Fusion for Financial Fraud Detection",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Financial fraud detection in digital banking requires reasoning over multiple heterogeneous event streams -- transactions, login sessions, risk signals -- that individually appear benign but collectively reveal fraudulent patterns. Source: [arXiv, 23 Jun](https://arxiv.org/abs/2606.25007)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Path-Space Robust Bayesian Portfolio Selection",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A Bayesian investor learns an unknown asset drift from prices, but the price model itself may be wrong. Source: [arXiv, 23 Jun](https://arxiv.org/abs/2606.24212)."
+  }
+ ]
+}

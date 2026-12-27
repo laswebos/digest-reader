@@ -1,0 +1,149 @@
+{
+ "topic": "ai",
+ "date": "2026-06-10",
+ "title": "AI coding digest — 10 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-10&topic=ai",
+ "source": "/data/ai/2026-06-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kilo Code 7.3.42: Add a Fork Session button to completed Agent Manager sessions",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 7.3.42 of Kilo Code: Add a Fork Session button to completed Agent Manager sessions. Source: [Kilo Code release, 10 Jun](https://github.com/Kilo-Org/kilocode/releases/tag/v7.3.42)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.172: Sub-agents can now spawn their own sub-agents (up to 5 levels deep)",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.172 of Claude Code adds this change: Sub-agents can now spawn their own sub-agents (up to 5 levels deep). Source: [Claude Code release, 10 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.172)."
+  },
+  {
+   "idx": 2,
+   "title": "Cline cli-v3.0.23: Fixed Vertex AI GCP settings configuration",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release cli-v3.0.23 of Cline adds this change: Fixed Vertex AI GCP settings configuration. Source: [Cline release, 10 Jun](https://github.com/cline/cline/releases/tag/cli-v3.0.23)."
+  },
+  {
+   "idx": 3,
+   "title": "Gemini CLI 0.46.0: fix(core): harden PTY resize against native crashes by @scidomino in",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.46.0 of Gemini CLI adds this change: fix(core): harden PTY resize against native crashes by @scidomino in https://github.com/google-gemini/gemini-cli/pull/27496. Source: [Gemini CLI release, 10 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.46.0)."
+  },
+  {
+   "idx": 4,
+   "title": "Gemini CLI 0.47.0-preview.0: chore(release): bump version to 0.47.0-nightly.20260602.gcfcecebe8 by",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.47.0-preview.0 of Gemini CLI adds this change: chore(release): bump version to 0.47.0-nightly.20260602.gcfcecebe8 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/27644. Source: [Gemini CLI release, 10 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.47.0-preview.0)."
+  },
+  {
+   "idx": 5,
+   "title": "OpenCode 1.17.0: Faster file search across large projects with the new fff-backed search tools",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 1.17.0 of OpenCode adds this change: Faster file search across large projects with the new fff-backed search tools. (@dmtrKovalenko). Source: [OpenCode release, 10 Jun](https://github.com/anomalyco/opencode/releases/tag/v1.17.0)."
+  },
+  {
+   "idx": 6,
+   "title": "OpenCode 1.17.1: References can include usage descriptions for agents, show up in the new docs,",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 1.17.1 of OpenCode: References can include usage descriptions for agents, show up in the new docs, and be hidden from @ autocomplete when needed. Source: [OpenCode release, 10 Jun](https://github.com/anomalyco/opencode/releases/tag/v1.17.1)."
+  },
+  {
+   "idx": 7,
+   "title": "OpenCode 1.17.2: Recover from expired remote config auth by prompting you to log in again",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 1.17.2 of OpenCode adds this change: Recover from expired remote config auth by prompting you to log in again instead of failing to load config (@Ayushlm10). Source: [OpenCode release, 10 Jun](https://github.com/anomalyco/opencode/releases/tag/v1.17.2)."
+  },
+  {
+   "idx": 8,
+   "title": "OpenCode 1.17.3: Fixed issue with 1.17.2 desktop crashing",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 1.17.3 of OpenCode adds this change: Fixed issue with 1.17.2 desktop crashing. Source: [OpenCode release, 10 Jun](https://github.com/anomalyco/opencode/releases/tag/v1.17.3)."
+  },
+  {
+   "idx": 9,
+   "title": "Datadog veterans launch AI coding startup Niteshift on a bet against Big AI lock-in",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Datadog veterans launch AI coding startup Niteshift on a bet against Big AI lock-in. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/datadog-veterans-launch-ai-coding-startup-niteshift-on-a-bet-against-big-ai-lock-in/)."
+  },
+  {
+   "idx": 10,
+   "title": "AI Coding Agents Write 180% More Code But Ship Only 30% More Software",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "AI Coding Agents Write 180% More Code But Ship Only 30% More Software. Source: [Forbes, 10 Jun](https://www.forbes.com/sites/josipamajic/2026/06/10/ai-coding-agents-write-180-more-code-but-ship-only-30-more-software/)."
+  },
+  {
+   "idx": 11,
+   "title": "The architect behind Claude Code reveals the three things Anthropic looks for in a good hire",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The architect behind Claude Code reveals the three things Anthropic looks for in a good hire. Source: [Fortune, 10 Jun](https://fortune.com/2026/06/10/architect-behind-claude-code-boris-cherny-reveals-three-things-anthropic-looks-for-good-hire-low-ego-must/)."
+  },
+  {
+   "idx": 12,
+   "title": "Meet the OpenAI Engineer Leading ChatGPT's Biggest Transformation Yet",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Meet the OpenAI Engineer Leading ChatGPT's Biggest Transformation Yet. Source: [WIRED, 10 Jun](https://www.wired.com/story/model-behavior-interview-with-openai-codex-lead-tibo-sottiaux/)."
+  },
+  {
+   "idx": 13,
+   "title": "Claude Fable 5: The first Mythos model is powerful, expensive, and heavily filtered",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Anthropic has released Claude Fable 5, the first model in its new Mythos class. Source: [The Decoder, 10 Jun](https://the-decoder.com/claude-fable-5-the-first-mythos-model-is-powerful-expensive-and-heavily-filtered/)."
+  }
+ ]
+}

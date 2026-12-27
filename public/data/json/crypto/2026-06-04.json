@@ -1,0 +1,629 @@
+{
+ "topic": "crypto",
+ "date": "2026-06-04",
+ "title": "Crypto digest — 04 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-04&topic=crypto",
+ "source": "/data/crypto/2026-06-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Chainalysis reveals $100 million peptide market built on crypto",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "The cryptocurrency-funded peptide market has surpassed a $100 million annual run rate after first-quarter sales jumped 159% quarter-over-quarter to $32 million, according to a new report from Chainalysis. Source: [crypto.news, 04 Jun](https://crypto.news/chainalysis-reveals-100-million-peptide-market-built-on-crypto/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > CME's Terry Duffy calls U.S. crypto perps a disaster waiting",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "CME Group Chief Executive Terry Duffy has warned that the recent approval of cryptocurrency perpetual futures in the U.S. Source: [crypto.news, 04 Jun](https://crypto.news/cmes-terry-duffy-calls-u-s-crypto-perps-a-disaster-waiting/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > JPMorgan and rivals back tokenized deposit network for 2027 launch",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Largest U.S. banks have moved toward a shared tokenized deposit network as stablecoin firms push deeper into payments and corporate finance. Source: [crypto.news, 04 Jun](https://crypto.news/jpmorgan-and-rivals-back-tokenized-deposit-network-for-2027-launch/)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Farage's Reform UK outpaces rivals with $9.4M from crypto billionaires",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Nigel Farage's Reform UK party has raised $9.4 million from two cryptocurrency billionaires in the first quarter of 2026, helping it collect more donations than either Labour or the Conservative Party. Source: [crypto.news, 04 Jun](https://crypto.news/farages-reform-uk-outpaces-rivals-with-9-4m-from-crypto-billionaires/)."
+  },
+  {
+   "idx": 4,
+   "title": "World > XRP price could fall toward $1.03 without breaking long-term uptrend: analyst",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "XRP has fallen to around $1.16 after losing more than 3% in a day, while an analyst argues that a retreat toward the $1.03 area could form part of a longer consolidation rather than the start of a deeper downtrend.…. Source: [crypto.news, 04 Jun](https://crypto.news/xrp-price-could-fall-toward-1-03-without-breaking-long-term-uptrend-analyst/)."
+  },
+  {
+   "idx": 5,
+   "title": "World > Hester Peirce raises big question over DeFi developer liability",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "SEC Commissioner Hester Peirce has said that software developers who publish open-source blockchain code should not face federal securities registration rules simply because others use their work. Source: [crypto.news, 04 Jun](https://crypto.news/hester-peirce-raises-big-question-over-defi-developer-liability/)."
+  },
+  {
+   "idx": 6,
+   "title": "World > Bryan Steil seeks prediction market ban for lawmakers",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "House Republicans have moved to expand a congressional trading ban proposal after Rep. Bryan Steil said prediction market contracts should be included alongside restrictions on stock trading by lawmakers. Source: [crypto.news, 04 Jun](https://crypto.news/bryan-steil-seeks-prediction-market-ban-for-lawmakers/)."
+  },
+  {
+   "idx": 7,
+   "title": "World > Strategy may be forced to sell more Bitcoin, Grayscale warns",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Michael Saylor's Strategy has faced growing pressure to sell additional Bitcoin after a recent share price decline raised concerns about the sustainability of its financing structure, according to a new report from Grayscale Research. Source: [crypto.news, 04 Jun](https://crypto.news/strategy-may-be-forced-to-sell-more-bitcoin-grayscale-warns/)."
+  },
+  {
+   "idx": 8,
+   "title": "World > Why is Jim Cramer calling Bitcoin's latest crash a murder?",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitcoin has fallen below $64,000 after Strategy's small BTC sale intensified pressure on a market already facing ETF outflows and renewed criticism from high-profile skeptics. Source: [crypto.news, 04 Jun](https://crypto.news/why-is-jim-cramer-calling-bitcoins-latest-crash-a-murder/)."
+  },
+  {
+   "idx": 9,
+   "title": "World > Bybit launches support for Western Union's USDPT stablecoin",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bybit has added support for Western Union's USDPT stablecoin, becoming the first major cryptocurrency exchange to list the dollar-pegged token for trading, transfers, and custody. Source: [crypto.news, 04 Jun](https://crypto.news/bybit-launches-support-for-western-unions-usdpt-stablecoin/)."
+  },
+  {
+   "idx": 10,
+   "title": "World > Ether.fi bets $100M on Plume as tokenized RWA demand accelerates",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Plume and Ether.fi have launched a yield-bearing real-world asset vault with a $100 million exclusive allocation from Ether.fi. Source: [crypto.news, 04 Jun](https://crypto.news/ether-fi-bets-100m-on-plume-as-tokenized-rwa-demand-accelerates/)."
+  },
+  {
+   "idx": 11,
+   "title": "World > CoinShares reveals hedge funds slashed Bitcoin ETF exposure by 39% in Q1",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Hedge funds have reduced their exposure to U.S. spot Bitcoin exchange-traded funds by 39% during the first quarter, as professional investors pulled back from the market amid a steep decline in Bitcoin prices. Source: [crypto.news, 04 Jun](https://crypto.news/coinshares-reveals-hedge-funds-slashed-bitcoin-etf-exposure-by-39-in-q1/)."
+  },
+  {
+   "idx": 12,
+   "title": "World > Pi Network price sinks to a new ATL, will June token unlocks push it below $0.10?",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Pi Network price has fallen to a fresh all-time low after heavy token unlock pressure and weak market liquidity triggered another wave of selling across the ecosystem. Source: [crypto.news, 04 Jun](https://crypto.news/pi-network-price-sinks-to-a-new-atl-will-june-token-unlocks-push-it-below-0-10/)."
+  },
+  {
+   "idx": 13,
+   "title": "World > World Liberty hearing turns tense as OCC chief rejects pressure claim",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Trump-Linked Crypto Firm Has Drawn Fresh Scrutiny as U.S. Regulators Defend Stablecoin Oversight The Trump-linked crypto firm World Liberty Financial Inc. Source: [crypto.news, 04 Jun](https://crypto.news/world-liberty-hearing-turns-tense-as-occ-chief-rejects-pressure-claim/)."
+  },
+  {
+   "idx": 14,
+   "title": "World > Kalshi debuts Ethereum perpetuals as XRP futures await review",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Kalshi has launched Ethereum perpetual futures in the United States after securing approval for the product, while proposed XRP and other altcoin contracts remain subject to separate regulatory review. Source: [crypto.news, 04 Jun](https://crypto.news/kalshi-debuts-ethereum-perpetuals-as-xrp-futures-await-review/)."
+  },
+  {
+   "idx": 15,
+   "title": "World > Standard Chartered reaffirms $100K Bitcoin bet as bears see more pain",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin has fallen more than 15% this week and briefly slipped towards $61,000, yet Standard Chartered has kept its year-end price target at $100,000 and said the current decline may offer a buying opportunity. Source: [crypto.news, 04 Jun](https://crypto.news/standard-chartered-reaffirms-100k-bitcoin-bet-as-bears-see-more-pain/)."
+  },
+  {
+   "idx": 16,
+   "title": "World > Gray peptide vendors embrace stablecoins as safety fears deepen",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Crypto has become a key payment rail for a fast-growing gray-market peptide trade, according to a new Chainalysis report. Source: [crypto.news, 04 Jun](https://crypto.news/gray-peptide-vendors-embrace-stablecoins-as-safety-fears-deepen/)."
+  },
+  {
+   "idx": 17,
+   "title": "World > JPMorgan warns CLARITY Act window may be closing fast",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The chances of passing the CLARITY Act this year have narrowed as lawmakers face a crowded legislative calendar and unresolved disputes over key provisions, according to JPMorgan analysts. Source: [crypto.news, 04 Jun](https://crypto.news/jpmorgan-warns-clarity-act-window-may-be-closing-fast/)."
+  },
+  {
+   "idx": 18,
+   "title": "World > Tron earns $604m, XRP waits on CLARITY Act while BlockDAG's $0.001 buyback deal goes live",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "TRON revenue and XRP catalysts draw attention as investors compare opportunities across major crypto projects. Source: [crypto.news, 04 Jun](https://crypto.news/tron-earns-604m-xrp-waits-on-clarity-act-while-blockdags-0-001-buyback-deal-goes-live/)."
+  },
+  {
+   "idx": 19,
+   "title": "World > Bitcoin network activity drops to a 7-year low as price weakens",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Bitcoin has seen its network use fall to its weakest level in more than seven years as selling pressure and lower on-chain activity weigh on market confidence. Source: [crypto.news, 04 Jun](https://crypto.news/bitcoin-network-activity-drops-to-a-7-year-low-as-price-weakens/)."
+  },
+  {
+   "idx": 20,
+   "title": "World > Russia targets 17-year-old Browder over A7A5 crypto findings",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Russia has sanctioned 17-year-old British student Alexander Browder after his crypto research helped UK officials target a ruble-backed stablecoin network accused of moving funds for Moscow's war economy. Source: [crypto.news, 04 Jun](https://crypto.news/russia-targets-17-year-old-browder-over-a7a5-crypto-findings/)."
+  },
+  {
+   "idx": 21,
+   "title": "World > Ripple unlocks RLUSD access across 40 chains via Wormhole bridge",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Ripple has expanded access to its RLUSD stablecoin across more than 40 blockchain networks through a new integration with cross-chain interoperability protocol Wormhole. Source: [crypto.news, 04 Jun](https://crypto.news/ripple-unlocks-rlusd-access-across-40-chains-via-wormhole-bridge/)."
+  },
+  {
+   "idx": 22,
+   "title": "World > Bitcoin and MSTR fall as Saylor points to a bigger AI shift",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Bitcoin (BTC) has fallen into bear-market territory after a sharp overnight selloff, while Michael Saylor framed the decline as a temporary capital rotation into artificial intelligence rather than a loss of confidence in the asset. Source: [crypto.news, 04 Jun](https://crypto.news/bitcoin-and-mstr-fall-as-saylor-points-to-a-bigger-ai-shift/)."
+  },
+  {
+   "idx": 23,
+   "title": "World > Digital Asset Yield Summit returns across Singapore, Zurich, and Miami after sold-out institutional debut",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Digital Asset Yield Summit unveils 2026-2027 events in Singapore, Zurich, and Miami. Source: [crypto.news, 04 Jun](https://crypto.news/digital-asset-yield-summit-returns-across-singapore-zurich-and-miami-after-sold-out-institutional-debut/)."
+  },
+  {
+   "idx": 24,
+   "title": "World > Coinbase funds first Bitcoin mortgage backed by Fannie Mae",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Coinbase has funded the first Fannie Mae-insured mortgage in the U.S. using Bitcoin-backed collateral, bringing digital assets into a part of the housing finance market traditionally dominated by cash savings and bank deposits. Source: [crypto.news, 04 Jun](https://crypto.news/coinbase-funds-first-bitcoin-mortgage-backed-by-fannie-mae/)."
+  },
+  {
+   "idx": 25,
+   "title": "World > Quantus' Q-Day brings together leading cryptographers, blockchain builders, investors, and researchers to prepare for the post-quantum future",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Q-Day brings industry leaders together to address quantum computing risks to blockchain. Source: [crypto.news, 04 Jun](https://crypto.news/quantus-q-day-brings-together-leading-cryptographers-blockchain-builders-investors-and-researchers-to-prepare-for-the-post-quantum-future/)."
+  },
+  {
+   "idx": 26,
+   "title": "World > Cardano just hit a multi-year low. What's next",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Cardano's ADA fell below $0.20 on June 4, 2026, its lowest price in more than five years. The token is down roughly 70% over the past year and more than 93% from its 2021 all-time high of $3.09. Source: [crypto.news, 04 Jun](https://crypto.news/cardano-just-hit-a-multi-year-low-whats-next/)."
+  },
+  {
+   "idx": 27,
+   "title": "World > Senate Republicans press regulators for new crypto capital rules",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Six Republican senators have called on U.S. banking regulators to develop new capital standards for digital assets as Congress moves forward with legislation that could expand banks' involvement in the crypto sector. Source: [crypto.news, 04 Jun](https://crypto.news/senate-republicans-press-regulators-for-new-crypto-capital-rules/)."
+  },
+  {
+   "idx": 28,
+   "title": "World > Bitcoin price recovers after weak U.S. jobs data eases pressure on risk assets",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitcoin has rebounded from an intraday low near $61,500 after weaker-than-expected U.S. labor market data strengthened expectations that the Federal Reserve could still lower interest rates later this year. Source: [crypto.news, 04 Jun](https://crypto.news/bitcoin-price-recovers-after-weak-u-s-jobs-data-eases-pressure-on-risk-assets/)."
+  },
+  {
+   "idx": 29,
+   "title": "World > FG Nexus offloads 10,000 Ethereum as treasury losses exceed $100M",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "FG Nexus has transferred another 10,000 Ether worth about $17.8 million, extending a series of treasury sales that have reduced its Ethereum holdings as the asset trades more than 50% below the company's average purchase price. Source: [crypto.news, 04 Jun](https://crypto.news/fg-nexus-offloads-10000-ethereum-as-treasury-losses-exceed-100m/)."
+  },
+  {
+   "idx": 30,
+   "title": "World > Bitcoin crashed below $62,000. What happened",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin has been in freefall since June 2, 2026. What started as a midday flash crash that knocked the price from about $71,765 to $67,895 has turned into a three-day slide. Source: [crypto.news, 04 Jun](https://crypto.news/bitcoin-crashed-below-62000-what-happened/)."
+  },
+  {
+   "idx": 31,
+   "title": "World > Coinbase just got cleared for perpetual futures",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The CFTC cleared Coinbase to offer crypto perpetual futures to US traders for the first time, ending a long offshore exclusion. Source: [crypto.news, 04 Jun](https://crypto.news/coinbase-just-got-cleared-for-perpetual-futures/)."
+  },
+  {
+   "idx": 32,
+   "title": "World > Why Ethereum is falling harder than Bitcoin",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "In the June 2026 crypto selloff, Ethereum has fallen harder than Bitcoin, and not by a little. Source: [crypto.news, 04 Jun](https://crypto.news/why-ethereum-is-falling-harder-than-bitcoin/)."
+  },
+  {
+   "idx": 33,
+   "title": "World > How low can Bitcoin go? The bear targets",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "How low can Bitcoin go? The bear targets. Source: [crypto.news, 04 Jun](https://crypto.news/how-low-can-bitcoin-go-the-bear-targets/)."
+  },
+  {
+   "idx": 34,
+   "title": "World > Bitcoin isn't crashing because of Saylor",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "A Charles Schwab strategist says Bitcoin isn't crashing because of Michael Saylor's sale, it's losing the momentum trade to gold, AI stocks, and IPOs. Source: [crypto.news, 04 Jun](https://crypto.news/bitcoin-isnt-crashing-because-of-saylor/)."
+  },
+  {
+   "idx": 35,
+   "title": "World > XRP builder says silence speaks louder than bold price calls",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "XRPL builder Mr. Cauliman rejects XRP price predictions, saying his focus on House of Cauliman projects shows long-term conviction. Source: [crypto.news, 04 Jun](https://crypto.news/xrp-builder-says-silence-speaks-louder-than-bold-price-calls/)."
+  },
+  {
+   "idx": 36,
+   "title": "World > Coinbase launches SpaceX pre IPO perpetual futures with up to 5x leverage",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Coinbase has launched a pre-IPO perpetual futures product with up to 5x leverage, debuting the new offering with a SpaceX-linked contract ahead of the aerospace company's expected public listing at a reported $1.8 trillion valuation. Source: [crypto.news, 04 Jun](https://crypto.news/coinbase-launches-spacex-pre-ipo-perpetual-futures-with-up-to-5x-leverage/)."
+  },
+  {
+   "idx": 37,
+   "title": "World > Hyperliquid price pulls back from ATH as Arthur Hayes exits HYPE, can bulls hold above $60?",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Hyperliquid price has retreated from its record high after BitMEX co-founder Arthur Hayes liquidated his entire HYPE holdings, triggering profit-taking across the market and raising questions about whether key support levels can withstand... Source: [crypto.news, 04 Jun](https://crypto.news/hyperliquid-price-pulls-back-from-ath-as-arthur-hayes-exits-hype-can-bulls-hold-above-60/)."
+  },
+  {
+   "idx": 38,
+   "title": "World > Bitcoin slipped below key cost basis levels during May market correction: Finestel",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Bitcoin closed May near $70,600 after losing roughly 8% to 10% during a month dominated by rising inflation, higher Treasury yields, and escalating geopolitical uncertainty, according to a market report from Finestel. Source: [crypto.news, 04 Jun](https://crypto.news/bitcoin-slipped-below-key-cost-basis-levels-during-may-market-correction-finestel/)."
+  },
+  {
+   "idx": 39,
+   "title": "World > Bitcoin quantum discount hits 28% as BTC price sinks near $62K",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin trades near $62K as Charles Edwards says a 28% quantum discount reflects market fears over slow post-quantum planning. Source: [crypto.news, 04 Jun](https://crypto.news/bitcoin-quantum-discount-hits-28-as-btc-price-sinks-near-62k/)."
+  },
+  {
+   "idx": 40,
+   "title": "World > Solana price hits 52-week low of $66 as bearish signals point to more downside",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Solana price has dropped more than 27% over the past month and nearly 74% from its 2025 peak, with fresh ETF outflows and a crypto market rout sending the token to a 52-week low. Source: [crypto.news, 04 Jun](https://crypto.news/solana-price-hits-52-week-low-of-66-as-bearish-signals-point-to-more-downside/)."
+  },
+  {
+   "idx": 41,
+   "title": "World > Shinhan targets Canton Network to take Korean assets global",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Shinhan Financial Group moves to join Canton Network governance as it seeks to expand Korean tokenized financial products overseas. Source: [crypto.news, 04 Jun](https://crypto.news/shinhan-targets-canton-network-to-take-korean-assets-global/)."
+  },
+  {
+   "idx": 42,
+   "title": "World > Goldman Sachs launches tokenized property fund on GS DAP platform",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Goldman Sachs has joined a group of financial and digital asset firms that have launched a tokenized real estate fund, adding another institutional-backed project to a market that has gained momentum across property investing. Source: [crypto.news, 04 Jun](https://crypto.news/goldman-sachs-launches-tokenized-property-fund-on-gs-dap-platform/)."
+  },
+  {
+   "idx": 43,
+   "title": "World > XRP price analysis: Can bulls defend $1.14 after ETF outflows?",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "XRP trades near $1.18 after a 5.56% drop as whale selling, ETF outflows and weak technical signals put $1.10 and $0.84 in focus for traders. Source: [crypto.news, 04 Jun](https://crypto.news/xrp-price-analysis-can-bulls-defend-1-14-after-etf-outflows/)."
+  },
+  {
+   "idx": 44,
+   "title": "World > Bitcoin has lost its momentum trade, says Charles Schwab's Jim Ferraioli",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Bitcoin has fallen more than 16% over the past month even as the S&P 500 has gained 5%, a divergence that Charles Schwab says is being driven less by crypto-specific problems and more by investors chasing opportunities elsewhere. Source: [crypto.news, 04 Jun](https://crypto.news/bitcoin-has-lost-its-momentum-trade-says-charles-schwabs-jim-ferraioli/)."
+  },
+  {
+   "idx": 45,
+   "title": "World > Ethereum price near $1,780: Will oversold ETH bounce or break lower?",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Ethereum price trades near $1,778 after a 5% drop as RSI turns oversold, $1,825 fails and analysts watch $1,700 and $1,500 as next support levels. Source: [crypto.news, 04 Jun](https://crypto.news/ethereum-price-near-1780-will-oversold-eth-bounce-or-break-lower/)."
+  },
+  {
+   "idx": 46,
+   "title": "World > CLARITY Act vote more likely before August recess, says Lummis",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Senator Cynthia Lummis has indicated that the Senate could take until August to complete work on the CLARITY Act as lawmakers continue assembling the final version of the crypto market structure bill. Source: [crypto.news, 04 Jun](https://crypto.news/clarity-act-vote-more-likely-before-august-recess-says-lummis/)."
+  },
+  {
+   "idx": 47,
+   "title": "World > How AI agents can transform DeFi trading without sacrificing user control",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "AI agents have moved from experimental tools to active participants in financial markets, and Neyro's Andrew Isaacs has argued that decentralized finance could become one of the sectors where the technology proves its value most clearly. Source: [crypto.news, 04 Jun](https://crypto.news/how-ai-agents-can-transform-defi-trading-without-sacrificing-user-control/)."
+  },
+  {
+   "idx": 48,
+   "title": "World > Coinbase's x402 has processed over 100 million transactions on Base",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Blockchain analytics platform Chainalysis has reported that wallets interacting with Coinbase's x402 protocol have generated more than 100 million transactions on Base since the payment standard launched, offering one of the clearest signs yet... Source: [crypto.news, 04 Jun](https://crypto.news/coinbases-x402-has-processed-over-100-million-transactions-on-base/)."
+  },
+  {
+   "idx": 49,
+   "title": "World > Polymarket upholds ‘No' ruling in disputed Strategy Bitcoin sale market",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Polymarket has finalized a disputed prediction market with a \"No\" outcome after 98.6% of voting power backed the decision in a final UMA review, despite Strategy disclosing that it sold 32 Bitcoin before the market's May 31 deadline. Source: [crypto.news, 04 Jun](https://crypto.news/polymarket-upholds-no-ruling-in-disputed-strategy-bitcoin-sale-market/)."
+  },
+  {
+   "idx": 50,
+   "title": "World > U.S. House Democrats push FTC probe into prediction market ads",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "U.S. House Democrats urge FTC to probe prediction markets over ads that frame event contracts as sports betting despite financial-product claims. Source: [crypto.news, 04 Jun](https://crypto.news/u-s-house-democrats-push-ftc-probe-into-prediction-market-ads/)."
+  },
+  {
+   "idx": 51,
+   "title": "World > Wyoming targets AI data centers as Bitcoin mining power race grows",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Wyoming set new AI data center rules as demand for power rises and Bitcoin miners expand into data center and HPC hosting markets. Source: [crypto.news, 04 Jun](https://crypto.news/wyoming-targets-ai-data-centers-as-bitcoin-mining-power-race-grows/)."
+  },
+  {
+   "idx": 52,
+   "title": "World > Coinbase freezes $3M as DOJ hits Southeast Asia scam networks",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Coinbase froze over $3M in crypto as DOJ, Meta, Microsoft and Starlink disrupted Southeast Asia scam networks and 1.4M online accounts. Source: [crypto.news, 04 Jun](https://crypto.news/coinbase-freezes-3m-as-doj-hits-southeast-asia-scam-networks/)."
+  },
+  {
+   "idx": 53,
+   "title": "World > Paybis says stablecoins are taking over business payments",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Paybis says 22.5% of businesses use or plan stablecoins for cross-border payments as B2B volume reaches 97.8% in early 2026, new data shows. Source: [crypto.news, 04 Jun](https://crypto.news/paybis-says-stablecoins-are-taking-over-business-payments/)."
+  },
+  {
+   "idx": 54,
+   "title": "World > CFTC scraps no deny rule as crypto enforcement shift deepens",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "CFTC scraps no-deny settlement rule after SEC's May move, giving defendants more room to dispute agency claims in enforcement cases in 2026. Source: [crypto.news, 04 Jun](https://crypto.news/cftc-scraps-no-deny-rule-as-crypto-enforcement-shift-deepens/)."
+  },
+  {
+   "idx": 55,
+   "title": "World > A 2011 physical Bitcoin loaded with 25 BTC was just unlocked during the $62k selloff",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "A Casascius coin tied to 25 BTC moved this week, converting a 2011 physical Bitcoin artifact into spendable BTC during a broader market selloff. Source: [CryptoSlate, 04 Jun](https://cryptoslate.com/a-2011-physical-bitcoin-loaded-with-25-btc-was-just-unlocked-during-the-62k-selloff/)."
+  },
+  {
+   "idx": 56,
+   "title": "World > Bitcoin's selloff is creating the short-heavy setup that could reverse it fast",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Bitcoin is enduring a multi-front assault on its spot market liquidity as exchange-traded funds, short-term speculators, and cryptocurrency miners simultaneously distribute assets. Source: [CryptoSlate, 04 Jun](https://cryptoslate.com/bitcoins-selloff-is-creating-the-short-heavy-setup-that-could-reverse-it/)."
+  },
+  {
+   "idx": 57,
+   "title": "World > Ethereum treasury giant offers 9.5% payout as BitMine paper losses top $8.5 billion",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Thomas Lee's BitMine is turning to the preferred-stock market to raise fresh capital for its Ethereum strategy, offering investors a 9.5% annual payout. Source: [CryptoSlate, 04 Jun](https://cryptoslate.com/ethereum-treasury-giant-offers-9-5-payout-as-paper-losses-top-8-5-billion/)."
+  },
+  {
+   "idx": 58,
+   "title": "World > Cardano founder Charles Hoskinson takes \"a break\" - exposing who really controls ADA's next move",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Charles Hoskinson has announced that he is \"taking a break\" from the pressure around Cardano after an emotional plea to the community. Source: [CryptoSlate, 04 Jun](https://cryptoslate.com/hoskinsons-cardano-break-exposes-who-really-controls-adas-next-move/)."
+  },
+  {
+   "idx": 59,
+   "title": "World > Zcash was rumored to have stopped working - then it became crypto's only winner",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Zcash became the subject of a brief market scare after block explorers appeared to show that the privacy-focused blockchain had stopped producing blocks for several hours. Source: [CryptoSlate, 04 Jun](https://cryptoslate.com/zcash-was-rumored-to-have-stopped-working-then-it-became-cryptos-only-winner/)."
+  },
+  {
+   "idx": 60,
+   "title": "MENA > Bitcoin price slides below $63K as Iran tensions shake crypto markets",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitcoin price fell below $63K as Iran tensions, ETF outflows and $1.1B liquidations pushed BTC near key support between $60K and $54K. Source: [crypto.news, 04 Jun](https://crypto.news/bitcoin-price-slides-below-63k-as-iran-tensions-shake-crypto-markets/)."
+  },
+  {
+   "idx": 61,
+   "title": "MENA > Bitcoin's $63k slide shows ETF demand fighting AI equities for dollar liquidity",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitcoin's relationship with the S&P 500 has stopped behaving like a simple correlation trade at exactly the wrong time for bulls. Source: [CryptoSlate, 04 Jun](https://cryptoslate.com/bitcoins-63k-slide-shows-etf-demand-fighting-ai-equities-for-the-marginal-dollar/)."
+  }
+ ]
+}

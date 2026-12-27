@@ -1,0 +1,629 @@
+{
+ "topic": "crypto",
+ "date": "2026-06-12",
+ "title": "Crypto digest — 12 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-12&topic=crypto",
+ "source": "/data/crypto/2026-06-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > KuCoin faces scrutiny after investor cites unpaid $2 million Seychelles court judgment",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "A Seychelles court judgment tied to delisted CHP tokens has placed KuCoin under renewed legal scrutiny. Source: [crypto.news, 12 Jun](https://crypto.news/kucoin-faces-scrutiny-after-investor-cites-unpaid-2-mi/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Canaan breaks efficiency record while one-third of capacity sits idle",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Canaan has achieved a record fleet efficiency of 17.9 J/TH in North America even as roughly 36% of its installed mining capacity remained inactive at the end of May. Source: [crypto.news, 12 Jun](https://crypto.news/canaan-breaks-efficiency-record-while-one-third-of-capacity-sits-idle/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Coinbase eyes financial super app in next phase of expansion",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Coinbase has unveiled the next stage of its expansion strategy, with plans to combine trading, lending, payments, derivatives, and AI-powered services into a single financial platform. Source: [crypto.news, 12 Jun](https://crypto.news/coinbase-eyes-financial-super-app-in-next-phase-of-expansion/)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Grayscale updates NEAR ETF filing as AI token gains attention",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Grayscale Investments has filed an amended registration statement for its proposed spot NEAR ETF. Source: [crypto.news, 12 Jun](https://crypto.news/grayscale-updates-near-etf-filing-as-ai-token-gains-a/)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Humanity Protocol blames North Korea-linked hackers for $36M theft",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Humanity Protocol has attributed a roughly $36 million token theft to hackers linked to North Korea after an investigation found that attackers gained access to critical private keys through a compromised developer device. Source: [crypto.news, 12 Jun](https://crypto.news/humanity-protocol-blames-north-korea-linked-hackers-for-36m-theft/)."
+  },
+  {
+   "idx": 5,
+   "title": "World > Blockworks bets on Messari in high-stakes crypto data race",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Blockworks has acquired Messari after securing a $192 million valuation earlier this year, deepening its push into crypto data infrastructure as competition intensifies to build the industry's information layer. Source: [crypto.news, 12 Jun](https://crypto.news/blockworks-bets-on-messari-in-high-stakes-crypto-data-race/)."
+  },
+  {
+   "idx": 6,
+   "title": "World > CFTC sues New Mexico as prediction market jurisdiction fight expands",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Commodity Futures Trading Commission has taken New Mexico to federal court over efforts to regulate prediction markets. Source: [crypto.news, 12 Jun](https://crypto.news/cftc-sues-new-mexico-as-prediction-market-jurisdictio/)."
+  },
+  {
+   "idx": 7,
+   "title": "World > Litecoin whales accumulate as LitVM debate puts LTC back in focus",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Litecoin has drawn fresh attention as large holders increased their positions while transaction activity stayed weak. Source: [crypto.news, 12 Jun](https://crypto.news/litecoin-whales-accumulate-as-litvm-debate-puts-ltc-b/)."
+  },
+  {
+   "idx": 8,
+   "title": "World > GameStop caps Bitcoin upside again as Coinbase deal rolls over",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "GameStop has extended a Bitcoin options deal with Coinbase after the previous contracts expired worthless, preserving $5.8 million in premium income and resetting the strike at $80,000. Source: [crypto.news, 12 Jun](https://crypto.news/gamestop-caps-bitcoin-upside-again-as-coinbase-deal-rolls-over/)."
+  },
+  {
+   "idx": 9,
+   "title": "World > Dogecoin rallies after SpaceX IPO crowns Musk a trillionaire",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Dogecoin has climbed as much as 7.6% and briefly touched $0.091 after SpaceX's blockbuster stock market debut pushed Elon Musk's net worth above the $1 trillion mark. Source: [crypto.news, 12 Jun](https://crypto.news/dogecoin-rallies-after-spacex-ipo-crowns-musk-a-trillionaire/)."
+  },
+  {
+   "idx": 10,
+   "title": "World > Binance cancels SpaceX IPO campaign as allocation chaos hits",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Binance has canceled its SpaceX IPO campaign and announced full refunds after allocation issues disrupted one of the most anticipated tokenized stock offerings tied to the record-breaking public debut. Source: [crypto.news, 12 Jun](https://crypto.news/binance-cancels-spacex-ipo-campaign-as-allocation-chaos-hits/)."
+  },
+  {
+   "idx": 11,
+   "title": "World > Can Bitcoin break $65k as traders challenge Galaxy's bearish cycle call?",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin climbed above $64,000 on June 12 as improving market sentiment and bullish technical signals challenged a recent Galaxy Digital forecast that the cryptocurrency may not bottom until the fourth quarter. Source: [crypto.news, 12 Jun](https://crypto.news/can-bitcoin-break-65k-as-traders-challenge-galaxys-bearish-cycle-call/)."
+  },
+  {
+   "idx": 12,
+   "title": "World > Will Pi Network price hit a new all-time low as a risky pattern forms?",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Pi Network price has recovered from its recent record low, but a developing bearish continuation pattern and another wave of token unlocks have kept the risk of a fresh all-time low firmly in focus. Source: [crypto.news, 12 Jun](https://crypto.news/will-pi-network-price-hit-a-new-all-time-low-as-a-risky-pattern-forms/)."
+  },
+  {
+   "idx": 13,
+   "title": "World > Tennessee man faces federal charges over alleged $1.9M crypto Ponzi scheme",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Tennessee resident Misam Abidi faces federal charges over an alleged $1.9 million crypto Ponzi scheme involving fraud, loans, and tax violations. Source: [crypto.news, 12 Jun](https://crypto.news/man-faces-charges-over-allegedcrypto-ponzi-scheme/)."
+  },
+  {
+   "idx": 14,
+   "title": "World > Solana price surges 3% as bulls challenge bears after SPCX token debut",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Solana price has started to move again, with weekly gains above 4%. This recent Solana price trend comes at a time when the SpaceX IPO token, SPCX, has gone onchain on Solana. Source: [crypto.news, 12 Jun](https://crypto.news/solana-price-surges-3-as-bulls-challenge-bears-after/)."
+  },
+  {
+   "idx": 15,
+   "title": "World > SpaceX debut turns tokenized stocks into crypto's hottest sector",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "SpaceX has surged as much as 20% after its record-breaking Nasdaq debut, pushing its valuation above $2 trillion and triggering one of the largest waves of tokenized stock activity seen across crypto markets. Source: [crypto.news, 12 Jun](https://crypto.news/spacex-debut-turns-tokenized-stocks-into-cryptos-hottest-sector/)."
+  },
+  {
+   "idx": 16,
+   "title": "World > Exodus and Ondo bring 200 tokenized stocks and ETFs to Solana",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Exodus Movement has partnered with Ondo Finance to launch trading for more than 200 tokenized stocks, ETFs, and real-world assets through its wallet app. Source: [crypto.news, 12 Jun](https://crypto.news/exodus-and-ondo-bring-200-tokenized-stocks-and-etfs-to-solana/)."
+  },
+  {
+   "idx": 17,
+   "title": "World > Can Hyperliquid price rally past $75 as SpaceX hype fuels a falling wedge breakout?",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Hyperliquid price has climbed above $60 after futures open interest reached $2.56 billion, with growing SpaceX speculation supporting a falling wedge breakout toward the $75 region. Source: [crypto.news, 12 Jun](https://crypto.news/can-hyperliquid-price-rally-past-75-as-spacex-hype-fuels-a-falling-wedge-breakout/)."
+  },
+  {
+   "idx": 18,
+   "title": "World > Global Game Connect 2027 officially opens sponsorship and exhibition opportunities in Sri Lanka",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Global Game Connect 2027 brings together operators, platforms, and service providers to discuss industry trends and expansion. Source: [crypto.news, 12 Jun](https://crypto.news/global-game-connect-2027-officially-opens-sponsorship-and-exhibition-opportunities-in-sri-lanka/)."
+  },
+  {
+   "idx": 19,
+   "title": "World > Ethena plans $250M allocation as Securitize brings tokenized CLO fund to Solana",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Ethena Labs has planned a $250 million allocation to Securitize's tokenized AAA-rated CLO fund as the product expands to Solana. Source: [crypto.news, 12 Jun](https://crypto.news/ethena-plans-250m-allocation-as-securitize-brings-tokenized-clo-fund-to-solana/)."
+  },
+  {
+   "idx": 20,
+   "title": "World > London Blockchain Summit brings institutional tokenization market together",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "London Blockchain Summit announces Institutional Tokenisation Summit bringing global tokenised asset leaders to London. Source: [crypto.news, 12 Jun](https://crypto.news/london-blockchain-summit-brings-institutional-tokenization-market-together/)."
+  },
+  {
+   "idx": 21,
+   "title": "World > Who actually trades XRP? Inside the Korea and Japan books",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "XRP's price gets made on Korean and Japanese order books. The spot-only rules, the kimchi premium loop, and how to read the signals that actually matter. Source: [crypto.news, 12 Jun](https://crypto.news/who-trades-xrp-korea-japan/)."
+  },
+  {
+   "idx": 22,
+   "title": "World > Bitcoin cycle data points to $40K-$46K bottom, Galaxy says",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Galaxy says Bitcoin may not have bottomed, with cycle data pointing to a $40K-$46K base-case low between now and Q4 2026. Source: [crypto.news, 12 Jun](https://crypto.news/bitcoin-cycle-data-points-to-40k-46k-bottom-galaxy-says/)."
+  },
+  {
+   "idx": 23,
+   "title": "World > Can Velvet price reach $2 as SpaceX IPO hype drives demand?",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Velvet price has surged more than 1,400% over the past week as traders pile into the token ahead of SpaceX's highly anticipated public debut, pushing the project into one of the strongest rallies in the crypto market. Source: [crypto.news, 12 Jun](https://crypto.news/can-velvet-price-reach-2-as-spacex-ipo-hype-drives-demand/)."
+  },
+  {
+   "idx": 24,
+   "title": "World > The CLARITY Act has a two-month window. Here is the map",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The crypto market structure bill cleared committee 15-9 and now races the Senate calendar. Source: [crypto.news, 12 Jun](https://crypto.news/clarity-act-two-month-window-map/)."
+  },
+  {
+   "idx": 25,
+   "title": "World > SHRMiner launches free cloud mining service for BTC, XRP, ETH holders, offering daily earnings of up to $17,700+",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "SHRMiner introduces a free mining service enabling BTC, XRP, and ETH holders to earn passive crypto income. Source: [crypto.news, 12 Jun](https://crypto.news/shrminer-launches-free-cloud-mining-service-for-btc-xrp-eth-holders-offering-daily-earnings-of-at-least-17700/)."
+  },
+  {
+   "idx": 26,
+   "title": "World > Circle moves $4B USDC to Coinbase in record HyperEVM transfer",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Circle moved about $4.4B USDC to Coinbase on HyperEVM, likely tied to Coinbase's Hyperliquid USDC treasury deployer role. Source: [crypto.news, 12 Jun](https://crypto.news/circle-moves-4b-usdc-to-coinbase-in-record-hyperevm-transfer/)."
+  },
+  {
+   "idx": 27,
+   "title": "World > Ripple vs Little Pepe: The leading Crypto to buy now with $1,000 revealed",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "XRP and Little Pepe highlight the trade-off between established crypto assets and higher-risk presale opportunities. Source: [crypto.news, 12 Jun](https://crypto.news/ripple-vs-little-pepe-the-leading-crypto-to-buy-now-with-1000-revealed/)."
+  },
+  {
+   "idx": 28,
+   "title": "World > io.net unveils revenue backed token burn targeting 12M IO tokens",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "io.net has launched a new token burn mechanism tied directly to network revenue and said the model could remove up to 12 million IO tokens from circulation over the next year, as the decentralized GPU provider reports rising enterprise demand…. Source: [crypto.news, 12 Jun](https://crypto.news/io-net-unveils-revenue-backed-token-burn-plan-targeting-12-million-io-tokens/)."
+  },
+  {
+   "idx": 29,
+   "title": "World > Bybit named to Fortune Crypto 100 as it accelerates its vision for the new financial platform",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Bybit is recognized in the first Fortune Crypto 100 for its role in the global digital asset ecosystem. Source: [crypto.news, 12 Jun](https://crypto.news/bybit-named-to-fortune-crypto-100-as-it-accelerates-its-vision-for-the-new-financial-platform/)."
+  },
+  {
+   "idx": 30,
+   "title": "World > Can Solana price reclaim its January high as a giant falling wedge comes at play?",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Solana price has rebounded more than 10% from its June low after a 36% correction from its May peak, with a giant falling wedge now putting the January high back on traders' radar. Source: [crypto.news, 12 Jun](https://crypto.news/can-solana-price-reclaim-its-january-high-as-a-giant-falling-wedge-comes-at-play/)."
+  },
+  {
+   "idx": 31,
+   "title": "World > BingX introduces industry-first futures asset auto earn for BingX VIPs",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "BingX introduces Futures Asset Auto Earn, offering rewards on eligible USDT-M futures positions. Source: [crypto.news, 12 Jun](https://crypto.news/bingx-introduces-industry-first-futures-asset-auto-earn-for-bingx-vips/)."
+  },
+  {
+   "idx": 32,
+   "title": "World > XRP price rally tests $1.20 as sentiment hits an 8-month low",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "XRP traded near $1.15 after a volume-backed rebound, while ETF demand, weak sentiment and $1.20 resistance shaped the next price test. Source: [crypto.news, 12 Jun](https://crypto.news/xrp-price-rally-tests-1-20-as-sentiment-hits-an-8-month-low/)."
+  },
+  {
+   "idx": 33,
+   "title": "World > Collectible NFTs in focus during nations 250th anniversary | Opinion",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Digital Asset Market Clarity Act (CLARITY Act), establishing a permanent statutory boundary between federal agencies in regulating digital assets, was formally placed on the U.S. Source: [crypto.news, 12 Jun](https://crypto.news/collectible-nfts-in-focus-during-nations-250th-anniversary-opinion/)."
+  },
+  {
+   "idx": 34,
+   "title": "World > Bitget enters Argentina's regulated crypto market through PSAV registration",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Bitget has secured registration in Argentina as a Virtual Asset Service Provider, adding another regulated market to its Latin American footprint as crypto adoption in the country approaches 20% of the population. Source: [crypto.news, 12 Jun](https://crypto.news/bitget-enters-argentinas-regulated-crypto-market-through-psav-registration/)."
+  },
+  {
+   "idx": 35,
+   "title": "World > Industry leaders back SiGMA North America's upcoming Mexico launch",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "SiGMA North America 2026 confirms industry ambassadors ahead of its Mexico City debut. Source: [crypto.news, 12 Jun](https://crypto.news/industry-leaders-back-sigma-north-americas-upcoming-mexico-launch/)."
+  },
+  {
+   "idx": 36,
+   "title": "World > FIFA World Cup fans warned as crypto linked scam sites emerge",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Crypto scammers have set up at least three World Cup-related fraud operations linked to four cryptocurrency addresses as millions of fans prepare to attend the 2026 FIFA World Cup, according to blockchain intelligence firm TRM Labs. Source: [crypto.news, 12 Jun](https://crypto.news/fifa-world-cup-fans-warned-as-crypto-linked-scam-sites-emerge/)."
+  },
+  {
+   "idx": 37,
+   "title": "World > Binance drops TON ticker as GRAM trading starts July 2",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Binance will swap TON to GRAM at 1:1, remove old pairs by June 30, and open GRAM markets on July 2 as users face product deadlines. Source: [crypto.news, 12 Jun](https://crypto.news/binance-drops-ton-ticker-as-gram-trading-starts-july-2/)."
+  },
+  {
+   "idx": 38,
+   "title": "World > ZachXBT links wallet to XMR surge as Tether freezes $72M USDT",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "ZachXBT traced 120.2M USDT flows tied to XMR's spike, while Tether froze 72.03M USDT and Monero traded near $357. Source: [crypto.news, 12 Jun](https://crypto.news/zachxbt-links-wallet-to-xmr-surge-as-tether-freezes-72m-usdt/)."
+  },
+  {
+   "idx": 39,
+   "title": "World > Strategy's 32 BTC sale puts Saylor's Bitcoin mantra on trial",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Saylor defended Strategy's 32 BTC sale at BTC Prague, saying the firm sold $2.5M in Bitcoin for dividends before buying 1,550 BTC last week. Source: [crypto.news, 12 Jun](https://crypto.news/strategys-32-btc-sale-puts-saylors-bitcoin-mantra-on-trial/)."
+  },
+  {
+   "idx": 40,
+   "title": "World > Crypto Google searches rise again as retail interest rebounds",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Crypto Google searches rose again in June, signaling renewed retail attention as Bitcoin volatility and market fear pull users back. Source: [crypto.news, 12 Jun](https://crypto.news/crypto-google-searches-rise-again-as-retail-interest-rebounds/)."
+  },
+  {
+   "idx": 41,
+   "title": "World > Bitcoin options expiry puts $60K support in focus as $2.5B expires",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin and Ether options worth about $2.5B expire today, with traders watching BTC's $60K-$62K support zone and weak spot demand. Source: [crypto.news, 12 Jun](https://crypto.news/bitcoin-options-expiry-puts-60k-support-in-focus-as-2-5b-expires/)."
+  },
+  {
+   "idx": 42,
+   "title": "World > Federated Hermes launches money market fund for GENIUS Act stablecoin reserves",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Federated Hermes has launched a new money market fund designed for stablecoin reserve management, introducing a product that can be used by payment stablecoin issuers operating under the GENIUS Act framework. Source: [crypto.news, 12 Jun](https://crypto.news/federated-hermes-launches-money-market-fund-for-genius-act-stablecoin-reserves/)."
+  },
+  {
+   "idx": 43,
+   "title": "World > Gary Gensler says sports prediction markets fall outside CFTC swap rules",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Gary Gensler says sports prediction markets fall outside CFTC swap rules. Source: [crypto.news, 12 Jun](https://crypto.news/gary-gensler-says-sports-prediction-markets-fall-outside-cftc-swap-rules/)."
+  },
+  {
+   "idx": 44,
+   "title": "World > South Korea says tokenized stocks may be taxed under existing laws",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "South Korea's tax authorities are preparing to treat tokenized stocks as securities rather than virtual assets, a move that could bring the rapidly growing sector into the country's existing taxation framework once financial regulators finalize... Source: [crypto.news, 12 Jun](https://crypto.news/south-korea-says-tokenized-stocks-may-be-taxed-under-existing-laws/)."
+  },
+  {
+   "idx": 45,
+   "title": "World > Binance Wallet SpaceX IPO subscription draws $557M onchain",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Binance Wallet's SpaceX IPO campaign drew about $557M from 27,689 addresses, with larger wallets supplying most subscription funds. Source: [crypto.news, 12 Jun](https://crypto.news/binance-wallet-spacex-ipo-subscription-draws-557m-onchain/)."
+  },
+  {
+   "idx": 46,
+   "title": "World > SEC rule rollback could unlock tokenized U.S. stock trading in DeFi",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "SEC proposed scrapping NMS Rules 611 and 610(e), a move analysts say could ease barriers for tokenized U.S. Source: [crypto.news, 12 Jun](https://crypto.news/sec-rule-rollback-could-unlock-tokenized-u-s-stock-trading-in-defi/)."
+  },
+  {
+   "idx": 47,
+   "title": "World > Avalanche Treasury stock sinks 38% after Nasdaq debut under AVAT",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Avalanche Treasury Co. closed 38.13% lower on its Nasdaq debut, while AVAX traded near $6.64 after a 33.3% monthly drop, adding pressure on the treasury bet. Source: [crypto.news, 12 Jun](https://crypto.news/avalanche-treasury-stock-sinks-38-after-nasdaq-debut-under-avat/)."
+  },
+  {
+   "idx": 48,
+   "title": "World > US moves seized Alameda funds to Coinbase Prime",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The US government has transferred nearly $984,000 in cryptocurrency linked to Alameda Research and FTX. Source: [crypto.news, 12 Jun](https://crypto.news/us-moves-seized-alameda-funds-to-coinbase-prime/)."
+  },
+  {
+   "idx": 49,
+   "title": "World > US lawmakers propose new federal crypto crime task force",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "US lawmakers have introduced legislation to create a federal task force focused on cryptocurrency theft, fraud, and hacking investigations. Source: [crypto.news, 12 Jun](https://crypto.news/us-lawmakers-propose-new-federal-crypto-crime-task-force/)."
+  },
+  {
+   "idx": 50,
+   "title": "World > SpaceX goes on-chain as SPCX launches on Solana",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Backpack Securities and Sunrise have introduced SPCX, a token tied to underlying SpaceX shares and issued on Solana. Source: [crypto.news, 12 Jun](https://crypto.news/spacex-goes-on-chain-as-spcx-launches-on-solana/)."
+  },
+  {
+   "idx": 51,
+   "title": "World > Coinbase emerges as World Cup winner in prediction market race",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The 2026 FIFA World Cup has already positioned Coinbase to capture part of an estimated $5 billion to $10 billion increase in prediction market activity tied to the tournament, according to Bernstein. Source: [crypto.news, 12 Jun](https://crypto.news/coinbase-emerges-as-world-cup-winner-in-prediction-market-race/)."
+  },
+  {
+   "idx": 52,
+   "title": "World > SEC targets 20-year-old rule standing between Wall Street and blockchain trading",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Securities and Exchange Commission (SEC) is moving to dismantle a stock-trading rule that has governed Wall Street for two decades. Source: [CryptoSlate, 12 Jun](https://cryptoslate.com/sec-targets-20-year-old-rule-standing-between-wall-street-and-blockchain-trading/)."
+  },
+  {
+   "idx": 53,
+   "title": "World > Bitcoin price faces new risk as big buyers lose conviction",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Bitcoin's largest buyers are no longer behaving like a reliable backstop for the largest cryptocurrency. Source: [CryptoSlate, 12 Jun](https://cryptoslate.com/bitcoin-price-faces-new-risk-as-big-buyers-lose-conviction/)."
+  },
+  {
+   "idx": 54,
+   "title": "World > XRP aims for $0.90 as ETF demand battles selling pressure from whales",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "XRP is trading at $1.11, down roughly 17% from its June opening, having set a new 2026 low on June 5 and shed $8 billion in market cap over three sessions. Source: [CryptoSlate, 12 Jun](https://cryptoslate.com/xrp-aims-a-0-90-as-etf-demand-battles-selling-pressure-from-whales/)."
+  },
+  {
+   "idx": 55,
+   "title": "World > Firms are turning to blockchain to fight an ad fraud problem AI is making worse",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Google blocked or removed 8.3 billion ads in 2025 and suspended 24.9 million advertiser accounts, with 602 million of those ads tied directly to scams. Source: [CryptoSlate, 12 Jun](https://cryptoslate.com/firms-are-turning-to-blockchain-to-fight-an-ad-fraud-problem-ai-is-making-worse/)."
+  },
+  {
+   "idx": 56,
+   "title": "World > Crypto exchanges are opening a two-front war for the stock market",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Binance, Kraken, Bybit, and Gemini are moving to add US stocks and ETFs to their crypto trading apps, making a direct play for the retail brokerage relationship that Wall Street has owned for a century. Source: [CryptoSlate, 12 Jun](https://cryptoslate.com/crypto-exchanges-are-opening-a-two-front-war-for-the-stock-market/)."
+  },
+  {
+   "idx": 57,
+   "title": "World > Ripple chases AI's machine economy as XRPL stablecoins near $1 billion",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Stablecoin liquidity on the XRP Ledger (XRPL) has nearly doubled over the past month, putting the network within reach of a $1 billion supply milestone as Ripple tries to position its blockchain for automated payments. Source: [CryptoSlate, 12 Jun](https://cryptoslate.com/ripple-chases-ais-machine-economy-as-xrpl-stablecoins-near-1-billion/)."
+  },
+  {
+   "idx": 58,
+   "title": "World > CLARITY Act moves to a fight between cops and coders",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "On June 10, administration officials hosted law enforcement groups at the White House to resolve the provision most likely to block the CLARITY Act from reaching the Senate floor for a vote. Source: [CryptoSlate, 12 Jun](https://cryptoslate.com/clarity-act-moves-to-a-fight-between-cops-and-coders/)."
+  },
+  {
+   "idx": 59,
+   "title": "MENA > Bitcoin falls to 15th in market cap rankings as BTC trades 49% below ATH",
+   "section": "MENA",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Bitcoin has fallen to 15th place among global assets by market capitalization. Bitcoin ranked 15th among global assets, below SpaceX, Tesla, Meta, Samsung, and Saudi Aramco. Source: [crypto.news, 12 Jun](https://crypto.news/bitcoin-falls-to-15-in-market-cap-rankings-as-btc/)."
+  },
+  {
+   "idx": 60,
+   "title": "MENA > Bitcoin price rebounds as Iran deal hopes cool market panic",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitcoin rebounded near $63.4K as Iran deal hopes cooled risk-off pressure, while ETF outflows and options data kept $60K support in focus. Source: [crypto.news, 12 Jun](https://crypto.news/bitcoin-price-rebounds-as-iran-deal-hopes-cool-market-panic/)."
+  },
+  {
+   "idx": 61,
+   "title": "MENA > Ethereum price risks $1,500 as ETF outflows pressure ETH",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Ethereum traded near $1,652 as ETF outflows, Iran tensions and weak technicals kept pressure on ETH, while analysts watched key support. Source: [crypto.news, 12 Jun](https://crypto.news/ethereum-price-risks-1500-as-etf-outflows-pressure-eth/)."
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "topic": "crypto",
+ "date": "2026-06-22",
+ "title": "Crypto digest — 22 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-22&topic=crypto",
+ "source": "/data/crypto/2026-06-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Strive snaps up 759 BTC in move that eclipses Strategy",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Strive has purchased 759 Bitcoin for roughly $50 million, recording its largest weekly acquisition in months and surpassing Strategy's latest BTC purchase. Source: [crypto.news, 22 Jun](https://crypto.news/strive-snaps-up-759-btc-in-move-that-eclipses-strategy/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Trump launches quantum race as crypto faces Q-Day threat",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "President Donald Trump has signed two executive orders designed to accelerate U.S. quantum computing development and prepare federal agencies for the potential security risks posed by future quantum machines. Source: [crypto.news, 22 Jun](https://crypto.news/trump-launches-quantum-race-as-crypto-faces-q-day-threat/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Ethereum recruits top researchers as Joe Lubin backs Ethlabs",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Ethereum has added a new independent research organization backed by Joe Lubin, Bitmine, and Sharplink, bringing together five former Ethereum Foundation researchers. Source: [crypto.news, 22 Jun](https://crypto.news/ethereum-recruits-top-researchers-as-joe-lubin-backs-ethlabs/)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Bitmine snaps up another $90M in ETH as Tom Lee nears 5% supply goal",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Bitmine has purchased another 52,203 ETH worth about $90 million, bringing its holdings to 4.7% of Ethereum's total supply. Source: [crypto.news, 22 Jun](https://crypto.news/bitmine-snaps-up-another-90m-in-eth-as-tom-lee-nears-5-supply-goal/)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Franklin Templeton snaps up 250 Digital to chase crypto boom",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Franklin Templeton has completed its acquisition of crypto asset manager 250 Digital, adding new cryptocurrency investment strategies to its platform as the firm manages $1.78 trillion in assets worldwide. Source: [crypto.news, 22 Jun](https://crypto.news/franklin-templeton-snaps-up-250-digital-to-chase-crypto-boom/)."
+  },
+  {
+   "idx": 5,
+   "title": "World > Crypto PAC Fairshake deploys $8M weapon in primary fights",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Crypto-backed political action committees have spent more than $8 million supporting candidates in congressional primary races across three U.S. Source: [crypto.news, 22 Jun](https://crypto.news/crypto-pac-fairshake-deploys-8m-weapon-in-primary-fights/)."
+  },
+  {
+   "idx": 6,
+   "title": "World > OKX taps Andrew Cuomo for bold NYSE tokenization venture",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "OKX and Intercontinental Exchange have appointed Andrew Cuomo to co-chair a tokenization venture that would give users access to ICE futures and NYSE-linked digital equities. Source: [crypto.news, 22 Jun](https://crypto.news/okx-taps-andrew-cuomo-for-bold-nyse-tokenization-venture/)."
+  },
+  {
+   "idx": 7,
+   "title": "World > Fomo secures $75M after turning crypto trading into a feed",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Fomo has raised $75 million in a Series B funding round that values the crypto trading platform at $550 million after attracting more than 625,000 users and generating $4 billion in trading volume within its first year. Source: [crypto.news, 22 Jun](https://crypto.news/fomo-secures-75m-after-turning-crypto-trading-into-a-feed/)."
+  },
+  {
+   "idx": 8,
+   "title": "World > Fairshake ramps up election spending as CLARITY faces deadline",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Crypto-backed political groups have spent at least $7 million on key Democratic primary races as lawmakers continue negotiating the CLARITY Act ahead of an increasingly crowded congressional calendar. Source: [crypto.news, 22 Jun](https://crypto.news/fairshake-ramps-up-election-spending-as-clarity-faces-deadline/)."
+  },
+  {
+   "idx": 9,
+   "title": "World > Bank of America sparks Bitcoin jitters with three-hike forecast",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Bank of America has projected three Federal Reserve interest-rate hikes this year, adding to concerns that tighter monetary policy could create fresh pressure for Bitcoin and other risk assets. Source: [crypto.news, 22 Jun](https://crypto.news/bank-of-america-sparks-bitcoin-jitters-with-three-hike-forecast/)."
+  },
+  {
+   "idx": 10,
+   "title": "World > XRP Ledger deploys bug fixes after security probe uncovers flaws",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "XRP Ledger has deployed fixes for several software issues after a security review uncovered edge cases and bugs in the network's core implementation. Source: [crypto.news, 22 Jun](https://crypto.news/xrp-ledger-deploys-bug-fixes-after-security-probe-uncovers-flaws/)."
+  },
+  {
+   "idx": 11,
+   "title": "World > Michael Saylor's latest Bitcoin buy hides a bigger cash strategy",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Strategy has increased its cash reserves by $300 million while adding 520 Bitcoin worth roughly $35 million, highlighting a growing focus on liquidity alongside continued cryptocurrency purchases. Source: [crypto.news, 22 Jun](https://crypto.news/michael-saylors-latest-bitcoin-buy-hides-a-bigger-cash-strategy/)."
+  },
+  {
+   "idx": 12,
+   "title": "World > Leading AI cryptocurrency quant trading platforms in 2026",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "AI-powered crypto trading platforms are gaining traction in 2026 as investors seek automated strategies, risk controls, and data-driven market execution. Source: [crypto.news, 22 Jun](https://crypto.news/leading-ai-cryptocurrency-quant-trading-platforms-in-2026/)."
+  },
+  {
+   "idx": 13,
+   "title": "World > MoneyGram takes validator role on Solana, joins institutional developer platform",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "MoneyGram has joined the Solana ecosystem as a network validator and participant in the Solana Developer Platform, expanding the payments company's blockchain infrastructure strategy beyond stablecoins and payment services. Source: [crypto.news, 22 Jun](https://crypto.news/moneygram-takes-validator-role-on-solana-joins-institutional-developer-platform/)."
+  },
+  {
+   "idx": 14,
+   "title": "World > What are perpetual futures? Perps, funding rates, and liquidations explained",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Perpetual futures, or perps, are the most traded instrument in crypto. They let you bet on price with leverage and never expire, held in line with the spot market by a clever fee called the funding rate. Source: [crypto.news, 22 Jun](https://crypto.news/what-are-perpetual-futures-perps-funding-rates-and-liquidations-explained/)."
+  },
+  {
+   "idx": 15,
+   "title": "World > Ripple's IPO could reward XRP holders. What we actually know",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Ripple IPO XRP holders are hoping for a reward after Brad Garlinghouse said maybe. Here is what he actually said and what it means. Source: [crypto.news, 22 Jun](https://crypto.news/ripple-ipo-xrp-holders/)."
+  },
+  {
+   "idx": 16,
+   "title": "World > Solana price rebounds on Morgan Stanley ETF update as $75 test looms",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Solana price has surged nearly 9% over the past three days after Morgan Stanley updated its spot ETF filing, putting the token back within striking distance of the $75 resistance zone. Source: [crypto.news, 22 Jun](https://crypto.news/solana-price-rebounds-on-morgan-stanley-etf-update-as-75-test-looms/)."
+  },
+  {
+   "idx": 17,
+   "title": "World > What is MEV? Maximal Extractable Value, the invisible tax on crypto",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Every time you trade on-chain, an invisible competition decides the order of transactions in the next block, and whoever controls that order can extract value from yours. Source: [crypto.news, 22 Jun](https://crypto.news/what-is-mev-maximal-extractable-value-the-invisible-tax-on-crypto/)."
+  },
+  {
+   "idx": 18,
+   "title": "World > Money is rotating from Bitcoin into XRP. What the ETF flows show",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "XRP ETF inflows hit a sixth straight week while Bitcoin ETFs bled $1.44B. The rotation is real, but smaller than the headline. Source: [crypto.news, 22 Jun](https://crypto.news/xrp-etf-rotation-bitcoin-flows/)."
+  },
+  {
+   "idx": 19,
+   "title": "World > eCurrency: Fixed-supply layer-1 for digital payments",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "eCurrency, a Layer-1 payments blockchain operating since 2018, highlights fixed supply, fast settlement, and scalable transaction capacity for digital payments. Source: [crypto.news, 22 Jun](https://crypto.news/ecurrency-fixed-supply-layer-1-for-digital-payments/)."
+  },
+  {
+   "idx": 20,
+   "title": "World > Lefteris warns Ethereum funding plan could create staking cartel",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Lefteris Karapetsas warned Ethereum's validator funding plan could create a staking cartel able to redirect up to 10% of rewards from users. Source: [crypto.news, 22 Jun](https://crypto.news/lefteris-warns-ethereum-funding-plan-could-create-staking-cartel/)."
+  },
+  {
+   "idx": 21,
+   "title": "World > Ethereum price flips key resistance, prepares for test of $1,850",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Ethereum has reclaimed a key resistance zone after bouncing from $1,704, with improving macro sentiment, institutional accumulation, and a technical breakout putting the $1,850 level back into focus. Source: [crypto.news, 22 Jun](https://crypto.news/ethereum-price-flips-key-resistance-prepares-for-test-of-1850/)."
+  },
+  {
+   "idx": 22,
+   "title": "World > Why the banking industry is fighting a crypto bill",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The American Bankers Association sent 8,000 letters to fight one CLARITY Act provision. The reason: stablecoin yield threatens the bank deposit itself. Source: [crypto.news, 22 Jun](https://crypto.news/banking-industry-clarity-act-stablecoin-yield/)."
+  },
+  {
+   "idx": 23,
+   "title": "World > Peter Schiff rejects Bitcoin real estate strategy from Grant Cardone",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Peter Schiff rejected Grant Cardone's Bitcoin real estate strategy, saying rental income already covers REIT costs as Cardone adds more BTC. Source: [crypto.news, 22 Jun](https://crypto.news/peter-schiff-rejects-bitcoin-real-estate-strategy-from-grant-cardone/)."
+  },
+  {
+   "idx": 24,
+   "title": "World > Prediction markets are turning on the CLARITY Act. Why the odds just dropped",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The narrative says CLARITY is closer to law than ever. Prediction markets disagree, with 2026 odds near 55%. Source: [crypto.news, 22 Jun](https://crypto.news/clarity-act-prediction-markets-odds/)."
+  },
+  {
+   "idx": 25,
+   "title": "World > XRP price defends $1.12 as analysts eye breakout setup",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "XRP price held near $1.13 after testing $1.12 support as ETF inflows, MACD recovery and rising derivatives activity kept traders alert. Source: [crypto.news, 22 Jun](https://crypto.news/xrp-price-defends-1-12-as-analysts-eye-breakout-setup/)."
+  },
+  {
+   "idx": 26,
+   "title": "World > Bank of England drops stablecoin holding caps in final UK rules",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "This article was updated with comments from Marcos Viriato, CEO and co-founder of Parfin. Source: [crypto.news, 22 Jun](https://crypto.news/bank-of-england-drops-stablecoin-holding-caps-in-final-uk-rules/)."
+  },
+  {
+   "idx": 27,
+   "title": "World > Bank of Korea advances deposit token project toward full-scale deployment",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The Bank of Korea and participating banks have discussed operating deposit tokens on a continuous basis with the goal of establishing conditions for a formal rollout, according to briefing materials submitted by the Korea Federation of Banks to... Source: [crypto.news, 22 Jun](https://crypto.news/bank-of-korea-advances-deposit-token-project-toward-full-scale-deployment/)."
+  },
+  {
+   "idx": 28,
+   "title": "World > KuCoin backs Husher to streamline cross-chain crypto swaps",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "KuCoin partnered with Husher to improve crypto swaps by adding exchange liquidity to Husher's non-custodial routing infrastructure globally. Source: [crypto.news, 22 Jun](https://crypto.news/kucoin-backs-husher-to-streamline-cross-chain-crypto-swaps/)."
+  },
+  {
+   "idx": 29,
+   "title": "World > JustLend DAO adds U stablecoin lending market on TRON",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "JustLend DAO has expanded its lending platform by launching support for supply and borrowing of U, a TRC-20 stablecoin pegged to the U.S. Source: [crypto.news, 22 Jun](https://crypto.news/justlend-dao-adds-u-stablecoin-lending-market-on-tron/)."
+  },
+  {
+   "idx": 30,
+   "title": "World > Bitget launches Stock+ to bring real U.S. stocks into crypto accounts",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Bitget launched Stock+ so eligible users can buy full or fractional U.S. stocks with crypto converted into USDC via regulated brokers. Source: [crypto.news, 22 Jun](https://crypto.news/bitget-launches-stock-to-bring-real-u-s-stocks-into-crypto-accounts/)."
+  },
+  {
+   "idx": 31,
+   "title": "World > South Korea is considering regulatory sandbox access for digital asset services",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "South Korea has expanded plans for its financial regulatory sandbox to include digital asset related laws, opening the door for a wider range of blockchain and fintech services to seek regulatory exemptions. Source: [crypto.news, 22 Jun](https://crypto.news/south-korea-is-considering-regulatory-sandbox-access-for-digital-asset-services/)."
+  },
+  {
+   "idx": 32,
+   "title": "World > Ethereum staking proposal could send rewards to developers",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Ethereum validators may redirect up to 10% of staking rewards to public goods under a new proposal, fueling new funding and control debates. Source: [crypto.news, 22 Jun](https://crypto.news/ethereum-staking-proposal-could-send-rewards-to-developers/)."
+  },
+  {
+   "idx": 33,
+   "title": "World > Bitmine announces BMNP dividend as Ethereum treasury tops 5.6 million ETH",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitmine Immersion Technologies announced that its board of directors approved a cash dividend of $0.1056 per share for holders of its 9.50% Series A Perpetual Preferred Stock, traded on the New York Stock Exchange under the ticker BMNP. Source: [crypto.news, 22 Jun](https://crypto.news/bitmine-announces-bmnp-dividend-as-ethereum-treasury-tops-5-6-million-eth/)."
+  },
+  {
+   "idx": 34,
+   "title": "World > Ripple faces XRP escrow pressure from pro-XRP analyst",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Bill Morgan urged Ripple to unlock more XRP monthly and relock fewer tokens as debate grows around XRP supply, escrow and price outlook. Source: [crypto.news, 22 Jun](https://crypto.news/ripple-faces-xrp-escrow-pressure-from-pro-xrp-analyst/)."
+  },
+  {
+   "idx": 35,
+   "title": "World > Wall Street Journal report claims Polymarket used fake wagers in creator promotions",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Polymarket has faced allegations that it paid social media creators to promote fake bets and fabricated winnings through replica versions of its prediction market platform, a Wall Street Journal investigation has found. Source: [crypto.news, 22 Jun](https://crypto.news/wall-street-journal-report-claims-polymarket-used-fake-wagers-in-creator-promotions/)."
+  },
+  {
+   "idx": 36,
+   "title": "World > Dash eyes Philippines for crypto payments, begins regulatory talks",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Dash has begun evaluating the Philippines as a possible destination for its crypto payments business, while placing regulatory compliance at the center of any potential expansion plans. Source: [crypto.news, 22 Jun](https://crypto.news/dash-eyes-philippines-for-crypto-payments-begins-regulatory-talks/)."
+  },
+  {
+   "idx": 37,
+   "title": "World > Fentanyl-linked crypto fraud tied to fake Zksync.jp token: Nikkei",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Nikkei says a fentanyl-linked Chinese network used a Japan base and fake Zksync.jp token to run crypto fraud tied to sanctioned wallets. Source: [crypto.news, 22 Jun](https://crypto.news/fentanyl-linked-crypto-fraud-tied-to-fake-zksync-jp-token-nikkei/)."
+  },
+  {
+   "idx": 38,
+   "title": "World > Altura shuts stablecoin vault after $8.5m redemption rush",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Altura will wind down its stablecoin vault after processing 8.5m USDT in redemptions as msUSD depeg fears spread across DeFi markets. Source: [crypto.news, 22 Jun](https://crypto.news/altura-shuts-stablecoin-vault-after-8-5m-redemption-rush/)."
+  },
+  {
+   "idx": 39,
+   "title": "World > Eli Ben-Sasson calls for merit over alignment in Ethereum debate",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Zcash co-founder Eli Ben-Sasson urged Ethereum to put merit above alignment as Foundation exits and funding worries stir wider debate. Source: [crypto.news, 22 Jun](https://crypto.news/eli-ben-sasson-calls-for-merit-over-alignment-in-ethereum-debate/)."
+  },
+  {
+   "idx": 40,
+   "title": "World > South Korea's Toss Bank tests Solana rails for global payments",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Toss Bank signed an MOU with the Solana Foundation to test Solana-based remittances and review stablecoin use in overseas payments in Seoul. Source: [crypto.news, 22 Jun](https://crypto.news/south-koreas-toss-bank-tests-solana-rails-for-global-payments/)."
+  },
+  {
+   "idx": 41,
+   "title": "World > Charles Hoskinson defends Cardano's AI push as Midnight City expands",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Charles Hoskinson defended Cardano's AI content tests, saying agents will help Midnight City manage marketing, trading and user growth. Source: [crypto.news, 22 Jun](https://crypto.news/charles-hoskinson-defends-cardanos-ai-push-as-midnight-city-expands/)."
+  },
+  {
+   "idx": 42,
+   "title": "World > Strategy used $300 million of MSTR dilution to backstop its Bitcoin's biggest buying machine",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Strategy (formerly MicroStrategy) raised $335.5 million by selling common stock last week, then placed almost 90% of the proceeds into cash rather than Bitcoin as the company moved to shore up the preferred securities financing its cryptocurrency... Source: [CryptoSlate, 22 Jun](https://cryptoslate.com/strategy-used-300-million-mstr-dilution-backstop-bitcoin-buying-machine/)."
+  },
+  {
+   "idx": 43,
+   "title": "World > Andy Burnham emerges as UK Prime Minister favorite, sparking crypto industry hopes for policy reset",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Keir Starmer's decision to step down as UK prime minister has opened a race for Downing Street just as Britain enters the final stages of building one of its most consequential financial regulatory frameworks in years. Source: [CryptoSlate, 22 Jun](https://cryptoslate.com/andy-burnham-emerges-as-uk-prime-minister-favorite-sparking-crypto-industry-hopes-for-policy-reset/)."
+  },
+  {
+   "idx": 44,
+   "title": "World > Bitcoin price rebounds to $65K as oil falls, but US market data still blocks the all-clear",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "DXY near 101 and the 10-year yield near 4.5% keep the reclaim in test mode. Source: [CryptoSlate, 22 Jun](https://cryptoslate.com/bitcoin-price-rebounds-to-65k-as-oil-falls-but-us-market-data-still-blocks-the-all-clear/)."
+  },
+  {
+   "idx": 45,
+   "title": "World > Tokenized stocks as DeFi collateral arrive before the borrowing risk is settled",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "bStocks tied to Tesla, Nvidia, and SpaceX exposure are now in Venus' Core Pool, but launch caps keep the borrowing story unfinished. Source: [CryptoSlate, 22 Jun](https://cryptoslate.com/tokenized-stocks-defi-collateral-venus/)."
+  },
+  {
+   "idx": 46,
+   "title": "World > Charles Schwab prediction market partnership with Cboe to take traders away from Polymarket, Kalshi",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "WSJ says Schwab is working with Cboe on S&P 500 prediction-style products, while Cboe's Mini-SPX materials show how Wall Street can package yes-or-no trades inside listed options. Source: [CryptoSlate, 22 Jun](https://cryptoslate.com/schwab-prediction-markets-cboe/)."
+  },
+  {
+   "idx": 47,
+   "title": "World > ETH stakers could see rewards cut as Ethereum fights to fund its future",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Ethereum core contributors are debating a structural overhaul that could redirect Ethereum staking rewards toward ecosystem development. Source: [CryptoSlate, 22 Jun](https://cryptoslate.com/ethereum-staking-rewards-funding-proposal/)."
+  },
+  {
+   "idx": 48,
+   "title": "World > Kraken adds 2,500 unapproved Solana tokens to its app - says risk stays on-chain",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The exchange wraps DEX access in a familiar interface and warns users the tokens sit outside Kraken review. Source: [CryptoSlate, 22 Jun](https://cryptoslate.com/kraken-solana-tokens-dex-risk/)."
+  },
+  {
+   "idx": 49,
+   "title": "World > Bitwise gives managed crypto portfolios to retail traders - but are they for you?",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Parrot rollout puts model-based crypto exposure inside a retail investing app with more than $200 million on platform. Source: [CryptoSlate, 22 Jun](https://cryptoslate.com/crypto-model-portfolios-bitwise-parrot/)."
+  },
+  {
+   "idx": 50,
+   "title": "World > CryptoBandits malware lets criminals use your USB drive to access crypto wallets - Microsoft warns",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Microsoft's latest crypto malware research points to crypto wallets, one of several places a transaction can fail, as a key practical weakness in self-custody, A compromised Windows machine can change the address a user copies, expose a seed... Source: [CryptoSlate, 22 Jun](https://cryptoslate.com/cryptobandits-malware-usb-wallet-theft/)."
+  },
+  {
+   "idx": 51,
+   "title": "World > Europe's Swedish krona stablecoin arrives with a warning: dollar liquidity may already be too far ahead",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The Swedish krona token is compliant and live, but institutional usage will decide whether the rail matters. Source: [CryptoSlate, 22 Jun](https://cryptoslate.com/swedish-krona-stablecoin-sekau/)."
+  },
+  {
+   "idx": 52,
+   "title": "World > Wall Street's idle cash just found a way into crypto trading, but the fine print is still hidden",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The first-client deployment shows tokenized money-market funds can become working collateral, but the hard questions sit in custody, valuation, and liquidation terms. Source: [CryptoSlate, 22 Jun](https://cryptoslate.com/ubs-umint-collateral-bybit/)."
+  },
+  {
+   "idx": 53,
+   "title": "World > Bitcoin may finally feel instant at checkout, if merchants trust the miner behind it",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "GoMining's live SDK and API give merchants instant BTC acceptance, while its own pool becomes the trust layer to watch. Source: [CryptoSlate, 22 Jun](https://cryptoslate.com/gobtc-pay-bitcoin-checkout-miner-settlement/)."
+  },
+  {
+   "idx": 54,
+   "title": "World > Kraken's Fed fight could decide how far crypto gets into US payments",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "ICBA is pressing the Kansas City Fed to reassess the limited account before its first-year term expires. Source: [CryptoSlate, 22 Jun](https://cryptoslate.com/kraken-fed-account-icba-renewal-fight/)."
+  },
+  {
+   "idx": 55,
+   "title": "World > Bitcoin treasury firms race to buy more BTC, but shareholders may pay the price",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Shareholders are being asked to back more Bitcoin exposure while weighing dilution, credit capacity, and preference-share claims. Source: [CryptoSlate, 22 Jun](https://cryptoslate.com/bitcoin-treasury-companies-europe-shareholder-cost/)."
+  },
+  {
+   "idx": 56,
+   "title": "World > MiCA deadline likely to shift smaller crypto apps into licensed custody rails",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "BitGo's Bielik deal shows how customer access can survive while regulated infrastructure concentrates underneath. Source: [CryptoSlate, 22 Jun](https://cryptoslate.com/mica-deadline-crypto-apps-custody-rails/)."
+  },
+  {
+   "idx": 57,
+   "title": "MENA > Bitcoin price reclaims $65K after Bessent opens Iran oil door",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitcoin has reclaimed the $65,000 level after the U.S. Treasury temporarily authorized Iranian oil sales amid progress in talks with Tehran. Source: [crypto.news, 22 Jun](https://crypto.news/bitcoin-price-reclaims-65k-after-bessent-opens-iran-oil-door/)."
+  },
+  {
+   "idx": 58,
+   "title": "MENA > Crypto markets this week: 4 things to watch as Bitcoin price holds $64K",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Crypto markets face PCE inflation, GDP data, ETF outflows and Iran headlines as Bitcoin holds near $64K while altcoins stay mixed this week. Source: [crypto.news, 22 Jun](https://crypto.news/crypto-markets-this-week-4-things-to-watch-as-bitcoin-price-holds-64k/)."
+  },
+  {
+   "idx": 59,
+   "title": "MENA > Bitcoin price holds $64K as ETF outflows and Iran peace hopes pull traders",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitcoin price hovered near $64,000 as ETF outflows and bearish chart calls offset Asian stock gains and softer oil after U.S.-Iran progress. Source: [crypto.news, 22 Jun](https://crypto.news/bitcoin-price-holds-64k-as-etf-outflows-and-iran-peace-hopes-pull-traders/)."
+  }
+ ]
+}

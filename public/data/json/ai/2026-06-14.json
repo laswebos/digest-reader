@@ -1,0 +1,59 @@
+{
+ "topic": "ai",
+ "date": "2026-06-14",
+ "title": "AI coding digest — 14 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-14&topic=ai",
+ "source": "/data/ai/2026-06-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenCode 1.17.7: Plugin client requests now reuse the active server instead of assuming the",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 1.17.7 of OpenCode: Plugin client requests now reuse the active server instead of assuming the default local port. Source: [OpenCode release, 14 Jun](https://github.com/anomalyco/opencode/releases/tag/v1.17.7)."
+  },
+  {
+   "idx": 1,
+   "title": "Inside Cursor's wild rise, from its Anthropic situationship to dating SpaceX",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Inside Cursor's wild rise, from its Anthropic situationship to dating SpaceX. Source: [Business Insider, 14 Jun](https://www.businessinsider.com/cursor-ceo-michael-truell-spacex-elon-musk-anthropic-2026-6)."
+  },
+  {
+   "idx": 2,
+   "title": "She built a layoff support tool after losing her job, getting divorced, and having to move",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "She built a layoff support tool after losing her job, getting divorced, and having to move. Source: [Business Insider, 14 Jun](https://www.businessinsider.com/after-getting-laid-off-vibe-coded-support-tool-2026-6)."
+  },
+  {
+   "idx": 3,
+   "title": "AI coding agents find the right file but miss the exact lines that matter, study shows",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "AI coding agents like Claude Code or Codex reliably find the right file but miss most of the critical lines within it. Source: [The Decoder, 14 Jun](https://the-decoder.com/ai-coding-agents-find-the-right-file-but-miss-the-exact-lines-that-matter-study-shows/)."
+  },
+  {
+   "idx": 4,
+   "title": "Why Is Claude Turning into an a**Hole?",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Why Is Claude Turning into an a**Hole?. Source: [bramcohen.com, 14 Jun](https://bramcohen.com/p/why-is-claude-turning-into-an-asshole)."
+  }
+ ]
+}

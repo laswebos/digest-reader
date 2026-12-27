@@ -1,0 +1,69 @@
+{
+ "topic": "algo",
+ "date": "2026-06-18",
+ "title": "Algo trading digest — 18 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-18&topic=algo",
+ "source": "/data/algo/2026-06-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Volatility Forecasts with Market Trends",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors show how volatility forecasts for financial markets can be refined by accounting for the current trends in these markets. Source: [arXiv, 18 Jun](https://arxiv.org/abs/2606.20145)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Reinforcement Learning for Risk-Sensitive Investment Management: a Free Energy--Entropy Duality Approach",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper develops a reinforcement-learning approach to continuous-time risk-sensitive benchmarked asset allocation in a partly model-based setting. Source: [arXiv, 18 Jun](https://arxiv.org/abs/2606.20903)."
+  },
+  {
+   "idx": 2,
+   "title": "Research and strategy ideas > AI Economist Agent: An Agentic Framework for Evidence-Based Economic and Financial Analysis with RAG, Knowledge Graphs, and Large Language Models",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors propose an AI economist agent for economic and financial scenario analysis. Source: [arXiv, 18 Jun](https://arxiv.org/abs/2606.20041)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > The Mathematics of Modeling the Future",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Modeling the future requires specifying conditional laws relative to an evolving information flow and describing their movement across time. Source: [arXiv, 18 Jun](https://arxiv.org/abs/2606.20977)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > How to spot outliers: an Ensemble Anomaly Detection Framework",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Errors in risk valuation outputs arising from data-feed failures, model misconfiguration, or system malfunctions can propagate undetected through an investment bank's risk infrastructure and generate material operational losses. Source: [arXiv, 18 Jun](https://arxiv.org/abs/2606.20079)."
+  },
+  {
+   "idx": 5,
+   "title": "Quant > Optimal Order of Multi-Agent and General Many-Body Systems",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper develops a general framework for analyzing multi-agent systems with feedback loops between agents actions and collective observations. Source: [arXiv, 18 Jun](https://arxiv.org/abs/2606.20485)."
+  }
+ ]
+}

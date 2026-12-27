@@ -1,0 +1,59 @@
+{
+ "topic": "algo",
+ "date": "2026-06-01",
+ "title": "Algo trading digest — 01 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-01&topic=algo",
+ "source": "/data/algo/2026-06-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Regime-Arrival Uncertainty in Generalization Bounds under Distribution Shift",
+   "section": "Research and strategy ideas",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "The standard generalization bounds assume that the training and deployment distributions are the same, or are static, and don't consider regime switching environments where the ratio of calm vs crisis states is different. Source: [arXiv, 01 Jun](https://arxiv.org/abs/2606.02657)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Infinite Horizon Optimal Consumption: Intertemporal Hedging under Epstein-Zin Preferences",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors study an infinite-horizon optimal consumption-investment problem for an investor with Epstein-Zin stochastic differential utility in an incomplete market with stochastic investment opportunities. Source: [arXiv, 01 Jun](https://arxiv.org/abs/2606.02945)."
+  },
+  {
+   "idx": 2,
+   "title": "Research and strategy ideas > Auditing Asset-Specific Preferences in Financial Large Language Models: Evidence from Bitcoin Representations and Portfolio Allocation",
+   "section": "Research and strategy ideas",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Large language models now power robo-advisors and trading agents, yet whether they carry built-in biases toward specific assets is largely untested. Source: [arXiv, 01 Jun](https://arxiv.org/abs/2606.02528)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > Post Selection Estimation of Sharpe Ratios",
+   "section": "Quant",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "The authors consider the problem of estimating the true Sharpe ratio of an asset selected for having the highest observed in-sample Sharpe ratio among many assets. Source: [arXiv, 01 Jun](https://arxiv.org/abs/2606.01650)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > Boom, Bubble, or Buildout? A Multi-Method Evaluation of Whether Artificial Intelligence Is in an Ongoing Financial Bubble",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The rapid expansion of artificial intelligence (AI) investment has revived a recurrent question in financial economics: are AI-related assets experiencing a bubble, or is the market capitaliz- ing a durable general-purpose technology? Source: [arXiv, 01 Jun](https://arxiv.org/abs/2606.01575)."
+  }
+ ]
+}

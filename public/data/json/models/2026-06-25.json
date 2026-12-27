@@ -1,0 +1,169 @@
+{
+ "topic": "models",
+ "date": "2026-06-25",
+ "title": "AI models and offers digest — 25 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-25&topic=models",
+ "source": "/data/models/2026-06-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Most major AI chatbots still lean left on political questions, even \"anti-woke\" models are no exception",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "A Washington Post investigation shows that most major AI chatbots still skew left on political questions. Source: [The Decoder, 25 Jun](https://the-decoder.com/most-major-ai-chatbots-still-lean-left-on-political-questions-even-anti-woke-models-are-no-exception/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Grok AI is reportedly a porn platform now, with over half its traffic tied to adult content",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Two former xAI employees estimate that porn accounts for well over half of all Grok traffic. Source: [The Decoder, 25 Jun](https://the-decoder.com/grok-ai-is-reportedly-a-porn-platform-now-with-over-half-its-traffic-tied-to-adult-content/)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Google bakes computer control directly into Gemini 3.5 Flash, letting the model see and operate your screen",
+   "section": "New models and updates",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Google has integrated \"Computer Use\" directly into Gemini 3.5 Flash, letting the model operate computers, browsers, and mobile devices on its own. Source: [The Decoder, 25 Jun](https://the-decoder.com/google-bakes-computer-control-directly-into-gemini-3-5-flash-letting-the-model-see-and-operate-your-screen/)."
+  },
+  {
+   "idx": 3,
+   "title": "New models and updates > Trump administration steps in to limit OpenAI's latest model launch",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Trump administration steps in to limit OpenAI's latest model launch. Source: [Politico, 25 Jun](https://www.politico.com/news/2026/06/25/openai-gpt-model-goverment-approval-00977551)."
+  },
+  {
+   "idx": 4,
+   "title": "New models and updates > The White House is asking OpenAI to slow roll the release of its new model over safety concerns",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The White House is asking OpenAI to slow roll the release of its new model over safety concerns. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/the-white-house-is-asking-openai-to-slow-roll-the-release-of-its-new-model-over-safety-concerns/)."
+  },
+  {
+   "idx": 5,
+   "title": "New models and updates > Trump administration asks OpenAI to limit next model release over security concerns",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Trump administration asks OpenAI to limit next model release over security concerns. Source: [Axios, 25 Jun](https://www.axios.com/2026/06/25/trump-administration-openai-gpt-model-release)."
+  },
+  {
+   "idx": 6,
+   "title": "New models and updates > After Anthropic shutdown, China's Z.ai closes frontier gap as it plans dual listing",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "After Anthropic shutdown, China's Z.ai closes frontier gap as it plans dual listing. Source: [Reuters, 25 Jun](https://www.reuters.com/world/asia-pacific/after-anthropic-shutdown-chinas-zai-closes-frontier-gap-it-plans-dual-listing-2026-06-25/)."
+  },
+  {
+   "idx": 7,
+   "title": "New models and updates > AI models' values are very different from most people's",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "AI models' values are very different from most people's. Source: [The Economist, 25 Jun](https://www.economist.com/briefing/2026/06/25/ai-models-values-are-very-different-from-most-peoples)."
+  },
+  {
+   "idx": 8,
+   "title": "New models and updates > OpenAI leans toward waiting until next year for IPO, NYT reports",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI leans toward waiting until next year for IPO, NYT reports. Source: [Reuters, 25 Jun](https://www.reuters.com/business/trump-administration-asks-openai-stagger-release-new-model-information-reports-2026-06-25/)."
+  },
+  {
+   "idx": 9,
+   "title": "New models and updates > EU Held Talks With White House on Anthropic After Mythos Cutoff",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "EU Held Talks With White House on Anthropic After Mythos Cutoff. Source: [Bloomberg, 25 Jun](https://www.bloomberg.com/news/articles/2026-06-25/eu-held-talks-with-white-house-on-anthropic-after-mythos-cutoff)."
+  },
+  {
+   "idx": 10,
+   "title": "New models and updates > OpenAI will stagger GPT 5.6 release following Trump administration request for review: Source",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI will stagger GPT 5.6 release following Trump administration request for review: Source. Source: [CNBC, 25 Jun](https://www.cnbc.com/video/2026/06/25/openai-will-stagger-gpt-5-point-6-release-following-trump-admin-request-for-review-source.html)."
+  },
+  {
+   "idx": 11,
+   "title": "New models and updates > Exclusive / US releases powerful Anthropic model Mythos to some US companies",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Exclusive / US releases powerful Anthropic model Mythos to some US companies. Source: [Semafor, 25 Jun](https://www.semafor.com/article/06/27/2026/us-releases-powerful-anthropic-model-mythos-to-some-us-companies)."
+  },
+  {
+   "idx": 12,
+   "title": "New models and updates > OpenAI staggers AI model release after Trump administration request",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI staggers AI model release after Trump administration request. Source: [The Guardian, 25 Jun](https://www.theguardian.com/technology/2026/jun/26/openai-ai-model-release-trump-us-sam-altman-gpt-anthropic-mythos)."
+  },
+  {
+   "idx": 13,
+   "title": "New models and updates > China's Zhipu AI sparks new ‘DeepSeek moment' in Silicon Valley",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "China's Zhipu AI sparks new ‘DeepSeek moment' in Silicon Valley. Source: [South China Morning Post, 25 Jun (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.scmp.com%2Ftech%2Fbig-tech%2Farticle%2F3358434%2Fchinas-zhipu-ai-sparks-new-deepseek-moment-cost-effective-coding-model)."
+  },
+  {
+   "idx": 14,
+   "title": "New models and updates > Trump administration asks OpenAI to stagger release of new model to vet users",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Trump administration asks OpenAI to stagger release of new model to vet users. Source: [Financial Times, 25 Jun](https://www.ft.com/content/0580e5c9-75b8-4cc5-803d-fbb4e82bb3ad?syn-25a6b1a6=1)."
+  },
+  {
+   "idx": 15,
+   "title": "Open and uncensored models, third-party gateways > Italy's Domyn to launch open source frontier AI model within a year, CEO says",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Italy's Domyn to launch open source frontier AI model within a year, CEO says. Source: [Reuters, 25 Jun](https://www.reuters.com/world/china/italys-domyn-launch-open-source-frontier-ai-model-within-year-ceo-says-2026-06-25/)."
+  }
+ ]
+}

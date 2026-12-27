@@ -1,0 +1,79 @@
+{
+ "topic": "algo",
+ "date": "2026-06-30",
+ "title": "Algo trading digest — 30 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-30&topic=algo",
+ "source": "/data/algo/2026-06-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Regime-Conditional Distributional Comparison of Trading Strategies: A GAMLSS/ZAGA Framework Applied to the S&P 500",
+   "section": "Research and strategy ideas",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Conventional comparisons of algorithmic trading strategies reduce each performance metric to a single number over the full backtest horizon, thereby discarding information about how performance varies with market conditions. Source: [arXiv, 30 Jun](https://arxiv.org/abs/2606.31251)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Real-time identification of the onset of financial rogue waves",
+   "section": "Research and strategy ideas",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Extreme events in financial systems, often captured by indicators such as volatility, remain difficult to identify close to their onset. Source: [arXiv, 30 Jun](https://arxiv.org/abs/2606.31475)."
+  },
+  {
+   "idx": 2,
+   "title": "Research and strategy ideas > Same Firms, Different Verdicts: ESG Rating Choice and the Measurement of Greenwashing",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper investigates the Aggregate Confusion hypothesis (Berg, Kolbel, and Rigobon, 2022) at the firm level by measuring the Disclosure-Performance Gap (DPG), the standardised divergence between a firm's voluntary environmental disclosure... Source: [arXiv, 30 Jun](https://arxiv.org/abs/2606.31469)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > Signature-Based Optimal Execution for Statistical Arbitrage with Path-Dependent Trading Signals",
+   "section": "Quant",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "The authors develop a signature-based framework for optimal execution in statistical arbitrage strategies with path-dependent predictive signals. Source: [arXiv, 30 Jun](https://arxiv.org/abs/2606.31387)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > Generating Plausible Stress Scenarios via Large Deviations",
+   "section": "Quant",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Financial stress tests based on handpicked scenarios can mislead risk management by overlooking genuinely dangerous configurations or overemphasising shocks that are too implausible to be decision-relevant. Source: [arXiv, 30 Jun](https://arxiv.org/abs/2606.31122)."
+  },
+  {
+   "idx": 5,
+   "title": "Open-source crypto algo projects > ccxt 4.5.63: docs(cex): update @see by @sc0Vu in https://github.com/ccxt/ccxt/pull/29028",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 4.5.63 of ccxt: docs(cex): update @see by @sc0Vu in https://github.com/ccxt/ccxt/pull/29028. Source: [ccxt release, 30 Jun](https://github.com/ccxt/ccxt/releases/tag/v4.5.63)."
+  },
+  {
+   "idx": 6,
+   "title": "Crypto market structure and quant research > Settlement Manipulation in Prediction Markets",
+   "section": "Crypto market structure and quant research",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Prediction markets increasingly list contracts settling on an asset price that holders can move by trading the underlying. Source: [arXiv, 30 Jun](https://arxiv.org/abs/2606.31675)."
+  }
+ ]
+}

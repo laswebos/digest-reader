@@ -1,0 +1,639 @@
+{
+ "topic": "crypto",
+ "date": "2026-06-03",
+ "title": "Crypto digest — 03 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-03&topic=crypto",
+ "source": "/data/crypto/2026-06-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Charles Hoskinson warns of Cardano collapse as firms shut down",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Cardano founder Charles Hoskinson has warned that more businesses could disappear from the network after analytics platform TapTools announced it was shutting down operations amid worsening economic conditions across the ecosystem. Source: [crypto.news, 03 Jun](https://crypto.news/charles-hoskinson-warns-of-cardano-collapse-as-firms-shut-down/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > SpaceX IPO sets up Bitcoin exposure test as liquidity fears grow",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "SpaceX has outlined plans for a record $75 billion stock market debut that would value Elon Musk's space and AI company at about $1.77 trillion. Source: [crypto.news, 03 Jun](https://crypto.news/spacex-ipo-sets-up-bitcoin-exposure-test-as-liquidity-fears-grow/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > BitMine's $300M stock move tests confidence in ETH treasury bet",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "BitMine has moved to raise $300 million through a preferred stock sale as the Ethereum treasury firm turns to dividend-paying securities for fresh capital. Source: [crypto.news, 03 Jun](https://crypto.news/bitmines-300m-stock-move-tests-confidence-in-eth-treasury-bet/)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Helium Mobile acquisition leaves HNT network intact as token tests key support",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Helium Mobile has been acquired by Noble Mobile, a U.S.-based telecom startup founded by former presidential candidate Andrew Yang, while the Helium Network and its native HNT token have remained under existing operational structures. Source: [crypto.news, 03 Jun](https://crypto.news/helium-mobile-acquisition-leaves-hnt-network-intact-as-token-tests-key-support/)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Hyperliquid price overtakes Solana as HYPE defies crypto market crash",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Hyperliquid's HYPE token has climbed above Solana in price after reaching fresh record highs while most major cryptocurrencies have suffered sharp losses during the recent market downturn. Source: [crypto.news, 03 Jun](https://crypto.news/hyperliquid-price-overtakes-solana-as-hype-defies-crypto-market-crash/)."
+  },
+  {
+   "idx": 5,
+   "title": "World > Dogecoin nears historic bottom zone as $0.85 target reappears",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Dogecoin has returned to a historically watched on-chain accumulation area after a drop of more than 5% on Wednesday renewed pressure on the meme coin. Source: [crypto.news, 03 Jun](https://crypto.news/dogecoin-nears-historic-bottom-zone-as-0-85-target-reappears/)."
+  },
+  {
+   "idx": 6,
+   "title": "World > FIFA faces wave of crypto scams targeting World Cup fans",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Crypto-related fraud targeting FIFA World Cup fans has intensified ahead of the 2026 tournament, with U.S. Source: [crypto.news, 03 Jun](https://crypto.news/fifa-faces-wave-of-crypto-scams-targeting-world-cup-fans/)."
+  },
+  {
+   "idx": 7,
+   "title": "World > Circle faces fresh market jolt as Coinbase weighs rival Stablecoin play",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Coinbase and Circle shares have come under pressure after a CoinDesk report said Coinbase is weighing a role in a new stablecoin platform backed by Stripe, Visa, and Mastercard. Source: [crypto.news, 03 Jun](https://crypto.news/circle-faces-fresh-market-jolt-as-coinbase-weighs-rival-stablecoin-play/)."
+  },
+  {
+   "idx": 8,
+   "title": "World > Casascius owner redeems $1.8M Bitcoin hidden since 2011",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "A Casascius physical Bitcoin containing 25 BTC has been redeemed after nearly 15 years, unlocking cryptocurrency now worth about $1.78 million. Source: [crypto.news, 03 Jun](https://crypto.news/casascius-owner-redeems-1-8m-bitcoin-hidden-since-2011/)."
+  },
+  {
+   "idx": 9,
+   "title": "World > Strategy's high-yield STRC bet faces trouble after Bitcoin sale",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "STRC has fallen below its $100 reference price this week after Strategy sold a small amount of bitcoin to help fund preferred stock distributions. Source: [crypto.news, 03 Jun](https://crypto.news/strategys-high-yield-strc-bet-faces-trouble-after-bitcoin-sale/)."
+  },
+  {
+   "idx": 10,
+   "title": "World > Cathie Wood's $1.5M Bitcoin call triggers fresh gold vs crypto debate",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Cathie Wood has reignited the long-running debate between Bitcoin and gold after raising her bullish Bitcoin forecast to as much as $1.5 million, drawing a sharp response from billionaire mining investor Frank Giustra. Source: [crypto.news, 03 Jun](https://crypto.news/cathie-woods-1-5m-bitcoin-call-triggers-fresh-gold-vs-crypto-debate/)."
+  },
+  {
+   "idx": 11,
+   "title": "World > EdgeX offers USDC payments after EDGE liquidations spark scrutiny",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "EdgeX has said it will compensate users who suffered realized losses after a sharp EDGE token sell-off triggered liquidations and stop-loss orders on its perpetual futures platform. Source: [crypto.news, 03 Jun](https://crypto.news/edgex-offers-usdc-payments-after-edge-liquidations-spark-scrutiny/)."
+  },
+  {
+   "idx": 12,
+   "title": "World > 3 memecoins being compared to buying Dogecoin just before the Elon Musk-fueled boom in 2021",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Dogecoin's historic rally fuels renewed interest in meme coins like SHIB, PEPE, and Little Pepe ahead of a new cycle. Source: [crypto.news, 03 Jun](https://crypto.news/3-memecoins-being-compared-to-buying-dogecoin-just-before-the-elon-musk-fueled-boom-in-2021/)."
+  },
+  {
+   "idx": 13,
+   "title": "World > Michael Saylor teases Bitcoin comeback days after Strategy sale",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Michael Saylor has reignited speculation about Strategy returning to Bitcoin purchases after the company sold 32 BTC for roughly $2.5 million last week. Source: [crypto.news, 03 Jun](https://crypto.news/michael-saylor-teases-bitcoin-comeback-days-after-strategy-sale/)."
+  },
+  {
+   "idx": 14,
+   "title": "World > New Defend Developers PAC targets key races with DeFi on the line",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Defend Developers PAC has entered the crypto campaign finance field, focusing on protecting blockchain developers and DeFi builders in Washington. Source: [crypto.news, 03 Jun](https://crypto.news/new-defend-developers-pac-targets-key-races-with-defi-on-the-line/)."
+  },
+  {
+   "idx": 15,
+   "title": "World > Bessent says U.S. Bitcoin Reserve is moving into new ground",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Treasury Secretary Scott Bessent has told senators that the Trump administration remains committed to expanding the United States' Strategic Bitcoin Reserve while pressing Congress to pass major crypto legislation this summer. Source: [crypto.news, 03 Jun](https://crypto.news/bessent-says-u-s-bitcoin-reserve-is-moving-into-new-ground/)."
+  },
+  {
+   "idx": 16,
+   "title": "World > Solana price risks deeper losses as bearish patterns signal weakness",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Solana price has entered a high-risk zone after falling below a major support level that had held since February, exposing the token to further downside. Source: [crypto.news, 03 Jun](https://crypto.news/solana-price-risks-deeper-losses-as-bearish-patterns-signal-weakness/)."
+  },
+  {
+   "idx": 17,
+   "title": "World > Bitcoin miners face fresh pressure as BTC nears key support despite $1B May revenue",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Bitcoin miners have entered June with revenue above $1 billion for the first time in four months, but falling Bitcoin prices are already putting renewed pressure on mining economics. Source: [crypto.news, 03 Jun](https://crypto.news/bitcoin-miners-face-fresh-pressure-as-btc-nears-key-support-despite-1b-may-revenue/)."
+  },
+  {
+   "idx": 18,
+   "title": "World > Coinbase links raise questions around crypto lobby's clarity push",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Blockchain Association has come under scrutiny after a pro-crypto market structure letter to U.S. Source: [crypto.news, 03 Jun](https://crypto.news/coinbase-links-raise-questions-around-crypto-lobbys-clarity-push/)."
+  },
+  {
+   "idx": 19,
+   "title": "World > Citigroup blames ETF exodus for Bitcoin drop, not Strategy sale",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Bitcoin's recent decline has been driven mainly by nearly $3.8 billion in spot ETF outflows rather than Strategy's sale of 32 BTC, according to analysts at Citigroup. Source: [crypto.news, 03 Jun](https://crypto.news/citigroup-blames-etf-exodus-for-bitcoin-drop-not-strategy-sale/)."
+  },
+  {
+   "idx": 20,
+   "title": "World > Kevin O'Leary just told the world why ZKP is the best crypto of 2026, and the numbers are hard to argue with",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Kevin O'Leary spotlights Zero Knowledge Proof, drawing investor attention to its potential as global infrastructure. Source: [crypto.news, 03 Jun](https://crypto.news/kevin-oleary-just-told-the-world-why-zkp-is-the-best-crypto-of-2026-and-the-numbers-are-hard-to-argue-with/)."
+  },
+  {
+   "idx": 21,
+   "title": "World > Bitcoin perps hit Kalshi as U.S. traders get long-awaited access",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Kalshi has launched CFTC-approved bitcoin perpetual futures in the United States, giving American traders access to a regulated version of a product that has long been dominated by offshore crypto exchanges. Source: [crypto.news, 03 Jun](https://crypto.news/bitcoin-perps-hit-kalshi-as-u-s-traders-get-long-awaited-access/)."
+  },
+  {
+   "idx": 22,
+   "title": "World > AI automated trading platforms in 2026: The complete guide to choosing the right one",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "AI automated trading platforms range from decision-support tools to execution bots across crypto, stocks, and multi-market systems. Source: [crypto.news, 03 Jun](https://crypto.news/ai-automated-trading-platforms-in-2026-the-complete-guide-to-choosing-the-right-one/)."
+  },
+  {
+   "idx": 23,
+   "title": "World > A new era for BlockDAG: $0.00000044 legacy sale and stablecoin launch fuel global excitement",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Crypto markets cool as DOGE and SOL stabilize while BlockDAG advances stablecoin launch, liquidity, and utility expansion. Source: [crypto.news, 03 Jun](https://crypto.news/a-new-era-for-blockdag-0-00000044-legacy-sale-and-stablecoin-launch-fuel-global-excitement/)."
+  },
+  {
+   "idx": 24,
+   "title": "World > Crypto meets Wall Street: MEXC unveils ‘RealStocks' with 0-fee U.S. equity trading and real dividends",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "MEXC launches RealStocks, blending traditional equity ownership with crypto-style trading access. Source: [crypto.news, 03 Jun](https://crypto.news/crypto-meets-wall-street-mexc-unveils-realstocks-with-0-fee-u-s-equity-trading-and-real-dividends/)."
+  },
+  {
+   "idx": 25,
+   "title": "World > Dimon's clarity act criticism sparks fierce response from Sen. Lummis",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Senator Cynthia Lummis has accused JPMorgan Chase CEO Jamie Dimon of misrepresenting the Clarity Act after his sharp attack on Coinbase CEO Brian Armstrong and on crypto market-structure legislation. Source: [crypto.news, 03 Jun](https://crypto.news/dimons-clarity-act-criticism-sparks-fierce-response-from-sen-lummis/)."
+  },
+  {
+   "idx": 26,
+   "title": "World > Tether and Fasset unveil Visa card with a Gold rewards twist",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Tether and Fasset have launched a Visa card that lets users spend tokenized gold through everyday purchases while earning rewards in Tether Gold. Source: [crypto.news, 03 Jun](https://crypto.news/tether-and-fasset-unveil-visa-card-with-a-gold-rewards-twist/)."
+  },
+  {
+   "idx": 27,
+   "title": "World > Defend Developers launches PAC to shield crypto developers in CLARITY Act",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Defend Developers has launched a new political action committee as negotiations over legal protections for crypto developers continue in the Senate's consideration of the CLARITY Act. Source: [crypto.news, 03 Jun](https://crypto.news/defend-developers-launches-pac-to-shield-crypto-developers-in-clarity-act/)."
+  },
+  {
+   "idx": 28,
+   "title": "World > Revolut plans U.S. bank push with stablecoin services in focus",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Revolut has announced plans to launch a U.S. bank next year, offering FDIC-insured accounts and stablecoin services as it deepens its push into American financial services. Source: [crypto.news, 03 Jun](https://crypto.news/revolut-plans-u-s-bank-push-with-stablecoin-services-in-focus/)."
+  },
+  {
+   "idx": 29,
+   "title": "World > Grayscale reveals BNB ETF ticker as SEC review moves forward",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Grayscale has revealed the ticker symbol for its proposed spot BNB exchange-traded fund after submitting another amended registration statement to the U.S. Source: [crypto.news, 03 Jun](https://crypto.news/grayscale-reveals-bnb-etf-ticker-as-sec-review-moves-forward/)."
+  },
+  {
+   "idx": 30,
+   "title": "World > Outpoll brings take-profit, stop-loss, and limit orders to prediction markets",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Outpoll launches prediction market platform with stop-loss, take-profit, limit, and market order functionality. Source: [crypto.news, 03 Jun](https://crypto.news/outpoll-brings-take-profit-stop-loss-and-limit-orders-to-prediction-markets/)."
+  },
+  {
+   "idx": 31,
+   "title": "World > Winklevoss twins move $67M Bitcoin as BTC selloff fears mount",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Winklevoss twins have transferred 1,000 Bitcoin worth about $67.5 million to a Gemini-linked hot wallet, drawing attention as Bitcoin trades near multi-month lows amid escalating market pressure. Source: [crypto.news, 03 Jun](https://crypto.news/winklevoss-twins-move-67m-bitcoin-as-btc-selloff-fears-mount/)."
+  },
+  {
+   "idx": 32,
+   "title": "World > Kraken-linked Payward opens tokenized U.S. IPO access to retail investors",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Kraken-affiliated Payward Services has unveiled a tokenized IPO program that would give retail investors access to U.S. Source: [crypto.news, 03 Jun](https://crypto.news/kraken-linked-payward-opens-tokenized-u-s-ipo-access-to-retail-investors/)."
+  },
+  {
+   "idx": 33,
+   "title": "World > The U.S. Bitcoin Reserve blueprint is due in July",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The U.S. Strategic Bitcoin Reserve blueprint is due in July 2026. Here's what exists now, what Congress may change, and whether the U.S. Source: [crypto.news, 03 Jun](https://crypto.news/the-u-s-bitcoin-reserve-blueprint-is-due-in-july/)."
+  },
+  {
+   "idx": 34,
+   "title": "World > Zcash Foundation fixes Orchard bug with Zebra emergency upgrade",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Zcash Foundation fixed a critical Orchard bug with Zebra 5.0.0 after an emergency soft fork, saying funds and privacy stayed secure on-chain. Source: [crypto.news, 03 Jun](https://crypto.news/zcash-foundation-fixes-orchard-bug-with-zebra-emergency-upgrade/)."
+  },
+  {
+   "idx": 35,
+   "title": "World > George Santos under DOJ investigation over Kalshi trades tied to Trump speech",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Federal investigators have opened a probe into former U.S. Source: [crypto.news, 03 Jun](https://crypto.news/george-santos-under-doj-investigation-over-kalshi-trades-tied-to-trump-speech/)."
+  },
+  {
+   "idx": 36,
+   "title": "World > Can HYPE price break $100 after Grayscale's Hyperliquid Staking ETF launch?",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "HYPE price has climbed to fresh record highs amid growing demand for Hyperliquid investment products and a high-profile short squeeze that forced a major bear to abandon a $110 million position. Source: [crypto.news, 03 Jun](https://crypto.news/can-hype-price-break-100-after-grayscales-hyperliquid-staking-etf-launch/)."
+  },
+  {
+   "idx": 37,
+   "title": "World > Binance shuts down NFT marketplace amid prolonged market downturn",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Binance has announced the closure of its NFT platform, ending support for a service that once operated during a period when annual NFT trading volumes exceeded $50 billion but now serves a market that generated about $5.5 billion in 2025.…. Source: [crypto.news, 03 Jun](https://crypto.news/binance-shuts-down-nft-marketplace-amid-prolonged-market-downturn/)."
+  },
+  {
+   "idx": 38,
+   "title": "World > CME now trades crypto 24/7. Here's why it matters",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "CME Group now trades crypto futures 24/7, ending the weekend closure and the famous CME gap. Source: [crypto.news, 03 Jun](https://crypto.news/cme-now-trades-crypto-24-7-heres-why-it-matters/)."
+  },
+  {
+   "idx": 39,
+   "title": "World > How to convert XRP, BTC into $1200 daily passive income during a crypto market downturn",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "XRPPower unveils AI-driven digital asset platform focused on automation, transparency, and data traceability. Source: [crypto.news, 03 Jun](https://crypto.news/how-to-convert-xrp-btc-into-1200-daily-passive-income-during-a-crypto-market-downturn/)."
+  },
+  {
+   "idx": 40,
+   "title": "World > Binance discloses Alpaca stake as stock trading deal expands",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Binance disclosed an Alpaca stake and fee-sharing terms as it expands U.S. stock and ETF trading for eligible global users. Source: [crypto.news, 03 Jun](https://crypto.news/binance-discloses-alpaca-stake-as-stock-trading-deal-expands/)."
+  },
+  {
+   "idx": 41,
+   "title": "World > KuCoin Web3 Wallet expands its ecosystem access through Polymarket integration",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "KuCoin Web3 Wallet integrates with Polymarket to expand access to market-based insights. Source: [crypto.news, 03 Jun](https://crypto.news/kucoin-web3-wallet-expands-its-ecosystem-access-through-polymarket-integration/)."
+  },
+  {
+   "idx": 42,
+   "title": "World > Is the 2026 crypto bull market over?",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitcoin fell below $70K, down 45% from its high, with extreme fear and record ETF outflows. Source: [crypto.news, 03 Jun](https://crypto.news/is-the-2026-crypto-bull-market-over/)."
+  },
+  {
+   "idx": 43,
+   "title": "World > Mastercard brings USDC, RLUSD, PYUSD to global settlement network",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Mastercard has expanded its payment network to support stablecoin settlements across multiple blockchains and beyond traditional banking hours, adding support for six regulated dollar-backed tokens. Source: [crypto.news, 03 Jun](https://crypto.news/mastercard-brings-usdc-rlusd-pyusd-to-global-settlement-network/)."
+  },
+  {
+   "idx": 44,
+   "title": "World > Ethereum tests $1,800 support as ETF outflows mount, can bulls defend it?",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "This article was updated with comments from analysts at Team Lambo. Source: [crypto.news, 03 Jun](https://crypto.news/ethereum-tests-1800-support-as-etf-outflows-mount-can-bulls-defend-it/)."
+  },
+  {
+   "idx": 45,
+   "title": "World > UK FCA warns Premier League clubs over crypto sponsorship risks",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The UK Financial Conduct Authority has warned football clubs that sponsorship deals with unauthorised crypto firms could expose fans to financial harm while creating legal, money laundering and reputational risks for clubs. Source: [crypto.news, 03 Jun](https://crypto.news/uk-fca-warns-premier-league-clubs-over-crypto-sponsorship-risks/)."
+  },
+  {
+   "idx": 46,
+   "title": "World > AI stocks are draining crypto's momentum, Bitwise warns",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Bitwise says crypto has become a contrarian bet as AI stocks pull investor attention and traders focus more on fundamentals. Source: [crypto.news, 03 Jun](https://crypto.news/ai-stocks-are-draining-cryptos-momentum-bitwise-warns/)."
+  },
+  {
+   "idx": 47,
+   "title": "World > Brian Armstrong's NewLimit Raises $435M for Human Trials",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "NewLimit raised $435M in Series C funding led by Founders Fund to advance its first age-reprogramming drug into human trials. Source: [crypto.news, 03 Jun](https://crypto.news/brian-armstrongs-newlimit-raises-435m-for-human-trials/)."
+  },
+  {
+   "idx": 48,
+   "title": "World > What does the SEC's new 2030 strategy mean for crypto regulation?",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The U.S. Securities and Exchange Commission has unveiled a 2026-2030 strategic plan that places digital assets, blockchain technology, and tokenized financial infrastructure among its key regulatory priorities. Source: [crypto.news, 03 Jun](https://crypto.news/what-does-the-secs-new-2030-strategy-mean-for-crypto-regulation/)."
+  },
+  {
+   "idx": 49,
+   "title": "World > Microsoft Warns Crypto Wallets Face New npm Trojan Risk",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Microsoft warns two npm packages deploy a RAT that steals crypto wallet credentials, screenshots and keystrokes via Hugging Face. Source: [crypto.news, 03 Jun](https://crypto.news/microsoft-warns-crypto-wallets-face-new-npm-trojan-risk/)."
+  },
+  {
+   "idx": 50,
+   "title": "World > Blockchain Association cites 160 former officials in push for CLARITY Act",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Blockchain Association has rallied support from 160 former national security and law enforcement officials for the CLARITY Act as the crypto market structure bill awaits consideration by the full U.S. Source: [crypto.news, 03 Jun](https://crypto.news/blockchain-association-cites-160-former-officials-in-push-for-clarity-act/)."
+  },
+  {
+   "idx": 51,
+   "title": "World > UK Lords warn BoE could kill pound stablecoins before they scale in Britain",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "UK Lords warn BoE stablecoin caps and 40% reserve rules could make pound tokens commercially unworkable as regulators finalize rules. Source: [crypto.news, 03 Jun](https://crypto.news/uk-lords-warn-boe-could-kill-pound-stablecoins-before-they-scale-in-britain/)."
+  },
+  {
+   "idx": 52,
+   "title": "World > Cardano analytics platform TapTools to shut down after 4 years",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "TapTools has announced plans to wind down within the next two weeks after losing its fifth senior executive this year, adding to mounting pressure across the Cardano ecosystem following recent governance disputes and project closures. Source: [crypto.news, 03 Jun](https://crypto.news/cardano-analytics-platform-taptools-to-shut-down-after-4-years/)."
+  },
+  {
+   "idx": 53,
+   "title": "World > Little Pepe sells over 16.9b LILPEPE tokens as presale attracts more buyers ahead of launch",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Little Pepe raises $28.1M in presale as strong community participation continues to attract new buyers. Source: [crypto.news, 03 Jun](https://crypto.news/little-pepe-sells-over-16-9b-lilpepe-tokens-as-presale-attracts-more-buyers-ahead-of-launch/)."
+  },
+  {
+   "idx": 54,
+   "title": "World > Democrats push Labor Department to scrap crypto 401(k) proposal",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Three senior Democratic lawmakers have called on the U.S. Labor Department to withdraw a proposal that could open the country's roughly $10.1 trillion 401(k) retirement market to cryptocurrencies and other alternative investments. Source: [crypto.news, 03 Jun](https://crypto.news/democrats-push-labor-department-to-scrap-crypto-401k-proposal/)."
+  },
+  {
+   "idx": 55,
+   "title": "World > Banks pushed Congress to kill stablecoin yield with CLARITY Act - Coinbase may have found the loophole",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "For traditional US banks, the CLARITY Act was intended as a firewall that effectively barred crypto companies from offering \"passive\" interest on stablecoins. Source: [CryptoSlate, 03 Jun](https://cryptoslate.com/banks-pushed-congress-to-kill-stablecoin-yield-with-clarity-act-coinbase-may-have-found-the-loophole/)."
+  },
+  {
+   "idx": 56,
+   "title": "World > Mt. Gox-linked wallets moved 10,422 BTC, worth roughly $739 million as BTC price slides",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Mt. Gox moved more than $700 million worth of Bitcoin while the market was already under stress, giving traders a familiar reason to ask whether old bankruptcy coins are moving closer to new supply. Source: [CryptoSlate, 03 Jun](https://cryptoslate.com/mt-gox-linked-wallets-moved-10422-btc-worth-roughly-739-million/)."
+  },
+  {
+   "idx": 57,
+   "title": "World > Vitalik wants DeFi price crashes to stop triggering automatic liquidations",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Vitalik Buterin is challenging one of DeFi's most familiar safety mechanisms: the automatic liquidation that closes a debt-backed position when collateral falls below the required backing for the loan. Source: [CryptoSlate, 03 Jun](https://cryptoslate.com/vitalik-wants-defi-crashes-to-stop-triggering-automatic-liquidations/)."
+  },
+  {
+   "idx": 58,
+   "title": "World > Bitcoin returns to the price that capped 2021, defined 2024, and now tests the rally again",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Bitcoin is back at a crossroads it has navigated multiple times in prior cycles, and this may be where the real test begins in this cycle. Source: [CryptoSlate, 03 Jun](https://cryptoslate.com/bitcoin-returns-to-the-price-that-capped-2021-defined-2024-and-now-tests-the-rally-again/)."
+  },
+  {
+   "idx": 59,
+   "title": "World > Bank of England stablecoin caps may choke the UK's pound-token market before launch",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "A House of Lords committee has told the Bank of England to rethink stablecoin caps before the UK's regime is finalized. Source: [CryptoSlate, 03 Jun](https://cryptoslate.com/bank-of-england-stablecoin-caps-may-choke-the-uks-pound-token-market-before-launch/)."
+  },
+  {
+   "idx": 60,
+   "title": "MENA > Israel crypto tax plan misses target as reporting gap widens",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Israeli tax authorities have received far fewer crypto tax corrections than expected under a voluntary disclosure program that offers criminal immunity to eligible taxpayers. Source: [crypto.news, 03 Jun](https://crypto.news/israel-crypto-tax-plan-misses-target-as-reporting-gap-widens/)."
+  },
+  {
+   "idx": 61,
+   "title": "MENA > Bitcoin price risks slide to $60K as Iran retaliates against U.S. strikes",
+   "section": "MENA",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Bitcoin price is testing the key $65,000 support zone after Iran's retaliatory strikes against the U.S. Source: [crypto.news, 03 Jun](https://crypto.news/bitcoin-price-risks-slide-to-60k-as-iran-retaliates-against-u-s-strikes/)."
+  },
+  {
+   "idx": 62,
+   "title": "MENA > U.S. Treasury sanctions Iran's largest crypto exchange Nobitex",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The U.S. Treasury has sanctioned four Iranian cryptocurrency exchanges and two senior executives at Nobitex after accusing the platforms of helping sanctioned entities access the digital asset ecosystem. Source: [crypto.news, 03 Jun](https://crypto.news/u-s-treasury-sanctions-irans-largest-crypto-exchange-nobitex/)."
+  }
+ ]
+}

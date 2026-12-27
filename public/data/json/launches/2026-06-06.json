@@ -1,0 +1,109 @@
+{
+ "topic": "launches",
+ "date": "2026-06-06",
+ "title": "Startups and product launches digest — 06 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-06&topic=launches",
+ "source": "/data/launches/2026-06-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Fundraisly: AI fundraising agent that finds investors and books meetings",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "An AI fundraising agent that searches a database of more than 300,000 investors, maps warm paths and runs targeted outreach to book investor meetings. Launch: [Product Hunt, 06 Jun](https://www.producthunt.com/products/fundraisly). Maker: [fundraisly.com](https://fundraisly.com). Source: [Product Hunt, 06 Jun](https://www.producthunt.com/products/fundraisly)."
+  },
+  {
+   "idx": 1,
+   "title": "Mailwarm 2.0: The email warmup tool, upgraded for deliverability",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "An upgrade of the email warmup tool that raises sender reputation by warming accounts with opens, replies and spam rescue. Launch: [Product Hunt, 06 Jun](https://www.producthunt.com/products/mailwarm). Maker: [mailwarm.com](https://www.mailwarm.com). Source: [Product Hunt, 06 Jun](https://www.producthunt.com/products/mailwarm)."
+  },
+  {
+   "idx": 2,
+   "title": "Elentaria: One system for commercial operations",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "AI automation for commercial operations, including quoting, order processing, quote-to-cash, delivery coordination and invoicing with rules and approvals. Launch: [Product Hunt, 06 Jun](https://www.producthunt.com/products/elentaria). Maker: [elentaria.ai](https://elentaria.ai). Source: [Product Hunt, 06 Jun](https://www.producthunt.com/products/elentaria)."
+  },
+  {
+   "idx": 3,
+   "title": "InsForge Backend Branching: Git style branching for your backend",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Git-style branching for backend projects on InsForge, an agent-native backend platform the team positions as an AWS alternative. Launch: [Product Hunt, 06 Jun](https://www.producthunt.com/products/insforge-alpha). Maker: [insforge.dev](https://insforge.dev). Source: [Product Hunt, 06 Jun](https://www.producthunt.com/products/insforge-alpha)."
+  },
+  {
+   "idx": 4,
+   "title": "SellerClaw: A team of AI agents that runs your stores across channels",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "A team of AI agents for product sourcing, store management and advertising, coordinated by a supervisor across Shopify, eBay and other channels. Launch: [Product Hunt, 06 Jun](https://www.producthunt.com/products/sellerclaw). Maker: [sellerai.com](https://sellerai.com). Source: [Product Hunt, 06 Jun](https://www.producthunt.com/products/sellerclaw)."
+  },
+  {
+   "idx": 5,
+   "title": "minimi: Your ambient memory for Claude",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "An ambient memory tool for Claude that remembers context and preferences so users do not have to manage notes and prompts by hand. Launch: [Product Hunt, 06 Jun](https://www.producthunt.com/products/shram). Maker: [projectminimi.com](https://www.projectminimi.com). Source: [Product Hunt, 06 Jun](https://www.producthunt.com/products/shram)."
+  },
+  {
+   "idx": 6,
+   "title": "Vokal: A collaboration space for teammates and their AI agents",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "A shared workspace where teammates and their coding agents, local or cloud, get roles, access and memory and work in one live collaboration space. Launch: [Product Hunt, 06 Jun](https://www.producthunt.com/products/vokal-2). Maker: [vokal.team](https://vokal.team). Source: [Product Hunt, 06 Jun](https://www.producthunt.com/products/vokal-2)."
+  },
+  {
+   "idx": 7,
+   "title": "Mina Meeting Assistant: An AI teammate that responds and executes during calls",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "An AI meeting assistant that speaks during calls, pulls context from connected tools, generates outputs and supports sales calls, interviews and standups. Launch: [Product Hunt, 06 Jun](https://www.producthunt.com/products/mina-meeting-assistant). Maker: [getmina.ai](https://getmina.ai). Source: [Product Hunt, 06 Jun](https://www.producthunt.com/products/mina-meeting-assistant)."
+  },
+  {
+   "idx": 8,
+   "title": "superlog: Make your product bug-free",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "A log-scanning service that finds error patterns without alerts, investigates them around the clock and proposes fixes on top of Datadog, Sentry, Grafana and OpenTelemetry. Launch: [Product Hunt, 06 Jun](https://www.producthunt.com/products/superlog). Maker: [superlog.sh](https://superlog.sh). Source: [Product Hunt, 06 Jun](https://www.producthunt.com/products/superlog)."
+  },
+  {
+   "idx": 9,
+   "title": "Astra Autonomous Pentest: AI agents that find, validate, and fix every vulnerability",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "AI agents that run penetration tests, validate findings and propose fixes, with continuous tests and compliance checks for enterprises. Launch: [Product Hunt, 06 Jun](https://www.producthunt.com/products/astra-security). Maker: [getastra.com](https://www.getastra.com). Source: [Product Hunt, 06 Jun](https://www.producthunt.com/products/astra-security)."
+  }
+ ]
+}

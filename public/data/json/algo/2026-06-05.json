@@ -1,0 +1,79 @@
+{
+ "topic": "algo",
+ "date": "2026-06-05",
+ "title": "Algo trading digest — 05 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-05&topic=algo",
+ "source": "/data/algo/2026-06-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > PandaAI: A Practical Agent CQ2 for Neuro-symbolic Data Analysis And Integrated Decision-Making in Quantitative Finance",
+   "section": "Research and strategy ideas",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "While deep learning has excelled in various domains, its application to sequential decision-making in finance remains challenging due to the low Signal-to-Noise Ratio (SNR) and non-stationarity of financial data. Source: [arXiv, 05 Jun](https://arxiv.org/abs/2606.06823)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Information Networks of Stock Prices",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The collective movement of stock prices harbors complex interdependencies that are conventionally simplified only through a linear lens. Source: [arXiv, 05 Jun](https://arxiv.org/abs/2606.07450)."
+  },
+  {
+   "idx": 2,
+   "title": "Research and strategy ideas > Benchmarking Quantum Algorithmic Resilience for CVaR Portfolio Optimization: The Expressibility-Coherence Trade-off",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Quantum combinatorial optimization offers theoretical advantages for complex financial modeling, but physical implementation on Noisy Intermediate Scale Quantum (NISQ) devices is severely constrained by hardware topology. Source: [arXiv, 05 Jun](https://arxiv.org/abs/2606.07727)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > Diffusive in plain sight: An inconspicuous law of market impact",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Decomposing market impact as the difference between realized and counterfactual returns, and requiring both to be diffusive, yields a structural identity that restricts admissible impact dynamics at the level of individual participants. Source: [arXiv, 05 Jun](https://arxiv.org/abs/2606.07059)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > Bubbles vs. Baselines: Token Valuation and Institutional Capital in PoS Networks under EIP-1559",
+   "section": "Quant",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "The paper presents an open-economy macroeconomic equilibrium model for Proof-of-Stake (PoS) networks with fee-burn mechanics (EIP-1559) that formalizes the strategic interplay between a Kelly-optimizing rational institutional investor and a... Source: [arXiv, 05 Jun](https://arxiv.org/abs/2606.07445)."
+  },
+  {
+   "idx": 5,
+   "title": "Quant > Boundary behaviour of the Volterra square-root process",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "In this work, we study the boundary behaviour of the Volterra square-root process on $\\R_+$. Source: [arXiv, 05 Jun](https://arxiv.org/abs/2606.07290)."
+  },
+  {
+   "idx": 6,
+   "title": "Quant > The Balance Property: The Constrained Case, with a View on Risk Sharing",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The balance property is an important property of fitted statistical models deployed for insurance pricing. Source: [arXiv, 05 Jun](https://arxiv.org/abs/2606.07276)."
+  }
+ ]
+}

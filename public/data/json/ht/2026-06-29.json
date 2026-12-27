@@ -1,0 +1,59 @@
+{
+ "topic": "ht",
+ "date": "2026-06-29",
+ "title": "HT project digest — 29 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-29&topic=ht",
+ "source": "/data/ht/2026-06-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Notice on New Trading Pairs & Trading Bots Services on Binance Spot",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Notice on New Trading Pairs & Trading Bots Services on Binance Spot. Source: [Binance, 29 Jun](https://www.binance.com/en/support/announcement/8057e105f5724d9bbf29ba416f14149e)."
+  },
+  {
+   "idx": 1,
+   "title": "Binance Futures Will Adjust The Contract Size of USDⓈ-Margined CRWDUSDT Perpetual Contract (2026-07-02)",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Futures Will Adjust The Contract Size of USDⓈ-Margined CRWDUSDT Perpetual Contract (2026-07-02). Source: [Binance, 29 Jun](https://www.binance.com/en/support/announcement/68134e3f478c4b379fc5558374afc8e6)."
+  },
+  {
+   "idx": 2,
+   "title": "Supplementary Notice on Binance Futures COIN-M System Upgrade (2026-06-30)",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Supplementary Notice on Binance Futures COIN-M System Upgrade (2026-06-30). Source: [Binance, 29 Jun](https://www.binance.com/en/support/announcement/c5000c295b0a4051af9e2f0ef59066de)."
+  },
+  {
+   "idx": 3,
+   "title": "Binance Margin And Loan Will Delist HOT, THE on 2026-07-03",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance Margin And Loan Will Delist HOT, THE on 2026-07-03. Source: [Binance, 29 Jun](https://www.binance.com/en/support/announcement/b703403f123b4d95af7222431d053c7c)."
+  },
+  {
+   "idx": 4,
+   "title": "Get Order List [UPDATE] Add new response fields: fromAccount , toAccount , externalEventType",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Get Order List [UPDATE] Add new response fields: fromAccount , toAccount , externalEventType. Source: [Bybit V5 changelog, 29 Jun](https://bybit-exchange.github.io/docs/changelog/v5)."
+  }
+ ]
+}

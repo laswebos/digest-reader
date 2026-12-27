@@ -1,0 +1,129 @@
+{
+ "topic": "models",
+ "date": "2026-06-07",
+ "title": "AI models and offers digest — 07 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-07&topic=models",
+ "source": "/data/models/2026-06-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > OpenAI says \"chat is dead\" and plans to rebuild ChatGPT as a full-blown agent app",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "OpenAI is planning the biggest overhaul of ChatGPT since its launch. The chatbot will become a \"superapp\" bundling coding tools, AI agents, and partner apps like Canva and Booking.com. Source: [The Decoder, 07 Jun](https://the-decoder.com/openai-says-chat-is-dead-and-plans-to-rebuild-chatgpt-as-a-full-blown-agent-app/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > ChatGPT's new Lockdown Mode lets you disable web access and more to protect sensitive data from prompt injection",
+   "section": "New models and updates",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI's new Lockdown Mode for ChatGPT disables web access, Deep Research, and Agent Mode to make data theft through prompt injection attacks harder. Source: [The Decoder, 07 Jun](https://the-decoder.com/chatgpts-new-lockdown-mode-lets-you-disable-web-access-and-more-to-protect-sensitive-data-from-prompt-injection/)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > How artificial intelligence got better at building itself",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "How artificial intelligence got better at building itself. Source: [The Economist, 07 Jun](https://www.economist.com/science-and-technology/2026/06/07/how-artificial-intelligence-got-better-at-building-itself)."
+  },
+  {
+   "idx": 3,
+   "title": "New models and updates > Notion restores access to Anthropic after service disruption",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Notion restores access to Anthropic after service disruption. Source: [TechCrunch, 07 Jun](https://techcrunch.com/2026/06/07/notion-restores-access-to-anthropic-after-service-disruption/)."
+  },
+  {
+   "idx": 4,
+   "title": "New models and updates > This realtor is betting big on the AI IPO boom, but OpenAI and Anthropic have to approve first",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "This realtor is betting big on the AI IPO boom, but OpenAI and Anthropic have to approve first. Source: [Fortune, 07 Jun](https://fortune.com/2026/06/07/san-francisco-sellers-taking-openai-anthropic-stock-multimillion-dollar-homes/)."
+  },
+  {
+   "idx": 5,
+   "title": "New models and updates > Gemini 3.5 and Antigravity come to Google NotebookLM",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Gemini 3.5 and Antigravity come to Google NotebookLM. Source: [Ars Technica, 07 Jun](https://arstechnica.com/ai/2026/06/gemini-3-5-and-antigravity-come-to-google-notebooklm/)."
+  },
+  {
+   "idx": 6,
+   "title": "New models and updates > Perplexity's CEO says it's still aiming for a 2028 IPO, regardless of how OpenAI and Anthropic fare",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Perplexity's CEO says it's still aiming for a 2028 IPO, regardless of how OpenAI and Anthropic fare. Source: [Business Insider, 07 Jun](https://www.businessinsider.com/perplexity-ai-ipo-plans-openai-anthropic-spacex-market-valuations-2026-6)."
+  },
+  {
+   "idx": 7,
+   "title": "Discounts and price comparisons > Deepseek topped Ramp's trending software vendors in June 2026 as US companies chase cheaper AI",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Deepseek topped Ramp's trending software vendors in June 2026 as US companies chase cheaper AI. Source: [The Decoder, 07 Jun](https://the-decoder.com/deepseek-topped-ramps-trending-software-vendors-in-june-2026-as-us-companies-chase-cheaper-ai/)."
+  },
+  {
+   "idx": 8,
+   "title": "Discounts and price comparisons > Perplexity's \"Search as Code\" lets AI models write their own search pipelines instead of calling fixed APIs",
+   "section": "Discounts and price comparisons",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Perplexity's new \"Search as Code\" architecture dumps rigid search APIs and lets AI models write their own search routines in Python. Source: [The Decoder, 07 Jun](https://the-decoder.com/perplexitys-search-as-code-lets-ai-models-write-their-own-search-pipelines-instead-of-calling-fixed-apis/)."
+  },
+  {
+   "idx": 9,
+   "title": "Discounts and price comparisons > DeepSeek's bargain AI triggers price war across China's tech sector",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "DeepSeek's bargain AI triggers price war across China's tech sector. Source: [South China Morning Post, 07 Jun (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.scmp.com%2Ftech%2Farticle%2F3356138%2Fdeepseek-v4-forces-rivals-slash-prices-rattling-chinas-cloud-providers)."
+  },
+  {
+   "idx": 10,
+   "title": "Discounts and price comparisons > The OpenAI Cloud Deal Powering Cerebras Stock Higher",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The OpenAI Cloud Deal Powering Cerebras Stock Higher. Source: [Barron's, 07 Jun](https://www.barrons.com/articles/cerebras-stock-price-target-5f80341f)."
+  },
+  {
+   "idx": 11,
+   "title": "Discounts and price comparisons > 4 AI Models Predicted XRP's 2026 Price - Here's the Wildest One",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "4 AI Models Predicted XRP's 2026 Price - Here's the Wildest One. Source: [Yahoo Finance, 07 Jun](https://finance.yahoo.com/markets/crypto/articles/4-ai-models-predicted-xrps-120215985.html)."
+  }
+ ]
+}

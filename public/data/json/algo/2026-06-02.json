@@ -1,0 +1,119 @@
+{
+ "topic": "algo",
+ "date": "2026-06-02",
+ "title": "Algo trading digest — 02 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-02&topic=algo",
+ "source": "/data/algo/2026-06-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Hybrid News Sentiment Engine: Real-Time Market Analysis via Adaptive Ensemble Learning on News-Price Pairs",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors present a hybrid news sentiment engine that continuously learns market sentiment from paired news headlines and concurrent asset-price snapshots without requiring any neural network training or GPU compute. Source: [arXiv, 02 Jun](https://arxiv.org/abs/2606.03457)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > A new decomposition approach to modeling financial returns: Conditioning sign on magnitude",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Changes in volatility contain valuable information about the likelihood of positive versus negative returns. Source: [arXiv, 02 Jun](https://arxiv.org/abs/2606.04153)."
+  },
+  {
+   "idx": 2,
+   "title": "Research and strategy ideas > FinStressTS: A Parametric Synthetic Benchmark for Time-Series Forecasting in Finance",
+   "section": "Research and strategy ideas",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Financial forecasting is difficult due to low signal-to-noise ratios, latent factors, heavy tails, regime shifts, and jumps. Source: [arXiv, 02 Jun](https://arxiv.org/abs/2606.03184)."
+  },
+  {
+   "idx": 3,
+   "title": "Research and strategy ideas > Portfolio Choice with Competing Precautionary and Accumulation Goals",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors study optimal portfolio choice for a household managing two goals at once. Source: [arXiv, 02 Jun](https://arxiv.org/abs/2606.03158)."
+  },
+  {
+   "idx": 4,
+   "title": "Research and strategy ideas > Anticipatory Portfolio Optimization",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A portfolio is \\emph{anticipatory} when its optimizer acts on a richer model than the myopic, price-taking estimator used to calibrate it. Source: [arXiv, 02 Jun](https://arxiv.org/abs/2606.04258)."
+  },
+  {
+   "idx": 5,
+   "title": "Research and strategy ideas > Mind the Gap in the Mining Game",
+   "section": "Research and strategy ideas",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "The authors analyze intentional block delays (mining gaps) in Proof-of-Work blockchain systems, where miners strategically balance mining rewards against operational costs. Source: [arXiv, 02 Jun](https://arxiv.org/abs/2606.03153)."
+  },
+  {
+   "idx": 6,
+   "title": "Research and strategy ideas > Trading Frictions in Dynamic Cap-and-Trade Markets",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Using 2.8 million EU ETS transactions and compliance records, 2005-2022, we document three facts about the world's largest carbon market: each year, 37% of regulated operators do not trade, and non-trading is persistent. Source: [arXiv, 02 Jun](https://arxiv.org/abs/2606.03767)."
+  },
+  {
+   "idx": 7,
+   "title": "Quant > A Certified Higher Order Quantum Framework for CSA and Margin-Aware Collateral Optimization",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Collateral allocation for uncleared derivatives is a legally constrained and operationally discrete optimization problem. Source: [arXiv, 02 Jun](https://arxiv.org/abs/2606.04235)."
+  },
+  {
+   "idx": 8,
+   "title": "Quant > From Control Boundary to Insurance Claim: Reconstructing AI-Mediated Losses Through the CER Framework",
+   "section": "Quant",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "AI losses that arise through an insured organization's generative or agentic AI system require state reconstruction, not merely event reconstruction, because the relevant state changes as the system reasons, retrieves, calls tools, and acts. Source: [arXiv, 02 Jun](https://arxiv.org/abs/2606.03777)."
+  },
+  {
+   "idx": 9,
+   "title": "Crypto market structure and quant research > Cost of Manipulation in AMM-Based Oracles",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors study the robustness of AMM-based on-chain price oracles to strategic manipulation. Source: [arXiv, 02 Jun](https://arxiv.org/abs/2606.03548)."
+  },
+  {
+   "idx": 10,
+   "title": "Crypto market structure and quant research > Polymarket-v1 Database",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "The authors introduce the Polymarket-v1 Database: the complete on-chain trade archive of Polymarket's first-generation CTF Exchange on Polygon, spanning 2022-11-21 to 2026-04-28 and covering the full contract lifecycle from first settlement to natural... Source: [arXiv, 02 Jun](https://arxiv.org/abs/2606.04217)."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "topic": "ai",
+ "date": "2026-06-01",
+ "title": "AI coding digest — 01 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-01&topic=ai",
+ "source": "/data/ai/2026-06-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kilo Code 7.3.20: Experimental: Serve Kilo Console from the local daemon. Use kilo console to",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 7.3.20 of Kilo Code: Experimental: Serve Kilo Console from the local daemon. Use kilo console to open it automatically. Source: [Kilo Code release, 01 Jun](https://github.com/Kilo-Org/kilocode/releases/tag/v7.3.20)."
+  },
+  {
+   "idx": 1,
+   "title": "Cline 3.86.1: Fix @ file mentions failing to find files in some environments (notably VS Code",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 3.86.1 of Cline: Fix @ file mentions failing to find files in some environments (notably VS Code Remote SSH, and after certain VS Code updates) by keeping the file-search fallback alive. Source: [Cline release, 01 Jun](https://github.com/cline/cline/releases/tag/v3.86.1)."
+  },
+  {
+   "idx": 2,
+   "title": "Cline 3.86.2: Fix @ file mentions and workspace file search on VS Code 1.122+ by resolving",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 3.86.2 of Cline: Fix @ file mentions and workspace file search on VS Code 1.122+ by resolving the new bundled @vscode/ripgrep-universal per-platform binary layout before falling back to. Source: [Cline release, 01 Jun](https://github.com/cline/cline/releases/tag/v3.86.2)."
+  },
+  {
+   "idx": 3,
+   "title": "Microsoft and Google are late to AI coding, but 'absolutely critical' they compete for growth",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Microsoft and Google are late to AI coding, but 'absolutely critical' they compete for growth. Source: [CNBC, 01 Jun](https://www.cnbc.com/2026/06/01/microsoft-and-google-take-on-anthropic-and-openai-in-ai-coding-models.html)."
+  },
+  {
+   "idx": 4,
+   "title": "AI costs how much? GitHub Copilot users react to new usage-based pricing system",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "AI costs how much? GitHub Copilot users react to new usage-based pricing system.. Source: [Ars Technica, 01 Jun](https://arstechnica.com/ai/2026/06/ai-costs-how-much-github-copilot-users-react-to-new-usage-based-pricing-system/)."
+  },
+  {
+   "idx": 5,
+   "title": "Microsoft Ends Claude Code Licenses As It Shifts Developers To Copilot",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Microsoft Ends Claude Code Licenses As It Shifts Developers To Copilot. Source: [Forbes, 01 Jun](https://www.forbes.com/sites/jonmarkman/2026/06/01/microsoft-ends-claude-code-licenses-as-it-pushes-copilot-cli/)."
+  },
+  {
+   "idx": 6,
+   "title": "Inside OpenAI's Decision to Combine Codex and ChatGPT",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Inside OpenAI's Decision to Combine Codex and ChatGPT. Source: [The Information, 01 Jun](https://www.theinformation.com/articles/inside-openais-decision-combine-codex-chatgpt)."
+  },
+  {
+   "idx": 7,
+   "title": "China's MiniMax Launches New Model as Open-Source AI Coding Battle Heats Up",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "China's MiniMax Launches New Model as Open-Source AI Coding Battle Heats Up. Source: [The Information, 01 Jun](https://www.theinformation.com/briefings/chinas-minimax-launches-new-model-open-source-ai-coding-battle-heats)."
+  },
+  {
+   "idx": 8,
+   "title": "Claude maker Anthropic files for IPO with the SEC",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Anthropic has confidentially filed a draft IPO registration with the US Securities and Exchange Commission (SEC). Source: [The Decoder, 01 Jun](https://the-decoder.com/claude-maker-anthropic-files-for-ipo-with-the-sec/)."
+  },
+  {
+   "idx": 9,
+   "title": "OpenAI frontier models and Codex are now available on AWS",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI frontier models and Codex are now available on AWS. Source: [openai.com, 01 Jun](https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws/)."
+  }
+ ]
+}

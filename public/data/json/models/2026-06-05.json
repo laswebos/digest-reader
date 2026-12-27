@@ -1,0 +1,139 @@
+{
+ "topic": "models",
+ "date": "2026-06-05",
+ "title": "AI models and offers digest — 05 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-05&topic=models",
+ "source": "/data/models/2026-06-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Florida's lawsuit against OpenAI and CEO Altman treats ChatGPT as a defective product and public nuisance",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Florida is the first US state to sue OpenAI and CEO Sam Altman personally over risks to minors, missing age checks, and inadequate safety investment. Source: [The Decoder, 05 Jun](https://the-decoder.com/floridas-lawsuit-against-openai-and-ceo-altman-treats-chatgpt-as-a-defective-product-and-public-nuisance/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Microsoft trained its MAI models on unlicensed web data despite promising \"enterprise grade, clean and commercially licensed data\"",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Microsoft sells its LLM training approach as different from other AI companies. It isn't. Source: [The Decoder, 05 Jun](https://the-decoder.com/microsoft-trained-its-mai-models-on-unlicensed-web-data-despite-promising-enterprise-grade-clean-and-commercially-licensed-data/)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Anthropic's Mythos model is reportedly powering NSA offensive cyber ops against China and Iran",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic has reportedly stationed about half a dozen engineers directly at the NSA to adapt its Mythos AI model for offensive cyber operations. Source: [The Decoder, 05 Jun](https://the-decoder.com/anthropics-mythos-model-is-reportedly-powering-nsa-offensive-cyber-ops-against-china-and-iran/)."
+  },
+  {
+   "idx": 3,
+   "title": "New models and updates > Anthropic says Claude now writes over 90% of its code and wants the world to have an AI pause button",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Anthropic is sharing internal data showing how much Claude is speeding up its own AI development: more than 80 percent of production code now comes from Claude, and engineers are shipping eight times as much code per day as in 2024. Source: [The Decoder, 05 Jun](https://the-decoder.com/anthropic-says-claude-now-writes-over-90-of-its-code-and-wants-the-world-to-have-an-ai-pause-button/)."
+  },
+  {
+   "idx": 4,
+   "title": "New models and updates > Model routing is a fix for AI overspending. That's a problem for OpenAI and Anthropic",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Model routing is a fix for AI overspending. That's a problem for OpenAI and Anthropic. Source: [CNBC, 05 Jun](https://www.cnbc.com/2026/06/05/model-routing-on-ai-is-a-problem-for-openai-and-anthropic.html)."
+  },
+  {
+   "idx": 5,
+   "title": "New models and updates > AI is designing OpenAI's next model in a sign of 'superintelligence': SoftBank's Masayoshi Son to CNBC",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "AI is designing OpenAI's next model in a sign of 'superintelligence': SoftBank's Masayoshi Son to CNBC. Source: [CNBC, 05 Jun](https://www.cnbc.com/2026/06/05/softbank-masayoshi-son-openai-model-super-intelligence.html)."
+  },
+  {
+   "idx": 6,
+   "title": "New models and updates > OpenAI says it will comply with Trump's order requiring AI model reviews before release",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI says it will comply with Trump's order requiring AI model reviews before release. Source: [CNBC, 05 Jun](https://www.cnbc.com/2026/06/05/openai-trump-ai-model-review-order.html)."
+  },
+  {
+   "idx": 7,
+   "title": "New models and updates > The Tech Download: Anthropic's IPO sets up first big test of AI boom valuations",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The Tech Download: Anthropic's IPO sets up first big test of AI boom valuations. Source: [CNBC, 05 Jun](https://www.cnbc.com/2026/06/05/tech-download-anthropic-ipo-ai-valuations.html)."
+  },
+  {
+   "idx": 8,
+   "title": "New models and updates > Huawei chips refine DeepSeek model in leap for China's AI self-reliance",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Huawei chips refine DeepSeek model in leap for China's AI self-reliance. Source: [South China Morning Post, 05 Jun (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.scmp.com%2Ftech%2Farticle%2F3356117%2Fhuawei-chips-refine-deepseek-model-major-leap-chinas-ai-self-reliance)."
+  },
+  {
+   "idx": 9,
+   "title": "New models and updates > Microsoft and OpenAI's relationship continues to crumble",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Microsoft and OpenAI's relationship continues to crumble. Source: [Yahoo Finance, 05 Jun](https://finance.yahoo.com/markets/article/microsoft-and-openais-relationship-continues-to-crumble-183330195.html)."
+  },
+  {
+   "idx": 10,
+   "title": "New models and updates > Anthropic says the world should have option to ‘pause' on AI",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic says the world should have option to ‘pause' on AI. Source: [The Guardian, 05 Jun](https://www.theguardian.com/technology/2026/jun/05/anthropic-urges-temporary-pause-on-ai-development-to-discuss-risks)."
+  },
+  {
+   "idx": 11,
+   "title": "New models and updates > These Stocks Are About to Cash In on Anthropic's Upcoming IPO",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "These Stocks Are About to Cash In on Anthropic's Upcoming IPO. Source: [Yahoo Finance, 05 Jun](https://finance.yahoo.com/markets/stocks/articles/stocks-cash-anthropics-upcoming-ipo-054500299.html)."
+  },
+  {
+   "idx": 12,
+   "title": "New models and updates > OpenAI and Anthropic's next lock-in play: Databases of coding intent",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI and Anthropic's next lock-in play: Databases of coding intent. Source: [Business Insider, 05 Jun](https://www.businessinsider.com/openai-anthropic-ai-coding-database-intent-samuel-colvin-pydantic-2026-6)."
+  }
+ ]
+}

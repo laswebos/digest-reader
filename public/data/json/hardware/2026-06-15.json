@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-06-15",
+ "title": "My hardware digest — 15 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-15&topic=hardware",
+ "source": "/data/hardware/2026-06-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > tinycore-redpill v1.3.0.4: and merged into a single Dual-DRM package, enabling Intel iGPU (up to",
+   "section": "Xpenology",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Release v1.3.0.4 of tinycore-redpill: and merged into a single Dual-DRM package, enabling Intel iGPU (up to GEN9.5/Coffee Lake Refresh). Source: [tinycore-redpill release, 15 Jun](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.3.0.4)."
+  }
+ ]
+}

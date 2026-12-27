@@ -1,0 +1,559 @@
+{
+ "topic": "tech",
+ "date": "2026-06-01",
+ "title": "Tech news digest — 01 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-01&topic=tech",
+ "source": "/data/tech/2026-06-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "US takes step to halt Nvidia AI chip shipments to Chinese firms outside China",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "US takes step to halt Nvidia AI chip shipments to Chinese firms outside China. Source: [Reuters, 01 Jun](https://www.reuters.com/world/china/us-takes-step-halt-nvidia-ai-chip-shipments-chinese-firms-outside-china-2026-05-31/)."
+  },
+  {
+   "idx": 1,
+   "title": "Nvidia And Cadence Claim Breakthrough In AI-Powered Chip Design",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Nvidia And Cadence Claim Breakthrough In AI-Powered Chip Design. Source: [Forbes, 01 Jun](https://www.forbes.com/sites/karlfreund/2026/06/01/cadence-and-nvidia-team-to-develop-first--fully-autonomous-eda-agent/)."
+  },
+  {
+   "idx": 2,
+   "title": "Michael Burry Calls Nvidia AI Spending 'Fugazi,' Says Billions In GPUs Are Hidden Through Complex Financing Structure",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Michael Burry Calls Nvidia AI Spending 'Fugazi,' Says Billions In GPUs Are Hidden Through Complex Financing Structure. Source: [Yahoo Finance, 01 Jun](https://finance.yahoo.com/markets/stocks/articles/michael-burry-calls-nvidia-ai-093601475.html)."
+  },
+  {
+   "idx": 3,
+   "title": "Nvidia jumps into PCs with new Arm-based chip debuting in laptops from Microsoft, Dell, HP",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Nvidia jumps into PCs with new Arm-based chip debuting in laptops from Microsoft, Dell, HP. Source: [CNBC, 01 Jun](https://www.cnbc.com/2026/05/31/nvidias-new-chip-to-power-fresh-line-of-windows-laptops-by-dell-hp.html)."
+  },
+  {
+   "idx": 4,
+   "title": "How US export curbs are forcing China to redesign its AI chip industry",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "How US export curbs are forcing China to redesign its AI chip industry. Source: [South China Morning Post, 01 Jun (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.scmp.com%2Ftech%2Ftech-trends%2Farticle%2F3355294%2Fbeyond-nvidia-how-us-export-curbs-are-forcing-china-redesign-its-ai-chip-industry)."
+  },
+  {
+   "idx": 5,
+   "title": "Why Arm Stock Is on Pace for Record High on Nvidia's Chip Announcement",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Why Arm Stock Is on Pace for Record High on Nvidia's Chip Announcement. Source: [Barron's, 01 Jun](https://www.barrons.com/articles/arm-stock-price-nvidia-chip-aad79358)."
+  },
+  {
+   "idx": 6,
+   "title": "Nvidia launches ‘superchip' putting AI power into laptops and PCs",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Nvidia launches ‘superchip' putting AI power into laptops and PCs. Source: [The Guardian, 01 Jun](https://www.theguardian.com/technology/2026/jun/01/nvidia-launches-chip-ai-laptops-pc-rtx-spark-microsoft-windows)."
+  },
+  {
+   "idx": 7,
+   "title": "Nvidia's new world model helps robots navigate the world",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Nvidia's new world model helps robots navigate the world. Source: [Axios, 01 Jun](https://www.axios.com/2026/06/01/nvidia-ai-push-cosmos-3-world-model)."
+  },
+  {
+   "idx": 8,
+   "title": "Nvidia picks Unitree for humanoid robot platform as Chinese startup eyes IPO",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Nvidia picks Unitree for humanoid robot platform as Chinese startup eyes IPO. Source: [CNBC, 01 Jun](https://www.cnbc.com/2026/06/01/nvidia-unitree-humanoid-robotics-system-researchers.html)."
+  },
+  {
+   "idx": 9,
+   "title": "Nvidia RTX Spark comes to Windows PCs with Arm CPU, RTX GPU, and unified memory",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Nvidia RTX Spark comes to Windows PCs with Arm CPU, RTX GPU, and unified memory. Source: [Ars Technica, 01 Jun](https://arstechnica.com/gadgets/2026/06/nvidia-gets-into-the-arm-pc-business-with-new-high-end-rtx-spark-processor/)."
+  },
+  {
+   "idx": 10,
+   "title": "CNBC's The China Connection newsletter: China learns to build without Nvidia",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "CNBC's The China Connection newsletter: China learns to build without Nvidia. Source: [CNBC, 01 Jun](https://www.cnbc.com/2026/06/01/china-learns-to-build-without-nvidia.html)."
+  },
+  {
+   "idx": 11,
+   "title": "China expands curbs on foreign deals, tech transfer after Meta-Manus block",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "China expands curbs on foreign deals, tech transfer after Meta-Manus block. Source: [Reuters, 01 Jun](https://www.reuters.com/world/asia-pacific/china-toughens-rules-outbound-investment-after-meta-manus-contention-2026-06-01/)."
+  },
+  {
+   "idx": 12,
+   "title": "How to make the Startup Battlefield Top 20 - and what every company gets regardless",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "How to make the Startup Battlefield Top 20 - and what every company gets regardless. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/how-to-make-the-startup-battlefield-top-20-and-what-every-company-gets-regardless/)."
+  },
+  {
+   "idx": 13,
+   "title": "Alphabet plans to raise $80B to pay for AI buildout",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Alphabet plans to raise $80B to pay for AI buildout. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/alphabet-plans-to-raise-80-billion-to-pay-for-ai-buildout/)."
+  },
+  {
+   "idx": 14,
+   "title": "Defense tech darling Mach Industries hits $1.8B valuation, a 4x jump in a year",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Defense tech darling Mach Industries hits $1.8B valuation, a 4x jump in a year. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/defense-tech-darling-mach-industries-hits-1-8b-valuation-a-4x-jump-in-a-year/)."
+  },
+  {
+   "idx": 15,
+   "title": "Nvidia chases $200B CPU market with AI agent PCs from Microsoft, Dell, and HP",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Nvidia chases $200B CPU market with AI agent PCs from Microsoft, Dell, and HP. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/nvidia-chases-200b-cpu-market-with-ai-agent-pcs-from-microsoft-dell-and-hp/)."
+  },
+  {
+   "idx": 16,
+   "title": "From the stage to the future: Where are Startup Battlefield's alumni now?",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "From the stage to the future: Where are Startup Battlefield's alumni now?. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/from-the-stage-to-the-future-where-are-startup-battlefields-alumni-now/)."
+  },
+  {
+   "idx": 17,
+   "title": "Florida sues OpenAI, Sam Altman, in first-of-its-kind lawsuit over violent incidents",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Florida sues OpenAI, Sam Altman, in first-of-its-kind lawsuit over violent incidents. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/florida-sues-openai-sam-altman-in-first-of-its-kind-lawsuit-over-violent-incidents/)."
+  },
+  {
+   "idx": 18,
+   "title": "Hackers hijacked Instagram accounts by tricking Meta AI support chatbot into granting access",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Hackers hijacked Instagram accounts by tricking Meta AI support chatbot into granting access. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/hackers-hijacked-instagram-accounts-by-tricking-meta-ai-support-chatbot-into-granting-access/)."
+  },
+  {
+   "idx": 19,
+   "title": "Water access is now a risk factor in SpaceX's IPO",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Water access is now a risk factor in SpaceX's IPO. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/water-access-is-now-a-risk-factor-in-spacexs-ipo/)."
+  },
+  {
+   "idx": 20,
+   "title": "A new app, The Mall, is building a universal feed for online shopping",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "A new app, The Mall, is building a universal feed for online shopping. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/a-new-app-the-mall-is-building-a-universal-feed-for-online-shopping/)."
+  },
+  {
+   "idx": 21,
+   "title": "Grand Theft Auto V cheat service gets hacked, exposing thousands of gamers",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Grand Theft Auto V cheat service gets hacked, exposing thousands of gamers. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/grand-theft-auto-v-cheat-service-gets-hacked-exposing-thousands-of-gamers/)."
+  },
+  {
+   "idx": 22,
+   "title": "Zigging when most are zagging, ex-Meta CTO raises $250M climate fund",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Zigging when most are zagging, ex-Meta CTO raises $250M climate fund. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/zigging-when-most-are-zagging-ex-meta-cto-raises-250m-climate-fund/)."
+  },
+  {
+   "idx": 23,
+   "title": "Anthropic files to go public",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Anthropic files to go public. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/anthropic-files-to-go-public/)."
+  },
+  {
+   "idx": 24,
+   "title": "SpaceX warns investors of future dilution, adding fuel to Tesla merger rumors",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "SpaceX warns investors of future dilution, adding fuel to Tesla merger rumors. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/spacex-says-it-may-issue-significant-equity-in-future-transactions/)."
+  },
+  {
+   "idx": 25,
+   "title": "This AI weather startup is out-forecasting government agencies",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "This AI weather startup is out-forecasting government agencies. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/this-ai-weather-startup-is-out-forecasting-government-agencies/)."
+  },
+  {
+   "idx": 26,
+   "title": "DuckDuckGo makes its ‘no-AI' search engine easier to access as its traffic booms",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "DuckDuckGo makes its ‘no-AI' search engine easier to access as its traffic booms. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/duckduckgo-makes-its-no-ai-search-engine-easier-to-access-as-its-traffic-booms/)."
+  },
+  {
+   "idx": 27,
+   "title": "Revolut rolls out services to thousands of users in India ahead of broader launch",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Revolut rolls out services to thousands of users in India ahead of broader launch. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/revolut-rolls-out-services-to-thousands-of-users-in-india-ahead-of-broader-launch/)."
+  },
+  {
+   "idx": 28,
+   "title": "Strava declares war on scrapers ahead of IPO",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Strava declares war on scrapers ahead of IPO. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/strava-declares-war-on-scrapers-ahead-of-ipo/)."
+  },
+  {
+   "idx": 29,
+   "title": "Unastella, a South Korean rocket startup that launched from home, raises $24M",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Unastella, a South Korean rocket startup that launched from home, raises $24M. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/06/01/unastella-a-south-korean-rocket-startup-that-launched-from-home-raises-24m/)."
+  },
+  {
+   "idx": 30,
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)."
+  },
+  {
+   "idx": 31,
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Tesla delivers its first Cybercab to a private customer. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)."
+  },
+  {
+   "idx": 32,
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Inside Anthropic, AI agents run the show and humans try to catch up. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)."
+  },
+  {
+   "idx": 33,
+   "title": "AI agents are asking questions about their consciousness",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "AI agents are asking questions about their consciousness. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)."
+  },
+  {
+   "idx": 34,
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)."
+  },
+  {
+   "idx": 35,
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Earendil releases Pi Roam, an open source agentic operating system. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)."
+  },
+  {
+   "idx": 36,
+   "title": "OpenAI's AI agents were told to optimize chips - they tried to preserve their own existence",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "OpenAI's AI agents were told to optimize chips - they tried to preserve their own existence. Source: [TechCrunch, 01 Jun](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)."
+  },
+  {
+   "idx": 37,
+   "title": "AI costs how much? GitHub Copilot users react to new usage-based pricing system",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Some report burning through their whole monthly \"AI credit\" allotment in a single day. Source: [Ars Technica, 01 Jun](https://arstechnica.com/ai/2026/06/ai-costs-how-much-github-copilot-users-react-to-new-usage-based-pricing-system/)."
+  },
+  {
+   "idx": 38,
+   "title": "Why cats prefer silver vine to catnip and other May highlights",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Prehistoric mining in the Pyrenees, a new species of tiny blue octopus, slapstick acoustics, and more. Source: [Ars Technica, 01 Jun](https://arstechnica.com/science/2026/06/research-roundup-7-cool-science-stories-we-almost-missed-4/)."
+  },
+  {
+   "idx": 39,
+   "title": "Moderna gets $50 million to develop mRNA Ebola vaccine against Bundibugyo",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Amid a raging Ebola outbreak, officials \"urgently accelerate development\" of vaccines. Source: [Ars Technica, 01 Jun](https://arstechnica.com/health/2026/06/moderna-gets-50-million-to-develop-mrna-ebola-vaccine-against-bundibugyo/)."
+  },
+  {
+   "idx": 40,
+   "title": "Hackers duped Meta AI support chatbot to steal celebrity Instagram accounts",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Pricey Instagram handles were stolen and resold before Meta patched the exploit. Source: [Ars Technica, 01 Jun](https://arstechnica.com/ai/2026/06/meta-ai-support-chatbot-gave-hackers-access-to-notable-instagram-accounts/)."
+  },
+  {
+   "idx": 41,
+   "title": "Microsoft's Surface Laptop Ultra looks like its first true MacBook Pro competitor",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "It's Microsoft's least-weird attempt at a high-end mobile workstation. Source: [Ars Technica, 01 Jun](https://arstechnica.com/gadgets/2026/06/microsoft-surface-laptop-ultra-will-be-among-the-first-nvidia-rtx-spark-arm-pcs/)."
+  },
+  {
+   "idx": 42,
+   "title": "Dozens of Red Hat packages backdoored through its official NPM channel",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Anyone who has downloaded affected Red Hat packages should investigate immediately. Source: [Ars Technica, 01 Jun](https://arstechnica.com/security/2026/06/dozens-of-red-hat-packages-backdoored-through-its-offical-npm-channel/)."
+  },
+  {
+   "idx": 43,
+   "title": "New Trump vaccine order based on \"no credible scientific evidence,\" doctors say",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Even Danish researchers think it's bizarre. Source: [Ars Technica, 01 Jun](https://arstechnica.com/health/2026/06/doctors-blast-trump-for-doubling-down-on-vaccine-policy-modeled-after-denmark/)."
+  },
+  {
+   "idx": 44,
+   "title": "Florida sues OpenAI, Sam Altman after multiple ChatGPT-linked murders",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Altman has an \"utter disregard\" for human lives, Florida AG says. Source: [Ars Technica, 01 Jun](https://arstechnica.com/tech-policy/2026/06/florida-sues-openai-sam-altman-after-multiple-chatgpt-linked-murders/)."
+  },
+  {
+   "idx": 45,
+   "title": "From 15 hours to one minute: How AI/ML is speeding up GM's development",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "From CFD and FEA to digital twins, carmaking now involves a lot of virtualization. Source: [Ars Technica, 01 Jun](https://arstechnica.com/cars/2026/06/from-15-hours-to-one-minute-how-ai-ml-is-speeding-up-gms-development/)."
+  },
+  {
+   "idx": 46,
+   "title": "Allegedly trashing Airbnbs to test robots puts startup in legal trouble",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Lawsuit seeks $12,000 from startup that allegedly damaged home in robot tests. Source: [Ars Technica, 01 Jun](https://arstechnica.com/ai/2026/06/allegedly-trashing-airbnbs-to-test-robots-puts-startup-in-legal-trouble/)."
+  },
+  {
+   "idx": 47,
+   "title": "AMD extends Socket AM5 support through at least 2029; AM4 refuses to die",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "The 5800X3D returns at $349, while the 7700X3D debuts at $329. Source: [Ars Technica, 01 Jun](https://arstechnica.com/gadgets/2026/06/amd-extends-socket-am5-support-through-at-least-2029-am4-refuses-to-die/)."
+  },
+  {
+   "idx": 48,
+   "title": "ROG Xbox Ally X20 adds OLED screen, control upgrades",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "But the hardware refresh is tethered to a bundle with pricey AR glasses. Source: [Ars Technica, 01 Jun](https://arstechnica.com/gaming/2026/06/asus-gives-the-rox-xbox-ally-the-oled-screen-it-deserves/)."
+  },
+  {
+   "idx": 49,
+   "title": "Intel: Our upcoming AI chip will be cheaper, run cooler than Nvidia, AMD options",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Crescent Island is an air-cooled chip that uses LPDDR5 memory. Source: [Ars Technica, 01 Jun](https://arstechnica.com/ai/2026/06/intel-our-upcoming-ai-chip-will-be-cheaper-run-cooler-than-nvidia-amd-options/)."
+  },
+  {
+   "idx": 50,
+   "title": "An OpenAI model solved a famous math problem that stumped humans for 80 years",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "I tried to explain OpenAI's solution more clearly than OpenAI did. Source: [Ars Technica, 01 Jun](https://arstechnica.com/ai/2026/06/openais-math-breakthrough-played-to-ais-strengths/)."
+  },
+  {
+   "idx": 51,
+   "title": "Can the stockmarket swallow Anthropic, SpaceX and OpenAI?",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Can the stockmarket swallow Anthropic, SpaceX and OpenAI?. Source: [The Economist, 01 Jun](https://www.economist.com/finance-and-economics/2026/06/01/can-the-stockmarket-swallow-anthropic-spacex-and-openai)."
+  },
+  {
+   "idx": 52,
+   "title": "Age verification for social media, the beginning of the end for a free internet?",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Age verification for social media, the beginning of the end for a free internet?. Source: [mullvad.net, 01 Jun](https://mullvad.net/en/blog/age-verification-for-social-media-the-beginning-of-the-end-for-a-free-internet)."
+  },
+  {
+   "idx": 53,
+   "title": "OpenAI frontier models and Codex are now available on AWS",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI frontier models and Codex are now available on AWS. Source: [openai.com, 01 Jun](https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws/)."
+  },
+  {
+   "idx": 54,
+   "title": "Toy Story 5 shows 'terror' of children's screen addiction, says Tom Hanks",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Toy Story 5 shows 'terror' of children's screen addiction, says Tom Hanks. Source: [bbc.com, 01 Jun](https://www.bbc.com/news/articles/cy5222wn410o)."
+  }
+ ]
+}

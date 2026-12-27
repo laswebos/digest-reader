@@ -1,0 +1,119 @@
+{
+ "topic": "ai",
+ "date": "2026-06-28",
+ "title": "AI coding digest — 28 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-28&topic=ai",
+ "source": "/data/ai/2026-06-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Cline 4.0.1: Roll the stable VS Code extension back to the pre-SDK-migration codebase to",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 4.0.1 of Cline: Roll the stable VS Code extension back to the pre-SDK-migration codebase to resolve regressions reported in 4.0.0. This release ships the 3.89.2 extension code under a. Source: [Cline release, 28 Jun](https://github.com/cline/cline/releases/tag/v4.0.1)."
+  },
+  {
+   "idx": 1,
+   "title": "Gemini CLI 0.51.0-nightly.20260628.gae0a3aa7b: fix(security): enforce case-insensitive sensitive path blocklist and vscode",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.51.0-nightly.20260628.gae0a3aa7b of Gemini CLI adds this change: fix(security): enforce case-insensitive sensitive path blocklist and vscode hitl by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/27966. Source: [Gemini CLI release, 28 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.51.0-nightly.20260628.gae0a3aa7b)."
+  },
+  {
+   "idx": 2,
+   "title": "SpaceX's $60 Billion Cursor Acquisition Changes Everything. Here's Why",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "SpaceX's $60 Billion Cursor Acquisition Changes Everything. Here's Why.. Source: [Yahoo Finance, 28 Jun](https://finance.yahoo.com/markets/stocks/articles/spacexs-60-billion-cursor-acquisition-114100335.html)."
+  },
+  {
+   "idx": 3,
+   "title": "AI writes a lot of software. Now, human code review is starting to disappear",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "AI writes a lot of software. Now, human code review is starting to disappear.. Source: [Business Insider, 28 Jun](https://www.businessinsider.com/ai-coding-agents-cursor-human-review-2026-6)."
+  },
+  {
+   "idx": 4,
+   "title": "Internal Docs Show Meta Putting Limits on Claude and Codex, Fearing Distillation",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Internal Docs Show Meta Putting Limits on Claude and Codex, Fearing Distillation. Source: [The Information, 28 Jun](https://www.theinformation.com/articles/internal-docs-show-meta-putting-limits-claude-codex-fearing-distillation)."
+  },
+  {
+   "idx": 5,
+   "title": "OpenAI's head of Codex says AI still can't get creative design right: 'Give it up for the human brain'",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI's head of Codex says AI still can't get creative design right: 'Give it up for the human brain'. Source: [Business Insider, 28 Jun](https://www.businessinsider.com/ai-design-limits-openai-andrew-ambrosino-codex-dylan-field-2026-6)."
+  },
+  {
+   "idx": 6,
+   "title": "OpenAI is teasing new hardware… for Codex",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI is teasing new hardware… for Codex. Source: [The Verge, 28 Jun](https://www.theverge.com/ai-artificial-intelligence/959174/openai-codex-hardware-work-louder)."
+  },
+  {
+   "idx": 7,
+   "title": "The 5 job archetypes of the future, according to Claude Code's creator",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The 5 job archetypes of the future, according to Claude Code's creator. Source: [Business Insider, 28 Jun](https://www.businessinsider.com/job-archetypes-ai-claude-codes-boris-cherny-2026-6)."
+  },
+  {
+   "idx": 8,
+   "title": "Can you vibe code an entire search engine? This ex-Googler tried",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Can you vibe code an entire search engine? This ex-Googler tried.. Source: [Business Insider, 28 Jun](https://www.businessinsider.com/former-googler-vibe-code-search-engine-2026-6)."
+  },
+  {
+   "idx": 9,
+   "title": "Elon Musk says SpaceX is putting top Starship and Starlink engineers to work on Grok",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Elon Musk says SpaceX is putting top Starship and Starlink engineers to work on Grok. Source: [Business Insider, 28 Jun](https://www.businessinsider.com/grok-4-5-starship-starlink-engineers-elon-musk-ai-cursor-2026-6)."
+  },
+  {
+   "idx": 10,
+   "title": "Vibe coding is being called the greatest unlock for non-techies. These 9 startups are raising billions",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Vibe coding is being called the greatest unlock for non-techies. These 9 startups are raising billions.. Source: [Business Insider, 28 Jun](https://www.businessinsider.com/startups-raising-billions-vibe-coding-boom-cursor-lovable-replit-emergent-2026-3)."
+  }
+ ]
+}

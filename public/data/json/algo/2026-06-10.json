@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-06-10",
+ "title": "Algo trading digest — 10 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-10&topic=algo",
+ "source": "/data/algo/2026-06-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Scenario Generation for Time Series and Curves: A Comparison of Nonparametric and Semiparametric Bootstrap",
+   "section": "Research and strategy ideas",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Generating stochastic trajectories for asset classes is an increasingly relevant task in quantitative finance. Source: [arXiv, 10 Jun](https://arxiv.org/abs/2606.11859)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Composite likelihood inference of fractional Gaussian processes with sequentially optimal subset selection",
+   "section": "Research and strategy ideas",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "The composite likelihood method reduces the computational cost of parameter estimation in time series by considering several subsets of observations instead of all observations at once. Source: [arXiv, 10 Jun](https://arxiv.org/abs/2606.11962)."
+  },
+  {
+   "idx": 2,
+   "title": "Research and strategy ideas > The Mathematics of Heuristic Portfolio Optimization (HPO)",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Practitioners allocate capital with forecast-light rules such as equal weight, inverse volatility, risk parity, HRP, and return-adjusted HRP (RA-HRP). Source: [arXiv, 10 Jun](https://arxiv.org/abs/2606.12612)."
+  },
+  {
+   "idx": 3,
+   "title": "Open-source crypto algo projects > ccxt 4.5.57: chore: enable automatic release by @carlosmiei in",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 4.5.57 of ccxt: chore: enable automatic release by @carlosmiei in https://github.com/ccxt/ccxt/pull/28710. Source: [ccxt release, 10 Jun](https://github.com/ccxt/ccxt/releases/tag/v4.5.57)."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "topic": "ai",
+ "date": "2026-06-21",
+ "title": "AI coding digest — 21 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-21&topic=ai",
+ "source": "/data/ai/2026-06-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenCode 1.17.9: Honor configured agent step limits by forcing a final text response instead of",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 1.17.9 of OpenCode: Honor configured agent step limits by forcing a final text response instead of failing mid-run. Source: [OpenCode release, 21 Jun](https://github.com/anomalyco/opencode/releases/tag/v1.17.9)."
+  },
+  {
+   "idx": 1,
+   "title": "SpaceX Is Buying Cursor for $60 Billion. What That Means for SPCX Stock",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "SpaceX Is Buying Cursor for $60 Billion. What That Means for SPCX Stock.. Source: [Yahoo Finance, 21 Jun](https://finance.yahoo.com/markets/stocks/articles/spacex-buying-cursor-60-billion-131502409.html)."
+  },
+  {
+   "idx": 2,
+   "title": "Anthropic's engineering leader says Claude Code is making programmers lonelier",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Anthropic's engineering leader says Claude Code is making programmers lonelier. Source: [Business Insider, 21 Jun](https://www.businessinsider.com/anthropic-claude-code-ai-engineering-loneliness-fiona-fung)."
+  },
+  {
+   "idx": 3,
+   "title": "Software engineers are facing an 'identity crisis bordering on depression,' Menlo Ventures partner says",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Software engineers are facing an 'identity crisis bordering on depression,' Menlo Ventures partner says. Source: [Business Insider, 21 Jun](https://www.businessinsider.com/software-engineers-face-an-ai-identity-crisis-vc-partner-says-2026-6)."
+  },
+  {
+   "idx": 4,
+   "title": "Show HN: Recall - Local project memory for Claude Code",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Show HN: Recall - Local project memory for Claude Code. Source: [GitHub, 21 Jun](https://github.com/raiyanyahya/recall)."
+  }
+ ]
+}

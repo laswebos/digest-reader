@@ -1,0 +1,49 @@
+{
+ "topic": "models",
+ "date": "2026-06-06",
+ "title": "AI models and offers digest — 06 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-06&topic=models",
+ "source": "/data/models/2026-06-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Elon Musk's xAI reportedly trained its coding models on Claude outputs for months before getting cut off",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Elon Musk's xAI used Anthropic's Claude to train its own coding models for months and kept going even after Anthropic cut off access, using private accounts and the Blackbox AI service. Source: [The Decoder, 06 Jun](https://the-decoder.com/elon-musks-xai-reportedly-trained-its-coding-models-on-claude-outputs-for-months-before-getting-cut-off/)."
+  },
+  {
+   "idx": 1,
+   "title": "Discounts and price comparisons > 4 AI Models Predicted XRP's 2026 Price - Here's the Wildest One",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "4 AI Models Predicted XRP's 2026 Price - Here's the Wildest One. Source: [Yahoo Finance, 06 Jun](https://finance.yahoo.com/markets/crypto/articles/4-ai-models-predicted-xrps-120215985.html)."
+  },
+  {
+   "idx": 2,
+   "title": "Open and uncensored models, third-party gateways > New open-source voice model listens nonstop and decides every 0.4 seconds whether to speak or stay silent",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Unlike GPT-4o or Qwen3.5-Omni, Audio Interaction doesn't wait for a recording to end: it translates, transcribes, chats, and picks up everyday noises like coughing in a single stream. Source: [The Decoder, 06 Jun](https://the-decoder.com/new-open-source-voice-model-listens-nonstop-and-decides-every-0-4-seconds-whether-to-speak-or-stay-silent/)."
+  },
+  {
+   "idx": 3,
+   "title": "Open and uncensored models, third-party gateways > Qwen3.7-Plus is Alibaba's bid to turn multimodal AI into a full-blown autonomous agent",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Alibaba's Qwen team has released Qwen3.7-Plus, a multimodal agent model that combines visual perception, GUI operation, and coding in a single agent loop. Source: [The Decoder, 06 Jun](https://the-decoder.com/qwen3-7-plus-is-alibabas-bid-to-turn-multimodal-ai-into-a-full-blown-autonomous-agent/)."
+  }
+ ]
+}

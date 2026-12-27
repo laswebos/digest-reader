@@ -1,0 +1,79 @@
+{
+ "topic": "ht",
+ "date": "2026-06-09",
+ "title": "HT project digest — 09 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-09&topic=ht",
+ "source": "/data/ht/2026-06-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-06-09)",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-06-09). Source: [Binance, 09 Jun](https://www.binance.com/en/support/announcement/f598c7bb87d74b8c995b9f67bf210be1)."
+  },
+  {
+   "idx": 1,
+   "title": "Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-06-10 & 2026-06-12)",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-06-10 & 2026-06-12). Source: [Binance, 09 Jun](https://www.binance.com/en/support/announcement/3d7ade5e0521477cbe75ca92a913c211)."
+  },
+  {
+   "idx": 2,
+   "title": "Update on the Collateral Ratio Under Portfolio Margin and the Leverage & Margin Tiers of USDⓈ-M Perpetual Contracts (2026-06-12)",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Update on the Collateral Ratio Under Portfolio Margin and the Leverage & Margin Tiers of USDⓈ-M Perpetual Contracts (2026-06-12). Source: [Binance, 09 Jun](https://www.binance.com/en/support/announcement/4d11138559ff4598b60965c479517934)."
+  },
+  {
+   "idx": 3,
+   "title": "Notice of Removal of Spot Trading Pairs",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Notice of Removal of Spot Trading Pairs. Source: [Binance, 09 Jun](https://www.binance.com/en/support/announcement/b150e2ec801b4be1addd89533b8f6217)."
+  },
+  {
+   "idx": 4,
+   "title": "Set MMP [UPDATE] Add new optional request parameter vegaLimit (vega limit, default: 500000 )",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Set MMP [UPDATE] Add new optional request parameter vegaLimit (vega limit, default: 500000 ). Source: [Bybit V5 changelog, 09 Jun](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 5,
+   "title": "Get MMP State [UPDATE] Add new response field vegaLimit",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Get MMP State [UPDATE] Add new response field vegaLimit. Source: [Bybit V5 changelog, 09 Jun](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 6,
+   "title": "Reset MMP [UPDATE] vegaLimit will also be reset to 0 upon reset",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Reset MMP [UPDATE] vegaLimit will also be reset to 0 upon reset. Source: [Bybit V5 changelog, 09 Jun](https://bybit-exchange.github.io/docs/changelog/v5)."
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "topic": "models",
+ "date": "2026-06-22",
+ "title": "AI models and offers digest — 22 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-22&topic=models",
+ "source": "/data/models/2026-06-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Google makes Interactions API the default interface for Gemini models and agents",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google Deepmind has made the Interactions API the default interface for Gemini models and agents. Source: [The Decoder, 22 Jun](https://the-decoder.com/google-makes-interactions-api-the-default-interface-for-gemini-models-and-agents/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Samsung rolls out ChatGPT Enterprise and Codex to employees in South Korea",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Samsung Electronics is deploying ChatGPT Enterprise and Codex to all employees in South Korea and everyone in its Device eXperience (DX) division worldwide. Source: [The Decoder, 22 Jun](https://the-decoder.com/samsung-rolls-out-chatgpt-enterprise-and-codex-to-employees-in-south-korea/)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > An AI startup is suing the US government for taking away Anthropic's new model",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "An AI startup is suing the US government for taking away Anthropic's new model. Source: [Business Insider, 22 Jun](https://www.businessinsider.com/legion-ai-startup-suing-us-government-new-anthropic-model-fable5-2026-6)."
+  },
+  {
+   "idx": 3,
+   "title": "New models and updates > AI models capable of devastating attacks on governments and business months away, rare Five Eyes statement warns",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "AI models capable of devastating attacks on governments and business months away, rare Five Eyes statement warns. Source: [The Guardian, 22 Jun](https://www.theguardian.com/technology/2026/jun/22/anthropic-claude-fable-ai-model-artificial-intelligence-national-security)."
+  },
+  {
+   "idx": 4,
+   "title": "New models and updates > How AI Customers Are Lowering Their Anthropic and OpenAI Bills",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "How AI Customers Are Lowering Their Anthropic and OpenAI Bills. Source: [The Information, 22 Jun](https://www.theinformation.com/articles/ai-customers-lowering-anthropic-openai-bills)."
+  },
+  {
+   "idx": 5,
+   "title": "New models and updates > DeepSeek's Harness team rushes to join the global AI agent race",
+   "section": "New models and updates",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "DeepSeek's Harness team rushes to join the global AI agent race. Source: [South China Morning Post, 22 Jun (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.scmp.com%2Ftech%2Fbig-tech%2Farticle%2F3358077%2Fdeepseeks-harness-team-races-recruit-talent-booming-ai-agent-market)."
+  },
+  {
+   "idx": 6,
+   "title": "Discounts and price comparisons > Anthropic and Micron want to co-design AI memory architecture",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Micron is investing in Anthropic's Series H round and getting a multi-year deal to supply memory for Claude's infrastructure. Source: [The Decoder, 22 Jun](https://the-decoder.com/anthropic-and-micron-want-to-co-design-ai-memory-architecture/)."
+  },
+  {
+   "idx": 7,
+   "title": "Discounts and price comparisons > Getty Images strikes multi-year deal to put licensed photos in ChatGPT search",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Getty Images has entered into a multi-year licensing agreement with OpenAI. Source: [The Decoder, 22 Jun](https://the-decoder.com/getty-images-strikes-multi-year-deal-to-put-licensed-photos-in-chatgpt-search/)."
+  },
+  {
+   "idx": 8,
+   "title": "Open and uncensored models, third-party gateways > OpenAI Launches Full-Scale Effort to Patch Open-Source Bugs as It Takes on Anthropic's Mythos",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "OpenAI Launches Full-Scale Effort to Patch Open-Source Bugs as It Takes on Anthropic's Mythos. Source: [WIRED, 22 Jun](https://www.wired.com/story/openai-launches-full-scale-effort-to-patch-open-source-bugs-as-it-takes-on-anthropics-mythos/)."
+  }
+ ]
+}

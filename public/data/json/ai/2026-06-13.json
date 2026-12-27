@@ -1,0 +1,89 @@
+{
+ "topic": "ai",
+ "date": "2026-06-13",
+ "title": "AI coding digest — 13 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-13&topic=ai",
+ "source": "/data/ai/2026-06-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.177 released",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.177 of Claude Code is out. Source: [Claude Code release, 13 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.177)."
+  },
+  {
+   "idx": 1,
+   "title": "Gemini CLI 0.48.0-nightly.20260613.g9e5599c32: fix(core): implement atomic update in MCP tool discovery by @luisfelipe-alt in",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.48.0-nightly.20260613.g9e5599c32 of Gemini CLI adds this change: fix(core): implement atomic update in MCP tool discovery by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/27619. Source: [Gemini CLI release, 13 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.48.0-nightly.20260613.g9e5599c32)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenCode 1.17.5: Added external browser OAuth for the Snowflake Cortex provider (@santigc6)",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 1.17.5 of OpenCode adds this change: Added external browser OAuth for the Snowflake Cortex provider (@santigc6). Source: [OpenCode release, 13 Jun](https://github.com/anomalyco/opencode/releases/tag/v1.17.5)."
+  },
+  {
+   "idx": 3,
+   "title": "OpenCode 1.17.6: Improved MCP server compatibility by declaring OpenCode's supported client",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 1.17.6 of OpenCode: Improved MCP server compatibility by declaring OpenCode's supported client capabilities. Source: [OpenCode release, 13 Jun](https://github.com/anomalyco/opencode/releases/tag/v1.17.6)."
+  },
+  {
+   "idx": 4,
+   "title": "OpenAI Buys Ona To Run Codex Agents Inside Enterprise Clouds",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI Buys Ona To Run Codex Agents Inside Enterprise Clouds. Source: [Forbes, 13 Jun](https://www.forbes.com/sites/janakirammsv/2026/06/13/openai-buys-ona-to-run-codex-agents-inside-enterprise-clouds/)."
+  },
+  {
+   "idx": 5,
+   "title": "Claude Fable 5 outpaces GPT-5.5 by 13 points on FrontierMath's toughest problems",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Anthropic's Claude Fable 5 hits 88 percent accuracy on the hardest FrontierMath tier, a massive jump from Opus 4.5, which sat below 10 percent in early 2026. Source: [The Decoder, 13 Jun](https://the-decoder.com/claude-fable-5-outpaces-gpt-5-5-by-13-points-on-frontiermaths-toughest-problems/)."
+  },
+  {
+   "idx": 6,
+   "title": "Open model Kimi K2.7 Code undercuts GPT-5.5 and Claude by up to 12x on price per token",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Moonshot AI has released Kimi K2.7 Code, an open-weights model with one trillion parameters built for programming. Source: [The Decoder, 13 Jun](https://the-decoder.com/moonshots-open-model-kimi-k2-7-code-undercuts-gpt-5-5-and-claude-by-up-to-12x-on-price-per-token/)."
+  },
+  {
+   "idx": 7,
+   "title": "US government forces Anthropic to disable Claude Fable 5 and Mythos 5 for all customers worldwide",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The US government has ordered Anthropic to shut down global access to Fable 5 and Mythos 5, citing alleged jailbreak risks. Source: [The Decoder, 13 Jun](https://the-decoder.com/us-government-forces-anthropic-to-disable-claude-fable-5-and-mythos-5-for-all-customers-worldwide/)."
+  }
+ ]
+}

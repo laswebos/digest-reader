@@ -1,0 +1,139 @@
+{
+ "topic": "ai",
+ "date": "2026-06-16",
+ "title": "AI coding digest — 16 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-16&topic=ai",
+ "source": "/data/ai/2026-06-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.179: Fixed mid-stream connection drops: partial responses are now preserved instead",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Release 2.1.179 of Claude Code adds this change: Fixed mid-stream connection drops: partial responses are now preserved instead of showing a raw error, and the spinner no longer gets stuck at \"running tool\". Source: [Claude Code release, 16 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.179)."
+  },
+  {
+   "idx": 1,
+   "title": "SpaceX to acquire the AI coding startup Cursor for $60 billion",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "SpaceX to acquire the AI coding startup Cursor for $60 billion. Source: [CNBC, 16 Jun](https://www.cnbc.com/2026/06/16/spacex-spcx-cursor-acquisition-ipo.html)."
+  },
+  {
+   "idx": 2,
+   "title": "SpaceX to acquire Cursor for $60B in stock, days after blockbuster IPO",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "SpaceX to acquire Cursor for $60B in stock, days after blockbuster IPO. Source: [TechCrunch, 16 Jun](https://techcrunch.com/2026/06/16/spacex-to-acquire-cursor-for-60b-in-stock-days-after-blockbuster-ipo/)."
+  },
+  {
+   "idx": 3,
+   "title": "SpaceX Buys Cursor In Largest Startup Acquisition Ever At $60 Billion",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "SpaceX Buys Cursor In Largest Startup Acquisition Ever At $60 Billion. Source: [Forbes, 16 Jun](https://www.forbes.com/sites/sandycarter/2026/06/16/spacex-buys-cursor-in-largest-startup-acquisition-ever-at-60-billion/)."
+  },
+  {
+   "idx": 4,
+   "title": "SpaceX's $60 Billion Cursor Acquisition Doubles 20-Something Cofounders' Net Worths",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "SpaceX's $60 Billion Cursor Acquisition Doubles 20-Something Cofounders' Net Worths. Source: [Forbes, 16 Jun](https://www.forbes.com/sites/rashishrivastava/2026/06/16/spacexs-60-billion-cursor-acquisition-double-20-something-cofounders-net-worths/)."
+  },
+  {
+   "idx": 5,
+   "title": "Elon's super currency: SpaceX' surging stock paid for the $60 billion Cursor acquisition in just a few hours of trading",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Elon's super currency: SpaceX' surging stock paid for the $60 billion Cursor acquisition in just a few hours of trading. Source: [Fortune, 16 Jun](https://fortune.com/2026/06/16/elon-musk-spacex-ipo-ai-coding-startup-cursor-acquisition/)."
+  },
+  {
+   "idx": 6,
+   "title": "SpaceX Strikes Deal To Buy Cursor For $60 Billion",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "SpaceX Strikes Deal To Buy Cursor For $60 Billion. Source: [Forbes, 16 Jun](https://www.forbes.com/sites/siladityaray/2026/06/16/spacex-will-buy-ai-coding-firm-cursor-for-60-billion/)."
+  },
+  {
+   "idx": 7,
+   "title": "With Cursor deal, SpaceX aims to become an AI contender",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "With Cursor deal, SpaceX aims to become an AI contender. Source: [Yahoo Finance, 16 Jun](https://finance.yahoo.com/technology/article/with-cursor-deal-spacex-aims-to-become-an-ai-contender-161048460.html)."
+  },
+  {
+   "idx": 8,
+   "title": "Cursor's 25-year-old CEO is a former Google intern who just cemented a $60 billion deal with SpaceX",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Cursor's 25-year-old CEO is a former Google intern who just cemented a $60 billion deal with SpaceX. Source: [Fortune, 16 Jun](https://fortune.com/article/who-is-michael-truell-cursor-ceo-spacex-acquisition/)."
+  },
+  {
+   "idx": 9,
+   "title": "Elon Musk's SpaceX wins big with Cursor",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Elon Musk's SpaceX wins big with Cursor. Source: [Semafor, 16 Jun](https://www.semafor.com/article/06/17/2026/spacex-wins-big-with-cursor)."
+  },
+  {
+   "idx": 10,
+   "title": "Microsoft's Copilot Cowork moves to usage-based billing and may tap DeepSeek",
+   "section": "",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Microsoft is weighing a fine-tuned version of Deepseek V4 as a cheaper model option for Copilot Cowork. Source: [The Decoder, 16 Jun](https://the-decoder.com/microsofts-copilot-cowork-moves-to-usage-based-billing-and-may-tap-deepseek/)."
+  },
+  {
+   "idx": 11,
+   "title": "SpaceX bets $60 billion on Cursor to catch OpenAI and Anthropic",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Just two trading days after its IPO, Elon Musk's SpaceX is buying AI coding startup Anysphere. Source: [The Decoder, 16 Jun](https://the-decoder.com/spacex-bets-60-billion-on-cursor-to-catch-openai-and-anthropic/)."
+  },
+  {
+   "idx": 12,
+   "title": "Anthropic backs off unpopular billing overhaul as price war with OpenAI looms",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic has pulled back its planned billing change for the Claude Agent SDK just before launch. Source: [The Decoder, 16 Jun](https://the-decoder.com/anthropic-backs-off-unpopular-billing-overhaul-as-price-war-with-openai-looms/)."
+  }
+ ]
+}

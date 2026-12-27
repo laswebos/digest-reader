@@ -1,0 +1,49 @@
+{
+ "topic": "ht",
+ "date": "2026-06-02",
+ "title": "HT project digest — 02 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-02&topic=ht",
+ "source": "/data/ht/2026-06-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance Futures Will Launch ANTHROPICUSDT USDⓈ-Margined Perpetual Contract Pre-IPO Trading (2026-06-02)",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Futures Will Launch ANTHROPICUSDT USDⓈ-Margined Perpetual Contract Pre-IPO Trading (2026-06-02). Source: [Binance, 02 Jun](https://www.binance.com/en/support/announcement/2b9ff1e1acf8433793bc40c59a0cb852)."
+  },
+  {
+   "idx": 1,
+   "title": "Notice on Position Mode Upgrade for Binance COIN-M Futures (2026-06-15)",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Notice on Position Mode Upgrade for Binance COIN-M Futures (2026-06-15). Source: [Binance, 02 Jun](https://www.binance.com/en/support/announcement/c5e9263fcf734a148e5d525ed287dedc)."
+  },
+  {
+   "idx": 2,
+   "title": "Notice of Removal of Spot Trading Pairs",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Notice of Removal of Spot Trading Pairs. Source: [Binance, 02 Jun](https://www.binance.com/en/support/announcement/38737d4df3a8429d88bed7f057d03297)."
+  },
+  {
+   "idx": 3,
+   "title": "SBE Order Entry [UPDATE] SBE Order Entry is now available in production",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "SBE Order Entry [UPDATE] SBE Order Entry is now available in production. Source: [Bybit V5 changelog, 02 Jun](https://bybit-exchange.github.io/docs/changelog/v5)."
+  }
+ ]
+}

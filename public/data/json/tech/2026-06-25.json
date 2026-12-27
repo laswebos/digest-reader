@@ -1,0 +1,479 @@
+{
+ "topic": "tech",
+ "date": "2026-06-25",
+ "title": "Tech news digest — 25 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-25&topic=tech",
+ "source": "/data/tech/2026-06-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Trump administration steps in to limit OpenAI's latest model launch",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Trump administration steps in to limit OpenAI's latest model launch. Source: [Politico, 25 Jun](https://www.politico.com/news/2026/06/25/openai-gpt-model-goverment-approval-00977551)."
+  },
+  {
+   "idx": 1,
+   "title": "Samsung readies $648 billion bet, report says, as AI boom reshapes South Korea",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Samsung readies $648 billion bet, report says, as AI boom reshapes South Korea. Source: [Reuters, 25 Jun](https://www.reuters.com/world/asia-pacific/samsung-invest-1000-trillion-won-south-korea-media-report-says-2026-06-25/)."
+  },
+  {
+   "idx": 2,
+   "title": "The White House is asking OpenAI to slow roll the release of its new model over safety concerns",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The White House is asking OpenAI to slow roll the release of its new model over safety concerns. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/the-white-house-is-asking-openai-to-slow-roll-the-release-of-its-new-model-over-safety-concerns/)."
+  },
+  {
+   "idx": 3,
+   "title": "YouTube Shorts are getting even shorter with an update that lets you double the playback speed",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "YouTube Shorts are getting even shorter with an update that lets you double the playback speed. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/youtube-shorts-are-getting-even-shorter-with-an-update-that-lets-you-double-the-playback-speed/)."
+  },
+  {
+   "idx": 4,
+   "title": "Patronus AI lands $50M to build ‘digital worlds' that stress-test AI agents",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Patronus AI lands $50M to build ‘digital worlds' that stress-test AI agents. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/patronus-ai-lands-50m-to-build-digital-worlds-that-stress-test-ai-agents/)."
+  },
+  {
+   "idx": 5,
+   "title": "Polymarket says hackers stole users' funds",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Polymarket says hackers stole users' funds. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/polymarket-says-hackers-stole-users-funds/)."
+  },
+  {
+   "idx": 6,
+   "title": "Xbox follows Apple with price increases",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Xbox follows Apple with price increases. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/xbox-follows-apple-with-price-increases/)."
+  },
+  {
+   "idx": 7,
+   "title": "Notion Mail shuts down amid agent takeover",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Notion Mail shuts down amid agent takeover. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/notion-mail-shuts-down-amid-agent-takeover/)."
+  },
+  {
+   "idx": 8,
+   "title": "a16z-backed Base Power is offering cheaper electricity to the power grid that needs it most",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "a16z-backed Base Power is offering cheaper electricity to the power grid that needs it most. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/a16z-backed-base-power-is-offering-cheaper-electricity-to-the-power-grid-that-needs-it-most/)."
+  },
+  {
+   "idx": 9,
+   "title": "Anthropic's Claude is winning over paid consumers, a market owned by ChatGPT",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Anthropic's Claude is winning over paid consumers, a market owned by ChatGPT. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/anthropics-claude-is-winning-over-paid-consumers-a-market-owned-by-chatgpt/)."
+  },
+  {
+   "idx": 10,
+   "title": "General Intuition's $2.3B bet that video games can train AI agents for the real world",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "General Intuition's $2.3B bet that video games can train AI agents for the real world. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/general-intuitions-2-3b-bet-that-video-games-can-train-ai-agents-for-the-real-world/)."
+  },
+  {
+   "idx": 11,
+   "title": "Databricks' former AI chief thinks he can cut AI's power bill by 1,000x",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Databricks' former AI chief thinks he can cut AI's power bill by 1,000x. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/databricks-former-ai-chief-thinks-he-can-cut-ais-power-bill-by-1000x/)."
+  },
+  {
+   "idx": 12,
+   "title": "Hacked Klue says criminals are deleting stolen customer data, but now other hackers are making threats",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Hacked Klue says criminals are deleting stolen customer data, but now other hackers are making threats. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/hacked-klue-says-criminals-are-deleting-stolen-customer-data-but-now-other-hackers-are-making-threats/)."
+  },
+  {
+   "idx": 13,
+   "title": "Google Finance gets a dedicated app for Android",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Google Finance gets a dedicated app for Android. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/google-finance-gets-a-dedicated-app-for-android/)."
+  },
+  {
+   "idx": 14,
+   "title": "Rippling now wants to be your entire data stack",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Rippling now wants to be your entire data stack. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/parker-conrad-knows-which-employees-are-worth-their-ai-spend-and-says-rippling-can-help-you-too/)."
+  },
+  {
+   "idx": 15,
+   "title": "Netris raises $15M Series A from a16z to help AI neoclouds go live faster",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Netris raises $15M Series A from a16z to help AI neoclouds go live faster. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/netris-raises-15m-series-a-from-a16z-to-help-ai-neoclouds-go-live-faster/)."
+  },
+  {
+   "idx": 16,
+   "title": "Trump administration bars Polestar from selling its new EVs in the US",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Trump administration bars Polestar from selling its new EVs in the US. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/trump-admin-bars-polestar-from-selling-its-new-evs-in-the-us/)."
+  },
+  {
+   "idx": 17,
+   "title": "Apple raises Mac and iPad prices, spares iPhone for now",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Apple raises Mac and iPad prices, spares iPhone for now. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/apple-raises-mac-and-ipad-prices-spares-iphone-for-now/)."
+  },
+  {
+   "idx": 18,
+   "title": "2 days left to save up to $190: Join 1,000+ founders and investors at TechCrunch Founder Summit",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "2 days left to save up to $190: Join 1,000+ founders and investors at TechCrunch Founder Summit. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/2-days-left-to-save-up-to-190-join-1000-founders-and-investors-at-techcrunch-founder-summit/)."
+  },
+  {
+   "idx": 19,
+   "title": "Trump administration proposes axing brake-pedal requirement for AVs in a boost for Tesla",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Trump administration proposes axing brake-pedal requirement for AVs in a boost for Tesla. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/trump-admin-proposes-axing-brake-pedal-requirement-for-avs-in-a-boost-for-tesla/)."
+  },
+  {
+   "idx": 20,
+   "title": "Adobe acquires image and video enhancement tool maker Topaz Labs",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Adobe acquires image and video enhancement tool maker Topaz Labs. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/adobe-acquires-image-and-video-enhancement-tool-maker-topaz-labs/)."
+  },
+  {
+   "idx": 21,
+   "title": "Amazon ups India bet with fresh $13B AI infrastructure investment",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Amazon ups India bet with fresh $13B AI infrastructure investment. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/amazon-ups-india-bet-with-fresh-13b-ai-infrastructure-investment/)."
+  },
+  {
+   "idx": 22,
+   "title": "Cellebrite said it cut off Russia, but Russia used its tools anyway",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Cellebrite said it cut off Russia, but Russia used its tools anyway. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/06/25/cellebrite-said-it-cut-off-russia-but-russia-used-is-tools-anyway/)."
+  },
+  {
+   "idx": 23,
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)."
+  },
+  {
+   "idx": 24,
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Tesla delivers its first Cybercab to a private customer. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)."
+  },
+  {
+   "idx": 25,
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Inside Anthropic, AI agents run the show and humans try to catch up. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)."
+  },
+  {
+   "idx": 26,
+   "title": "AI agents are asking questions about their consciousness",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "AI agents are asking questions about their consciousness. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)."
+  },
+  {
+   "idx": 27,
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)."
+  },
+  {
+   "idx": 28,
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Earendil releases Pi Roam, an open source agentic operating system. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)."
+  },
+  {
+   "idx": 29,
+   "title": "OpenAI's AI agents were told to optimize chips - they tried to preserve their own existence",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "OpenAI's AI agents were told to optimize chips - they tried to preserve their own existence. Source: [TechCrunch, 25 Jun](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)."
+  },
+  {
+   "idx": 30,
+   "title": "Microsoft adds another year to Windows 10 extended update program",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "About a quarter of PCs are still running Microsoft's previous operating system. Source: [Ars Technica, 25 Jun](https://arstechnica.com/gadgets/2026/06/microsoft-adds-another-year-to-windows-10-extended-update-program/)."
+  },
+  {
+   "idx": 31,
+   "title": "FCC may kill $2B program that connects schools and libraries to Internet",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Carr cites screen time concerns, is accused of trying to be \"the nation's parent.\". Source: [Ars Technica, 25 Jun](https://arstechnica.com/tech-policy/2026/06/fcc-may-kill-2b-program-that-connects-schools-and-libraries-to-internet/)."
+  },
+  {
+   "idx": 32,
+   "title": "Notion killing Skiff-influenced email app since most users use AI agents instead",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Notion is \"going all in on using agents to run your inbox.\". Source: [Ars Technica, 25 Jun](https://arstechnica.com/gadgets/2026/06/notion-killing-skiff-influenced-email-app-since-most-users-use-ai-agents-instead/)."
+  },
+  {
+   "idx": 33,
+   "title": "Google finally releases a Finance Android app, promises iOS version later in 2026",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "It took 20 years, but the Finance app arrives just in time to be packed full of AI. Source: [Ars Technica, 25 Jun](https://arstechnica.com/google/2026/06/google-finance-finally-gets-a-mobile-app-as-ai-powered-overhaul-leaves-beta/)."
+  },
+  {
+   "idx": 34,
+   "title": "Anthropic says Alibaba must be punished for largest Claude cloning attack",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Alibaba allegedly used 25,000 accounts to mine Claude over 28.8 million exchanges. Source: [Ars Technica, 25 Jun](https://arstechnica.com/tech-policy/2026/06/anthropic-claims-alibaba-defied-trump-to-attack-claude-and-steal-capabilities/)."
+  },
+  {
+   "idx": 35,
+   "title": "Planet orbits so close to its star that their magnetic fields connect",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "At the right point of the orbit and stellar cycle, the star's chromosphere brightens. Source: [Ars Technica, 25 Jun](https://arstechnica.com/science/2026/06/planet-orbits-so-close-to-its-star-that-their-magnetic-fields-connect/)."
+  },
+  {
+   "idx": 36,
+   "title": "Feds deny Polestar authorization to sell cars in US from model year 2027",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Unlike with Volvo, there will be no authorization for Polestar to sell its cars here. Source: [Ars Technica, 25 Jun](https://arstechnica.com/cars/2026/06/feds-deny-polestar-authorization-to-sell-cars-in-us-from-model-year-2027/)."
+  },
+  {
+   "idx": 37,
+   "title": "Apple ratchets up prices, blames the cost of memory",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Some Macs are hundreds of dollars more expensive today than yesterday. Source: [Ars Technica, 25 Jun](https://arstechnica.com/apple/2026/06/apple-ratchets-up-prices-blames-the-cost-of-memory/)."
+  },
+  {
+   "idx": 38,
+   "title": "The \"sad inevitability\" of Europe's heat wave",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Europeans are baking under their second heat wave of the summer. Source: [Ars Technica, 25 Jun](https://arstechnica.com/science/2026/06/the-sad-inevitability-of-europes-heat-wave/)."
+  },
+  {
+   "idx": 39,
+   "title": "New effort will get genome sequences for entire Endangered Species list",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Colossal Biosciences will be biobanking tissues from all of them as well. Source: [Ars Technica, 25 Jun](https://arstechnica.com/science/2026/06/new-effort-will-get-genome-sequences-for-entire-endangered-species-list/)."
+  },
+  {
+   "idx": 40,
+   "title": "Every Homo naledi we know of is female, and the implications are fascinating",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "\"There is no natural explanation,\" says paleoanthropologist John Hawks. Source: [Ars Technica, 25 Jun](https://arstechnica.com/science/2026/06/every-homo-naledi-we-know-of-is-female-and-the-implications-are-fascinating/)."
+  },
+  {
+   "idx": 41,
+   "title": "IBM claims world's first sub-1 nanometer chip technology",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "IBM's nanostack transistors could boost chip performance or energy efficiency. Source: [Ars Technica, 25 Jun](https://arstechnica.com/gadgets/2026/06/ibm-claims-worlds-first-sub-1-nanometer-chip-technology/)."
+  },
+  {
+   "idx": 42,
+   "title": "The 'papers, please' era of the internet will decimate your privacy",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The 'papers, please' era of the internet will decimate your privacy. Source: [expression.fire.org, 25 Jun](https://expression.fire.org/p/the-papers-please-era-of-the-internet)."
+  },
+  {
+   "idx": 43,
+   "title": "The Garbage Collection Handbook: The Art of Automatic Memory Management (2nd Ed) (2023)",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The Garbage Collection Handbook: The Art of Automatic Memory Management (2nd Ed) (2023). Source: [gchandbook.org, 25 Jun](https://gchandbook.org/)."
+  },
+  {
+   "idx": 44,
+   "title": "Military branches restore flu shot requirement after virus swept through base",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Military branches restore flu shot requirement after virus swept through base. Source: [Ars Technica, 25 Jun](https://arstechnica.com/health/2026/06/military-branches-restore-flu-shot-requirement-after-virus-swept-through-base/)."
+  },
+  {
+   "idx": 45,
+   "title": "Zig - SPIR-V Backend Progress",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Zig - SPIR-V Backend Progress. Source: [ziglang.org, 25 Jun](https://ziglang.org/devlog/2026/#2026-06-26)."
+  },
+  {
+   "idx": 46,
+   "title": "The Return of Aspect Oriented Programming",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The Return of Aspect Oriented Programming. Source: [thomaswc.com, 25 Jun](https://thomaswc.com/blog/the_return_of_aop.html)."
+  }
+ ]
+}

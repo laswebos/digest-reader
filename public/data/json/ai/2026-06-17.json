@@ -1,0 +1,189 @@
+{
+ "topic": "ai",
+ "date": "2026-06-17",
+ "title": "AI coding digest — 17 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-17&topic=ai",
+ "source": "/data/ai/2026-06-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.181: Added /config key=value syntax to set any setting from the prompt (e.g. /config",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.181 of Claude Code adds this change: Added /config key=value syntax to set any setting from the prompt (e.g. /config thinking=false) - works in interactive, -p, and Remote Control. Source: [Claude Code release, 17 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.181)."
+  },
+  {
+   "idx": 1,
+   "title": "Cline cli-v3.0.25: Added ClinePass support, with selectable ClinePass models in the model picker",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release cli-v3.0.25 of Cline adds this change: Added ClinePass support, with selectable ClinePass models in the model picker. Source: [Cline release, 17 Jun](https://github.com/cline/cline/releases/tag/cli-v3.0.25)."
+  },
+  {
+   "idx": 2,
+   "title": "Cline cli-v3.0.26: Reverted the expandable model picker sections and ClinePass models, restoring",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release cli-v3.0.26 of Cline adds this change: Reverted the expandable model picker sections and ClinePass models, restoring the previous model-selection UI. Source: [Cline release, 17 Jun](https://github.com/cline/cline/releases/tag/cli-v3.0.26)."
+  },
+  {
+   "idx": 3,
+   "title": "Cline cli-v3.0.27: Added a cline skill command to install and manage skills, matching cline plugin",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release cli-v3.0.27 of Cline adds this change: Added a cline skill command to install and manage skills, matching cline plugin install and cline mcp (installs default to the Cline agent directory). Source: [Cline release, 17 Jun](https://github.com/cline/cline/releases/tag/cli-v3.0.27)."
+  },
+  {
+   "idx": 4,
+   "title": "Gemini CLI 0.48.0-preview.0: chore(release): bump version to 0.48.0-nightly.20260609.g3a13b8eeb by",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.48.0-preview.0 of Gemini CLI adds this change: chore(release): bump version to 0.48.0-nightly.20260609.g3a13b8eeb by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/27779. Source: [Gemini CLI release, 17 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.48.0-preview.0)."
+  },
+  {
+   "idx": 5,
+   "title": "Ollama 0.30.10: Command A and North family models now run on Apple Silicon with the MLX engine",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.30.10 of Ollama adds this change: Command A and North family models now run on Apple Silicon with the MLX engine. Source: [Ollama release, 17 Jun](https://github.com/ollama/ollama/releases/tag/v0.30.10)."
+  },
+  {
+   "idx": 6,
+   "title": "OpenCode 1.17.8: Session timelines load much faster and avoid flicker or scroll jumps",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 1.17.8 of OpenCode: Session timelines load much faster and avoid flicker or scroll jumps. Source: [OpenCode release, 17 Jun](https://github.com/anomalyco/opencode/releases/tag/v1.17.8)."
+  },
+  {
+   "idx": 7,
+   "title": "Elon Musk's SpaceX wins big with Cursor",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Elon Musk's SpaceX wins big with Cursor. Source: [Semafor, 17 Jun](https://www.semafor.com/article/06/17/2026/spacex-wins-big-with-cursor)."
+  },
+  {
+   "idx": 8,
+   "title": "SpaceX (SPCX) Buys Cursor For $60 Billion As Wall Street Piles In",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "SpaceX (SPCX) Buys Cursor For $60 Billion As Wall Street Piles In. Source: [Yahoo Finance, 17 Jun](https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-buys-cursor-60-181514278.html)."
+  },
+  {
+   "idx": 9,
+   "title": "Critics said SpaceX's massive valuation was a liability. It's becoming a superpower",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Critics said SpaceX's massive valuation was a liability. It's becoming a superpower.. Source: [Business Insider, 17 Jun](https://www.businessinsider.com/why-spacex-valuation-benefits-on-acquisitions-like-cursor-2026-6)."
+  },
+  {
+   "idx": 10,
+   "title": "AI coding agents taught robots how to install GPUs and cut zip ties",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "AI coding agents taught robots how to install GPUs and cut zip ties. Source: [Ars Technica, 17 Jun](https://arstechnica.com/ai/2026/06/ai-coding-agents-can-autonomously-direct-robot-training/)."
+  },
+  {
+   "idx": 11,
+   "title": "SpaceX will officially acquire Cursor for $60 billion",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "SpaceX will officially acquire Cursor for $60 billion. Source: [Fortune, 17 Jun](https://fortune.com/2026/06/17/spacex-acquire-cursor-60-billion/)."
+  },
+  {
+   "idx": 12,
+   "title": "Bill Ackman, Chamath Palihapitiya React To SpaceX's $60 Billion Cursor Acquisition: Why AI Companies Command 'Massive Premiums'",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Bill Ackman, Chamath Palihapitiya React To SpaceX's $60 Billion Cursor Acquisition: Why AI Companies Command 'Massive Premiums'. Source: [Yahoo Finance, 17 Jun](https://finance.yahoo.com/technology/ai/articles/bill-ackman-chamath-palihapitiya-react-023046618.html)."
+  },
+  {
+   "idx": 13,
+   "title": "0G Private Computer Launches GLM-5.2 for Private, Verifiable AI Coding",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "0G Private Computer Launches GLM-5.2 for Private, Verifiable AI Coding. Source: [Yahoo Finance, 17 Jun](https://finance.yahoo.com/technology/ai/articles/0g-private-computer-launches-glm-154500539.html)."
+  },
+  {
+   "idx": 14,
+   "title": "An AI video startup says revenue surged to $500 million in ARR as brands race to make ads with AI",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "An AI video startup says revenue surged to $500 million in ARR as brands race to make ads with AI. Source: [Business Insider, 17 Jun](https://www.businessinsider.com/higgsfield-revenue-500-million-as-it-raises-a-series-b-2026-6)."
+  },
+  {
+   "idx": 15,
+   "title": "Claude Design's new editor, export options, and Claude Code links bring it closer to competing with Figma and Canva",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Claude Design's new editor, export options, and Claude Code links bring it closer to competing with Figma and Canva.. Source: [The Verge, 17 Jun](https://www.theverge.com/ai-artificial-intelligence/951747/claude-designs-new-editor-export-options-and-claude-code-links-bring-it-closer-to-competing-with-figma-and-canva)."
+  },
+  {
+   "idx": 16,
+   "title": "Nvidia research shows robots that train themselves through AI coding agents",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Researchers from Nvidia, Carnegie Mellon University, and UC Berkeley are using AI coding agents to teach robots dexterous grasping in the real world. Source: [The Decoder, 17 Jun](https://the-decoder.com/nvidia-research-shows-robots-that-train-themselves-through-ai-coding-agents/)."
+  },
+  {
+   "idx": 17,
+   "title": "Ångstrom used Claude Code to train a model that beat Meta's UMA-OMC",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Ångstrom used Claude Code to train a model that beat Meta's UMA-OMC. Source: [anycloud.sh, 17 Jun](https://anycloud.sh/blog/angstrom-case-study/)."
+  }
+ ]
+}

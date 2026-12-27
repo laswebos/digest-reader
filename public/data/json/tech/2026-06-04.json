@@ -1,0 +1,479 @@
+{
+ "topic": "tech",
+ "date": "2026-06-04",
+ "title": "Tech news digest — 04 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-04&topic=tech",
+ "source": "/data/tech/2026-06-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Why Amazon Has Struggled to Crack India",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Why Amazon Has Struggled to Crack India. Source: [Bloomberg, 04 Jun](https://www.bloomberg.com/news/features/2026-06-04/amazon-has-struggled-to-crack-the-world-s-most-populous-nation)."
+  },
+  {
+   "idx": 1,
+   "title": "Trump Labor Prosecutor Grilled Over Amazon Deal in Congressional Hearing",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Trump Labor Prosecutor Grilled Over Amazon Deal in Congressional Hearing. Source: [Bloomberg, 04 Jun](https://www.bloomberg.com/news/articles/2026-06-04/ilhan-omar-grills-trump-labor-prosecutor-over-amazon-nlrb-deal)."
+  },
+  {
+   "idx": 2,
+   "title": "Warren invites Nvidia CEO Jensen Huang to Senate hearing on China AI chip sales",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Warren invites Nvidia CEO Jensen Huang to Senate hearing on China AI chip sales. Source: [CNBC, 04 Jun](https://www.cnbc.com/2026/06/04/nvidia-ceo-jensen-huang-warren-senate-hearing-china-ai-chips.html)."
+  },
+  {
+   "idx": 3,
+   "title": "Broadcom-Linked AI Selloff Hits Samsung, SK Hynix Stocks In Korea: DRAM Eyes Second Day In Red",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Broadcom-Linked AI Selloff Hits Samsung, SK Hynix Stocks In Korea: DRAM Eyes Second Day In Red. Source: [Yahoo Finance, 04 Jun](https://finance.yahoo.com/markets/stocks/articles/broadcom-linked-ai-selloff-hits-064441875.html)."
+  },
+  {
+   "idx": 4,
+   "title": "Mira Murati steps back into the spotlight, carefully",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Mira Murati steps back into the spotlight, carefully. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/mira-murati-steps-back-into-the-spotlight-carefully/)."
+  },
+  {
+   "idx": 5,
+   "title": "Founders Fund launches game show starring Sam Altman, Palmer Luckey, and other tech elites",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Founders Fund launches game show starring Sam Altman, Palmer Luckey, and other tech elites. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/founders-fund-launches-game-show-starring-sam-altman-palmer-luckey-and-other-tech-elites/)."
+  },
+  {
+   "idx": 6,
+   "title": "Ahead of its IPO, Anthropic's Daniela Amodei shrugs off doubts about AI's returns",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Ahead of its IPO, Anthropic's Daniela Amodei shrugs off doubts about AI's returns. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/ahead-of-its-ipo-anthropics-daniela-amodei-shrugs-off-doubts-about-ais-returns/)."
+  },
+  {
+   "idx": 7,
+   "title": "Airbnb's Brian Chesky plans to launch a new AI lab",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Airbnb's Brian Chesky plans to launch a new AI lab. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/airbnbs-brian-chesky-plans-to-launch-a-new-ai-lab/)."
+  },
+  {
+   "idx": 8,
+   "title": "Filtr is a new privacy tool that blocks ads in almost every iPhone and Mac app",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Filtr is a new privacy tool that blocks ads in almost every iPhone and Mac app. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/filtr-is-a-new-privacy-tool-that-blocks-ads-in-almost-every-iphone-and-mac-app/)."
+  },
+  {
+   "idx": 9,
+   "title": "Defense tech, AI, and fundraising take center stage at StrictlyVC Los Angeles on June 18",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Defense tech, AI, and fundraising take center stage at StrictlyVC Los Angeles on June 18. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/defense-tech-ai-and-fundraising-take-center-stage-at-strictlyvc-los-angeles-on-june-18/)."
+  },
+  {
+   "idx": 10,
+   "title": "Startup Battlefield is returning to Australia - here's what happened the last time we came to Sydney",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Startup Battlefield is returning to Australia - here's what happened the last time we came to Sydney. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/startup-battlefield-is-returning-to-australia-heres-what-happened-the-last-time-we-came-to-sydney/)."
+  },
+  {
+   "idx": 11,
+   "title": "Meta steals a tactic from Tesla and builds data centers in tents",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Meta steals a tactic from Tesla and builds data centers in tents. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/meta-steals-a-tactic-from-tesla-and-builds-data-centers-in-tents/)."
+  },
+  {
+   "idx": 12,
+   "title": "Apple approves Poke as the first AI agent on its Messages for Business platform",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Apple approves Poke as the first AI agent on its Messages for Business platform. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/apple-approves-poke-as-the-first-ai-agent-on-its-messages-for-business-platform/)."
+  },
+  {
+   "idx": 13,
+   "title": "Helion, the Sam Altman-backed fusion startup, raises $465M to build a power plant for Microsoft",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Helion, the Sam Altman-backed fusion startup, raises $465M to build a power plant for Microsoft. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/helion-the-sam-altman-backed-fusion-startup-raises-465m-to-build-a-power-plant-for-microsoft/)."
+  },
+  {
+   "idx": 14,
+   "title": "Meta's Oversight Board says account bans lack due process, transparency",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Meta's Oversight Board says account bans lack due process, transparency. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/metas-oversight-board-says-account-bans-lack-due-process-transparency/)."
+  },
+  {
+   "idx": 15,
+   "title": "Meta rolls out a new AI creator assistant on Facebook",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Meta rolls out a new AI creator assistant on Facebook. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/meta-rolls-out-a-new-ai-creator-assistant-on-facebook/)."
+  },
+  {
+   "idx": 16,
+   "title": "A burglar used a Waymo to steal yoga clothes in San Francisco - and got away with it",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "A burglar used a Waymo to steal yoga clothes in San Francisco - and got away with it. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/a-burglar-used-a-waymo-to-steal-yoga-clothes-in-sf-and-got-away-with-it/)."
+  },
+  {
+   "idx": 17,
+   "title": "Cash App launches a wand for tap-and-pay",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cash App launches a wand for tap-and-pay. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/cash-app-launches-a-wand-for-tap-and-pay/)."
+  },
+  {
+   "idx": 18,
+   "title": "Waymo's spent robotaxi batteries will be used as grid storage",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Waymo's spent robotaxi batteries will be used as grid storage. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/waymos-spent-robotaxi-batteries-will-be-used-as-grid-storage/)."
+  },
+  {
+   "idx": 19,
+   "title": "Ramp raises $750M at $44B valuation as investors hunger for fintechs with an AI story",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Ramp raises $750M at $44B valuation as investors hunger for fintechs with an AI story. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/ramp-raises-750m-at-44b-valuation-as-investors-hunger-for-fintechs-with-an-ai-story/)."
+  },
+  {
+   "idx": 20,
+   "title": "Is Silicon Valley ready to put robots in people's homes? Hello Robot is",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Is Silicon Valley ready to put robots in people's homes? Hello Robot is.. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/is-silicon-valley-ready-to-put-robots-in-peoples-homes-hello-robot-is/)."
+  },
+  {
+   "idx": 21,
+   "title": "Chinese spies are using LinkedIn to lure Westerners into sharing sensitive information",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Chinese spies are using LinkedIn to lure Westerners into sharing sensitive information. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/chinese-spies-are-using-linkedin-to-lure-westerners-into-sharing-sensitive-information/)."
+  },
+  {
+   "idx": 22,
+   "title": "Apple touts $1.4 trillion in App Store billings and sales, 90% without a commission",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Apple touts $1.4 trillion in App Store billings and sales, 90% without a commission. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/apple-touts-1-4-trillion-in-app-store-billings-and-sales-90-without-a-commission/)."
+  },
+  {
+   "idx": 23,
+   "title": "Oura Ring 5 review: Thinner, lighter, better",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Oura Ring 5 review: Thinner, lighter, better. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/06/04/oura-ring-5-review-thinner-lighter-better/)."
+  },
+  {
+   "idx": 24,
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)."
+  },
+  {
+   "idx": 25,
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Tesla delivers its first Cybercab to a private customer. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)."
+  },
+  {
+   "idx": 26,
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Inside Anthropic, AI agents run the show and humans try to catch up. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)."
+  },
+  {
+   "idx": 27,
+   "title": "AI agents are asking questions about their consciousness",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "AI agents are asking questions about their consciousness. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)."
+  },
+  {
+   "idx": 28,
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)."
+  },
+  {
+   "idx": 29,
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Earendil releases Pi Roam, an open source agentic operating system. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)."
+  },
+  {
+   "idx": 30,
+   "title": "OpenAI's AI agents were told to optimize chips - they tried to preserve their own existence",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "OpenAI's AI agents were told to optimize chips - they tried to preserve their own existence. Source: [TechCrunch, 04 Jun](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)."
+  },
+  {
+   "idx": 31,
+   "title": "The skeptic's guide to humanoid robots going viral on the Internet",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Robot demonstrations can distort public perceptions of robotic capabilities. Source: [Ars Technica, 04 Jun](https://arstechnica.com/ai/2026/06/the-skeptics-guide-to-humanoid-robots-going-viral-on-the-internet/)."
+  },
+  {
+   "idx": 32,
+   "title": "AT&T and Verizon lose Supreme Court case over fines for selling location data",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "FCC did not violate carriers' right to jury trial, court says in 8-1 ruling. Source: [Ars Technica, 04 Jun](https://arstechnica.com/tech-policy/2026/06/att-and-verizon-lose-supreme-court-case-over-fines-for-selling-location-data/)."
+  },
+  {
+   "idx": 33,
+   "title": "These LLMs are the best at resisting Russian propaganda",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Estonian government benchmark shows how dozens of models combat Russia's \"strategic narratives.\". Source: [Ars Technica, 04 Jun](https://arstechnica.com/ai/2026/06/these-llms-are-the-best-at-resisting-russian-propaganda/)."
+  },
+  {
+   "idx": 34,
+   "title": "Dashlane explains how attackers managed to download encrypted password vaults",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "By targeting large numbers of users, attackers increased their chances of success. Source: [Ars Technica, 04 Jun](https://arstechnica.com/security/2026/06/dashlane-explains-how-attackers-managed-to-download-encrypted-password-vaults/)."
+  },
+  {
+   "idx": 35,
+   "title": "Elon Musk tries again to escape FTC audits of X data handling",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Musk can't be trusted to protect X user privacy, public commenters warn FTC. Source: [Ars Technica, 04 Jun](https://arstechnica.com/tech-policy/2026/06/elon-musk-tries-again-to-escape-ftc-audits-of-x-data-handling/)."
+  },
+  {
+   "idx": 36,
+   "title": "Cable lobby warns of chaos if FCC doesn't relax ban on foreign routers",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "NCTA seeks waiver from foreign-router ban, citing memory and substrate shortages. Source: [Ars Technica, 04 Jun](https://arstechnica.com/tech-policy/2026/06/cable-lobby-warns-of-chaos-if-fcc-doesnt-relax-ban-on-foreign-routers/)."
+  },
+  {
+   "idx": 37,
+   "title": "Bumblebees can spontaneously solve problems, study finds",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Scientists in Finland found bees could solve an insect version of the classic \"box-and-banana\" problem. Source: [Ars Technica, 04 Jun](https://arstechnica.com/science/2026/06/bumblebees-can-spontaneously-solve-problems-study-finds/)."
+  },
+  {
+   "idx": 38,
+   "title": "After 11 years at Mars, NASA's MAVEN spacecraft went out with a whisper",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "\"I think the team has really experienced the loss of a loved one with the end of the mission.\". Source: [Ars Technica, 04 Jun](https://arstechnica.com/space/2026/06/after-11-years-at-mars-nasas-maven-spacecraft-went-out-with-a-whisper/)."
+  },
+  {
+   "idx": 39,
+   "title": "It doesn't feel very agricultural: The 2026 Subaru Solterra review",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Subaru's badge-engineered SUV remains on sale alongside the new Trailseeker. Source: [Ars Technica, 04 Jun](https://arstechnica.com/cars/2026/06/2026-subaru-solterra-review-the-badge-engineered-bz-aint-bad/)."
+  },
+  {
+   "idx": 40,
+   "title": "How some data center operators are tackling their water use problems",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Hyperscalers have come under scrutiny for their impact on water quality and availability. Source: [Ars Technica, 04 Jun](https://arstechnica.com/ai/2026/06/how-data-center-operators-are-tackling-their-water-use-problems/)."
+  },
+  {
+   "idx": 41,
+   "title": "My SSN was exposed in a breach at Columbia-a school I have no connection with",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Columbia admits last year's data breach exposed victims beyond its students, staff. Source: [Ars Technica, 04 Jun](https://arstechnica.com/tech-policy/2026/06/my-ssn-was-exposed-in-a-breach-at-columbia-a-school-i-have-no-connection-with/)."
+  },
+  {
+   "idx": 42,
+   "title": "Used Waymo robotaxi batteries become backup storage for power grids",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Used Waymo batteries will bolster California and Texas energy storage projects. Source: [Ars Technica, 04 Jun](https://arstechnica.com/science/2026/06/used-waymo-robotaxi-batteries-become-backup-storage-for-power-grids/)."
+  },
+  {
+   "idx": 43,
+   "title": "SpaceX, Other Mega IPOs Denied Fast Index Entry by S&P",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "SpaceX, Other Mega IPOs Denied Fast Index Entry by S&P. Source: [Bloomberg, 04 Jun](https://www.bloomberg.com/news/articles/2026-06-04/s-p-dow-jones-keeps-megacap-ipo-rules-as-is-after-consultation)."
+  },
+  {
+   "idx": 44,
+   "title": "South Korean forums will need to scan every images with AI censorship tools",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "South Korean forums will need to scan every images with AI censorship tools. Source: [discuss.privacyguides.net, 04 Jun](https://discuss.privacyguides.net/t/south-korean-online-communities-will-need-to-scan-every-images-with-ai-censorship-tools/38341)."
+  },
+  {
+   "idx": 45,
+   "title": "Do transformers need three projections? Systematic study of QKV variants",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Do transformers need three projections? Systematic study of QKV variants. Source: [arXiv, 04 Jun](https://arxiv.org/abs/2606.04032)."
+  },
+  {
+   "idx": 46,
+   "title": "Boron Buckyballs: B80 cages in the lab",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Boron Buckyballs: B80 cages in the lab. Source: [cen.acs.org, 04 Jun](https://cen.acs.org/materials/nanomaterials/buckyballs-boron-buckminster-fullerene-nanomaterials/104/web/2026/06)."
+  }
+ ]
+}

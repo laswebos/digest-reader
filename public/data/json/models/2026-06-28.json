@@ -1,0 +1,69 @@
+{
+ "topic": "models",
+ "date": "2026-06-28",
+ "title": "AI models and offers digest — 28 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-28&topic=models",
+ "source": "/data/models/2026-06-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > AI won't become a real coworker until it stops answering and starts finishing tasks",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "A survey paper by Tencent and several Chinese universities traces the path from chatbot to \"digital colleague.\" AI systems won't become reliable coworkers, the researchers argue, until they finish entire tasks in persistent work environments... Source: [The Decoder, 28 Jun](https://the-decoder.com/ai-wont-become-a-real-coworker-until-it-stops-answering-and-starts-finishing-tasks/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Only three AI models finished above starting capital in a 500-day startup survival test",
+   "section": "New models and updates",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Researchers at Princeton University built CEO-Bench, a test where AI agents have to run a fictional software company for 500 simulated days. Source: [The Decoder, 28 Jun](https://the-decoder.com/only-three-ai-models-finished-above-starting-capital-in-a-500-day-startup-survival-test/)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Sina's open model VibeThinker-3B aims to show reasoning compresses well but factual knowledge doesn't",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Sina Weibo's VibeThinker-3B has just three billion parameters but matches models like DeepSeek V3.2 and Kimi K2.5 on math and coding benchmarks. Source: [The Decoder, 28 Jun](https://the-decoder.com/sinas-open-model-vibethinker-3b-aims-to-show-reasoning-compresses-well-but-factual-knowledge-doesnt/)."
+  },
+  {
+   "idx": 3,
+   "title": "New models and updates > Anthropic's Alibaba fight raises a trillion-dollar IPO question: How defensible is frontier AI?",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic's Alibaba fight raises a trillion-dollar IPO question: How defensible is frontier AI?. Source: [Fortune, 28 Jun](https://fortune.com/2026/06/28/anthropic-alibaba-fight-raises-ipo-question-frontier-ai-moat-defensible/)."
+  },
+  {
+   "idx": 4,
+   "title": "New models and updates > Elon Musk says SpaceX is putting top Starship and Starlink engineers to work on Grok",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Elon Musk says SpaceX is putting top Starship and Starlink engineers to work on Grok. Source: [Business Insider, 28 Jun](https://www.businessinsider.com/grok-4-5-starship-starlink-engineers-elon-musk-ai-cursor-2026-6)."
+  },
+  {
+   "idx": 5,
+   "title": "Discounts and price comparisons > Coinbase joins the rush to Chinese AI models as Western labs face a pricing stress test",
+   "section": "Discounts and price comparisons",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Coinbase CEO Brian Armstrong is switching his company to Chinese AI models like GLM 5.2 and Kimi 2.7. Source: [The Decoder, 28 Jun](https://the-decoder.com/coinbase-joins-the-rush-to-chinese-ai-models-as-western-labs-face-a-pricing-stress-test/)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-06-13",
+ "title": "Algo trading digest — 13 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-13&topic=algo",
+ "source": "/data/algo/2026-06-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > A Machine-Checked Itô Calculus for Brownian Motion",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors develop the Itô calculus of Brownian motion, machine-checked in Lean~4 over Mathlib and the \\lean{BrownianMotion} package. Source: [arXiv, 13 Jun](https://arxiv.org/abs/2606.15089)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Belief at Risk: Quantifying Agentic AI Model Risk with LLM-Inferred Bayesian State Filters",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Agentic AI systems create model risk because uncertain beliefs are coupled to autonomous actions. Source: [arXiv, 13 Jun](https://arxiv.org/abs/2606.15473)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > PHINN: Persistent Homology Inspired Neural Network for Rare-Event Time Series Generation",
+   "section": "Quant",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Rare events in time series are critical to model but hard to learn due to data scarcity. Current generative models struggle with extreme values. Source: [arXiv, 13 Jun](https://arxiv.org/abs/2606.15452)."
+  }
+ ]
+}

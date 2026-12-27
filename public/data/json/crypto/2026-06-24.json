@@ -1,0 +1,589 @@
+{
+ "topic": "crypto",
+ "date": "2026-06-24",
+ "title": "Crypto digest — 24 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-24&topic=crypto",
+ "source": "/data/crypto/2026-06-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Kalshi blasts Illinois sports betting law with fresh lawsuit",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Kalshi has filed a federal lawsuit challenging a new Illinois law that would require prediction market platforms offering sports event contracts to obtain state licenses before operating. Source: [crypto.news, 24 Jun](https://crypto.news/kalshi-blasts-illinois-sports-betting-law-with-fresh-lawsuit/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Kalshi courts investors at $40B valuation amid lawsuits",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Kalshi has entered talks to raise fresh capital at a valuation of about $40 billion, an 82% jump from the $22 billion valuation it secured less than two months ago. Source: [crypto.news, 24 Jun](https://crypto.news/kalshi-courts-investors-at-40b-valuation-amid-lawsuits/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > DOJ challenges law enforcement claims over CLARITY Act loopholes",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "DOJ challenges law enforcement claims over CLARITY Act loopholes. Source: [crypto.news, 24 Jun](https://crypto.news/doj-challenges-law-enforcement-claims-over-clarity-act-loopholes/)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Bitcoin price breaks below $60K support, can bulls prevent a deeper crash?",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Bitcoin price has fallen to a make-or-break support zone near $59,000 after losing a key Fibonacci level that traders viewed as the last major defense before a deeper selloff. Source: [crypto.news, 24 Jun](https://crypto.news/bitcoin-price-breaks-below-60k-support-can-bulls-prevent-a-deeper-crash/)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Bitcoin retests June low after $850M liquidations rock crypto market",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Bitcoin has fallen below $60,000 for a second time this month, triggering more than $850 million in crypto liquidations and sending Strategy shares to an intraday low of $92.28 as investors reacted to mounting pressure across digital assets and... Source: [crypto.news, 24 Jun](https://crypto.news/bitcoin-retests-june-low-after-850m-liquidations-rock-crypto-market/)."
+  },
+  {
+   "idx": 5,
+   "title": "World > Cynthia Lummis opens final review window for CLARITY Act text",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Months of negotiations have brought the CLARITY Act to its final review stage, with Senator Cynthia Lummis confirming a July 4 release of the updated text ahead of a Senate push later in July. Source: [crypto.news, 24 Jun](https://crypto.news/cynthia-lummis-opens-final-review-window-for-clarity-act-text/)."
+  },
+  {
+   "idx": 6,
+   "title": "World > Peter Schiff warns Strategy could sell Bitcoin as MSTR stock sinks",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Strategy's common stock has fallen below $100, prompting renewed criticism from Bitcoin skeptic Peter Schiff, who argues that further declines could leave the company facing difficult decisions over its Bitcoin treasury strategy. Source: [crypto.news, 24 Jun](https://crypto.news/peter-schiff-warns-strategy-could-sell-bitcoin-as-mstr-stock-sinks/)."
+  },
+  {
+   "idx": 7,
+   "title": "World > Kalshi launches Zcash and SHIB perps as lawsuit heats up",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Kalshi has expanded its CFTC-regulated crypto perpetuals lineup to 13 digital assets after launching new contracts tied to Zcash, Near Protocol, and Shiba Inu, while legal battles over the platform's products continue to intensify. Source: [crypto.news, 24 Jun](https://crypto.news/kalshi-launches-zcash-and-shib-perps-as-lawsuit-heats-up/)."
+  },
+  {
+   "idx": 8,
+   "title": "World > STRC and SATA could open a $3 trillion digital credit market, says Matt Cole",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin-linked preferred stocks STRC and SATA have entered the spotlight after Strive CEO Matt Cole projected a $3 trillion digital credit market tied to Bitcoin income products. Source: [crypto.news, 24 Jun](https://crypto.news/strc-and-sata-could-open-a-3-trillion-digital-credit-market-says-matt-cole/)."
+  },
+  {
+   "idx": 9,
+   "title": "World > How enterprise crypto infrastructure providers meet modern AML expectations",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Enterprise crypto infrastructure providers are aligning with global AML standards, including MiCA, FATF guidance, and Travel Rule compliance across regulated markets. Source: [crypto.news, 24 Jun](https://crypto.news/how-enterprise-crypto-infrastructure-providers-meet-modern-aml-expectations/)."
+  },
+  {
+   "idx": 10,
+   "title": "World > Binance reportedly seeking alternative EU approval pathway ahead of MiCA cutoff",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Binance has said it will pursue authorization in another European Union jurisdiction if its licensing application in Greece does not advance before the bloc's MiCA compliance deadline. Source: [crypto.news, 24 Jun](https://crypto.news/binance-reportedly-seeking-alternative-eu-approval-pathway-ahead-of-mica-cutoff/)."
+  },
+  {
+   "idx": 11,
+   "title": "World > 10 AI bot trading in 2026 (features and pricing)",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "AI trading bots have moved into the mainstream in 2026, becoming widely used for automated crypto trading, monitoring, and strategy execution. Source: [crypto.news, 24 Jun](https://crypto.news/10-ai-bot-trading-in-2026-features-and-pricing/)."
+  },
+  {
+   "idx": 12,
+   "title": "World > What is restaking? Liquid restaking, EigenLayer, and the new yield stack explained",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Restaking lets you take the ether you have already staked and put it to work a second time, securing other protocols for extra yield. Source: [crypto.news, 24 Jun](https://crypto.news/what-is-restaking-liquid-restaking-eigenlayer-and-the-new-yield-stack-explained/)."
+  },
+  {
+   "idx": 13,
+   "title": "World > CLARITY Act's hidden collision with the Bitcoin treasury trade",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "CLARITY Act rules could pull Bitcoin treasury companies into CFTC commodity-pool oversight as digital-commodity regulation expands. Source: [crypto.news, 24 Jun](https://crypto.news/clarity-act-bitcoin-treasury-collision/)."
+  },
+  {
+   "idx": 14,
+   "title": "World > Ethereum holder identifies undervalued token that could explode like ETH once did",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Interest in Little Pepe has increased during its presale stage as market participants track early activity and upcoming launch expectations. Source: [crypto.news, 24 Jun](https://crypto.news/ethereum-holder-identifies-undervalued-token-that-could-explode-like-eth-once-did/)."
+  },
+  {
+   "idx": 15,
+   "title": "World > Solana price forms bearish double top, neckline breakdown could trigger drop to $60",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Solana price has formed a bearish double-top pattern after failing twice near the $75 resistance zone, with weakening network activity and risk-off sentiment across crypto markets keeping traders cautious. Source: [crypto.news, 24 Jun](https://crypto.news/solana-price-forms-bearish-double-top-neckline-breakdown-could-trigger-drop-to-60/)."
+  },
+  {
+   "idx": 16,
+   "title": "World > XRP price tests key support in falling wedge, can bulls recover?",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "XRP price has tested a key support zone near $1.08 after a week of sustained selling pressure that followed Ripple's regulatory breakthrough in Europe and a wider retreat across digital assets. Source: [crypto.news, 24 Jun](https://crypto.news/xrp-price-tests-key-support-in-falling-wedge-can-bulls-recover/)."
+  },
+  {
+   "idx": 17,
+   "title": "World > What is a Bitcoin treasury company? DATs, mNAV, and Discount-to-NAV explained",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "A Bitcoin treasury company is a publicly traded business whose main purpose is to hold crypto on its balance sheet, letting stock-market investors get exposure without touching a wallet. Source: [crypto.news, 24 Jun](https://crypto.news/what-is-a-bitcoin-treasury-company-dats-mnav-and-discount-to-nav-explained/)."
+  },
+  {
+   "idx": 18,
+   "title": "World > CME vs the CFTC: the lawsuit that decides what a perp legally is",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "CME CFTC lawsuit perpetual futures fight asks whether perps are futures or swaps, deciding who controls crypto's biggest market. Source: [crypto.news, 24 Jun](https://crypto.news/cme-cftc-lawsuit-perpetual-futures-swaps/)."
+  },
+  {
+   "idx": 19,
+   "title": "World > What is tokenomics? Supply, FDV, Unlocks, and Vesting explained",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Tokenomics is the study of how a crypto token's supply, distribution, and incentives are designed, and it is the single most useful lens for telling a serious project from a trap. Source: [crypto.news, 24 Jun](https://crypto.news/what-is-tokenomics-supply-fdv-unlocks-and-vesting-explained/)."
+  },
+  {
+   "idx": 20,
+   "title": "World > Ripple settled a Treasury with JPMorgan and is eyeing an IPO. So why is XRP still stuck?",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Why is XRP stuck even as Ripple lands JPMorgan settlement work and IPO buzz? The answer is the gap between Ripple, RLUSD and XRP demand. Source: [crypto.news, 24 Jun](https://crypto.news/ripple-jpmorgan-treasury-ipo-why-xrp-stuck/)."
+  },
+  {
+   "idx": 21,
+   "title": "World > What are AI agents in crypto? Agentic payments and x402 explained",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "AI agents are software that can act on your behalf, and a growing slice of crypto exists to let them pay for things on their own. Source: [crypto.news, 24 Jun](https://crypto.news/what-are-ai-agents-in-crypto-agentic-payments-and-x402-explained/)."
+  },
+  {
+   "idx": 22,
+   "title": "World > BitMine wants 5% of all Ethereum. What if treasuries corner ETH?",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "BitMine Ethereum 5 percent strategy puts nearly 5% of ETH supply in one treasury. The bull case is a squeeze; the bear case is one buyer. Source: [crypto.news, 24 Jun](https://crypto.news/bitmine-5-percent-ethereum-treasury-supply-squeeze/)."
+  },
+  {
+   "idx": 23,
+   "title": "World > Bitcoin price holds $62k as OG selling hits two-year low",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin price holds near $62,600 as OG selling falls to a two-year low, easing pressure while Binance inflows keep $60k in focus. Source: [crypto.news, 24 Jun](https://crypto.news/bitcoin-price-holds-62k-as-og-selling-hits-two-year-low/)."
+  },
+  {
+   "idx": 24,
+   "title": "World > World Cup and XRPPower launch a new cloud mining app, bringing passive income plans to BTC, XRP, and ETH holders",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "XRPPower and World Cup partners have launched a new app focused on digital asset management, automation, and user engagement across major cryptocurrencies. Source: [crypto.news, 24 Jun](https://crypto.news/world-cup-and-xrppower-launch-a-new-cloud-mining-app-bringing-passive-income-plans-to-btc-xrp-and-eth-holders/)."
+  },
+  {
+   "idx": 25,
+   "title": "World > Ripple clears XRP Ledger lending re-audit with no critical flaws",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Ripple's XRP Ledger lending protocol clears Halborn's re-audit with no critical or high-risk flaws, moving XRPL DeFi closer. Source: [crypto.news, 24 Jun](https://crypto.news/ripple-clears-xrp-ledger-lending-re-audit-with-no-critical-flaws/)."
+  },
+  {
+   "idx": 26,
+   "title": "World > Wall Street bulls' ‘Golden Elon' NFT draws Mona Lisa comparisons from collectors following 300x value surge",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "A rare NFT known as Golden Elon has sparked debate after a nearly 300-fold value increase, drawing comparisons to iconic cultural collectibles. Source: [crypto.news, 24 Jun](https://crypto.news/wall-street-bulls-golden-elon-nft-draws-mona-lisa-comparisons-from-collectors-following-300x-value-surge/)."
+  },
+  {
+   "idx": 27,
+   "title": "World > Robinhood stock decouples from Bitcoin after months of tight correlation",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "HOOD trades near $103 as Robinhood breaks from Bitcoin's price trend, helped by prediction markets, AI tools and a $2b debt raise. Source: [crypto.news, 24 Jun](https://crypto.news/robinhood-stock-decouples-from-bitcoin-after-months-of-tight-correlation/)."
+  },
+  {
+   "idx": 28,
+   "title": "World > Ripple exec: crypto payments may be where e-commerce was in 2000",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Ripple executive Reece Merrick says crypto payments are following e-commerce's path as stablecoins and payment rails mature worldwide. Source: [crypto.news, 24 Jun](https://crypto.news/ripple-exec-crypto-payments-may-be-where-e-commerce-was-in-2000/)."
+  },
+  {
+   "idx": 29,
+   "title": "World > South Korea warns users after reporting 40 unregistered crypto operators",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "South Korea's Financial Intelligence Unit has referred about 40 unregistered virtual asset service providers to investigative authorities and warned consumers about the risks linked to unauthorized crypto businesses. Source: [crypto.news, 24 Jun](https://crypto.news/south-korea-warns-users-after-reporting-40-unregistered-crypto-operators/)."
+  },
+  {
+   "idx": 30,
+   "title": "World > CryptoQuant tells Strategy to stop buying Bitcoin as STRC cracks",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "CryptoQuant urges Strategy to pause Bitcoin buys as STRC stress grows, cash reserves fall and dividend coverage shrinks to 14 months. Source: [crypto.news, 24 Jun](https://crypto.news/cryptoquant-tells-strategy-to-stop-buying-bitcoin-as-strc-cracks/)."
+  },
+  {
+   "idx": 31,
+   "title": "World > OpenPayd secures MiCA license to expand stablecoin services across Europe",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Financial infrastructure provider OpenPayd has secured authorization under the European Union's Markets in Crypto-Assets Regulation, allowing the company to offer regulated crypto services across the European Economic Area through a single license. Source: [crypto.news, 24 Jun](https://crypto.news/openpayd-secures-mica-license-to-expand-stablecoin-services-across-europe/)."
+  },
+  {
+   "idx": 32,
+   "title": "World > Ethereum price weakens near $1,670 as ETF outflow and low open interest bite",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Ethereum price trades near $1,672 as ETF outflows, weak RSI, lower open interest and failed $1,750 resistance keep ETH under pressure. Source: [crypto.news, 24 Jun](https://crypto.news/ethereum-price-weakens-near-1670-as-etf-outflow-and-low-open-interest-bite/)."
+  },
+  {
+   "idx": 33,
+   "title": "World > Cboe launches S&P 500 prediction market contracts through Cboe Predicts",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Cboe has launched its first prediction market contracts tied to the performance of the S&P 500, expanding its derivatives business with a new suite of binary options products. Source: [crypto.news, 24 Jun](https://crypto.news/cboe-launches-sp-500-prediction-market-contracts-through-cboe-predicts/)."
+  },
+  {
+   "idx": 34,
+   "title": "World > CLARITY Act critics say Section 604 may weaken crypto crime investigations",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The CLARITY Act has drawn fresh opposition from U.S. Source: [crypto.news, 24 Jun](https://crypto.news/clarity-act-critics-say-section-604-may-weaken-crypto-crime-investigations/)."
+  },
+  {
+   "idx": 35,
+   "title": "World > Cardano project SecondFi faces $20m loss warning after flaw",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "SecondFi says a Cardano wallet software flaw affected 16m ADA, while SlowMist says user losses may exceed $20m. Source: [crypto.news, 24 Jun](https://crypto.news/cardano-project-secondfi-faces-20m-loss-warning-after-flaw/)."
+  },
+  {
+   "idx": 36,
+   "title": "World > Mark Zuckerberg's Meta is working on a points-based prediction market app: report",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Meta chief executive Mark Zuckerberg has directed employees to develop a prediction markets app called Arena that would operate separately from the company's existing social media products, The New York Times reported on Tuesday, citing two... Source: [crypto.news, 24 Jun](https://crypto.news/mark-zuckerbergs-meta-is-working-on-a-points-based-prediction-market-app-report/)."
+  },
+  {
+   "idx": 37,
+   "title": "World > Crypto PAC-backed Adrian Boafo wins Maryland Democratic primary",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Adrian Boafo wins Maryland's 5th District Democratic primary after Protect Progress spent $5.5m backing him in the crowded U.S. Source: [crypto.news, 24 Jun](https://crypto.news/crypto-pac-backed-adrian-boafo-wins-maryland-democratic-primary/)."
+  },
+  {
+   "idx": 38,
+   "title": "World > BlackRock says Bitcoin belongs in portfolios, but only at 1% to 2%",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "BlackRock says Bitcoin can diversify portfolios with a 1% to 2% allocation as ETF products expand and risk warnings remain for US investors. Source: [crypto.news, 24 Jun](https://crypto.news/blackrock-says-bitcoin-belongs-in-portfolios-but-only-at-1-to-2/)."
+  },
+  {
+   "idx": 39,
+   "title": "World > Brazil blocks crypto campaign donations before 2026 vote",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Brazil's MPF says parties and candidates cannot accept crypto campaign donations under election rules requiring full donor identity. Source: [crypto.news, 24 Jun](https://crypto.news/brazil-blocks-crypto-campaign-donations-before-2026-vote/)."
+  },
+  {
+   "idx": 40,
+   "title": "World > Tether-backed Oobit brings USDT payments to Brazil's Pix network",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Oobit adds USDT payments to Brazil's Pix, letting users deposit reais, hold dollar stablecoins and spend through Pix keys or QR codes. Source: [crypto.news, 24 Jun](https://crypto.news/tether-backed-oobit-brings-usdt-payments-to-brazils-pix-network/)."
+  },
+  {
+   "idx": 41,
+   "title": "World > Chainlink taps 50+ banks for stablecoin settlement test",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Chainlink joins Project Pangea with European and Korean banks to test global stablecoin-based FX settlement using Swift and ISO 20022 rails. Source: [crypto.news, 24 Jun](https://crypto.news/chainlink-taps-50-banks-for-stablecoin-settlement-test/)."
+  },
+  {
+   "idx": 42,
+   "title": "World > CFTC fires back after Kentucky targets Polymarket, Kalshi",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "CFTC sues Kentucky to block state action against Kalshi, Polymarket and partners as prediction market oversight battle widens in U.S. Source: [crypto.news, 24 Jun](https://crypto.news/cftc-fires-back-after-kentucky-targets-polymarket-kalshi/)."
+  },
+  {
+   "idx": 43,
+   "title": "World > What is impermanent loss? Why liquidity providers lose money explained",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Impermanent loss is the hidden cost of providing liquidity in decentralized finance: you can earn fees all day and still end up with less than if you had simply held your coins. Source: [crypto.news, 24 Jun](https://crypto.news/what-is-impermanent-loss-why-liquidity-providers-lose-money-explained/)."
+  },
+  {
+   "idx": 44,
+   "title": "World > Why viral public whale liquidations are becoming a real trading signal on Hyperliquid",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Public leverage, address trails, and liquidation maps are turning a watched ETH long into something traders can monitor in real time. Source: [CryptoSlate, 24 Jun](https://cryptoslate.com/why-viral-public-whale-liquidations-are-becoming-a-real-trading-signal-on-hyperliquid/)."
+  },
+  {
+   "idx": 45,
+   "title": "World > Meta wants in on prediction markets - has it learned anything from the metaverse?",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The New York Times reported on June 23 that Mark Zuckerberg directed a small team to build a prediction market app, internally called Arena, where users would forecast outcomes in politics, sports, and world affairs using points. Source: [CryptoSlate, 24 Jun](https://cryptoslate.com/meta-wants-in-on-prediction-markets-has-it-learned-anything-from-the-metaverse/)."
+  },
+  {
+   "idx": 46,
+   "title": "World > Saylor's STRC Bitcoin machine is turning shareholders into its cash backstop - causing a dilution trade-off",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Strategy (formerly known as MicroStrategy) is discovering that strengthening one part of its increasingly complex balance sheet can expose weaknesses elsewhere. Source: [CryptoSlate, 24 Jun](https://cryptoslate.com/strategys-strc-stress-forces-choice-between-cash-bitcoin-and-dilution/)."
+  },
+  {
+   "idx": 47,
+   "title": "World > Why Bitcoin crashed below $60K as support fails when buyers are needed most",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Exchange inflows, ETF outflows, and long liquidations collided before buyers could stabilize the market. Source: [CryptoSlate, 24 Jun](https://cryptoslate.com/bitcoins-60k-break-exposed-why-dip-buyers-arrived-too-late/)."
+  },
+  {
+   "idx": 48,
+   "title": "World > America's Bitcoin buying turns negative as BTC drifts closer to the $57,300 liquidation trap",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Bitcoin's sustained price correction is deepening as demand from US investors weakens, leaving the world's largest cryptocurrency increasingly exposed to leveraged positions clustered below $60,000. Source: [CryptoSlate, 24 Jun](https://cryptoslate.com/americas-bitcoin-buying-turns-negative-as-btc-drifts-closer-to-the-57300-liquidation-trap/)."
+  },
+  {
+   "idx": 49,
+   "title": "World > Arthur Hayes says AI rescue liquidity could send Bitcoin price to $1,000,000",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Arthur Hayes outlined a path to $1 million Bitcoin price built around AI absorbing liquidity, the buildout collapsing under debt, authorities printing, and capital rotating into crypto. Source: [CryptoSlate, 24 Jun](https://cryptoslate.com/arthur-hayes-says-ai-rescue-liquidity-could-send-bitcoin-price-to-1000000/)."
+  },
+  {
+   "idx": 50,
+   "title": "World > Cardano's scaling overhaul hit by a user confidence gap widened by ADA's slump and wallet exploit",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Cardano has opened public testing for a major throughput upgrade and advanced a mainnet hard fork, pushing forward the blockchain's most consequential architectural changes in years. Source: [CryptoSlate, 24 Jun](https://cryptoslate.com/cardano-advances-major-scaling-overhaul-as-security-breach-and-ada-token-slump-hits-market-conviction/)."
+  },
+  {
+   "idx": 51,
+   "title": "World > Crypto finally has a CLARITY Act date - delivery now depends on seven Senate Democrats",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The House Financial Services Committee has scheduled a July 17 field hearing in New York on the CLARITY Act, giving the bill another public stage while the Senate floor vote that would decide its immediate path remains unscheduled. Source: [CryptoSlate, 24 Jun](https://cryptoslate.com/crypto-finally-has-a-clarity-act-date-delivery-now-depends-on-seven-senate-democrats/)."
+  },
+  {
+   "idx": 52,
+   "title": "World > US Treasury's $10B scam warning shows why crypto is racing to police itself",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "On June 23, the US Treasury sanctioned nine individuals and 26 entities linked to the Prince Group transnational criminal organization and proposed expanding its Huione Group rule to include H-Pay Service PLC and any successor entity, tying both... Source: [CryptoSlate, 24 Jun](https://cryptoslate.com/us-treasurys-10b-scam-warning-shows-why-crypto-is-racing-to-police-itself/)."
+  },
+  {
+   "idx": 53,
+   "title": "World > Ethereum Foundation cuts 20% of staff as ETH sinks 44% YTD despite record usage",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Ethereum Foundation has cut roughly 20% of its workforce and slashed its budget by roughly 40% as part of a broad reorganization, even as the blockchain it helps steward has seen its highest-ever levels of user activity and is attracting... Source: [CryptoSlate, 24 Jun](https://cryptoslate.com/ethereum-foundation-cuts-20-of-staff-as-eth-sinks-44-ytd-despite-record-usage/)."
+  },
+  {
+   "idx": 54,
+   "title": "World > Latest bear market victim shows how quickly DeFi users are left behind when crypto projects move on",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Swell warned users to bridge out by June 23, turning a planned L2 shutdown into a test of user exit procedures. Source: [CryptoSlate, 24 Jun](https://cryptoslate.com/swellchain-shutdown-users-left-behind-when-crypto-projects-move-on/)."
+  },
+  {
+   "idx": 55,
+   "title": "World > CZ called Hyperliquid's no KYC model \"awesome\" - Then mentioned lawyers",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "CZ praised the product, but his Galaxy remarks put the access model at the center of the next regulatory fight. Source: [CryptoSlate, 24 Jun](https://cryptoslate.com/cz-called-hyperliquids-no-kyc-model-awesome-then-he-mentioned-lawyers/)."
+  },
+  {
+   "idx": 56,
+   "title": "World > Goldfinch wind-down raises a hard question - can DeFi RWA survive real-world debt?",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "GIP-87 shows how tokenized lending can shift from yield growth to borrower workouts, legal administration, and governance-funded cleanup. Source: [CryptoSlate, 24 Jun](https://cryptoslate.com/goldfinch-wind-down-hard-question-defi-rwa-survive-real-world-debt/)."
+  },
+  {
+   "idx": 57,
+   "title": "World > South Korean digital bank with 15M users turns to Solana stablecoins for overseas transfers",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The PoC keeps the customer relationship inside a regulated app, but launch details remain unresolved. Source: [CryptoSlate, 24 Jun](https://cryptoslate.com/south-korean-digital-bank-15m-users-solana-stablecoins-overseas-transfers/)."
+  }
+ ]
+}

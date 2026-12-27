@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-06-14",
+ "title": "Algo trading digest — 14 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-14&topic=algo",
+ "source": "/data/algo/2026-06-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Robust Transformer-Based One-Step Stock Index Forecasting via Shifted Data Augmentation",
+   "section": "Research and strategy ideas",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Transformers have shown remarkable success in sequence modeling, yet their direct application to financial time series remains challenging due to noisy signals, short-memory dynamics, and distributional shifts. Source: [arXiv, 14 Jun](https://arxiv.org/abs/2606.15701)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > A Multiplex Network Hawkes Model for Systemic Risk Measurement",
+   "section": "Research and strategy ideas",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "The authors introduce the Multiplex Network Hawkes model, which extends the network Hawkes framework of Linderman & Adams (2014) by allowing multiple excitation layers whose weights depend on observed edge and node covariates. Source: [arXiv, 14 Jun](https://arxiv.org/abs/2606.15755)."
+  },
+  {
+   "idx": 2,
+   "title": "Crypto market structure and quant research > Trading in the Sunshine or in the Shade: Market Impact and Adverse Selection on Hyperliquid",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Whether a market should let large traders disclose their intentions before they trade is a first-order question in market design. Source: [arXiv, 14 Jun](https://arxiv.org/abs/2606.15715)."
+  }
+ ]
+}

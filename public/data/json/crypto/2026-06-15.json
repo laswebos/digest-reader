@@ -1,0 +1,589 @@
+{
+ "topic": "crypto",
+ "date": "2026-06-15",
+ "title": "Crypto digest — 15 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-15&topic=crypto",
+ "source": "/data/crypto/2026-06-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Nvidia taps $20B debt market as AI boom reshapes Bitcoin mining",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Nvidia has raised the stakes in the artificial intelligence infrastructure race with plans to borrow at least $20 billion from debt markets, a move that comes as Bitcoin miners increasingly reposition themselves as AI and high-performance... Source: [crypto.news, 15 Jun](https://crypto.news/nvidia-taps-20b-debt-market-as-ai-boom-reshapes-bitcoin-mining/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Jake Claver floats BlackRock XRP ETF as XRPL gains ground",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Expanding adoption of the XRP Ledger among major financial firms has fueled speculation from Jake Claver that BlackRock may one day launch an XRP ETF. Source: [crypto.news, 15 Jun](https://crypto.news/jake-claver-floats-blackrock-xrp-etf-as-xrpl-gains-ground/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > BlackRock's Bitcoin income ETF BITA begins trading on June 16",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "BlackRock's Bitcoin income-focused ETF will begin trading on Nasdaq on June 16 after receiving regulatory approval from the U.S. Source: [crypto.news, 15 Jun](https://crypto.news/blackrocks-bitcoin-income-etf-bita-begins-trading-on-june-16/)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Michael Saylor says Bitcoin could jump from $70K to $7 million",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin has extended its recovery above $66,000 as Strategy Executive Chairman Michael Saylor has predicted that the crypto asset could eventually rise from roughly $70,000 to as much as $7 million per coin. Source: [crypto.news, 15 Jun](https://crypto.news/michael-saylor-says-bitcoin-could-jump-from-70k-to-7-million/)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Solana Institute warns Senate against weakening CLARITY Act",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Solana Institute has urged U.S. senators to preserve key provisions of the CLARITY Act as industry participants increasingly look toward an August timeline for advancing the legislation through Congress. Source: [crypto.news, 15 Jun](https://crypto.news/solana-institute-warns-senate-against-weakening-clarity-act/)."
+  },
+  {
+   "idx": 5,
+   "title": "World > CFTC hires SEC crypto adviser as digital asset debate heats up",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Commodity Futures Trading Commission has appointed SEC crypto task force adviser Donald Battle as chief data innovation officer as lawmakers continue debating the future of U.S. Source: [crypto.news, 15 Jun](https://crypto.news/cftc-hires-sec-crypto-adviser-as-digital-asset-debate-heats-up/)."
+  },
+  {
+   "idx": 6,
+   "title": "World > SpaceX defies Wall Street as valuation surges past $2.3 trillion",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "SpaceX's market value has climbed past $2.43 trillion on the second day of its Nasdaq debut, pushing the stock far beyond several pre-listing valuation estimates and cementing its place among the world's most valuable public companies. Source: [crypto.news, 15 Jun](https://crypto.news/spacex-defies-wall-street-as-valuation-surges-past-2-3-trillion/)."
+  },
+  {
+   "idx": 7,
+   "title": "World > Kalshi assigns AI agent to pick markets as volume tops $5B",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Kalshi has deployed an artificial intelligence agent to help decide which prediction markets to launch as trading activity on the platform has climbed to more than $5 billion in a single week. Source: [crypto.news, 15 Jun](https://crypto.news/kalshi-assigns-ai-agent-to-pick-markets-as-volume-tops-5b/)."
+  },
+  {
+   "idx": 8,
+   "title": "World > August recess emerges as new target for Clarity Act passage",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The odds of securing a July 4 signing for the CLARITY Act have narrowed, with lawmakers, industry groups, and market observers increasingly turning their attention to the August recess. Source: [crypto.news, 15 Jun](https://crypto.news/august-recess-emerges-as-new-target-for-clarity-act-passage/)."
+  },
+  {
+   "idx": 9,
+   "title": "World > Kraken launches crypto perpetual futures for eligible U.S. traders",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Kraken has launched perpetual futures for eligible U.S. clients through a CFTC-regulated venue, bringing a product that generated more than $60 trillion in global crypto trading volume in 2025 onto its U.S. Source: [crypto.news, 15 Jun](https://crypto.news/kraken-launches-crypto-perpetual-futures-for-eligible-u-s-traders/)."
+  },
+  {
+   "idx": 10,
+   "title": "World > Paradigm leads $9 million investment in stablecoin payments platform El Dorado",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Paradigm has led a $9 million Series A funding round for Latin American payments platform El Dorado as the company expands stablecoin-powered cross-border transfers across underserved markets in the region. Source: [crypto.news, 15 Jun](https://crypto.news/paradigm-leads-9-million-investment-in-stablecoin-payments-platform-el-dorado/)."
+  },
+  {
+   "idx": 11,
+   "title": "World > Strive's Werkman says Bitcoin downturn may force treasury firms to restructure",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitcoin treasury companies may need to revisit their capital structures if Bitcoin remains under pressure, with consolidation becoming more likely across the sector, according to Strive Chief Investment Officer Ben Werkman. Source: [crypto.news, 15 Jun](https://crypto.news/strives-werkman-says-bitcoin-downturn-may-force-treasury-firms-to-restructure/)."
+  },
+  {
+   "idx": 12,
+   "title": "World > How the World Cup is driving XRP into global payments, and how XRPPower helps users earn $4,770 daily",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "With the 2026 FIFA World Cup approaching, digital payments rise as XRP gains attention for cross-border utility. Source: [crypto.news, 15 Jun](https://crypto.news/how-the-world-cup-is-driving-xrp-into-global-payments-and-how-xrppower-helps-users-earn-4770-daily/)."
+  },
+  {
+   "idx": 13,
+   "title": "World > BingX launches $1 million stock trading carnival, expanding access to global stock markets",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "BingX launches Stock Trading Carnival with $1M+ prize pool, expanding multi-asset trading across crypto and stocks now. Source: [crypto.news, 15 Jun](https://crypto.news/bingx-launches-1-million-stock-trading-carnival-expanding-access-to-global-stock-markets/)."
+  },
+  {
+   "idx": 14,
+   "title": "World > Tom Lee's BitMine adds ETH again as BMNR stock stalls",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "BitMine says ETH holdings reached 5.62M tokens and total crypto, cash and securities hit $10.4B as BMNR stock traded near flat today. Source: [crypto.news, 15 Jun](https://crypto.news/tom-lees-bitmine-adds-eth-again-as-bmnr-stock-stalls/)."
+  },
+  {
+   "idx": 15,
+   "title": "World > Bitcoin whales are buying, but Peter Brandt's chart says wait",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin holds near $65,000 as Peter Brandt flags chart weakness, while CryptoQuant says whale selling has eased and accumulation returned. Source: [crypto.news, 15 Jun](https://crypto.news/bitcoin-whales-are-buying-but-peter-brandts-chart-says-wait/)."
+  },
+  {
+   "idx": 16,
+   "title": "World > Saylor's Strategy doubles down with another $100M Bitcoin buy",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Strategy bought 1,587 BTC for $100M, lifting its Bitcoin reserve to 846,842 BTC while raising its USD reserve to $1.1B, Saylor said Monday. Source: [crypto.news, 15 Jun](https://crypto.news/saylors-strategy-doubles-down-with-another-100m-bitcoin-buy/)."
+  },
+  {
+   "idx": 17,
+   "title": "World > Two poison pills, one bill: how CLARITY Act got stuck from both sides",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "CLARITY Act cleared committee, then got trapped between an ethics fight over Trump's crypto fortune and a developer-liability fight. Source: [crypto.news, 15 Jun](https://crypto.news/clarity-act-two-poison-pills/)."
+  },
+  {
+   "idx": 18,
+   "title": "World > World Cup betting frenzy could lift Robinhood prediction market revenue: Bernstein",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Bernstein has projected Robinhood's prediction market revenue to reach $586 million in 2026, up from $150 million in 2025, as World Cup trading activity has pushed daily market volumes as high as $4.8 billion. Source: [crypto.news, 15 Jun](https://crypto.news/world-cup-betting-frenzy-could-lift-robinhood-prediction-market-revenue-bernstein/)."
+  },
+  {
+   "idx": 19,
+   "title": "World > XRP Ledger was years ahead of Solana DEX race, ex-Ripple dev says",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Former Ripple developer Matt Hamilton says XRP Ledger solved DEX ordering years ago as Solana's Mato introduces auction-based trading. Source: [crypto.news, 15 Jun](https://crypto.news/xrp-ledger-was-years-ahead-of-solana-dex-race-ex-ripple-dev-says/)."
+  },
+  {
+   "idx": 20,
+   "title": "World > Binance bStocks push heats up after $143M equities debut",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Binance's U.S. equities product averaged $143M daily volume, beating tokenized stock spot markets as bStocks expands equity access on rails. Source: [crypto.news, 15 Jun](https://crypto.news/binance-bstocks-push-heats-up-after-143m-equities-debut/)."
+  },
+  {
+   "idx": 21,
+   "title": "World > HYPE price faces make-or-break test after 9% weekly rally",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "HYPE price trades near $67 as Hyperliquid tests $65 resistance, with ETF inflows, rising open interest and mixed technical signals in focus. Source: [crypto.news, 15 Jun](https://crypto.news/hype-price-faces-make-or-break-test-after-9-weekly-rally/)."
+  },
+  {
+   "idx": 22,
+   "title": "World > What CLARITY does for XRP that the ETFs could not",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Seven XRP ETFs pulled $1.44B and the price still fell. The reason is the one thing ETFs cannot provide and only the CLARITY Act can: legal certainty. Source: [crypto.news, 15 Jun](https://crypto.news/clarity-act-xrp-etfs-difference/)."
+  },
+  {
+   "idx": 23,
+   "title": "World > How Cyrus Finance is positioning itself as the best USDT yield platform",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "DeFi investing remains complex as users face barriers, while Cyrus Finance aims to simplify high-yield crypto earning. Source: [crypto.news, 15 Jun](https://crypto.news/how-cyrus-finance-is-positioning-itself-as-the-best-usdt-yield-platform/)."
+  },
+  {
+   "idx": 24,
+   "title": "World > Coinbase CEO's Bitcoin call lands as crypto turns green",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Coinbase CEO Brian Armstrong says he remains bullish on Bitcoin as crypto.news reports BTC rebounded above $65,500 after market relief. Source: [crypto.news, 15 Jun](https://crypto.news/coinbase-ceos-bitcoin-call-lands-as-crypto-turns-green/)."
+  },
+  {
+   "idx": 25,
+   "title": "World > Tokenized stock markets are closing the liquidity gap with crypto: report",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitget's tokenized Nvidia perpetual market has reached roughly 75% of the liquidity depth of the exchange's Bitcoin spot market, according to a new joint report from Bitget and analytics firm Block Scholes. Source: [crypto.news, 15 Jun](https://crypto.news/tokenized-stock-markets-are-closing-the-liquidity-gap-with-crypto-report/)."
+  },
+  {
+   "idx": 26,
+   "title": "World > Crypto game studio Uncharted to shutdown along with Fishing Frenzy",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Fishing Frenzy has distributed $62,845 in USDC to community members and refunded another $7,021 in player purchases as its developer, Uncharted, moves ahead with plans to shut down the Web3 game later this month. Source: [crypto.news, 15 Jun](https://crypto.news/crypto-game-studio-uncharted-to-shutdown-along-with-fishing-frenzy/)."
+  },
+  {
+   "idx": 27,
+   "title": "World > Worldcoin price rallies 20% as OpenAI IPO buzz and Eightco buying fuel breakout",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Worldcoin has emerged as Monday's top-performing major crypto asset after a combination of OpenAI IPO optimism, institutional accumulation, and a market-wide risk-on rebound pushed WLD to its highest level in months. Source: [crypto.news, 15 Jun](https://crypto.news/worldcoin-price-rallies-20-as-openai-ipo-buzz-and-eightco-buying-fuel-breakout/)."
+  },
+  {
+   "idx": 28,
+   "title": "World > PIPO launches El Salvador Hub to power pre-IPO tokenized investments on a regulated digital asset platform",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "New Salvadoran entity strengthens PIPO's multi-jurisdictional structure as the platform scales access to Nasdaq-pathway investments for global investors. Source: [crypto.news, 15 Jun](https://crypto.news/pipo-launches-el-salvador-hub-to-power-pre-ipo-tokenized-investments-on-a-regulated-digital-asset-platform/)."
+  },
+  {
+   "idx": 29,
+   "title": "World > Can Ethereum break out of its bearish flag as whales accumulate?",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Ethereum has rebounded above $1,700 as easing geopolitical tensions and renewed whale accumulation raise hopes that the second-largest cryptocurrency could break out of its multi-week bearish structure. Source: [crypto.news, 15 Jun](https://crypto.news/can-ethereum-break-out-of-its-bearish-flag-as-whales-accumulate/)."
+  },
+  {
+   "idx": 30,
+   "title": "World > What the Strait of Hormuz reopening actually does to crypto",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The reopened Strait of Hormuz sends oil down, and oil down is the first link in a chain that ends at crypto liquidity. Source: [crypto.news, 15 Jun](https://crypto.news/strait-of-hormuz-reopening-crypto/)."
+  },
+  {
+   "idx": 31,
+   "title": "World > Japan's Bitbank warns users of account suspensions over Polymarket transactions",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Japanese crypto exchange Bitbank has warned customers that accounts connected to prediction market platforms such as Polymarket could face suspension. Source: [crypto.news, 15 Jun](https://crypto.news/japans-bitbank-warns-users-of-account-suspensions-over-polymarket-transactions/)."
+  },
+  {
+   "idx": 32,
+   "title": "World > Zelle picks India for first cross border remittance launch, unveils ZLUSD stablecoin",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "The article was updated with a quote from Early Warning Services CEO Cameron Fowler. Zelle operator Early Warning Services has announced plans to launch cross-border remittances to India and has introduced a U.S. Source: [crypto.news, 15 Jun](https://crypto.news/zelle-picks-india-for-first-cross-border-remittance-launch-unveils-zlusd-stablecoin/)."
+  },
+  {
+   "idx": 33,
+   "title": "World > a16z launches Seoul hub to support crypto and tech expansion in Asia",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Andreessen Horowitz, commonly known as a16z, has opened a Seoul office and designated South Korea as a strategic base for its expansion across Asia, with crypto set to be the firm's first area of focus. Source: [crypto.news, 15 Jun](https://crypto.news/a16z-launches-seoul-hub-to-support-crypto-and-tech-expansion-in-asia/)."
+  },
+  {
+   "idx": 34,
+   "title": "World > Plume's Bybit deal puts RWA yield in front of stablecoin users",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Plume and Bybit launched RWA fixed income vaults for stablecoin users as PLUME traded near $0.01152, gaining 10.7%, CoinGecko data now shows. Source: [crypto.news, 15 Jun](https://crypto.news/plumes-bybit-deal-puts-rwa-yield-in-front-of-stablecoin-users/)."
+  },
+  {
+   "idx": 35,
+   "title": "World > Gate opens access to Hong Kong stock trading powered by USDT",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Gate has launched access to more than 1,000 Hong Kong-listed stocks through its platform, allowing users to trade equities with USDT as crypto exchanges continue adding traditional financial products alongside digital assets. Source: [crypto.news, 15 Jun](https://crypto.news/gate-opens-access-to-hong-kong-stock-trading-powered-by-usdt/)."
+  },
+  {
+   "idx": 36,
+   "title": "World > Ripple exec says banks want crypto benefits without the complexity",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Ripple's Cassie Craddock says banks want easier digital asset access; UK and EU licences support European cross-border payment services now. Source: [crypto.news, 15 Jun](https://crypto.news/ripple-exec-says-banks-want-crypto-benefits-without-the-complexity/)."
+  },
+  {
+   "idx": 37,
+   "title": "World > World Liberty funds $250,000 UFC Freedom 250 fighter bonuses with USD1",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "World Liberty Financial has committed $250,000 in USD1 stablecoin bonuses for UFC Freedom 250, as its dollar-pegged token's circulating supply has reached about $4.4 billion and the project continues to face regulatory and political scrutiny. Source: [crypto.news, 15 Jun](https://crypto.news/world-liberty-funds-250000-ufc-freedom-250-fighter-bonuses-with-usd1/)."
+  },
+  {
+   "idx": 38,
+   "title": "World > XRP Price Analysis: Can XRP Break $1.20 After Upbit Flow Surge?",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "XRP trades near $1.18 as ETF inflows, Upbit wallet flows, and technical resistance shape its next move toward the $1.20-$1.30 zone. Source: [crypto.news, 15 Jun](https://crypto.news/xrp-price-analysis-can-xrp-break-1-20-after-upbit-flow-surge/)."
+  },
+  {
+   "idx": 39,
+   "title": "World > Kalshi dispute reaches New Mexico as CFTC defends federal oversight claim",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "New Mexico has become the eighth U.S. Source: [crypto.news, 15 Jun](https://crypto.news/kalshi-dispute-reaches-new-mexico-as-cftc-defends-federal-oversight-claim/)."
+  },
+  {
+   "idx": 40,
+   "title": "World > Aztec Connect loses $2.1m after old contract exploit",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Aztec Connect lost $2.1m after an old immutable smart contract was exploited, while Aztec Labs said the current network stayed safe from it. Source: [crypto.news, 15 Jun](https://crypto.news/aztec-connect-loses-2-1m-after-old-contract-exploit/)."
+  },
+  {
+   "idx": 41,
+   "title": "World > Cardano's 1,096 BTC dispute grows after Hoskinson AMA",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Braziel presses for records after Hoskinson linked Cardano's 1,096 BTC to audit costs tied to Michael Parsons and early sale checks in 2026. Source: [crypto.news, 15 Jun](https://crypto.news/cardanos-1096-btc-dispute-grows-after-hoskinson-ama/)."
+  },
+  {
+   "idx": 42,
+   "title": "World > MiCA deadline: 75% of EU crypto firms may lose licenses on July 1",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "MiCA's July 1 deadline could force unlicensed EU crypto firms to halt services, leaving users to move funds or check licensed platforms now. Source: [crypto.news, 15 Jun](https://crypto.news/mica-deadline-75-of-eu-crypto-firms-may-lose-licenses-on-july-1/)."
+  },
+  {
+   "idx": 43,
+   "title": "World > Strategy bought $100 million more Bitcoin but critics say MSTR shareholders now own less of it",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Strategy (formerly MicroStrategy) added another $100 million of Bitcoin to its balance sheet last week, extending a buying campaign that has made the company the world's largest corporate holder of the digital asset while sharpening a debate over... Source: [CryptoSlate, 15 Jun](https://cryptoslate.com/strategy-bought-100-million-more-bitcoin-but-critics-say-mstr-shareholders-now-own-less-of-it/)."
+  },
+  {
+   "idx": 44,
+   "title": "World > Congress moves to rebuild crypto crime task force after DOJ dismantled its dedicated crypto team",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "The bill avoids market regulation while trying to rebuild federal coordination for hacks, tracing, and victims. Source: [CryptoSlate, 15 Jun](https://cryptoslate.com/congress-wants-crypto-theft-task-force-after-doj-disbanded-ncet/)."
+  },
+  {
+   "idx": 45,
+   "title": "World > SpaceX rally extends as Elon Musk's $1 trillion revenue call draws retail and crypto traders",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "SpaceX shares rose in early market trading Monday, extending gains from its record IPO debut after Elon Musk said the company could reach $1 trillion in annual revenue by the end of the decade. Source: [CryptoSlate, 15 Jun](https://cryptoslate.com/spacex-rally-extends-as-elon-musks-1-trillion-revenue-call-draws-retail-and-crypto-traders/)."
+  },
+  {
+   "idx": 46,
+   "title": "World > Asia's top Bitcoin holder wants to turn its BTC pile into income, but the returns hide new risks",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Siiibo deal gives its BTC treasury regulated rails, but the product terms will decide whether investors get access or complexity. Source: [CryptoSlate, 15 Jun](https://cryptoslate.com/asias-top-bitcoin-holder-wants-to-turn-its-btc-pile-into-income-but-the-returns-hide-new-risks/)."
+  },
+  {
+   "idx": 47,
+   "title": "World > Did Tether just freeze $72M in USDT with no link to a hack in Monero money laundering sting?",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "A reported $120.2 million USDT routing through Monero left about $72 million frozen, but the market impact showed how quickly traceable liquidity can move toward harder-to-follow rails. Source: [CryptoSlate, 15 Jun](https://cryptoslate.com/did-tether-just-freeze-72m-in-usdt-with-link-to-hack-in-monero-money-laundering-sting/)."
+  },
+  {
+   "idx": 48,
+   "title": "World > How the SEC's five-year plan could accelerate tokenized capital markets",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The agency that spent the better part of a decade defining crypto policy through enforcement has published a five-year plan describing blockchain as a technology with \"the potential to revolutionize America's financial infrastructure.\" The SEC's... Source: [CryptoSlate, 15 Jun](https://cryptoslate.com/how-the-secs-five-year-plan-could-accelerate-tokenized-capital-markets/)."
+  },
+  {
+   "idx": 49,
+   "title": "MENA > Santiment says Iran deal sparks crypto's next bull cycle",
+   "section": "MENA",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Bitcoin has climbed more than 11% from its early June low as Santiment says the U.S.-Iran peace agreement may be laying the groundwork for a longer crypto bull market. Source: [crypto.news, 15 Jun](https://crypto.news/santiment-says-iran-deal-sparks-cryptos-next-bull-cycle/)."
+  },
+  {
+   "idx": 50,
+   "title": "MENA > Bitcoin breaks $67K after Trump signs Iran peace deal",
+   "section": "MENA",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Bitcoin has climbed above $67,000 after U.S. President Donald Trump confirmed that the U.S. Source: [crypto.news, 15 Jun](https://crypto.news/bitcoin-breaks-67k-after-trump-signs-iran-peace-deal/)."
+  },
+  {
+   "idx": 51,
+   "title": "MENA > Arthur Hayes scoops up $5.4M in Ethereum after Iran deal",
+   "section": "MENA",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Ethereum has surged nearly 6% and attracted fresh whale buying after a reported U.S.-Iran peace agreement improved risk sentiment across global markets. Source: [crypto.news, 15 Jun](https://crypto.news/arthur-hayes-scoops-up-5-4m-in-ethereum-after-iran-deal/)."
+  },
+  {
+   "idx": 52,
+   "title": "MENA > Bitcoin reclaims $66K after Trump says ships are moving through Hormuz",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin has reclaimed the $66,000 level after remarks from U.S. President Donald Trump and reports of a tentative U.S.-Iran peace agreement revived risk appetite across global markets. Source: [crypto.news, 15 Jun](https://crypto.news/bitcoin-reclaims-66k-after-trump-says-ships-are-moving-through-hormuz/)."
+  },
+  {
+   "idx": 53,
+   "title": "MENA > The Iran deal is done. Why Bitcoin is not celebrating",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The US and Iran reached a deal on June 14 and Bitcoin rose just 2%. Three broken ceasefires taught the market why a peace headline is not a peace. Source: [crypto.news, 15 Jun](https://crypto.news/iran-deal-done-bitcoin-not-celebrating/)."
+  },
+  {
+   "idx": 54,
+   "title": "MENA > Bitcoin reclaims $65K as oil falls to a two-month low, more gains ahead or a dead cat bounce?",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin has reclaimed $65,000 after oil prices plunged to a two-month low following a reported US-Iran peace agreement that eased concerns over disruptions in the Strait of Hormuz. Source: [crypto.news, 15 Jun](https://crypto.news/bitcoin-reclaims-65k-as-oil-falls-to-a-two-month-low-more-gains-ahead-or-a-dead-cat-bounce/)."
+  },
+  {
+   "idx": 55,
+   "title": "MENA > What could move crypto and Bitcoin markets this week",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Crypto markets watch the Fed, Kevin Warsh and Iran peace deal news as Bitcoin rebounds above $65K before key US economic data due this week. Source: [crypto.news, 15 Jun](https://crypto.news/what-could-move-crypto-and-bitcoin-markets-this-week/)."
+  },
+  {
+   "idx": 56,
+   "title": "MENA > Bitcoin price climbs above $65K after U.S.-Iran peace deal lifts markets",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitcoin rose above $65,500 after a U.S.-Iran deal eased oil fears, while ETF outflows and technical resistance still pressure BTC price. Source: [crypto.news, 15 Jun](https://crypto.news/bitcoin-price-climbs-above-65k-after-u-s-iran-peace-deal-lifts-markets/)."
+  },
+  {
+   "idx": 57,
+   "title": "MENA > Bitcoin jumps as Trump's Iran deal reopens Hormuz - but will Warsh's first Fed meeting kill the rally?",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin climbed back above $65,000 earlier today, reversing weeks of intense selling pressure after a sudden diplomatic breakthrough between the United States and Iran lifted a major geopolitical cloud over global financial markets. Source: [CryptoSlate, 15 Jun](https://cryptoslate.com/bitcoin-jumps-as-trumps-iran-deal-reopens-hormuz-but-will-warshs-first-fed-meeting-kill-the-rally/)."
+  }
+ ]
+}

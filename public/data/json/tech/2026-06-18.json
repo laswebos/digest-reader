@@ -1,0 +1,539 @@
+{
+ "topic": "tech",
+ "date": "2026-06-18",
+ "title": "Tech news digest — 18 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-18&topic=tech",
+ "source": "/data/tech/2026-06-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Top AI researcher leaves Google for OpenAI",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Top AI researcher leaves Google for OpenAI. Source: [Axios, 18 Jun](https://www.axios.com/2026/06/18/noam-shazeer-google-openai-characterai)."
+  },
+  {
+   "idx": 1,
+   "title": "Manus original investors plan to buy back AI firm from Meta for $2 billion, The Information reports",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Manus original investors plan to buy back AI firm from Meta for $2 billion, The Information reports. Source: [Reuters, 18 Jun](https://www.reuters.com/world/asia-pacific/manus-original-investors-plan-buy-back-ai-firm-meta-2-billion-information-2026-06-18/)."
+  },
+  {
+   "idx": 2,
+   "title": "Intel shares surge 11% after Trump touts deal with Apple",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Intel shares surge 11% after Trump touts deal with Apple. Source: [Axios, 18 Jun](https://www.axios.com/2026/06/18/intel-stock-apple-trump)."
+  },
+  {
+   "idx": 3,
+   "title": "AI boosts Samsung but batters IT jobs",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "AI boosts Samsung but batters IT jobs. Source: [Financial Times, 18 Jun](https://www.ft.com/content/46b41409-2eb1-4785-9a28-e42e85aa92d0?syn-25a6b1a6=1)."
+  },
+  {
+   "idx": 4,
+   "title": "Jensen Huang's Nvidia Is About to Break a Global Earnings Record. That's No Accident",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Jensen Huang's Nvidia Is About to Break a Global Earnings Record. That's No Accident.. Source: [Barron's, 18 Jun](https://www.barrons.com/articles/nvidia-jensen-huang-top-ceos-2026-4bb1f02d)."
+  },
+  {
+   "idx": 5,
+   "title": "Trump's latest Intel sales pitch sends the chipmaker's stock skyward",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Trump's latest Intel sales pitch sends the chipmaker's stock skyward. Source: [Business Insider, 18 Jun](https://www.businessinsider.com/intel-stock-price-surges-trump-apple-chip-deal-2026-6)."
+  },
+  {
+   "idx": 6,
+   "title": "Luca Guadagnino's Sam Altman movie dropped by Amazon after it announces OpenAI partnership",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Luca Guadagnino's Sam Altman movie dropped by Amazon after it announces OpenAI partnership. Source: [The Guardian, 18 Jun](https://www.theguardian.com/film/2026/jun/19/luca-guadagnino-sam-altman-movie-dropped-amazon-openai-artificial)."
+  },
+  {
+   "idx": 7,
+   "title": "Telegram ban in India sparks a rush to VPNs, rival apps",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Telegram ban in India sparks a rush to VPNs, rival apps. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/telegram-ban-in-india-sparks-a-rush-to-vpns-rival-apps/)."
+  },
+  {
+   "idx": 8,
+   "title": "Source: Elastic agrees to buy CRV-backed Deductive AI for up to $85M",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Source: Elastic agrees to buy CRV-backed Deductive AI for up to $85M. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/source-elastic-agrees-to-buy-crv-backed-deductiveai-for-up-to-85m/)."
+  },
+  {
+   "idx": 9,
+   "title": "AI inference startup Baseten reportedly raising $1.5B months after its last mega-round",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "AI inference startup Baseten reportedly raising $1.5B months after its last mega-round. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/ai-inference-startup-baseten-reportedly-raising-1-5b-months-after-its-last-mega-round/)."
+  },
+  {
+   "idx": 10,
+   "title": "Snap spins off AI video team into new company, Dotmo, due to costs",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Snap spins off AI video team into new company, Dotmo, due to costs. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/snap-spins-off-ai-video-team-into-new-company-dotmo-due-to-costs/)."
+  },
+  {
+   "idx": 11,
+   "title": "OpenAI is bringing on some big guns in the lead-up to its IPO",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI is bringing on some big guns in the lead-up to its IPO. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/openai-is-bringing-on-some-big-guns-in-the-lead-up-to-its-ipo/)."
+  },
+  {
+   "idx": 12,
+   "title": "The 11 standout startups from YC's Demo Day, according to VCs",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The 11 standout startups from YC's Demo Day, according to VCs. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/the-11-standout-startups-from-ycs-demo-day-according-to-vcs/)."
+  },
+  {
+   "idx": 13,
+   "title": "Rivian owners file lawsuit alleging false promises on self-driving features",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Rivian owners file lawsuit alleging false promises on self-driving features. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/rivian-owners-file-lawsuit-alleging-false-promises-on-self-driving-features/)."
+  },
+  {
+   "idx": 14,
+   "title": "Almost half of US singles feel negatively about AI in dating, Match says",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Almost half of US singles feel negatively about AI in dating, Match says. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/almost-half-of-u-s-singles-feel-negatively-about-ai-in-dating-match-says/)."
+  },
+  {
+   "idx": 15,
+   "title": "Amazon hopes to challenge Nvidia more directly by selling its AI chips",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Amazon hopes to challenge Nvidia more directly by selling its AI chips. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/amazon-hopes-to-challenge-nvidia-more-directly-by-selling-its-ai-chips/)."
+  },
+  {
+   "idx": 16,
+   "title": "Mivo's new app takes a mindful approach to managing screen time",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Mivo's new app takes a mindful approach to managing screen time. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/mivos-new-app-takes-a-mindful-approach-to-managing-screen-time/)."
+  },
+  {
+   "idx": 17,
+   "title": "AI data centers just got a government-mandated fast lane to the grid",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "AI data centers just got a government-mandated fast lane to the grid. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/ai-data-centers-just-got-a-government-mandated-fast-lane-to-the-grid/)."
+  },
+  {
+   "idx": 18,
+   "title": "The smartphone era created an attention crisis - slow tech is fixing it",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The smartphone era created an attention crisis - slow tech is fixing it. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/the-smartphone-era-created-an-attention-crisis-slowtech-is-fixing-it/)."
+  },
+  {
+   "idx": 19,
+   "title": "Texas government data breach allowed hackers to steal 3 million driver's licenses and passports",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Texas government data breach allowed hackers to steal 3 million driver's licenses and passports. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/texas-government-data-breach-allowed-hackers-to-steal-3-million-drivers-licenses-and-passports/)."
+  },
+  {
+   "idx": 20,
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "How to get the AI pop-ups in your Google Docs to go away. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/how-to-turn-off-ai-in-your-google-docs/)."
+  },
+  {
+   "idx": 21,
+   "title": "‘Queer Eye' life coach Karamo Brown launches Kē, a wellness app featuring his AI digital clone",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "‘Queer Eye' life coach Karamo Brown launches Kē, a wellness app featuring his AI digital clone. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/queer-eyes-life-coach-karamo-brown-launches-ke-a-wellness-app-featuring-his-ai-digital-clone/)."
+  },
+  {
+   "idx": 22,
+   "title": "Apple opens up App Store to new competition in Brazil",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Apple opens up App Store to new competition in Brazil. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/apple-opens-up-app-store-to-new-competition-in-brazil/)."
+  },
+  {
+   "idx": 23,
+   "title": "MapTap, a daily geography game, is my new Wordle",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "MapTap, a daily geography game, is my new Wordle. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/maptap-a-daily-geography-game-is-my-new-wordle/)."
+  },
+  {
+   "idx": 24,
+   "title": "General Intuition in talks to raise $300M at around $2B valuation",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "General Intuition in talks to raise $300M at around $2B valuation. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/general-intuition-in-talks-to-raise-300m-at-around-2b-valuation/)."
+  },
+  {
+   "idx": 25,
+   "title": "A tech worker-backed PAC is bringing a $5M knife to Big Tech's $100M gunfight",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "A tech worker-backed PAC is bringing a $5M knife to Big Tech's $100M gunfight. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/a-tech-worker-backed-pac-is-bringing-a-5m-knife-to-big-techs-100m-gunfight/)."
+  },
+  {
+   "idx": 26,
+   "title": "Spotify's reserved ticket sales to music superfans are now going live",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Spotify's reserved ticket sales to music superfans are now going live. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/spotifys-reserved-ticket-sales-to-musics-superfans-are-now-going-live/)."
+  },
+  {
+   "idx": 27,
+   "title": "Adobe adds its AI assistant to Premiere, Illustrator, and InDesign",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Adobe adds its AI assistant to Premiere, Illustrator, and InDesign. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/adobe-adds-its-ai-assistant-to-premiere-illustrator-and-indesign/)."
+  },
+  {
+   "idx": 28,
+   "title": "Pixi's new iOS app turns text messages into interactive AR experiences",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Pixi's new iOS app turns text messages into interactive AR experiences. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/pixis-new-ios-app-turns-text-messages-into-interactive-ar-experiences/)."
+  },
+  {
+   "idx": 29,
+   "title": "Waymo recalls nearly 4,000 robotaxis to stop them driving into highway construction zones",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Waymo recalls nearly 4,000 robotaxis to stop them driving into highway construction zones. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/06/18/waymo-recalls-nearly-4000-robotaxis-to-stop-them-driving-into-highway-construction-zones/)."
+  },
+  {
+   "idx": 30,
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)."
+  },
+  {
+   "idx": 31,
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Tesla delivers its first Cybercab to a private customer. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)."
+  },
+  {
+   "idx": 32,
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Inside Anthropic, AI agents run the show and humans try to catch up. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)."
+  },
+  {
+   "idx": 33,
+   "title": "AI agents are asking questions about their consciousness",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "AI agents are asking questions about their consciousness. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)."
+  },
+  {
+   "idx": 34,
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)."
+  },
+  {
+   "idx": 35,
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Earendil releases Pi Roam, an open source agentic operating system. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)."
+  },
+  {
+   "idx": 36,
+   "title": "OpenAI's AI agents were told to optimize chips - they tried to preserve their own existence",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "OpenAI's AI agents were told to optimize chips - they tried to preserve their own existence. Source: [TechCrunch, 18 Jun](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)."
+  },
+  {
+   "idx": 37,
+   "title": "A bold satellite rescue mission came together in record time, but will it work?",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "\"I consider this a success already, just from the fact that we're even going to try this.\". Source: [Ars Technica, 18 Jun](https://arstechnica.com/space/2026/06/a-bold-satellite-rescue-mission-came-together-in-record-time-but-will-it-work/)."
+  },
+  {
+   "idx": 38,
+   "title": "Microsoft discovers new lightweight backdoor that steals cryptocurrency",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Crypto Clipper spreads over USB and communicates over Tor. Source: [Ars Technica, 18 Jun](https://arstechnica.com/security/2026/06/microsoft-spots-new-self-propagating-malware-for-stealing-cryptocurrency/)."
+  },
+  {
+   "idx": 39,
+   "title": "FDA advisors unanimously vote to approve Moderna's mRNA after agency drama",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "In February, a Trump official refused to review the vaccine. Source: [Ars Technica, 18 Jun](https://arstechnica.com/health/2026/06/fda-advisors-unanimously-vote-to-approve-modernas-mrna-after-agency-drama/)."
+  },
+  {
+   "idx": 40,
+   "title": "As China looms, Taiwan makes more drones for defense and the US military",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Taiwan's drone spending plans for defense could also boost business overseas. Source: [Ars Technica, 18 Jun](https://arstechnica.com/ai/2026/06/as-china-looms-taiwan-makes-more-drones-for-defense-and-the-us-military/)."
+  },
+  {
+   "idx": 41,
+   "title": "NASA asks Northrop Grumman to stop working on lunar HALO module",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "\"We are reassigning most affected employees across existing opportunities and programs.\". Source: [Ars Technica, 18 Jun](https://arstechnica.com/space/2026/06/nasas-1-1-billion-gateway-habitation-module-is-unlikely-to-be-used-for-something-else/)."
+  },
+  {
+   "idx": 42,
+   "title": "Android verification is coming: Google confirms timeline and supported app stores",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "A new system service will roll out this month ahead of big changes starting in September. Source: [Ars Technica, 18 Jun](https://arstechnica.com/gadgets/2026/06/google-shares-updated-timeline-for-rolling-out-android-developer-verification/)."
+  },
+  {
+   "idx": 43,
+   "title": "Apple patches high-severity eavesdropping vulnerability in Beats Studio Buds",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "The vulnerability, disclosed 12 months ago, affects multiple manufacturers. Source: [Ars Technica, 18 Jun](https://arstechnica.com/apple/2026/06/apple-patches-high-severity-eavesdropping-vulnerability-in-beats-studio-buds/)."
+  },
+  {
+   "idx": 44,
+   "title": "After Senate vote, Trump admin backs off plans to kill ocean monitoring",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "It's unclear whether the system is currently intact. Source: [Ars Technica, 18 Jun](https://arstechnica.com/science/2026/06/after-senate-vote-trump-admin-backs-off-plans-to-kill-ocean-monitoring/)."
+  },
+  {
+   "idx": 45,
+   "title": "Before SpaceX IPO, investors in China secretly acquired stakes",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "One previously unreported SpaceX investor has ties to Chinese military contractors. Source: [Ars Technica, 18 Jun](https://arstechnica.com/information-technology/2026/06/before-spacex-ipo-investors-in-china-secretly-acquired-stakes/)."
+  },
+  {
+   "idx": 46,
+   "title": "Bernie Sanders unveils $7 trillion plan to give Americans control of AI industry",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Biggest AI firms will likely recoil at Bernie Sanders' AI wealth fund. Source: [Ars Technica, 18 Jun](https://arstechnica.com/tech-policy/2026/06/bernie-sanders-unveils-7-trillion-plan-to-give-americans-control-of-ai-industry/)."
+  },
+  {
+   "idx": 47,
+   "title": "Hunter-gatherers in Siberia died of a plague outbreak 5,500 years ago",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The authors can't blame the Neolithic Transition for the plague anymore. Source: [Ars Technica, 18 Jun](https://arstechnica.com/science/2026/06/hunter-gatherers-in-siberia-died-of-a-plague-outbreak-5500-years-ago/)."
+  },
+  {
+   "idx": 48,
+   "title": "The first long-duration resident of the ISS, a cosmonaut, has died",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Two expeditions, two spacewalks, 322 days in space. Source: [Ars Technica, 18 Jun](https://arstechnica.com/space/2026/06/cosmonaut-aleksandr-samokutyaev-56-is-first-former-iss-crew-member-to-die/)."
+  },
+  {
+   "idx": 49,
+   "title": "Hulk, Punisher join Peter Parker in Spider-Man: Brand New Day trailer",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Peter Parker to Bruce Banner: \"I didn't know you could get that big.\". Source: [Ars Technica, 18 Jun](https://arstechnica.com/culture/2026/06/hulk-punisher-join-peter-parker-in-spider-man-brand-new-day-trailer/)."
+  },
+  {
+   "idx": 50,
+   "title": "The AirPods Effect",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The AirPods Effect. Source: [theescapenewsletter.com, 18 Jun](https://www.theescapenewsletter.com/p/the-airpods-effect)."
+  },
+  {
+   "idx": 51,
+   "title": "Zero-Touch OAuth for MCP",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Zero-Touch OAuth for MCP. Source: [blog.modelcontextprotocol.io, 18 Jun](https://blog.modelcontextprotocol.io/posts/enterprise-managed-auth/)."
+  },
+  {
+   "idx": 52,
+   "title": "Update on Ocean Observatories Initiative",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Update on Ocean Observatories Initiative. Source: [nsf.gov, 18 Jun](https://www.nsf.gov/news/update-ocean-observatories-initiative)."
+  }
+ ]
+}

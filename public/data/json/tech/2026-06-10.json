@@ -1,0 +1,569 @@
+{
+ "topic": "tech",
+ "date": "2026-06-10",
+ "title": "Tech news digest — 10 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-10&topic=tech",
+ "source": "/data/tech/2026-06-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Nvidia Buys Kumo AI To Bring AI Predictions To Business Data",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Nvidia Buys Kumo AI To Bring AI Predictions To Business Data. Source: [Forbes, 10 Jun](https://www.forbes.com/sites/janakirammsv/2026/06/10/nvidia-kumo-ai-enterprise-data/)."
+  },
+  {
+   "idx": 1,
+   "title": "Wall Street needs a crash course in the token economy ahead of AI IPOs. SpaceX offers a preview",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Wall Street needs a crash course in the token economy ahead of AI IPOs. SpaceX offers a preview. Source: [CNBC, 10 Jun](https://www.cnbc.com/2026/06/10/wall-street-needs-crash-course-in-tokens-ahead-openai-anthropic-ipos.html)."
+  },
+  {
+   "idx": 2,
+   "title": "Apollo leads $35 billion debt deal for Anthropic's compute",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Apollo leads $35 billion debt deal for Anthropic's compute. Source: [Axios, 10 Jun](https://www.axios.com/2026/06/10/apollo-anthropic-blackstone-broadcom)."
+  },
+  {
+   "idx": 3,
+   "title": "Google Turns to Samsung for Future AI Chip as Capacity Tightens",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Google Turns to Samsung for Future AI Chip as Capacity Tightens. Source: [The Information, 10 Jun](https://www.theinformation.com/articles/google-turns-samsung-future-ai-chip-capacity-tightens)."
+  },
+  {
+   "idx": 4,
+   "title": "GOOGL Explores Samsung Partnership For Next-Gen AI Chip Amid TSMC Capacity Crunch: Report",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "GOOGL Explores Samsung Partnership For Next-Gen AI Chip Amid TSMC Capacity Crunch: Report. Source: [Yahoo Finance, 10 Jun](https://finance.yahoo.com/sectors/technology/articles/googl-explores-samsung-partnership-next-170139630.html)."
+  },
+  {
+   "idx": 5,
+   "title": "This ‘Amazon For Travel' Platform Beat Earnings Expectations. The Stock Is Soaring",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "This ‘Amazon For Travel' Platform Beat Earnings Expectations. The Stock Is Soaring.. Source: [Barron's, 10 Jun](https://www.barrons.com/articles/navan-earnings-stock-price-2de35b33)."
+  },
+  {
+   "idx": 6,
+   "title": "NTT sets sights on Nvidia, AI race with $500m optical network fund",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "NTT sets sights on Nvidia, AI race with $500m optical network fund. Source: [Nikkei Asia, 10 Jun](https://asia.nikkei.com/business/technology/ntt-sets-sights-on-nvidia-ai-race-with-500m-optical-network-fund)."
+  },
+  {
+   "idx": 7,
+   "title": "OpenAI weighs leasing Ohio data center with Nvidia backing, The Information reports",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "OpenAI weighs leasing Ohio data center with Nvidia backing, The Information reports. Source: [Reuters, 10 Jun](https://www.reuters.com/technology/openai-weighs-leasing-ohio-data-center-with-nvidia-backing-information-reports-2026-06-10/)."
+  },
+  {
+   "idx": 8,
+   "title": "Opendoor's India exit is fueling a bigger conversation about AI and outsourcing",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Opendoor's India exit is fueling a bigger conversation about AI and outsourcing. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/opendoors-india-exit-is-fueling-a-bigger-conversation-about-ai-and-outsourcing/)."
+  },
+  {
+   "idx": 9,
+   "title": "Anthropic's Dario Amodei has just one direct report",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Anthropic's Dario Amodei has just one direct report. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/anthropics-dario-amodei-has-just-one-direct-report/)."
+  },
+  {
+   "idx": 10,
+   "title": "xAI fired an engineer who raised alarms about Grok safety, new lawsuit claims",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "xAI fired an engineer who raised alarms about Grok safety, new lawsuit claims. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/xai-fired-an-engineer-who-raised-alarms-about-grok-safety-new-lawsuit-claims/)."
+  },
+  {
+   "idx": 11,
+   "title": "Cybercriminals claim breach of Oracle PeopleSoft servers at 100-plus organizations",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Cybercriminals claim breach of Oracle PeopleSoft servers at 100-plus organizations. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/cybercriminals-claim-breach-of-oracle-peoplesoft-servers-at-100-plus-organizations/)."
+  },
+  {
+   "idx": 12,
+   "title": "Everyone wants a piece of Tesla's battery business",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Everyone wants a piece of Tesla's battery business. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/everyone-wants-a-piece-of-teslas-battery-business/)."
+  },
+  {
+   "idx": 13,
+   "title": "Fresh off bond sale, Amazon borrows $17.5B from banks as AI spending continues",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Fresh off bond sale, Amazon borrows $17.5B from banks as AI spending continues. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/fresh-off-bond-sale-amazon-borrows-17-5-billion-from-banks-as-ai-spending-continues/)."
+  },
+  {
+   "idx": 14,
+   "title": "North Koreans behind nearly half of US tech industry hacks, says CrowdStrike",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "North Koreans behind nearly half of US tech industry hacks, says CrowdStrike. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/north-koreans-behind-nearly-half-of-us-tech-industry-hacks-says-crowdstrike/)."
+  },
+  {
+   "idx": 15,
+   "title": "Wing drone delivery might not be a novelty anymore",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Wing drone delivery might not be a novelty anymore. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/wing-drone-delivery-might-not-be-a-novelty-anymore/)."
+  },
+  {
+   "idx": 16,
+   "title": "Netflix expands revamped mobile app across Asia and doubles down on kids' gaming",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Netflix expands revamped mobile app across Asia and doubles down on kids' gaming. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/netflix-expands-revamped-mobile-app-across-asia-and-doubles-down-on-kids-gaming/)."
+  },
+  {
+   "idx": 17,
+   "title": "‘AI-pilled' firms spend $7,500 per employee each month on AI",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "‘AI-pilled' firms spend $7,500 per employee each month on AI. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/ai-pilled-firms-spend-7500-per-employee-each-month-on-ai/)."
+  },
+  {
+   "idx": 18,
+   "title": "The Indian government got cold feet on Starlink just before SpaceX's IPO",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The Indian government got cold feet on Starlink just before SpaceX's IPO. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/the-indian-government-got-cold-feet-on-starlink-just-before-spacexs-ipo/)."
+  },
+  {
+   "idx": 19,
+   "title": "How memory tools can make AI models worse",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "How memory tools can make AI models worse. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/how-memory-tools-can-make-ai-models-worse/)."
+  },
+  {
+   "idx": 20,
+   "title": "Zest launches a restaurant discovery app powered by where people actually eat",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Zest launches a restaurant discovery app powered by where people actually eat. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/zest-launches-a-restaurant-discovery-app-powered-by-where-people-actually-eat/)."
+  },
+  {
+   "idx": 21,
+   "title": "Cybersecurity researchers aren't happy about the guardrails on Anthropic's Fable",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Cybersecurity researchers aren't happy about the guardrails on Anthropic's Fable. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/cybersecurity-researchers-arent-happy-about-the-guardrails-on-anthropics-fable/)."
+  },
+  {
+   "idx": 22,
+   "title": "Why enterprise AI will be a major focus at VivaTech 2026",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Why enterprise AI will be a major focus at VivaTech 2026. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/why-enterprise-ai-will-be-a-major-focus-at-vivatech-2026/)."
+  },
+  {
+   "idx": 23,
+   "title": "Datadog veterans launch AI coding startup Niteshift on a bet against Big AI lock-in",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Datadog veterans launch AI coding startup Niteshift on a bet against Big AI lock-in. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/datadog-veterans-launch-ai-coding-startup-niteshift-on-a-bet-against-big-ai-lock-in/)."
+  },
+  {
+   "idx": 24,
+   "title": "The three hard-tech moonshots fueling SpaceX's unbelievable IPO",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The three hard-tech moonshots fueling SpaceX's unbelievable IPO. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/the-three-hard-tech-moonshots-fueling-spacexs-unbelievable-ipo/)."
+  },
+  {
+   "idx": 25,
+   "title": "Pinterest bets on creators with Amazon Storefront integration",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Pinterest bets on creators with Amazon Storefront integration. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/pinterest-bets-on-creators-with-amazon-storefront-integration/)."
+  },
+  {
+   "idx": 26,
+   "title": "Warner Music acquires AI attribution startup Sureel AI",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Warner Music acquires AI attribution startup Sureel AI. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/warner-music-acquires-ai-attribution-startup-sureel-ai/)."
+  },
+  {
+   "idx": 27,
+   "title": "ServiceNow tells customers a bug left some of their data exposed to the internet",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "ServiceNow tells customers a bug left some of their data exposed to the internet. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/servicenow-tells-customers-a-bug-left-some-of-their-data-exposed-to-the-internet/)."
+  },
+  {
+   "idx": 28,
+   "title": "Jedify raises $24M to help companies arm AI agents with context on their business",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Jedify raises $24M to help companies arm AI agents with context on their business. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/jedify-raises-24m-to-help-companies-arm-ai-agents-with-context-on-their-business/)."
+  },
+  {
+   "idx": 29,
+   "title": "Decart's new world model can simulate hours of photorealistic driving - with some caveats",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Decart's new world model can simulate hours of photorealistic driving - with some caveats. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/decarts-new-world-model-can-simulate-hours-of-photorealistic-driving-with-some-caveats/)."
+  },
+  {
+   "idx": 30,
+   "title": "Snapchat limits users under 16 to sharing Spotlights with friends",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Snapchat limits users under 16 to sharing Spotlights with friends. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/snapchat-limits-users-under-16-to-sharing-spotlights-with-friends/)."
+  },
+  {
+   "idx": 31,
+   "title": "Avalanche's desktop fusion reactor delivers blistering-hot plasma",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Avalanche's desktop fusion reactor delivers blistering-hot plasma. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/avalanches-desktop-fusion-reactor-delivers-blistering-hot-plasma/)."
+  },
+  {
+   "idx": 32,
+   "title": "Why 2 SpaceX alumni are betting on solar and batteries to power the AI craze",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Why 2 SpaceX alumni are betting on solar and batteries to power the AI craze. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/why-two-spacex-alumni-are-betting-on-solar-and-batteries-to-power-the-ai-craze/)."
+  },
+  {
+   "idx": 33,
+   "title": "Waymo says it built a better benchmark for comparing robotaxis to humans",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Waymo says it built a better benchmark for comparing robotaxis to humans. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/waymo-says-it-built-a-better-benchmark-for-comparing-robotaxis-to-humans/)."
+  },
+  {
+   "idx": 34,
+   "title": "Meta signs first AI data center deal in India with Reliance",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Meta signs first AI data center deal in India with Reliance. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/meta-signs-first-ai-data-center-deal-in-india-with-reliance/)."
+  },
+  {
+   "idx": 35,
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)."
+  },
+  {
+   "idx": 36,
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Tesla delivers its first Cybercab to a private customer. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)."
+  },
+  {
+   "idx": 37,
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Inside Anthropic, AI agents run the show and humans try to catch up. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)."
+  },
+  {
+   "idx": 38,
+   "title": "AI agents are asking questions about their consciousness",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "AI agents are asking questions about their consciousness. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)."
+  },
+  {
+   "idx": 39,
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)."
+  },
+  {
+   "idx": 40,
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Earendil releases Pi Roam, an open source agentic operating system. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)."
+  },
+  {
+   "idx": 41,
+   "title": "OpenAI's AI agents were told to optimize chips - they tried to preserve their own existence",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "OpenAI's AI agents were told to optimize chips - they tried to preserve their own existence. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)."
+  },
+  {
+   "idx": 42,
+   "title": "Diabetes org apologizes for ejecting scientists over criticism of Trump",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "For days after the stunning incident, the ADA had doubled-down on the choice. Source: [Ars Technica, 10 Jun](https://arstechnica.com/health/2026/06/diabetes-org-apologizes-for-ejecting-scientists-over-criticism-of-trump/)."
+  },
+  {
+   "idx": 43,
+   "title": "Man sues Florida cops over arrest spurred by \"93% match\" in facial recognition",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Lawsuit: \"Police let an error-prone AI system stand in for an investigation.\". Source: [Ars Technica, 10 Jun](https://arstechnica.com/tech-policy/2026/06/man-jailed-due-to-faulty-face-recognition-says-florida-cops-ignored-other-evidence/)."
+  },
+  {
+   "idx": 44,
+   "title": "Logitech's foldable mouse is for people who refuse to carry a mouse with them",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The Mobi Fold is an $80 Bluetooth mouse with a silicone-wrapped hinge. Source: [Ars Technica, 10 Jun](https://arstechnica.com/gadgets/2026/06/logitechs-mobi-fold-folds-for-travel-but-i-prefer-a-different-portable-mouse/)."
+  },
+  {
+   "idx": 45,
+   "title": "Google DeepMind releases DiffusionGemma, a model that runs local AI 4x faster",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Diffusion AI is most common in image generation, but it can make text outputs much faster. Source: [Ars Technica, 10 Jun](https://arstechnica.com/google/2026/06/googles-latest-diffusiongemma-open-ai-model-comes-with-a-4x-speed-boost/)."
+  },
+  {
+   "idx": 46,
+   "title": "We managed to glean some interesting details about the Artemis III mission",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "\"I was on the phone with Blue Origin leadership that night, all the next day, all through the weekend.\". Source: [Ars Technica, 10 Jun](https://arstechnica.com/space/2026/06/we-managed-to-glean-some-interesting-details-about-the-artemis-iii-mission/)."
+  },
+  {
+   "idx": 47,
+   "title": "Nobody needs AI to search the Internet, court says in ruling against Google",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Google AI Overview court loss in Germany could spell doom for AI search industry. Source: [Ars Technica, 10 Jun](https://arstechnica.com/tech-policy/2026/06/nobody-needs-ai-to-search-the-internet-court-says-in-ruling-against-google/)."
+  },
+  {
+   "idx": 48,
+   "title": "Cheap Iranian drone downed $25 million US Army helicopter-maybe by chance",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The US military struck Iran again after an Iranian drone's lucky midair strike. Source: [Ars Technica, 10 Jun](https://arstechnica.com/gadgets/2026/06/cheap-iranian-drone-downed-25-million-us-army-helicopter-maybe-by-chance/)."
+  },
+  {
+   "idx": 49,
+   "title": "OB-GYNs release their own vaccine schedule, rejecting RFK Jr.'s meddling",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Thirteen other medical groups have already endorsed the independent schedule. Source: [Ars Technica, 10 Jun](https://arstechnica.com/health/2026/06/bucking-rfk-jr-ob-gyns-release-vaccine-guidance-that-conflicts-with-cdc/)."
+  },
+  {
+   "idx": 50,
+   "title": "Valve kills its retail gift card program due to scammers",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Move also cuts off a massive market of legit users who buy cards with physical cash. Source: [Ars Technica, 10 Jun](https://arstechnica.com/gaming/2026/06/valve-kills-its-retail-gift-card-program-due-to-scammers/)."
+  },
+  {
+   "idx": 51,
+   "title": "The 2026 Honda Prelude review: Didn't expect such a head-turner",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Honda's $42,000 hybrid coupe looks great, handles well, and gets 44 mpg. Source: [Ars Technica, 10 Jun](https://arstechnica.com/cars/2026/06/2026-honda-prelude-review-we-need-more-affordable-coupes-like-this/)."
+  },
+  {
+   "idx": 52,
+   "title": "Racist comments targeting politicians tripled since Meta relaxed its rules",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Violent threats against lawmakers have also surged on Facebook. Source: [Ars Technica, 10 Jun](https://arstechnica.com/tech-policy/2026/06/racist-comments-targeting-politicians-tripled-since-meta-relaxed-its-rules/)."
+  },
+  {
+   "idx": 53,
+   "title": "GM Energy introduces V2G support and new energy storage battery chemistry",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "There are more than a quarter of a million V2G-capable GM EVs on the roads already. Source: [Ars Technica, 10 Jun](https://arstechnica.com/cars/2026/06/gm-energy-introduces-v2g-support-and-new-energy-storage-battery-chemistry/)."
+  },
+  {
+   "idx": 54,
+   "title": "Sequoyah's syllabary created a written language for the Cherokee",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Sequoyah's syllabary created a written language for the Cherokee. Source: [smithsonianmag.com, 10 Jun](https://www.smithsonianmag.com/innovation/man-created-written-language-cherokee-did-efficiently-elegantly-peers-thought-magic-180988850/)."
+  },
+  {
+   "idx": 55,
+   "title": "US President says 'I love the inflation'",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "US President says 'I love the inflation'. Source: [CNBC, 10 Jun](https://www.cnbc.com/2026/06/10/trump-inflation-cpi-iran-oil.html)."
+  }
+ ]
+}

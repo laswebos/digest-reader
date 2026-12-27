@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-06-09",
+ "title": "Algo trading digest — 09 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-09&topic=algo",
+ "source": "/data/algo/2026-06-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Asymmetric Nonlinear Return Extrapolation and Optimal Portfolio Choice under Stochastic Volatility",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors extend the return extrapolation framework of Atmaz (2022) to incorporate two behaviorally realistic features absent from the linear benchmark: saturation in belief updating and asymmetry between gains and losses. Source: [arXiv, 09 Jun](https://arxiv.org/abs/2606.10805)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Mean-Variance Optimization in Ambiguous Financial Markets with Learning",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors consider a continuous time investment problem in a multi-asset Black-Scholes market with the following features: The assets' drifts are not known and constitute a source of model ambiguity. Source: [arXiv, 09 Jun](https://arxiv.org/abs/2606.11318)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Optimal exit strategies of CPT gamblers in unfair gambles",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper we study optimal exit strategies of gamblers with cumulative prospect theory (CPT) preferences in games where the expected payoff is strictly negative at each play, and formulate the problem as optimal stopping on asymmetric random... Source: [arXiv, 09 Jun](https://arxiv.org/abs/2606.10337)."
+  }
+ ]
+}

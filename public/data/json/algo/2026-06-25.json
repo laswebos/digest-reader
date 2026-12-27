@@ -1,0 +1,109 @@
+{
+ "topic": "algo",
+ "date": "2026-06-25",
+ "title": "Algo trading digest — 25 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-25&topic=algo",
+ "source": "/data/algo/2026-06-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Portfolio Optimization for Commodity ETFs under Heavy-Tailed Returns",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper examines portfolio optimization for commodity exchange-traded funds (ETFs) under heavy-tailed return behavior. Source: [arXiv, 25 Jun](https://arxiv.org/abs/2606.26625)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Data-Driven Duration Management -- Term Structure Forecasting Using Machine Learning",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper compares different methods for forecasting the term structure of U.S. and European zero-coupon government bonds using both traditional econometric and Machine Learning (ML) approaches. Source: [arXiv, 25 Jun](https://arxiv.org/abs/2606.26815)."
+  },
+  {
+   "idx": 2,
+   "title": "Research and strategy ideas > A sharp order-three obstruction to the aggregation of conditional price-of-risk attribution",
+   "section": "Research and strategy ideas",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The authors study the squared price-of-risk premium of a portfolio -- an integrated conditional squared Sharpe-ratio functional, not an expected excess return -- and its attribution to causal drivers. Source: [arXiv, 25 Jun](https://arxiv.org/abs/2606.26835)."
+  },
+  {
+   "idx": 3,
+   "title": "Research and strategy ideas > Decision-Aware Evaluation of Covariance Estimators under Heavy Tails, with Application to Minimum-Variance Portfolios",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "A predictive model inside a decision system is usually selected by a statistical accuracy criterion, not by the quality of the decisions it produces. Source: [arXiv, 25 Jun](https://arxiv.org/abs/2606.27462)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > Pretrained Time-Series Foundation Models for Financial Return Forecasting",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Financial return forecasting is a difficult test case for time-series foundation models (TSFMs) due to low signal-to-noise ratios, structural breaks, heavy tails, and weak persistence. Source: [arXiv, 25 Jun](https://arxiv.org/abs/2606.27100)."
+  },
+  {
+   "idx": 5,
+   "title": "Quant > Conditional Leibniz Derivative Estimation with an Application to American Call Min-Options",
+   "section": "Quant",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Leibniz derivative estimation is a Monte Carlo technique for estimating derivatives of a discontinuous sample performance in stochastic models with respect to parameters of interest. Source: [arXiv, 25 Jun](https://arxiv.org/abs/2606.27046)."
+  },
+  {
+   "idx": 6,
+   "title": "Quant > Valuing American options and Flexible Forwards contracts in time-dependent models",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper develops a damped-Sinc spectral method (DSINC) for pricing American-type options under time-dependent stochastic volatility with a known characteristic function. Source: [arXiv, 25 Jun](https://arxiv.org/abs/2606.27335)."
+  },
+  {
+   "idx": 7,
+   "title": "Quant > Robust Hedging Valuation Adjustment under Liquidity--Demand Stress",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper develops a robust hedging valuation adjustment (HVA) measure for dynamic hedging. Source: [arXiv, 25 Jun](https://arxiv.org/abs/2606.26731)."
+  },
+  {
+   "idx": 8,
+   "title": "Quant > Endogenous Reinsurance Pricing in Large Competitive Insurance Markets: Finite-Player and Mean Field Analysis",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors study endogenous reinsurance pricing in a competitive insurance market with one strategic reinsurer and many heterogeneous insurers. Source: [arXiv, 25 Jun](https://arxiv.org/abs/2606.27150)."
+  },
+  {
+   "idx": 9,
+   "title": "Open-source crypto algo projects > ccxt 4.5.60: chore(deps): bump phpseclib/phpseclib from 2.0.54 to 2.0.55 by @dependabot[bot]",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 4.5.60 of ccxt: chore(deps): bump phpseclib/phpseclib from 2.0.54 to 2.0.55 by @dependabot[bot] in https://github.com/ccxt/ccxt/pull/28897. Source: [ccxt release, 25 Jun](https://github.com/ccxt/ccxt/releases/tag/v4.5.60)."
+  }
+ ]
+}

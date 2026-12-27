@@ -1,0 +1,209 @@
+{
+ "topic": "ai",
+ "date": "2026-06-05",
+ "title": "AI coding digest — 05 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-05&topic=ai",
+ "source": "/data/ai/2026-06-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kilo Code 7.3.32 released",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 7.3.32 of Kilo Code is out. Source: [Kilo Code release, 05 Jun](https://github.com/Kilo-Org/kilocode/releases/tag/v7.3.32)."
+  },
+  {
+   "idx": 1,
+   "title": "Kilo Code 7.3.33: Prevent the macOS Apple Silicon CLI from failing to start because of malformed",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 7.3.33 of Kilo Code: Prevent the macOS Apple Silicon CLI from failing to start because of malformed bundled exports. Source: [Kilo Code release, 05 Jun](https://github.com/Kilo-Org/kilocode/releases/tag/v7.3.33)."
+  },
+  {
+   "idx": 2,
+   "title": "Kilo Code 7.3.39: Keep chat auto-scroll active when interacting with question answers and other",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 7.3.39 of Kilo Code: Keep chat auto-scroll active when interacting with question answers and other controls. Source: [Kilo Code release, 05 Jun](https://github.com/Kilo-Org/kilocode/releases/tag/v7.3.39)."
+  },
+  {
+   "idx": 3,
+   "title": "Claude Code 2.1.165 released",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.165 of Claude Code is out. Source: [Claude Code release, 05 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.165)."
+  },
+  {
+   "idx": 4,
+   "title": "Cline cli-v3.0.20: Installed plugin wrappers are now named from their source (npm package name,",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release cli-v3.0.20 of Cline: Installed plugin wrappers are now named from their source (npm package name, git repo, remote filename, official slug, or local directory) instead of an opaque hash,. Source: [Cline release, 05 Jun](https://github.com/cline/cline/releases/tag/cli-v3.0.20)."
+  },
+  {
+   "idx": 5,
+   "title": "Cline 3.88.0: Add the latest Fireworks AI serverless models and update the default Fireworks",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 3.88.0 of Cline: Add the latest Fireworks AI serverless models and update the default Fireworks model to Kimi K2.6. Source: [Cline release, 05 Jun](https://github.com/cline/cline/releases/tag/v3.88.0)."
+  },
+  {
+   "idx": 6,
+   "title": "Gemini CLI 0.45.2: fix(patch): cherry-pick f40498d to release/v0.45.1-pr-27676 to patch version",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.45.2 of Gemini CLI adds this change: fix(patch): cherry-pick f40498d to release/v0.45.1-pr-27676 to patch version v0.45.1 and create version 0.45.2 by @gemini-cli-robot in. Source: [Gemini CLI release, 05 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.45.2)."
+  },
+  {
+   "idx": 7,
+   "title": "Gemini CLI 0.46.0-preview.2: fix(patch): cherry-pick f40498d to release/v0.46.0-preview.1-pr-27676 to patch",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.46.0-preview.2 of Gemini CLI adds this change: fix(patch): cherry-pick f40498d to release/v0.46.0-preview.1-pr-27676 to patch version v0.46.0-preview.1 and create version 0.46.0-preview.2 by @gemini-cli-robot in. Source: [Gemini CLI release, 05 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.46.0-preview.2)."
+  },
+  {
+   "idx": 8,
+   "title": "Gemini CLI 0.47.0-nightly.20260605.g4196596f7 released",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.47.0-nightly.20260605.g4196596f7 of Gemini CLI is out. Source: [Gemini CLI release, 05 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.47.0-nightly.20260605.g4196596f7)."
+  },
+  {
+   "idx": 9,
+   "title": "Ollama 0.30.6: Gemma 4 QAT weights: the Gemma 4 family is now optimized with",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.30.6 of Ollama adds this change: Gemma 4 QAT weights: the Gemma 4 family is now optimized with Quantization-Aware Training (QAT) to dramatically reduce memory requirements and maximize on-device. Source: [Ollama release, 05 Jun](https://github.com/ollama/ollama/releases/tag/v0.30.6)."
+  },
+  {
+   "idx": 10,
+   "title": "OpenCode 1.16.0: Added managed workspace cloning that keeps dirty and untracked files",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 1.16.0 of OpenCode: Added managed workspace cloning that keeps dirty and untracked files. Source: [OpenCode release, 05 Jun](https://github.com/anomalyco/opencode/releases/tag/v1.16.0)."
+  },
+  {
+   "idx": 11,
+   "title": "OpenCode 1.16.2: Reasoning summaries now only run on providers that support them, avoiding GPT-5",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 1.16.2 of OpenCode: Reasoning summaries now only run on providers that support them, avoiding GPT-5 request failures on compatible backends. Source: [OpenCode release, 05 Jun](https://github.com/anomalyco/opencode/releases/tag/v1.16.2)."
+  },
+  {
+   "idx": 12,
+   "title": "OpenAI CFO: Not knowing AI tools like Codex is now a dealbreaker for finance hires",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI CFO: Not knowing AI tools like Codex is now a dealbreaker for finance hires. Source: [Fortune, 05 Jun](https://fortune.com/2026/06/05/openai-cfo-sarah-friar-ai-tools-codex-finance-hires/)."
+  },
+  {
+   "idx": 13,
+   "title": "SpaceX likely to purchase Cursor in the near future, says 22V's Dauvin Peterson",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "SpaceX likely to purchase Cursor in the near future, says 22V's Dauvin Peterson. Source: [CNBC, 05 Jun](https://www.cnbc.com/video/2026/06/05/spacex-likely-to-purchase-cursor-in-the-near-future-says-22vs-dauvin-peterson.html)."
+  },
+  {
+   "idx": 14,
+   "title": "AI Coding Startup Lovable In Talks To Raise Funding At A $12 Billion Valuation",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "AI Coding Startup Lovable In Talks To Raise Funding At A $12 Billion Valuation. Source: [Forbes, 05 Jun](https://www.forbes.com/sites/rashishrivastava/2026/06/05/ai-coding-startup-lovable-in-talks-to-raise-funding-at-a-12-billion-valuation/)."
+  },
+  {
+   "idx": 15,
+   "title": "The token bill comes due: Inside the industry scramble to manage AI's runaway costs",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The token bill comes due: Inside the industry scramble to manage AI's runaway costs. Source: [TechCrunch, 05 Jun](https://techcrunch.com/2026/06/05/the-token-bill-comes-due-inside-the-industry-scramble-to-manage-ais-runaway-costs/)."
+  },
+  {
+   "idx": 16,
+   "title": "This AI startup says it saves $30,000 a month because of a quirk in OpenAI and Anthropic's pricing",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "This AI startup says it saves $30,000 a month because of a quirk in OpenAI and Anthropic's pricing. Source: [Business Insider, 05 Jun](https://www.businessinsider.com/claude-code-codex-token-bill-save-money-openai-anthropic-foyer-2026-6)."
+  },
+  {
+   "idx": 17,
+   "title": "OpenAI and Anthropic's next lock-in play: Databases of coding intent",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI and Anthropic's next lock-in play: Databases of coding intent. Source: [Business Insider, 05 Jun](https://www.businessinsider.com/openai-anthropic-ai-coding-database-intent-samuel-colvin-pydantic-2026-6)."
+  },
+  {
+   "idx": 18,
+   "title": "The Beginner's Guide to Vibe Coding",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The Beginner's Guide to Vibe Coding. Source: [Business Insider, 05 Jun](https://www.businessinsider.com/beginners-guide-ai-vibe-coding-lovable-base44-claude-2026-6)."
+  },
+  {
+   "idx": 19,
+   "title": "Anthropic says Claude now writes over 90% of its code and wants the world to have an AI pause button",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Anthropic is sharing internal data showing how much Claude is speeding up its own AI development: more than 80 percent of production code now comes from Claude, and engineers are shipping eight times as much code per day as in 2024. Source: [The Decoder, 05 Jun](https://the-decoder.com/anthropic-says-claude-now-writes-over-90-of-its-code-and-wants-the-world-to-have-an-ai-pause-button/)."
+  }
+ ]
+}

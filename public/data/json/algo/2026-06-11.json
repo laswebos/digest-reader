@@ -1,0 +1,89 @@
+{
+ "topic": "algo",
+ "date": "2026-06-11",
+ "title": "Algo trading digest — 11 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-11&topic=algo",
+ "source": "/data/algo/2026-06-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > A Declining CVaR Glidepath Framework for Target-Date Fund Design with an Application to the Chilean Pension System",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors propose a framework for designing Target-Date Funds (TDFs) around an explicit return objective while controlling risk directly at the portfolio level through a declining Conditional Value-at-Risk (CVaR) constraint. Source: [arXiv, 11 Jun](https://arxiv.org/abs/2606.13618)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Two Sides of Schur Damping: High-Dimensional Pseudo-Likelihoods and Portfolio Allocation",
+   "section": "Research and strategy ideas",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Two communities that rarely cite each other -- spatial statisticians fitting high-dimensional weather fields, and quantitative investors building portfolios -- have independently arrived at the same mathematical object: a Schur complement, damped... Source: [arXiv, 11 Jun](https://arxiv.org/abs/2606.14798)."
+  },
+  {
+   "idx": 2,
+   "title": "Research and strategy ideas > CFOs Meet LLMs",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Business sentiment is closely watched, but measurement is slow and costly: surveys reach a limited number of firms, arrive periodically, and take time to field and compile. Source: [arXiv, 11 Jun](https://arxiv.org/abs/2606.13812)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > Realtime price impact detection",
+   "section": "Quant",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "An important question for an algo trader working an order is to understand if their actions are moving the market against them -- i.e., causing market impact. Source: [arXiv, 11 Jun](https://arxiv.org/abs/2606.13419)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > Orchestrating the Twin Transition in Multinational Corporations: Technology Roadmapping for Green and Digital Global Business Services",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Global Business Services (GBS) have emerged as a \"living laboratory\" for the Twin Transition of Green and Digital Transformation, as multinational corporations (MNCs) face increasing pressure to harmonize digital efficiency with environmental... Source: [arXiv, 11 Jun](https://arxiv.org/abs/2606.12787)."
+  },
+  {
+   "idx": 5,
+   "title": "Quant > Adaptive rerouting reshapes impacts of maritime chokepoint disruptions",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Maritime chokepoints concentrate shipping traffic. Disruptions to this traffic can have a widespread impact on the global economy. Source: [arXiv, 11 Jun](https://arxiv.org/abs/2606.13431)."
+  },
+  {
+   "idx": 6,
+   "title": "Quant > A Horizon-Specific Attribute-Conditioned Neural Network for Estimating Health-State Transition Probabilities in Irregular Longitudinal Data: The LANTERN Framework",
+   "section": "Quant",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Accurate estimation of health-state transition probabilities is essential for long-term care insurance modeling. Source: [arXiv, 11 Jun](https://arxiv.org/abs/2606.13880)."
+  },
+  {
+   "idx": 7,
+   "title": "Open-source crypto algo projects > ccxt 4.5.58: add default allowSynchronousEvents = false by @frosty00 in",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 4.5.58 of ccxt: add default allowSynchronousEvents = false by @frosty00 in https://github.com/ccxt/ccxt/pull/28833. Source: [ccxt release, 11 Jun](https://github.com/ccxt/ccxt/releases/tag/v4.5.58)."
+  }
+ ]
+}

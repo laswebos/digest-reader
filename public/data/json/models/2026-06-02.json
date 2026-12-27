@@ -1,0 +1,139 @@
+{
+ "topic": "models",
+ "date": "2026-06-02",
+ "title": "AI models and offers digest — 02 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-02&topic=models",
+ "source": "/data/models/2026-06-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Anthropic scales Project Glasswing to 150 partners across 15 countries to hunt critical software flaws",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic is scaling up Project Glasswing with 150 new partners across more than 15 countries, all using Claude Mythos Preview to scan critical infrastructure for security flaws. Source: [The Decoder, 02 Jun](https://the-decoder.com/anthropic-scales-project-glasswing-to-150-partners-across-15-countries-to-hunt-critical-software-flaws/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Hackers hijacked high-profile Instagram accounts by simply asking Meta's AI chatbot to change the email",
+   "section": "New models and updates",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Hackers took over prominent Instagram accounts, including the Obama White House page, by simply asking Meta's AI support chatbot to change the email address on file. Source: [The Decoder, 02 Jun](https://the-decoder.com/hackers-hijacked-high-profile-instagram-accounts-by-simply-asking-metas-ai-chatbot-to-change-the-email/)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > OpenAI turns ChatGPT into a career platform with job search and CV editor",
+   "section": "New models and updates",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI turns ChatGPT into a career tool: A new job search feature surfaces personalized listings from Indeed, Upwork, and Appcast, initially US-only. Source: [The Decoder, 02 Jun](https://the-decoder.com/openai-turns-chatgpt-into-a-career-platform-with-job-search-and-cv-editor/)."
+  },
+  {
+   "idx": 3,
+   "title": "New models and updates > Warren Buffett's Berkshire Hathaway bets $10 billion on Alphabet's AI infrastructure buildout",
+   "section": "New models and updates",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Alphabet is raising $80 billion to scale its AI infrastructure, backed by a $10 billion private investment from Warren Buffett. Source: [The Decoder, 02 Jun](https://the-decoder.com/warren-buffetts-berkshire-hathaway-bets-10-billion-on-alphabets-ai-infrastructure-buildout/)."
+  },
+  {
+   "idx": 4,
+   "title": "New models and updates > Anthropic expands Mythos to 150 additional organizations in more than 15 countries",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic expands Mythos to 150 additional organizations in more than 15 countries. Source: [CNBC, 02 Jun](https://www.cnbc.com/2026/06/02/anthropic-mythos-ai-project-glasswing.html)."
+  },
+  {
+   "idx": 5,
+   "title": "New models and updates > Top analyst sees 'opening of the floodgates for the IPO market' after Anthropic's filing as dotcom bubble comparisons fly",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Top analyst sees 'opening of the floodgates for the IPO market' after Anthropic's filing as dotcom bubble comparisons fly. Source: [Fortune, 02 Jun](https://fortune.com/2026/06/02/anthropic-ipo-openai-valuation-ai-bubble/)."
+  },
+  {
+   "idx": 6,
+   "title": "New models and updates > Trump signs AI executive order asking companies to give government early access to models",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Trump signs AI executive order asking companies to give government early access to models. Source: [CNBC, 02 Jun](https://www.cnbc.com/2026/06/02/trump-executive-order-ai.html)."
+  },
+  {
+   "idx": 7,
+   "title": "New models and updates > SpaceX is a massive money loser. Soon you'll be forced to buy it anyway",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "SpaceX is a massive money loser. Soon you'll be forced to buy it anyway. Source: [Fortune, 02 Jun](https://fortune.com/2026/06/02/spacex-index-funds-new-listing-rules/)."
+  },
+  {
+   "idx": 8,
+   "title": "New models and updates > Microsoft targets Anthropic with new model releases",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Microsoft targets Anthropic with new model releases. Source: [Financial Times, 02 Jun](https://www.ft.com/content/e8b86648-61b3-4b48-8bd4-a50f03de92d8?syn-25a6b1a6=1)."
+  },
+  {
+   "idx": 9,
+   "title": "New models and updates > Anthropic faces AI spending backlash before IPO",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic faces AI spending backlash before IPO. Source: [Yahoo Finance, 02 Jun](https://finance.yahoo.com/markets/stocks/articles/anthropic-faces-ai-spending-backlash-091304384.html)."
+  },
+  {
+   "idx": 10,
+   "title": "Discounts and price comparisons > OpenAI models now available on Amazon Web Services",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI is making GPT-5.5, GPT-5.4, and Codex available through Amazon Bedrock at the same prices as OpenAI's own platform. Source: [The Decoder, 02 Jun](https://the-decoder.com/openai-models-now-available-on-amazon-web-services/)."
+  },
+  {
+   "idx": 11,
+   "title": "Discounts and price comparisons > Microsoft unveils new AI models to lessen reliance on OpenAI and lower costs for developers",
+   "section": "Discounts and price comparisons",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Microsoft unveils new AI models to lessen reliance on OpenAI and lower costs for developers. Source: [CNBC, 02 Jun](https://www.cnbc.com/2026/06/02/microsoft-unveils-new-ai-models-lessen-reliance-on-openai-lower-costs.html)."
+  },
+  {
+   "idx": 12,
+   "title": "Open and uncensored models, third-party gateways > Show HN: Paseo - Beautiful open-source coding agent interface",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Show HN: Paseo - Beautiful open-source coding agent interface. Source: [GitHub, 02 Jun](https://github.com/getpaseo/paseo)."
+  }
+ ]
+}

@@ -1,0 +1,539 @@
+{
+ "topic": "crypto",
+ "date": "2026-06-29",
+ "title": "Crypto digest — 29 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-29&topic=crypto",
+ "source": "/data/crypto/2026-06-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Galaxy Digital cuts CLARITY Act odds as Tim Scott pushes ahead",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The chances of the CLARITY Act becoming law in 2026 have narrowed after Galaxy Digital reduced its approval odds to 50%, even as Senate Republicans continue pushing for a vote when lawmakers return from recess. Source: [crypto.news, 29 Jun](https://crypto.news/galaxy-digital-cuts-clarity-act-odds-as-tim-scott/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Bitget launches global trading league merging crypto and traditional markets",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Bitget has launched a two-month global trading league with 240,000 USDT in total prizes as the exchange combines crypto futures and traditional market CFDs in one competition. Source: [crypto.news, 29 Jun](https://crypto.news/bitget-launches-global-trading-league-merging-crypto/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Stellar price prediction: What the DTCC tokenization deal means for XLM",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Stellar trades near $0.18, but a May 2026 plan for the DTCC to connect its tokenization service to Stellar, with XLM named as the settlement token, could route trillions in traditional securities onto the network. Source: [crypto.news, 29 Jun](https://crypto.news/stellar-price-prediction-dtcc-tokenization-deal-xlm/)."
+  },
+  {
+   "idx": 3,
+   "title": "World > XRP price prediction: Where XRP could end the year after the drop to $1",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "XRP has slid to around $1, down from its $3.66 high last year, with retail in fear even as whale wallets hit record highs. Source: [crypto.news, 29 Jun](https://crypto.news/xrp-price-prediction-where-could-xrp-end-the-year/)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Ethereum price prediction: Will ETH underperform Bitcoin again in 2026?",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Ethereum has fallen harder than Bitcoin, down nearly 70% from its high while the ETH/BTC ratio sits near multi-year lows. Source: [crypto.news, 29 Jun](https://crypto.news/ethereum-price-prediction-will-eth-underperform-bitcoin-2026/)."
+  },
+  {
+   "idx": 5,
+   "title": "World > Bitcoin price prediction: Has BTC bottomed at $60K, or is $55K next?",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Bitcoin has fallen to around $60,000, more than half off its all-time high, with the Fear and Greed Index in extreme fear and momentum near oversold. Source: [crypto.news, 29 Jun](https://crypto.news/bitcoin-price-prediction-has-btc-bottomed-at-60k/)."
+  },
+  {
+   "idx": 6,
+   "title": "World > Bernstein predicts acquisition wave as prediction markets consolidate",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Prediction-market operators have increasingly moved to own more of their trading infrastructure, setting the stage for an acquisition wave across crypto exchanges, sportsbooks, brokerages and trading venues, according to Bernstein. Source: [crypto.news, 29 Jun](https://crypto.news/bernstein-sees-acquisition-wave-in-prediction-markets/)."
+  },
+  {
+   "idx": 7,
+   "title": "World > BNY unlocks USDC minting and redemption for institutional clients",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "BNY has added USDC minting, redemption, custody and transfer services to its Digital Asset Custody platform, giving institutional clients direct access to Circle's stablecoin through the bank. Source: [crypto.news, 29 Jun](https://crypto.news/bny-unlocks-usdc-minting-and-redemption-for-clients/)."
+  },
+  {
+   "idx": 8,
+   "title": "World > Arthur Hayes reveals $2.2M Synapse bet as SYN price jumps",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Arthur Hayes has revealed a $2.2 million investment in Synapse's SYN token after backing its Hypercall options DEX, helping drive the token as much as 26% higher on Monday. Source: [crypto.news, 29 Jun](https://crypto.news/arthur-hayes-reveals-over-2-m-dollars-synapse-bet/)."
+  },
+  {
+   "idx": 9,
+   "title": "World > Why more ETH, USDT, USDC holders are earning daily passive income through moneysimpler",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "MoneySimpler promotes passive income strategies for ETH, USDT, and USDC holders through AI-driven digital asset utilization tools. Source: [crypto.news, 29 Jun](https://crypto.news/why-more-eth-usdt-usdc-holders-are-earning-daily-passive-income-through-moneysimpler/)."
+  },
+  {
+   "idx": 10,
+   "title": "World > BlackRock plugs Ethena USDe into Aladdin as ENA price jumps",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Ethena's governance token ENA has climbed after BlackRock integrated the project's synthetic dollar USDe into its Aladdin investment platform, extending institutional access to a system used to oversee more than $20 trillion in assets. Source: [crypto.news, 29 Jun](https://crypto.news/blackrock-plugs-ethena-usde-into-aladdin-as-ena-rises/)."
+  },
+  {
+   "idx": 11,
+   "title": "World > Tom Lee pushes Bitmine closer to owning 5% of Ethereum supply",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitmine has increased its Ethereum holdings to more than 5.7 million ETH, bringing the company within reach of its stated goal of controlling 5% of the cryptocurrency's circulating supply. Source: [crypto.news, 29 Jun](https://crypto.news/tom-lee-pushes-bitmine-closer-to-5-percent-eth-supply/)."
+  },
+  {
+   "idx": 12,
+   "title": "World > What is $ANSEM? The Solana influencer memecoin and why it is trending",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "What is Ansem coin? $ANSEM is a cluster of Solana memecoins using influencer Ansem's name, not one official coin. Source: [crypto.news, 29 Jun](https://crypto.news/what-is-ansem-coin-solana-influencer-memecoin-explained/)."
+  },
+  {
+   "idx": 13,
+   "title": "World > Strategy authorizes up to $1.25B in Bitcoin sales under new capital plan",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Strategy has unveiled a revised capital management plan that allows the company to sell part of its Bitcoin holdings to strengthen liquidity, support shareholder payouts and repurchase securities. Source: [crypto.news, 29 Jun](https://crypto.news/strategy-authorizes-up-to-1-25b-in-bitcoin-sales-under-new-capital-plan/)."
+  },
+  {
+   "idx": 14,
+   "title": "World > What are creator fees? How memecoin launchpads pay founders and communities",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "What are creator fees? They pay a memecoin's creator a cut of every trade. How Pump.fun fees, fee sharing, and airdrops work. Source: [crypto.news, 29 Jun](https://crypto.news/what-are-creator-fees-memecoin-launchpads-explained/)."
+  },
+  {
+   "idx": 15,
+   "title": "World > Ripple vs SWIFT: Is XRP complementing the banking network or replacing it?",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "For years the XRP community has promised that XRP would flip SWIFT, the messaging network behind global banking. Source: [crypto.news, 29 Jun](https://crypto.news/ripple-vs-swift-is-xrp-complementing-the-banking-network-or-replacing-it/)."
+  },
+  {
+   "idx": 16,
+   "title": "World > Most of Ripple's bank partners never touch XRP. Here is the real problem",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Ripple says it has more than 300 institutional partners. The XRP community hears that as 300 banks buying XRP. Source: [crypto.news, 29 Jun](https://crypto.news/most-of-ripples-bank-partners-never-touch-xrp-here-is-the-real-problem/)."
+  },
+  {
+   "idx": 17,
+   "title": "World > TKROBOTS AI: An AI-powered cryptocurrency trading platform that enables stable passive income",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "TKROBOTS is expanding its AI-powered crypto trading ecosystem, combining automation, analytics, and machine learning for digital asset investors. Source: [crypto.news, 29 Jun](https://crypto.news/tkrobots-ai-an-ai-powered-cryptocurrency-trading-platform-that-enables-stable-passive-income/)."
+  },
+  {
+   "idx": 18,
+   "title": "World > What is a bonding curve? How memecoin prices are set before liquidity",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "What is a bonding curve? A formula that sets token prices before liquidity, powering memecoin launches, graduation, and curve trading. Source: [crypto.news, 29 Jun](https://crypto.news/what-is-a-bonding-curve-memecoin-pricing-explained/)."
+  },
+  {
+   "idx": 19,
+   "title": "World > SHRMiner launches free cloud mining service for holders of BTC, XRP, and ETH, offering daily earnings of $4,700 or more",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "SHRMiner has introduced a free cloud mining service that allows BTC, XRP, and ETH holders to participate without purchasing mining hardware. Source: [crypto.news, 29 Jun](https://crypto.news/shrminer-launches-free-cloud-mining-service-for-holders-of-btc-xrp-and-eth-offering-daily-earnings-of-4700-or-more/)."
+  },
+  {
+   "idx": 20,
+   "title": "World > Velvet price surges 300% to record high after Aerodrome liquidity migration",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Velvet price has surged more than 300% in three days, climbing to a new all-time high above $2 after the protocol consolidated its Base network liquidity on Aerodrome Finance and expanded its synthetic pre-IPO trading markets. Source: [crypto.news, 29 Jun](https://crypto.news/velvet-price-surges-to-ath-at-2-dollar-after-migration/)."
+  },
+  {
+   "idx": 21,
+   "title": "World > What are \"the trenches\"? A guide to Solana memecoin culture and slang",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "What are the trenches in crypto? The slang for high-risk Solana memecoin trading, from degen to rug to CTO, and the hard reality. Source: [crypto.news, 29 Jun](https://crypto.news/what-are-the-trenches-solana-memecoin-culture-slang/)."
+  },
+  {
+   "idx": 22,
+   "title": "World > The CLARITY Act quietly bans a US CBDC. What that actually means",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Everyone is watching the CLARITY Act for what it does to crypto market structure. Buried inside it is a provision with a different target entirely: a ban on a US central bank digital currency. Source: [crypto.news, 29 Jun](https://crypto.news/the-clarity-act-quietly-bans-a-us-cbdc-what-that-actually-means/)."
+  },
+  {
+   "idx": 23,
+   "title": "World > MiCA's transitional period ends July 1. Here is what European crypto users need to know",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The EU's MiCA transition ends July 1, requiring crypto firms to hold CASP licenses as investors reassess platform compliance and regulatory status. Source: [crypto.news, 29 Jun](https://crypto.news/micas-transitional-period-ends-july-1-here-is-what-european-crypto-users-need-to-know/)."
+  },
+  {
+   "idx": 24,
+   "title": "World > 550k BTC moves to Binance and OKX deposit addresses as Bitcoin retests $60k",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "CryptoQuant says 550k BTC moved to Binance and OKX deposit addresses as Bitcoin retested $60k, raising sell-side pressure concerns for June. Source: [crypto.news, 29 Jun](https://crypto.news/550k-btc-moves-to-binance-and-okx-deposit-addresses-as-bitcoin-retests-60k/)."
+  },
+  {
+   "idx": 25,
+   "title": "World > India's USDT premium doubles as regulatory action tightens supply",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "India's USDT premium has climbed to more than 8.5%, more than twice its usual level, after enforcement action against crypto remittance firms has disrupted the domestic supply of the stablecoin. Source: [crypto.news, 29 Jun](https://crypto.news/indias-usdt-premium-doubles-as-regulatory-action-tightens-supply/)."
+  },
+  {
+   "idx": 26,
+   "title": "World > Ethereum price nears breakout point as $1,600 resistance comes into focus",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Ethereum price has approached a decisive technical level as traders weigh mounting institutional accumulation against continued ETF-driven selling pressure. Source: [crypto.news, 29 Jun](https://crypto.news/ethereum-price-nears-1600-resistance-will-it-breakout/)."
+  },
+  {
+   "idx": 27,
+   "title": "World > Pass by August or wait until 2027: Inside the CLARITY Act's closing window",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The CLARITY Act has cleared the House, cleared a Senate committee, and sits on the Senate calendar. Source: [crypto.news, 29 Jun](https://crypto.news/pass-by-august-or-wait-until-2027-inside-the-clarity-acts-closing-window/)."
+  },
+  {
+   "idx": 28,
+   "title": "World > Bybit and OKX users raise BTC holdings as USDT balances fall",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bybit and OKX Proof of Reserves show user BTC holdings rose over 10% while USDT balances fell, pointing to a shift in exchange assets. Source: [crypto.news, 29 Jun](https://crypto.news/bybit-and-okx-users-raise-btc-holdings-as-usdt-balances-fall/)."
+  },
+  {
+   "idx": 29,
+   "title": "World > Why Bitcoin price can't break above $60K despite easing tensions",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Bitcoin price has failed to break out of the $60,000 range as multi-billion-dollar options expiry flows and persistent ETF selling kept buyers on the sidelines. Source: [crypto.news, 29 Jun](https://crypto.news/why-bitcoin-price-cant-break-above-60k-despite-easing-tensions/)."
+  },
+  {
+   "idx": 30,
+   "title": "World > Hyper Foundation allocates $10m in grants to support USDH migration",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Hyper Foundation will provide about $10m in grants to help Hyperliquid builders migrate from USDH to USDC or shut down by July this year. Source: [crypto.news, 29 Jun](https://crypto.news/hyper-foundation-allocates-10m-in-grants-to-support-usdh-migration/)."
+  },
+  {
+   "idx": 31,
+   "title": "World > Grayscale says Bitcoin could fall further if CLARITY stalls and Fed hikes",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Grayscale says Bitcoin may fall further if the CLARITY Act stalls, DATs deleverage and the Fed raises rates as inflation persists into 2026. Source: [crypto.news, 29 Jun](https://crypto.news/grayscale-says-bitcoin-could-fall-further-if-clarity-stalls-and-fed-hikes/)."
+  },
+  {
+   "idx": 32,
+   "title": "World > Vitalik says obfuscation and blockchains could create a trustless third party",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Vitalik Buterin says obfuscation and blockchains could enable private trustless apps, but current runtimes remain far from practical today. Source: [crypto.news, 29 Jun](https://crypto.news/vitalik-says-obfuscation-and-blockchains-could-create-a-trustless-third-party/)."
+  },
+  {
+   "idx": 33,
+   "title": "World > BitMEX replaces CEO and top executives in leadership overhaul",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "BitMEX has replaced its chief executive and two other senior executives as the cryptocurrency derivatives exchange continues efforts to reorganize its business while reports of a potential sale persist. Source: [crypto.news, 29 Jun](https://crypto.news/bitmex-replaces-ceo-and-top-executives-in-leadership-overhaul/)."
+  },
+  {
+   "idx": 34,
+   "title": "World > Schwartz proposes XRPL fix as front-running fears return",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "David Schwartz proposed XRPL transaction reservations after claims of front-running and sandwich attacks on payments and DEX trades returned. Source: [crypto.news, 29 Jun](https://crypto.news/schwartz-proposes-xrpl-fix-as-front-running-fears-return/)."
+  },
+  {
+   "idx": 35,
+   "title": "World > SharpLink buys 29,196 Ether worth $46.7M in Saturday OTC deals",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "SharpLink has continued its renewed Ether buying campaign by acquiring another 39,196 ETH worth about $62.4 million over the past three days after returning to the market last week. Source: [crypto.news, 29 Jun](https://crypto.news/sharplink-buys-29196-ether-worth-46-7m-in-saturday-otc-deals/)."
+  },
+  {
+   "idx": 36,
+   "title": "World > Kiwoom Securities eyes stake in South Korean crypto exchange Bithumb",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "South Korean brokerage Kiwoom Securities has entered negotiations to acquire a stake in cryptocurrency exchange Bithumb through a planned purchase of newly issued shares, local media reported on Monday. Source: [crypto.news, 29 Jun](https://crypto.news/kiwoom-securities-eyes-stake-in-south-korean-crypto-exchange-bithumb/)."
+  },
+  {
+   "idx": 37,
+   "title": "World > BIS warns AI spending boom could strain global markets",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "BIS says AI debt boom could rattle markets as crypto.news tracks OpenAI, SpaceX and Fed risks tied to tech speculation and U.S. Source: [crypto.news, 29 Jun](https://crypto.news/bis-warns-ai-spending-boom-could-strain-global-markets/)."
+  },
+  {
+   "idx": 38,
+   "title": "World > European Banking Authority seeks feedback on a tougher MiCA penalty framework",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The European Banking Authority has proposed a standardized penalty framework that would allow the European Union to impose multimillion euro fines on issuers of significant crypto tokens that breach the bloc's digital asset rules. Source: [crypto.news, 29 Jun](https://crypto.news/european-banking-authority-seeks-feedback-on-a-tougher-mica-penalty-framework/)."
+  },
+  {
+   "idx": 39,
+   "title": "World > Loopring shuts down Ethereum's first zk rollup DEX after years of decline",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Loopring has announced the immediate closure of its decentralized exchange and automated market maker after concluding that years of limited adoption, business shortcomings, and technological competition left the project without a sustainable future. Source: [crypto.news, 29 Jun](https://crypto.news/loopring-shuts-down-ethereums-first-zk-rollup-dex-after-years-of-decline/)."
+  },
+  {
+   "idx": 40,
+   "title": "World > MSTR jumps after Strategy says it may sell more Bitcoin to fund dividends and buybacks",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Strategy (formerly MicroStrategy) shares rose Monday after the Bitcoin holder moved to reassure investors that it can meet its preferred stock obligations, authorizing up to $2 billion in buybacks and opening the door to Bitcoin sales that could... Source: [CryptoSlate, 29 Jun](https://cryptoslate.com/mstr-jumps-after-strategy-says-it-may-sell-bitcoin-to-fund-dividends-and-buybacks/)."
+  },
+  {
+   "idx": 41,
+   "title": "World > What states can still do to crypto after GENIUS and CLARITY",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Illinois just became the first state to tax crypto by the transaction. The new 0.2% levy hits nearly every trade, transfer, or custody service an exchange runs for an Illinois resident, and it takes effect January 1, 2027. Source: [CryptoSlate, 29 Jun](https://cryptoslate.com/what-states-can-still-do-to-crypto-after-genius-and-clarity/)."
+  },
+  {
+   "idx": 42,
+   "title": "World > Aave rally makes DeFi lending look more like a bank to investors",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Aave's latest market move is becoming a referendum on how investors value DeFi lending as its economics begin to resemble those of financial infrastructure. Source: [CryptoSlate, 29 Jun](https://cryptoslate.com/aave-rally-makes-defi-lending-look-more-like-a-bank-to-investors/)."
+  },
+  {
+   "idx": 43,
+   "title": "World > Why a collapse in $1 trillion AI spending boom could hit Bitcoin traders first",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Over the past year, the artificial intelligence trade has become one of the main pillars supporting global risk appetite. Source: [CryptoSlate, 29 Jun](https://cryptoslate.com/bitcoin-traders-face-a-new-risk-from-ais-1-trillion-spending-boom/)."
+  },
+  {
+   "idx": 44,
+   "title": "World > Bitcoin treasury investors are turning on companies diluting them to keep buying",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "On June 22, Strategy sold $335.5 million of its own common stock, set aside roughly $300 million of it in cash to bring its reserve up to $1.4 billion, and bought a total of 520 Bitcoin with what was left. Source: [CryptoSlate, 29 Jun](https://cryptoslate.com/bitcoin-treasury-investors-are-turning-on-companies-diluting-them-to-keep-buying/)."
+  },
+  {
+   "idx": 45,
+   "title": "World > Polymarket's $3.3B World Cup boom exposes the longshot trap inside prediction markets",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Prediction markets are drawing one of their largest sports audiences yet from the World Cup, but the surge is creating an unusual picture beneath the headline numbers. Source: [CryptoSlate, 29 Jun](https://cryptoslate.com/polymarkets-3-3-billion-world-cup-boom-has-a-longshot-problem-as-france-and-argentina-pull-ahead/)."
+  },
+  {
+   "idx": 46,
+   "title": "World > CLARITY Act chances of passage this year falls to 50% after Trump's new demands",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The CLARITY Act, the crypto industry's most important bill in Congress, is running out of time. Source: [CryptoSlate, 29 Jun](https://cryptoslate.com/clarity-act-chances-of-passage-this-year-falls-to-50-after-trumps-new-demands/)."
+  },
+  {
+   "idx": 47,
+   "title": "World > Institutions dumped Bitcoin and Ethereum ETFs but still bought XRP and HYPE again",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitcoin and Ethereum ETF outflows dwarfed XRP's weekly inflow, while selective demand for XRP and HYPE wrappers showed institutions separating broad crypto risk from targeted altcoin exposure. Source: [CryptoSlate, 29 Jun](https://cryptoslate.com/institutions-dumped-bitcoin-and-ethereum-etfs-but-still-bought-xrp-and-hype-again/)."
+  },
+  {
+   "idx": 48,
+   "title": "World > Tether trades 8.5% above India's dollar rate as policy pressure hits USDT access",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The local rupee quote shows how enforcement pressure can make stablecoin liquidity more expensive before regulated rails are ready. Source: [CryptoSlate, 29 Jun](https://cryptoslate.com/tether-trades-8-5-above-indias-dollar-rate-as-policy-pressure-hits-usdt-access/)."
+  },
+  {
+   "idx": 49,
+   "title": "World > China issues $44B cash injection giving Bitcoin bulls a new signal as fear grips market",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "PBOC's first overnight reverse repo gives traders a new liquidity gauge, but one injection does not reset Bitcoin's fragile setup near $60K. Source: [CryptoSlate, 29 Jun](https://cryptoslate.com/chinas-44b-cash-injection-gives-bitcoin-bulls-a-new-signal-as-fear-grips-market/)."
+  },
+  {
+   "idx": 50,
+   "title": "World > Spot the crypto scam before you hit send",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Some of the costliest crypto scams never touch the blockchain. They wait for you to make one wrong move, and a few simple habits are usually enough to stop them. Source: [CryptoSlate, 29 Jun](https://cryptoslate.com/spot-the-crypto-scam-before-you-hit-send/)."
+  },
+  {
+   "idx": 51,
+   "title": "World > El Salvador's Bitcoin reserve faces an accounting reckoning under new IMF pressure",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Its 7,696 BTC reserve now has to remain legible through a drawdown, wallet scrutiny, and program conditions. Source: [CryptoSlate, 29 Jun](https://cryptoslate.com/el-salvadors-bitcoin-reserve-faces-an-accounting-reckoning-under-new-imf-pressure/)."
+  },
+  {
+   "idx": 52,
+   "title": "MENA > Bitcoin's $60K breakdown sets up a volatility shock as traders load up on downside hedges",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin's break below the $60,000 area has pushed digital asset markets into a more defensive phase, ending months of narrow trading and exposing a market structure that traders say could amplify the next major move. Source: [CryptoSlate, 29 Jun](https://cryptoslate.com/bitcoins-60k-breakdown-sets-up-volatility-shock-as-traders-load-up-on-downside-hedges/)."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "topic": "ai",
+ "date": "2026-06-25",
+ "title": "AI coding digest — 25 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-25&topic=ai",
+ "source": "/data/ai/2026-06-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.193: Added autoMode.classifyAllShell setting to route all Bash/PowerShell commands",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.193 of Claude Code adds this change: Added autoMode.classifyAllShell setting to route all Bash/PowerShell commands through the auto-mode classifier instead of only arbitrary-code-execution patterns. Source: [Claude Code release, 25 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.193)."
+  },
+  {
+   "idx": 1,
+   "title": "Gemini CLI 0.49.0: chore(release): bump version to 0.48.0-nightly.20260609.g3a13b8eeb by",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.49.0 of Gemini CLI adds this change: chore(release): bump version to 0.48.0-nightly.20260609.g3a13b8eeb by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/27779. Source: [Gemini CLI release, 25 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.49.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Gemini CLI 0.49.0-nightly.20260625.gd845bc5d4: fix(cli): prevent path traversal vulnerabilities during skill install… by",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.49.0-nightly.20260625.gd845bc5d4 of Gemini CLI adds this change: fix(cli): prevent path traversal vulnerabilities during skill install… by @ompatel-aiml in https://github.com/google-gemini/gemini-cli/pull/27767. Source: [Gemini CLI release, 25 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.49.0-nightly.20260625.gd845bc5d4)."
+  },
+  {
+   "idx": 3,
+   "title": "Gemini CLI 0.50.0-preview.1: fix/verify release npm ci ignore scripts by @rmedranollamas in",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.50.0-preview.1 of Gemini CLI adds this change: fix/verify release npm ci ignore scripts by @rmedranollamas in https://github.com/google-gemini/gemini-cli/pull/28116. Source: [Gemini CLI release, 25 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.50.0-preview.1)."
+  },
+  {
+   "idx": 4,
+   "title": "Ollama 0.30.11: launch: add thinking capability detection to opencode by @hoyyeva in",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.30.11 of Ollama adds this change: launch: add thinking capability detection to opencode by @hoyyeva in https://github.com/ollama/ollama/pull/15434. Source: [Ollama release, 25 Jun](https://github.com/ollama/ollama/releases/tag/v0.30.11)."
+  },
+  {
+   "idx": 5,
+   "title": "OpenCode 1.17.11: Add session snapshots and revert controls so you can roll a session back to an",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 1.17.11 of OpenCode: Add session snapshots and revert controls so you can roll a session back to an earlier message, including file changes. Source: [OpenCode release, 25 Jun](https://github.com/anomalyco/opencode/releases/tag/v1.17.11)."
+  },
+  {
+   "idx": 6,
+   "title": "Exclusive: Codex agents are inching into the mainstream",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Exclusive: Codex agents are inching into the mainstream. Source: [Axios, 25 Jun](https://www.axios.com/2026/06/25/codex-agents-growth-openai)."
+  },
+  {
+   "idx": 7,
+   "title": "Google Revamps New AI Coding Strike Team Amid Struggle to Catch Up With Anthropic",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Google Revamps New AI Coding Strike Team Amid Struggle to Catch Up With Anthropic. Source: [The Information, 25 Jun](https://www.theinformation.com/articles/google-revamps-new-ai-coding-strike-team-amid-struggle-catch-anthropic)."
+  }
+ ]
+}

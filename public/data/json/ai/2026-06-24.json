@@ -1,0 +1,129 @@
+{
+ "topic": "ai",
+ "date": "2026-06-24",
+ "title": "AI coding digest — 24 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-24&topic=ai",
+ "source": "/data/ai/2026-06-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kilo Code jetbrains/v7.0.1-rc.13: Add slash command and file mention completion in the prompt",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release jetbrains/v7.0.1-rc.13 of Kilo Code: Add slash command and file mention completion in the prompt. Source: [Kilo Code release, 24 Jun](https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains/v7.0.1-rc.13)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.190 released",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.190 of Claude Code is out. Source: [Claude Code release, 24 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.190)."
+  },
+  {
+   "idx": 2,
+   "title": "Claude Code 2.1.191: Added /rewind support for resuming a conversation from before /clear was run",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.191 of Claude Code adds this change: Added /rewind support for resuming a conversation from before /clear was run. Source: [Claude Code release, 24 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.191)."
+  },
+  {
+   "idx": 3,
+   "title": "OpenCode 1.17.10: Added MCP server instructions to session context. (@Arcadi4)",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 1.17.10 of OpenCode adds this change: Added MCP server instructions to session context. (@Arcadi4). Source: [OpenCode release, 24 Jun](https://github.com/anomalyco/opencode/releases/tag/v1.17.10)."
+  },
+  {
+   "idx": 4,
+   "title": "Reid Hoffman: SpaceX ‘isn't an AI company,' xAI is a ‘train wreck'-and there's room for OpenAI, Anthropic",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Reid Hoffman: SpaceX ‘isn't an AI company,' xAI is a ‘train wreck'-and there's room for OpenAI, Anthropic. Source: [Fortune, 24 Jun](https://fortune.com/2026/06/24/reid-hoffman-spacex-musk-openai-anthropic-gen-z-mistake/)."
+  },
+  {
+   "idx": 5,
+   "title": "The AI coding craze gave GitHub its best month ever, executive tells employees",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The AI coding craze gave GitHub its best month ever, executive tells employees. Source: [Business Insider, 24 Jun](https://www.businessinsider.com/github-best-month-ever-internal-meeting-2026-6)."
+  },
+  {
+   "idx": 6,
+   "title": "AI is making developers more productive - and anxious about falling behind",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "AI is making developers more productive - and anxious about falling behind. Source: [Business Insider, 24 Jun](https://www.businessinsider.com/ai-coding-tools-software-engineers-workplace-paralysis-2026-6)."
+  },
+  {
+   "idx": 7,
+   "title": "Google Revamps New AI Coding Strike Team Amid Struggle to Catch Up With Anthropic",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Google Revamps New AI Coding Strike Team Amid Struggle to Catch Up With Anthropic. Source: [The Information, 24 Jun](https://www.theinformation.com/articles/google-revamps-new-ai-coding-strike-team-amid-struggle-catch-anthropic)."
+  },
+  {
+   "idx": 8,
+   "title": "Snowflake CEO finds GLM-5.2 competitive with Opus 4.7 at a fraction of the cost",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Zhipu AI's GLM-5.2 nearly matches Claude Opus 4.7 in a Snowflake benchmark with 103 coding tasks at one-fifth the cost per output token. Source: [The Decoder, 24 Jun](https://the-decoder.com/snowflake-ceo-finds-glm-5-2-competitive-with-opus-4-7-at-a-fraction-of-the-cost/)."
+  },
+  {
+   "idx": 9,
+   "title": "OpenAI's deployment chief on Codex growth, falling AI prices, and the ROI question",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI deployment chief Arnaud Fournier explains in an interview how DeployCo wants to embed AI deep inside large corporations using its own engineers. Source: [The Decoder, 24 Jun](https://the-decoder.com/openais-deployment-chief-on-codex-growth-falling-ai-prices-and-the-roi-question/)."
+  },
+  {
+   "idx": 10,
+   "title": "Claude Tag embeds Anthropic's AI in Slack, already writes 65 percent of internal code, company says",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Claude Tag lets teams bring Anthropic's AI into Slack by tagging @Claude in any channel and assigning it tasks. Source: [The Decoder, 24 Jun](https://the-decoder.com/claude-tag-embeds-anthropics-ai-in-slack-already-writes-65-percent-of-internal-code-company-says/)."
+  },
+  {
+   "idx": 11,
+   "title": "OpenAI Codex bombards SSDs with needless write operations",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI Codex bombards SSDs with needless write operations. Source: [theregister.com, 24 Jun](https://www.theregister.com/ai-and-ml/2026/06/23/openai-codex-bombards-ssds-with-needless-write-operations-costing-millions/5260402)."
+  }
+ ]
+}

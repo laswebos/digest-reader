@@ -1,0 +1,269 @@
+{
+ "topic": "models",
+ "date": "2026-06-13",
+ "title": "AI models and offers digest — 13 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-13&topic=models",
+ "source": "/data/models/2026-06-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Ending soon > US government forces Anthropic to disable Claude Fable 5 and Mythos 5 for all customers worldwide",
+   "section": "Ending soon",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "The US government has ordered Anthropic to shut down global access to Fable 5 and Mythos 5, citing alleged jailbreak risks. Source: [The Decoder, 13 Jun](https://the-decoder.com/us-government-forces-anthropic-to-disable-claude-fable-5-and-mythos-5-for-all-customers-worldwide/)."
+  },
+  {
+   "idx": 1,
+   "title": "Ending soon > Anthropic's pre-IPO shares fall as US government shuts down Fable, Mythos models",
+   "section": "Ending soon",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "Anthropic's pre-IPO shares fall as US government shuts down Fable, Mythos models. Source: [CoinDesk, 13 Jun](https://www.coindesk.com/markets/2026/06/13/anthropic-s-pre-ipo-shares-fall-as-us-government-shuts-down-its-most-powerful-ai-model)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > New AI model called \"Count Anything\" does exactly what it says, and that's harder than it sounds",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "\"Count Anything\" is intended to be the first AI model capable of counting objects in any type of image, from crowds to cell samples under a microscope, using nothing more than a text prompt. Source: [The Decoder, 13 Jun](https://the-decoder.com/new-ai-model-called-count-anything-does-exactly-what-it-says-and-thats-harder-than-it-sounds/)."
+  },
+  {
+   "idx": 3,
+   "title": "New models and updates > Google Research's Gemini-SQL2 tops text-to-SQL benchmarks by a wide margin",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google Research's Gemini-SQL2 turns natural language into executable SQL queries. Built on Gemini 3.1 Pro, it tops the BIRD benchmark at 80.04 percent accuracy, well ahead of OpenAI and Anthropic. Source: [The Decoder, 13 Jun](https://the-decoder.com/google-researchs-gemini-sql2-tops-text-to-sql-benchmarks-by-a-wide-margin/)."
+  },
+  {
+   "idx": 4,
+   "title": "New models and updates > Microsoft's SkillOpt boosts GPT-5.5 by using nothing but a trained Markdown file",
+   "section": "New models and updates",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Microsoft and three Chinese universities have developed SkillOpt, a method that optimizes instruction documents for AI agents using principles from traditional model training. Source: [The Decoder, 13 Jun](https://the-decoder.com/microsofts-skillopt-boosts-gpt-5-5-by-using-nothing-but-a-trained-markdown-file/)."
+  },
+  {
+   "idx": 5,
+   "title": "New models and updates > Claude Fable 5 outpaces GPT-5.5 by 13 points on FrontierMath's toughest problems",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic's Claude Fable 5 hits 88 percent accuracy on the hardest FrontierMath tier, a massive jump from Opus 4.5, which sat below 10 percent in early 2026. Source: [The Decoder, 13 Jun](https://the-decoder.com/claude-fable-5-outpaces-gpt-5-5-by-13-points-on-frontiermaths-toughest-problems/)."
+  },
+  {
+   "idx": 6,
+   "title": "New models and updates > Amazon CEO reportedly raised Anthropic model concerns before government crackdown",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Amazon CEO reportedly raised Anthropic model concerns before government crackdown. Source: [TechCrunch, 13 Jun](https://techcrunch.com/2026/06/13/amazon-ceo-reportedly-raised-anthropic-model-concerns-before-government-crackdown/)."
+  },
+  {
+   "idx": 7,
+   "title": "New models and updates > Anthropic suspends access to latest AI models following US order",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic suspends access to latest AI models following US order. Source: [Politico, 13 Jun](https://www.politico.com/news/2026/06/13/anthropic-ai-models-foreign-ban-00961304)."
+  },
+  {
+   "idx": 8,
+   "title": "New models and updates > Anthropic disables Fable and Mythos AI models after U.S. government bars it from giving foreigners access",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic disables Fable and Mythos AI models after U.S. government bars it from giving foreigners access. Source: [Fortune, 13 Jun](https://fortune.com/2026/06/13/anthropic-disables-fable-mythos-export-controls-national-security-threat/)."
+  },
+  {
+   "idx": 9,
+   "title": "New models and updates > How Amazon and the White House ended Anthropic's Fable",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "How Amazon and the White House ended Anthropic's Fable. Source: [Axios, 13 Jun](https://www.axios.com/2026/06/13/anthropic-amazon-white-house)."
+  },
+  {
+   "idx": 10,
+   "title": "New models and updates > Inside the whirlwind 24 hours that led the White House to slap export controls on Anthropic",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Inside the whirlwind 24 hours that led the White House to slap export controls on Anthropic. Source: [Politico, 13 Jun](https://www.politico.com/news/2026/06/13/inside-the-whirlwind-24-hours-that-led-the-white-house-to-slap-export-controls-on-anthropic-00961519)."
+  },
+  {
+   "idx": 11,
+   "title": "New models and updates > 'It's not a jailbreak' - Research leading to U.S. export restrictions on top Anthropic models was for defense, cybersecurity CEO says",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "'It's not a jailbreak' - Research leading to U.S. export restrictions on top Anthropic models was for defense, cybersecurity CEO says. Source: [Fortune, 13 Jun](https://fortune.com/2026/06/13/anthropic-fable-mythos-models-commerce-deparment-export-restrictions-jailbreak-defense-prompting/)."
+  },
+  {
+   "idx": 12,
+   "title": "New models and updates > As Anthropic suspends access to new models, India debates its AI future",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "As Anthropic suspends access to new models, India debates its AI future. Source: [TechCrunch, 13 Jun](https://techcrunch.com/2026/06/13/as-anthropic-suspends-access-to-new-models-india-debates-its-ai-future/)."
+  },
+  {
+   "idx": 13,
+   "title": "New models and updates > OpenAI faces investigation from state attorneys general",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI faces investigation from state attorneys general. Source: [TechCrunch, 13 Jun](https://techcrunch.com/2026/06/13/openai-faces-investigation-from-state-attorneys-general/)."
+  },
+  {
+   "idx": 14,
+   "title": "New models and updates > Amazon voiced concerns about Anthropic AI models before US crackdown, source says​",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Amazon voiced concerns about Anthropic AI models before US crackdown, source says​. Source: [Reuters, 13 Jun](https://www.reuters.com/business/retail-consumer/amazon-voiced-concerns-about-anthropic-ai-models-before-us-governments-crackdown-2026-06-13/)."
+  },
+  {
+   "idx": 15,
+   "title": "New models and updates > Anthropic disables top-tier AI models after US order limiting foreign access",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic disables top-tier AI models after US order limiting foreign access. Source: [Reuters, 13 Jun](https://www.reuters.com/technology/us-blocks-foreign-access-anthropics-most-advanced-ai-models-axios-reports-2026-06-13/)."
+  },
+  {
+   "idx": 16,
+   "title": "New models and updates > SpaceX, Anthropic, or OpenAI: Which IPO Is the Better Buy?",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "SpaceX, Anthropic, or OpenAI: Which IPO Is the Better Buy?. Source: [Yahoo Finance, 13 Jun](https://finance.yahoo.com/markets/stocks/articles/spacex-anthropic-openai-ipo-better-052000607.html)."
+  },
+  {
+   "idx": 17,
+   "title": "New models and updates > Tech world reacts to Trump administration ban on foreign access to Anthropic's new AI models",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Tech world reacts to Trump administration ban on foreign access to Anthropic's new AI models. Source: [Business Insider, 13 Jun](https://www.businessinsider.com/reaction-to-trump-controls-on-anthropic-fable-and-mythos-2026-6)."
+  },
+  {
+   "idx": 18,
+   "title": "New models and updates > Anthropic had 90 minutes to take down Fable after Trump admin demand",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic had 90 minutes to take down Fable after Trump admin demand. Source: [Axios, 13 Jun](https://www.axios.com/2026/06/13/anthropic-fable-takedown)."
+  },
+  {
+   "idx": 19,
+   "title": "New models and updates > ASML's Mistral AI Stake Adds New Angle To Hotly Valued Shares",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "ASML's Mistral AI Stake Adds New Angle To Hotly Valued Shares. Source: [Yahoo Finance, 13 Jun](https://finance.yahoo.com/markets/stocks/articles/asml-mistral-ai-stake-adds-121132402.html)."
+  },
+  {
+   "idx": 20,
+   "title": "New models and updates > China may have accessed Mythos",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "China may have accessed Mythos. Source: [The Verge, 13 Jun](https://www.theverge.com/ai-artificial-intelligence/949644/china-white-house-anthropic-mythos)."
+  },
+  {
+   "idx": 21,
+   "title": "New models and updates > OpenAI says it's 'committed to learning' as a coalition of states investigates ChatGPT's impact on young users",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI says it's 'committed to learning' as a coalition of states investigates ChatGPT's impact on young users. Source: [Business Insider, 13 Jun](https://www.businessinsider.com/openai-states-investigation-chatgpt-impact-children-vulnerable-adults-2026-6)."
+  },
+  {
+   "idx": 22,
+   "title": "New models and updates > Show HN: I run a vision model on every screenshot, locally, on a 4GB GPU",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Show HN: I run a vision model on every screenshot, locally, on a 4GB GPU. Source: [GitHub, 13 Jun](https://github.com/ayushh0110/ScreenMind)."
+  },
+  {
+   "idx": 23,
+   "title": "Discounts and price comparisons > Microsoft CEO Satya Nadella admits he's a token-maxer, too: \"It's addictive\"",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Microsoft CEO Satya Nadella is warning against \"token-maxing,\" throwing the most powerful AI models at every problem. Source: [The Decoder, 13 Jun](https://the-decoder.com/microsoft-ceo-satya-nadella-admits-hes-a-token-maxer-too-its-addictive/)."
+  },
+  {
+   "idx": 24,
+   "title": "Open and uncensored models, third-party gateways > Meta shifts from \"tokenmaxxing\" to token managing as internal AI costs reportedly hit billions",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "An internal memo to 6,000 employees reveals Meta is heading toward billions in AI costs from internal use alone. Source: [The Decoder, 13 Jun](https://the-decoder.com/meta-shifts-from-tokenmaxxing-to-token-managing-as-internal-ai-costs-reportedly-hit-billions/)."
+  },
+  {
+   "idx": 25,
+   "title": "Open and uncensored models, third-party gateways > Open model Kimi K2.7 Code undercuts GPT-5.5 and Claude by up to 12x on price per token",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Moonshot AI has released Kimi K2.7 Code, an open-weights model with one trillion parameters built for programming. Source: [The Decoder, 13 Jun](https://the-decoder.com/moonshots-open-model-kimi-k2-7-code-undercuts-gpt-5-5-and-claude-by-up-to-12x-on-price-per-token/)."
+  }
+ ]
+}

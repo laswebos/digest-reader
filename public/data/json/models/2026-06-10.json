@@ -1,0 +1,189 @@
+{
+ "topic": "models",
+ "date": "2026-06-10",
+ "title": "AI models and offers digest — 10 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-10&topic=models",
+ "source": "/data/models/2026-06-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > OpenAI's IPO slips as Altman tells staff to expect a public offering \"within the next year\"",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Sam Altman told employees he expects an OpenAI IPO \"within the next year,\" but a delay to 2027 is possible. Source: [The Decoder, 10 Jun](https://the-decoder.com/openais-ipo-slips-as-altman-tells-staff-to-expect-a-public-offering-within-the-next-year/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Anthropic study shows AI needs hours, not weeks, to build exploits from security patches",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic's security team found that its Mythos Preview AI model can turn security patches for Firefox and the Windows kernel into working exploits within hours, for a few thousand dollars and no specialized knowledge. Source: [The Decoder, 10 Jun](https://the-decoder.com/anthropic-study-shows-ai-needs-hours-not-weeks-to-build-exploits-from-security-patches/)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Google's NotebookLM now runs its own cloud computer with code execution and agent-based research",
+   "section": "New models and updates",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Google is giving NotebookLM a major upgrade. The research tool now runs on Gemini 3.5 Flash, has its own cloud computer for code execution, and can find sources on its own via Google Search. Source: [The Decoder, 10 Jun](https://the-decoder.com/googles-notebooklm-now-runs-its-own-cloud-computer-with-code-execution-and-agent-based-research/)."
+  },
+  {
+   "idx": 3,
+   "title": "New models and updates > Anthropic walks back covert capability limits on Claude Fable 5, after it was accused of ‘secret sabotage'",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic walks back covert capability limits on Claude Fable 5, after it was accused of ‘secret sabotage'. Source: [Fortune, 10 Jun](https://fortune.com/2026/06/10/anthropic-accu-claude-fable-5-limits-capabilities-ai-researchers-developers/)."
+  },
+  {
+   "idx": 4,
+   "title": "New models and updates > Cybersecurity researchers aren't happy about the guardrails on Anthropic's Fable",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cybersecurity researchers aren't happy about the guardrails on Anthropic's Fable. Source: [TechCrunch, 10 Jun](https://techcrunch.com/2026/06/10/cybersecurity-researchers-arent-happy-about-the-guardrails-on-anthropics-fable/)."
+  },
+  {
+   "idx": 5,
+   "title": "New models and updates > Anthropic backs mandatory testing for frontier AI models",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic backs mandatory testing for frontier AI models. Source: [Politico, 10 Jun](https://www.politico.com/news/2026/06/10/anthropic-backs-mandatory-vetting-for-frontier-ai-models-00957632)."
+  },
+  {
+   "idx": 6,
+   "title": "New models and updates > Anthropic opens powerful Mythos AI model to public - with some safeguards",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic opens powerful Mythos AI model to public - with some safeguards. Source: [South China Morning Post, 10 Jun (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.scmp.com%2Fnews%2Fworld%2Funited-states-canada%2Farticle%2F3356555%2Fanthropic-opens-powerful-mythos-ai-model-public-some-safeguards)."
+  },
+  {
+   "idx": 7,
+   "title": "New models and updates > Anthropic Blindsides Its Business Partners",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic Blindsides Its Business Partners. Source: [The Information, 10 Jun](https://www.theinformation.com/articles/anthropic-blindsides-business-partners)."
+  },
+  {
+   "idx": 8,
+   "title": "New models and updates > Microsoft limits employee use of Anthropic's Claude Fable 5 over data retention concerns, The Verge reports",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Microsoft limits employee use of Anthropic's Claude Fable 5 over data retention concerns, The Verge reports. Source: [Reuters, 10 Jun](https://www.reuters.com/technology/microsoft-limits-employee-use-anthropics-claude-fable-5-over-data-retention-2026-06-10/)."
+  },
+  {
+   "idx": 9,
+   "title": "New models and updates > Anthropic CEO says government should block dangerous AI",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic CEO says government should block dangerous AI. Source: [Axios, 10 Jun](https://www.axios.com/2026/06/10/anthropic-ceo-government-block-dangerous-ai)."
+  },
+  {
+   "idx": 10,
+   "title": "New models and updates > OpenAI expects to go public 'within the next year,' the Information reports",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI expects to go public 'within the next year,' the Information reports. Source: [Reuters, 10 Jun](https://www.reuters.com/business/openai-expects-go-public-within-next-year-information-reports-2026-06-10/)."
+  },
+  {
+   "idx": 11,
+   "title": "New models and updates > ChatGPT, Gemini, Claude and Grok all created virtual societies - one built a democracy, others descended into chaos",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "ChatGPT, Gemini, Claude and Grok all created virtual societies - one built a democracy, others descended into chaos. Source: [Yahoo Finance, 10 Jun](https://finance.yahoo.com/sectors/technology/articles/chatgpt-gemini-claude-grok-created-113000763.html)."
+  },
+  {
+   "idx": 12,
+   "title": "Discounts and price comparisons > Google's new open model DiffusionGemma generates text from noise instead of word by word",
+   "section": "Discounts and price comparisons",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Google released DiffusionGemma, a 26-billion-parameter model that generates text not token by token but through diffusion, similar to how image AI turns noise into a picture. Source: [The Decoder, 10 Jun](https://the-decoder.com/googles-new-open-model-diffusiongemma-generates-text-from-noise-instead-of-word-by-word/)."
+  },
+  {
+   "idx": 13,
+   "title": "Discounts and price comparisons > Claude Fable 5: The first Mythos model is powerful, expensive, and heavily filtered",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic has released Claude Fable 5, the first model in its new Mythos class. Source: [The Decoder, 10 Jun](https://the-decoder.com/claude-fable-5-the-first-mythos-model-is-powerful-expensive-and-heavily-filtered/)."
+  },
+  {
+   "idx": 14,
+   "title": "Discounts and price comparisons > Anthropic's Fable 5 AI Model Offers More Power At A Higher Price",
+   "section": "Discounts and price comparisons",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Anthropic's Fable 5 AI Model Offers More Power At A Higher Price. Source: [Forbes, 10 Jun](https://www.forbes.com/sites/ronschmelzer/2026/06/10/anthropic-fable-5-ai-model-cost/)."
+  },
+  {
+   "idx": 15,
+   "title": "Discounts and price comparisons > Wall Street needs a crash course in the token economy ahead of AI IPOs. SpaceX offers a preview",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Wall Street needs a crash course in the token economy ahead of AI IPOs. SpaceX offers a preview. Source: [CNBC, 10 Jun](https://www.cnbc.com/2026/06/10/wall-street-needs-crash-course-in-tokens-ahead-openai-anthropic-ipos.html)."
+  },
+  {
+   "idx": 16,
+   "title": "Discounts and price comparisons > OpenAI Wants a Price War With Anthropic-Is It Proving DeepSeek Right?",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI Wants a Price War With Anthropic-Is It Proving DeepSeek Right?. Source: [Yahoo Finance, 10 Jun](https://finance.yahoo.com/sectors/technology/articles/openai-wants-price-war-anthropic-223103426.html)."
+  },
+  {
+   "idx": 17,
+   "title": "Discounts and price comparisons > An AI Price War Is About to Break Out. You Won't Believe Who Will Profit Most",
+   "section": "Discounts and price comparisons",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "An AI Price War Is About to Break Out. You Won't Believe Who Will Profit Most. Source: [Yahoo Finance, 10 Jun](https://finance.yahoo.com/sectors/technology/articles/ai-price-war-break-won-145942047.html)."
+  }
+ ]
+}

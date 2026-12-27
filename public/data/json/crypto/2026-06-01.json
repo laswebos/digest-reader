@@ -1,0 +1,509 @@
+{
+ "topic": "crypto",
+ "date": "2026-06-01",
+ "title": "Crypto digest — 01 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-01&topic=crypto",
+ "source": "/data/crypto/2026-06-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Pavel Durov brings back Gram as TON enters sts next big test",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "TON has rallied after Telegram founder Pavel Durov said the network's native token will revert to its original name, Gram. Source: [crypto.news, 01 Jun](https://crypto.news/pavel-durov-brings-back-gram-as-ton-enters-sts-next-big-test/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > CME Group crypto futures go 24/7 as first weekend volume hits $50M",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "CME Group has drawn about $50 million in notional volume during the first weekend of its new 24/7 cryptocurrency futures and options trading service. Source: [crypto.news, 01 Jun](https://crypto.news/cme-group-crypto-futures-go-24-7-as-first-weekend-volume-hits-50m/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Dimon fight deepens as Coinbase pushes for CLARITY Act passage",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Coinbase has intensified its push for U.S. crypto market rules as Senate lawmakers prepare for a decisive vote on the CLARITY Act this month. Source: [crypto.news, 01 Jun](https://crypto.news/dimon-fight-deepens-as-coinbase-pushes-for-clarity-act-passage/)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Grayscale nears Hyperliquid ETFs launch as fee race tightens",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Grayscale has moved closer to launching its Hyperliquid exchange-traded fund after adding a 0.29% sponsor fee and HYPG ticker to its amended registration filing. Source: [crypto.news, 01 Jun](https://crypto.news/grayscale-nears-hyperliquid-etfs-launch-as-fee-race-tightens/)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Could options replace liquidations in Vitalik's new DeFi vision?",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Vitalik Buterin has proposed an options-based design for crypto index products that could reduce DeFi's dependence on forced liquidations. Source: [crypto.news, 01 Jun](https://crypto.news/could-options-replace-liquidations-in-vitaliks-new-defi-vision/)."
+  },
+  {
+   "idx": 5,
+   "title": "World > Michael Saylor's Strategy sells bitcoin: what it means for BTC",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "On June 1, 2026, Strategy disclosed in an 8-K filing that it sold 32 Bitcoin between May 26 and May 31 at an average price of $77,135, raising about $2.5 million. Source: [crypto.news, 01 Jun](https://crypto.news/michael-saylor-sells-bitcoin-what-it-means-for-btc/)."
+  },
+  {
+   "idx": 6,
+   "title": "World > Michael Saylor breaks silence after Strategy's $2.5M Bitcoin sale",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Strategy has put STRC at the center of its latest capital story after selling 32 Bitcoin to help fund preferred stock distributions. Source: [crypto.news, 01 Jun](https://crypto.news/michael-saylor-breaks-silence-after-strategys-2-5m-bitcoin-sale/)."
+  },
+  {
+   "idx": 7,
+   "title": "World > AI trading robot platforms in 2026: What crypto and stock traders should compare before choosing one",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "AI trading robots evolve in 2026 as traders compare tools for stocks, crypto, automation, and market analysis. Source: [crypto.news, 01 Jun](https://crypto.news/ai-trading-robot-platforms-in-2026-what-crypto-and-stock-traders-should-compare-before-choosing-one/)."
+  },
+  {
+   "idx": 8,
+   "title": "World > Where SoftBank stands to benefit on Japan's stablecoin plans",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Japan's ruling party is pushing crypto ETFs and yen stablecoins, and that could turn SoftBank from a crypto-adjacent conglomerate into a central piece of Japan's on-chain financial infrastructure. Source: [crypto.news, 01 Jun](https://crypto.news/where-softbank-stands-to-benefit-on-japans-stablecoin-plans/)."
+  },
+  {
+   "idx": 9,
+   "title": "World > Amsterdam set to welcome thousands of Digital Asset professionals as Dutch Blockchain Week 2026 reveals the program",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Dutch Blockchain Week 2026 unveils summit agenda ahead of Europe's major digital asset gathering in Amsterdam. Source: [crypto.news, 01 Jun](https://crypto.news/amsterdam-set-to-welcome-thousands-of-digital-asset-professionals-as-dutch-blockchain-week-2026-reveals-the-program/)."
+  },
+  {
+   "idx": 10,
+   "title": "World > Dogecoin holds $0.10 as Paxos deal opens door to PayPal and Venmo's 100M+ users",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Dogecoin is trading around $0.10 after House of Doge and Paxos unveiled a partnership that could funnel the meme coin into PayPal and Venmo's combined base of hundreds of millions of users. Source: [crypto.news, 01 Jun](https://crypto.news/dogecoin-holds-0-10-as-paxos-deal-opens-door-to-paypal-and-venmos-100m-users/)."
+  },
+  {
+   "idx": 11,
+   "title": "World > Strive unveils $4.2B fundraising push to accelerate Bitcoin buys",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Strive has expanded its fundraising plans by $4.2 billion as the Bitcoin treasury company seeks additional capital for future BTC purchases. Source: [crypto.news, 01 Jun](https://crypto.news/strive-unveils-4-2b-fundraising-push-to-accelerate-bitcoin-buys/)."
+  },
+  {
+   "idx": 12,
+   "title": "World > Zcash slides to $572 as emergency patch exposes consensus fragility, can it become a top ten token?",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Zcash is trading around $572.12 after the Zcash Foundation rushed out Zebra 4.5.1, an emergency consensus security fix that underlines how brittle the network's infrastructure still is. Source: [crypto.news, 01 Jun](https://crypto.news/zcash-slides-to-572-as-emergency-patch-exposes-consensus-fragility-can-it-become-a-top-ten-token/)."
+  },
+  {
+   "idx": 13,
+   "title": "World > XRP, ETH holders' guide: How to use the XRPPower app to generate $7,700 in passive income daily",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "XRPPower expands AI-powered ecosystem as investors seek new ways to participate in digital asset income beyond holding. Source: [crypto.news, 01 Jun](https://crypto.news/xrp-eth-holders-guide-how-to-use-the-xrppower-app-to-generate-7700-in-passive-income-daily/)."
+  },
+  {
+   "idx": 14,
+   "title": "World > Tom Lee's Bitmine buys 26,497 ETH, lifting holdings to 5.42M ETH",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitmine bought 26,497 ETH last week, lifting holdings to 5.42M ETH, or 4.49% of supply, as its treasury nears its 5% target. Source: [crypto.news, 01 Jun](https://crypto.news/tom-lees-bitmine-buys-26497-eth-lifting-holdings-to-5-42m-eth/)."
+  },
+  {
+   "idx": 15,
+   "title": "World > Strategy breaks four-year Bitcoin buying streak with surprise sale",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Strategy has ended a nearly four-year stretch of uninterrupted Bitcoin accumulation after selling 32 BTC for $2.5 million during the final week of May. Source: [crypto.news, 01 Jun](https://crypto.news/strategy-breaks-four-year-bitcoin-buying-streak-with-surprise-sale/)."
+  },
+  {
+   "idx": 16,
+   "title": "World > Solana price prediction 2026-2030: beyond the ETF paradox",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Solana trades near $84-$96 in late May 2026, having spent much of the year recovering from a difficult Q1 that saw the price slice from $200+ down to the low $60s before stabilizing. Source: [crypto.news, 01 Jun](https://crypto.news/solana-price-prediction-2026-2030-beyond-the-etf-paradox/)."
+  },
+  {
+   "idx": 17,
+   "title": "World > Inside the Strategic Bitcoin Reserve: promise vs reality",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Trump's Bitcoin Reserve was meant to be \"digital Fort Knox.\" 14 months in, here's what's actually happening, what isn't, and what the May announcement could change. Source: [crypto.news, 01 Jun](https://crypto.news/inside-the-strategic-bitcoin-reserve-promise-vs-reality/)."
+  },
+  {
+   "idx": 18,
+   "title": "World > Ripple-backed Evernorth files SEC amendment for $1B XRP treasury",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Ripple-backed Evernorth Holdings has filed an amended registration statement with the U.S. Source: [crypto.news, 01 Jun](https://crypto.news/ripple-backed-evernorth-files-sec-amendment-for-1b-xrp-treasury/)."
+  },
+  {
+   "idx": 19,
+   "title": "World > XRP ETFs beat Bitcoin and Ethereum funds with $131.94M May inflow",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "XRP ETFs drew $131.94M in May inflows, beating Bitcoin and Ethereum funds as market swings kept major crypto products under pressure in May. Source: [crypto.news, 01 Jun](https://crypto.news/xrp-etfs-beat-bitcoin-and-ethereum-funds-with-131-94m-may-inflow/)."
+  },
+  {
+   "idx": 20,
+   "title": "World > Hyperliquid price hits new ATH at $73.7, bullish setup points to more upside",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Hyperliquid has surged to a new all-time high of $73.7 as institutional inflows, aggressive token buybacks, and mounting losses among leveraged short sellers fuel one of the strongest rallies in the crypto market. Source: [crypto.news, 01 Jun](https://crypto.news/hyperliquid-price-hits-new-ath-at-73-7-bullish-setup-points-to-more-upside/)."
+  },
+  {
+   "idx": 21,
+   "title": "World > Bitcoin ETPs face worst 2026 outflow as $1.67B leaves crypto funds: CoinShares",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Crypto funds lost $1.67B last week as Bitcoin ETPs saw 2026's largest outflows and U.S. products led global selling, CoinShares said Monday. Source: [crypto.news, 01 Jun](https://crypto.news/bitcoin-etps-face-worst-2026-outflow-as-1-67b-leaves-crypto-funds-coinshares/)."
+  },
+  {
+   "idx": 22,
+   "title": "World > Telegram takes back TON: Inside the 2026 takeover",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Pavel Durov announced Telegram would take direct control of TON in May 2026. Here's what the takeover actually does and why it reverses a six-year arc. Source: [crypto.news, 01 Jun](https://crypto.news/telegram-takes-back-ton-inside-the-2026-takeover/)."
+  },
+  {
+   "idx": 23,
+   "title": "World > TokenInsight report: MEXC Ranks no. 1 globally in silver futures liquidity, leading across multiple metrics",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "TokenInsight report ranks MEXC among top exchanges for liquidity across futures markets and spreads. Source: [crypto.news, 01 Jun](https://crypto.news/tokeninsight-report-mexc-ranks-no-1-globally-in-silver-futures-liquidity-leading-across-multiple-metrics/)."
+  },
+  {
+   "idx": 24,
+   "title": "World > How the GENIUS Act made USDC wall street's stablecoin",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Circle's USDC was built for regulation before the GENIUS Act required it. Here's how Wall Street infrastructure quietly adopted it as the institutional default. Source: [crypto.news, 01 Jun](https://crypto.news/how-the-genius-act-made-usdc-wall-streets-stablecoin/)."
+  },
+  {
+   "idx": 25,
+   "title": "World > Unlocking crypto rewards via smart contracts: OCTOPUS (UK) leads the way",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "OCTOPUS (UK) gains attention with a smart contract-based crypto reward unlocking mechanism for blockchain users. Source: [crypto.news, 01 Jun](https://crypto.news/unlocking-crypto-rewards-via-smart-contracts-octopus-uk-leads-the-way/)."
+  },
+  {
+   "idx": 26,
+   "title": "World > Ethereum price breaks below $2,000 support, could $1,800 be next?",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Ethereum price has fallen below the key $2,000 support level as institutional outflows, geopolitical tensions, and a bearish technical breakdown weigh on market sentiment. Source: [crypto.news, 01 Jun](https://crypto.news/ethereum-price-breaks-below-2000-support-could-1800-be-next/)."
+  },
+  {
+   "idx": 27,
+   "title": "World > Binance enters U.S. stock trading with 7,000 equities for users",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Binance is set to offer 7,000 U.S. stocks and ETFs to non-U.S. users, with bStocks tokenized equities planned for BNB Chain in coming weeks. Source: [crypto.news, 01 Jun](https://crypto.news/binance-enters-u-s-stock-trading-with-7000-equities-for-users/)."
+  },
+  {
+   "idx": 28,
+   "title": "World > Ethereum memecoin Little Pepe presale growth advances as community participation rises",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Little Pepe presale surpasses $28.1M as Stage 13 nears sellout and investor demand continues to build. Source: [crypto.news, 01 Jun](https://crypto.news/ethereum-memecoin-little-pepe-presale-growth-advances-as-community-participation-rises/)."
+  },
+  {
+   "idx": 29,
+   "title": "World > ECB's Schnabel says digital euro needed as stablecoin market nears $300B",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Stablecoins nearing a $300 billion market value have prompted fresh warnings from the European Central Bank, whose officials say a digital euro is needed to protect financial stability and maintain the role of central bank money in the payments... Source: [crypto.news, 01 Jun](https://crypto.news/ecbs-schnabel-says-digital-euro-needed-as-stablecoin-market-nears-300b/)."
+  },
+  {
+   "idx": 30,
+   "title": "World > Will Bitcoin lose $72K support as it enters a bearish channel amid ETF outflows?",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitcoin has entered a bearish channel after slipping below key support levels as ETF outflows, rising oil prices, and renewed geopolitical uncertainty weighed on market sentiment. Source: [crypto.news, 01 Jun](https://crypto.news/will-bitcoin-lose-72k-support-as-it-enters-a-bearish-channel-amid-etf-outflows/)."
+  },
+  {
+   "idx": 31,
+   "title": "World > Citi predicts $5.5T tokenized securities market by 2030",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Citi sees tokenized securities rising to $5.5T by 2030, with Treasuries, stocks and stablecoin demand driving Wall Street on-chain adoption. Source: [crypto.news, 01 Jun](https://crypto.news/citi-predicts-5-5t-tokenized-securities-market-by-2030/)."
+  },
+  {
+   "idx": 32,
+   "title": "World > Neobanks and digital assets emerge as fintech's next growth engines: report",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Neobanks and digital asset businesses have emerged as key growth engines for fintech firms, which have delivered record profitability with average EBITDA margins of 20%, and 74% of major public players reporting profits in 2025, according to a... Source: [crypto.news, 01 Jun](https://crypto.news/neobanks-and-digital-assets-emerge-as-fintechs-next-growth-engines-report/)."
+  },
+  {
+   "idx": 33,
+   "title": "World > Web3 is dead? Kyle Samani says only DeFi and DePIN remain",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Kyle Samani says Web3 is dead and only DeFi and DePIN remain as Eli Ben-Sasson warns crypto faces an identity crisis across the market. Source: [crypto.news, 01 Jun](https://crypto.news/web3-is-dead-kyle-samani-says-only-defi-and-depin-remain/)."
+  },
+  {
+   "idx": 34,
+   "title": "World > Fed's Waller says dollar stablecoins could expand reach of U.S. monetary policy",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Dollar-backed stablecoins have gained support from U.S. Federal Reserve Governor Christopher Waller, who has said their growing international use could extend the reach of U.S. Source: [crypto.news, 01 Jun](https://crypto.news/feds-waller-says-dollar-stablecoins-could-expand-reach-of-u-s-monetary-policy/)."
+  },
+  {
+   "idx": 35,
+   "title": "World > BullX pauses meme trading tool but keeps wallet access open",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "BullX paused trading in its current app on June 1, 2026, while wallet functions, withdrawals, and allocations stay available to users. Source: [crypto.news, 01 Jun](https://crypto.news/bullx-pauses-meme-trading-tool-but-keeps-wallet-access-open/)."
+  },
+  {
+   "idx": 36,
+   "title": "World > Coinbase opens direct rupee deposits in major India crypto push",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Coinbase launched direct INR deposits and withdrawals in India via IMPS, adding spot and futures access for users amid its India return now. Source: [crypto.news, 01 Jun](https://crypto.news/coinbase-opens-direct-rupee-deposits-in-major-india-crypto-push/)."
+  },
+  {
+   "idx": 37,
+   "title": "World > Cardano Summit canceled after 7.8M ADA treasury proposal falls short",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Cardano Foundation has canceled its October summit after a proposal seeking 7.8 million ADA, worth about $1.84 million, failed to secure the two-thirds approval required from the network's governance community. Source: [crypto.news, 01 Jun](https://crypto.news/cardano-summit-canceled-after-7-8m-ada-treasury-proposal-falls-short/)."
+  },
+  {
+   "idx": 38,
+   "title": "World > Michael Saylor hints at new Bitcoin purchase as STRC dividend vote nears",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Strategy has signaled another Bitcoin purchase while seeking shareholder approval for a proposal that would allow more frequent dividend payments on its STRC preferred stock. Source: [crypto.news, 01 Jun](https://crypto.news/michael-saylor-hints-at-new-bitcoin-purchase-as-strc-dividend-vote-nears/)."
+  },
+  {
+   "idx": 39,
+   "title": "World > Crypto hack losses drop 90% to $68.3M in May, CertiK says",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "CertiK has reported that crypto losses from hacks and exploits have fallen to $68.3 million in May, nearly 90% lower than the roughly $650 million stolen in April. Source: [crypto.news, 01 Jun](https://crypto.news/crypto-hack-losses-drop-90-to-68-3m-in-may-certik-says/)."
+  },
+  {
+   "idx": 40,
+   "title": "World > Failed Hong Coin ICO returns $2M in Ether after 10 years",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "More than 1,003 Ether, worth roughly $2 million, have been recovered from a failed 2016 ICO dubbed Hong Coin after a white hat hacker found a way to unlock funds that had remained trapped in a faulty smart contract for…. Source: [crypto.news, 01 Jun](https://crypto.news/failed-hong-coin-ico-returns-2m-in-ether-after-10-years/)."
+  },
+  {
+   "idx": 41,
+   "title": "World > Fed backs stablecoins as BoE says tokenized deposits may win in 5 years",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Fed's Waller backed stablecoins as payment tools, while BoE's Greene said tokenized deposits may overtake them within five years in banking. Source: [crypto.news, 01 Jun](https://crypto.news/fed-backs-stablecoins-as-boe-says-tokenized-deposits-may-win-in-5-years/)."
+  },
+  {
+   "idx": 42,
+   "title": "World > Kraken seeks Bitcoin perps edge after CFTC clears Kalshi contract",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Kraken plans CFTC-regulated Bitcoin perps within 30 days, while Coinbase and Kalshi move first in the U.S. Source: [crypto.news, 01 Jun](https://crypto.news/kraken-seeks-bitcoin-perps-edge-after-cftc-clears-kalshi-contract/)."
+  },
+  {
+   "idx": 43,
+   "title": "World > XRP tests $1.31 as ETF demand clashes with spot selling",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "XRP's latest drop has turned bullish flows into a live test of market control. ETF demand and exchange outflows still point to support, but spot sellers are setting the price near multi-month lows. Source: [CryptoSlate, 01 Jun](https://cryptoslate.com/xrps-15-week-low-puts-etf-inflows-to-the-spot-market-test/)."
+  },
+  {
+   "idx": 44,
+   "title": "World > Cardano 2026 Summit canceled after treasury vote misses key threshold",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Cardano's 2026 Summit in Singapore is off after the network's treasury governance process failed to approve funding for it. Source: [CryptoSlate, 01 Jun](https://cryptoslate.com/cardano-just-canceled-is-2026-summit-exposing-the-power-and-risk-of-its-governance-vetos/)."
+  },
+  {
+   "idx": 45,
+   "title": "World > Dormant Ethereum ICO unlocks 1,003 ETH as old contract bug becomes recovery path",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "A whitehat and HongCoin's original multisig used a preserved overflow bug to reopen refunds trapped since 2016. Source: [CryptoSlate, 01 Jun](https://cryptoslate.com/failed-ethereum-ico-from-2016-just-unlocked-1003-eth-by-exploiting-itself/)."
+  },
+  {
+   "idx": 46,
+   "title": "World > Trader turns $2,480 into $12 million after holding Binance memecoin for 8 months",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "A memecoin trader turned a $2,480 bet into more than $12 million, creating one of the sector's rare breakout winners at a time when the broader memecoin market is collapsing. Source: [CryptoSlate, 01 Jun](https://cryptoslate.com/trader-turns-2480-into-12-million-after-holding-binance-memecoin-for-8-months/)."
+  },
+  {
+   "idx": 47,
+   "title": "World > A mystery whale paid $30 million to exit BlackRock Bitcoin ETF before the market fell",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Last week, an institutional investor executed the largest single off-exchange trade in the history of US spot Bitcoin exchange-traded funds, offloading a $1.26 billion position in BlackRock's iShares Bitcoin Trust (IBIT). Source: [CryptoSlate, 01 Jun](https://cryptoslate.com/a-mystery-whale-paid-30-million-to-exit-blackrock-bitcoin-etf-before-the-market-fell/)."
+  },
+  {
+   "idx": 48,
+   "title": "World > Europe is actively trying to stop the dollar stablecoin takeover",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Europeans conduct 38% of global stablecoin transactions, but euro-denominated tokens account for just 0.3% of the total stablecoin supply. Source: [CryptoSlate, 01 Jun](https://cryptoslate.com/europe-is-actively-trying-to-stop-the-dollar-stablecoin-takeover/)."
+  },
+  {
+   "idx": 49,
+   "title": "World > Aave now has a regulated path from bank accounts to DeFi lending - The hard part is keeping users there",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "On May 28, Aave Labs announced that its UK subsidiaries Push Labs Ltd. and Push Virtual Assets Ltd. Source: [CryptoSlate, 01 Jun](https://cryptoslate.com/aave-now-has-a-regulated-path-from-bank-accounts-to-defi-lending-the-hard-part-is-keeping-users-there/)."
+  }
+ ]
+}

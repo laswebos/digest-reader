@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-06-12",
+ "title": "My hardware digest — 12 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-12&topic=hardware",
+ "source": "/data/hardware/2026-06-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > tinycore-redpill v1.3.0.3: Previously, building the i915 and amdgpu modules separately produced **two",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Release v1.3.0.3 of tinycore-redpill: Previously, building the i915 and amdgpu modules separately produced **two incompatible drm.ko** files (ABI mismatch), so they could not coexist on one system. Source: [tinycore-redpill release, 12 Jun](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.3.0.3)."
+  }
+ ]
+}

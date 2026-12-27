@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-06-25",
+ "title": "My hardware digest — 25 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-25&topic=hardware",
+ "source": "/data/hardware/2026-06-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > tinycore-redpill v1.3.0.7: grows a legacy 2.4GB md0 to the full partition for DSM 7.4 upgrades",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Release v1.3.0.7 of tinycore-redpill: grows a legacy 2.4GB md0 to the full partition for DSM 7.4 upgrades. Source: [tinycore-redpill release, 25 Jun](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.3.0.7)."
+  }
+ ]
+}

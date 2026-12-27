@@ -1,0 +1,619 @@
+{
+ "topic": "crypto",
+ "date": "2026-06-10",
+ "title": "Crypto digest — 10 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-10&topic=crypto",
+ "source": "/data/crypto/2026-06-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Nigeria Senate advances bill to regulate crypto exchanges",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Nigeria's Senate has advanced a bill that could create formal rules for crypto firms and virtual asset operators. Source: [crypto.news, 10 Jun](https://crypto.news/nigeria-senate-advances-bill-to-regulate-crypto-exchan/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Brad Garlinghouse endorses claim that Wall Street is copying XRP",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Brad Garlinghouse has endorsed claims that Wall Street firms are increasingly pursuing the same institutional finance strategy that XRP was once criticized for supporting. Source: [crypto.news, 10 Jun](https://crypto.news/brad-garlinghouse-endorses-claim-that-wall-street-is-copying-xrp/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Curve changes DeFi lending model with Llamalend v2 upgrade",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Curve Finance has launched Llamalend v2 on Optimism with support for isolated lending markets and non-crvUSD borrowing pairs, opening the first phase of a lending system upgrade ahead of a planned Ethereum mainnet rollout later this year. Source: [crypto.news, 10 Jun](https://crypto.news/curve-changes-defi-lending-model-with-llamalend-v2-upgrade/)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Visa brings OpenAI into AI commerce push with stablecoin upgrades",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Visa has introduced new AI, stablecoin, and token capabilities at Visa Payments Forum 2026. Source: [crypto.news, 10 Jun](https://crypto.news/visa-brings-openai-into-ai-commerce-push-with-stableco/)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Coinbase urges Congress to scrap taxes on stablecoin spending",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Coinbase has urged U.S. lawmakers to remove capital gains tax requirements on stablecoin payments and exempt small crypto transactions from burdensome reporting rules. Source: [crypto.news, 10 Jun](https://crypto.news/coinbase-urges-congress-to-scrap-taxes-on-stablecoin-spending/)."
+  },
+  {
+   "idx": 5,
+   "title": "World > Stand With Crypto targets UK banks over crypto transfer curbs",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Stand With Crypto UK has launched a campaign against bank-imposed crypto transfer restrictions after a report found that 40% of cryptocurrency transactions in the country are being blocked or limited. Source: [crypto.news, 10 Jun](https://crypto.news/stand-with-crypto-targets-uk-banks-over-crypto-transfer-curbs/)."
+  },
+  {
+   "idx": 6,
+   "title": "World > SpaceX IPO threatens Bitcoin as analysts warn of capital drain",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Bitcoin remained under pressure near $61,750 as analysts warned that the upcoming SpaceX IPO could divert capital away from the crypto market at a time when ETF outflows and weak sentiment are already weighing on the market. Source: [crypto.news, 10 Jun](https://crypto.news/spacex-ipo-threatens-bitcoin-as-analysts-warn-of-capital-drain/)."
+  },
+  {
+   "idx": 7,
+   "title": "World > Oracle stock falls as AI funding plans overshadow earnings beat",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Oracle has reported stronger fiscal fourth-quarter earnings and revenue than analysts expected. Source: [crypto.news, 10 Jun](https://crypto.news/oracle-stock-falls-as-ai-funding-plans-overshadow-ear/)."
+  },
+  {
+   "idx": 8,
+   "title": "World > Anthropic proposes legal powers to stop high-risk AI launches",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Anthropic has proposed new AI policy frameworks as advanced systems gain stronger capabilities. Source: [crypto.news, 10 Jun](https://crypto.news/anthropic-proposes-legal-powers-to-stop-high-risk-ai/)."
+  },
+  {
+   "idx": 9,
+   "title": "World > Cathie Wood doubles down on crypto stocks during market rout",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Cathie Wood has maintained sizable positions in crypto-linked stocks through her flagship ARKK fund even as roughly $3 trillion has been wiped from the S&P 500 since its June 2 peak, according to data cited by The Kobeissi Letter. Source: [crypto.news, 10 Jun](https://crypto.news/cathie-wood-doubles-down-on-crypto-stocks-during-market-rout/)."
+  },
+  {
+   "idx": 10,
+   "title": "World > Mastercard unveils AI payment network backed by Ripple and Coinbase",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Mastercard has launched an AI payments network backed by more than 30 companies, including Ripple, Coinbase, and the Solana Foundation, to enable autonomous software agents to transact without human intervention. Source: [crypto.news, 10 Jun](https://crypto.news/mastercard-unveils-ai-payment-network-backed-by-ripple-and-coinbase/)."
+  },
+  {
+   "idx": 11,
+   "title": "World > Enterprises are unhappy with frontier AI labs, Palantir CEO says",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Palantir CEO Alex Karp has said enterprise customers are unhappy with how frontier AI labs operate. Source: [crypto.news, 10 Jun](https://crypto.news/enterprises-are-unhappy-with-frontier-ai-labs-palantir-ceo-says/)."
+  },
+  {
+   "idx": 12,
+   "title": "World > South Korea stocks plunge as margin calls add to market stress",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "South Korea's KOSPI has recorded a sharp market decline after emergency circuit breakers halted trading twice in one week. Source: [crypto.news, 10 Jun](https://crypto.news/south-korea-stocks-plunge-as-margin-calls-add-to-market-stress/)."
+  },
+  {
+   "idx": 13,
+   "title": "World > Solana perpetuals enter Kalshi as DOGE and SHIB await approval",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Kalshi has added Solana perpetual futures to its regulated crypto derivatives lineup, while several other altcoin contracts, including Dogecoin and Shiba Inu, remain under regulatory review. Source: [crypto.news, 10 Jun](https://crypto.news/solana-perpetuals-enter-kalshi-as-doge-and-shib-await-approval/)."
+  },
+  {
+   "idx": 14,
+   "title": "World > Raydium promises full refund after $1.3M Solana pool exploit",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Raydium has pledged to fully reimburse losses after an exploit drained approximately $1.3 million from five legacy liquidity pools built on Solana. Source: [crypto.news, 10 Jun](https://crypto.news/raydium-promises-full-refund-after-1-3m-solana-pool-exploit/)."
+  },
+  {
+   "idx": 15,
+   "title": "World > AI Financial points to recovery path after Trump-backed WLFI bet",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "AI Financial Corp. has said its business outlook improved after losses tied to its WLFI token holdings. Source: [crypto.news, 10 Jun](https://crypto.news/ai-financial-points-to-recovery-path-after-trump-bac/)."
+  },
+  {
+   "idx": 16,
+   "title": "World > Neura Robotics secures $1.4B funding with Tether and Nvidia backing",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Neura Robotics has secured up to $1.4 billion in Series C financing to expand its humanoid robotics technology. Source: [crypto.news, 10 Jun](https://crypto.news/neura-robotics-secures-1-4b-funding-with-tether-an/)."
+  },
+  {
+   "idx": 17,
+   "title": "World > Elizabeth Warren urges SEC to halt record SpaceX IPO",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Senator Elizabeth Warren has called on the SEC to delay SpaceX's $75 billion IPO, citing concerns over investor protections, governance risks, and the company's $1.8 trillion valuation. Source: [crypto.news, 10 Jun](https://crypto.news/elizabeth-warren-urges-sec-to-halt-record-spacex-ipo/)."
+  },
+  {
+   "idx": 18,
+   "title": "World > Fold sells $45M in Bitcoin to erase debt and fuel growth",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Fold Holdings has sold approximately $45 million worth of Bitcoin and eliminated all of its secured debt obligations as the fintech company prepares for a new round of product launches and expansion efforts. Source: [crypto.news, 10 Jun](https://crypto.news/fold-sells-45m-in-bitcoin-to-erase-debt-and-fuel-growth/)."
+  },
+  {
+   "idx": 19,
+   "title": "World > BlackRock updates filing for Bitcoin Income ETF with covered calls",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "BlackRock has expanded disclosures for its proposed Bitcoin Premium Income ETF, reporting $9.99 million in net assets and a covered-call strategy tied to IBIT. Source: [crypto.news, 10 Jun](https://crypto.news/blackrock-updates-filing-for-bitcoin-income-etf-with-covered-calls/)."
+  },
+  {
+   "idx": 20,
+   "title": "World > Ripple introduces XRPL toolkit to support AI agent transactions",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Ripple has launched a new developer toolkit for building AI-powered payment applications on the XRP Ledger, adding support for x402 payments using XRP and RLUSD as interest in agentic transactions continues to grow. Source: [crypto.news, 10 Jun](https://crypto.news/ripple-introduces-xrpl-toolkit-to-support-ai-agent-transactions/)."
+  },
+  {
+   "idx": 21,
+   "title": "World > CFTC plans new prediction market rules that could affect Polymarket and Kalshi",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The U.S. Commodity Futures Trading Commission has proposed a new framework for reviewing prediction market contracts that could reshape how platforms such as Polymarket and Kalshi operate in the United States. Source: [crypto.news, 10 Jun](https://crypto.news/cftc-plans-new-prediction-market-rules-that-could-affect-polymarket-and-kalshi/)."
+  },
+  {
+   "idx": 22,
+   "title": "World > 97% chase short-term XRP, BTC surge opportunities, while 3% are already building stable passive income sources",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "As traders focus less on BTC and XRP price swings, XRPPower attracts attention for long-term digital asset participation approaches. Source: [crypto.news, 10 Jun](https://crypto.news/97-chase-short-term-xrp-btc-surge-opportunities-while-3-are-already-building-stable-passive-income-sources/)."
+  },
+  {
+   "idx": 23,
+   "title": "World > The resurgence of the Telegram gaming ecosystem: How Boinkers and Acid Labs are pioneering the next era of social play",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Telegram and TON drive a new shift in interactive entertainment with instant-play social gaming for 950M users. Source: [crypto.news, 10 Jun](https://crypto.news/the-resurgence-of-the-telegram-gaming-ecosystem-how-boinkers-and-acid-labs-are-pioneering-the-next-era-of-social-play/)."
+  },
+  {
+   "idx": 24,
+   "title": "World > Taurus integrates P2P.org staking services for banks and financial institutions",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "P2P.org, which secures more than $10 billion in delegated assets across over 50 blockchain networks, has partnered with Taurus to bring institutional staking services to banks and financial institutions using Taurus' digital asset platform. Source: [crypto.news, 10 Jun](https://crypto.news/taurus-integrates-p2p-org-staking-services-for-banks-and-financial-institutions/)."
+  },
+  {
+   "idx": 25,
+   "title": "World > Cardano price flashes rebound signal as dormant ADA moves",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Cardano price remained under pressure near $0.16 on June 10, even as on-chain data showed that long-dormant ADA had started moving again. Source: [crypto.news, 10 Jun](https://crypto.news/cardano-price-flashes-rebound-signal-as-dormant-ada-moves/)."
+  },
+  {
+   "idx": 26,
+   "title": "World > Is Bitcoin price near a bottom as half of supply turns red? K33 says yes",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "More than half of Bitcoin supply is underwater as K33 sees $60K near a cycle bottom, though history leaves room for one final price decline. Source: [crypto.news, 10 Jun](https://crypto.news/is-bitcoin-price-near-a-bottom-as-half-of-supply-turns-red-k33-says-yes/)."
+  },
+  {
+   "idx": 27,
+   "title": "World > Trump family crypto deal collapse proves why these are the leading cryptos to buy now",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Bitcoin Cash, Litecoin, and DOGEBALL enter focus as investors seek utility, transparency, and resilience amid market uncertainty. Source: [crypto.news, 10 Jun](https://crypto.news/trump-family-crypto-deal-collapse-proves-why-these-are-the-leading-cryptos-to-buy-now/)."
+  },
+  {
+   "idx": 28,
+   "title": "World > Binance launches bStocks with 24/7 trading for tokenized U.S. equities",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Binance has launched its first batch of tokenized U.S. stocks, allowing users to convert eligible equities into on-chain assets that can trade around the clock. Source: [crypto.news, 10 Jun](https://crypto.news/binance-launches-bstocks-with-24-7-trading-for-tokenized-u-s-equities/)."
+  },
+  {
+   "idx": 29,
+   "title": "World > Can Solana price reach $77 as RWA value hits $2.7B ATH?",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Solana's RWA value reaches $2.7B as SOL trades around $63, while a TD buy signal targets $77 despite weak momentum and fresh treasury sales. Source: [crypto.news, 10 Jun](https://crypto.news/can-solana-price-reach-77-as-rwa-value-hits-2-7b-ath/)."
+  },
+  {
+   "idx": 30,
+   "title": "World > Hyperliquid price nears head-and-shoulders breakdown, risks drop below $40",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Hyperliquid price has slipped toward a critical support zone as a developing head-and-shoulders pattern threatens to trigger a decline below $40. Source: [crypto.news, 10 Jun](https://crypto.news/hyperliquid-price-nears-head-and-shoulders-breakdown-risks-drop-below-40/)."
+  },
+  {
+   "idx": 31,
+   "title": "World > Humanity Protocol says attacker stole seven keys from one device",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Humanity Protocol has identified a malware-infected developer machine as the source of the security breach that led to the theft and unauthorized minting of roughly 447 million H tokens across Ethereum and BNB Smart Chain. Source: [crypto.news, 10 Jun](https://crypto.news/humanity-protocol-says-attacker-stole-seven-keys-from-one-device/)."
+  },
+  {
+   "idx": 32,
+   "title": "World > MEXC prediction markets launches combo to enable multi-event combination trading",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "MEXC launches Combo, bringing multi-event prediction market trading to a centralized platform. Source: [crypto.news, 10 Jun](https://crypto.news/mexc-prediction-markets-launches-combo-to-enable-multi-event-combination-trading/)."
+  },
+  {
+   "idx": 33,
+   "title": "World > Can XRP price rebound from $1.10 as Binance reserves fall?",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "XRP trades near $1.11 as RSI turns oversold, on-chain losses deepen, and falling Binance reserves offer a limited supply-side counterweight. Source: [crypto.news, 10 Jun](https://crypto.news/can-xrp-price-rebound-from-1-10-as-binance-reserves-fall/)."
+  },
+  {
+   "idx": 34,
+   "title": "World > Ethereum price analysis after BitMine buys another 75,000 ETH",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Ethereum price has dropped toward the $1,600 level despite reports that Tom Lee-backed BitMine acquired another 75,000 ETH worth roughly $123 million, as traders continue reducing risk ahead of the latest U.S. Source: [crypto.news, 10 Jun](https://crypto.news/ethereum-price-analysis-after-bitmine-buys-another-75000-eth/)."
+  },
+  {
+   "idx": 35,
+   "title": "World > Not every crypto investor wants another trade, some are turning to SHRMiner for steady monthly income of $8,000",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Investors seek alternatives to active trading as platforms like SHRMiner gain attention for long-term participation. Source: [crypto.news, 10 Jun](https://crypto.news/not-every-crypto-investor-wants-another-trade-some-are-turning-to-shrminer-for-steady-monthly-income-of-8000/)."
+  },
+  {
+   "idx": 36,
+   "title": "World > Bitcoin price falls below $61K as inflation risks mount before CPI",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin price has fallen below $61,000 on June 10 as traders cut risk exposure ahead of the latest U.S. Source: [crypto.news, 10 Jun](https://crypto.news/bitcoin-price-falls-below-61k-as-inflation-risks-mount-before-cpi/)."
+  },
+  {
+   "idx": 37,
+   "title": "World > FXRP on Cardano? Flare explores LayerZero DVN",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Flare explores a LayerZero verifier network as speculation grows over a plan to bring FXRP into Cardano, though no integration is confirmed. Source: [crypto.news, 10 Jun](https://crypto.news/fxrp-on-cardano-flare-explores-layerzero-dvn/)."
+  },
+  {
+   "idx": 38,
+   "title": "World > Botanix shuts down Bitcoin Layer 2 after four-year push into Bitcoin DeFi",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Botanix Labs has announced the shutdown of its Bitcoin Layer 2 network after reporting 25 million transactions and 200,000 wallets during its year-long mainnet operation. Source: [crypto.news, 10 Jun](https://crypto.news/botanix-shuts-down-bitcoin-layer-2-after-four-year-push-into-bitcoin-defi/)."
+  },
+  {
+   "idx": 39,
+   "title": "World > BEAT price rallies 28% as Audiera extends its 343% weekly gain",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Audiera price rises 28% to $5.44 as BEAT ranks among the top crypto gainers, while $4.2 million in short liquidations and an RSI of 94.54 increase pullback risk. Source: [crypto.news, 10 Jun](https://crypto.news/beat-price-rallies-28-as-audiera-extends-its-343-weekly-gain/)."
+  },
+  {
+   "idx": 40,
+   "title": "World > New York DFS updates stablecoin regime ahead of GENIUS Act rollout",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "New York financial regulators have moved to update the state's stablecoin rules as the federal government prepares to implement the GENIUS Act, a law that will reshape how payment stablecoins are supervised across the United States. Source: [crypto.news, 10 Jun](https://crypto.news/new-york-dfs-updates-stablecoin-regime-ahead-of-genius-act-rollout/)."
+  },
+  {
+   "idx": 41,
+   "title": "World > Can Humanity Protocol price recover after a 74% weekly crash?",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Humanity Protocol price rebounds 23% after a $36M exploit, but bearish momentum, falling open interest and a June unlock may limit recovery. Source: [crypto.news, 10 Jun](https://crypto.news/can-humanity-protocol-price-recover-after-a-74-weekly-crash/)."
+  },
+  {
+   "idx": 42,
+   "title": "World > EU eyes ban on foreign crypto services linked to Russia sanctions evasion",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The European Commission has proposed sanctions on 20 non-EU entities, including crypto platforms, as part of a new package that could introduce the bloc's first country-level ban on foreign crypto services linked to Russian sanctions evasion. Source: [crypto.news, 10 Jun](https://crypto.news/eu-eyes-ban-on-foreign-crypto-services-linked-to-russia-sanctions-evasion/)."
+  },
+  {
+   "idx": 43,
+   "title": "World > XRP perpetual futures go live on Kalshi for U.S. traders",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Kalshi launches XRP perpetual futures for U.S. traders, adding regulated cash-settled exposure with no fixed expiration and flexible access. Source: [crypto.news, 10 Jun](https://crypto.news/xrp-perpetual-futures-go-live-on-kalshi-for-u-s-traders/)."
+  },
+  {
+   "idx": 44,
+   "title": "World > Will Nasdaq CME crypto index futures change how institutions invest in crypto?",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "CME Group has launched a market-cap-weighted cryptocurrency futures contract tied to eight digital assets, giving institutional investors a single regulated product for gaining exposure to a large portion of the crypto market. Source: [crypto.news, 10 Jun](https://crypto.news/will-nasdaq-cme-crypto-index-futures-change-how-institutions-invest-in-crypto/)."
+  },
+  {
+   "idx": 45,
+   "title": "World > Are crypto markets at risk as SpaceX IPO is 4x oversubscribed?",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "SpaceX's IPO draws over $250B in orders as analysts examine whether its June 12 debut could drain liquidity from Bitcoin and crypto markets. Source: [crypto.news, 10 Jun](https://crypto.news/are-crypto-markets-at-risk-as-spacex-ipo-is-4x-oversubscribed/)."
+  },
+  {
+   "idx": 46,
+   "title": "World > Could insider trading bans hurt Polymarket and Kalshi market accuracy?",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Prediction market accuracy has suffered under both weak and excessive insider trading enforcement, according to a new academic study that argued a complete ban could leave markets less informative. Source: [crypto.news, 10 Jun](https://crypto.news/could-insider-trading-bans-hurt-polymarket-and-kalshi-market-accuracy/)."
+  },
+  {
+   "idx": 47,
+   "title": "World > Kalshi rolls out mandatory employer disclosures to curb insider trading",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Kalshi has introduced mandatory employer disclosures for certain traders and expanded its market surveillance program after reporting more than 150 investigations, over 100 blocked insider-trading attempts, and 20 law-enforcement referrals during... Source: [crypto.news, 10 Jun](https://crypto.news/kalshi-rolls-out-mandatory-employer-disclosures-to-curb-insider-trading/)."
+  },
+  {
+   "idx": 48,
+   "title": "World > South Korean police tap Chainalysis to fight North Korea crypto theft",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Chainalysis and South Korean police expand crypto crime training, certification and blockchain tracing as North Korean theft risks increase. Source: [crypto.news, 10 Jun](https://crypto.news/south-korean-police-tap-chainalysis-to-fight-north-korea-crypto-theft/)."
+  },
+  {
+   "idx": 49,
+   "title": "World > Hyperliquid and Paradigm warn GENIUS Act rule could hurt DeFi",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Hyperliquid and Paradigm ask Treasury to narrow GENIUS Act AML rules they say could push regulated stablecoins away from open DeFi networks. Source: [crypto.news, 10 Jun](https://crypto.news/hyperliquid-and-paradigm-warn-genius-act-rule-could-hurt-defi/)."
+  },
+  {
+   "idx": 50,
+   "title": "World > Ripple joins Matt Damon's Water.org campaign with RLUSD",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Ripple joins Water.org's Get Blue campaign, using RLUSD to move funds to microfinance partners backing safe water loans in emerging markets. Source: [crypto.news, 10 Jun](https://crypto.news/ripple-joins-matt-damons-water-org-campaign-with-rlusd/)."
+  },
+  {
+   "idx": 51,
+   "title": "World > Japan's three megabanks target joint yen stablecoin by March 2027",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Japan's three megabanks plan a joint yen stablecoin in FY2026, creating a council to set issuance, governance and operating rules by launch. Source: [crypto.news, 10 Jun](https://crypto.news/japans-three-megabanks-target-joint-yen-stablecoin-by-march-2027/)."
+  },
+  {
+   "idx": 52,
+   "title": "World > BitGo opens Aave, Spark and Tesseract DeFi access to institutions",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "BitGo adds Aave, Spark and Tesseract through Narval, allowing eligible institutions direct DeFi access from qualified custody wallets. Source: [crypto.news, 10 Jun](https://crypto.news/bitgo-opens-aave-spark-and-tesseract-defi-access-to-institutions/)."
+  },
+  {
+   "idx": 53,
+   "title": "World > Bitcoin, Ethereum, XRP and SOL enter CME's new crypto index futures",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "CME launches cash-settled Nasdaq crypto index futures tracking BTC, ETH, SOL, XRP and four other major digital assets in one contract. Source: [crypto.news, 10 Jun](https://crypto.news/bitcoin-ethereum-xrp-and-sol-enter-cmes-new-crypto-index-futures/)."
+  },
+  {
+   "idx": 54,
+   "title": "World > UK funds could soon add crypto ETNs, but FCA keeps exposure on a 10% leash",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The proposal opens a route into UCITS and most NURS while keeping direct crypto holdings outside authorized funds. Source: [CryptoSlate, 10 Jun](https://cryptoslate.com/uk-mutual-funds-may-soon-be-allowed-to-hold-crypto-etns-but-only-with-a-10-leash/)."
+  },
+  {
+   "idx": 55,
+   "title": "World > MetaMask opens AI wallet for DeFi agents as security risks shift to user rules",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Agent Wallet lets software trade across DeFi, but every permission rule becomes part of the security boundary. Source: [CryptoSlate, 10 Jun](https://cryptoslate.com/metamask-just-gave-ai-agents-a-defi-wallet-with-a-leash/)."
+  },
+  {
+   "idx": 56,
+   "title": "World > Humanity Protocol hack turns one laptop breach into an identity-token crisis",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The incident points to bridge-admin custody while leaving H down 76% and key-control questions unresolved. Source: [CryptoSlate, 10 Jun](https://cryptoslate.com/humanity-protocols-h-crash-exposes-the-private-keys-behind-its-zk-identity-pitch/)."
+  },
+  {
+   "idx": 57,
+   "title": "World > Bitcoin jumps above $62,000 after CPI report gives traders room to defend $60,000",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Bitcoin rose above $62,000 after the latest US inflation report gave traders enough relief to step back from a deeper test of the $60,000 level. Source: [CryptoSlate, 10 Jun](https://cryptoslate.com/bitcoin-jumps-above-62000-after-cpi-report-gives-traders-room-to-defend-60000/)."
+  },
+  {
+   "idx": 58,
+   "title": "World > Wall Street is buying DeFi tokens again, even as everyone worries the code is unsafe",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "The total value locked (TVL) on DeFi fell from $172 billion to $148 billion as the sector logged $635 million in exploit losses across April alone. Source: [CryptoSlate, 10 Jun](https://cryptoslate.com/wall-street-is-buying-defi-tokens-again-even-as-everyone-worries-the-code-is-unsafe/)."
+  },
+  {
+   "idx": 59,
+   "title": "World > Crypto's killer app may be selling stocks after its own tokens failed retail",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "A Delphi Consulting analysis of 652 CEX listings from January 2025 onward found that a user buying every new token across Binance, Bybit, Coinbase, Gate.io, and Kraken would have kept roughly 50 cents on the dollar. Source: [CryptoSlate, 10 Jun](https://cryptoslate.com/cryptos-killer-app-may-be-selling-stocks-after-its-own-tokens-failed-retail/)."
+  },
+  {
+   "idx": 60,
+   "title": "MENA > Bitcoin erases CPI gains after Trump escalates Iran threats",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin has erased its post-CPI gains after renewed threats from U.S. President Donald Trump against Iran pushed traders back into risk-off positioning and sent the crypto asset below $62,000. Source: [crypto.news, 10 Jun](https://crypto.news/bitcoin-erases-cpi-gains-after-trump-escalates-iran-threats/)."
+  }
+ ]
+}

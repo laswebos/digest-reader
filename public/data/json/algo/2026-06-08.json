@@ -1,0 +1,109 @@
+{
+ "topic": "algo",
+ "date": "2026-06-08",
+ "title": "Algo trading digest — 08 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-08&topic=algo",
+ "source": "/data/algo/2026-06-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Reverse Stress Testing for Multivariate Scenarios: A Conditional Framework for Stressed Time Series",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper develops a methodological framework for reverse stress testing (RST) in which a multivariate stress scenario, coherent with the empirical dependence structure of a market, is reconstructed from a single exogenous shock prescribed on... Source: [arXiv, 08 Jun](https://arxiv.org/abs/2606.09274)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Continuous Cash-Overlay Filters for a Static Growth--Defensive Risk Sleeve: Slow-Tail Compensation, V-Shape Crash Brakes, Walk-Forward Validation, and Max-Cash Combination",
+   "section": "Research and strategy ideas",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "The paper studies a modular cash-overlay rule for allocating between a fixed growth-defensive risky sleeve R and interest-bearing cash C. Source: [arXiv, 08 Jun](https://arxiv.org/abs/2606.09025)."
+  },
+  {
+   "idx": 2,
+   "title": "Research and strategy ideas > Addressing Market Regime Changes and Heavy-Tailed Returns in Portfolio Optimization via Bayesian VAR and Elliptical Black-Litterman",
+   "section": "Research and strategy ideas",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Deep reinforcement learning (DRL) frameworks for portfolio optimization have shown promise for their ability to learn allocation rules dynamically from market data. Source: [arXiv, 08 Jun](https://arxiv.org/abs/2606.09104)."
+  },
+  {
+   "idx": 3,
+   "title": "Research and strategy ideas > Benchmarking Deep Time Series Models for Equity Portfolios",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Benchmarking forecasting architectures for daily equity portfolios is not just a prediction exercise. Source: [arXiv, 08 Jun](https://arxiv.org/abs/2606.09420)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > Option prices from operational-time reaction-boundary lattices",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors consider the role of a continuum operational time $u$, its mapping to calendar time $t$, and their relation to event time in option-pricing problems. Source: [arXiv, 08 Jun](https://arxiv.org/abs/2606.09564)."
+  },
+  {
+   "idx": 5,
+   "title": "Quant > On regularity of finite-maturity American put options in the Heston model",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper studies the regularity of finite-maturity American value functions in the Heston model. Source: [arXiv, 08 Jun](https://arxiv.org/abs/2606.10191)."
+  },
+  {
+   "idx": 6,
+   "title": "Quant > Weighted universal approximation of differentiable maps on infinite-dimensional manifolds",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors generalize the universal approximation theorem for functional input neural networks (FNN) to differentiable maps by including the approximation of the derivatives. Source: [arXiv, 08 Jun](https://arxiv.org/abs/2606.09820)."
+  },
+  {
+   "idx": 7,
+   "title": "Crypto market structure and quant research > Volatility Forecasting and Return Prediction under Market Regimes: Evidence from High-Frequency Chinese Equity Data",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "This study investigates whether regime-dependent volatility forecasting and machine-learning-based return prediction can be jointly integrated to improve both statistical forecasting performance and economic strategy outcomes in equity markets. Source: [arXiv, 08 Jun](https://arxiv.org/abs/2606.09478)."
+  },
+  {
+   "idx": 8,
+   "title": "Crypto market structure and quant research > Proof of Stake economy under centralized exchanges--a mean field model",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The authors consider the interaction between centralized trading and decentralized Proof of Stake (PoS) blockchain ecosystems. Source: [arXiv, 08 Jun](https://arxiv.org/abs/2606.09003)."
+  },
+  {
+   "idx": 9,
+   "title": "Crypto market structure and quant research > Axiomatic Market Making",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper axiomatizes the bid-ask market maker's quoting rule. A quoting rule maps the maker's state, namely inventory, belief, variance, trade intensity, and informed-trader fraction, to a bid-ask pair. Source: [arXiv, 08 Jun](https://arxiv.org/abs/2606.09454)."
+  }
+ ]
+}

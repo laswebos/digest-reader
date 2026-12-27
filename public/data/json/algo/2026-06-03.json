@@ -1,0 +1,79 @@
+{
+ "topic": "algo",
+ "date": "2026-06-03",
+ "title": "Algo trading digest — 03 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-03&topic=algo",
+ "source": "/data/algo/2026-06-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > How the interpolation of life tables affects the decomposition of life insurance surplus",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The surplus of a life insurance policy depends on both systematic changes in mortality risk and financial changes. Source: [arXiv, 03 Jun](https://arxiv.org/abs/2606.04715)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Generating Financial Time Series by Matching Random Convolutional Features",
+   "section": "Research and strategy ideas",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Generating realistic financial time series is challenging as training data is often limited to a single historical path. Source: [arXiv, 03 Jun](https://arxiv.org/abs/2606.05138)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Fairness and Strategy-Proofness in Automated Market Makers",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "No deployed automated market maker lets its liquidity providers vote on the trading function. Source: [arXiv, 03 Jun](https://arxiv.org/abs/2606.04959)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > Dual Representation of Robust Risk Measures and Uncertainty Sets",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors consider robust risk measures that arise as worst-case values of convex risk measures evaluated on uncertainty sets. Source: [arXiv, 03 Jun](https://arxiv.org/abs/2606.05392)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > ReSGA: A Large Tail Risk Model for Learning Value-at-Risk and Expected Shortfall",
+   "section": "Quant",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Learning Value-at-Risk (VaR) and Expected Shortfall (ES) is important for managing financial risks effectively. Source: [arXiv, 03 Jun](https://arxiv.org/abs/2606.04576)."
+  },
+  {
+   "idx": 5,
+   "title": "Code and libraries for algo trading > freqtrade 2026.5.1: Fix critical freqUI bug causing charts to not render correctly",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2026.5.1 of freqtrade: Fix critical freqUI bug causing charts to not render correctly. Source: [freqtrade release, 03 Jun](https://github.com/freqtrade/freqtrade/releases/tag/2026.5.1)."
+  },
+  {
+   "idx": 6,
+   "title": "Crypto market structure and quant research > Dynamic Multi-Pair Trading Strategy in Cryptocurrency Markets with Deep Reinforcement Learning",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "This study aims to determine whether the application of Deep Reinforcement Learning (DRL) as a specialized execution overlay can enhance pair trading in highly volatile cryptocurrency markets. Source: [arXiv, 03 Jun](https://arxiv.org/abs/2606.04574)."
+  }
+ ]
+}

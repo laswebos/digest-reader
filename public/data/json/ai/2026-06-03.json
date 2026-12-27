@@ -1,0 +1,149 @@
+{
+ "topic": "ai",
+ "date": "2026-06-03",
+ "title": "AI coding digest — 03 Jun 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-06-03&topic=ai",
+ "source": "/data/ai/2026-06-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kilo Code 7.3.28: Clarify when free-model data may be used for training and identify it with a",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 7.3.28 of Kilo Code: Clarify when free-model data may be used for training and identify it with a brain circuit icon. Source: [Kilo Code release, 03 Jun](https://github.com/Kilo-Org/kilocode/releases/tag/v7.3.28)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.162: claude agents --json now includes waitingFor showing what a waiting session is",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 2.1.162 of Claude Code adds this change: claude agents --json now includes waitingFor showing what a waiting session is blocked on (e.g. permission prompt). Source: [Claude Code release, 03 Jun](https://github.com/anthropics/claude-code/releases/tag/v2.1.162)."
+  },
+  {
+   "idx": 2,
+   "title": "Cline cli-v3.0.16: Install official Cline plugins by slug off the new github.com/cline/plugins",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release cli-v3.0.16 of Cline: Install official Cline plugins by slug off the new github.com/cline/plugins collection. Source: [Cline release, 03 Jun](https://github.com/cline/cline/releases/tag/cli-v3.0.16)."
+  },
+  {
+   "idx": 3,
+   "title": "Cline 3.87.0: Add MiniMax M3 model support",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 3.87.0 of Cline: Add MiniMax M3 model support. Source: [Cline release, 03 Jun](https://github.com/cline/cline/releases/tag/v3.87.0)."
+  },
+  {
+   "idx": 4,
+   "title": "Gemini CLI 0.45.0: chore(release): bump version to 0.45.0-nightly.20260521.g854f811be by",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.45.0 of Gemini CLI adds this change: chore(release): bump version to 0.45.0-nightly.20260521.g854f811be by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/27362. Source: [Gemini CLI release, 03 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.45.0)."
+  },
+  {
+   "idx": 5,
+   "title": "Gemini CLI 0.46.0-preview.0: fix(core): harden PTY resize against native crashes by @scidomino in",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.46.0-preview.0 of Gemini CLI adds this change: fix(core): harden PTY resize against native crashes by @scidomino in https://github.com/google-gemini/gemini-cli/pull/27496. Source: [Gemini CLI release, 03 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.46.0-preview.0)."
+  },
+  {
+   "idx": 6,
+   "title": "Gemini CLI 0.46.0-preview.1: fix(patch): cherry-pick e4315b3 to release/v0.46.0-preview.0-pr-27645 to patch",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.46.0-preview.1 of Gemini CLI adds this change: fix(patch): cherry-pick e4315b3 to release/v0.46.0-preview.0-pr-27645 to patch version v0.46.0-preview.0 and create version 0.46.0-preview.1 by @gemini-cli-robot in. Source: [Gemini CLI release, 03 Jun](https://github.com/google-gemini/gemini-cli/releases/tag/v0.46.0-preview.1)."
+  },
+  {
+   "idx": 7,
+   "title": "Ollama 0.30.2: ollama launch now supports Qwen Code and can guide users through installing the",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.30.2 of Ollama: ollama launch now supports Qwen Code and can guide users through installing the Cline CLI when it is missing. Source: [Ollama release, 03 Jun](https://github.com/ollama/ollama/releases/tag/v0.30.2)."
+  },
+  {
+   "idx": 8,
+   "title": "Ollama 0.30.3: Gemma 4 12B: high-performance multimodal intelligence that runs directly on",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.30.3 of Ollama: Gemma 4 12B: high-performance multimodal intelligence that runs directly on laptops, combining efficiency with advanced reasoning. Source: [Ollama release, 03 Jun](https://github.com/ollama/ollama/releases/tag/v0.30.3)."
+  },
+  {
+   "idx": 9,
+   "title": "Ollama 0.30.4: Nemotron-3-Ultra: NVIDIA Nemotron 3 Ultra is built for high-throughput",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.30.4 of Ollama: Nemotron-3-Ultra: NVIDIA Nemotron 3 Ultra is built for high-throughput reasoning and long-running agent workflows. Source: [Ollama release, 03 Jun](https://github.com/ollama/ollama/releases/tag/v0.30.4)."
+  },
+  {
+   "idx": 10,
+   "title": "GitHub Copilot users get a rude awakening as new AI pricing goes into effect",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "GitHub Copilot users get a rude awakening as new AI pricing goes into effect. Source: [Business Insider, 03 Jun](https://www.businessinsider.com/github-copilot-token-uage-pricing-change-reaction-2026-6)."
+  },
+  {
+   "idx": 11,
+   "title": "OpenAI ran an ad during the Knicks vs Spurs game. It was hiding a minigame to win free AI tokens",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI ran an ad during the Knicks vs Spurs game. It was hiding a minigame to win free AI tokens.. Source: [Business Insider, 03 Jun](https://www.businessinsider.com/openai-codex-ad-knicks-spurs-nba-finals-game-free-tokens-2026-6)."
+  },
+  {
+   "idx": 12,
+   "title": "Code Puppy: Walmart's Secret Weapon Against AI Lock-in",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Code Puppy: Walmart's Secret Weapon Against AI Lock-in. Source: [Business Insider, 03 Jun](https://www.businessinsider.com/walmart-code-puppy-ai-anthropic-claude-code-openai-codex-2026-6)."
+  },
+  {
+   "idx": 13,
+   "title": "AI tools have sparked a coding revolution. Software engineers are figuring out what comes next",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "AI tools have sparked a coding revolution. Software engineers are figuring out what comes next.. Source: [Business Insider, 03 Jun](https://www.businessinsider.com/ai-coding-agents-tools-software-engineering-jobs-future-2025-6)."
+  }
+ ]
+}
