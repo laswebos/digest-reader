@@ -1,0 +1,69 @@
+{
+ "topic": "ai",
+ "date": "2026-12-27",
+ "title": "AI coding digest — 27 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-27&topic=ai",
+ "source": "/data/ai/2026-12-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.354 makes Opus 5.6 and Sonnet 5.6 the defaults",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The 21 December build changes the default models to Opus 5.6 and Sonnet 5.6 and starts effort at medium; set it again with /effort or Shift+Up and Shift+Down. Up to 64 subagents can now run at once, skills from MCP servers are generally available, and /release-notes became /changelog. Sandboxed commands no longer read saved SSH and cloud logins by default. Source: [AgentVera, 26 Dec](https://agentvera.dev/en/blog/claude-code-december-2026-updates)."
+  },
+  {
+   "idx": 1,
+   "title": "Codex publishes two rust-v0.181.0 alpha builds",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The Codex repository shipped rust-v0.181.0-alpha.21 and .22 in one day, plus a security fix that limits rollout-log and session-index permissions. The loudest community threads are about model routing: users say requests for gpt-6.3-astra and gpt-6.2-sol get misrouted and that usage runs out faster than before. Source: [AI Radar digest, 26 Dec](https://github.com/HuggerHustle/ai-radar/issues/583)."
+  },
+  {
+   "idx": 2,
+   "title": "Terminal-Bench 4.1: Copilot Fusion leads, Claude Opus 5.6 is 1.1 points behind",
+   "section": "",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "On the official leaderboard GitHub Copilot Fusion scores 71.2% (plus or minus 2.9) at max effort, ahead of Claude Opus 5.6 in Claude Code at 70.3% (plus or minus 2.3). Claude Sonnet 5.6 is third at 69.4%, and GPT-6.3 Astra in Codex is fourth at 68.2%. Anthropic reports 73.0% for Opus 5.6 at xhigh effort on its own table, which the public leaderboard does not list. Source: [CodeIntel, 26 Dec](https://codeintel.xyz/blog/2026-12-26-weekly-ai-update-leaderboard-routing-contest)."
+  },
+  {
+   "idx": 3,
+   "title": "alma, a new agent harness, gains 1,818 stars in a day",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "yetone/alma is a Go agent harness with a GUI client for macOS, Windows, Linux, iPhone and Android. It took 5,459 stars in a week and sits first on the trending coding-agents list. The list also shows huggingface/funes, a searchable memory of past agent sessions, up 209 stars a day. Source: [Upstar, 27 Dec](https://upstar.dev/t/coding-agents?p=day)."
+  },
+  {
+   "idx": 4,
+   "title": "Alibaba open-sources a code review tool that splits rules from the model",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "alibaba/open-code-review reads a git diff and reviews it file by file, with deterministic pipelines for file selection and comment placement and an LLM agent only for judgement. It ships multi-language rules for null pointers, thread safety, XSS and SQL injection. The repo gained 469 stars on 26 December and has 61,389 in total. Source: [GitHub, 26 Dec](https://github.com/alibaba/open-code-review)."
+  },
+  {
+   "idx": 5,
+   "title": "Copilot CLI ships three patches in one day",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GitHub pushed v1.0.130-9, -10 and -11 of Copilot CLI in 24 hours. The issue tracker is quiet, with three items closed and none open in the same window, so the patches look like small fixes rather than new features. Source: [AI Radar digest, 26 Dec](https://github.com/HuggerHustle/ai-radar/issues/583)."
+  }
+ ]
+}

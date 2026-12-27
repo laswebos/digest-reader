@@ -8,6 +8,186 @@
   <updated>2026-12-27T08:00:00Z</updated>
   <generator>tools/build-data.mjs</generator>
   <entry>
+    <title>Claude Code 2.1.354 makes Opus 5.6 and Sonnet 5.6 the defaults</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ai&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ai&amp;i=0</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Releases"/>
+    <summary>The 21 December build changes the default models to Opus 5.6 and Sonnet 5.6 and starts effort at medium; set it again with /effort or Shift+Up and Shift+Down. Up to 64 subagents can now run at once, skills from MCP servers are generally available, and /release-notes became /changelog. Sandboxed commands no longer read saved SSH and cloud logins by default. Source: AgentVera, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Codex publishes two rust-v0.181.0 alpha builds</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ai&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ai&amp;i=1</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Releases"/>
+    <summary>The Codex repository shipped rust-v0.181.0-alpha.21 and .22 in one day, plus a security fix that limits rollout-log and session-index permissions. The loudest community threads are about model routing: users say requests for gpt-6.3-astra and gpt-6.2-sol get misrouted and that usage runs out faster than before. Source: AI Radar digest, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Terminal-Bench 4.1: Copilot Fusion leads, Claude Opus 5.6 is 1.1 points behind</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ai&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ai&amp;i=2</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Test"/>
+    <summary>On the official leaderboard GitHub Copilot Fusion scores 71.2% (plus or minus 2.9) at max effort, ahead of Claude Opus 5.6 in Claude Code at 70.3% (plus or minus 2.3). Claude Sonnet 5.6 is third at 69.4%, and GPT-6.3 Astra in Codex is fourth at 68.2%. Anthropic reports 73.0% for Opus 5.6 at xhigh effort on its own table, which the public leaderboard does not list. Source: CodeIntel, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>alma, a new agent harness, gains 1,818 stars in a day</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ai&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ai&amp;i=3</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Dev tools"/>
+    <summary>yetone/alma is a Go agent harness with a GUI client for macOS, Windows, Linux, iPhone and Android. It took 5,459 stars in a week and sits first on the trending coding-agents list. The list also shows huggingface/funes, a searchable memory of past agent sessions, up 209 stars a day. Source: Upstar, 27 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Alibaba open-sources a code review tool that splits rules from the model</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ai&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ai&amp;i=4</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Dev tools"/>
+    <summary>alibaba/open-code-review reads a git diff and reviews it file by file, with deterministic pipelines for file selection and comment placement and an LLM agent only for judgement. It ships multi-language rules for null pointers, thread safety, XSS and SQL injection. The repo gained 469 stars on 26 December and has 61,389 in total. Source: GitHub, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Copilot CLI ships three patches in one day</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ai&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ai&amp;i=5</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Releases"/>
+    <summary>GitHub pushed v1.0.130-9, -10 and -11 of Copilot CLI in 24 hours. The issue tracker is quiet, with three items closed and none open in the same window, so the patches look like small fixes rather than new features. Source: AI Radar digest, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>US certifies The Metals Company to mine the deep sea</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=tech&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=tech&amp;i=0</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Policy"/>
+    <summary>The Trump administration certified TMC&apos;s plan to mine the seafloor, while international talks on global rules are still open. TMC says the newly passed bipartisan infrastructure law will make it harder for a later administration to pull the permit. Lawmakers from other countries called the move unilateral. Source: The Verge, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>North Korean hackers used AI and social engineering against Binance staff</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=tech&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=tech&amp;i=1</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Breach"/>
+    <summary>A Wall Street Journal report says North Korean attackers compromised the computers of at least five Binance workers before this autumn&apos;s $6.3 billion hack, which made Binance stop withdrawals for several days. The report describes AI tools used to copy faces and voices in the approach. Source: TechCrunch, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Dutch court orders Meta to stop selling smart glasses in the Netherlands</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=tech&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=tech&amp;i=2</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Policy"/>
+    <summary>A Dutch court ordered Meta to stop selling its smart glasses in the country. The case turns on camera use and privacy, and it is the first national sales ban on the product. Meta can still appeal. Source: TechThatMatters, 27 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Mexican server hardware exports pass vehicle exports</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=tech&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=tech&amp;i=3</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Chips"/>
+    <summary>Chip design and testing sites in western Mexico pushed server-related hardware exports above vehicle exports, the FT reports. US infrastructure spending drives the surge, and Mexico now wants a bigger share of the design and testing work, not only assembly. Source: FT via Techmeme, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Influencers face a sharp drop in income</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=tech&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=tech&amp;i=4</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Business"/>
+    <summary>Pay for most social media influencers has fallen sharply this year, TechCrunch reports, as platforms pay less and brands move budget to AI-made content. The drop hits creators who built a business on a single platform. Source: TechCrunch, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Europe finally has class-leading EVs; US buyers may pay more for them</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=tech&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=tech&amp;i=5</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Business"/>
+    <summary>The 2027 BMW iX3 50 xDrive reached 430 miles in a real-world drive, about 130 more than a Tesla Model Y Performance, and the new Mercedes GLC is close behind. US buyers may still pay more because of tariffs on European cars. Source: The Verge, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; US stocks close a second winning week on light holiday volume</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=finance&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=finance&amp;i=0</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Markets"/>
+    <summary>In the shortened 24 December session the Dow closed at 50,539.15, up 0.9%, the S&amp;P 500 at 7,430.93, up 0.7%, and the Nasdaq at 25,187.15, up 0.6%. The S&amp;P 500 is back within 5% of its record after sitting nearly 12% below it a week earlier. Source: APA, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Traders price a quarter-point Fed rise in January; 10-year yield at 5.03%</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=finance&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=finance&amp;i=1</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Rates"/>
+    <summary>CME FedWatch shows most traders expect a 25 basis point rise at the January meeting, after core inflation came in high. The US 10-year yield is 5.03%. Gulf markets track US policy because most regional currencies are pegged to the dollar. Source: Reuters via Financial Express, 26 Dec; One Turn, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Trump signs the semiconductor export control bill</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=finance&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=finance&amp;i=2</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Policy"/>
+    <summary>The president signed the chip export bill after the close on 24 December, having earlier hinted at a veto. The bill passed with margins that could override a veto, so the signature mostly locks in restrictions already in place. The Philadelphia semiconductor index closed 0.9% lower. Source: Emirates NBD, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; US and China extend their trade truce by six months</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=finance&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=finance&amp;i=3</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Deals"/>
+    <summary>The six month extension of the US-China trade truce and softer oil prices helped shares in the short Christmas week. Bond yields stayed high on inflation, which kept the dollar firm against several major currencies. Source: Bazar360, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Brent oil holds at $88.22, gold at $3,647</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=finance&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=finance&amp;i=4</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Markets"/>
+    <summary>Brent crude last traded at $88.22 a barrel and US natural gas at $3.125 per million BTU, both flat in the holiday session. Gold stood at $3,647 an ounce and copper at $5.514 a pound. Most markets last traded on 25 December. Source: One Turn, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Dubai and Abu Dhabi indices slip for the week</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=finance&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=finance&amp;i=5</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Markets"/>
+    <summary>The Dubai Financial Market index closed the week at 6,841 points, down 22 points or 0.3%. The Abu Dhabi Securities Exchange index closed at 10,116 points, down 44 points or 0.4%, according to a report published on 26 December. Source: Integri News, 27 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Saudi non-oil economy grows 2.8% while oil output falls 21%</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=finance&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=finance&amp;i=6</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Macro data"/>
+    <summary>Saudi non-oil activity rose 2.8% year on year in the third quarter, while real GDP shrank 3.2% and the oil sector fell 21%, the statistics authority reported. Arts and entertainment grew 8.9%, electricity and air conditioning 7.1%, and real estate 5.9%. Source: Result, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Saudi trade surplus more than doubles as oil exports rise 48.9%</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=finance&amp;i=7"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=finance&amp;i=7</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Macro data"/>
+    <summary>Saudi Arabia&apos;s merchandise trade surplus rose to SAR 55.52 billion in October. Total exports grew 28.9% to SAR 134.35 billion and imports fell 4.8%. Non-oil exports including re-exports dropped 12%, while domestic non-oil exports edged up 0.7%. Source: Gulf Business Desk, 26 Dec.</summary>
+  </entry>
+  <entry>
     <title>Hedge funds &gt; Multi-manager funds take unusual losses and face a fee test in 2027</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=investments&amp;i=0"/>
     <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=investments&amp;i=0</id>
@@ -152,6 +332,159 @@
     <summary>Bybit set higher funding rate caps and new risk tiers for six perpetual futures contracts from 27 December. The change affects how much a trader pays or receives to hold a position open, and the size a position can reach at each leverage tier. Source: CryptoGov, 26 Dec.</summary>
   </entry>
   <entry>
+    <title>SEC scraps the 20-year trade-through rule, Rule 611</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=algo&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=algo&amp;i=0</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Breaking change"/>
+    <summary>On 18 December the SEC adopted amendments that rescind Rule 611 and Rule 610(e) of Regulation NMS, the 2005 rules that decided how US stock trades move between venues. The rules lapse 180 days after publication in the Federal Register. Venues can then compete on settlement speed and mechanism design as well as price, which changes how smart order routers are built. Source: SEC release 2026-136 via CryptoGazette, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Saudi exchange caps algo orders at 20 per day per trader per security</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=algo&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=algo&amp;i=1</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Breaking change"/>
+    <summary>Tadawul and the Capital Market Authority approved amended trading and membership rules on 17 and 21 December. Algorithmic order-to-trade ratio on any TASI security in the open session must not exceed 20 orders a day per registered trader per security, with fees for excess orders. Market-making and ETF orders are exempt. The rules apply from publication. Source: Argaam, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Bybit adds a 12 ms delay to orders in 35 markets from 29 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=algo&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=algo&amp;i=2</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Breaking change"/>
+    <summary>Bybit will hold incoming orders for 12 milliseconds on 35 perpetual markets linked to stocks, funds and commodities, starting 5 a.m. Eastern on 29 December. The quoted price can move during the wait. The contracts cover about 12% of open bets in those markets; the largest ones, including Nvidia and Anthropic perps, are not on the list. Source: The Antlers American, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Hyperliquid quantum signature takes 303 ms, three times a bot&apos;s batch window</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=algo&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=algo&amp;i=3</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Data"/>
+    <summary>Hyperliquid turned on an optional post-quantum signature on its test network on 20 December. A benchmark of one signature took 303 milliseconds, while the exchange tells market-making bots to send orders and cancellations every 100 milliseconds. The live exchange and fees did not change. Source: Gems Economy, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>PureStream cuts the minimum streaming block size from 1,000 to 400 shares</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=algo&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=algo&amp;i=4</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Data"/>
+    <summary>PureStream filed an amendment to its Form ATS-N on 22 December, accepted on 23 December, to lower the minimum size for Streaming Block orders from 1,000 to 400 shares. It also removes the minimum for Primary Reference-on-Close orders, while orders from Liquidity Maker flow keep the 1,000 share minimum. No start date was given. Source: The MidPoint News, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Study: LLMs reading the same news crowded one side and deepened flash crashes</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=algo&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=algo&amp;i=5</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Paper"/>
+    <summary>A December paper, arXiv:2612.05866, uses the GPT-4 launch of March 2023 as a shock across 20 crypto assets. During acute news shocks effective spreads narrowed, but intraday flash-crash tail risk rose 48.30% and the breadth of simultaneous crashes rose 54.57%. The author calls it the consensus trap: same models, same direction, one order flow. Source: Coriva paper review, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Echo Show 5 &gt; Kiosk Satellite image cronos 2026.12.7 loads newer Pryon wake-word dumps</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=hardware&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=hardware&amp;i=0</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Firmware"/>
+    <summary>The 26 December build reads each Pryon library&apos;s own dependencies instead of a fixed list of 14, so dumps from newer Fire OS builds that link libacecommon.so and libacennaclient.so now load. Missing dependencies are reported in pryond status and load errors go to logcat. Install it from the Firmware entity in Home Assistant: EchoService downloads it, checks it and restarts the Show into TWRP. Source: GitHub release, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Echo Shows &gt; techo5 replaces Amazon software with Alpine Linux on both Echo Show 5 generations</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=hardware&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=hardware&amp;i=1</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Firmware"/>
+    <summary>HuskerMinion/techo5 installs a small Linux system instead of Android, with no Alexa and no Amazon cloud, and runs as a Home Assistant voice satellite with an on-device wake word, SSH and A/B over-the-air updates. It covers the Echo Show 5 first and second generation, so it is a direct alternative to the LineageOS image on cronos. Source: Explorineer, 21 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Keenetic &gt; KeeneticOS 5.2.3 reaches the dev channel for Hero; Giga page still on 5.2.2</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=hardware&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=hardware&amp;i=2</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Firmware"/>
+    <summary>The development channel lists KeeneticOS 5.2.3 for Keenetic Hero (KN-1012) on 23 December, after 5.2.2 on 14 December. The Giga (KN-1011) page in your mesh does not list 5.2.3 yet, so the pair can run different dev builds for a while. Dev channel releases go out about weekly and can carry bugs. Source: Keenetic support, 23 Dec.</summary>
+  </entry>
+  <entry>
+    <title>GeekMagic SmallTV Pro &gt; GeekMagic HACS integration drives the cube without flashing it</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=hardware&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=hardware&amp;i=3</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Fix"/>
+    <summary>The GeekMagic Display integration for Home Assistant renders the whole picture on the Home Assistant side and uploads it over Wi-Fi, so the stock firmware only has to display it. It is documented to work with SmallTV Ultra, SmallTV-PRO and the Smart Weather Clock, with 18 widgets, 19 layouts and 18 themes. No ESPHome flash and no case opening. Source: Home Assistant Pro, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Binance changed margin tiers of seven USDⓈ-M perps on 26 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=0</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="ht"/>
+    <category term="Breaking change"/>
+    <summary>At 06:30 UTC on 26 December Binance updated leverage and margin tiers for MANTRAUSDT, FOGOUSDT, RVNUSDT, SKLUSDT, HYPERUSDT, KNCUSDT and PROMUSDT. Existing positions opened before the change are affected, and running futures grids can expire. What it means for HT: any strategy holding these symbols needs its size and liquidation maths rechecked against the new tiers. Source: Binance Announcements, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Bybit V5 adds isPLP and speedBumpMs to order and instrument responses</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=1</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="ht"/>
+    <category term="Breaking change"/>
+    <summary>The 24 December V5 changelog adds an isPLP field to order history and open/closed orders, and isPLP plus speedBumpMs to instrument info. What it means for HT: the Bybit spot copy-trading parser should ignore the new fields cleanly, and speedBumpMs carries the millisecond delay that Bybit plans to apply to 35 markets from 29 December. Source: Bybit docs, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Bybit speed bump starts 29 December and moves fill prices</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=2</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="ht"/>
+    <category term="Breaking change"/>
+    <summary>From 5 a.m. Eastern on 29 December, orders in 35 stock, fund and commodity perp markets wait 12 milliseconds before they trade, and the price can move in that window. What it means for HT: copy trading on those markets can fill worse than the signal price, so the slippage model and the copy ratio need a buffer. Source: The Antlers American, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Security roundup: active campaign against WordPress file-upload plugins</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=3</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="ht"/>
+    <category term="Security"/>
+    <summary>Censys reported on 23 December an active campaign against WordPress file-upload plugins, and the week brought critical advisories for WooCommerce add-ons and a widely used Laravel package. WordPress core, PHP, Laravel, Next.js and Flutter had no new security release in that window. What it means for HT: audit every file-upload and form plugin on the dashboard sites this week. Source: Hyrrokkin roundup, 27 Dec.</summary>
+  </entry>
+  <entry>
+    <title>PHP security branch releases fix 15 CVEs, five of them critical</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=4</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="ht"/>
+    <category term="Releases"/>
+    <summary>PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 came out on 17 December with fixes for 15 vulnerabilities: five critical, three high and seven medium, all affecting every supported branch. One is a MySQL string escaping bypass with the gb18030 charset that can lead to SQL injection. What it means for HT: check the PHP version on the WordPress dashboards and move to the matching patched build. Source: Patchstack, 17 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Flutter 3.50.4 lands; production advice points at 3.47.9</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=5</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="ht"/>
+    <category term="Releases"/>
+    <summary>Flutter 3.50.4 came out on 22 December, the fourth patch since 3.50.0 in November. A December version guide recommends keeping production apps on 3.47.9 because it has been quiet for 55 days, while 3.50 gets another month of patches. What it means for HT: max-journal has no forced upgrade, and staying on 3.47.9 avoids chasing four patches in six weeks. Source: Guibai, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Binance retires the SBE 3:4 schema on 7 January 2027</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=6</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="ht"/>
+    <category term="Breaking change"/>
+    <summary>Binance reminded spot API users on 23 December that the SBE 3:4 schema retires on 7 January 2027, six months after deprecation, and updated its production schema lifecycle file. What it means for HT: any dashboard or bot on Binance spot SBE must move to the current schema before that date. Source: Binance spot API changelog, 23 Dec.</summary>
+  </entry>
+  <entry>
     <title>OpenAI resets Codex limits twice for the holiday weekend</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=0"/>
     <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=0</id>
@@ -213,338 +546,5 @@
     <category term="models"/>
     <category term="Price cut"/>
     <summary>Both models run at 50% off until the end of the month. Flash can build a explorable 3D browser scene from a one-line prompt. Source: OpenRouter, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>New models and updates &gt; Kimi K3.2 Flash lands on OpenRouter at $0.30 in and $1.20 out per million tokens</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=models&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=models&amp;i=1</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="New model"/>
-    <summary>Moonshot&apos;s first Flash model takes a 1M-token context and reads images and video. It is built for coding, reasoning and agent work. Source: OpenRouter, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>New models and updates &gt; InclusionAI releases Ling 3.3 Flash: 560B parameters, 25B active, MIT weights</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=models&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=models&amp;i=2</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="New model"/>
-    <summary>The multimodal mixture-of-experts model has a 1M-token context and scores 41 on the Artificial Analysis index, up from 30 for 3.2 Flash. List price is $0.35 in and $1.40 out per million tokens on third-party platforms. Source: CodingPlans, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Free models and free tiers &gt; Tencent makes Hy4.1 Flash free on OpenCode and WorkBuddy</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=models&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=models&amp;i=3</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Free tier"/>
-    <summary>Tencent called it a year-end gift to the open-source community. The model went out as open weights a day earlier, so you can also run it yourself. Source: Tencent, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Discounts and price comparisons &gt; Gemma 4 31B output falls 63% to $0.148 per million tokens</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=models&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=models&amp;i=4</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Price cut"/>
-    <summary>Input fell from $0.20 to $0.089 in the same move. One provider&apos;s catalogue compares 22 price moves between 25 and 26 December: 9 cuts and 13 increases. Source: LLMPrices, 26 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Discounts and price comparisons &gt; Kimi K3 goes up 26% and GLM 5.3 input rises more than five times</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=models&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=models&amp;i=5</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Price rise"/>
-    <summary>Kimi K3 with trusted execution rose from $1.85 to $2.30 input and from $9.50 to $12.00 output. GLM 5.3 input went from $0.077 to $0.45, with output up from $1.55 to $2.00. Source: LLMPrices, 26 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Open and uncensored models, third-party gateways &gt; OrcaRouter sells GLM-5.4 for 25% less than Z.ai</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=models&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=models&amp;i=6</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Price cut"/>
-    <summary>The gateway lists the model at $1.05 per million input tokens and $3.30 per million output, against the maker&apos;s own price. Source: LLM Digest, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Trump says he will sign the chip export bill; China promises to hit back</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=0</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Policy"/>
-    <summary>Trump told NBC News he will not veto the Export Controls Modernization Act, which passed the House 331 to 0. He had not signed it by 02:00 UTC on 26 December. China&apos;s Commerce Ministry said it will &quot;resolutely take countermeasures&quot;. Source: CBS News, 24 Dec; Tickerline, 26 Dec.</summary>
-  </entry>
-  <entry>
-    <title>A year-old backdoor shipped in the Debian anacron package and in Ubuntu 26.10</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=1</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Breach"/>
-    <summary>Google found hidden code in anacron versions 2.3-46 to 2.3-53, added in December 2025. It lets a local user run a 4 KB payload as root. Debian fixed it in 2.3-53.1; Kali imported the fix on 25 December, and Ubuntu 26.10 pushed a patch the same day. Debian 13 and Ubuntu LTS are not affected. Source: BleepingComputer, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Payment processor CSG Forte is still down for some customers after a cyberattack</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=2</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Breach"/>
-    <summary>CSG Forte, which handles billing for Comcast, Spectrum, Dish and F1 TV, was hit on 16 December. On 25 December, 7 of its 30 services were still degraded and CSG said recovery will run through the holiday weekend. F1 TV stopped new sign-ups and account changes. Source: The Verge, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>China is set to ship more than 50,000 humanoid robots, but fewer than 20% do real work</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=3</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Business"/>
-    <summary>Research firm Interact Analysis told the Financial Times that fewer than 20% of shipped robots work in factories or logistics; the rest go to shows, schools and research. Nearly 30 humanoid robot makers have closed in two years. Unitree shares are about 30% below their August peak. Source: Crypto Briefing, 24 Dec, citing the Financial Times.</summary>
-  </entry>
-  <entry>
-    <title>DAZN explores a sale and talks to Disney</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=4</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Business"/>
-    <summary>The sports streaming service DAZN is looking at a sale and has held early talks with Disney, Reuters reported. A deal would add live sport to Disney&apos;s streaming business. Source: The Next Web, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>North Korean hackers tied to $400 million in crypto theft used US AI tools, WSJ finds</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=tech&amp;i=5</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Breach"/>
-    <summary>The group behind the FaceStealer scheme used American AI tools to write malware and to lure targets, the Wall Street Journal reported. The FBI links the group to more than $400 million in stolen crypto. Source: Wall Street Journal, 25 Dec (paid).</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Wall Street is shut for Christmas and Asia trades thin around the chip bill</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=finance&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=finance&amp;i=0</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>US markets closed on 25 December. In Asia on Friday, the Nikkei 225 fell 0.66% to 60,215.02, the Shanghai Composite lost 0.54% to 3,564.23 and the Nifty 50 dropped 0.96% to 25,280.40, while the Hang Seng rose 0.46% to 22,697.41. The dollar index eased 0.22% to 106.123. Source: B-Empire Finance, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Traders still price a quarter-point US rate rise in January</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=finance&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=finance&amp;i=1</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Rates"/>
-    <summary>US inflation figures published on Wednesday kept the January move in the price, according to CME&apos;s FedWatch tool. Gold has fallen for three weeks on the same worry. Source: Capitalist, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; The US and China trade truce now runs to 10 July 2027</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=finance&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=finance&amp;i=2</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Deals"/>
-    <summary>Trump confirmed the six-month extension on Wednesday and China&apos;s Commerce Ministry confirmed it on Thursday. Both sides hold off new tariff increases and wider export controls for the period. Source: XAUUSD Global, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; A tanker was reported hit in the Persian Gulf while crude markets were shut</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=finance&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=finance&amp;i=3</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>UKMTO received a third-party report on 25 December that a tanker in the Persian Gulf was struck by an unidentified projectile and caught fire. Crude futures did not trade that day. At the last close, February Brent was $2.58 a barrel above March, a premium for earlier delivery. Source: Goodman Macro, 26 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; Dubai slips 0.32% and Abu Dhabi ends flat in the last session of the week</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=finance&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=finance&amp;i=4</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>The DFM General closed at 6,841.36 and the FTSE ADX General at 10,116.20 on 25 December. Emirates NBD lost 1% and Emaar 0.8%. For the week, Bahrain rose 0.69% to 1,803.40, Qatar 0.54% to 10,492.84 and Muscat 0.39% to 7,468.16; Saudi Arabia slipped 0.01% to 9,829.78, its third weekly fall in a row. Source: B-Empire Finance, 25 Dec; Nakoda News, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; Dubai gold ends 2026 near Dh438 a gram, its worst year since 2013</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=finance&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=finance&amp;i=5</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>The local retail price closed the year at about Dh438 a gram. Spot gold was $3,635.80 an ounce on 24 December, up 0.30% that day, and Shanghai spot gold fell 0.43% on 25 December. Source: Business Hub Middle East, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Hedge funds &gt; Hedge funds halved chip exposure in the second half, Morgan Stanley finds</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=investments&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=investments&amp;i=0</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Allocation"/>
-    <summary>The year-end prime brokerage report says semiconductor net exposure fell from about 19% to 9% between June and mid-December, and the AI theme from a record 47% to about 28% of net North American exposure. The long-to-short ratio in AI hardware fell from $3.3 of longs per $1 of shorts to about $1.4. What changed since 25 Dec: the report puts the 2026 average return at 2.2% and now gives the chip and AI figures. Source: HedgeCo, 25 Dec; FXBrokerTrust, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Hedge funds &gt; Summa Equity reaches a €1 billion first close on its fourth fund</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=investments&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=investments&amp;i=1</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Launch or closure"/>
-    <summary>The Stockholm impact buyout firm took €1 billion for Summa Equity Fund IV against a €2 billion target, a scaled-back vehicle. Source: HedgeCo, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Hedge funds &gt; Banner Ridge closes its third credit fund at a $1.26 billion hard cap</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=investments&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=investments&amp;i=2</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Launch or closure"/>
-    <summary>Banner Ridge DSCO Fund III closed oversubscribed at its hard cap. It invests in opportunistic credit and special situations alongside other buyers. Source: FundRegTracker, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Family offices &gt; An Indiana family office buys 479 student beds in Michigan</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=investments&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=investments&amp;i=3</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Allocation"/>
-    <summary>HPP Equity of South Bend bought The Tate on Howard near Western Michigan University: 122 apartments and 479 beds on 9.3 acres. The deal takes its Kalamazoo portfolio past 1,300 beds. Source: EIN Presswire, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Bitcoin holds near $49,900 after touching $50,705; Ether at $1,589</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=0</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Markets"/>
-    <summary>Bitcoin was up 1.4% over 24 hours at $49,907, with a high of $50,705 and a low of $49,100. Ether was up 1.8% at $1,589.23. The Fear and Greed Index read 14, still Extreme Fear. On the 25 December close, Monero rose 6.9% to $410.93 and Bitcoin&apos;s market share was 55.8%. Source: ChainCatcher, 26 Dec; Basis Desk, 26 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Coinbase says a deposit bug let thieves take company cash; trackers count $80 million to $86 million</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=1</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Breach"/>
-    <summary>Coinbase found a bug in its deposit processing on Friday morning and says someone used it to take a small amount of company cash. On-chain trackers counted $80 million to $86 million leaving Coinbase wallets, mostly in USDC and cbBTC, then swapped into ETH and DAI. Coinbase says customer funds were not touched and the bug is fixed. Source: Cointelegraph, 25 Dec; CryptoSlate, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Gno.land loses 1 million GNOT in a contract exploit</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=2</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Breach"/>
-    <summary>Attackers used a hole in the wugnot contract of Gno.land, the project of Cosmos founder Jae Kwon, to take 1 million GNOT from the contract&apos;s reserves and sent them to a centralised exchange. GovDAO suspended GNOT transfers and froze the attacker&apos;s address. Source: ChainCatcher, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Onyx stops 99.85% of a 6 billion XCN exploit, about $29,200 gets out</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=3</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Breach"/>
-    <summary>Onyx Protocol blocked almost all of an attack that tried to move more than 6 billion XCN through its bridge. About $29,200 reached Ethereum and will be repaid. The bridge, public RPC and staking withdrawals are still suspended. Source: CryptoNews, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Lido node operator Launchnodes exits its validators after a security breach</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=4</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Breach"/>
-    <summary>Launchnodes will stop its Ethereum validators for Lido and move most of the ETH to other operators, which should take about 20 days. An on-chain analysis says validators holding $289 million in Ether stopped doing their duties two days before Lido disclosed the breach. Source: Cointelegraph, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; UAE exchanges must collect tax residence details from 1 January under CARF</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=5</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Regulation"/>
-    <summary>From 1 January 2027, crypto service providers in the UAE must collect a tax residence declaration from each user. Exchanges will report trades, staking income, airdrops and transfers to personal wallets to the Ministry of Finance under the OECD&apos;s Crypto-Asset Reporting Framework. Source: Dalka Times, 25 Dec; Inception, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; UAE royal-backed investor exits a Trump-linked crypto bank stake</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=crypto&amp;i=6</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Institutional"/>
-    <summary>An Emirati investor called the &quot;spy sheikh&quot; in the media sold his 49% stake in a crypto bank project planned with the Trump family, CNBC reported. The amount and the reasons were not disclosed. Source: CNBC, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Industry and regulation &gt; India&apos;s SEBI bars 12 firms and people who sold algo software with stock tips</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=0</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Regulation"/>
-    <summary>SEBI passed an interim order on 23 December after 55 investor complaints. It barred six businesses and six people who sold algorithmic trading software while giving entry levels, quantities and targets, and impounded ₹47.59 crore in fees traced through 18 bank accounts. None of them was registered as an adviser. Source: India Fintech, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Industry and regulation &gt; Holiday broker outages left bots with no way out for days</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=1</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Data"/>
-    <summary>tastytrade was down for 10 hours and 2 minutes, some Charles Schwab clients waited more than two days, EasyEquities in South Africa was offline about a week, and Daiki Securities in Japan stopped desktop FX and CFD servers for four days. A bot that cannot reach the venue holds an open position with no stop. Source: Broker Tested Reviews, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Research and strategy ideas &gt; A market world model beats direct training on ten years of backtests</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=2</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Paper"/>
-    <summary>The authors train a latent model of the market and put a small policy head on top. This beat direct policy training and return forecasting across ten years of backtests, using less training compute. Source: arXiv 2612.41421, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Research and strategy ideas &gt; An agent pipeline prices corporate bonds by routing through broader cohorts</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=3</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Paper"/>
-    <summary>SHARP sends each bond to a hierarchy of pricing agents that stop when confidence passes a threshold, and each agent picks its own lookback from trade density. The test uses TRACE corporate bond trades. Source: arXiv 2612.37911, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Research and strategy ideas &gt; Pricing algorithms can leak demand information without talking to each other</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=algo&amp;i=4</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Paper"/>
-    <summary>Reinforcement-learning experiments show that competing pricing algorithms reveal demand information through prices alone. Short-sighted rivals leave traces that look much like collusion to an outside observer. Source: arXiv 2612.37828, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Echo Show 5 and 8 &gt; techo5 v1.6.88 gives add-ons cameras, voice commands and longer listening</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=hardware&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=hardware&amp;i=0</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Firmware"/>
-    <summary>An add-on you allow can now open a camera on the screen when you ask, send the assistant commands of its own with Direct or Realtime voice, and keep listening after an answer for a time you set on its card. No camera is ticked by default. The release also lets the Echo Show 5 1st gen move to Linux 6.18 as a choice; your 4.9 system stays unless you ask for the change. Source: techo5 v1.6.88, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Xpenology &gt; Arc 5.0.17 brings back shared Intel graphics in a VM and HDR tone mapping</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=hardware&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=hardware&amp;i=1</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Fix"/>
-    <summary>With the custom kernel, a DSM virtual machine can use a share of a host Intel graphics unit again, which fixes a break since the 13 December kernels. It works on Tiger Lake and 12th to 14th generation chips and on Alder Lake-N. HDR to normal colour conversion on the graphics unit works again too, and the Arc page now loads compressed. Source: Arc 5.0.17, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Binance stops deposit and withdrawal support for five tokens on named networks</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ht&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ht&amp;i=0</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Breaking change"/>
-    <summary>From 25 December Binance no longer supports EUL on BNB Smart Chain, Arbitrum and Base, HYPER, MAV and ZBT on their networks, and ACE on Endurance. A deposit sent over a dropped network is not credited. Source: Binance Square, 25 Dec. Why it matters for HT: if any withdrawal route in the dashboards names one of these networks, the transfer will not arrive.</summary>
   </entry>
 </feed>

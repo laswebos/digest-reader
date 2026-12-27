@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My hardware digest — 27 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>My hardware digest — 27 Dec 2026</h1>
+<p>Only your own devices and mods. Every item names its source.</p>
+<h2>Echo Show 5</h2>
+<h3>1. <span class="cat">Firmware</span> Kiosk Satellite image cronos 2026.12.7 loads newer Pryon wake-word dumps</h3>
+<p>The 26 December build reads each Pryon library's own dependencies instead of a fixed list of 14, so dumps from newer Fire OS builds that link libace_common.so and libacenna_client.so now load. Missing dependencies are reported in pryond status and load errors go to logcat. Install it from the Firmware entity in Home Assistant: EchoService downloads it, checks it and restarts the Show into TWRP. Source: <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/cronos-2026.12.7">GitHub release, 26 Dec</a>.</p>
+<h2>Echo Show 8</h2>
+<p class="note">No new Echo Show 8 item for this date.</p>
+<h2>Echo Shows</h2>
+<h3>1. <span class="cat">Firmware</span> techo5 replaces Amazon software with Alpine Linux on both Echo Show 5 generations</h3>
+<p>HuskerMinion/techo5 installs a small Linux system instead of Android, with no Alexa and no Amazon cloud, and runs as a Home Assistant voice satellite with an on-device wake word, SSH and A/B over-the-air updates. It covers the Echo Show 5 first and second generation, so it is a direct alternative to the LineageOS image on cronos. Source: <a href="https://explorineer.com/en/trends/huskerminion-techo5-open-firmware-for-the-echo-show-5-1st--540931">Explorineer, 21 Dec</a>.</p>
+<h2>Keenetic</h2>
+<h3>1. <span class="cat">Firmware</span> KeeneticOS 5.2.3 reaches the dev channel for Hero; Giga page still on 5.2.2</h3>
+<p>The development channel lists KeeneticOS 5.2.3 for Keenetic Hero (KN-1012) on 23 December, after 5.2.2 on 14 December. The Giga (KN-1011) page in your mesh does not list 5.2.3 yet, so the pair can run different dev builds for a while. Dev channel releases go out about weekly and can carry bugs. Source: <a href="https://support.keenetic.com/hero/kn-1012/en/35528-latest-development-release.html">Keenetic support, 23 Dec</a>.</p>
+<h2>Xpenology</h2>
+<p class="note">No new XPEnology item for this date.</p>
+<h2>GeekMagic SmallTV Pro</h2>
+<h3>1. <span class="cat">Fix</span> GeekMagic HACS integration drives the cube without flashing it</h3>
+<p>The GeekMagic Display integration for Home Assistant renders the whole picture on the Home Assistant side and uploads it over Wi-Fi, so the stock firmware only has to display it. It is documented to work with SmallTV Ultra, SmallTV-PRO and the Smart Weather Clock, with 18 widgets, 19 layouts and 18 themes. No ESPHome flash and no case opening. Source: <a href="https://www.home-assistant.pro/en/guides/geekmagic-smalltv-home-assistant">Home Assistant Pro, 26 Dec</a>.</p>
+<h2>Yandex Station</h2>
+<p class="note">No new Yandex Station item for this date.</p>
+<h2>Fitbit Air</h2>
+<p class="note">No new Fitbit Air item for this date.</p>
+<h2 class="plain">Notes</h2>
+<p class="note">Source check: no dated release for Echo Show 8 (athena), XPEnology loaders, Yandex Station or Fitbit Air in the last week. XDA has a working LineageOS 18.1 port for the Echo Plus 2nd gen (lidar), which is not one of your devices, so it is left out.</p>
+</body></html>

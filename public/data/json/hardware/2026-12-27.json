@@ -1,0 +1,49 @@
+{
+ "topic": "hardware",
+ "date": "2026-12-27",
+ "title": "My hardware digest — 27 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-27&topic=hardware",
+ "source": "/data/hardware/2026-12-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 5 > Kiosk Satellite image cronos 2026.12.7 loads newer Pryon wake-word dumps",
+   "section": "Echo Show 5",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The 26 December build reads each Pryon library's own dependencies instead of a fixed list of 14, so dumps from newer Fire OS builds that link libace_common.so and libacenna_client.so now load. Missing dependencies are reported in pryond status and load errors go to logcat. Install it from the Firmware entity in Home Assistant: EchoService downloads it, checks it and restarts the Show into TWRP. Source: [GitHub release, 26 Dec](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/cronos-2026.12.7)."
+  },
+  {
+   "idx": 1,
+   "title": "Echo Shows > techo5 replaces Amazon software with Alpine Linux on both Echo Show 5 generations",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "HuskerMinion/techo5 installs a small Linux system instead of Android, with no Alexa and no Amazon cloud, and runs as a Home Assistant voice satellite with an on-device wake word, SSH and A/B over-the-air updates. It covers the Echo Show 5 first and second generation, so it is a direct alternative to the LineageOS image on cronos. Source: [Explorineer, 21 Dec](https://explorineer.com/en/trends/huskerminion-techo5-open-firmware-for-the-echo-show-5-1st--540931)."
+  },
+  {
+   "idx": 2,
+   "title": "Keenetic > KeeneticOS 5.2.3 reaches the dev channel for Hero; Giga page still on 5.2.2",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The development channel lists KeeneticOS 5.2.3 for Keenetic Hero (KN-1012) on 23 December, after 5.2.2 on 14 December. The Giga (KN-1011) page in your mesh does not list 5.2.3 yet, so the pair can run different dev builds for a while. Dev channel releases go out about weekly and can carry bugs. Source: [Keenetic support, 23 Dec](https://support.keenetic.com/hero/kn-1012/en/35528-latest-development-release.html)."
+  },
+  {
+   "idx": 3,
+   "title": "GeekMagic SmallTV Pro > GeekMagic HACS integration drives the cube without flashing it",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "The GeekMagic Display integration for Home Assistant renders the whole picture on the Home Assistant side and uploads it over Wi-Fi, so the stock firmware only has to display it. It is documented to work with SmallTV Ultra, SmallTV-PRO and the Smart Weather Clock, with 18 widgets, 19 layouts and 18 themes. No ESPHome flash and no case opening. Source: [Home Assistant Pro, 26 Dec](https://www.home-assistant.pro/en/guides/geekmagic-smalltv-home-assistant)."
+  }
+ ]
+}

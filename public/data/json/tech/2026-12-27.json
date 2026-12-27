@@ -1,0 +1,69 @@
+{
+ "topic": "tech",
+ "date": "2026-12-27",
+ "title": "Tech news digest — 27 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-27&topic=tech",
+ "source": "/data/tech/2026-12-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "US certifies The Metals Company to mine the deep sea",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Trump administration certified TMC's plan to mine the seafloor, while international talks on global rules are still open. TMC says the newly passed bipartisan infrastructure law will make it harder for a later administration to pull the permit. Lawmakers from other countries called the move unilateral. Source: [The Verge, 26 Dec](https://theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit)."
+  },
+  {
+   "idx": 1,
+   "title": "North Korean hackers used AI and social engineering against Binance staff",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "A Wall Street Journal report says North Korean attackers compromised the computers of at least five Binance workers before this autumn's $6.3 billion hack, which made Binance stop withdrawals for several days. The report describes AI tools used to copy faces and voices in the approach. Source: [TechCrunch, 26 Dec](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)."
+  },
+  {
+   "idx": 2,
+   "title": "Dutch court orders Meta to stop selling smart glasses in the Netherlands",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "A Dutch court ordered Meta to stop selling its smart glasses in the country. The case turns on camera use and privacy, and it is the first national sales ban on the product. Meta can still appeal. Source: [TechThatMatters, 27 Dec](https://thetechthatmatters.com/archive/2026-12-27)."
+  },
+  {
+   "idx": 3,
+   "title": "Mexican server hardware exports pass vehicle exports",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Chip design and testing sites in western Mexico pushed server-related hardware exports above vehicle exports, the FT reports. US infrastructure spending drives the surge, and Mexico now wants a bigger share of the design and testing work, not only assembly. Source: [FT via Techmeme, 26 Dec](https://www.techmeme.com/river)."
+  },
+  {
+   "idx": 4,
+   "title": "Influencers face a sharp drop in income",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Pay for most social media influencers has fallen sharply this year, TechCrunch reports, as platforms pay less and brands move budget to AI-made content. The drop hits creators who built a business on a single platform. Source: [TechCrunch, 26 Dec](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)."
+  },
+  {
+   "idx": 5,
+   "title": "Europe finally has class-leading EVs; US buyers may pay more for them",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The 2027 BMW iX3 50 xDrive reached 430 miles in a real-world drive, about 130 more than a Tesla Model Y Performance, and the new Mercedes GLC is close behind. US buyers may still pay more because of tariffs on European cars. Source: [The Verge, 26 Dec](https://theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)."
+  }
+ ]
+}
