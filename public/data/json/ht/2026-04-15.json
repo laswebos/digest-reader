@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-04-15",
+ "title": "HT project digest — 15 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-15&topic=ht",
+ "source": "/data/ht/2026-04-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Backdoor hits more than 20 WordPress plugins from EssentialPlugin",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "A malicious party acquired EssentialPlugin, planted a backdoor and triggered it across more than 20 plugins to install malware on thousands of WordPress sites. Patchstack says every site running any EssentialPlugin plugin must update it to the latest version. What it means for HT: check the plugin list on the WordPress dashboards for EssentialPlugin items and remove or update them now. Source: [Patchstack, 15 Apr](https://www.patchstack.com/articles/critical-supply-chain-compromise-on-20-plugins-by-essentialplugin)."
+  },
+  {
+   "idx": 1,
+   "title": "VARA gives Arbeat in-principle approval for exchange and broker-dealer services",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Dubai's Virtual Assets Regulatory Authority granted Arbeat in-principle approval for its application to conduct virtual asset exchange services and virtual asset broker-dealer services. The approval comes while new entrants keep joining the emirate's digital asset market. What it means for HT: the pipeline of licensed venues in Dubai keeps growing, which matters for where copy trading can be offered. Source: [Unlock Blockchain, 15 Apr](https://www.unlock-bc.com/en/vara-grants-arbeat-in-principle-approval-as-dubais-digital-asset-cycle-pushes-on)."
+  }
+ ]
+}

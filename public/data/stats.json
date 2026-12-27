@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T11:54:41.080Z",
+ "stamp": "2026-12-27T12:32:35.788Z",
  "generated": "2026-12-27",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,14 +8,14 @@
   "last": "2026-12-27",
   "daily": 271
  },
- "files": 2479,
- "items": 9536,
- "digests": 2479,
+ "files": 2509,
+ "items": 9582,
+ "digests": 2509,
  "sections": 26,
  "categories": [
   {
    "name": "Releases",
-   "count": 1238
+   "count": 1257
   },
   {
    "name": "Business",
@@ -27,7 +27,7 @@
   },
   {
    "name": "Regulation",
-   "count": 682
+   "count": 687
   },
   {
    "name": "Institutional",
@@ -71,15 +71,15 @@
   },
   {
    "name": "Breach",
-   "count": 193
+   "count": 194
+  },
+  {
+   "name": "Breaking change",
+   "count": 158
   },
   {
    "name": "Funding",
    "count": 147
-  },
-  {
-   "name": "Breaking change",
-   "count": 141
   },
   {
    "name": "AI",
@@ -90,12 +90,12 @@
    "count": 121
   },
   {
-   "name": "Rates",
-   "count": 116
+   "name": "Security",
+   "count": 119
   },
   {
-   "name": "Security",
-   "count": 115
+   "name": "Rates",
+   "count": 116
   },
   {
    "name": "Macro data",
@@ -255,11 +255,11 @@
    "id": "ht",
    "label": "HT project",
    "weekly": false,
-   "days": 145,
-   "items": 368,
-   "first": "2026-05-06",
+   "days": 166,
+   "items": 414,
+   "first": "2026-04-01",
    "last": "2026-12-27",
-   "md": 145
+   "md": 166
   },
   {
    "id": "launches",
@@ -285,153 +285,153 @@
  "byDay": [
   {
    "date": "2026-04-01",
-   "topics": 8,
-   "items": 20
+   "topics": 9,
+   "items": 22
   },
   {
    "date": "2026-04-02",
-   "topics": 8,
-   "items": 14
+   "topics": 9,
+   "items": 18
   },
   {
    "date": "2026-04-03",
-   "topics": 8,
-   "items": 15
+   "topics": 9,
+   "items": 16
   },
   {
    "date": "2026-04-04",
-   "topics": 8,
+   "topics": 9,
    "items": 11
   },
   {
    "date": "2026-04-05",
-   "topics": 8,
+   "topics": 9,
    "items": 6
   },
   {
    "date": "2026-04-06",
-   "topics": 8,
-   "items": 16
+   "topics": 9,
+   "items": 18
   },
   {
    "date": "2026-04-07",
-   "topics": 8,
-   "items": 16
+   "topics": 9,
+   "items": 19
   },
   {
    "date": "2026-04-08",
-   "topics": 8,
-   "items": 15
-  },
-  {
-   "date": "2026-04-09",
-   "topics": 8,
-   "items": 13
-  },
-  {
-   "date": "2026-04-10",
-   "topics": 8,
+   "topics": 9,
    "items": 16
   },
   {
+   "date": "2026-04-09",
+   "topics": 9,
+   "items": 17
+  },
+  {
+   "date": "2026-04-10",
+   "topics": 9,
+   "items": 20
+  },
+  {
    "date": "2026-04-11",
-   "topics": 8,
-   "items": 11
+   "topics": 9,
+   "items": 12
   },
   {
    "date": "2026-04-12",
-   "topics": 8,
+   "topics": 9,
    "items": 11
   },
   {
    "date": "2026-04-13",
-   "topics": 8,
-   "items": 17
-  },
-  {
-   "date": "2026-04-14",
-   "topics": 8,
-   "items": 19
-  },
-  {
-   "date": "2026-04-15",
-   "topics": 8,
-   "items": 16
-  },
-  {
-   "date": "2026-04-16",
-   "topics": 8,
-   "items": 15
-  },
-  {
-   "date": "2026-04-17",
-   "topics": 8,
+   "topics": 9,
    "items": 18
   },
   {
+   "date": "2026-04-14",
+   "topics": 9,
+   "items": 20
+  },
+  {
+   "date": "2026-04-15",
+   "topics": 9,
+   "items": 18
+  },
+  {
+   "date": "2026-04-16",
+   "topics": 9,
+   "items": 18
+  },
+  {
+   "date": "2026-04-17",
+   "topics": 9,
+   "items": 19
+  },
+  {
    "date": "2026-04-18",
-   "topics": 8,
-   "items": 9
+   "topics": 9,
+   "items": 10
   },
   {
    "date": "2026-04-19",
-   "topics": 8,
+   "topics": 9,
    "items": 10
   },
   {
    "date": "2026-04-20",
-   "topics": 8,
+   "topics": 9,
    "items": 14
   },
   {
    "date": "2026-04-21",
-   "topics": 8,
-   "items": 20
+   "topics": 9,
+   "items": 22
   },
   {
    "date": "2026-04-22",
-   "topics": 8,
-   "items": 19
-  },
-  {
-   "date": "2026-04-23",
-   "topics": 8,
+   "topics": 9,
    "items": 21
   },
   {
+   "date": "2026-04-23",
+   "topics": 9,
+   "items": 22
+  },
+  {
    "date": "2026-04-24",
-   "topics": 8,
+   "topics": 9,
    "items": 19
   },
   {
    "date": "2026-04-25",
-   "topics": 8,
+   "topics": 9,
    "items": 11
   },
   {
    "date": "2026-04-26",
-   "topics": 8,
+   "topics": 9,
    "items": 12
   },
   {
    "date": "2026-04-27",
-   "topics": 8,
-   "items": 19
+   "topics": 9,
+   "items": 24
   },
   {
    "date": "2026-04-28",
-   "topics": 8,
-   "items": 21
+   "topics": 9,
+   "items": 22
   },
   {
    "date": "2026-04-29",
-   "topics": 8,
+   "topics": 9,
    "items": 21
   },
   {
    "date": "2026-04-30",
-   "topics": 8,
-   "items": 18
+   "topics": 9,
+   "items": 22
   },
   {
    "date": "2026-05-01",

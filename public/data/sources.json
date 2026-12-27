@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T11:54:41.080Z",
+ "stamp": "2026-12-27T12:32:35.788Z",
  "check": {
   "dates": [
    "2026-12-22"
@@ -19,13 +19,13 @@
   "to": "2026-12-22T10:57:29.515Z"
  },
  "summary": {
-  "sources": 1144,
-  "items": 9536,
+  "sources": 1145,
+  "items": 9582,
   "checked": 306,
   "ok": 254,
   "blocked": 45,
   "broken": 7,
-  "unchecked": 838
+  "unchecked": 839
  },
  "sources": [
   {
@@ -46,7 +46,7 @@
   },
   {
    "host": "github.com",
-   "items": 848,
+   "items": 855,
    "days": 233,
    "topics": [
     "ai",
@@ -258,6 +258,23 @@
    "health": "broken"
   },
   {
+   "host": "binance.com",
+   "items": 189,
+   "days": 96,
+   "topics": [
+    "crypto",
+    "ht",
+    "review"
+   ],
+   "last": "2026-12-27",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T07:56:50.632Z",
+   "health": "ok"
+  },
+  {
    "host": "edgeconsultancykw.com",
    "items": 189,
    "days": 51,
@@ -273,23 +290,6 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T10:57:29.515Z",
-   "health": "ok"
-  },
-  {
-   "host": "binance.com",
-   "items": 179,
-   "days": 86,
-   "topics": [
-    "crypto",
-    "ht",
-    "review"
-   ],
-   "last": "2026-12-27",
-   "checked": 1,
-   "ok": 1,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T07:56:50.632Z",
    "health": "ok"
   },
   {
@@ -499,8 +499,8 @@
   },
   {
    "host": "bybit-exchange.github.io",
-   "items": 62,
-   "days": 43,
+   "items": 66,
+   "days": 47,
    "topics": [
     "ht",
     "review"
@@ -725,6 +725,23 @@
    "health": "ok"
   },
   {
+   "host": "developers.binance.com",
+   "items": 37,
+   "days": 36,
+   "topics": [
+    "algo",
+    "ht",
+    "review"
+   ],
+   "last": "2026-12-22",
+   "checked": 2,
+   "ok": 2,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T10:57:29.515Z",
+   "health": "ok"
+  },
+  {
    "host": "theinformation.com",
    "items": 36,
    "days": 25,
@@ -796,6 +813,23 @@
    "health": "ok"
   },
   {
+   "host": "unlock-bc.com",
+   "items": 32,
+   "days": 13,
+   "topics": [
+    "finance",
+    "crypto",
+    "ht"
+   ],
+   "last": "2026-12-22",
+   "checked": 21,
+   "ok": 21,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T10:57:29.515Z",
+   "health": "ok"
+  },
+  {
    "host": "ycombinator.com",
    "items": 30,
    "days": 4,
@@ -809,23 +843,6 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
-  },
-  {
-   "host": "developers.binance.com",
-   "items": 29,
-   "days": 28,
-   "topics": [
-    "algo",
-    "ht",
-    "review"
-   ],
-   "last": "2026-12-22",
-   "checked": 2,
-   "ok": 2,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T10:57:29.515Z",
-   "health": "ok"
   },
   {
    "host": "marketwatch.com",
@@ -878,23 +895,6 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-21T13:32:35.224Z",
-   "health": "ok"
-  },
-  {
-   "host": "unlock-bc.com",
-   "items": 27,
-   "days": 9,
-   "topics": [
-    "finance",
-    "crypto",
-    "ht"
-   ],
-   "last": "2026-12-22",
-   "checked": 21,
-   "ok": 21,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T10:57:29.515Z",
    "health": "ok"
   },
   {
@@ -1164,6 +1164,23 @@
    "health": "ok"
   },
   {
+   "host": "announcements.bybit.com",
+   "items": 16,
+   "days": 13,
+   "topics": [
+    "crypto",
+    "algo",
+    "ht"
+   ],
+   "last": "2026-12-24",
+   "checked": 2,
+   "ok": 2,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T09:00:15.760Z",
+   "health": "ok"
+  },
+  {
    "host": "live.euronext.com",
    "items": 16,
    "days": 14,
@@ -1262,23 +1279,6 @@
    "blocked": 10,
    "checkedAt": "2026-12-22T09:00:59.191Z",
    "health": "blocked"
-  },
-  {
-   "host": "announcements.bybit.com",
-   "items": 13,
-   "days": 11,
-   "topics": [
-    "crypto",
-    "algo",
-    "ht"
-   ],
-   "last": "2026-12-24",
-   "checked": 2,
-   "ok": 2,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T09:00:15.760Z",
-   "health": "ok"
   },
   {
    "host": "decrypt.co",
@@ -1825,6 +1825,22 @@
    "health": "unchecked"
   },
   {
+   "host": "patchstack.com",
+   "items": 7,
+   "days": 5,
+   "topics": [
+    "ht",
+    "review"
+   ],
+   "last": "2026-12-27",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "quantpedia.com",
    "items": 7,
    "days": 7,
@@ -1869,6 +1885,21 @@
    "blocked": 0,
    "checkedAt": "2026-12-21T13:32:35.224Z",
    "health": "ok"
+  },
+  {
+   "host": "wordfence.com",
+   "items": 7,
+   "days": 7,
+   "topics": [
+    "ht"
+   ],
+   "last": "2026-11-22",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
   },
   {
    "host": "antigravity.google",
@@ -1995,22 +2026,6 @@
     "review"
    ],
    "last": "2026-06-14",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
-  },
-  {
-   "host": "patchstack.com",
-   "items": 6,
-   "days": 4,
-   "topics": [
-    "ht",
-    "review"
-   ],
-   "last": "2026-12-27",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -2173,6 +2188,21 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T07:56:50.632Z",
+   "health": "ok"
+  },
+  {
+   "host": "developer.wordpress.org",
+   "items": 5,
+   "days": 5,
+   "topics": [
+    "ht"
+   ],
+   "last": "2026-12-20",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T08:39:35.882Z",
    "health": "ok"
   },
   {
@@ -3193,21 +3223,6 @@
    "health": "blocked"
   },
   {
-   "host": "developer.wordpress.org",
-   "items": 3,
-   "days": 3,
-   "topics": [
-    "ht"
-   ],
-   "last": "2026-12-20",
-   "checked": 1,
-   "ok": 1,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T08:39:35.882Z",
-   "health": "ok"
-  },
-  {
    "host": "devlery.com",
    "items": 3,
    "days": 3,
@@ -3720,21 +3735,6 @@
    "blocked": 0,
    "checkedAt": "2026-12-21T13:32:35.224Z",
    "health": "ok"
-  },
-  {
-   "host": "wordfence.com",
-   "items": 3,
-   "days": 3,
-   "topics": [
-    "ht"
-   ],
-   "last": "2026-11-22",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
   },
   {
    "host": "wsj.com",
@@ -7029,6 +7029,21 @@
     "review"
    ],
    "last": "2026-06-28",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "pub.dev",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "ht"
+   ],
+   "last": "2026-04-10",
    "checked": 0,
    "ok": 0,
    "broken": 0,

@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-04-13",
+ "title": "HT project digest — 13 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-13&topic=ht",
+ "source": "/data/ht/2026-04-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance lets Portfolio Margin accounts set a margin call level",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Three new Portfolio Margin endpoints, POST, GET and DELETE /sapi/v1/portfolio/margin-call-level, set, read and remove a margin call level for the account. When uniMMR drops to that level, Binance sends an email and an SMS. What it means for HT: expose this level in the risk dashboard so alerts match the exchange trigger. Source: [Binance change log, 13 Apr](https://developers.binance.com/docs/derivatives/usds-margined-futures/change-log)."
+  }
+ ]
+}

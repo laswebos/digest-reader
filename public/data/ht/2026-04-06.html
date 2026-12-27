@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HT project digest — 6 Apr 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>HT project digest — 6 Apr 2026</h1>
+<p>News that touches HT: Binance futures, Bybit spot copy trading, the WordPress and PHP dashboards, and the Flutter max-journal app.</p>
+<h3>1. <span class="cat">Breaking change</span> Binance limits forceOrders queries to the past 90 days</h3>
+<p>The forceOrders endpoints for USDⓈ-M, COIN-M and Portfolio Margin now return data only for the past 90 days. Older liquidations need another source. What it means for HT: cap any liquidation-history backfill at 90 days and log that limit in the scanner. Source: <a href="https://developers.binance.com/docs/derivatives/usds-margined-futures/change-log">Binance change log, 6 Apr</a>.</p>
+<h3>2. <span class="cat">Breaking change</span> Bybit adjusts risk limits for PLAYSOUTUSDT, PIPPINUSDT and STOUSDT</h3>
+<p>Bybit applies new risk limits and leverage for PLAYSOUTUSDT, PIPPINUSDT and STOUSDT from 6 April at 07:30 UTC, with a buffer period that ends on 23 April at 07:30 UTC. The notice says the changes also apply to Copy Trading and Trading Bot positions, and bots will not open new orders during the buffer. What it means for HT: review open copy-trade and bot positions on these three pairs before 23 April. Source: <a href="https://announcements.bybit.com/en/article/risk-limit-adjustment-for-selected-perpetual-contracts-playsoutusdt-pippinusdt-apr-6-2026--bltecc263fac76ac73d">Bybit, 6 Apr</a>.</p>
+</body></html>

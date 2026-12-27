@@ -1,0 +1,49 @@
+{
+ "topic": "ht",
+ "date": "2026-04-30",
+ "title": "HT project digest — 30 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-30&topic=ht",
+ "source": "/data/ht/2026-04-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance adds symbolId to futures and options instruments and changes withdrawal fields",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance added symbolId to Get Instruments Info for futures and options, and to Get Account Instruments Info for futures, on 30 April. Get Coin Information now returns withdrawMax for each chain and deprecates remainAmount. What it means for HT: update instrument and withdrawal parsers before the next API deploy. Source: [Binance change log, 30 Apr](https://developers.binance.com/docs/derivatives/usds-margined-futures/change-log)."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit adds symbolId for futures and options and deprecates remainAmount",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Bybit's 30 April V5 update adds symbolId to Get Instruments Info for futures and options and to Get Account Instruments Info for futures. Get Coin Information gains withdrawMax and deprecates remainAmount. What it means for HT: apply the same parser changes to the Bybit client and test the sanity suite. Source: [Bybit V5 changelog, 30 Apr](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 2,
+   "title": "Flutter 3.41.9 fixes an integer overflow in animated PNG handling",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Flutter 3.41.9 fixes a potential integer overflow when the engine handles some animated PNG files. It is the last 3.41 hotfix in April. What it means for HT: update the SDK if max-journal shows any animated images. Source: [GitHub, 30 Apr](https://github.com/flutter/flutter/releases/tag/3.41.9)."
+  },
+  {
+   "idx": 3,
+   "title": "Ripple expands its Middle East headquarters at DIFC",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Ripple has expanded its Middle East and Africa headquarters at the Dubai International Financial Centre and plans to grow its local team. The move follows DFSA licensing and RLUSD approval in the UAE. What it means for HT: Ripple's larger DIFC office is a sign that DFSA-licensed crypto business keeps growing. Source: [Unlock Blockchain, 30 Apr](https://www.unlock-bc.com/en/ripple-expands-dubai-hq-at-difc-as-regulated-crypto-demand-surges)."
+  }
+ ]
+}

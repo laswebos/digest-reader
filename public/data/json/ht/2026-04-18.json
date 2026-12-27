@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-04-18",
+ "title": "HT project digest — 18 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-18&topic=ht",
+ "source": "/data/ht/2026-04-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "pybit 5.16.0 adds a full P2P endpoint group",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "pybit 5.16.0 adds P2P HTTP endpoints for account information, ads, orders, chat messages and payment methods. It is the main addition in the 18 April release. What it means for HT: the copy-trading service does not need P2P, so this is an optional upgrade with low risk. Source: [GitHub, 18 Apr](https://github.com/bybit-exchange/pybit/releases/tag/5.16.0)."
+  }
+ ]
+}

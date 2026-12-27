@@ -1,0 +1,49 @@
+{
+ "topic": "ht",
+ "date": "2026-04-09",
+ "title": "HT project digest — 9 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-09&topic=ht",
+ "source": "/data/ht/2026-04-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "PHP 8.4.20 fixes Opcache JIT bugs and a use-after-free",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "PHP 8.4.20 fixes wrong arithmetic results and a use-after-free in the Opcache JIT, a re-entrancy issue in PCRE match and replace functions, and OpenSSL and DOM bugs. The release landed on 9 April. What it means for HT: check the PHP version on the WordPress dashboards and the hedgenow.ai and triority.tech hosts, then move 8.4 boxes to 8.4.20. Source: [PHP, 9 Apr](https://github.com/php/php-src/releases/tag/php-8.4.20)."
+  },
+  {
+   "idx": 1,
+   "title": "PHP 8.5.5 delivers the same JIT and PCRE fixes on the 8.5 branch",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "PHP 8.5.5 adds the same Opcache JIT correction for wrong arithmetic results, the JIT use-after-free fix and the PCRE re-entrancy fix, plus a Phar use-after-free fix. It also shipped on 9 April. What it means for HT: move any hedgenow.ai, triority.tech or dashboard host on PHP 8.5 to 8.5.5 in the same window. Source: [PHP, 9 Apr](https://github.com/php/php-src/releases/tag/php-8.5.5)."
+  },
+  {
+   "idx": 2,
+   "title": "Binance halves the minimum order value for BTCUSDT and BTCUSDC",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "From 14 April at 06:30 UTC, the minimum notional value for BTCUSDT and BTCUSDC USDⓈ-M perpetual orders drops from 100 to 50 USDT or USDC. Binance says the change rolls out over about four hours and does not affect existing orders. What it means for HT: lower the minimum size check for BTC pairs so small grid orders are not rejected. Source: [Binance, 9 Apr](https://www.binance.com/en/support/announcement/detail/10999fd17dc045de801c0c78ab29e6fc)."
+  },
+  {
+   "idx": 3,
+   "title": "Binance adds five fields to the Portfolio Margin executionReport event",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The Portfolio Margin user data stream now sends Cs, pl, pL, pY and eR in the executionReport payload. The change is dated 9 April. What it means for HT: update the parser and database columns if any Portfolio Margin fills are logged. Source: [Binance change log, 9 Apr](https://developers.binance.com/docs/derivatives/usds-margined-futures/change-log)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-04-03",
+ "title": "HT project digest — 3 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-03&topic=ht",
+ "source": "/data/ht/2026-04-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance delists four USDⓈ-M perpetuals and two COIN-M contracts",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance will close all positions and settle OLUSDT, HIPPOUSDT, RLSUSDT and PUFFERUSDT on 8 April at 09:00 UTC, and the COIN-M pairs WIFUSD and WLDUSD on 9 April at 09:00 UTC. New non-reduce-only orders stop at 08:30 UTC on each day. What it means for HT: close bot and copy positions on these symbols before the cutoff. Source: [Binance, 3 Apr](https://www.binance.com/en/support/announcement/detail/97b4f3a7d02a486c8d412ada2281b907)."
+  }
+ ]
+}

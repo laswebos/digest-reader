@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-04-08",
+ "title": "HT project digest — 8 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-08&topic=ht",
+ "source": "/data/ht/2026-04-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance adds a Portfolio Margin endpoint to sign the TradFi-Perps agreement",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The new Portfolio Margin endpoint POST /papi/v1/um/stock/contract signs the TradFi-Perps agreement contract. It came with the 8 April change log. What it means for HT: add the signing step to the onboarding flow if Portfolio Margin accounts trade TradFi perps. Source: [Binance change log, 8 Apr](https://developers.binance.com/docs/derivatives/usds-margined-futures/change-log)."
+  }
+ ]
+}

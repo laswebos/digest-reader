@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-04-23",
+ "title": "HT project digest — 23 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-23&topic=ht",
+ "source": "/data/ht/2026-04-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit adds symbolId to spot instrument responses",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Bybit added the symbolId field to Get Instruments Info and Get Account Instruments Info for spot pairs on 23 April. The change is in the V5 REST API. What it means for HT: update the spot instrument parser to read symbolId and keep the old symbol field as the key. Source: [Bybit V5 changelog, 23 Apr](https://bybit-exchange.github.io/docs/changelog/v5)."
+  }
+ ]
+}

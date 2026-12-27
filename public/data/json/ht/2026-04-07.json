@@ -1,0 +1,39 @@
+{
+ "topic": "ht",
+ "date": "2026-04-07",
+ "title": "HT project digest — 7 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-07&topic=ht",
+ "source": "/data/ht/2026-04-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance cuts position limits in the top tiers of XPL, FF, 0G, WIF and W",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance changes the leverage and margin tiers for XPLUSDT, FFUSDT, 0GUSDT, WIFUSDT and WUSDT from 10 April at 06:30 UTC. In the top 51-75x tier, the position cap for the first four drops from 20,000 to 5,000 USDT, and existing positions and running grids are affected. What it means for HT: recheck grid size and liquidation price on these five symbols before 10 April. Source: [Binance, 7 Apr](https://www.binance.com/en/support/announcement/detail/5a1c6a6e8dff4456b6e4710482eaaeec)."
+  },
+  {
+   "idx": 1,
+   "title": "VARA grants RIV Technologies an advisory services licence in Dubai",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "VARA granted RIV Technologies FZE a virtual asset service provider licence for advisory services, issued on 27 March 2026 and limited to institutional and qualified investors. The regulator's register lists the firm at One Central in Dubai. What it means for HT: advisory-only scope shows where a UAE licence can start for a market analysis product. Source: [Unlock Blockchain, 7 Apr](https://www.unlock-bc.com/en/vara-granted-riv-a-license-as-attention-turns-to-the-broader-structure)."
+  },
+  {
+   "idx": 2,
+   "title": "iControlWP bug lets unauthenticated attackers take over WordPress sites",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "iControlWP up to 5.5.3 has an unauthenticated privilege escalation flaw rated 9.8 Critical and tracked as CVE-2026-34901. Wordfence lists the issue as patched. What it means for HT: if any dashboard still runs iControlWP, deactivate it or apply the fix before the next deploy. Source: [Wordfence, 7 Apr](https://www.wordfence.com/threat-intel/vulnerabilities/id/2fa59f00-49f5-43ff-b3fe-0a62f52b0257)."
+  }
+ ]
+}

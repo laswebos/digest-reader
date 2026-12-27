@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-04-14",
+ "title": "HT project digest — 14 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-14&topic=ht",
+ "source": "/data/ht/2026-04-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance moves Portfolio Margin UM algo orders on 28 April and retires conditional orders",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "From 28 April, Binance enables the Portfolio Margin UM algo order REST endpoints and the ALGO_UPDATE stream, and deprecates the older conditional order endpoints on the same date. The change log points to a separate announcement for the replacement list. What it means for HT: plan the switch to algoOrder calls before 28 April and stop calling /papi/v1/um/conditional endpoints. Source: [Binance change log, 14 Apr](https://developers.binance.com/docs/derivatives/usds-margined-futures/change-log)."
+  }
+ ]
+}
