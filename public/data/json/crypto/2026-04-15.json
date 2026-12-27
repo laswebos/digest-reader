@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-04-15",
+ "title": "Crypto digest — 15 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-15&topic=crypto",
+ "source": "/data/crypto/2026-04-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Pakistan lifts its crypto banking ban after 8 years",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Pakistan's central bank allowed banks to open accounts for firms registered with the Pakistan Virtual Assets Regulatory Authority. The circular, issued on 14 April, ends a ban on crypto banking that had been in place since 2018. Banks may not use their own capital or customer deposits to trade or hold virtual assets. Source: [crypto.news, 15 Apr](https://crypto.news/pakistan-lifts-crypto-banking-ban-after-8-years/)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Arbeat receives in-principle approval from Dubai's VARA",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "UAE crypto exchange Arbeat received in-principle approval, without operations, from Dubai's VARA for exchange and broker-dealer services. CEO Khaled Guerbouz said the step reflects progress under VARA supervision. Arbeat serves institutional investors and still needs a full licence before it can trade. Source: [LARA on the Block, 15 Apr](https://laraontheblock.com/uae-crypto-exchange-arbeat-receives-in-principle-approval-in-uae)."
+  }
+ ]
+}

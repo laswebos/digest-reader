@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-04-16",
+ "title": "Crypto digest — 16 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-16&topic=crypto",
+ "source": "/data/crypto/2026-04-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > France plans a crackdown as crypto kidnappings rise",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "France has recorded 41 crypto-linked kidnappings in 2026, about one every 2.5 days, Interior Ministry official Jean-Didier Berger said at Paris Blockchain Week. He said new measures would come in the coming weeks, alongside a prevention platform for digital asset holders. France was the worst-hit country in 2025, when global ransom attacks rose 75%. Source: [crypto.news, 16 Apr](https://crypto.news/france-plans-crackdown-as-crypto-kidnappings-surge-to-one-every-2-5-days/)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Central Bank of the UAE launches a blockchain KYC platform with Norbloc",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Central Bank of the UAE built a nationwide blockchain-based e-KYC and anti-money-laundering platform with Swedish firm Norbloc. The platform is part of the Financial Infrastructure Transformation programme. It aims to cut repeated customer checks across banks and other licensed firms. Source: [LARA on the Block, 16 Apr](https://laraontheblock.com/central-bank-of-uae-launches-blockchain-kyc-platform-with-norbloc/)."
+  }
+ ]
+}

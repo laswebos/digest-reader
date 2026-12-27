@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-04-03",
+ "title": "Crypto digest — 3 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-03&topic=crypto",
+ "source": "/data/crypto/2026-04-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > CFTC and DOJ sue three states over prediction markets",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The CFTC and the Justice Department sued Illinois, Connecticut and Arizona over who regulates prediction markets. The federal agencies say they have exclusive authority over designated contract markets under the Commodity Exchange Act. The suits seek to block state action against platforms such as Kalshi and Polymarket. Source: [crypto.news, 3 Apr](https://crypto.news/cftc-and-doj-sue-three-states-over-prediction-market-oversight/)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Dubai sets a rulebook for crypto derivatives",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Dubai's VARA set rules for exchange-traded crypto derivatives in Version 2.1 of its Exchange Services Rulebook, announced on 31 March. Licensed firms must get explicit approval and follow rules on client suitability, leverage, margin, liquidation and asset segregation. Dubai said the framework is one of the first built specifically for crypto derivatives. Source: [Fast Company Middle East, 3 Apr](https://fastcompanyme.com/news/dubai-rolls-out-crypto-derivatives-framework-to-tighten-oversight-and-boost-digital-asset-ambitions/)."
+  }
+ ]
+}

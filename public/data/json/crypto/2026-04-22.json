@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-04-22",
+ "title": "Crypto digest — 22 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-22&topic=crypto",
+ "source": "/data/crypto/2026-04-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > April is the worst month for crypto hacks since Bybit",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Crypto protocols lost more than $606 million in 12 incidents in the first 18 days of April, DefiLlama data shows. That is the worst month since the $1.4 billion Bybit breach in February 2025 and 3.7 times the losses of the whole first quarter. The Drift and KelpDAO exploits account for nearly all of the total. Source: [crypto.news, 22 Apr](https://crypto.news/april-2026-worst-month-for-crypto-hacks/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > BlackRock adds $900 million of bitcoin as ETF demand rises",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "BlackRock added more than $900 million of bitcoin over five days, according to data cited by Arkham Intelligence. The firm took more than 90% of the money that entered bitcoin ETFs in that period. The buying shows large investors kept buying through recent price swings. Source: [crypto.news, 22 Apr](https://crypto.news/blackrock-adds-900-million-in-bitcoin-as-etf-demand-rises/)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Beehive and ZIGChain plan to tokenize private credit for UAE SMEs",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "ZIGChain and Beehive, the UAE-based SME lending platform owned by e&, agreed to explore tokenizing private credit for small business loans in the UAE. Beehive says SMEs make over 60% of UAE GDP but get less than 10% of bank credit. The partnership has no launch date yet. Source: [LARA on the Block, 22 Apr](https://laraontheblock.com/uae-beehive-and-zigchain-to-tokenize-private-credit-for-smes/)."
+  }
+ ]
+}

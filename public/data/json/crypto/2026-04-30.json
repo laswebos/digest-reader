@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-04-30",
+ "title": "Crypto digest — 30 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-30&topic=crypto",
+ "source": "/data/crypto/2026-04-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > US says it seized nearly $500 million in Iranian crypto assets",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "US Treasury Secretary Scott Bessent said the US has seized nearly $500 million in Iranian crypto assets under Operation Economic Fury. The figure is higher than the $344 million of USDT that Tether reported freezing. Trump ordered the campaign in March 2025 to increase financial pressure on Iran. Source: [crypto.news, 30 Apr](https://crypto.news/u-s-says-it-seized-nearly-500-million-in-iranian-crypto-assets/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Meta pays some creators in USDC through Solana and Polygon",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Meta began letting some creators take payouts in USDC into wallets on Solana or Polygon. Stripe processes the payments and may provide tax reporting for them. Polygon said the option is limited to selected creators in Colombia and the Philippines for now. Source: [crypto.news, 30 Apr](https://crypto.news/meta-taps-usdc-to-power-creator-payments-through-solana-and-polygon/)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Ripple opens its Middle East and Africa headquarters in DIFC",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Ripple opened a new Middle East and Africa headquarters in the Dubai International Financial Centre and is doubling its regional team. The company has had a Dubai base since 2020 and says the region is now a large share of its customers. Its clients include Zand Bank, Ctrl Alt, Garanti BBVA, Absa Bank and Chipper Cash. Source: [LARA on the Block, 30 Apr](https://laraontheblock.com/ripple-expands-team-in-uae-with-new-office-in-difc/)."
+  }
+ ]
+}

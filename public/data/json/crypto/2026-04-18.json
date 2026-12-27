@@ -1,0 +1,19 @@
+{
+ "topic": "crypto",
+ "date": "2026-04-18",
+ "title": "Crypto digest — 18 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-18&topic=crypto",
+ "source": "/data/crypto/2026-04-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Circle opens its payments network to banks with a managed service",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Circle launched CPN Managed Payments on 8 April, a service that lets banks, payment firms and fintechs settle in USDC without holding crypto or running custody. Clients send and receive fiat through one integration; Circle mints USDC on the sending side and burns it on the receiving side. The product was announced on 18 April. Source: [crypto.news, 18 Apr](https://crypto.news/circle-payments-network-launches-for-banks/)."
+  }
+ ]
+}

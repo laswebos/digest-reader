@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-04-08",
+ "title": "Crypto digest — 8 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-08&topic=crypto",
+ "source": "/data/crypto/2026-04-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > FDIC proposes stablecoin rules under the GENIUS Act",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The FDIC proposed rules under the GENIUS Act for stablecoins issued through banks, covering reserves, redemption, capital, risk management and custody. Reserve deposits at insured banks would qualify for deposit insurance, but the protection would not cover stablecoin holders. The board voted to open the proposal for a 60-day public comment period. Source: [crypto.news, 8 Apr](https://crypto.news/fdic-proposes-new-stablecoin-rules-under-genius-act/)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > UAE-regulated Ctrl Alt gets direct FCA authorisation in the UK",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "UAE-regulated tokenization firm Ctrl Alt received direct authorisation from the UK Financial Conduct Authority. Ctrl Alt Ltd is now on the FCA register as an investment firm and can expand its tokenized asset services in the UK. Two months earlier, it joined the Bank of England's Digital Securities Sandbox. Source: [LARA on the Block, 8 Apr](https://laraontheblock.com/uae-regulated-ctrl-alt-authorized-in-uk-for-tokenization-offering/)."
+  }
+ ]
+}

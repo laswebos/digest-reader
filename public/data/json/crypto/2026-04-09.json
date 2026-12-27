@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-04-09",
+ "title": "Crypto digest — 9 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-09&topic=crypto",
+ "source": "/data/crypto/2026-04-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bithumb goes to court to recover 7 bitcoin from a payout error",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Bithumb filed for provisional seizures against users to recover the last 7 bitcoin missing from a payout error in February. On 6 February the exchange sent 620,000 bitcoin, worth about $42 billion at the time, instead of 620,000 won in a promotion. Bithumb recovered about 99.7% of the funds and covered the rest from its reserves. Source: [crypto.news, 9 Apr](https://crypto.news/bithumb-seeks-legal-action-over-remaining-bitcoin-after-42-billion-payout-error/)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > OFZA adds USDC to its OTC desk",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "UAE crypto exchange OFZA added USDC to its OTC desk. CEO Amir Tabch said the listing is about building market structure that institutional capital can rely on. OFZA already offers USDT liquidity and says USDC adds a second stablecoin rail for larger flows. Source: [LARA on the Block, 9 Apr](https://laraontheblock.com/uae-regulated-ofza-adds-usdc-to-its-roster/)."
+  }
+ ]
+}

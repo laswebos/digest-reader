@@ -1,0 +1,19 @@
+{
+ "topic": "crypto",
+ "date": "2026-04-25",
+ "title": "Crypto digest — 25 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-25&topic=crypto",
+ "source": "/data/crypto/2026-04-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Ripple plans a quantum-resistant XRP Ledger by 2028",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Ripple published a four-phase roadmap on 20 April to make the XRP Ledger resistant to quantum computers by 2028. Phase 2 is already in testing, and Phase 1 sets a Quantum-Day protocol that would block old signatures and move users to quantum-safe accounts. Ripple acted after Google Quantum AI research said about 500,000 physical qubits could one day break the cryptography that secures most wallets. Source: [crypto.news, 25 Apr](https://crypto.news/ripple-plans-quantum-resistant-xrp-ledger-by-2028/)."
+  }
+ ]
+}

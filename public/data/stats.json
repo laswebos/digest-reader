@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T10:24:01.498Z",
+ "stamp": "2026-12-27T10:59:25.326Z",
  "generated": "2026-12-27",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,9 +8,9 @@
   "last": "2026-12-27",
   "daily": 271
  },
- "files": 2389,
- "items": 9406,
- "digests": 2389,
+ "files": 2419,
+ "items": 9466,
+ "digests": 2419,
  "sections": 26,
  "categories": [
   {
@@ -23,19 +23,19 @@
   },
   {
    "name": "Markets",
-   "count": 1010
+   "count": 1014
   },
   {
    "name": "Regulation",
-   "count": 662
+   "count": 682
+  },
+  {
+   "name": "Institutional",
+   "count": 438
   },
   {
    "name": "Dev tools",
    "count": 425
-  },
-  {
-   "name": "Institutional",
-   "count": 418
   },
   {
    "name": "Paper",
@@ -47,7 +47,7 @@
   },
   {
    "name": "Tech and upgrades",
-   "count": 272
+   "count": 274
   },
   {
    "name": "Policy",
@@ -66,16 +66,16 @@
    "count": 235
   },
   {
+   "name": "Breach",
+   "count": 193
+  },
+  {
    "name": "Firmware",
    "count": 189
   },
   {
-   "name": "Breach",
-   "count": 188
-  },
-  {
    "name": "Funding",
-   "count": 143
+   "count": 147
   },
   {
    "name": "Breaking change",
@@ -103,7 +103,7 @@
   },
   {
    "name": "Hacks",
-   "count": 103
+   "count": 108
   },
   {
    "name": "Free tier",
@@ -225,11 +225,11 @@
    "id": "crypto",
    "label": "Crypto",
    "weekly": false,
-   "days": 226,
-   "items": 2103,
-   "first": "2026-05-01",
+   "days": 256,
+   "items": 2163,
+   "first": "2026-04-01",
    "last": "2026-12-27",
-   "md": 226
+   "md": 256
   },
   {
    "id": "algo",
@@ -285,153 +285,153 @@
  "byDay": [
   {
    "date": "2026-04-01",
-   "topics": 5,
-   "items": 14
+   "topics": 6,
+   "items": 16
   },
   {
    "date": "2026-04-02",
-   "topics": 5,
-   "items": 11
+   "topics": 6,
+   "items": 13
   },
   {
    "date": "2026-04-03",
-   "topics": 5,
-   "items": 11
+   "topics": 6,
+   "items": 13
   },
   {
    "date": "2026-04-04",
-   "topics": 5,
-   "items": 7
+   "topics": 6,
+   "items": 8
   },
   {
    "date": "2026-04-05",
-   "topics": 5,
-   "items": 5
+   "topics": 6,
+   "items": 6
   },
   {
    "date": "2026-04-06",
-   "topics": 5,
-   "items": 10
+   "topics": 6,
+   "items": 12
   },
   {
    "date": "2026-04-07",
-   "topics": 5,
-   "items": 12
+   "topics": 6,
+   "items": 15
   },
   {
    "date": "2026-04-08",
-   "topics": 5,
-   "items": 12
+   "topics": 6,
+   "items": 14
   },
   {
    "date": "2026-04-09",
-   "topics": 5,
-   "items": 9
+   "topics": 6,
+   "items": 11
   },
   {
    "date": "2026-04-10",
-   "topics": 5,
-   "items": 11
+   "topics": 6,
+   "items": 14
   },
   {
    "date": "2026-04-11",
-   "topics": 5,
-   "items": 7
+   "topics": 6,
+   "items": 9
   },
   {
    "date": "2026-04-12",
-   "topics": 5,
-   "items": 8
+   "topics": 6,
+   "items": 9
   },
   {
    "date": "2026-04-13",
-   "topics": 5,
-   "items": 13
+   "topics": 6,
+   "items": 15
   },
   {
    "date": "2026-04-14",
-   "topics": 5,
-   "items": 13
+   "topics": 6,
+   "items": 15
   },
   {
    "date": "2026-04-15",
-   "topics": 5,
-   "items": 13
+   "topics": 6,
+   "items": 15
   },
   {
    "date": "2026-04-16",
-   "topics": 5,
-   "items": 13
+   "topics": 6,
+   "items": 15
   },
   {
    "date": "2026-04-17",
-   "topics": 5,
-   "items": 11
+   "topics": 6,
+   "items": 13
   },
   {
    "date": "2026-04-18",
-   "topics": 5,
-   "items": 6
-  },
-  {
-   "date": "2026-04-19",
-   "topics": 5,
-   "items": 6
-  },
-  {
-   "date": "2026-04-20",
-   "topics": 5,
-   "items": 11
-  },
-  {
-   "date": "2026-04-21",
-   "topics": 5,
-   "items": 13
-  },
-  {
-   "date": "2026-04-22",
-   "topics": 5,
-   "items": 12
-  },
-  {
-   "date": "2026-04-23",
-   "topics": 5,
-   "items": 15
-  },
-  {
-   "date": "2026-04-24",
-   "topics": 5,
-   "items": 16
-  },
-  {
-   "date": "2026-04-25",
-   "topics": 5,
-   "items": 8
-  },
-  {
-   "date": "2026-04-26",
-   "topics": 5,
+   "topics": 6,
    "items": 7
   },
   {
-   "date": "2026-04-27",
-   "topics": 5,
+   "date": "2026-04-19",
+   "topics": 6,
+   "items": 8
+  },
+  {
+   "date": "2026-04-20",
+   "topics": 6,
    "items": 13
   },
   {
+   "date": "2026-04-21",
+   "topics": 6,
+   "items": 15
+  },
+  {
+   "date": "2026-04-22",
+   "topics": 6,
+   "items": 15
+  },
+  {
+   "date": "2026-04-23",
+   "topics": 6,
+   "items": 17
+  },
+  {
+   "date": "2026-04-24",
+   "topics": 6,
+   "items": 18
+  },
+  {
+   "date": "2026-04-25",
+   "topics": 6,
+   "items": 9
+  },
+  {
+   "date": "2026-04-26",
+   "topics": 6,
+   "items": 9
+  },
+  {
+   "date": "2026-04-27",
+   "topics": 6,
+   "items": 15
+  },
+  {
    "date": "2026-04-28",
-   "topics": 5,
-   "items": 16
+   "topics": 6,
+   "items": 18
   },
   {
    "date": "2026-04-29",
-   "topics": 5,
-   "items": 15
+   "topics": 6,
+   "items": 18
   },
   {
    "date": "2026-04-30",
-   "topics": 5,
-   "items": 15
+   "topics": 6,
+   "items": 18
   },
   {
    "date": "2026-05-01",

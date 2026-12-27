@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-04-13",
+ "title": "Crypto digest — 13 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-13&topic=crypto",
+ "source": "/data/crypto/2026-04-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Kraken refuses ransom after an extortion attempt touches 2,000 accounts",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Kraken said a criminal group is trying to blackmail it with videos of internal systems, and that it will not pay. The exchange said improper access by people linked to its customer service exposed limited data on about 2,000 accounts, or 0.02% of users. Kraken said there was no breach of its trading systems or wallets and that it is working with police. Source: [crypto.news, 13 Apr](https://crypto.news/kraken-refuses-ransom-after-internal-extortion-attempt-hits-2000-accounts/)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Saudi property tokenization firm JOZO raises $2.21 million",
+   "section": "MENA",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Saudi property tokenization startup JOZO raised $2.21 million in seed funding from a round led by real estate investor Sheikh Hamad Mohammed Bin Saedan. JOZO turns properties into tokens so investors can buy small shares and trade them. The firm will use the money to improve its platform and expand across Saudi Arabia. Source: [LARA on the Block, 13 Apr](https://laraontheblock.com/saudi-property-tokenization-proptech-jozo-raises-2-21-million/)."
+  }
+ ]
+}

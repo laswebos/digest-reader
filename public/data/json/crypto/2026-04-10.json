@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-04-10",
+ "title": "Crypto digest — 10 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-10&topic=crypto",
+ "source": "/data/crypto/2026-04-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Japan reclassifies crypto as a financial instrument",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Japan's government passed an amendment to the Financial Instruments and Exchange Act that reclassifies crypto assets as financial instruments. The law bans insider trading and requires issuers to make annual disclosures. The Financial Services Agency had treated crypto under the Payment and Settlement Act, mainly as a payment tool. Source: [crypto.news, 10 Apr](https://crypto.news/japan-reclassifies-cryptocurrency-as-financial-instrument-in-major-legislative-change/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > HSBC and Standard Chartered venture get Hong Kong's first stablecoin licences",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Hong Kong's Monetary Authority granted its first stablecoin issuer licences to HSBC and Anchorpoint Financial. Anchorpoint is a joint venture of Standard Chartered, Animoca Brands and Hong Kong Telecommunications. The licences are the first under a regime that started on 1 August 2025. Source: [crypto.news, 10 Apr](https://crypto.news/hsbc-and-standard-chartered-venture-secure-hong-kongs-first-stablecoin-licenses/)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > VARA publishes guidance for issuing virtual assets in Dubai",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Dubai's VARA published guidance for its Virtual Assets Issuance Rulebook and called it the world's first dedicated regulatory guidance on issuing virtual assets. The rules cover how entities in Dubai create, disclose and distribute tokens, including fiat-backed tokens and tokenized assets. Issuers need a licence and VARA approval of their whitepaper. Source: [LARA on the Block, 10 Apr](https://laraontheblock.com/dubai-vara-introduces-virtual-asset-rule-book-for-improved-compliance/)."
+  }
+ ]
+}
