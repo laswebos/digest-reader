@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-04-26",
+ "title": "AI models and offers digest — 26 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-26&topic=models",
+ "source": "/data/models/2026-04-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Discounts and price comparisons > DeepSeek cuts cache-hit input prices to one tenth across its API",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "DeepSeek lowered cache-hit input pricing for its whole API lineup to a tenth of launch levels, starting at 20:15 Beijing time on 26 April. That makes cache-hit input 0.02 yuan per million tokens for V4-Flash and 0.025 yuan for V4-Pro. Cache misses and output are unchanged. Source: [DeepSeek on X, 26 Apr](https://x.com/deepseek_ai/status/2048440764368347611)."
+  }
+ ]
+}

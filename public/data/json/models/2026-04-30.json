@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-04-30",
+ "title": "AI models and offers digest — 30 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-30&topic=models",
+ "source": "/data/models/2026-04-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Grok 4.3 reaches the API at $1.25 and $2.50 per million tokens",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "xAI opened Grok 4.3 to its API with a 1M-token context, text and image input and configurable reasoning effort. The standard rate is $1.25 per million input tokens, $0.20 for cached input and $2.50 for output; prompts of 200K tokens or more are billed at double. Artificial Analysis says the price is about 40% lower on input and 60% lower on output than Grok 4.20. Source: [Artificial Analysis, 30 Apr](https://artificialanalysis.ai/articles/xai-launches-grok-4-3-with-improved-agentic-performance-and-lower-pricing)."
+  },
+  {
+   "idx": 1,
+   "title": "Credits, trials, student and startup programs > DeepInfra offers free tokens to NVIDIA Inception startups and DeepStart",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "DeepInfra's NVIDIA Inception offer gives member startups 10 billion free Nemotron tokens, about $1,000, with credits valid for a year. Its DeepStart programme now gives approved early-stage startups about 50 billion free tokens on any of its 200+ models, also valid for a year. Inception members can stack both through one application. Source: [DeepInfra, 30 Apr](https://deepinfra.com/blog/nvidia-inception-deepstart)."
+  }
+ ]
+}

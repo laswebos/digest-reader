@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-04-12",
+ "title": "AI models and offers digest — 12 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-12&topic=models",
+ "source": "/data/models/2026-04-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Ending soon > Kilo's free week for Trinity-Large-Thinking ends on 13 April",
+   "section": "Ending soon",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "The no-cost run of Arcee's Trinity-Large-Thinking in Kilo Code and KiloClaw closes on 13 April, one week after it began. Developers who want to test the open reasoning model without metered costs have one day left. Source: [Kilo, 6 Apr](https://blog.kilo.ai/p/trinity-large-thinking-is-free-in)."
+  },
+  {
+   "idx": 1,
+   "title": "Open and uncensored models, third-party gateways > MiniMax publishes M2.7 weights under a non-commercial licence",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "MiniMax released the M2.7 weights on Hugging Face, a 230B-parameter mixture-of-experts model with 10B active parameters and a 200K context. The licence allows research and personal use but requires written permission for commercial use. MiniMax had launched the model through its API in March. Source: [Hugging Face, 12 Apr](https://huggingface.co/MiniMaxAI/MiniMax-M2.7)."
+  }
+ ]
+}

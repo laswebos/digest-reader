@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-04-28",
+ "title": "AI models and offers digest — 28 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-28&topic=models",
+ "source": "/data/models/2026-04-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Ending soon > Students have until 30 April to enter the Codex Creator Challenge",
+   "section": "Ending soon",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "OpenAI and Handshake are giving eligible US and Canadian university students $100 in Codex credits to build a project for the Codex Creator Challenge. Submissions close on 30 April, with prizes that include a year of ChatGPT Plus and up to $10,000 in OpenAI API credits. Entrants need a Handshake account. Source: [Handshake, 28 Apr](https://joinhandshake.com/students/codex-creator-challenge)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Mistral Medium 3.5 arrives as a 128B open-weight model",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Mistral Medium 3.5 is a dense 128B model with a 256K context that merges instruction following, reasoning and coding in one set of weights, with a reasoning_effort setting per request. It accepts text and images, and Mistral released the weights on Hugging Face under a modified MIT licence. API pricing is $1.50 per million input tokens and $7.50 per million output tokens. Source: [Mistral, 28 Apr](https://docs.mistral.ai/resources/release-notes/2026-04-28-mistral-medium-3-5-release)."
+  },
+  {
+   "idx": 2,
+   "title": "Open and uncensored models, third-party gateways > NVIDIA opens Nemotron 3 Nano Omni for video, audio and text",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Nemotron 3 Nano Omni is a 30B mixture-of-experts model with 3B active parameters and a 256K context that handles video, audio, images and text in one model. NVIDIA released the weights under its open model licence and offers a free endpoint on OpenRouter. It is meant to act as the perception layer for larger agent systems. Source: [NVIDIA, 28 Apr](https://developer.nvidia.com/blog/nvidia-nemotron-3-nano-omni-powers-multimodal-agent-reasoning-in-a-single-efficient-open-model)."
+  }
+ ]
+}

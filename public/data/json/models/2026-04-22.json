@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-04-22",
+ "title": "AI models and offers digest — 22 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-22&topic=models",
+ "source": "/data/models/2026-04-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Open and uncensored models, third-party gateways > Qwen3.6-27B opens as a dense 27B model with 262K context",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Qwen3.6-27B is a dense 27B model under Apache 2.0 with a vision encoder, text, image and video input, and a native 262K context that can extend to about 1M tokens. Qwen says it scores 77.2 on SWE-bench Verified and targets agentic coding and long-context work. Weights are on Hugging Face in BF16 and FP8. Source: [Qwen, 22 Apr](https://qwen.ai/blog?id=qwen3.6-27b)."
+  }
+ ]
+}

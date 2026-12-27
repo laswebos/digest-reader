@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-04-08",
+ "title": "AI models and offers digest — 8 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-08&topic=models",
+ "source": "/data/models/2026-04-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Meta launches Muse Spark as its first model under Alexandr Wang",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Muse Spark is a natively multimodal reasoning model that Meta released for free in the Meta AI app and on meta.ai. A private API preview is open to selected users, and the weights are proprietary. Meta says it is the first model from Meta Superintelligence Labs, with a Contemplating mode that runs several agents in parallel. Source: [Meta, 8 Apr](https://ai.meta.com/blog/introducing-muse-spark-msl)."
+  }
+ ]
+}

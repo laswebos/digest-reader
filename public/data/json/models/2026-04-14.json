@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-04-14",
+ "title": "AI models and offers digest — 14 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-14&topic=models",
+ "source": "/data/models/2026-04-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Credits, trials, student and startup programs > Arcee opens credit grants for Trinity builders",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The Trinity Builders Program gives approved developers free inference credits on Arcee's API for Trinity models. Applicants ask for a tier from under 50M tokens to more than 1B, and credits last 90 days from allocation. Arcee reviews requests case by case and says approval is not guaranteed. Source: [Arcee (archive), 14 Apr](https://web.archive.org/web/2026/https://arcee.ai/blog/introducing-the-trinity-builders-program)."
+  }
+ ]
+}

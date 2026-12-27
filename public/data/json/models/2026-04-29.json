@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-04-29",
+ "title": "AI models and offers digest — 29 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-29&topic=models",
+ "source": "/data/models/2026-04-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Ending soon > Ling-2.6-1T's free API week ends on 30 April",
+   "section": "Ending soon",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "OpenRouter's free endpoint for InclusionAI's Ling-2.6-1T is listed to go away on 30 April. The trillion-parameter model launched with one week of free access to encourage testing by agent developers. After that it is sold at $0.30 per million input tokens and $2.50 for output through Novita. Source: [OpenRouter, 29 Apr](https://openrouter.ai/inclusionai/ling-2.6-1t:free)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > IBM releases Granite 4.1 in 3B, 8B and 30B dense sizes",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Granite 4.1 is a family of dense decoder-only language models in 3B, 8B and 30B sizes, with base and instruct versions under Apache 2.0. IBM says the 8B model matches or beats its older 32B mixture-of-experts model on enterprise tasks. The models support long context up to 512K tokens and are on Hugging Face. Source: [IBM, 29 Apr](https://research.ibm.com/blog/granite-4-1-ai-foundation-models)."
+  },
+  {
+   "idx": 2,
+   "title": "Discounts and price comparisons > DeepSeek extends the V4-Pro 75% discount to 31 May",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "DeepSeek pushed the end date of the V4-Pro launch discount from 5 May to 31 May at 15:59 UTC. The cut keeps the flagship at a quarter of its list API price, with cache-hit input at 0.025 yuan, cache-miss input at 3 yuan and output at 6 yuan per million tokens. The change appeared in the API docs and on DeepSeek's X account. Source: [DeepSeek on X, 29 Apr](https://x.com/deepseek_ai/status/2049312932014813344)."
+  }
+ ]
+}

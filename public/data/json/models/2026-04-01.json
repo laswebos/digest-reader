@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-04-01",
+ "title": "AI models and offers digest — 1 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-01&topic=models",
+ "source": "/data/models/2026-04-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Qwen3.6-Plus launches with a 1M-token window by default",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Alibaba released Qwen3.6-Plus as a hosted model on its Model Studio API with a 1M-token context and stronger agentic coding. The model takes text, images and video and costs $0.50 per million input tokens and $3 per million output tokens up to 256K tokens; longer prompts cost $2 and $6. Weights for the Plus model are not open. Source: [Qwen, 1 Apr](https://qwen.ai/blog?id=qwen3.6)."
+  }
+ ]
+}

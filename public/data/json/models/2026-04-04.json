@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-04-04",
+ "title": "AI models and offers digest — 4 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-04&topic=models",
+ "source": "/data/models/2026-04-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Open and uncensored models, third-party gateways > Cloudflare adds Gemma 4 26B A4B to Workers AI",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cloudflare put Gemma 4 26B A4B into Workers AI, so the model can be called from a Worker through the AI binding. The open-weight mixture-of-experts model keeps 26B-class capability in a smaller active-parameter budget. It joins Cloudflare's serverless model catalogue. Source: [Cloudflare, 4 Apr](https://developers.cloudflare.com/changelog/post/2026-04-04-gemma-4-26b-a4b-workers-ai)."
+  }
+ ]
+}

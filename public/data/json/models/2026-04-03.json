@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-04-03",
+ "title": "AI models and offers digest — 3 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-03&topic=models",
+ "source": "/data/models/2026-04-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Free models and free tiers > Gemma 4 26B A4B is free on OpenRouter",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "OpenRouter lists Gemma 4 26B A4B as a free endpoint with a 262K-token context and no charge for input or output tokens. The model activates about 3.8B of its 25B parameters per token, which keeps inference cheap for developers. Rate limits apply to the free route. Source: [OpenRouter, 3 Apr](https://openrouter.ai/google/gemma-4-26b-a4b-it:free/api)."
+  }
+ ]
+}

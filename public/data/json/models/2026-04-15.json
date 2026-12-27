@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-04-15",
+ "title": "AI models and offers digest — 15 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-15&topic=models",
+ "source": "/data/models/2026-04-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Gemini 3.1 Flash TTS preview adds audio tags and 70+ languages",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google's Gemini 3.1 Flash TTS model entered preview with audio tags that let a prompt control delivery, pace and tone, and support for more than 70 languages. It is built for expressive speech generation and adds SynthID watermarking to its output. Developers can try it through the Gemini API and AI Studio. Source: [Google DeepMind, 15 Apr](https://deepmind.google/blog/gemini-3-1-flash-tts-the-next-generation-of-expressive-ai-speech/)."
+  },
+  {
+   "idx": 1,
+   "title": "Open and uncensored models, third-party gateways > Baidu opens ERNIE-Image, an 8B text-to-image model",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "ERNIE-Image is an 8B diffusion transformer under Apache 2.0 that Baidu says matches larger open image models, with a focus on complex instructions and text rendering. The release includes a Turbo version that needs eight steps, plus a prompt enhancer. It runs on a 24 GB GPU and has day-one support in ComfyUI. Source: [Hugging Face, 15 Apr](https://huggingface.co/baidu/ERNIE-Image)."
+  }
+ ]
+}

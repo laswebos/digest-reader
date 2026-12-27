@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-04-09",
+ "title": "AI models and offers digest — 9 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-09&topic=models",
+ "source": "/data/models/2026-04-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Free models and free tiers > Free LLM API router bundles a billion free tokens a month",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Free LLM API launched on Product Hunt as an open-source router that connects the free tiers of several providers through one OpenAI-compatible endpoint. Users supply their own provider keys, and the router handles model choice, rate limits and failover. At launch the combined quotas were about one billion tokens per month, with no credit card needed. Source: [neu.so, 9 Apr](https://neu.so/blog/free-llm-api-launches-on-product-hunt)."
+  }
+ ]
+}

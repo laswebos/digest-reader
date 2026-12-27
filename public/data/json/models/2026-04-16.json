@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-04-16",
+ "title": "AI models and offers digest — 16 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-16&topic=models",
+ "source": "/data/models/2026-04-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Claude Opus 4.7 arrives at the same $5 and $25 rates",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Anthropic made Claude Opus 4.7 generally available in its apps, API and cloud partners at the same $5 per million input and $25 per million output price as 4.6. The release adds a new xhigh effort level and vision input up to 2,576 pixels on the long edge. Anthropic warns that the new tokenizer can use 1.0 to 1.35 times more tokens for the same text. Source: [Anthropic, 16 Apr](https://www.anthropic.com/news/claude-opus-4-7)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Qwen3.6-35B-A3B opens with Apache 2.0 weights",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Alibaba released Qwen3.6-35B-A3B as an open-weight mixture-of-experts model with 35B total and 3B active parameters under Apache 2.0. It reads text, images and video, has a native 262K context that can extend past 1M, and targets agentic coding. Weights are on Hugging Face and ModelScope, and the model is also offered as Qwen3.6-Flash through the API. Source: [Qwen, 16 Apr](https://qwen.ai/blog?id=qwen3.6-35b-a3b)."
+  }
+ ]
+}

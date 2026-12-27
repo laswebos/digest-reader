@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-04-17",
+ "title": "AI models and offers digest — 17 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-17&topic=models",
+ "source": "/data/models/2026-04-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > xAI rolls out Grok 4.3 Beta to SuperGrok and Premium+",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Grok 4.3 Beta is a new pre-trained model built at the same scale as Grok 4.20, with a December 2025 knowledge cutoff. xAI says it is rolling out to SuperGrok and Premium+ subscribers and that the model can use the same tools, data and environments as a person doing real work. The company calls it an early beta that will improve often. Source: [xAI, 17 Apr](https://grok.com/release-notes/apr-17-2026)."
+  },
+  {
+   "idx": 1,
+   "title": "Open and uncensored models, third-party gateways > Tencent open-sources HY-World 2.0 for 3D worlds",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "HY-World 2.0 turns text, images or video into editable 3D scenes in mesh, Gaussian splatting or point-cloud form for use in Unity, Unreal or simulation. Tencent released the technical report and WorldMirror 2.0 weights and code under its community licence, which excludes the EU, UK and South Korea. Other model weights and inference code were promised later. Source: [Hugging Face, 16 Apr](https://huggingface.co/tencent/HY-World-2.0)."
+  }
+ ]
+}

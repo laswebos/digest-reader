@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-04-13",
+ "title": "AI models and offers digest — 13 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-13&topic=models",
+ "source": "/data/models/2026-04-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Free models and free tiers > OpenRouter hosts a free 100B stealth model called Elephant Alpha",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Elephant Alpha is a 100B-parameter text model on OpenRouter with a 256K context, tool use and structured output, offered at $0 for input and output. OpenRouter did not name the lab behind it. The listing warns that prompts and completions are logged and may be used to improve the model. Source: [OpenRouter, 13 Apr](https://openrouter.ai/openrouter/elephant-alpha)."
+  },
+  {
+   "idx": 1,
+   "title": "Discounts and price comparisons > Together AI raises GLM-5 prices and adds 11 models",
+   "section": "Discounts and price comparisons",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Together AI's serverless catalogue replaced GLM-5 with GLM-5.1 and lifted the input price from $1.00 to $1.40 per million tokens and output from $3.20 to $4.40. In the same update it added 11 models, including Gemma 4 31B, MiniMax M2.7, Qwen3.5-397B-A17B and Qwen3-Coder-Next. Pricing trackers recorded the change on 13 April. Source: [PricingSaaS, 13 Apr](https://pricingsaas.com/companies/together/diffs/2026W16)."
+  }
+ ]
+}
