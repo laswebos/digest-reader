@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-03-12",
+ "title": "Tech news digest — 12 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-12&topic=tech",
+ "source": "/data/tech/2026-03-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Police shut down a botnet of tens of thousands of hacked routers",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "A global coalition of law enforcement agencies took down SocksEscort, a paid proxy service built on hacked home and small business routers. The botnet used tens of thousands of compromised devices. The operation took down its infrastructure on Wednesday. Source: [TechCrunch, 12 Mar](https://techcrunch.com/2026/03/12/law-enforcement-shuts-down-botnet-made-of-tens-of-thousands-of-hacked-routers/)."
+  },
+  {
+   "idx": 1,
+   "title": "Atlassian cuts 10% of staff to spend more on AI",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Atlassian said it is cutting about 1,600 jobs, or 10% of its workforce, to put more money into AI and enterprise sales. The Australian software maker said the business is doing well but is choosing to reshape itself. The announcement came on March 11. Source: [TechCrunch, 12 Mar](https://techcrunch.com/2026/03/12/atlassian-follows-blocks-footsteps-and-cuts-staff-in-the-name-of-ai/)."
+  },
+  {
+   "idx": 2,
+   "title": "Qatar's helium shutdown puts the chip supply chain on a two-week clock",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "QatarEnergy has kept its Ras Laffan helium production offline nine days after Iranian drone strikes forced the plant down, removing about 30% of global supply. The company declared force majeure on contracts on March 4, and South Korea, which bought 64.7% of its helium from Qatar in 2025, is the most exposed. Consultant Phil Kornbluth said an outage beyond about two weeks could force distributors to move equipment and revalidate suppliers, taking months to fix. Source: [Tom's Hardware, 12 Mar](https://www.tomshardware.com/tech-industry/qatar-helium-shutdown-puts-chip-supply-chain-on-a-two-week-clock)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-03-10",
+ "title": "Tech news digest — 10 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-10&topic=tech",
+ "source": "/data/tech/2026-03-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Thinking Machines Lab signs a large Nvidia compute deal",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Mira Murati's Thinking Machines Lab signed a multi-year partnership with Nvidia to use at least one gigawatt of its Vera Rubin systems, starting in 2027. The size of the deal was not disclosed, and Nvidia is also making a strategic investment in the lab. Murati, an OpenAI co-founder, started the company in 2025. Source: [TechCrunch, 10 Mar](https://techcrunch.com/2026/03/10/thinking-machines-lab-inks-massive-compute-deal-with-nvidia/)."
+  },
+  {
+   "idx": 1,
+   "title": "Meta acquires Moltbook, the social network for AI agents",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Meta bought Moltbook, a Reddit-like site where AI agents running on OpenClaw talk to each other. Axios reported the deal first and Meta confirmed it to TechCrunch. The site went viral after fake posts spread, and its founders Matt Schlicht and Ben Parr join Meta Superintelligence Labs. Source: [TechCrunch, 10 Mar](https://techcrunch.com/2026/03/10/meta-acquired-moltbook-the-ai-agent-social-network-that-went-viral-because-of-fake-posts/)."
+  },
+  {
+   "idx": 2,
+   "title": "DOGE employee put Social Security data on a thumb drive, report says",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "A whistleblower complaint reported by the Washington Post says a former Department of Government Efficiency software engineer stole personal data from the Social Security Administration and copied it to a thumb drive. He reportedly told co-workers at his new job that he possessed the files. The complaint is the latest allegation of data misuse at DOGE. Source: [TechCrunch, 10 Mar](https://techcrunch.com/2026/03/10/doge-employee-stole-social-security-data-and-put-it-on-a-thumb-drive-report-says/)."
+  }
+ ]
+}

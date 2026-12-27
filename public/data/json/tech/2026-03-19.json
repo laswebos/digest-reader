@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-03-19",
+ "title": "Tech news digest — 19 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-19&topic=tech",
+ "source": "/data/tech/2026-03-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "FBI seizes the websites of the Handala hacking group",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "The FBI took down two websites linked to Handala, the pro-Iranian group that claimed the destructive attack on Stryker. Visitors to the sites saw their contents replaced. The seizure came a week after the attack wiped Stryker's systems. Source: [TechCrunch, 19 Mar](https://techcrunch.com/2026/03/19/fbi-seizes-pro-iranian-hacking-groups-websites-after-destructive-stryker-hack/)."
+  },
+  {
+   "idx": 1,
+   "title": "Uber taps Rivian to build robotaxis in a deal worth up to $1.25 billion",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Rivian and Uber will build thousands of robotaxis based on Rivian's upcoming R2 SUV. The deal could be worth up to $1.25 billion for Rivian, and Uber is starting with a $300 million investment. Uber expects to put the vehicles on its network. Source: [TechCrunch, 19 Mar](https://techcrunch.com/2026/03/19/uber-taps-rivian-to-build-robotaxis-in-deal-worth-up-to-1-25b/)."
+  }
+ ]
+}

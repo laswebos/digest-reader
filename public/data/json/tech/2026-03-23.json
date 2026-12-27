@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-03-23",
+ "title": "Tech news digest — 23 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-23&topic=tech",
+ "source": "/data/tech/2026-03-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "A leaked exploit kit can hack millions of iPhones",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Someone published a newer version of DarkSword, an advanced iPhone hacking tool, on GitHub. Researchers had uncovered a campaign using DarkSword against iPhone users the week before. The leak puts working exploits for older iOS versions in public hands. Source: [TechCrunch, 23 Mar](https://techcrunch.com/2026/03/23/someone-has-publicly-leaked-an-exploit-kit-that-can-hack-millions-of-iphones/)."
+  },
+  {
+   "idx": 1,
+   "title": "Apple sets WWDC 2026 for June 8–12 and teases AI advances",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Apple will hold its Worldwide Developers Conference from June 8 to June 12 online and at its Cupertino headquarters. The company teased 'AI advancements' among the topics. WWDC usually brings new versions of iOS, macOS and other software. Source: [TechCrunch, 23 Mar](https://techcrunch.com/2026/03/23/apple-wwdc-june-8-12-ai-advancements-siri-developers-conference/)."
+  },
+  {
+   "idx": 2,
+   "title": "FBI says Iranian hackers use Telegram to steal data",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "An FBI alert says Iranian government hackers trick dissidents, opposition groups and journalists into installing malware, then use Telegram to pull data off the hacked devices. The hackers first contact targets through social engineering. The warning was published on Friday. Source: [TechCrunch, 23 Mar](https://techcrunch.com/2026/03/23/fbi-says-iranian-hackers-are-using-telegram-to-steal-data-in-malware-attacks/)."
+  }
+ ]
+}

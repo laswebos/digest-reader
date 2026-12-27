@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-03-27",
+ "title": "Tech news digest — 27 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-27&topic=tech",
+ "source": "/data/tech/2026-03-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "European Commission confirms a cyberattack",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The European Commission said it discovered a cyberattack that affected part of its cloud infrastructure. Spokesperson Thomas Regnier said the attack was contained and mitigation steps were taken. Hackers claimed to have stolen large amounts of data from the Commission's cloud storage. Source: [TechCrunch, 27 Mar](https://techcrunch.com/2026/03/27/european-commission-confirms-cyberattack-after-hackers-claim-data-breach/)."
+  },
+  {
+   "idx": 1,
+   "title": "Iranian hackers claim breach of FBI director Kash Patel's email",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The Iran-linked group Handala said it had broken into the personal email account of FBI director Kash Patel. The group posted pictures of a younger Patel and links to stolen material on its website. Patel has been a target since the FBI's actions against Iran-linked hackers. Source: [TechCrunch, 27 Mar](https://techcrunch.com/2026/03/27/iranian-hackers-claim-breach-of-fbi-director-kash-patels-personal-email-account/)."
+  },
+  {
+   "idx": 2,
+   "title": "Apple says no Lockdown Mode user has been hacked with spyware",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Almost four years after Apple introduced Lockdown Mode, the company said it knows of no case where a phone with the setting on was infected by mercenary spyware. Lockdown Mode disables features such as link previews and unknown FaceTime calls to narrow attack paths. The claim is a boost for the optional setting, which few users turn on. Source: [TechCrunch, 27 Mar](https://techcrunch.com/2026/03/27/apple-says-no-one-using-lockdown-mode-has-been-hacked-with-spyware/)."
+  }
+ ]
+}

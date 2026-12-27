@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-03-17",
+ "title": "Tech news digest — 17 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-17&topic=tech",
+ "source": "/data/tech/2026-03-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Apple's first background security update fixes a Safari bug",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Apple rolled out its first 'background security improvement' to patch a WebKit bug on iPhones, iPads and Macs. The flaw in the browser engine behind Safari could let a malicious website access data on the device. The new update system is designed to deliver fixes without a full software update. Source: [TechCrunch, 17 Mar](https://techcrunch.com/2026/03/17/apple-rolls-out-first-background-security-update-for-iphones-ipads-and-macs-to-fix-safari-bug/)."
+  },
+  {
+   "idx": 1,
+   "title": "Stryker restores systems after hackers wiped thousands of devices",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Stryker said it is rebuilding its computers and internal network after pro-Iranian hackers remotely wiped tens of thousands of employee devices. The attack caused days of outages around the world. The company said it is working to restore systems safely. Source: [TechCrunch, 17 Mar](https://techcrunch.com/2026/03/17/stryker-says-its-restoring-systems-after-pro-iran-hackers-wiped-thousands-of-employee-devices/)."
+  }
+ ]
+}

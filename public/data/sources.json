@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T14:20:01.639Z",
+ "stamp": "2026-12-27T15:01:30.425Z",
  "check": {
   "dates": [
    "2026-12-22"
@@ -19,13 +19,13 @@
   "to": "2026-12-22T10:57:29.515Z"
  },
  "summary": {
-  "sources": 1178,
-  "items": 9741,
+  "sources": 1183,
+  "items": 9825,
   "checked": 306,
   "ok": 254,
   "blocked": 45,
   "broken": 7,
-  "unchecked": 872
+  "unchecked": 877
  },
  "sources": [
   {
@@ -39,6 +39,26 @@
    "last": "2026-12-12",
    "checked": 4,
    "ok": 4,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T09:00:43.915Z",
+   "health": "ok"
+  },
+  {
+   "host": "techcrunch.com",
+   "items": 921,
+   "days": 129,
+   "topics": [
+    "ai",
+    "models",
+    "tech",
+    "finance",
+    "investments",
+    "review"
+   ],
+   "last": "2026-12-27",
+   "checked": 18,
+   "ok": 18,
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:43.915Z",
@@ -66,26 +86,6 @@
    "health": "ok"
   },
   {
-   "host": "techcrunch.com",
-   "items": 848,
-   "days": 100,
-   "topics": [
-    "ai",
-    "models",
-    "tech",
-    "finance",
-    "investments",
-    "review"
-   ],
-   "last": "2026-12-27",
-   "checked": 18,
-   "ok": 18,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T09:00:43.915Z",
-   "health": "ok"
-  },
-  {
    "host": "arxiv.org",
    "items": 563,
    "days": 197,
@@ -106,8 +106,8 @@
   },
   {
    "host": "arstechnica.com",
-   "items": 391,
-   "days": 69,
+   "items": 392,
+   "days": 70,
    "topics": [
     "ai",
     "models",
@@ -125,8 +125,8 @@
   },
   {
    "host": "reuters.com",
-   "items": 332,
-   "days": 138,
+   "items": 333,
+   "days": 139,
    "topics": [
     "ai",
     "models",
@@ -218,8 +218,8 @@
   },
   {
    "host": "cnbc.com",
-   "items": 220,
-   "days": 94,
+   "items": 221,
+   "days": 95,
    "topics": [
     "ai",
     "models",
@@ -1417,6 +1417,23 @@
    "health": "ok"
   },
   {
+   "host": "9to5mac.com",
+   "items": 11,
+   "days": 10,
+   "topics": [
+    "ai",
+    "tech",
+    "review"
+   ],
+   "last": "2026-11-09",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "familywealthreport.com",
    "items": 11,
    "days": 10,
@@ -1496,23 +1513,6 @@
    "blocked": 0,
    "checkedAt": "2026-12-21T13:32:35.224Z",
    "health": "ok"
-  },
-  {
-   "host": "9to5mac.com",
-   "items": 10,
-   "days": 9,
-   "topics": [
-    "ai",
-    "tech",
-    "review"
-   ],
-   "last": "2026-11-09",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
   },
   {
    "host": "mistral.ai",
@@ -1717,6 +1717,22 @@
    "health": "unchecked"
   },
   {
+   "host": "tomshardware.com",
+   "items": 8,
+   "days": 8,
+   "topics": [
+    "tech",
+    "review"
+   ],
+   "last": "2026-09-06",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
+   "health": "ok"
+  },
+  {
    "host": "agentcosthub.com",
    "items": 7,
    "days": 5,
@@ -1872,22 +1888,6 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
-  },
-  {
-   "host": "tomshardware.com",
-   "items": 7,
-   "days": 7,
-   "topics": [
-    "tech",
-    "review"
-   ],
-   "last": "2026-09-06",
-   "checked": 1,
-   "ok": 1,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-21T13:32:35.224Z",
-   "health": "ok"
   },
   {
    "host": "wordfence.com",
@@ -3650,6 +3650,22 @@
    "blocked": 1,
    "checkedAt": "2026-12-21T13:32:35.224Z",
    "health": "blocked"
+  },
+  {
+   "host": "nvidianews.nvidia.com",
+   "items": 3,
+   "days": 2,
+   "topics": [
+    "models",
+    "tech"
+   ],
+   "last": "2026-05-31",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
   },
   {
    "host": "nytimes.com",
@@ -6879,22 +6895,6 @@
     "review"
    ],
    "last": "2026-06-21",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
-  },
-  {
-   "host": "nvidianews.nvidia.com",
-   "items": 2,
-   "days": 1,
-   "topics": [
-    "models",
-    "tech"
-   ],
-   "last": "2026-05-31",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -14434,6 +14434,21 @@
    "health": "unchecked"
   },
   {
+   "host": "motorolanews.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "tech"
+   ],
+   "last": "2026-03-02",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "mouse.dev",
    "items": 1,
    "days": 1,
@@ -15116,6 +15131,21 @@
     "launches"
    ],
    "last": "2026-10-03",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "patrick-breyer.de",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "tech"
+   ],
+   "last": "2026-03-26",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -15964,6 +15994,21 @@
    "health": "unchecked"
   },
   {
+   "host": "rollingout.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "tech"
+   ],
+   "last": "2026-03-31",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "rotharia.com",
    "items": 1,
    "days": 1,
@@ -16136,6 +16181,21 @@
     "launches"
    ],
    "last": "2026-05-02",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "science.org",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "tech"
+   ],
+   "last": "2026-03-18",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -16541,6 +16601,21 @@
     "launches"
    ],
    "last": "2026-09-19",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "stepsecurity.io",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "tech"
+   ],
+   "last": "2026-03-31",
    "checked": 0,
    "ok": 0,
    "broken": 0,

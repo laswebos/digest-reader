@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-03-18",
+ "title": "Tech news digest — 18 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-18&topic=tech",
+ "source": "/data/tech/2026-03-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Marquis says 672,000 people had financial data stolen in a ransomware attack",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Marquis, a fintech that hundreds of banks use to analyze customer data, said at least 672,075 people had personal and financial information stolen in an August 2025 ransomware attack. The Plano, Texas, company began notifying victims. The stolen records included account details that could enable fraud. Source: [TechCrunch, 18 Mar](https://techcrunch.com/2026/03/18/marquis-says-over-672000-people-had-personal-and-financial-data-stolen-in-ransomware-attack/)."
+  },
+  {
+   "idx": 1,
+   "title": "FBI is buying location data to track US citizens, director confirms",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "FBI Director Kash Patel told lawmakers that the bureau has resumed buying Americans' data and location histories for investigations. It is the first time since 2023 that the FBI has confirmed such purchases. Senator Ron Wyden pressed Patel on the practice at the hearing. Source: [TechCrunch, 18 Mar](https://techcrunch.com/2026/03/18/fbi-is-buying-location-data-to-track-us-citizens-kash-patel-wyden/)."
+  },
+  {
+   "idx": 2,
+   "title": "arXiv will leave Cornell to become an independent nonprofit",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "arXiv, the preprint server started in 1991, will become an independent nonprofit on July 1 after more than two decades hosted by Cornell University. The site expects to post more than 300,000 preprints this year, and Cornell Tech dean Greg Morrisett said independence will help it raise money from a wider group of donors. Cornell and the Simons Foundation will support the new organization, which is searching for a CEO and a board. Source: [Science, 18 Mar](https://www.science.org/content/article/arxiv-pioneering-preprint-server-declares-independence-cornell)."
+  }
+ ]
+}

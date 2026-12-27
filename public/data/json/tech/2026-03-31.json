@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-03-31",
+ "title": "Tech news digest — 31 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-31&topic=tech",
+ "source": "/data/tech/2026-03-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Axios compromised on npm, malicious versions drop a RAT",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Attackers took over the npm account of Axios maintainer Jason Saayman and published versions 1.14.1 and 0.30.4 of the HTTP client with a hidden dependency called plain-crypto-js. The package ran a post-install script that fetched a remote access trojan for Windows, macOS and Linux. The bad versions were live for about three hours, and Axios has more than 100 million weekly downloads. Source: [StepSecurity, 31 Mar](https://www.stepsecurity.io/blog/axios-compromised-on-npm-malicious-versions-drop-remote-access-trojan)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenAI closes a funding round at an $852 billion valuation",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI said it closed a record funding round at a post-money valuation of $852 billion. The round totaled $122 billion of committed capital, up from the $110 billion first reported. It is the largest private fundraising round ever. Source: [CNBC, 31 Mar](https://www.cnbc.com/2026/03/31/openai-funding-round-ipo.html)."
+  },
+  {
+   "idx": 2,
+   "title": "Oracle cuts up to 30,000 jobs in its largest layoff",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Oracle began cutting thousands of jobs on Tuesday, as employees received termination emails early in the morning and lost access to company systems. Analysts at TD Cowen estimate the cuts could reach 20,000 to 30,000 people, about 18% of Oracle's workforce of 162,000. The reductions come as Oracle spends heavily on AI data centers for customers including OpenAI. Source: [Rolling Out, 31 Mar](https://rollingout.com/2026/03/31/oracle-slashes-30000-jobs-with-a-cold-6/)."
+  },
+  {
+   "idx": 3,
+   "title": "Mercor says it was hit by a cyberattack tied to the LiteLLM compromise",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "AI recruiting startup Mercor confirmed a security incident linked to the supply-chain attack on the open source LiteLLM project. Mercor said it was one of thousands of companies affected by the compromise. The company said it is investigating and has not said what data was accessed. Source: [TechCrunch, 31 Mar](https://techcrunch.com/2026/03/31/mercor-says-it-was-hit-by-cyberattack-tied-to-compromise-of-open-source-litellm-project/)."
+  }
+ ]
+}

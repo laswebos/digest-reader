@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-03-09",
+ "title": "Tech news digest — 9 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-09&topic=tech",
+ "source": "/data/tech/2026-03-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic sues the Defense Department over its supply-chain label",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Anthropic filed two lawsuits against the Department of Defense in California and Washington, D.C., challenging its supply-chain risk designation. The company had promised to fight the label in court. The suits argue that the Pentagon's action is unlawful and harms the AI lab's business. Source: [TechCrunch, 9 Mar](https://techcrunch.com/2026/03/09/anthropic-sues-defense-department-over-supply-chain-risk-designation/)."
+  },
+  {
+   "idx": 1,
+   "title": "Bluesky CEO Jay Graber steps down",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Jay Graber is leaving the CEO role at Bluesky and moving to chief innovation officer, the company said. She helped grow the X and Threads rival to 43 million users and led work on the AT Protocol. Toni Schneider, a former Automattic executive, takes over as CEO. Source: [TechCrunch, 9 Mar](https://techcrunch.com/2026/03/09/bluesky-ceo-jay-graber-steps-down/)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenAI buys Promptfoo to secure its AI agents",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI acquired Promptfoo, an AI security startup founded in 2024 to test and protect large language models from online attackers. Once the deal closes, Promptfoo's technology will go into OpenAI Frontier, the company's enterprise agent platform. OpenAI said the deal is meant to make agents safer for critical business work. Source: [TechCrunch, 9 Mar](https://techcrunch.com/2026/03/09/openai-acquires-promptfoo-to-secure-its-ai-agents/)."
+  }
+ ]
+}

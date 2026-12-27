@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-03-11",
+ "title": "Tech news digest — 11 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-11&topic=tech",
+ "source": "/data/tech/2026-03-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Pro-Iran group says it is behind the Stryker hack",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "An Iran-linked hacktivist group called Handala said it broke into the servers of medical tech giant Stryker and wiped systems worldwide. By Wednesday morning many of Stryker's global systems were down and some login pages showed a message from the hackers. The attack disrupted hospital and medical device operations. Source: [TechCrunch, 11 Mar](https://techcrunch.com/2026/03/11/stryker-hack-pro-iran-hacktivist-group-handala-says-it-is-behind-attack/)."
+  },
+  {
+   "idx": 1,
+   "title": "Hacker broke into the FBI and reached Epstein files, report says",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "A foreign hacker got into the FBI's New York field office in 2023 and reached files from the Jeffrey Epstein investigation, according to Reuters. The hacker used a server at the bureau's Child Exploitation Forensic Lab. The report is based on court documents and a source familiar with the breach. Source: [TechCrunch, 11 Mar](https://techcrunch.com/2026/03/11/hacker-broke-into-fbi-and-compromised-epstein-files-report-says/)."
+  },
+  {
+   "idx": 2,
+   "title": "Netflix may have paid $600 million for Ben Affleck's AI startup",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Netflix said last week it would buy InterPositive, an AI company co-founded by Ben Affleck that helps filmmakers edit footage. Bloomberg reports the price could reach $600 million, which would make it one of Netflix's largest deals. The previous high was about $700 million. Source: [TechCrunch, 11 Mar](https://techcrunch.com/2026/03/11/netflix-may-have-paid-600-million-for-ben-afflecks-ai-startup/)."
+  }
+ ]
+}

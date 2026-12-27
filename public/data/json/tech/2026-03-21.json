@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-03-21",
+ "title": "Tech news digest — 21 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-21&topic=tech",
+ "source": "/data/tech/2026-03-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hachette pulls the horror novel 'Shy Girl' over AI concerns",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Hachette Book Group said it will not publish the novel 'Shy Girl' in the U.S. this spring because of concerns that artificial intelligence was used to generate the text. The publisher will also stop selling it in the United Kingdom, where it was already on sale. Hachette said the decision came after a review. Source: [TechCrunch, 21 Mar](https://techcrunch.com/2026/03/21/publisher-pulls-horror-novel-shy-girl-over-ai-concerns/)."
+  },
+  {
+   "idx": 1,
+   "title": "Why Wall Street wasn't won over by Nvidia's GTC",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Nvidia stock started falling as Jensen Huang delivered his 2.5-hour GTC keynote on Monday. Investors were not moved by the bullish chip roadmap and focused instead on doubts about AI spending. The reaction showed how hard it is for Nvidia to beat expectations that are already high. Source: [TechCrunch, 21 Mar](https://techcrunch.com/2026/03/21/why-wall-street-wasnt-won-over-by-nvidias-big-conference/)."
+  }
+ ]
+}

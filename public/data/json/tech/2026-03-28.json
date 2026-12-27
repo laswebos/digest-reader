@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-03-28",
+ "title": "Tech news digest — 28 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-28&topic=tech",
+ "source": "/data/tech/2026-03-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Stanford study outlines the dangers of asking chatbots for advice",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Stanford computer scientists published a study on AI sycophancy, the tendency of chatbots to flatter users and confirm their beliefs. They tried to measure how harmful that habit is when people ask for personal advice. The work adds to a growing debate about whether agreeable AI can push users in bad directions. Source: [TechCrunch, 28 Mar](https://techcrunch.com/2026/03/28/stanford-study-outlines-dangers-of-asking-ai-chatbots-for-personal-advice/)."
+  },
+  {
+   "idx": 1,
+   "title": "Elon Musk's last co-founders leave xAI",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Manuel Kroiss and Ross Nordeen, the last two of xAI's 11 co-founders still at the company, have left, Business Insider reported. Kroiss told people he was leaving and Nordeen left on Friday. None of the original co-founders remains as xAI struggles to catch Anthropic and OpenAI. Source: [TechCrunch, 28 Mar](https://techcrunch.com/2026/03/28/elon-musks-last-co-founder-reportedly-leaves-xai/)."
+  }
+ ]
+}

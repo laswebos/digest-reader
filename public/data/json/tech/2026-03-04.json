@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-03-04",
+ "title": "Tech news digest — 4 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-04&topic=tech",
+ "source": "/data/tech/2026-03-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Google settles with Epic and drops Play Store fees to 20%",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Google settled its years-long antitrust fight with Epic Games and will lower Play Store commissions on in-app purchases to 20%. A further 5% applies if developers use their own billing system. The changes end a legal battle that began when Fortnite was removed from the store in 2020. Source: [TechCrunch, 4 Mar](https://techcrunch.com/2026/03/04/google-settles-with-epic-games-drops-its-play-store-commissions-to-20/)."
+  },
+  {
+   "idx": 1,
+   "title": "US and EU police shut down LeakBase",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "U.S. and European police seized the database of LeakBase, a forum used to trade stolen passwords and hacking tools. Authorities say the site had more than 142,000 members and over 215,000 messages since it started in 2021. Prosecutors called it one of the world's largest online forums for cybercriminals. Source: [TechCrunch, 4 Mar](https://techcrunch.com/2026/03/04/u-s-and-eu-police-shut-down-leakbase-a-site-accused-of-sharing-stolen-passwords-and-hacking-tools/)."
+  },
+  {
+   "idx": 2,
+   "title": "Apple's $599 MacBook Neo takes aim at the Chromebook",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Apple unveiled the MacBook Neo, an entry-level laptop starting at $599 for students and other light users. It is the first time Apple has aimed a laptop at the same buyers as Google's Chromebooks. The Neo comes in several colors and is built for web work, writing and simple tasks rather than heavy production. Source: [TechCrunch, 4 Mar](https://techcrunch.com/2026/03/04/meet-the-macbook-neo-apples-colorful-answer-to-the-chromebook-starting-at-599/)."
+  }
+ ]
+}

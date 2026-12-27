@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-03-13",
+ "title": "Tech news digest — 13 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-13&topic=tech",
+ "source": "/data/tech/2026-03-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Apple cuts App Store commission in China to 25%",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Apple lowered its App Store commission in China to 25% from 30% after talks with the Chinese regulator. The rate covers paid apps and in-app purchases, while auto-renewal subscriptions drop from 15% to 12%. Apple made the change quietly on Thursday. Source: [TechCrunch, 13 Mar](https://techcrunch.com/2026/03/13/apple-drops-commission-rates-in-china-25-percent/)."
+  },
+  {
+   "idx": 1,
+   "title": "'Not built right the first time': Musk's xAI starts over again",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Only two of xAI's 11 original co-founders remain as the company rebuilds its team to compete with Anthropic and OpenAI. Musk says the overhaul is by design, telling staff that xAI was not built right the first time. The departures have left the lab with a thin bench of founders. Source: [TechCrunch, 13 Mar](https://techcrunch.com/2026/03/13/not-built-right-the-first-time-musks-xai-is-starting-over-again-again/)."
+  }
+ ]
+}

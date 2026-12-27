@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-03-30",
+ "title": "Tech news digest — 30 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-30&topic=tech",
+ "source": "/data/tech/2026-03-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Meta tests a premium subscription on Instagram",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Meta began testing Instagram Plus in a few countries, a paid tier with exclusive features. The company confirmed the test and said it comes two months after it first said it would try subscriptions on Instagram. Meta has been looking for new paid products beyond advertising. Source: [TechCrunch, 30 Mar](https://techcrunch.com/2026/03/30/meta-starts-testing-a-premium-subscription-on-instagram/)."
+  },
+  {
+   "idx": 1,
+   "title": "AI chip startup Rebellions raises $400M at a $2.3B valuation",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "South Korean chip startup Rebellions raised another $400 million before a planned IPO later this year, at a $2.3 billion valuation. The round was led by Mirae Asset Financial Group and the Korea National Growth Fund. It follows a Series C in November and will fund the company's next AI accelerators. Source: [TechCrunch, 30 Mar](https://techcrunch.com/2026/03/30/ai-chip-startup-rebellions-raises-400-million-at-2-3b-valuation-in-pre-ipo-round/)."
+  },
+  {
+   "idx": 2,
+   "title": "Mistral AI raises $830 million in debt for a data center near Paris",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "French AI lab Mistral AI raised $830 million in debt to build a data center in Bruyères-le-Châtel near Paris, equipped with Nvidia chips. Mistral first announced the project last year and CEO Arthur Mensch said the company would explore financing options. The company plans to finish the site and bring it online. Source: [TechCrunch, 30 Mar](https://techcrunch.com/2026/03/30/mistral-ai-raises-830m-in-debt-to-set-up-a-data-center-near-paris/)."
+  }
+ ]
+}

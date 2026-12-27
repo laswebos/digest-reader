@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-03-24",
+ "title": "Tech news digest — 24 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-24&topic=tech",
+ "source": "/data/tech/2026-03-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Arm releases its first in-house chip in 35 years",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Arm Holdings, which has licensed chip designs to Apple, Nvidia and others for decades, unveiled its first own production chip. The Arm AGI CPU, announced at an event in San Francisco, is built for running AI workloads in data centers. The move puts Arm in competition with some of its own customers. Source: [TechCrunch, 24 Mar](https://techcrunch.com/2026/03/24/arm-is-releasing-its-first-in-house-chip-in-its-35-year-history/)."
+  },
+  {
+   "idx": 1,
+   "title": "FCC bans imports of new overseas-made consumer routers",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The FCC ordered a ban on importing new consumer-grade routers manufactured in foreign countries, citing security risks. The order was published late Monday. It targets new models rather than routers already on sale. Source: [TechCrunch, 24 Mar](https://techcrunch.com/2026/03/24/fcc-bans-import-of-new-consumer-routers-made-overseas-citing-security-risks/)."
+  },
+  {
+   "idx": 2,
+   "title": "Crunchyroll confirms a data breach",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Anime streaming service Crunchyroll confirmed a breach involving customer service ticket information after a hacker claimed access to user data and internal systems. The company said the incident happened through a third-party vendor. Sony bought Crunchyroll from AT&T in 2021. Source: [TechCrunch, 24 Mar](https://techcrunch.com/2026/03/24/crunchyroll-confirms-data-breach-after-hacker-claims-unauthorized-access/)."
+  },
+  {
+   "idx": 3,
+   "title": "OpenAI's Sora app is shutting down",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI said it is shutting down Sora, the TikTok-like video app it launched six months ago. The company gave no reason and did not say when the app will close. Sora began as an invite-only app and drew criticism over the volume of AI video it produced. Source: [TechCrunch, 24 Mar](https://techcrunch.com/2026/03/24/openais-sora-was-the-creepiest-app-on-your-phone-now-its-shutting-down/)."
+  }
+ ]
+}

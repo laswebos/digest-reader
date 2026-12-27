@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-03-22",
+ "title": "Tech news digest — 22 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-22&topic=tech",
+ "source": "/data/tech/2026-03-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Elon Musk unveils chip manufacturing plans for Tesla and SpaceX",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Elon Musk outlined plans for a joint chip facility, which he calls 'Terafab', between Tesla and SpaceX. Bloomberg reported that Musk shared the plan on Saturday night at an event in Austin, with a photo suggesting the plant would be built near Tesla's headquarters and gigafactory. Musk said he is pursuing the project because current chip suppliers cannot meet his companies' needs. Source: [TechCrunch, 22 Mar](https://techcrunch.com/2026/03/22/elon-musk-unveils-chip-manufacturing-plans-for-spacex-and-tesla/)."
+  },
+  {
+   "idx": 1,
+   "title": "Cursor admits its new coding model was built on Moonshot AI's Kimi",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Cursor launched Composer 2 this week and described it as offering frontier-level coding intelligence. A user on X then claimed the model was just Moonshot AI's Kimi 2.5 with added reinforcement learning, and Cursor acknowledged the base model. The admission raised questions about how Cursor labels its in-house models. Source: [TechCrunch, 22 Mar](https://techcrunch.com/2026/03/22/cursor-admits-its-new-coding-model-was-built-on-top-of-moonshot-ais-kimi/)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-03-20",
+ "title": "Tech news digest — 20 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-20&topic=tech",
+ "source": "/data/tech/2026-03-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Jury says Musk misled Twitter investors while trying to exit the deal",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "A California civil jury found that Elon Musk intentionally misled Twitter investors in 2022 when he tried to back out of his $44 billion purchase of the company. Musk had tweeted that Twitter had too many bots, which he used as a reason to walk away. The verdict is a win for investors who said his statements hid his true motives. Source: [TechCrunch, 20 Mar](https://techcrunch.com/2026/03/20/elon-musk-misled-twitter-investors-while-trying-to-get-out-of-acquisition-jury-says/)."
+  },
+  {
+   "idx": 1,
+   "title": "US accuses Iran's government of running the Handala hacking group",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Justice Department said Iran's government operates Handala, the hacktivist group that claimed the destructive attack on Stryker. The announcement came in a press release on Thursday. It ties Tehran directly to the group for the first time. Source: [TechCrunch, 20 Mar](https://techcrunch.com/2026/03/20/u-s-accuses-irans-government-of-operating-hacktivist-group-that-hacked-stryker/)."
+  },
+  {
+   "idx": 2,
+   "title": "Trump's AI framework targets state laws and shifts child-safety duties",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The White House laid out a legislative framework for a single national AI policy that would preempt state AI laws. It also shifts much of the burden for protecting children online to parents. The plan could undercut a wave of state rules on AI. Source: [TechCrunch, 20 Mar](https://techcrunch.com/2026/03/20/trumps-ai-framework-targets-state-laws-shifts-child-safety-burden-to-parents/)."
+  }
+ ]
+}

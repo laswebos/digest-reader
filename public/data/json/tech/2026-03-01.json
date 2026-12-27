@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-03-01",
+ "title": "Tech news digest — 1 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-01&topic=tech",
+ "source": "/data/tech/2026-03-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic's Claude takes the top free spot in the U.S. App Store",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Claude overtook ChatGPT to reach No. 1 among free apps in Apple's U.S. App Store on Saturday evening and still held the spot on Sunday morning. Sensor Tower data showed Claude outside the top 100 at the end of January. The jump followed the public fight between Anthropic and the Pentagon over how its models can be used. Source: [TechCrunch, 1 Mar](https://techcrunch.com/2026/03/01/anthropics-claude-rises-to-no-2-in-the-app-store-following-pentagon-dispute/)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenAI shares more detail on its agreement with the Pentagon",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "OpenAI revealed more about its deal with the Department of Defense after CEO Sam Altman said the agreement was rushed and that the optics did not look good. The post came after Anthropic's talks with the Pentagon failed and President Trump told federal agencies to stop using Anthropic tools after a six-month transition. Source: [TechCrunch, 1 Mar](https://techcrunch.com/2026/03/01/openai-shares-more-details-about-its-agreement-with-the-pentagon/)."
+  },
+  {
+   "idx": 2,
+   "title": "Honor's Magic V6 foldable packs a 6,600 mAh battery",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Honor launched the Magic V6 foldable ahead of MWC in Barcelona with a 6,600 mAh battery and a new hinge. The battery is a step up from 5,820 mAh in the Magic V5. The phone measures 4 mm unfolded and 8.75 mm folded. Source: [TechCrunch, 1 Mar](https://techcrunch.com/2026/03/01/honor-launches-its-new-slim-foldable-magic-v6-with-a-6600-mah-battery/)."
+  }
+ ]
+}
