@@ -1,0 +1,69 @@
+{
+ "topic": "launches",
+ "date": "2026-04-04",
+ "title": "Startups and product launches digest — 4 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-04&topic=launches",
+ "source": "/data/launches/2026-04-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Sleek Analytics shows who is on a site in real time",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Sleek Analytics shows who is on a website in real time after the user pastes one line of code. The launch promises no setup work and no cookie banners, just clean visitor data. Launch: [Product Hunt](https://www.producthunt.com/products/sleek-analytics). Maker: [getsleek.io](https://getsleek.io). Source: [Product Hunt, 4 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/4)."
+  },
+  {
+   "idx": 1,
+   "title": "Surf Social Websites weaves social feeds into one magazine-style app",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Surf is Flipboard's new social magazine app. It weaves Mastodon, Threads, Bluesky, RSS feeds, podcasts and YouTube into one feed. Launch: [Product Hunt](https://www.producthunt.com/products/flipboard-surf). Maker: [about.surf.social](https://about.surf.social). Source: [Product Hunt, 4 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/4)."
+  },
+  {
+   "idx": 2,
+   "title": "Mercury Edit 2 brings Inception Labs' diffusion model to next-edit prediction",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Mercury Edit 2 brings Inception Labs' diffusion language model to next-edit prediction for coding. The maker says it is up to 10 times faster than autoregressive models, with similar or better quality on coding tasks. Launch: [Product Hunt](https://www.producthunt.com/products/mercury-412). Maker: [www.inceptionlabs.ai](https://www.inceptionlabs.ai). Source: [Product Hunt, 4 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/4)."
+  },
+  {
+   "idx": 3,
+   "title": "Donut Browser is an open-source anti-detect browser with unlimited profiles",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Donut Browser is an open-source anti-detect browser. It creates unlimited local profiles with unique fingerprints, proxy support and full browser automation. Launch: [Product Hunt](https://www.producthunt.com/products/donut-browser). Maker: [donutbrowser.com](https://donutbrowser.com). Source: [Product Hunt, 4 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/4)."
+  },
+  {
+   "idx": 4,
+   "title": "OpenRouter Model Fusion runs several models and fuses the best answer",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Model Fusion is a public experiment from OpenRouter Labs. It runs a prompt through several models and asks a judge model to fuse the best parts into one answer. Launch: [Product Hunt](https://www.producthunt.com/products/openrouter). Maker: [openrouter.ai/labs/fusion](https://openrouter.ai/labs/fusion). Source: [Product Hunt, 4 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/4)."
+  },
+  {
+   "idx": 5,
+   "title": "Open Claude in Chrome is a reverse-engineered build of Claude's browser tool",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Open Claude in Chrome is a reverse-engineered build of Claude's browser tool. It keeps the same 18 tools without the blocklist, works in any Chromium browser and has open source code. Launch: [Product Hunt](https://www.producthunt.com/products/open-claude-in-chrome). Maker: [github.com/noemica-io/open-claude-in-chrome](https://github.com/noemica-io/open-claude-in-chrome). Source: [Product Hunt, 4 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/4)."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "topic": "launches",
+ "date": "2026-04-11",
+ "title": "Startups and product launches digest — 11 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-11&topic=launches",
+ "source": "/data/launches/2026-04-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude for Word brings Claude into the Microsoft Word workflow",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Claude for Word brings Claude into the Microsoft Word workflow. The launch comes from Anthropic and targets people who write documents in Word. Launch: [Product Hunt](https://www.producthunt.com/products/claude). Maker: [www.anthropic.com/claude](https://www.anthropic.com/claude). Source: [Product Hunt, 11 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/11)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code ultraplan plans a codebase in a cloud session",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The /ultraplan command moves implementation planning from the terminal to a cloud session. Users can annotate, revise and approve the plan before Claude Code runs it. Launch: [Product Hunt](https://www.producthunt.com/products/claude-code-ultraplan). Maker: [code.claude.com/docs/en/ultraplan](https://code.claude.com/docs/en/ultraplan). Source: [Product Hunt, 11 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/11)."
+  },
+  {
+   "idx": 2,
+   "title": "LaReview turns a pull request into a structured review plan",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "LaReview turns a GitHub pull request or unified diff into a structured review plan. Reviewers work through intent, tasks and relevant hunks in order, locally, with their own GitHub CLI and AI agent. Launch: [Product Hunt](https://www.producthunt.com/products/lareview). Maker: [lareview.dev](https://lareview.dev). Source: [Product Hunt, 11 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/11)."
+  },
+  {
+   "idx": 3,
+   "title": "Clicky is an AI buddy that sits next to the cursor on Mac",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Clicky is a free macOS AI buddy that sits next to the cursor. It sees the screen, listens to voice, gives step-by-step help and its code is open source. Launch: [Product Hunt](https://www.producthunt.com/products/clicky-2). Maker: [github.com/farzaa/clicky](https://github.com/farzaa/clicky). Source: [Product Hunt, 11 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/11)."
+  },
+  {
+   "idx": 4,
+   "title": "aperture verifies that job candidates are real people",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Aperture is a hiring platform that checks that candidates are real people. It runs identity checks, biometric authentication, adaptive interviews and background verification alongside an applicant tracking system. Launch: [Product Hunt](https://www.producthunt.com/products/aperture-4). Maker: [aperturehq.ai](https://aperturehq.ai). Source: [Product Hunt, 11 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/11)."
+  },
+  {
+   "idx": 5,
+   "title": "Voicr for Mac dictates, fixes and translates text from the menu bar",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Voicr is a 3 MB menu bar app that turns speech into polished text. It also translates across 27 languages and lets users capture ideas as notes before they disappear. Launch: [Product Hunt](https://www.producthunt.com/products/voicr-for-mac). Maker: [voicr.pro](https://voicr.pro). Source: [Product Hunt, 11 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/11)."
+  }
+ ]
+}

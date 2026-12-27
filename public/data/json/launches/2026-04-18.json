@@ -1,0 +1,79 @@
+{
+ "topic": "launches",
+ "date": "2026-04-18",
+ "title": "Startups and product launches digest — 18 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-18&topic=launches",
+ "source": "/data/launches/2026-04-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Design makes prototypes, slides and one-pagers by talking to Claude",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Claude Design makes prototypes, slides and one-pagers from a conversation with Claude. The launch comes from Anthropic Labs. Launch: [Product Hunt](https://www.producthunt.com/products/claude). Maker: [claude.com/product/claude-duet](https://claude.com/product/claude-duet). Source: [Product Hunt, 18 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/18)."
+  },
+  {
+   "idx": 1,
+   "title": "CraftBot is a self-hosted proactive AI assistant that lives locally",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "CraftBot is a self-hosted proactive AI assistant that lives on the user's machine. It interprets tasks, plans actions and runs them with MCPs, skills and app integrations, and its agent harness is under the MIT licence. Launch: [Product Hunt](https://www.producthunt.com/products/craftbot). Maker: [github.com/CraftOS-dev/CraftBot](https://github.com/CraftOS-dev/CraftBot). Source: [Product Hunt, 18 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/18)."
+  },
+  {
+   "idx": 2,
+   "title": "Cloudflare scans whether a site is ready for AI agents",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Cloudflare's Agent-Ready Scanner checks a website for AI compatibility. It looks at robots.txt, MCP, OAuth and agent protocols, then shows gaps that block AI agents from browsing, interacting and buying. Launch: [Product Hunt](https://www.producthunt.com/products/is-your-site-agent-ready). Maker: [isitagentready.com](https://isitagentready.com). Source: [Product Hunt, 18 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/18)."
+  },
+  {
+   "idx": 3,
+   "title": "ChatGPT Shopping adds visual comparisons and buyer guides",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "ChatGPT shopping now runs on the Agentic Commerce Protocol. OpenAI added visual comparisons, image search and personal buyer guides, free for all users, with Target, Walmart, Sephora and Shopify in the network. Launch: [Product Hunt](https://www.producthunt.com/products/chatgpt-shopping). Maker: [openai.com/index/powering-product-discovery-in-chatgpt](https://openai.com/index/powering-product-discovery-in-chatgpt). Source: [Product Hunt, 18 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/18)."
+  },
+  {
+   "idx": 4,
+   "title": "React Email 6.0 by Resend embeds an email editor in your app",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "React Email 6.0 is an open-source email editor that developers can embed in their own app. The release also adds a new collection of templates. Launch: [Product Hunt](https://www.producthunt.com/products/react-email-6-0-resend). Maker: [resend.com/blog/react-email-6](https://resend.com/blog/react-email-6). Source: [Product Hunt, 18 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/18)."
+  },
+  {
+   "idx": 5,
+   "title": "Claude Code Rendering removes flicker and adds mouse support",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Claude Code's new opt-in renderer virtualises the viewport and removes flicker. It adds mouse events and keeps memory flat in long sessions for users in VS Code, tmux or iTerm2. Launch: [Product Hunt](https://www.producthunt.com/products/claude-code-no_flicker-mode). Maker: [code.claude.com/docs/en/fullscreen](https://code.claude.com/docs/en/fullscreen). Source: [Product Hunt, 18 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/18)."
+  },
+  {
+   "idx": 6,
+   "title": "Android CLI builds Android apps from the terminal with any agent",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Android CLI is an agent-first toolkit for building Android apps from the terminal. It combines CLI commands, modular skills and a live knowledge base to guide AI agents, with setup, testing and deployment in one flow. Launch: [Product Hunt](https://www.producthunt.com/products/android-cli). Maker: [android-developers.googleblog.com/2026/04/build-android-apps-3x-faster-using-any-agent.html](https://android-developers.googleblog.com/2026/04/build-android-apps-3x-faster-using-any-agent.html). Source: [Product Hunt, 18 Apr](https://www.producthunt.com/leaderboard/daily/2026/4/18)."
+  }
+ ]
+}
