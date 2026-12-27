@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-04-15",
+ "title": "AI coding digest — 15 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-15&topic=ai",
+ "source": "/data/ai/2026-04-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.110 adds /tui fullscreen and mobile push notifications",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The /tui fullscreen command switches to flicker-free rendering inside the same conversation, and Ctrl+O now only toggles the verbose transcript. A new push notification tool lets Claude message the user's phone when Remote Control is on. Source: [GitHub, 15 Apr](https://github.com/anthropics/claude-code/releases/tag/v2.1.110)."
+  },
+  {
+   "idx": 1,
+   "title": "Cursor adds canvases for interactive answers",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cursor agents can now answer with a live dashboard or interface built from tables, boxes, diagrams and charts. Canvases are saved in the workspace and can embed diffs and to-do lists, so users can reopen them with fresh data. Source: [Cursor, 15 Apr](https://cursor.com/changelog/04-15-26)."
+  },
+  {
+   "idx": 2,
+   "title": "Windsurf 2.0 adds an Agent Command Center and Devin inside the IDE",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Windsurf 2.0 shows every local and cloud agent session in one Kanban view and groups sessions, pull requests and files into task spaces. Devin can now be called from the editor and runs on its own cloud VM. Source: [Windsurf, 15 Apr](https://www.windsurf.com/blog/windsurf-2-0)."
+  },
+  {
+   "idx": 3,
+   "title": "Comment and Control prompt injection leaks keys from three coding agents",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Aonan Guan and Johns Hopkins researchers showed that a crafted pull request title or issue comment can make GitHub Actions agents print their API keys. The attack worked on Claude Code Security Review, Gemini CLI Action and GitHub Copilot Agent, and all three vendors paid bounties without issuing advisories. Source: [The Register, 15 Apr](https://www.theregister.com/security/2026/04/15/anthropic_google_microsoft_paid_ai_bug_bounties_quietly/5221934). Why it matters: Untrusted PR text can turn an AI reviewer into a credential leak."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-04-27",
+ "title": "AI coding digest — 27 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-27&topic=ai",
+ "source": "/data/ai/2026-04-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.121 adds alwaysLoad MCP servers and plugin prune",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "MCP servers marked alwaysLoad skip tool-search deferral so their tools are always visible. A new claude plugin prune command removes orphaned auto-installed dependencies, and /skills gets type-to-filter search. Source: [GitHub, 27 Apr](https://github.com/anthropics/claude-code/releases/tag/v2.1.121)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenClaw 2026.4.25 upgrades text-to-speech and adds Web Push",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Text-to-speech gains chat-level auto-TTS, per-agent overrides and six new providers, and the app becomes an installable PWA with Web Push. OpenTelemetry tracing is also added. Source: [GitHub, 27 Apr](https://github.com/openclaw/openclaw/releases/tag/v2026.4.25)."
+  },
+  {
+   "idx": 2,
+   "title": "Copilot code review will use GitHub Actions minutes from 1 June",
+   "section": "",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "GitHub announced that Copilot code review will consume Actions minutes from 1 June 2026, adding a metered cost to a feature many teams treated as free. Source: [GitHub, 27 Apr](https://github.blog/changelog/2026-04-27-github-copilot-code-review-will-start-consuming-github-actions-minutes-on-june-1-2026). Why it matters: Automated review now counts against the same Actions budget as CI."
+  },
+  {
+   "idx": 3,
+   "title": "Copilot cloud agent starts 20% faster with Actions custom images",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GitHub says the Copilot cloud agent now starts about 20% faster when an organization provides a custom Actions image preloaded with its tools. Source: [GitHub, 27 Apr](https://github.blog/changelog/2026-04-27-copilot-cloud-agent-starts-20-faster-with-actions-custom-images)."
+  }
+ ]
+}

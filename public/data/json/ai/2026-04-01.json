@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-04-01",
+ "title": "AI coding digest — 1 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-01&topic=ai",
+ "source": "/data/ai/2026-04-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.90 adds /powerup lessons",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release adds an interactive /powerup command that teaches Claude Code features with animated demos. It also adds an environment variable that keeps the plugin marketplace cache when a refresh fails. Source: [GitHub, 1 Apr](https://github.com/anthropics/claude-code/releases/tag/v2.1.90)."
+  },
+  {
+   "idx": 1,
+   "title": "Cline 3.77.0 adds Lazy Teammate Mode and chunked file reads",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The VS Code extension adds an experimental Lazy Teammate Mode toggle for slower, cheaper agent work. The read_file tool can now read files in chunks so the agent touches only the lines it needs. Source: [GitHub, 1 Apr](https://github.com/cline/cline/releases/tag/v3.77.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Copilot cloud agent plans and researches before it writes code",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GitHub renamed the Copilot coding agent to Copilot cloud agent and let it work on a branch without opening a pull request. It can now generate an implementation plan for review and search the codebase before making changes. Source: [GitHub, 1 Apr](https://github.blog/changelog/2026-04-01-research-plan-and-code-with-copilot-cloud-agent). Why it matters: Agents now show a plan before edits, so review starts earlier."
+  },
+  {
+   "idx": 3,
+   "title": "OpenClaw 2026.4.1 adds a chat-native /tasks board",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release puts background jobs behind a SQLite task ledger that users can open with /tasks in any session. It replaces the older lifecycle handling for scheduled and long-running work. Source: [GitHub, 1 Apr](https://github.com/openclaw/openclaw/releases/tag/v2026.4.1)."
+  }
+ ]
+}

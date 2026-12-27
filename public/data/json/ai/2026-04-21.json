@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-04-21",
+ "title": "AI coding digest — 21 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-21&topic=ai",
+ "source": "/data/ai/2026-04-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Lovable denies a data leak, then blames HackerOne for closed reports",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "A researcher said any free account could read other users' source code, database credentials and chat history on projects made before November 2025. Lovable first called it intentional behaviour, then said a February permissions change re-enabled public chats and that HackerOne closed the report without escalation. Source: [The Register, 21 Apr](https://www.theregister.com/2026/04/20/lovable_denies_data_leak/). Why it matters: Public project chats and credentials stayed readable until the report became public."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.117 opens forked subagents to external builds",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Setting CLAUDE_CODE_FORK_SUBAGENT=1 enables forked subagents that inherit the parent conversation's context. Agent frontmatter MCP servers now load for main-thread sessions too. Source: [GitHub, 21 Apr](https://github.com/anthropics/claude-code/releases/tag/v2.1.117)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenClaw 2026.4.20 tidies sessions and makes Kimi K2.6 the default",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release adds session-store maintenance caps, splits cron state files and changes the default Moonshot model to Kimi K2.6. It also tightens owner command checks and gateway security boundaries. Source: [GitHub, 21 Apr](https://github.com/openclaw/openclaw/releases/tag/v2026.4.20)."
+  }
+ ]
+}

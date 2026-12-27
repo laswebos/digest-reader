@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-04-10",
+ "title": "AI coding digest — 10 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-10&topic=ai",
+ "source": "/data/ai/2026-04-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.101 adds /team-onboarding and OS certificate trust",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The /team-onboarding command builds a ramp-up guide for a new teammate from local Claude Code usage. Enterprise TLS proxies now work by default because the client trusts the operating system CA store. Source: [GitHub, 10 Apr](https://github.com/anthropics/claude-code/releases/tag/v2.1.101). Why it matters: New team members get an onboarding guide without hand-written setup notes."
+  },
+  {
+   "idx": 1,
+   "title": "Codex CLI 0.119.0 moves Realtime voice to WebRTC by default",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Realtime voice sessions now use the v2 WebRTC path by default with a configurable transport and voice selection. The release also adds native terminal media support and app-server coverage. Source: [GitHub, 10 Apr](https://github.com/openai/codex/releases/tag/rust-v0.119.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Cline 3.78.0 shows a clear error when a spend limit is hit",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The extension adds a dedicated Spend Limit Reached screen for spend caps, replacing a generic failure. It also shows the real line ranges that read_file used in the chat view. Source: [GitHub, 10 Apr](https://github.com/cline/cline/releases/tag/v3.78.0)."
+  }
+ ]
+}

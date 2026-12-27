@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-04-25",
+ "title": "AI coding digest — 25 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-25&topic=ai",
+ "source": "/data/ai/2026-04-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenClaw 2026.4.24 adds Google Meet and DeepSeek V4",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google Meet joins OpenClaw as a bundled participant plugin with personal Google auth and Chrome or Twilio realtime sessions. The release also adds DeepSeek V4 support and realtime voice in the browser. Source: [GitHub, 25 Apr](https://github.com/openclaw/openclaw/releases/tag/v2026.4.24)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenCode v1.14.24 extends its experimental HTTP API",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release fixes DeepSeek reasoning content and interleaved model fallback. It adds experimental HTTP API endpoints for MCP status and file read and write. Source: [GitHub, 25 Apr](https://github.com/anomalyco/opencode/releases/tag/v1.14.24)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-04-04",
+ "title": "AI coding digest — 4 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-04&topic=ai",
+ "source": "/data/ai/2026-04-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic stops subscription use for OpenClaw and other third-party harnesses",
+   "section": "",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "From noon Pacific on 4 April, Claude subscribers could no longer use their plan limits through OpenClaw or other external harnesses. Such use now needs pay-as-you-go billing separate from the subscription. Source: [TechCrunch, 4 Apr](https://techcrunch.com/2026/04/04/anthropic-says-claude-code-subscribers-will-need-to-pay-extra-for-openclaw-support). Why it matters: OpenClaw users on a Claude plan must pay per token for the same work."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.92 adds a fail-closed remote settings refresh",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "A new forceRemoteSettingsRefresh policy setting blocks the command line from starting until remote managed settings are fetched fresh. If that fetch fails, the client exits instead of running with old policy. Source: [GitHub, 4 Apr](https://github.com/anthropics/claude-code/releases/tag/v2.1.92)."
+  },
+  {
+   "idx": 2,
+   "title": "Fake leaked Claude Code repos push Vidar infostealer",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Attackers used the accidental 31 March source-map leak as bait and published fake leaked Claude Code repositories on GitHub. Zscaler found the archive dropped a dropper that installed the Vidar infostealer and the GhostSocks proxy. Source: [BleepingComputer, 2 Apr](https://www.bleepingcomputer.com/news/security/claude-code-leak-used-to-push-infostealer-malware-on-github/)."
+  }
+ ]
+}

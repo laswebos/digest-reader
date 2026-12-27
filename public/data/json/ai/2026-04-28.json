@@ -1,0 +1,59 @@
+{
+ "topic": "ai",
+ "date": "2026-04-28",
+ "title": "AI coding digest — 28 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-28&topic=ai",
+ "source": "/data/ai/2026-04-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.122 adds Bedrock service tiers and PR lookup in /resume",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "A new ANTHROPIC_BEDROCK_SERVICE_TIER variable selects default, flex or priority on Bedrock. Pasting a pull request URL into the /resume search box finds the session that created it. Source: [GitHub, 28 Apr](https://github.com/anthropics/claude-code/releases/tag/v2.1.122)."
+  },
+  {
+   "idx": 1,
+   "title": "Gemini CLI 0.40.0 adds local Gemma setup and bundles ripgrep",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "A new gemini gemma command streamlines running a local Gemma model, and ripgrep is bundled into the standalone binary for offline search. The release also fixes two security issues, including a workspace .env that could override IDE stdio. Source: [GitHub, 28 Apr](https://github.com/google-gemini/gemini-cli/releases/tag/v0.40.0)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenClaw 2026.4.26 adds openclaw migrate and Cerebras",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "A new openclaw migrate command helps move existing setup, and Cerebras joins the bundled providers. Matrix gains encryption settings in this release. Source: [GitHub, 28 Apr](https://github.com/openclaw/openclaw/releases/tag/v2026.4.26)."
+  },
+  {
+   "idx": 3,
+   "title": "Qwen Code 0.15.4 adds background-agent UI and OpenRouter auth",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Background agents get a status pill and a combined dialog, and the model can stop or message them. A managed background shell pool appears behind /tasks, and OpenRouter authentication is added. Source: [GitHub, 28 Apr](https://github.com/QwenLM/qwen-code/releases/tag/v0.15.4)."
+  },
+  {
+   "idx": 4,
+   "title": "Red Hat engineer releases Tank OS for safer OpenClaw deployments",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Red Hat principal engineer Sally O'Malley published Tank OS as an open-source tool to deploy and manage OpenClaw agents more safely. She described it as a weekend project meant for wider use. Source: [TechCrunch, 28 Apr](https://techcrunch.com/2026/04/28/red-hats-openclaw-maintainer-just-made-enterprise-claw-deployments-a-lot-safer)."
+  }
+ ]
+}

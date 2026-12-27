@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-04-02",
+ "title": "AI coding digest — 2 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-02&topic=ai",
+ "source": "/data/ai/2026-04-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.91 lets plugins ship executables and caps skill shell use",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Plugins can now ship executables in a bin directory, and a new disableSkillShellExecution setting turns off inline shell in skills. MCP tool results can pass up to 500K characters without truncation, and failed transcript writes no longer lose session history. Source: [GitHub, 2 Apr](https://github.com/anthropics/claude-code/releases/tag/v2.1.91)."
+  },
+  {
+   "idx": 1,
+   "title": "Codex adds pay-as-you-go seats and cuts ChatGPT Business to $20",
+   "section": "",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Teams on ChatGPT Business and Enterprise can add Codex-only seats billed by token use with no fixed seat fee or rate limits. OpenAI also lowered the annual price of a ChatGPT Business seat from $25 to $20. Source: [OpenAI, 2 Apr](https://openai.com/index/codex-flexible-pricing-for-teams). Why it matters: Small teams can pilot Codex without buying full ChatGPT seats."
+  },
+  {
+   "idx": 2,
+   "title": "Kilo Code ships its rebuilt VS Code extension to all users",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The new default extension is built on the open-source OpenCode server, a core that is not tied to one editor. It left pre-release after a few weeks of testing with early users. Source: [Kilo, 2 Apr](https://blog.kilo.ai/p/new-kilo-for-vs-code-is-live)."
+  },
+  {
+   "idx": 3,
+   "title": "Cursor 3 rebuilds the editor around parallel agents",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cursor 3 replaces the chat pane with an Agents Window that runs local, worktree and cloud agents side by side. The release, codenamed Glass, adds a Design Mode where users click and draw on a visual layer to steer the agent. Source: [SiliconANGLE, 2 Apr](https://siliconangle.com/2026/04/02/cursor-refreshes-vibe-coding-platform-focus-ai-agents/)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-04-17",
+ "title": "AI coding digest — 17 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-17&topic=ai",
+ "source": "/data/ai/2026-04-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.113 moves the CLI to a native binary",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The command line now spawns a native Claude Code binary through a per-platform optional dependency instead of running the bundled JavaScript. It also adds a sandbox.network.deniedDomains setting to block chosen hosts. Source: [GitHub, 17 Apr](https://github.com/anthropics/claude-code/releases/tag/v2.1.113)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-04-09",
+ "title": "AI coding digest — 9 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-09&topic=ai",
+ "source": "/data/ai/2026-04-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.98 adds a Vertex AI setup wizard and a Monitor tool",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "A new setup-vertex flow guides users through Google Cloud login, project and region from the login screen. The release also adds a Monitor tool that streams events from background scripts and several Bash permission fixes. Source: [GitHub, 9 Apr](https://github.com/anthropics/claude-code/releases/tag/v2.1.98)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-04-26",
+ "title": "AI coding digest — 26 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-26&topic=ai",
+ "source": "/data/ai/2026-04-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Qwen Code 0.15.3 adds conversation rewind and a Python SDK",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Double-ESC or the new /rewind command sends a conversation back to an earlier point. The release also ships a Python SDK, a /skills command and a Traditional Chinese interface. Source: [GitHub, 26 Apr](https://github.com/QwenLM/qwen-code/releases/tag/v0.15.3)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-04-12",
+ "title": "AI coding digest — 12 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-12&topic=ai",
+ "source": "/data/ai/2026-04-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex app 26.410 adds command-menu file search and terminal tabs",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The macOS app update adds Cmd+P routing into workspace file search and rich previews for images, PDFs and Markdown in the sidebar. Each thread can now have its own terminal tabs, and a selected-text Ask Codex overlay is added. Source: [OpenAI Developers, 12 Apr](https://developers.openai.com/codex/changelog#2026-04-12-app)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-04-19",
+ "title": "AI coding digest — 19 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-19&topic=ai",
+ "source": "/data/ai/2026-04-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenCode v1.14.17 adds summarized thinking for Opus 4.7 on Bedrock",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release supports Anthropic Bedrock Opus 4.7 in summarized mode and passes OTEL resource attributes. It also fixes plugin reinstall on demand and Docker exec bit handling. Source: [GitHub, 19 Apr](https://github.com/anomalyco/opencode/releases/tag/v1.14.17)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenCode v1.14.18 restores the native ripgrep backend",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release brings back native ripgrep so file search and file listing work reliably after a regression. It also documents the --dangerously-skip-permissions flag. Source: [GitHub, 19 Apr](https://github.com/anomalyco/opencode/releases/tag/v1.14.18)."
+  }
+ ]
+}

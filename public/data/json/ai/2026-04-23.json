@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-04-23",
+ "title": "AI coding digest — 23 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-23&topic=ai",
+ "source": "/data/ai/2026-04-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.119 makes /config settings persist across projects",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Settings such as theme, editor mode and verbosity now save to ~/.claude/settings.json and follow project, local and policy precedence. A prUrlTemplate setting lets teams point to GitHub Enterprise, GitLab or Bitbucket pull requests. Source: [GitHub, 23 Apr](https://github.com/anthropics/claude-code/releases/tag/v2.1.119)."
+  },
+  {
+   "idx": 1,
+   "title": "Gemini CLI 0.39.0 adds a /memory inbox for extracted skills",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "A new /memory inbox command lets users review and patch skills that the agent extracted from earlier sessions. Plan Mode now asks for confirmation before it activates a skill. Source: [GitHub, 23 Apr](https://github.com/google-gemini/gemini-cli/releases/tag/v0.39.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Codex CLI 0.124.0 adds quick reasoning controls and Bedrock auth",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Alt+, lowers and Alt+. raises reasoning in the terminal interface, and a new amazon-bedrock provider uses AWS profiles. Hooks are now stable, configurable in config.toml and able to observe MCP tools. Source: [GitHub, 23 Apr](https://github.com/openai/codex/releases/tag/rust-v0.124.0)."
+  },
+  {
+   "idx": 3,
+   "title": "GitHub shows and steers agent sessions from issues and projects",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Issues now show a session pill for active and completed agent runs, and clicking one opens a side panel with logs and steering controls. Projects enable agent sessions by default for new and existing views. Source: [GitHub, 23 Apr](https://blog.github.com/changelog/2026-04-23-view-and-manage-agent-sessions-from-issues-and-projects)."
+  }
+ ]
+}

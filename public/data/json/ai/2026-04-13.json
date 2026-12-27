@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-04-13",
+ "title": "AI coding digest — 13 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-13&topic=ai",
+ "source": "/data/ai/2026-04-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.105 adds worktree switching and PreCompact hooks",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The EnterWorktree tool takes a path parameter so a session can switch into an existing worktree. PreCompact hooks now have a place in the session lifecycle, and the release carries 37 lines of notes. Source: [GitHub, 13 Apr](https://github.com/anthropics/claude-code/releases/tag/v2.1.105)."
+  },
+  {
+   "idx": 1,
+   "title": "GitHub adds a Fix with Copilot button for merge conflicts",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The button sends a conflicting pull request to the Copilot cloud agent, which resolves the conflict and checks the build and tests. Mentioning @copilot in a PR also lets the agent fix failing workflows or review comments. Source: [GitHub, 13 Apr](https://github.blog/changelog/2026-04-13-fix-merge-conflicts-in-three-clicks-with-copilot-cloud-agent)."
+  },
+  {
+   "idx": 2,
+   "title": "Copilot CLI sessions can be controlled from the web and mobile",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The copilot --remote preview streams a running command-line session to GitHub on the web or in the mobile app, with a link and QR code. Users can steer the session, edit plans and approve permissions from another device. Source: [GitHub, 13 Apr](https://blog.github.com/changelog/2026-04-13-remote-control-cli-sessions-on-web-and-mobile-in-public-preview)."
+  },
+  {
+   "idx": 3,
+   "title": "OpenClaw 2026.4.12 adds Active Memory and an LM Studio provider",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "An optional Active Memory plugin runs a memory sub-agent before each reply so chats pull in past context without the user asking. The release also bundles LM Studio models and adds an exec-policy command. Source: [GitHub, 13 Apr](https://github.com/openclaw/openclaw/releases/tag/v2026.4.12)."
+  }
+ ]
+}

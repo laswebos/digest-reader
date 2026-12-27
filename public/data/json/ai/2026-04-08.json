@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-04-08",
+ "title": "AI coding digest — 8 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-08&topic=ai",
+ "source": "/data/ai/2026-04-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic explains the stable interfaces behind Managed Agents",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic's engineering post describes splitting an agent into a durable session log, a stateless harness and an isolated sandbox. The design lets harness code change without rebuilding the rest of the system. Source: [Anthropic, 8 Apr](https://www.anthropic.com/engineering/managed-agents)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.97 adds focus view and tightens Bash permissions",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "In no-flicker mode, Ctrl+O now toggles a focus view that shows the prompt, one-line tool summaries with diff stats and the final response. The release also tightens Bash permission checks. Source: [GitHub, 8 Apr](https://github.com/anthropics/claude-code/releases/tag/v2.1.97)."
+  },
+  {
+   "idx": 2,
+   "title": "Gemini CLI 0.37.0 adds sandbox lockdown and persistent browser sessions",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release locks down the sandbox, keeps browser sessions between runs and adds cross-platform notifications. It also ships new skills and several subagent improvements. Source: [GitHub, 8 Apr](https://github.com/google-gemini/gemini-cli/releases/tag/v0.37.0)."
+  },
+  {
+   "idx": 3,
+   "title": "Qwen Code 0.14.2 adds /plan mode and adaptive output limits",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "A new /plan command starts plan mode, and the model keeps thinking blocks across turns with idle cleanup. Output tokens now start at 8K and escalate to 64K on retry. Source: [GitHub, 8 Apr](https://github.com/QwenLM/qwen-code/releases/tag/v0.14.2)."
+  }
+ ]
+}

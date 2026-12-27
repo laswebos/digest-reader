@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T07:11:59.625Z",
+ "stamp": "2026-12-27T07:43:40.751Z",
  "generated": "2026-12-27",
  "topics": [
   "ai",
@@ -15,6 +15,96 @@
   "review"
  ],
  "days": {
+  "2026-04-01": [
+   "ai"
+  ],
+  "2026-04-02": [
+   "ai"
+  ],
+  "2026-04-03": [
+   "ai"
+  ],
+  "2026-04-04": [
+   "ai"
+  ],
+  "2026-04-05": [
+   "ai"
+  ],
+  "2026-04-06": [
+   "ai"
+  ],
+  "2026-04-07": [
+   "ai"
+  ],
+  "2026-04-08": [
+   "ai"
+  ],
+  "2026-04-09": [
+   "ai"
+  ],
+  "2026-04-10": [
+   "ai"
+  ],
+  "2026-04-11": [
+   "ai"
+  ],
+  "2026-04-12": [
+   "ai"
+  ],
+  "2026-04-13": [
+   "ai"
+  ],
+  "2026-04-14": [
+   "ai"
+  ],
+  "2026-04-15": [
+   "ai"
+  ],
+  "2026-04-16": [
+   "ai"
+  ],
+  "2026-04-17": [
+   "ai"
+  ],
+  "2026-04-18": [
+   "ai"
+  ],
+  "2026-04-19": [
+   "ai"
+  ],
+  "2026-04-20": [
+   "ai"
+  ],
+  "2026-04-21": [
+   "ai"
+  ],
+  "2026-04-22": [
+   "ai"
+  ],
+  "2026-04-23": [
+   "ai"
+  ],
+  "2026-04-24": [
+   "ai"
+  ],
+  "2026-04-25": [
+   "ai"
+  ],
+  "2026-04-26": [
+   "ai"
+  ],
+  "2026-04-27": [
+   "ai"
+  ],
+  "2026-04-28": [
+   "ai"
+  ],
+  "2026-04-29": [
+   "ai"
+  ],
+  "2026-04-30": [
+   "ai"
+  ],
   "2026-05-01": [
    "ai",
    "models",
@@ -2738,6 +2828,36 @@
   ]
  },
  "titles": {
+  "ai/2026-04-01": "AI coding digest — 1 Apr 2026",
+  "ai/2026-04-02": "AI coding digest — 2 Apr 2026",
+  "ai/2026-04-03": "AI coding digest — 3 Apr 2026",
+  "ai/2026-04-04": "AI coding digest — 4 Apr 2026",
+  "ai/2026-04-05": "AI coding digest — 5 Apr 2026",
+  "ai/2026-04-06": "AI coding digest — 6 Apr 2026",
+  "ai/2026-04-07": "AI coding digest — 7 Apr 2026",
+  "ai/2026-04-08": "AI coding digest — 8 Apr 2026",
+  "ai/2026-04-09": "AI coding digest — 9 Apr 2026",
+  "ai/2026-04-10": "AI coding digest — 10 Apr 2026",
+  "ai/2026-04-11": "AI coding digest — 11 Apr 2026",
+  "ai/2026-04-12": "AI coding digest — 12 Apr 2026",
+  "ai/2026-04-13": "AI coding digest — 13 Apr 2026",
+  "ai/2026-04-14": "AI coding digest — 14 Apr 2026",
+  "ai/2026-04-15": "AI coding digest — 15 Apr 2026",
+  "ai/2026-04-16": "AI coding digest — 16 Apr 2026",
+  "ai/2026-04-17": "AI coding digest — 17 Apr 2026",
+  "ai/2026-04-18": "AI coding digest — 18 Apr 2026",
+  "ai/2026-04-19": "AI coding digest — 19 Apr 2026",
+  "ai/2026-04-20": "AI coding digest — 20 Apr 2026",
+  "ai/2026-04-21": "AI coding digest — 21 Apr 2026",
+  "ai/2026-04-22": "AI coding digest — 22 Apr 2026",
+  "ai/2026-04-23": "AI coding digest — 23 Apr 2026",
+  "ai/2026-04-24": "AI coding digest — 24 Apr 2026",
+  "ai/2026-04-25": "AI coding digest — 25 Apr 2026",
+  "ai/2026-04-26": "AI coding digest — 26 Apr 2026",
+  "ai/2026-04-27": "AI coding digest — 27 Apr 2026",
+  "ai/2026-04-28": "AI coding digest — 28 Apr 2026",
+  "ai/2026-04-29": "AI coding digest — 29 Apr 2026",
+  "ai/2026-04-30": "AI coding digest — 30 Apr 2026",
   "ai/2026-05-01": "AI coding digest — 1 May 2026",
   "ai/2026-05-02": "AI coding digest — 2 May 2026",
   "ai/2026-05-03": "AI coding digest — 3 May 2026",

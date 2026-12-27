@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-04-29",
+ "title": "AI coding digest — 29 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-29&topic=ai",
+ "source": "/data/ai/2026-04-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.123 fixes an OAuth 401 retry loop",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The patch stops CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1 from sending OAuth sign-in into a 401 retry loop. It carries one fix. Source: [GitHub, 29 Apr](https://github.com/anthropics/claude-code/releases/tag/v2.1.123)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenClaw 2026.4.27 adds Codex Computer Use setup and DeepInfra",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Setup for Codex Computer Use ships with status and install commands and fail-closed MCP checks. DeepInfra joins as a bundled provider, and Tencent Yuanbao and QQBot channels are added. Source: [GitHub, 29 Apr](https://github.com/openclaw/openclaw/releases/tag/v2026.4.27)."
+  },
+  {
+   "idx": 2,
+   "title": "Qwen Code 0.15.5 lets task stop end background shells",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Background shells can now be stopped with the taskstop tool and appear in the combined Background tasks dialog. MCP configuration is available from the command line. Source: [GitHub, 29 Apr](https://github.com/QwenLM/qwen-code/releases/tag/v0.15.5)."
+  }
+ ]
+}

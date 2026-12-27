@@ -1,0 +1,59 @@
+{
+ "topic": "ai",
+ "date": "2026-04-24",
+ "title": "AI coding digest — 24 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-24&topic=ai",
+ "source": "/data/ai/2026-04-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.120 adds custom themes and session recaps",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release adds custom colour themes that can be built and shipped in plugins and auto session recaps when returning to a terminal. It also refreshes Claude Code on the web. Source: [GitHub, 24 Apr](https://github.com/anthropics/claude-code/releases/tag/v2.1.120)."
+  },
+  {
+   "idx": 1,
+   "title": "Codex CLI 0.125.0 adds Unix socket transport for app-server",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "App-server integrations gain Unix socket transport, pagination-friendly resume and fork, and sticky environments. Remote thread config and store plumbing are included. Source: [GitHub, 24 Apr](https://github.com/openai/codex/releases/tag/rust-v0.125.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Cline 3.81.0 adds GPT-5.5 support for Codex subscriptions",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cline users on an OpenAI Codex subscription can select GPT-5.5. The release also removes hardcoded What's New fallback items from the webview. Source: [GitHub, 24 Apr](https://github.com/cline/cline/releases/tag/v3.81.0)."
+  },
+  {
+   "idx": 3,
+   "title": "Qwen Code 0.15.2 adds auto-titled sessions and MCP web search",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Sessions are titled automatically by a fast model, /rename --auto does the same on demand, and a new /export command saves a session. Built-in web search is replaced by an MCP-based tool. Source: [GitHub, 24 Apr](https://github.com/QwenLM/qwen-code/releases/tag/v0.15.2)."
+  },
+  {
+   "idx": 4,
+   "title": "GPT-5.5 becomes generally available in GitHub Copilot",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GitHub made GPT-5.5 available in Copilot across its surfaces after the model launch. Source: [GitHub, 24 Apr](https://github.blog/changelog/2026-04-24-gpt-5-5-is-generally-available-for-github-copilot)."
+  }
+ ]
+}

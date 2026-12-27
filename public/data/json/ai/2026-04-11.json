@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-04-11",
+ "title": "AI coding digest — 11 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-11&topic=ai",
+ "source": "/data/ai/2026-04-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex CLI 0.120.0 streams background agent progress",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Realtime V2 can stream progress from a background agent while it still runs and queue follow-up messages until the current response ends. Source: [GitHub, 11 Apr](https://github.com/openai/codex/releases/tag/rust-v0.120.0)."
+  }
+ ]
+}

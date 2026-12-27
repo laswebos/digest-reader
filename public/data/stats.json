@@ -1,21 +1,21 @@
 {
- "stamp": "2026-12-27T07:11:59.625Z",
+ "stamp": "2026-12-27T07:43:40.751Z",
  "generated": "2026-12-27",
  "site": "https://digest-reader.freebuff.site",
  "days": {
-  "count": 241,
-  "first": "2026-05-01",
+  "count": 271,
+  "first": "2026-04-01",
   "last": "2026-12-27",
-  "daily": 241
+  "daily": 271
  },
- "files": 2239,
- "items": 9073,
- "digests": 2239,
+ "files": 2269,
+ "items": 9159,
+ "digests": 2269,
  "sections": 26,
  "categories": [
   {
    "name": "Releases",
-   "count": 1146
+   "count": 1218
   },
   {
    "name": "Business",
@@ -31,7 +31,7 @@
   },
   {
    "name": "Dev tools",
-   "count": 419
+   "count": 425
   },
   {
    "name": "Institutional",
@@ -71,7 +71,7 @@
   },
   {
    "name": "Breach",
-   "count": 169
+   "count": 173
   },
   {
    "name": "Funding",
@@ -107,7 +107,7 @@
   },
   {
    "name": "Price cut",
-   "count": 91
+   "count": 92
   },
   {
    "name": "Free tier",
@@ -134,12 +134,12 @@
    "count": 55
   },
   {
-   "name": "B2B",
+   "name": "Price rise",
    "count": 52
   },
   {
-   "name": "Price rise",
-   "count": 49
+   "name": "B2B",
+   "count": 52
   },
   {
    "name": "Consumer",
@@ -163,7 +163,7 @@
   },
   {
    "name": "Game changer",
-   "count": 8
+   "count": 9
   },
   {
    "name": "Unlock critical",
@@ -175,11 +175,11 @@
    "id": "ai",
    "label": "AI coding",
    "weekly": false,
-   "days": 222,
-   "items": 808,
-   "first": "2026-05-01",
+   "days": 251,
+   "items": 894,
+   "first": "2026-04-01",
    "last": "2026-12-27",
-   "md": 222
+   "md": 251
   },
   {
    "id": "models",
@@ -283,6 +283,156 @@
   }
  ],
  "byDay": [
+  {
+   "date": "2026-04-01",
+   "topics": 1,
+   "items": 4
+  },
+  {
+   "date": "2026-04-02",
+   "topics": 1,
+   "items": 4
+  },
+  {
+   "date": "2026-04-03",
+   "topics": 1,
+   "items": 4
+  },
+  {
+   "date": "2026-04-04",
+   "topics": 1,
+   "items": 3
+  },
+  {
+   "date": "2026-04-05",
+   "topics": 1,
+   "items": 0
+  },
+  {
+   "date": "2026-04-06",
+   "topics": 1,
+   "items": 3
+  },
+  {
+   "date": "2026-04-07",
+   "topics": 1,
+   "items": 1
+  },
+  {
+   "date": "2026-04-08",
+   "topics": 1,
+   "items": 4
+  },
+  {
+   "date": "2026-04-09",
+   "topics": 1,
+   "items": 1
+  },
+  {
+   "date": "2026-04-10",
+   "topics": 1,
+   "items": 3
+  },
+  {
+   "date": "2026-04-11",
+   "topics": 1,
+   "items": 1
+  },
+  {
+   "date": "2026-04-12",
+   "topics": 1,
+   "items": 1
+  },
+  {
+   "date": "2026-04-13",
+   "topics": 1,
+   "items": 4
+  },
+  {
+   "date": "2026-04-14",
+   "topics": 1,
+   "items": 4
+  },
+  {
+   "date": "2026-04-15",
+   "topics": 1,
+   "items": 4
+  },
+  {
+   "date": "2026-04-16",
+   "topics": 1,
+   "items": 4
+  },
+  {
+   "date": "2026-04-17",
+   "topics": 1,
+   "items": 1
+  },
+  {
+   "date": "2026-04-18",
+   "topics": 1,
+   "items": 1
+  },
+  {
+   "date": "2026-04-19",
+   "topics": 1,
+   "items": 2
+  },
+  {
+   "date": "2026-04-20",
+   "topics": 1,
+   "items": 2
+  },
+  {
+   "date": "2026-04-21",
+   "topics": 1,
+   "items": 3
+  },
+  {
+   "date": "2026-04-22",
+   "topics": 1,
+   "items": 4
+  },
+  {
+   "date": "2026-04-23",
+   "topics": 1,
+   "items": 4
+  },
+  {
+   "date": "2026-04-24",
+   "topics": 1,
+   "items": 5
+  },
+  {
+   "date": "2026-04-25",
+   "topics": 1,
+   "items": 2
+  },
+  {
+   "date": "2026-04-26",
+   "topics": 1,
+   "items": 1
+  },
+  {
+   "date": "2026-04-27",
+   "topics": 1,
+   "items": 4
+  },
+  {
+   "date": "2026-04-28",
+   "topics": 1,
+   "items": 5
+  },
+  {
+   "date": "2026-04-29",
+   "topics": 1,
+   "items": 3
+  },
+  {
+   "date": "2026-04-30",
+   "topics": 1,
+   "items": 4
+  },
   {
    "date": "2026-05-01",
    "topics": 9,
