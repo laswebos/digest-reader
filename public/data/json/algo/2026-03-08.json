@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-03-08",
+ "title": "Algo trading digest — 8 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-08&topic=algo",
+ "source": "/data/algo/2026-03-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Model prices slippage tolerance and rejection reputation in spot FX market making",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The paper builds an Avellaneda–Stoikov-style market-making model for over-the-counter spot FX, with size-dependent ladder quotes, Poisson trade arrivals and latency risk. Slippage tolerance is an explicit control, and an exponential moving average rejection score works as a reputation proxy that feeds back into client demand. The author derives the HJB problem over inventory and rejection score and an approximation that gives closed-form quotes and thresholds. Source: [arXiv, 8 Mar](https://arxiv.org/abs/2603.07752)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-03-20",
+ "title": "Algo trading digest — 20 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-20&topic=algo",
+ "source": "/data/algo/2026-03-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Neural hidden Markov model improves short-term order-flow forecasts",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The model combines a dilated convolutional network for tick-level patterns with a wavelet LSTM for slower dynamics, joined by a gate that depends on local volatility and trade intensity. A multi-head attention layer and a neural hidden Markov model with normalizing-flow emissions track latent regimes. On limit order book data it beats fixed-resolution baselines, with the largest gains in volatile periods. Source: [arXiv, 20 Mar](https://arxiv.org/abs/2603.20456)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > SEC suspends Cboe's new disruptive practices rule",
+   "section": "Quant",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The SEC suspended Cboe's new Rule 8.23 on disruptive practices and started proceedings to decide whether to approve it. The rule, filed in January and operative since 19 February, lists eleven kinds of non-bona fide order entry, including orders entered with intent to cancel before execution. Cboe flagged the suspension to members in a circular on 24 March. Source: [SEC, 20 Mar](https://www.sec.gov/files/rules/sro/cboe/2026/34-105061.pdf)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Beeks launches GPU servers in London and New York data centres",
+   "section": "Quant",
+   "cat": "Tools",
+   "cats": [
+    "Tools"
+   ],
+   "text": "Beeks Group launched Theia, a GPU-powered dedicated server package with high-frequency CPUs and low-latency links in financial data centres. It is available at once in LD4 in London and NY3 in New York, with more sites planned. The product targets Monte Carlo pricing, real-time risk recalculation and machine-learning workloads. Source: [FX News Group, 20 Mar](https://fxnewsgroup.com/forex-news/platforms/beeks-launches-new-gpu-powered-dedicated-server-package-theia)."
+  }
+ ]
+}

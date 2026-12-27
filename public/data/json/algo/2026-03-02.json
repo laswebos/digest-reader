@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-03-02",
+ "title": "Algo trading digest — 2 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-02&topic=algo",
+ "source": "/data/algo/2026-03-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > Banks move to variable-strike options on quant strategies",
+   "section": "Quant",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Banks that wrap quantitative investment strategies in options are moving to variable-strike structures after recent market swings, Risk.net reported. The design lets buyers take part in a rebound after a selloff, rather than accept the old trade-off of giving up recovery upside. The change follows volatile moves in equity and volatility markets. Source: [Risk.net, 2 Mar](https://www.risk.net/markets/7963104/after-market-whipsaws-banks-put-new-twist-on-qis-options)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Nasdaq asks the SEC to approve binary outcome options",
+   "section": "Quant",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Nasdaq filed with the SEC to list outcome-related options, binary contracts on the Nasdaq-100 and Nasdaq-100 Micro Index that cost between 1 cent and $1 and pay a fixed amount if a condition is met. The products put exchange operators into the event-contract space. The filing follows Cboe's work on prediction-market products. Source: [Reuters, 2 Mar](https://www.reuters.com/business/nasdaq-seeks-sec-approval-prediction-markets-options-major-stock-index-2026-03-02)."
+  }
+ ]
+}

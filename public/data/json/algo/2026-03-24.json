@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-03-24",
+ "title": "Algo trading digest — 24 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-24&topic=algo",
+ "source": "/data/algo/2026-03-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Circuit breakers around news releases distort jump estimates, paper finds",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The paper studies dynamic circuit breakers that halt trading right after macroeconomic releases. In a high-frequency signal-in-noise model, the trigger rules make standard non-parametric jump estimators inconsistent for the price impact of news. A regression-based test finds systematic deviations, mostly overshooting, in CME E-mini S&P 500 futures after releases. Source: [arXiv, 24 Mar](https://arxiv.org/abs/2603.22835)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Citadel Securities posts record $12.2 billion trading revenue for 2025",
+   "section": "Quant",
+   "cat": "Quant",
+   "cats": [
+    "Quant"
+   ],
+   "text": "Citadel Securities posted record trading revenue of $12.2 billion for 2025, Bloomberg reported. Follow-on coverage put EBITDA at $6.5 billion and staff compensation at $3.5 billion for 1,800 people. Revenue in the fourth quarter rose 60% from a year earlier to $3.8 billion. Source: [Bloomberg, 24 Mar](https://www.bloomberg.com/news/articles/2026-03-24/citadel-securities-nets-record-12-billion-trading-haul-in-2025)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > FCA reviews its ban on payment for order flow",
+   "section": "Quant",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The FCA is reviewing its position on payment for order flow in 2026, as set out in its March wholesale markets priorities paper. Payment for order flow has been banned in the UK since May 2012, while the EU's full ban for brokers takes effect on 30 June 2026. FCA chief executive Nikhil Rathi listed the issue among contested points in a recent speech. Source: [The TRADE, 24 Mar](https://www.thetradenews.com/fca-eyes-potential-payment-for-order-flow-shake-up)."
+  }
+ ]
+}

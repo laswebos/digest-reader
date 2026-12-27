@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-03-19",
+ "title": "Algo trading digest — 19 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-19&topic=algo",
+ "source": "/data/algo/2026-03-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Toxicity score ranks adverse selection in crypto perpetual futures",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The authors train a severity-weighted gradient-boosted detector on about 31 million second-level observations per asset for BTC/USDT and ETH/USDT on Bybit, using only data available before each second in a walk-forward design. At a 1% gate, the model without volatility inputs produces an avoided-loss estimate that is statistically distinguishable from zero across both assets. The authors read the score as a ranking signal for adverse selection, not as a measure of informed trading. Source: [SSRN, 19 Mar](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6344338)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Tradeweb adds Citi and RBC algorithms for US Treasuries",
+   "section": "Quant",
+   "cat": "Tools",
+   "cats": [
+    "Tools"
+   ],
+   "text": "Tradeweb expanded its dealer algorithmic execution offering for US Treasuries, adding strategies from Citi and RBC Capital Markets. The build-out follows the October 2025 US launch of dealer algos, which lets institutions execute over set time horizons with dealer liquidity providers. Tradeweb cited bank-sourced quantitative strategies as the driver. Source: [Tradeweb, 19 Mar](https://tradeweb.gcs-web.com/news-releases/news-release-details/tradeweb-builds-algorithmic-execution-offering-us-treasuries)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Quant leader Issam Bazzi leaves Point72's Cubist",
+   "section": "Quant",
+   "cat": "Quant",
+   "cats": [
+    "Quant"
+   ],
+   "text": "Issam Bazzi, a senior quant who helped build the centralised trading unit at Cubist Systematic Strategies, is leaving Point72 after nearly three years. Business Insider reported that his team was down as much as $70 million this year. The exit follows a leadership change at Cubist, where president Denis Dancanet left and former WorldQuant executive Geoffrey Lauprete took over. Source: [Business Insider, 19 Mar](https://www.businessinsider.com/quant-exec-issam-bazzi-leaving-cubist-quant-point72-2026-3)."
+  }
+ ]
+}

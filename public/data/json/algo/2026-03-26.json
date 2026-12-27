@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-03-26",
+ "title": "Algo trading digest — 26 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-26&topic=algo",
+ "source": "/data/algo/2026-03-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > New CAViaR model splits tail risk into own risk and spillovers",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The paper introduces CAViaR-SE, which splits conditional value at risk into a proper risk part and a spillover part built from the tail risks of influential assets chosen by recursive partial correlation. The spillover term shifts the quantile instead of rescaling volatility. On Dow Jones stocks, spillovers explain a large share of total tail risk, and backtests show better out-of-sample forecasts than standard CAViaR models. Source: [arXiv, 26 Mar](https://arxiv.org/abs/2603.25217)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > IMC trading revenue rises 40% on higher volatility",
+   "section": "Quant",
+   "cat": "Quant",
+   "cats": [
+    "Quant"
+   ],
+   "text": "IMC Global Holdings reported $3.12 billion of net trading revenue for 2025, up 40% from a year earlier. Net profit attributable to shareholders was $968 million, against $686 million the year before, while costs rose 35%. The Amsterdam-based market maker benefited from higher market volatility. Source: [Bloomberg, 26 Mar](https://www.bloomberg.com/news/articles/2026-03-26/market-maker-imc-s-trading-revenue-rises-40-on-volatility-surge)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Nasdaq keeps the matching-engine network as CME moves to the cloud",
+   "section": "Quant",
+   "cat": "Tools",
+   "cats": [
+    "Tools"
+   ],
+   "text": "An analysis in The DESK compared the cloud migrations of Nasdaq and CME, noting that Nasdaq keeps the critical path to its matching engine on its own network while CME aims to build around Google's private cloud. Nasdaq runs its core trading system for three North American markets on AWS Outposts, which handled up to 36 billion messages a day with low double-digit microsecond latency. Nasdaq's Magnus Haglind said AWS runs the platform and compute while Nasdaq runs the network. Source: [The DESK, 26 Mar](https://www.fi-desk.com/cloud-based-exchanges-could-change-the-value-of-a-broker-dealer)."
+  }
+ ]
+}

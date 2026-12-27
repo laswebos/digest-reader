@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-03-28",
+ "title": "Algo trading digest — 28 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-28&topic=algo",
+ "source": "/data/algo/2026-03-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Robust RL market maker trained across regimes gives steadier profits",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The authors model market making in a limit order book as a finite-horizon Markov decision process set by a regime vector of volatility, impact and order arrival. They compare single-regime training with multi-regime random sampling under the same PPO settings. Multi-regime training beats both single-regime baselines on mean profit and on tail measures in unseen markets, though terminal inventory variance does not fall. Source: [SSRN, 28 Mar](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6487270)."
+  }
+ ]
+}

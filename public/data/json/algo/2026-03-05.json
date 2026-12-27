@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-03-05",
+ "title": "Algo trading digest — 5 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-05&topic=algo",
+ "source": "/data/algo/2026-03-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Rejected orders predict future returns on Hyperliquid, study finds",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "Using blockchain-level Hyperliquid data that includes rejected post-only maker orders, the authors run standard price-impact regressions that include rejected-order flow. Those orders can never touch the limit order book and are invisible to other traders, yet the coefficients on their flow are significant. The authors argue that accepted and rejected orders both react to the same information, which exposes causality problems in measures of price impact. Source: [SSRN, 5 Mar](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6250378)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Rejected 'neutrino' orders make up about 67% of Hyperliquid messages",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The authors analyse about 4.5 billion exchange messages over one month for the Hyperliquid bitcoin perpetual, taken directly from the blockchain. Liquidity refills after a spread widening are mostly anticipatory, and post-only orders that are rejected because they would cross the spread make up about 67% of messages. They call these orders neutrinos, tie them to a small group of traders buying queue priority in market making, and show the strategy is profitable. Source: [SSRN, 5 Mar](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6250738)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > SEC sets an options market structure roundtable for 16 April",
+   "section": "Quant",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The SEC will hold a roundtable on listed options market structure on 16 April. Topics include competition in a quote-driven market, the customer experience and growth challenges. The agency also opened a public comment process ahead of the event. Source: [SEC, 5 Mar](https://www.sec.gov/newsroom/press-releases/2026-24-sec-announces-roundtable-options-market-structure-reform)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > Exegy adds prediction-market and digital-asset data to its Axiom feed",
+   "section": "Quant",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Exegy and Strands partnered to add real-time prediction-market, digital-asset and smart-contract data to the Exegy Axiom consolidated feed. The data comes from centralised and DeFi venues and sits beside equities, ETF, commodities and listed derivatives feeds. Exegy says the move cuts the work needed to handle digital assets. Source: [Exegy, 5 Mar](https://www.exegy.com/exegy-and-strands-partner-to-launch-comprehensive-institutional-grade-prediction-market-and-digital-asset-data-feed/)."
+  }
+ ]
+}

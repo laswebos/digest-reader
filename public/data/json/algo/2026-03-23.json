@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-03-23",
+ "title": "Algo trading digest — 23 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-23&topic=algo",
+ "source": "/data/algo/2026-03-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Kyle model with costly information acquisition picks continuous signals",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The authors add costly pre-trade information acquisition by the informed trader to the Kyle model, with the cost written as an entropy cost. They show that continuous signals are optimal whatever the prior on the asset payoff. The paper characterizes the equilibrium with endogenous information choice. Source: [arXiv, 23 Mar](https://arxiv.org/abs/2603.21842)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Citadel Securities' head of rates trading steps down",
+   "section": "Quant",
+   "cat": "Quant",
+   "cats": [
+    "Quant"
+   ],
+   "text": "Citadel Securities' head of rates trading, Michael de Pass, is stepping down and began his non-compete this month, eFinancialCareers reported. The firm recently hired Goldman Sachs partner Nikhil Choraria as global co-head of fixed income in London. Co-head Shyam Rajan is expected to take a more active role in rates. Source: [eFinancialCareers, 23 Mar](https://www.efinancialcareers.ch/en/news/citadel-securities-head-of-rates-trading-has-left)."
+  }
+ ]
+}

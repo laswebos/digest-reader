@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-03-27",
+ "title": "Algo trading digest — 27 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-27&topic=algo",
+ "source": "/data/algo/2026-03-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > BIS paper links stablecoin flows to FX rates and parity deviations",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The BIS paper uses granular data on four USD-pegged stablecoins against 27 fiat currencies across 64 exchanges from 2021 to 2025. It finds persistent gaps between the cost of getting dollars through stablecoins and through spot FX. A 1% exogenous rise in net stablecoin inflows raises parity deviations by 40 basis points, weakens the local currency and widens covered interest parity gaps, with the largest effect in emerging markets. Source: [BIS, 27 Mar](https://www.bis.org/publ/work1340.htm)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > FCA fines Dinosaur Merchant Bank over trade surveillance gaps",
+   "section": "Quant",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The FCA fined Dinosaur Merchant Bank £338,000 for failing to have effective systems and controls to detect and report suspicious trading in its contracts-for-difference business. After a new order system went live in June 2024, about $3.05 billion of CFD trades between June and October 2024 passed without being captured or reviewed by automated surveillance. The fine was reduced by 30% for cooperation. Source: [FCA, 27 Mar](https://www.fca.org.uk/news/press-releases/fca-fines-dinosaur-merchant-bank-limited-market-abuse-surveillance-failures)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Cboe US equities move market data to nanosecond timestamps",
+   "section": "Quant",
+   "cat": "Tools",
+   "cats": [
+    "Tools"
+   ],
+   "text": "Cboe said all its US equities exchanges will move time fields in their market data to nanosecond precision from 27 March. A new port setting called Send Nanoseconds is added to FIX and drop ports, and BOE ports send nanoseconds automatically. Testing opened on 13 February in the US equities certification environment. Source: [Cboe, 27 Mar](https://www.cboe.com/notices/content?id=58241)."
+  }
+ ]
+}

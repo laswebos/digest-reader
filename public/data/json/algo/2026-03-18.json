@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-03-18",
+ "title": "Algo trading digest — 18 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-18&topic=algo",
+ "source": "/data/algo/2026-03-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Execution model maps liquidity regimes for small-fund order sizes",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The paper applies the square-root impact law, Almgren–Chriss optimal execution and Gatheral's transient impact model to small-fund order sizes. It builds an execution state model that maps spread, book depth, short-term volatility and order-flow imbalance into four liquidity regimes with set tactics. It treats equities, index futures and options separately and derives the path-dependent asymmetry between entry and exit costs. Source: [SSRN, 18 Mar](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6301920)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > FCA wholesale markets priorities keep a focus on algorithms",
+   "section": "Quant",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The FCA published its Regulatory Priorities for wholesale markets, addressed to trading venues, principal trading firms and wholesale brokers. The report says the FCA will keep monitoring the use of algorithms as reliance on automated execution grows, and it requires venues to run effective volatility controls and monitor participants. It also cites 170 self-reported operational incidents in 2025, with third-party failure as the root cause in 26%. Source: [FCA, 18 Mar](https://www.fca.org.uk/publication/regulatory-priorities/wholesale-markets-report.pdf)."
+  }
+ ]
+}

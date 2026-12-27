@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-03-22",
+ "title": "Algo trading digest — 22 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-22&topic=algo",
+ "source": "/data/algo/2026-03-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > FinRL-X offers a modular stack for AI trading with broker links",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The paper proposes a deployment-consistent trading architecture with a weight-centric interface that links data processing, strategy construction, backtesting and broker execution. The pipeline supports stock selection, portfolio allocation, timing and risk overlays, and accepts both rule-based and AI components such as reinforcement learning allocators and sentiment models. Downstream execution keeps the same meaning when components change. Source: [arXiv, 22 Mar](https://arxiv.org/abs/2603.21330)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Nissay picks Virtu's Triton for global trading",
+   "section": "Quant",
+   "cat": "Tools",
+   "cats": [
+    "Tools"
+   ],
+   "text": "Nissay Asset Management selected Virtu Financial's Triton execution management system for trading across global markets. Triton covers equities, ETFs, futures, options, FX and fixed income across more than 700 brokers and venues, with algo, DMA and RFQ flow. Nissay went live on domestic Japanese flow in September and plans to move its ex-Japan desks this year. Source: [Virtu, 22 Mar](https://ir.virtu.com/news-releases/news-release-details/nissay-asset-management-adopts-triton)."
+  }
+ ]
+}

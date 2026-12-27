@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-03-17",
+ "title": "Algo trading digest — 17 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-17&topic=algo",
+ "source": "/data/algo/2026-03-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Open and sealed order-flow auctions differ in value extraction, MEV study says",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The paper studies auction design for maximal extractable value order-flow auctions on Ethereum using 2.2 million transactions from three order-flow providers. Extracted values are log-normal with heavy concentration in the right tail, and competition intensity varies by MEV type. The authors show that the revenue equivalence theorem breaks down because searcher valuations are affiliated. Source: [arXiv, 17 Mar](https://arxiv.org/abs/2603.16333)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Voloridge buys Jupiter properties to expand headquarters",
+   "section": "Quant",
+   "cat": "Quant",
+   "cats": [
+    "Quant"
+   ],
+   "text": "Quant fund Voloridge Investment Management agreed to buy several properties at Harbourside Place in Jupiter, Florida for $57.6 million to expand its headquarters. The firm expects to add 100 to 200 technical and business roles. Voloridge employs about 150 people and is one of the largest hedge funds founded in Florida. Source: [Hedgeweek, 17 Mar](https://www.hedgeweek.com/voloridge-to-boost-headcount-by-up-to-200)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > ICE launches a private credit data service with Apollo as anchor partner",
+   "section": "Quant",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Intercontinental Exchange launched ICE Private Credit Intelligence, a data service for private credit, with Apollo as its anchor partner. The companies said the service works with leading private credit firms to improve transparency as public and private markets converge. Source: [Apollo, 17 Mar](https://ir.apollo.com/news-events/press-releases/detail/613/intercontinental-exchange-launches-ice-private-credit)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-03-31",
+ "title": "Algo trading digest — 31 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-31&topic=algo",
+ "source": "/data/algo/2026-03-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Edgeworth++ model fits ultra-short volatility surfaces",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The paper proposes Edgeworth++, a jump-diffusion with a nonparametric stochastic-volatility component and a deterministic shift, to fit implied-volatility smiles and term structures at tenors under one week. A local expansion of the characteristic function gives fast closed-form pricing through Fourier inversion. The authors benchmark it against alternative models. Source: [arXiv, 31 Mar](https://arxiv.org/abs/2603.29430)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Japan regulator seeks a fine for layering by a Hong Kong prop firm",
+   "section": "Quant",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Japan's Securities and Exchange Surveillance Commission recommended that the Prime Minister and FSA commissioner fine Sigmago, a Hong Kong-registered proprietary trading firm, for market manipulation in ANYCOLOR and four other stocks. The regulator said traders layered sell orders at or below the best offer, then layered buy orders to execute pre-placed sells. The trades ran through a foreign securities firm and two other firms. Source: [FSA, 31 Mar](https://www.fsa.go.jp/sesc/english/news/reco/20260331-1.html)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Wyden links its smart order router to Wincent's crypto liquidity",
+   "section": "Quant",
+   "cat": "Tools",
+   "cats": [
+    "Tools"
+   ],
+   "text": "Wyden integrated with Wincent, a high-frequency crypto market maker, adding Wincent liquidity for banks and brokers that use Wyden's smart order router. Wincent executes about 500,000 trades and more than $5 billion in daily notional volume. Wyden clients gain access to over 200 digital assets and more than 17 venues. Source: [Wincent, 31 Mar](https://www.wincent.com/featured-insights/wincent-integrates-with-wyden-to-broaden-access-to-banks-and-brokers)."
+  }
+ ]
+}
