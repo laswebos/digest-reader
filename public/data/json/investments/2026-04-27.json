@@ -1,0 +1,29 @@
+{
+ "topic": "investments",
+ "date": "2026-04-27",
+ "title": "Investments digest — 27 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-27&topic=investments",
+ "source": "/data/investments/2026-04-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hedge funds > Instacart co-founder's Abundance uses AI agents to run its fund",
+   "section": "Hedge funds",
+   "cat": "Launch or closure",
+   "cats": [
+    "Launch or closure"
+   ],
+   "text": "Abundance, a hedge fund founded by Instacart co-founder Apoorva Mehta, uses thousands of AI agents to search for trade ideas, do research, size positions and trade. The Palo Alto firm started last year with a small team of quants, engineers and AI experts. Some strategies are already fully run by AI, while others still have human checks. Source: [Hedgeweek, 27 Apr](https://www.hedgeweek.com/instacart-co-founder-launches-ai-driven-hedge-fund)."
+  },
+  {
+   "idx": 1,
+   "title": "Hedge funds > Lumenai plans a fully 'agentic' AI hedge fund for June",
+   "section": "Hedge funds",
+   "cat": "Launch or closure",
+   "cats": [
+    "Launch or closure"
+   ],
+   "text": "Lumenai Investments plans to launch the Lumenai Innovation Fund around 1 June, calling it the first institutional hedge fund built on 'agentic' AI. Autonomous agents would generate and manage investment ideas, with people focused on governance and risk. The firm said the global long-short fund has no track record and that its aims are targets, not promises. Source: [Hedgeweek, 27 Apr](https://www.hedgeweek.com/lumenai-plans-launch-of-fully-agentic-ai-hedge-fund)."
+  }
+ ]
+}

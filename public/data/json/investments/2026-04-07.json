@@ -1,0 +1,29 @@
+{
+ "topic": "investments",
+ "date": "2026-04-07",
+ "title": "Investments digest — 7 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-07&topic=investments",
+ "source": "/data/investments/2026-04-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hedge funds > Two Sigma beats multi-strategy peers with gains in March",
+   "section": "Hedge funds",
+   "cat": "Performance",
+   "cats": [
+    "Performance"
+   ],
+   "text": "Two Sigma's Spectrum fund rose 2.5% in March and its Absolute Return fund gained 3%, beating many multi-strategy rivals. The gains came even as Co-CEO Scott Hoffman left after less than two years. The S&P 500 fell about 5% in the same month. Source: [Hedgeweek, 7 Apr](https://hedgeweek.com/news/two-sigma-outperforms-multi-strat-peers-amid-march-market-volatility)."
+  },
+  {
+   "idx": 1,
+   "title": "CTAs > Nordic CTAs slip in March as trend followers struggle",
+   "section": "CTAs",
+   "cat": "Performance",
+   "cats": [
+    "Performance"
+   ],
+   "text": "Nordic CTAs tracked by the NHX CTA Index ended March with a small loss as gains in energy were offset by losses in stocks and bonds. Trend followers did worse on average than non-trend managers, with Calculo Altus, Estlander & Partners and Lynx helped by energy profits. Managers without commodity exposure, such as Mandatum and SEB, were hurt by the fall in equities and fixed income. Source: [HedgeNordic, 7 Apr](https://hedgenordic.com/2026/04/mixed-march-for-managed-futures)."
+  }
+ ]
+}

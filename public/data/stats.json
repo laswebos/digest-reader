@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T09:51:52.903Z",
+ "stamp": "2026-12-27T10:24:01.498Z",
  "generated": "2026-12-27",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,9 +8,9 @@
   "last": "2026-12-27",
   "daily": 271
  },
- "files": 2359,
- "items": 9362,
- "digests": 2359,
+ "files": 2389,
+ "items": 9406,
+ "digests": 2389,
  "sections": 26,
  "categories": [
   {
@@ -27,7 +27,7 @@
   },
   {
    "name": "Regulation",
-   "count": 661
+   "count": 662
   },
   {
    "name": "Dev tools",
@@ -59,7 +59,7 @@
   },
   {
    "name": "Allocation",
-   "count": 237
+   "count": 248
   },
   {
    "name": "Chips",
@@ -118,20 +118,20 @@
    "count": 85
   },
   {
+   "name": "Performance",
+   "count": 74
+  },
+  {
+   "name": "Launch or closure",
+   "count": 71
+  },
+  {
    "name": "Data",
    "count": 68
   },
   {
-   "name": "Performance",
-   "count": 64
-  },
-  {
    "name": "Earnings",
    "count": 62
-  },
-  {
-   "name": "Launch or closure",
-   "count": 55
   },
   {
    "name": "Price rise",
@@ -147,7 +147,7 @@
   },
   {
    "name": "People",
-   "count": 39
+   "count": 45
   },
   {
    "name": "Test",
@@ -215,11 +215,11 @@
    "id": "investments",
    "label": "Investments",
    "weekly": false,
-   "days": 166,
-   "items": 435,
-   "first": "2026-05-02",
+   "days": 192,
+   "items": 479,
+   "first": "2026-04-01",
    "last": "2026-12-27",
-   "md": 166
+   "md": 192
   },
   {
    "id": "crypto",
@@ -285,153 +285,153 @@
  "byDay": [
   {
    "date": "2026-04-01",
-   "topics": 4,
-   "items": 11
+   "topics": 5,
+   "items": 14
   },
   {
    "date": "2026-04-02",
-   "topics": 4,
-   "items": 10
+   "topics": 5,
+   "items": 11
   },
   {
    "date": "2026-04-03",
-   "topics": 4,
-   "items": 10
+   "topics": 5,
+   "items": 11
   },
   {
    "date": "2026-04-04",
-   "topics": 4,
+   "topics": 5,
    "items": 7
   },
   {
    "date": "2026-04-05",
-   "topics": 4,
+   "topics": 5,
    "items": 5
   },
   {
    "date": "2026-04-06",
-   "topics": 4,
-   "items": 9
-  },
-  {
-   "date": "2026-04-07",
-   "topics": 4,
+   "topics": 5,
    "items": 10
   },
   {
+   "date": "2026-04-07",
+   "topics": 5,
+   "items": 12
+  },
+  {
    "date": "2026-04-08",
-   "topics": 4,
-   "items": 11
+   "topics": 5,
+   "items": 12
   },
   {
    "date": "2026-04-09",
-   "topics": 4,
-   "items": 8
+   "topics": 5,
+   "items": 9
   },
   {
    "date": "2026-04-10",
-   "topics": 4,
-   "items": 9
+   "topics": 5,
+   "items": 11
   },
   {
    "date": "2026-04-11",
-   "topics": 4,
-   "items": 6
-  },
-  {
-   "date": "2026-04-12",
-   "topics": 4,
+   "topics": 5,
    "items": 7
   },
   {
+   "date": "2026-04-12",
+   "topics": 5,
+   "items": 8
+  },
+  {
    "date": "2026-04-13",
-   "topics": 4,
-   "items": 12
+   "topics": 5,
+   "items": 13
   },
   {
    "date": "2026-04-14",
-   "topics": 4,
-   "items": 11
+   "topics": 5,
+   "items": 13
   },
   {
    "date": "2026-04-15",
-   "topics": 4,
-   "items": 12
+   "topics": 5,
+   "items": 13
   },
   {
    "date": "2026-04-16",
-   "topics": 4,
-   "items": 11
+   "topics": 5,
+   "items": 13
   },
   {
    "date": "2026-04-17",
-   "topics": 4,
-   "items": 9
+   "topics": 5,
+   "items": 11
   },
   {
    "date": "2026-04-18",
-   "topics": 4,
+   "topics": 5,
    "items": 6
   },
   {
    "date": "2026-04-19",
-   "topics": 4,
+   "topics": 5,
    "items": 6
   },
   {
    "date": "2026-04-20",
-   "topics": 4,
-   "items": 9
-  },
-  {
-   "date": "2026-04-21",
-   "topics": 4,
-   "items": 10
-  },
-  {
-   "date": "2026-04-22",
-   "topics": 4,
-   "items": 10
-  },
-  {
-   "date": "2026-04-23",
-   "topics": 4,
-   "items": 13
-  },
-  {
-   "date": "2026-04-24",
-   "topics": 4,
-   "items": 14
-  },
-  {
-   "date": "2026-04-25",
-   "topics": 4,
-   "items": 7
-  },
-  {
-   "date": "2026-04-26",
-   "topics": 4,
-   "items": 6
-  },
-  {
-   "date": "2026-04-27",
-   "topics": 4,
+   "topics": 5,
    "items": 11
   },
   {
-   "date": "2026-04-28",
-   "topics": 4,
-   "items": 14
-  },
-  {
-   "date": "2026-04-29",
-   "topics": 4,
+   "date": "2026-04-21",
+   "topics": 5,
    "items": 13
   },
   {
-   "date": "2026-04-30",
-   "topics": 4,
+   "date": "2026-04-22",
+   "topics": 5,
    "items": 12
+  },
+  {
+   "date": "2026-04-23",
+   "topics": 5,
+   "items": 15
+  },
+  {
+   "date": "2026-04-24",
+   "topics": 5,
+   "items": 16
+  },
+  {
+   "date": "2026-04-25",
+   "topics": 5,
+   "items": 8
+  },
+  {
+   "date": "2026-04-26",
+   "topics": 5,
+   "items": 7
+  },
+  {
+   "date": "2026-04-27",
+   "topics": 5,
+   "items": 13
+  },
+  {
+   "date": "2026-04-28",
+   "topics": 5,
+   "items": 16
+  },
+  {
+   "date": "2026-04-29",
+   "topics": 5,
+   "items": 15
+  },
+  {
+   "date": "2026-04-30",
+   "topics": 5,
+   "items": 15
   },
   {
    "date": "2026-05-01",

@@ -1,0 +1,29 @@
+{
+ "topic": "investments",
+ "date": "2026-04-14",
+ "title": "Investments digest — 14 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-14&topic=investments",
+ "source": "/data/investments/2026-04-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hedge funds > Alua Capital shuts its $2bn hedge fund after about five years",
+   "section": "Hedge funds",
+   "cat": "Launch or closure",
+   "cats": [
+    "Launch or closure"
+   ],
+   "text": "Alua Capital is winding down its roughly $2bn hedge fund after about five years, co-founders Tom Purcell and Marco Tablada told investors. The global equities fund returned about 4% a year from its November 2020 launch through the first quarter of 2026. Backers had been drawn by the founders' time at Viking Global and Lone Pine. Source: [Hedgeweek, 14 Apr](https://www.hedgeweek.com/alua-capital-to-wind-down-2bn-hedge-fund-after-underwhelming-returns)."
+  },
+  {
+   "idx": 1,
+   "title": "CTAs > Ai For Alpha launches a futures model that copies CTA trends",
+   "section": "CTAs",
+   "cat": "Launch or closure",
+   "cats": [
+    "Launch or closure"
+   ],
+   "text": "Ai For Alpha launched CTA Multi-Horizon Decoding, a futures-based strategy that copies the SocGen CTA trend benchmark. The model runs five decoders over windows from 20 to 500 days and spreads them across 24 liquid futures proxies in equities, rates, FX and commodities. It uses only listed futures and is licensed to institutions and bank QIS desks. Source: [Business Wire, 14 Apr](https://www.businesswire.com/news/home/20260414195249/en/Ai-For-Alpha-Launches-CTA-Multi-Horizon-Decoding)."
+  }
+ ]
+}

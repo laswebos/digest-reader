@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T09:51:52.903Z",
+ "stamp": "2026-12-27T10:24:01.498Z",
  "check": {
   "dates": [
    "2026-12-22"
@@ -19,13 +19,13 @@
   "to": "2026-12-22T10:57:29.515Z"
  },
  "summary": {
-  "sources": 1134,
-  "items": 9362,
+  "sources": 1137,
+  "items": 9406,
   "checked": 305,
   "ok": 253,
   "blocked": 45,
   "broken": 7,
-  "unchecked": 829
+  "unchecked": 832
  },
  "sources": [
   {
@@ -124,8 +124,8 @@
   },
   {
    "host": "reuters.com",
-   "items": 327,
-   "days": 133,
+   "items": 332,
+   "days": 138,
    "topics": [
     "ai",
     "models",
@@ -146,8 +146,8 @@
   },
   {
    "host": "bloomberg.com",
-   "items": 295,
-   "days": 132,
+   "items": 302,
+   "days": 138,
    "topics": [
     "ai",
     "models",
@@ -384,6 +384,22 @@
    "health": "ok"
   },
   {
+   "host": "hedgeweek.com",
+   "items": 101,
+   "days": 59,
+   "topics": [
+    "investments",
+    "review"
+   ],
+   "last": "2026-12-27",
+   "checked": 45,
+   "ok": 45,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T10:57:29.515Z",
+   "health": "ok"
+  },
+  {
    "host": "worldtech.news",
    "items": 91,
    "days": 11,
@@ -401,22 +417,6 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:01:18.234Z",
-   "health": "ok"
-  },
-  {
-   "host": "hedgeweek.com",
-   "items": 86,
-   "days": 45,
-   "topics": [
-    "investments",
-    "review"
-   ],
-   "last": "2026-12-27",
-   "checked": 45,
-   "ok": 45,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T10:57:29.515Z",
    "health": "ok"
   },
   {
@@ -1397,6 +1397,21 @@
    "health": "ok"
   },
   {
+   "host": "familywealthreport.com",
+   "items": 11,
+   "days": 10,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-12-24",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T10:57:29.515Z",
+   "health": "ok"
+  },
+  {
    "host": "php.net",
    "items": 11,
    "days": 11,
@@ -1583,6 +1598,40 @@
    "health": "ok"
   },
   {
+   "host": "businesswire.com",
+   "items": 8,
+   "days": 6,
+   "topics": [
+    "tech",
+    "finance",
+    "investments",
+    "review"
+   ],
+   "last": "2026-11-02",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "hedgenordic.com",
+   "items": 8,
+   "days": 8,
+   "topics": [
+    "investments",
+    "review"
+   ],
+   "last": "2026-11-24",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "okx.com",
    "items": 8,
    "days": 7,
@@ -1680,24 +1729,6 @@
    "health": "ok"
   },
   {
-   "host": "businesswire.com",
-   "items": 7,
-   "days": 5,
-   "topics": [
-    "tech",
-    "finance",
-    "investments",
-    "review"
-   ],
-   "last": "2026-11-02",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
-  },
-  {
    "host": "coinmarketcap.com",
    "items": 7,
    "days": 4,
@@ -1711,21 +1742,6 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:59.191Z",
    "health": "broken"
-  },
-  {
-   "host": "familywealthreport.com",
-   "items": 7,
-   "days": 6,
-   "topics": [
-    "investments"
-   ],
-   "last": "2026-12-24",
-   "checked": 1,
-   "ok": 1,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T10:57:29.515Z",
-   "health": "ok"
   },
   {
    "host": "fintechnews.ae",
@@ -1945,22 +1961,6 @@
     "investments"
    ],
    "last": "2026-12-26",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
-  },
-  {
-   "host": "hedgenordic.com",
-   "items": 6,
-   "days": 6,
-   "topics": [
-    "investments",
-    "review"
-   ],
-   "last": "2026-11-24",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -2270,6 +2270,21 @@
    "health": "unchecked"
   },
   {
+   "host": "thefullfx.com",
+   "items": 5,
+   "days": 5,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-11-29",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "variety.com",
    "items": 5,
    "days": 5,
@@ -2364,6 +2379,22 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
+  },
+  {
+   "host": "businesstimes.com.sg",
+   "items": 4,
+   "days": 4,
+   "topics": [
+    "finance",
+    "investments"
+   ],
+   "last": "2026-12-05",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T09:00:25.824Z",
+   "health": "ok"
   },
   {
    "host": "cc.dev",
@@ -2569,6 +2600,22 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:41.494Z",
    "health": "ok"
+  },
+  {
+   "host": "investing.com",
+   "items": 4,
+   "days": 4,
+   "topics": [
+    "finance",
+    "investments"
+   ],
+   "last": "2026-11-22",
+   "checked": 1,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 1,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
+   "health": "blocked"
   },
   {
    "host": "investopedia.com",
@@ -2787,21 +2834,6 @@
    "health": "ok"
   },
   {
-   "host": "thefullfx.com",
-   "items": 4,
-   "days": 4,
-   "topics": [
-    "investments"
-   ],
-   "last": "2026-11-29",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
-  },
-  {
    "host": "thinkingmachines.ai",
    "items": 4,
    "days": 4,
@@ -2893,6 +2925,21 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:30.727Z",
    "health": "ok"
+  },
+  {
+   "host": "alternativefundinsight.com",
+   "items": 3,
+   "days": 3,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-12-05",
+   "checked": 1,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 1,
+   "checkedAt": "2026-12-22T09:00:25.824Z",
+   "health": "blocked"
   },
   {
    "host": "ax-news.com",
@@ -3193,6 +3240,21 @@
    "health": "ok"
   },
   {
+   "host": "etfaction.com",
+   "items": 3,
+   "days": 3,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-12-16",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T09:01:03.566Z",
+   "health": "ok"
+  },
+  {
    "host": "euronews.com",
    "items": 3,
    "days": 3,
@@ -3302,22 +3364,6 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
-  },
-  {
-   "host": "investing.com",
-   "items": 3,
-   "days": 3,
-   "topics": [
-    "finance",
-    "investments"
-   ],
-   "last": "2026-11-22",
-   "checked": 1,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 1,
-   "checkedAt": "2026-12-21T13:32:35.224Z",
-   "health": "blocked"
   },
   {
    "host": "investinglive.com",
@@ -3815,19 +3861,19 @@
    "health": "unchecked"
   },
   {
-   "host": "alternativefundinsight.com",
+   "host": "alternativeswatch.com",
    "items": 2,
    "days": 2,
    "topics": [
     "investments"
    ],
-   "last": "2026-12-05",
-   "checked": 1,
+   "last": "2026-11-13",
+   "checked": 0,
    "ok": 0,
    "broken": 0,
-   "blocked": 1,
-   "checkedAt": "2026-12-22T09:00:25.824Z",
-   "health": "blocked"
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
   },
   {
    "host": "americanexpress.io",
@@ -4306,22 +4352,6 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
-  },
-  {
-   "host": "businesstimes.com.sg",
-   "items": 2,
-   "days": 2,
-   "topics": [
-    "finance",
-    "investments"
-   ],
-   "last": "2026-12-05",
-   "checked": 1,
-   "ok": 1,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T09:00:25.824Z",
-   "health": "ok"
   },
   {
    "host": "businesstoday.in",
@@ -5344,21 +5374,6 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
-  },
-  {
-   "host": "etfaction.com",
-   "items": 2,
-   "days": 2,
-   "topics": [
-    "investments"
-   ],
-   "last": "2026-12-16",
-   "checked": 1,
-   "ok": 1,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T09:01:03.566Z",
-   "health": "ok"
   },
   {
    "host": "etfstream.com",
@@ -8796,21 +8811,6 @@
    "blocked": 1,
    "checkedAt": "2026-12-22T09:00:41.494Z",
    "health": "blocked"
-  },
-  {
-   "host": "alternativeswatch.com",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "investments"
-   ],
-   "last": "2026-11-13",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
   },
   {
    "host": "amazon.com",
@@ -13268,6 +13268,21 @@
    "health": "unchecked"
   },
   {
+   "host": "knightfrank.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-04-23",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "knocket.trtc.io",
    "items": 1,
    "days": 1,
@@ -13290,6 +13305,21 @@
     "algo"
    ],
    "last": "2026-11-08",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "kpler.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-04-10",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -16881,6 +16911,21 @@
    "blocked": 0,
    "checkedAt": "2026-12-21T13:32:35.224Z",
    "health": "ok"
+  },
+  {
+   "host": "uk.finance.yahoo.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-04-21",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
   },
   {
    "host": "unchainedcrypto.com",
