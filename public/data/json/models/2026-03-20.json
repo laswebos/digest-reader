@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-03-20",
+ "title": "AI models and offers digest — 20 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-20&topic=models",
+ "source": "/data/models/2026-03-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Meituan open-sources LongCat-Flash-Prover for Lean 4 proofs",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Meituan released LongCat-Flash-Prover, a 560-billion-parameter open-source mixture-of-experts model for formal math proofs in Lean 4, under the MIT licence. It uses agentic tool-integrated reasoning for auto-formalization, proof sketching and proving. Meituan reports 97.1% on MiniF2F-Test with only 72 inference attempts and 41.5% on PutnamBench with 118 attempts. Source: [GitHub, 20 Mar](https://github.com/meituan-longcat/LongCat-Flash-Prover)."
+  },
+  {
+   "idx": 1,
+   "title": "World > OpenAI gives students $100 in Codex credits",
+   "section": "World",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "OpenAI opened Codex for Students, which gives verified university students in the United States and Canada $100 in ChatGPT credits for Codex, equal to 2,500 credits. The offer is one per student and the credits expire 12 months after the grant date. Source: [OpenAI Developers, 20 Mar](https://developers.openai.com/community/students)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Doubleword's free Nemotron-3-Super tier ends after the weekend",
+   "section": "World",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "Doubleword extended its promotion for Nemotron-3-Super (120B) so the model is free on its Standard tier through the weekend, which ends on 22 March. After that the Standard tier returns to paid use, while the High Priority tier costs $0.23 per million input tokens and $0.56 per million output tokens. The same update added Qwen3.5-4B at $0.04 input and $0.06 output on Standard priority. Source: [Doubleword, 20 Mar](https://resources.doubleword.ai/resources/20-3-weekly-update-new-models-free-nemotron-and-organizations)."
+  }
+ ]
+}

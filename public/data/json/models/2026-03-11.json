@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-03-11",
+ "title": "AI models and offers digest — 11 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-11&topic=models",
+ "source": "/data/models/2026-03-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > NVIDIA releases Nemotron 3 Super with 120B parameters and a 1M-token context",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "NVIDIA released Nemotron 3 Super, a 120-billion-parameter mixture-of-experts model with 12 billion active parameters and a 1M-token context. It uses a hybrid design with Mamba-2, mixture-of-experts and attention layers, and is built for agent workflows and long-context reasoning. The weights are on Hugging Face under the NVIDIA Nemotron Open Model License. Source: [Hugging Face, 11 Mar](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Tencent Cloud raises Hunyuan prices by more than 450% and ends three free trials",
+   "section": "World",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Tencent Cloud will raise prices on its Intelligent Agent Development Platform from 13 March and end the free public test of three models. The input price for Tencent HY2.0 Instruct rises from 0.0008 to 0.004505 yuan per thousand tokens, a 463% increase, and output rises from 0.002 to 0.01113 yuan. GLM 5, MiniMax 2.5 and Kimi 2.5 move from free public test to paid commercial use on the same date. Source: [Tencent Cloud, 11 Mar](https://cloud.tencent.com/announce/detail/2227)."
+  }
+ ]
+}

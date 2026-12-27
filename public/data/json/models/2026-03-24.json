@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-03-24",
+ "title": "AI models and offers digest — 24 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-24&topic=models",
+ "source": "/data/models/2026-03-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "MENA > IslamicMMLU benchmark tests 26 models on Quran, Hadith and Fiqh",
+   "section": "MENA",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A new paper introduces IslamicMMLU, a benchmark of 10,013 multiple-choice questions in three tracks: Quran with 2,013, Hadith with 4,000 and Fiqh with 4,000. The authors tested 26 language models, whose average accuracy ranged from 39.8% to 93.8%, with Gemini 3 Flash highest. Arabic-specialised models were mixed: Fanar-Sadiq scored 81.56%, while Jais-2-70B and ALLaM-7B were lower and stronger on Hadith than on Quran questions. Source: [arXiv, 24 Mar](https://arxiv.org/abs/2603.23750)."
+  }
+ ]
+}

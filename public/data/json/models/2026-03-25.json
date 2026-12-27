@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-03-25",
+ "title": "AI models and offers digest — 25 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-25&topic=models",
+ "source": "/data/models/2026-03-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Meituan open-sources LongCat-Next, a native multimodal model",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Meituan released LongCat-Next, a native multimodal model that handles text, images and audio for both understanding and generation under one autoregressive objective. It uses discrete tokenizers and is described as an A3B-size model with about 3 billion active parameters. The weights and tokenizers are on GitHub and Hugging Face under the MIT licence. Source: [GitHub, 25 Mar](https://github.com/meituan-longcat/LongCat-Next)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Google releases Lyria 3 Pro for songs up to three minutes",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google DeepMind released Lyria 3 Pro, a higher-tier music model that generates songs up to three minutes long and follows prompts for song structure such as intros, verses, choruses and bridges. It is in public preview on Vertex AI and in the Gemini API and AI Studio as lyria-3-pro-preview. Longer tracks are available to paid Gemini app subscribers and in Google Vids and ProducerAI, with SynthID watermarks on all output. Source: [Google, 25 Mar](https://blog.google/innovation-and-ai/technology/ai/lyria-3-pro/)."
+  }
+ ]
+}

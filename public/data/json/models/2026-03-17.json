@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-03-17",
+ "title": "AI models and offers digest — 17 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-17&topic=models",
+ "source": "/data/models/2026-03-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > OpenAI releases GPT-5.4 mini and nano at $0.75 and $0.20 per million input tokens",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "OpenAI released GPT-5.4 mini and GPT-5.4 nano with a 400K-token context window. Mini costs $0.75 per million input tokens and $4.50 per million output tokens, runs more than twice as fast as GPT-5 mini and supports computer use and tool search. Nano costs $0.20 and $1.25 and is API-only for classification, extraction and ranking, while mini reaches ChatGPT Free and Go users through Thinking and serves as the fallback for paid users at their rate limit. Source: [OpenAI, 17 Mar](https://openai.com/index/introducing-gpt-5-4-mini-and-nano/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Midjourney opens V8 in alpha with a 2K mode",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Midjourney opened its V8 image model in alpha on alpha.midjourney.com. The company says it follows detailed directions better, renders text better, makes more coherent images and generates about five times faster. V8 adds a --hd mode that renders natively at 2K and works with V7 personalization profiles, moodboards and style references. Source: [Midjourney, 17 Mar](https://updates.midjourney.com/v8-alpha/)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > QCRI adds Fanar-2-Oryx-IVU for Arabic image and video understanding",
+   "section": "MENA",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "QCRI published Fanar-2-Oryx-IVU, an Arabic-aware vision-language model for image and video understanding. It is part of the Fanar 2.0 stack, uses a Qwen2.5-VL backbone and is licensed under Apache 2.0. Source: [Hugging Face, 17 Mar](https://huggingface.co/QCRI/Fanar-2-Oryx-IVU)."
+  }
+ ]
+}

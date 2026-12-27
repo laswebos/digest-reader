@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-03-28",
+ "title": "AI models and offers digest — 28 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-28&topic=models",
+ "source": "/data/models/2026-03-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > LLM Gateway cuts DeepSeek model prices by up to 30%",
+   "section": "World",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "LLM Gateway now gives automatic discounts of up to 30% on DeepSeek V3.2, V3.1 and R1 through partner providers. For example, Canopywave lists DeepSeek V3.2 at 30% off, at $0.182 per million input tokens. The discounts apply on every request with no promo code or minimum spend. Source: [LLM Gateway, 28 Mar](https://llm.svc-utility-belt.optimizely.com/blog/deepseek-discounts-on-llm-gateway)."
+  }
+ ]
+}

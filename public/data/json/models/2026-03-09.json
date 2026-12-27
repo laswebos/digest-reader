@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-03-09",
+ "title": "AI models and offers digest — 9 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-09&topic=models",
+ "source": "/data/models/2026-03-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Runway launches real-time video agent Characters on GWM-1",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Runway launched Runway Characters, a real-time video agent API built on its GWM-1 world model. The system turns a single image into an expressive conversational character, with control over voice, personality, knowledge and actions and no fine-tuning needed. It is available through the Runway API and in a web demo. Source: [Runway, 9 Mar](https://runway.com/news/introducing-runway-characters)."
+  }
+ ]
+}

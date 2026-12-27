@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-03-02",
+ "title": "AI models and offers digest — 2 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-02&topic=models",
+ "source": "/data/models/2026-03-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Alibaba ships the Qwen3.5 small model series from 0.8B to 9B",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Alibaba released the Qwen3.5 small model series in four sizes: 0.8B, 2B, 4B and 9B. All four are natively multimodal, have a 262K-token context and come with Apache 2.0 weights on Hugging Face and ModelScope. Alibaba says the 9B model scores higher than OpenAI's gpt-oss-120B on several tests, including GPQA Diamond at 81.7 against 80.1. Source: [VentureBeat, 2 Mar](https://venturebeat.com/technology/alibabas-small-open-source-qwen3-5-9b-beats-openais-gpt-oss-120b-and-can-run)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Claude memory opens to free users",
+   "section": "World",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Anthropic opened memory from chat history to every Claude user, including free users. The feature had been limited to paid plans before this change. Source: [Claude Help Center, 2 Mar](https://support.claude.com/en/articles/12138966-release-notes)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > MBZUAI releases open medical model MediX-R1",
+   "section": "MENA",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "MBZUAI researchers and doctors from India released MediX-R1, an open multimodal medical model trained with reinforcement learning to give free-form clinical answers across 16 imaging types. It comes in 2B, 8B and 30B sizes and scores a 73.6% average across 17 medical datasets, 95.1% on the US Medical Licensing Examination and preference in 72.7% of blind doctor reviews. The 8B version beats Google's MedGemma-27B, the weights are under CC BY-NC-SA 4.0, and the authors call it a research prototype, not a clinical tool. Source: [Middle East AI News, 2 Mar](https://www.middleeastainews.com/p/mbzuai-advances-medical-ai-models)."
+  }
+ ]
+}

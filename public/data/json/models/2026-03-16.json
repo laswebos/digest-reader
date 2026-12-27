@@ -1,0 +1,49 @@
+{
+ "topic": "models",
+ "date": "2026-03-16",
+ "title": "AI models and offers digest — 16 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-16&topic=models",
+ "source": "/data/models/2026-03-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Mistral Small 4 unites reasoning, vision and coding in one open model",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Mistral released Mistral Small 4, an open-weight model that combines the reasoning of Magistral, the vision of Pixtral and the coding skills of Devstral. It is a mixture-of-experts model with 119 billion total and 6 billion active parameters, a 250K-token context and configurable reasoning effort, under Apache 2.0. The API model ID is mistral-small-2603, and pricing is $0.15 per million input tokens and $0.60 per million output tokens. Source: [Mistral, 16 Mar](https://mistral.ai/news/mistral-small-4)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Mistral releases Leanstral, an open code agent for Lean 4 proofs",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Mistral released Leanstral, an open-source code agent for the Lean 4 proof assistant, under Apache 2.0. The mixture-of-experts model has 119 billion total and 6.5 billion active parameters, a 250K-token context, and is built for formal proof work in real repositories. It is available in Mistral Vibe's agent mode and through the API as labs-leanstral-2603, with a new FLTEval test suite. Source: [Mistral, 16 Mar](https://mistral.ai/news/leanstral)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Claude doubles off-peak usage limits until 28 March",
+   "section": "World",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Anthropic is doubling five-hour Claude usage limits outside weekday peak hours from 13 March through 28 March. Peak hours are 8 AM to 2 PM Eastern time, 5 AM to 11 AM Pacific time and 12 PM to 6 PM GMT on weekdays. The promotion applies to Free, Pro, Max and Team plans, excludes Enterprise, and works across Claude, Cowork, Claude Code, Claude for Excel and Claude for PowerPoint. Source: [Claude Help Center, 16 Mar](https://support.claude.com/en/articles/14063676-claude-march-2026-usage-promotion?ref=ailog.page)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > QCRI publishes Fanar 2.0 weights led by a 27B Arabic model",
+   "section": "MENA",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "QCRI at Hamad Bin Khalifa University published the Fanar 2.0 weights on Hugging Face, led by Fanar-27B. The model is a continual pre-training of the open Gemma-3-27B backbone on 120 billion curated tokens, and QCRI says it used 8 times fewer pre-training tokens than Fanar 1.0. It reports gains of 9.1 points in Arabic knowledge, 7.3 in Arabic language, 3.5 in dialects and 7.6 in English, and the weights are under Apache 2.0. Source: [Hugging Face, 16 Mar](https://huggingface.co/QCRI/Fanar-2-27B-Instruct)."
+  }
+ ]
+}

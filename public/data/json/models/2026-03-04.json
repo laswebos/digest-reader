@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-03-04",
+ "title": "AI models and offers digest — 4 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-04&topic=models",
+ "source": "/data/models/2026-03-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Alibaba Cloud cuts Model Studio prices for Qwen and Wan models",
+   "section": "World",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Alibaba Cloud cut prices for a group of models in the Global Deployment Mode of Model Studio, starting on 4 March Beijing time. After the cut, prices match the international site for the Beijing region. The change covers Qwen text, code and vision models such as qwen3-max, qwen3-coder and qwen3-vl, plus wan2.6 video and image models. Source: [Alibaba Cloud, 3 Mar](https://www.alibabacloud.com/en/notice/model_studio_price_reductions_for_select_models_in_global_deployment_mode_and_launch_of_qwen_35_6d5)."
+  },
+  {
+   "idx": 1,
+   "title": "World > MiniMax Music 2.5+ adds instrumental tracks",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "MiniMax released Music 2.5+, an update to its music model that can generate instrumental tracks without vocals. The model covers styles from classical orchestration and electronic music to ambient sound, and is available in the app and through the API. MiniMax lists uses such as meditation, sleep aids, advertising and game scoring. Source: [MiniMax, 4 Mar](https://www.minimax.io/news/music-25-unlock-instrumental-music)."
+  }
+ ]
+}

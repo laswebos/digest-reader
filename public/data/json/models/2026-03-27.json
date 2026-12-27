@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-03-27",
+ "title": "AI models and offers digest — 27 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-27&topic=models",
+ "source": "/data/models/2026-03-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > IBM releases Granite 4.0 3B Vision for document extraction",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "IBM released Granite 4.0 3B Vision, a small vision-language model for document data extraction under Apache 2.0. It targets enterprise extraction tasks that very small models often fail on, and IBM calls it a predecessor to Granite Vision 4.1. The weights are on Hugging Face. Source: [Hugging Face, 27 Mar](https://huggingface.co/ibm-granite/granite-4.0-3b-vision)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Meta releases SAM 3.1 with faster multi-object video tracking",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Meta released SAM 3.1, an update to its Segment Anything image and video model that is a drop-in checkpoint for SAM 3. It adds Object Multiplex, a shared-memory method for tracking several objects together, which makes real-time video detection and tracking much faster without losing accuracy. The weights are on Hugging Face under the SAM License, and the model is offered as sam-3.1 in the Meta Model API. Source: [Meta, 27 Mar](https://ai.meta.com/blog/segment-anything-model-3/)."
+  }
+ ]
+}

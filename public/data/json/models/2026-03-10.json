@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-03-10",
+ "title": "AI models and offers digest — 10 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-10&topic=models",
+ "source": "/data/models/2026-03-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > xAI adds Grok 4.20 and a multi-agent API version",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "xAI added Grok 4.20 to its API in reasoning, non-reasoning and multi-agent versions. The models have a 1M-token context window with text and image input and cost $1.25 per million input tokens and $2.50 per million output tokens, with higher rates for prompts of 200K tokens or more. In the multi-agent version, the reasoning effort setting picks 4 or 16 agents that work on research tasks and pass the result to a leader agent. Source: [xAI, 10 Mar](https://docs.x.ai/developers/release-notes)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Google releases Gemini Embedding 2, its first multimodal embedding model",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google released Gemini Embedding 2 in public preview in the Gemini API and Vertex AI. It is Google's first natively multimodal embedding model, mapping text, images, video, audio and documents into one embedding space across more than 100 languages. It outputs 3,072 dimensions by default, with Matryoshka representation learning for smaller sizes, and accepts up to 8K tokens. Source: [Google, 10 Mar](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-embedding-2/)."
+  }
+ ]
+}

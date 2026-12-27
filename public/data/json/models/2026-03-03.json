@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-03-03",
+ "title": "AI models and offers digest — 3 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-03&topic=models",
+ "source": "/data/models/2026-03-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Google releases Gemini 3.1 Flash-Lite in preview at $0.25 per million input tokens",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google released Gemini 3.1 Flash-Lite in preview through the Gemini API, Google AI Studio and Vertex AI. The model costs $0.25 per million input tokens and $1.50 per million output tokens. Google says it is faster than Gemini 2.5 Flash, with a 2.5 times faster time to first answer token and 45% higher output speed in Artificial Analysis tests. Source: [Google, 3 Mar](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite)."
+  },
+  {
+   "idx": 1,
+   "title": "World > GPT-5.3 Instant becomes ChatGPT's default model",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "OpenAI made GPT-5.3 Instant the default model for all ChatGPT users and added it to the API as gpt-5.3-chat-latest. OpenAI says the update gives fewer unnecessary refusals and caveats, answers built on web search read more smoothly, and replies are more direct. Source: [OpenAI, 3 Mar](https://openai.com/index/gpt-5-3-instant/)."
+  }
+ ]
+}

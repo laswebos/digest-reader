@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-03-06",
+ "title": "AI models and offers digest — 6 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-06&topic=models",
+ "source": "/data/models/2026-03-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Sarvam open-sources 30B and 105B reasoning models under Apache 2.0",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Sarvam AI released its Sarvam 30B and Sarvam 105B models with Apache 2.0 weights on Hugging Face and AI Kosh. Both are mixture-of-experts reasoning models trained from scratch in India with IndiaAI Mission compute. The 105B model has 10.3 billion active parameters and a 128K context, and both are offered through the Sarvam API and the Indus app. Source: [Sarvam AI, 6 Mar](https://www.sarvam.ai/blogs/sarvam-30b-105b)."
+  },
+  {
+   "idx": 1,
+   "title": "World > IBM releases Granite 4.0 1B Speech",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "IBM released Granite 4.0 1B Speech, a compact speech model with half the parameters of Granite Speech 3.3 2B. It does multilingual speech recognition and two-way speech translation, supports Japanese, and is built for devices with limited resources. The weights are on Hugging Face under Apache 2.0. Source: [Hugging Face, 6 Mar](https://huggingface.co/ibm-granite/granite-4.0-1b-speech)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Speechmatics launches an Arabic-English bilingual speech model",
+   "section": "MENA",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Speechmatics launched an Arabic-English bilingual speech model that handles Arabic dialects and English in the same sentence, including a medical variant the company calls the first of its kind. On mixed-speech tests the model records a 6.3% word error rate against 9.7% for Google, and on Arabic-only audio 4.5% against 5.9%. It deploys in the cloud, on premises or on devices, and was built with NVIDIA infrastructure. Source: [Speechmatics, 6 Mar](https://www.speechmatics.com/company/articles-and-news/arabic-english-bilingual-speech-to-text)."
+  }
+ ]
+}

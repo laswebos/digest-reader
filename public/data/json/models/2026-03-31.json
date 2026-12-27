@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-03-31",
+ "title": "AI models and offers digest — 31 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-31&topic=models",
+ "source": "/data/models/2026-03-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Liquid AI releases LFM2.5-350M with 28T training tokens",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Liquid AI released LFM2.5-350M, a 350-million-parameter model trained on 28 trillion tokens, up from 10 trillion in the earlier version, with large-scale reinforcement learning. It has a 32K-token context, targets tool use, data extraction and structured output on CPUs, NPUs and GPUs, and comes in Base and post-trained versions under the LFM Open License 1.0. It is on Hugging Face, the Liquid Playground and LEAP. Source: [Liquid AI, 31 Mar](https://www.liquid.ai/blog/lfm2-5-350m-no-size-left-behind)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Google adds Veo 3.1 Lite as its cheapest video model",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google released Veo 3.1 Lite, the cheapest model in its Veo 3.1 video family, as a paid preview in the Gemini API and Google AI Studio. It makes 4, 6 or 8 second clips at 720p or 1080p in landscape or portrait from text or an image. Public preview on Vertex AI starts on 2 April. Source: [Google, 31 Mar](https://blog.google/innovation-and-ai/technology/ai/veo-3-1-lite/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > GPT-5.4 family tops Arena's March leaderboard changes",
+   "section": "World",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Arena's March update says OpenAI's GPT-5.4 family was the biggest arrival of the month, with GPT-5.4-High reaching the top 10 in Text and top 6 in Code. xAI's Grok 4.20 Beta Reasoning placed 7th in Text, 11th in Vision and 28th in Code, and Alibaba's Qwen3.5 medium models reached the top 10 among open models in Text and Code. Qwen 3.5 Max Preview placed 3rd in Math and 15th in Text. Source: [Arena, 31 Mar](https://arena.ai/blog/march-2026-arena-updates)."
+  }
+ ]
+}

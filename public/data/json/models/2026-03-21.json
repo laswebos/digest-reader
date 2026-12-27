@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-03-21",
+ "title": "AI models and offers digest — 21 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-21&topic=models",
+ "source": "/data/models/2026-03-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "MENA > DialectalArabicMMLU revision shows a gap between Arabic dialects and English",
+   "section": "MENA",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "The authors of DialectalArabicMMLU posted a revised version of their paper on arXiv on 21 March. The benchmark adapts 3,000 MMLU-Redux questions into Syrian, Egyptian, Emirati, Saudi and Moroccan Arabic, for about 15,000 dialect questions and 22,000 items with English and Modern Standard Arabic. In tests of 19 open-weight models from 1B to 13B parameters, average accuracy was 47.7% across dialects, against 51.9% in Modern Standard Arabic and 62.8% in English. Source: [arXiv, 21 Mar](https://arxiv.org/abs/2510.27543)."
+  }
+ ]
+}

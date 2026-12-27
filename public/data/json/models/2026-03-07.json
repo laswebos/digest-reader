@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-03-07",
+ "title": "AI models and offers digest — 7 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-07&topic=models",
+ "source": "/data/models/2026-03-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > NVIDIA puts Nemotron 3 Nano 4B on Hugging Face",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "NVIDIA published Nemotron 3 Nano 4B, a compact open-weight model with 3.97 billion parameters and a 262K-token context window. It is aimed at local and edge deployments and is licensed under the NVIDIA Nemotron Open Model License. Source: [Hugging Face, 7 Mar](https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16)."
+  }
+ ]
+}

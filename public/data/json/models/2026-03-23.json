@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-03-23",
+ "title": "AI models and offers digest — 23 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-23&topic=models",
+ "source": "/data/models/2026-03-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Mistral releases Voxtral TTS with open weights for nine languages",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Mistral released Voxtral TTS, its first text-to-speech model, with open weights under CC BY-NC 4.0. The 4B model speaks nine languages, adapts to a voice from a short prompt and streams with about 90 ms to first audio. It is available through the API as voxtral-mini-tts-2603. Source: [Mistral, 23 Mar](https://mistral.ai/news/voxtral-tts)."
+  }
+ ]
+}

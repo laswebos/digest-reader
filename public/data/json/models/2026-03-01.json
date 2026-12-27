@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-03-01",
+ "title": "AI models and offers digest — 1 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-01&topic=models",
+ "source": "/data/models/2026-03-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "MENA > Misraj AI publishes Baseer-Nakba Arabic OCR model",
+   "section": "MENA",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Misraj AI published Baseer-Nakba, a 3-billion-parameter vision-language OCR model for Arabic Nakba documents, on Hugging Face. It is built on Qwen2.5-VL-3B-Instruct and released under CC BY-NC-SA 4.0, for non-commercial use. Source: [Hugging Face, 1 Mar](https://huggingface.co/Misraj/Baseer__Nakba)."
+  }
+ ]
+}

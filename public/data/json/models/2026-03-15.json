@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-03-15",
+ "title": "AI models and offers digest — 15 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-15&topic=models",
+ "source": "/data/models/2026-03-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Z.ai launches GLM-5-Turbo for agent workflows at $1.20 per million input tokens",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Z.ai launched GLM-5-Turbo, a faster and cheaper proprietary variant of GLM-5 built for agent workflows such as OpenClaw. It has a 202.8K-token context window and up to 131K output tokens, priced at $1.20 per million input tokens, $0.24 for cached input and $4 per million output tokens. The weights are not open, and the model is available through the Z.ai API, OpenRouter and the GLM Coding Plan Max tier. Source: [Z.ai, 15 Mar](https://www.zhipuai.cn/zh/research/155)."
+  }
+ ]
+}
