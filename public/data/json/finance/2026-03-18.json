@@ -1,0 +1,49 @@
+{
+ "topic": "finance",
+ "date": "2026-03-18",
+ "title": "Finance digest — 18 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-18&topic=finance",
+ "source": "/data/finance/2026-03-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Fed holds rates at 3.50%-3.75% as war clouds the outlook",
+   "section": "World",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "The FOMC voted 11-1 to keep the target range at 3.50% to 3.75%, with Stephen Miran dissenting in favor of a quarter-point cut. Officials projected PCE inflation of 2.7% this year, up from 2.4% in December, and one quarter-point cut in 2026. Powell said higher energy prices will push up inflation in the near term but that the effects are uncertain. Source: [Federal Reserve, 18 Mar](https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm)."
+  },
+  {
+   "idx": 1,
+   "title": "World > US producer prices jump 0.7% in February",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The producer price index rose 0.7% in February, the most since July, against a forecast of 0.3%, and was up 3.4% over the year. Core PPI rose 0.5%. Services and food costs drove the gain before the war's oil spike. Source: [CNBC, 18 Mar](https://www.cnbc.com/2026/03/18/ppi-inflation-february-2026.html)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Micron posts record quarterly revenue on AI memory demand",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Micron reported fiscal second-quarter revenue of $23.86 billion, up from $8.05 billion a year earlier, and GAAP net income of $13.79 billion. Gross margin reached 74.4%. The company said results reflect the value of memory in the AI era. Source: [Micron, 18 Mar](https://investors.micron.com/news-releases/news-release-details/micron-technology-inc-reports-results-second-quarter-fiscal-2026)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > Most Gulf equities gain, UAE banks rise on central bank package",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Dubai's DFM index closed 0.8% higher after rising as much as 3.4%, helped by a 4.4% gain in Emaar Properties. MashreqBank rose 4.8% and Emirates NBD closed 0.9% higher after jumping more than 9%. Dubai's bourse had fallen nearly 20% at its lowest point in the war before cutting losses to about 15%. Source: [Reuters, 18 Mar](https://www.reuters.com/world/middle-east/dubai-leads-most-gulf-bourses-higher-2026-03-18)."
+  }
+ ]
+}

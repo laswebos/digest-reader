@@ -1,0 +1,49 @@
+{
+ "topic": "finance",
+ "date": "2026-03-12",
+ "title": "Finance digest — 12 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-12&topic=finance",
+ "source": "/data/finance/2026-03-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Adobe posts record revenue but shares fall on AI spending concerns",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Adobe reported record first-quarter revenue of $6.40 billion, up 12%, and non-GAAP earnings of $6.06 per share. Annualized recurring revenue reached $26.06 billion. Shares fell about 7.6% in the next session despite the beat. Source: [Adobe, 12 Mar](https://www.sec.gov/Archives/edgar/data/796343/000079634326000048/adbeex991q126.htm)."
+  },
+  {
+   "idx": 1,
+   "title": "World > IEA says the war has caused the largest oil supply disruption in history",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The IEA's March report said flows through the Strait of Hormuz had plunged from about 20 million barrels per day to a trickle and Gulf producers had cut output by at least 10 million bpd. It projected global oil supply would fall 8 million bpd in March. Brent was near $92 at the time of writing after trading close to $120. Source: [IEA, 12 Mar](https://www.iea.org/reports/oil-market-report-march-2026)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Arabian Gulf Steel Industries gets sustainable finance from Ajman Bank",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "AGSI secured a sustainable finance working capital facility from Ajman Bank. The steel maker and scrap recycler said the facility supports its lower-emissions production. AGSI has capacity for 720,000 tonnes of billet and 960,000 tonnes of rebar a year. Source: [AGSI, 12 Mar](https://agsi.ae/arabian-gulf-steel-industries-secures-sustainable-finance-facility-from-ajman-bank)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > Helium spot prices double after Qatar LNG halt",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Helium spot prices have doubled since the Middle East crisis began, consultant Phil Kornbluth said. Qatar, which produces about a third of the world's helium as a byproduct of gas processing, halted LNG output on 2 March and declared force majeure on shipments. The gas is needed in chipmaking and medical imaging. Source: [Reuters, 12 Mar](https://www.reuters.com/business/energy/helium-prices-soar-qatar-lng-halt-exposes-fragile-supply-chain-2026-03-12)."
+  }
+ ]
+}

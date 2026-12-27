@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T15:01:30.425Z",
+ "stamp": "2026-12-27T15:26:59.905Z",
  "generated": "2026-12-27",
  "topics": [
   "ai",
@@ -18,157 +18,188 @@
   "2026-03-01": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-02": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-03": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-04": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-05": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-06": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-07": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-08": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-09": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-10": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-11": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-12": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-13": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-14": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-15": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-16": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-17": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-18": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-19": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-20": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-21": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-22": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-23": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-24": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-25": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-26": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-27": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-28": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-29": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-30": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-03-31": [
    "ai",
    "models",
-   "tech"
+   "tech",
+   "finance"
   ],
   "2026-04-01": [
    "ai",
@@ -4137,6 +4168,37 @@
   "tech/2026-12-25": "Tech news digest — 25 Dec 2026",
   "tech/2026-12-26": "Tech news digest — 26 Dec 2026",
   "tech/2026-12-27": "Tech news digest — 27 Dec 2026",
+  "finance/2026-03-01": "Finance digest — 1 Mar 2026",
+  "finance/2026-03-02": "Finance digest — 2 Mar 2026",
+  "finance/2026-03-03": "Finance digest — 3 Mar 2026",
+  "finance/2026-03-04": "Finance digest — 4 Mar 2026",
+  "finance/2026-03-05": "Finance digest — 5 Mar 2026",
+  "finance/2026-03-06": "Finance digest — 6 Mar 2026",
+  "finance/2026-03-07": "Finance digest — 7 Mar 2026",
+  "finance/2026-03-08": "Finance digest — 8 Mar 2026",
+  "finance/2026-03-09": "Finance digest — 9 Mar 2026",
+  "finance/2026-03-10": "Finance digest — 10 Mar 2026",
+  "finance/2026-03-11": "Finance digest — 11 Mar 2026",
+  "finance/2026-03-12": "Finance digest — 12 Mar 2026",
+  "finance/2026-03-13": "Finance digest — 13 Mar 2026",
+  "finance/2026-03-14": "Finance digest — 14 Mar 2026",
+  "finance/2026-03-15": "Finance digest — 15 Mar 2026",
+  "finance/2026-03-16": "Finance digest — 16 Mar 2026",
+  "finance/2026-03-17": "Finance digest — 17 Mar 2026",
+  "finance/2026-03-18": "Finance digest — 18 Mar 2026",
+  "finance/2026-03-19": "Finance digest — 19 Mar 2026",
+  "finance/2026-03-20": "Finance digest — 20 Mar 2026",
+  "finance/2026-03-21": "Finance digest — 21 Mar 2026",
+  "finance/2026-03-22": "Finance digest — 22 Mar 2026",
+  "finance/2026-03-23": "Finance digest — 23 Mar 2026",
+  "finance/2026-03-24": "Finance digest — 24 Mar 2026",
+  "finance/2026-03-25": "Finance digest — 25 Mar 2026",
+  "finance/2026-03-26": "Finance digest — 26 Mar 2026",
+  "finance/2026-03-27": "Finance digest — 27 Mar 2026",
+  "finance/2026-03-28": "Finance digest — 28 Mar 2026",
+  "finance/2026-03-29": "Finance digest — 29 Mar 2026",
+  "finance/2026-03-30": "Finance digest — 30 Mar 2026",
+  "finance/2026-03-31": "Finance digest — 31 Mar 2026",
   "finance/2026-04-01": "Finance digest — 1 Apr 2026",
   "finance/2026-04-02": "Finance digest — 2 Apr 2026",
   "finance/2026-04-03": "Finance digest — 3 Apr 2026",

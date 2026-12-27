@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-03-19",
+ "title": "Finance digest — 19 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-19&topic=finance",
+ "source": "/data/finance/2026-03-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > ECB holds at 2% and raises its 2026 inflation forecast to 2.6%",
+   "section": "World",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "The ECB kept the deposit rate at 2.00% for a sixth straight meeting and raised its 2026 inflation forecast to 2.6% from 1.9%, citing higher energy prices. It cut its 2026 growth forecast to 0.9% from 1.2%. Lagarde said the war creates upside risks to inflation and downside risks to growth. Source: [ECB, 19 Mar](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260319~3057739775.en.html)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Bank of England, Bank of Japan and SNB hold rates",
+   "section": "World",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "The Bank of England voted 9-0 to keep Bank Rate at 3.75% and said inflation could reach 3.5%. The Bank of Japan held its policy rate at 0.75%, with Hajime Takata again voting for a rise to 1.0%. The Swiss National Bank kept its rate at 0% and said it was more willing to intervene in the currency market. Source: [Reuters, 19 Mar](https://www.reuters.com/business/finance/global-markets-central-banks-2026-03-19)."
+  },
+  {
+   "idx": 2,
+   "title": "World > FedEx beats estimates and raises its full-year outlook",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "FedEx reported adjusted earnings of $5.25 per share against a $4.09 estimate and revenue of $24 billion. It raised its fiscal 2026 adjusted EPS forecast to $19.30 to $20.10. Shares rose about 9% in extended trading. Source: [CNBC, 19 Mar](https://www.cnbc.com/2026/03/19/fedex-fdx-q3-2026-earnings.html)."
+  }
+ ]
+}

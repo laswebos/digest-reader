@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-03-11",
+ "title": "Finance digest — 11 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-11&topic=finance",
+ "source": "/data/finance/2026-03-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > US CPI rises 2.4% in the year to February, as expected",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The consumer price index rose 0.3% in February, putting the annual rate at 2.4%, in line with forecasts. Core inflation rose 0.2% on the month and 2.5% on the year. The report covered the period before the oil price spike caused by the Iran war. Source: [CNBC, 11 Mar](https://www.cnbc.com/2026/03/11/cpi-inflation-report-february-2026.html)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > ADX trading jumps after reopening, led by dividend stocks",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "ADX said trades totaled AED 4.8 billion in the first three sessions after trading resumed on 4 March. Turnover on 5 March reached AED 1.93 billion, 58% above the 2025 daily average. The exchange said dividend payouts and a deep investor base supported the market. Source: [WAM, 11 Mar](https://www.wam.ae/en/article/bz5f1zn-adx-trading-momentum-underscores-market-resilience)."
+  }
+ ]
+}

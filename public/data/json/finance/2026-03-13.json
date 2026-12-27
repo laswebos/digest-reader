@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-03-13",
+ "title": "Finance digest — 13 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-13&topic=finance",
+ "source": "/data/finance/2026-03-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > US fourth-quarter growth revised down to 0.7% as war hits sentiment",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The Commerce Department cut its estimate for fourth-quarter GDP growth to an annualized 0.7% from 1.4%, with the government shutdown subtracting 1.16 percentage points. The PCE price index rose 2.8% in the year to January and core PCE rose 3.1%. The University of Michigan's preliminary March sentiment index fell to 55.5, and the S&P 500 lost 1.6% for a third straight weekly loss. Source: [AP, 13 Mar](https://apnews.com/article/stocks-oil-iran-dow-jones-fbaf44c8ea236a7e966bfcddef305ac3)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > UAE stocks extend losses as war enters third week",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Dubai's DFM index fell 1.7% on Friday to log its second-biggest weekly percentage loss in six years. Emirates NBD dropped 4.9% and Emaar slid 3%. Abu Dhabi's index fell 1.6% for a fourth straight weekly loss. Source: [Reuters, 13 Mar](https://www.reuters.com/world/middle-east/uae-stocks-fall-fears-prolonged-middle-east-conflict-2026-03-13)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Ajman's iron, steel and metal factories reach 190 in 2025",
+   "section": "MENA",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The Ajman Chamber said the number of iron, steel and metal factories in the emirate reached 190 in 2025 and membership of newly registered factories rose 28%. Memberships in the sector reached 745, up about 5%. The figures were shared at the first export shipment by BelRemaitha Steel Factory. Source: [WAM, 13 Mar](https://www.wam.ae/en/article/bz6lw5v-iron-steel-metal-industries-factories-ajman-reach)."
+  }
+ ]
+}
