@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Algo trading digest — 19 May 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>Algo trading digest — 19 May 2026</h1>
+<p>Algo trading news, research and tooling. Every item names its source.</p>
+<h2>Industry and regulation</h2>
+<p class="note">No new item in this section today.</p>
+<h2>Research and strategy ideas</h2>
+<h3>1. <span class="cat">Paper</span> Watching the book changes what a market maker can learn</h3>
+<p>Maran and Restelli model a maker who posts quotes against traders with private values. A trade hides the trader's value, but no trade reveals information about supply and demand. They show this feedback makes the problem learnable and give an elimination algorithm with square-root regret, without smoothness assumptions on the value distribution. Source: <a href="https://arxiv.org/abs/2605.19584">arXiv, 19 May</a>.</p>
+<h2>Quant</h2>
+<p class="note">No new item in this section today.</p>
+<h2>Code and libraries for algo trading</h2>
+<h3>1. <span class="cat">Breaking change</span> Deribit rejects edits to the mmp flag and to quote orders</h3>
+<p>From release 19.05.2026, sending a different mmp value on edit returns Invalid params. Editing a quote-originated order now returns order_not_found and leaves the quote open instead of cancelling it. In reject-taker self-match prevention, the taker may now be cancelled rather than rejected, with a cancel_reason set. Source: <a href="https://docs.deribit.com/changelogs/jsonrpc">Deribit, 19 May</a>.</p>
+<h2>Open-source crypto algo projects</h2>
+<p class="note">No new item in this section today.</p>
+<h2>Crypto market structure and quant research</h2>
+<h3>1. <span class="cat">Paper</span> Most machine-learning bitcoin signals die at ten basis points</h3>
+<p>The authors test XGBoost, LSTM and iTransformer on about 70,000 hourly BTC-USDT returns from 2018 to 2026 with a 27-fold walk-forward. All three make money before costs in some setups, and sign-based strategies lose it once costs reach ten basis points. A filter that trades only when the forecast beats a cost threshold cuts turnover and brings profit back. Source: <a href="https://arxiv.org/abs/2606.00060">arXiv, 19 May</a>.</p>
+</body></html>

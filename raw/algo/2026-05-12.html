@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Algo trading digest — 12 May 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>Algo trading digest — 12 May 2026</h1>
+<p>Algo trading news, research and tooling. Every item names its source.</p>
+<h2>Industry and regulation</h2>
+<p class="note">No new item in this section today.</p>
+<h2>Research and strategy ideas</h2>
+<p class="note">No new item in this section today.</p>
+<h2>Quant</h2>
+<p class="note">No new item in this section today.</p>
+<h2>Code and libraries for algo trading</h2>
+<h3>1. <span class="cat">Releases</span> Kraken adds fill-or-kill orders to spot REST</h3>
+<p>AddOrder and AddOrderBatch accept FOK in the time-in-force field. The order must fill completely and at once or it is cancelled. Until now clients had to emulate this with immediate-or-cancel and their own size check. Source: <a href="https://docs.kraken.com/exchange/changelog">Kraken, 12 May</a>.</p>
+<h3>2. <span class="cat">Releases</span> Gate puts take-profit and stop-loss into the order call</h3>
+<p>Spot and futures order endpoints now take TP/SL parameters in the same request as the main order. Clients no longer need a second call to attach an exit. Gate says this cuts the window in which a position sits unprotected. Source: <a href="https://www.gate.com/announcements/article/51168">Gate, 12 May</a>.</p>
+<h3>3. <span class="cat">Breaking change</span> Bitget changes depth channels and adds broker code support</h3>
+<p>Bitget removed the checksum field from WebSocket depth channels and added pseq to the futures book channel. Five classic trade endpoints now accept the X-CHANNEL-API-CODE header for rebate tracking. Any client that checked the depth checksum must change its code. Source: <a href="https://www.bitget.com/docs/classic/changelog/2026-05">Bitget, 12 May</a>.</p>
+<h2>Open-source crypto algo projects</h2>
+<h3>1. <span class="cat">Releases</span> ccxt 4.5.53 adds position history for two venues</h3>
+<p>The release adds fetchPositionsHistory for Blofin and fetchPositionHistory for Phemex. It also fixes ticker parsing on Bitfinex, tickers on Upbit and the created timestamp for unlisted Gate options. The Go build moved from interface{} to any. Source: <a href="https://github.com/ccxt/ccxt/releases/tag/v4.5.53">ccxt, 12 May</a>.</p>
+<h2>Crypto market structure and quant research</h2>
+<p class="note">No new item in this section today.</p>
+</body></html>
