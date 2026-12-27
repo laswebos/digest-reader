@@ -1,16 +1,16 @@
 {
- "stamp": "2026-12-27T04:17:58.728Z",
+ "stamp": "2026-12-27T05:06:56.740Z",
  "generated": "2026-12-27",
  "site": "https://digest-reader.freebuff.site",
  "days": {
-  "count": 209,
+  "count": 210,
   "first": "2026-06-01",
-  "last": "2026-12-26",
-  "daily": 209
+  "last": "2026-12-27",
+  "daily": 210
  },
- "files": 1940,
- "items": 8652,
- "digests": 1940,
+ "files": 1942,
+ "items": 8668,
+ "digests": 1942,
  "sections": 26,
  "categories": [
   {
@@ -23,11 +23,11 @@
   },
   {
    "name": "Markets",
-   "count": 966
+   "count": 970
   },
   {
    "name": "Regulation",
-   "count": 622
+   "count": 624
   },
   {
    "name": "Institutional",
@@ -43,7 +43,7 @@
   },
   {
    "name": "Tech and upgrades",
-   "count": 264
+   "count": 265
   },
   {
    "name": "Deals",
@@ -59,7 +59,7 @@
   },
   {
    "name": "Allocation",
-   "count": 226
+   "count": 229
   },
   {
    "name": "Chips",
@@ -71,7 +71,7 @@
   },
   {
    "name": "Breach",
-   "count": 151
+   "count": 152
   },
   {
    "name": "Funding",
@@ -123,7 +123,7 @@
   },
   {
    "name": "Performance",
-   "count": 56
+   "count": 60
   },
   {
    "name": "Launch or closure",
@@ -151,7 +151,7 @@
   },
   {
    "name": "People",
-   "count": 35
+   "count": 36
   },
   {
    "name": "Open source",
@@ -215,21 +215,21 @@
    "id": "investments",
    "label": "Investments",
    "weekly": false,
-   "days": 146,
-   "items": 404,
+   "days": 147,
+   "items": 412,
    "first": "2026-06-01",
-   "last": "2026-12-26",
-   "md": 146
+   "last": "2026-12-27",
+   "md": 147
   },
   {
    "id": "crypto",
    "label": "Crypto",
    "weekly": false,
-   "days": 201,
-   "items": 2053,
+   "days": 202,
+   "items": 2061,
    "first": "2026-06-01",
-   "last": "2026-12-26",
-   "md": 201
+   "last": "2026-12-27",
+   "md": 202
   },
   {
    "id": "algo",
@@ -1327,6 +1327,11 @@
    "date": "2026-12-26",
    "topics": 10,
    "items": 63
+  },
+  {
+   "date": "2026-12-27",
+   "topics": 2,
+   "items": 16
   }
  ],
  "feed": {

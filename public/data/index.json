@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T04:17:58.728Z",
+ "stamp": "2026-12-27T05:06:56.740Z",
  "generated": "2026-12-27",
  "topics": [
   "ai",
@@ -2372,6 +2372,10 @@
    "hardware",
    "ht",
    "launches"
+  ],
+  "2026-12-27": [
+   "investments",
+   "crypto"
   ]
  },
  "titles": {
@@ -3420,6 +3424,7 @@
   "investments/2026-12-24": "Investments digest — 24 Dec 2026",
   "investments/2026-12-25": "Investments digest — 25 Dec 2026",
   "investments/2026-12-26": "Investments digest — 26 Dec 2026",
+  "investments/2026-12-27": "Investments digest — 27 Dec 2026",
   "crypto/2026-06-01": "Crypto digest — 01 Jun 2026",
   "crypto/2026-06-02": "Crypto digest — 02 Jun 2026",
   "crypto/2026-06-03": "Crypto digest — 03 Jun 2026",
@@ -3629,6 +3634,7 @@
   "crypto/2026-12-24": "Crypto digest — 24 Dec 2026",
   "crypto/2026-12-25": "Crypto digest — 25 Dec 2026",
   "crypto/2026-12-26": "Crypto digest — 26 Dec 2026",
+  "crypto/2026-12-27": "Crypto digest — 27 Dec 2026",
   "algo/2026-06-01": "Algo trading digest — 01 Jun 2026",
   "algo/2026-06-02": "Algo trading digest — 02 Jun 2026",
   "algo/2026-06-03": "Algo trading digest — 03 Jun 2026",

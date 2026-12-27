@@ -1,0 +1,89 @@
+{
+ "topic": "investments",
+ "date": "2026-12-27",
+ "title": "Investments digest — 27 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-27&topic=investments",
+ "source": "/data/investments/2026-12-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hedge funds > Multi-manager funds take unusual losses and face a fee test in 2027",
+   "section": "Hedge funds",
+   "cat": "Performance",
+   "cats": [
+    "Performance"
+   ],
+   "text": "Balyasny Asset Management, Hudson Bay Capital and Walleye Capital all reported unusual losses in their flagship funds this year through November. Managers that spread money over many strategies had similar trades move together, mostly through AI exposure. Bigger rivals such as Citadel and Point72 did better. Investors now push the losers to prove their fees are worth it: multi-manager firms pass running costs to clients, and Barclays put those costs at up to about 7% of assets last year. Source: [WSJ, 25 Dec](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Ffinance%2Finvesting%2Fthis-year-s-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf)."
+  },
+  {
+   "idx": 1,
+   "title": "Hedge funds > Crypto hedge funds say they will not price in a quantum break",
+   "section": "Hedge funds",
+   "cat": "Performance",
+   "cats": [
+    "Performance"
+   ],
+   "text": "Crypto hedge funds told Hedgeweek that fears about AI and quantum computing cracking Bitcoin keys have pushed the price to a three-year low, but they treat it as a governance and leverage problem, not the end of the asset. One digital asset CIO asked whether real estate should be priced for an alien invasion. Some funds are buying into the fear. Source: [Hedgeweek, 26 Dec](https://hedgeweek.com/news/crypto-hedge-funds-refuse-to-price-in-the-encryption-apocalypse)."
+  },
+  {
+   "idx": 2,
+   "title": "CTAs > SG CTA Index gains 0.66% in December, 11.57% for the year",
+   "section": "CTAs",
+   "cat": "Performance",
+   "cats": [
+    "Performance"
+   ],
+   "text": "The SG CTA Index was up 0.66% in December and 11.57% for 2026, estimated to 26 December. What changed since 21 Dec: the December gain was 0.86% and the yearly figure 11.80%. The index tracks the largest CTAs open to new money. Source: [BarclayHedge, 26 Dec](https://portal.barclayhedge.com/cgi-bin/indices/displayHfIndex.cgi?indexCat=SG-Prime-Services-Indices&indexName=SG-CTA-Index)."
+  },
+  {
+   "idx": 3,
+   "title": "CTAs > Trend funds flip from short to 13.6% net long US stocks",
+   "section": "CTAs",
+   "cat": "Allocation",
+   "cats": [
+    "Allocation"
+   ],
+   "text": "CTAs moved from a heavy short in US equities to 13.6% of net asset value long after the S&P 500 rebounded 7.8% from its 15 December close. The level is far below the crowded 40% zone. Trend followers can add more if the index holds above 7,427. Source: [Tyrian Trade, 26 Dec](https://tyriantrade.com/social/home/post/6b43af72-833a-47b0-bdd7-97da5d33f679)."
+  },
+  {
+   "idx": 4,
+   "title": "CTAs > Leveraged funds cut $94.6 billion of futures at quarterly expiry",
+   "section": "CTAs",
+   "cat": "Performance",
+   "cats": [
+    "Performance"
+   ],
+   "text": "The CFTC report with a 21 December cut-off shows leveraged funds, which include CTAs and macro funds, cut $94.6 billion of futures notional, the largest weekly drop since 2021. Open interest fell at the same time, which points to quarterly roll mechanics. Asset managers went the other way and added $22.9 billion. Source: [AI Cap Index, 26 Dec](https://aicapindex.com/news/leveraged-funds-cut-95b-futures-as-credit-eases)."
+  },
+  {
+   "idx": 5,
+   "title": "Family offices > TriEdge Investments opens a Tel Aviv office after $50 million in Israeli startups",
+   "section": "Family offices",
+   "cat": "Allocation",
+   "cats": [
+    "Allocation"
+   ],
+   "text": "The single-family office of American businessman Simcha Hyman started operating in Tel Aviv, with an 800 square metre floor in Azrieli Sarona Tower and a plan for an incubator. It has put $50 million into more than ten Israeli startups since summer 2026, including Decart and Alma. Its global book also holds early positions in Anthropic and OpenAI. Source: [Calcalist, 22 Dec](https://calcalistech.com/ctechnews/article/r1cfrmdbxx)."
+  },
+  {
+   "idx": 6,
+   "title": "Family offices > BBVA builds a family office coverage team in Spain",
+   "section": "Family offices",
+   "cat": "People",
+   "cats": [
+    "People"
+   ],
+   "text": "BBVA Corporate and Investment Banking set up a team in Spain for family offices and rich individuals that manage money in house. The bank says the team brings together local business knowledge and its global work in investment, structured finance and custody. Spain had no dedicated coverage for this group before. Source: [BBVA, 22 Dec](https://bbva.com/en/enterprises/bbva-cib-brings-investment-banking-capabilities-closer-to-family-offices-in-spain/)."
+  },
+  {
+   "idx": 7,
+   "title": "Family offices > Claypond Capital moves from early cheques to $20 million Series B deals",
+   "section": "Family offices",
+   "cat": "Allocation",
+   "cats": [
+    "Allocation"
+   ],
+   "text": "Claypond Capital, the Bengaluru family office of Ranjan Pai, is moving from many small early cheques to about four or five Series B cheques of $20 million a year, Pai told The Times of India. The office has more than $1 billion under management and stakes in over 50 companies. AI is the exception to the later-stage rule: Claypond backed Emergent and Deccan AI and may still enter AI deals early with smaller cheques. Source: [Billionaire Herald, 26 Dec](https://billionaireherald.com/daily-family-office-news-december-26-2026-billionaireherald)."
+  }
+ ]
+}
