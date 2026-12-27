@@ -6,3 +6,4 @@ wrangler.log
 # Local screenshots and staged import files.
 shots/
 inbox/
+.scratch/
