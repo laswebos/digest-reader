@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-03-28",
+ "title": "AI coding digest — 28 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-28&topic=ai",
+ "source": "/data/ai/2026-03-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kilo Code 7.1.9 tightens config and permission guards",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Kilo Code 7.1.9 gates Kilo API calls behind enabled_providers to stop data leaks and makes FreeUsageLimitError non-retryable. It also adds a built-in kilo-config skill, forces permission prompts for config file edits and normalizes paths to block directory traversal. Source: [GitHub, 28 Mar](https://github.com/Kilo-Org/kilocode/releases/tag/v7.1.9)."
+  }
+ ]
+}

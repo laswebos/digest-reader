@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-03-30",
+ "title": "AI coding digest — 30 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-30&topic=ai",
+ "source": "/data/ai/2026-03-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI ships a Codex plugin for Claude Code",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI published an open-source Codex plugin for Claude Code that adds commands such as /codex:review, /codex:rescue and /codex:transfer. The plugin wraps the Codex app server, so Claude Code users can ask Codex to review changes, take over a task or continue a session. Source: [GitHub, 30 Mar](https://github.com/openai/codex-plugin-cc)."
+  },
+  {
+   "idx": 1,
+   "title": "Qwen Code 0.13.2 adds a bundled qc-helper skill",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Qwen Code 0.13.2 adds a bundled qc-helper skill and a qwen-code-claw reference with a README guide. It also fixes CRLF line endings on file edits and resolves the Git Bash path for node-pty on Windows. Source: [GitHub, 30 Mar](https://github.com/QwenLM/qwen-code/releases/tag/v0.13.2)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenCode 1.3.7 adds PowerShell support on Windows",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenCode 1.3.7 adds first-class PowerShell support on Windows and keeps JSONC comments when plugins install into config files. It also fixes OPENCODE_DISABLE_CLAUDE_CODE_PROMPT not applying to project-level CLAUDE.md. Source: [GitHub, 30 Mar](https://github.com/anomalyco/opencode/releases/tag/v1.3.7)."
+  }
+ ]
+}

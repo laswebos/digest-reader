@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-03-16",
+ "title": "AI coding digest — 16 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-16&topic=ai",
+ "source": "/data/ai/2026-03-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex CLI 0.115.0 adds full-resolution image inspection and a Python SDK",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Codex CLI 0.115.0 lets supported models request full-resolution image inspection through view_image and codex.emitImage, and adds a dedicated transcription mode for realtime WebSocket sessions. The v2 app-server gains filesystem RPCs and a new Python SDK, and Smart Approvals can route review requests through a guardian subagent. Source: [GitHub, 16 Mar](https://github.com/openai/codex/releases/tag/rust-v0.115.0)."
+  },
+  {
+   "idx": 1,
+   "title": "Cline 3.73.0 adds W&B Inference as a provider",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cline 3.73.0 adds W&B Inference by CoreWeave as an API provider with 17 models. It also improves parallel tool calling for OpenRouter and the Cline provider and makes tool handlers return errors instead of crashing. Source: [GitHub, 16 Mar](https://github.com/cline/cline/releases/tag/v3.73.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Qwen Code 0.12.4 bundles a /review skill",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Qwen Code 0.12.4 adds a bundled /review skill for code review and improves how individual LLM failures are handled in qualitative insights. It also adds DeepSeek R1 to output-token limit patterns. Source: [GitHub, 16 Mar](https://github.com/QwenLM/qwen-code/releases/tag/v0.12.4)."
+  }
+ ]
+}

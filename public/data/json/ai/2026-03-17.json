@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-03-17",
+ "title": "AI coding digest — 17 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-17&topic=ai",
+ "source": "/data/ai/2026-03-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.77 raises Opus 4.6 output limits to 64k by default",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.77 raises the default maximum output for Claude Opus 4.6 to 64k tokens and the upper bound for Opus 4.6 and Sonnet 4.6 to 128k tokens. It also adds an allowRead sandbox setting and fixes PreToolUse hooks that could bypass deny rules. Source: [GitHub, 17 Mar](https://github.com/anthropics/claude-code/releases/tag/v2.1.77)."
+  },
+  {
+   "idx": 1,
+   "title": "Gemini CLI 0.34.0 adds a resume footer and tracker tools",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Gemini CLI 0.34.0 adds a chat resume footer when a session quits and tracker CRUD tools with visualization. It also raises the A2A agent timeout to 30 minutes and adds extra proto-pollution safety checks. Source: [GitHub, 17 Mar](https://github.com/google-gemini/gemini-cli/releases/tag/v0.34.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Kaspersky finds fake Claude Code installers that drop infostealers",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Kaspersky reported a campaign that buys ads for searches such as Claude Code download and sends users to pages that copy the official install docs. The fake installers and lookalike sites for OpenClaw drop malware that takes credentials, browser sessions, wallet data and local files. Source: [Kaspersky, 17 Mar](https://www.kaspersky.com/about/press-releases/kaspersky-discovers-infostealers-mimicking-claude-code-openclaw-and-other-ai-developer-tools)."
+  },
+  {
+   "idx": 3,
+   "title": "Kilo Code 7.0.48 adds WarpGrep codebase search",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Kilo Code 7.0.48 adds the WarpGrep AI-powered codebase search tool and granular bash permission rules. It also guards the prompt-enhance feature against prompt injection and fixes the config schema URL. Source: [GitHub, 17 Mar](https://github.com/Kilo-Org/kilocode/releases/tag/v7.0.48)."
+  }
+ ]
+}

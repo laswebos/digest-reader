@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-03-26",
+ "title": "AI coding digest — 26 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-26&topic=ai",
+ "source": "/data/ai/2026-03-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.84 adds a PowerShell tool preview on Windows",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.84 adds an opt-in preview of a PowerShell tool for Windows and a TaskCreated hook for tasks made with TaskCreate. It also adds env vars to override model support and picker labels for pinned models on Bedrock, Vertex and Foundry. Source: [GitHub, 26 Mar](https://github.com/anthropics/claude-code/releases/tag/v2.1.84)."
+  },
+  {
+   "idx": 1,
+   "title": "Codex CLI 0.117.0 makes plugins a first-class workflow",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Codex CLI 0.117.0 lets Codex sync product-scoped plugins at startup, browse them with /plugins and install or remove them with updated auth handling. Sub-agents also move to readable path-based addresses like /root/agent_a with structured inter-agent messaging. Source: [GitHub, 26 Mar](https://github.com/openai/codex/releases/tag/rust-v0.117.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Cline 3.76.0 launches Kanban by default in the CLI",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cline 3.76.0 adds a Kanban launch modal in the webview, and the CLI now launches Kanban by default with a migration view. It also adds repeated tool call loop detection to stop infinite loops that waste tokens. Source: [GitHub, 26 Mar](https://github.com/cline/cline/releases/tag/v3.76.0)."
+  }
+ ]
+}

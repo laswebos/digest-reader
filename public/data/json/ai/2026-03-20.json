@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-03-20",
+ "title": "AI coding digest — 20 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-20&topic=ai",
+ "source": "/data/ai/2026-03-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.81 adds a --bare flag for scripts",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.81 adds a --bare flag for scripted -p calls that skips hooks, LSP, plugin sync and skill walks, and requires an API key or apiKeyHelper. A --channels permission relay can also forward tool approval prompts to the user's phone. Source: [GitHub, 20 Mar](https://github.com/anthropics/claude-code/releases/tag/v2.1.81)."
+  },
+  {
+   "idx": 1,
+   "title": "Kilo Code 7.1.0 adds workspace support and GPT-5.4 xhigh",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Kilo Code 7.1.0 adds initial workspace support to the TUI, saves settings changes automatically and adds Copilot GPT-5.4 xhigh support. It also replaces x-opencode headers with x-kilo headers as Kilo moves further from its OpenCode base. Source: [GitHub, 20 Mar](https://github.com/Kilo-Org/kilocode/releases/tag/v7.1.0)."
+  }
+ ]
+}

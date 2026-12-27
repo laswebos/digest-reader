@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-03-14",
+ "title": "AI coding digest — 14 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-14&topic=ai",
+ "source": "/data/ai/2026-03-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.76 adds MCP elicitation dialogs",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.76 adds MCP elicitation, so an MCP server can ask for structured input mid-task through a form or browser dialog. The release also adds Elicitation and ElicitationResult hooks, a --name flag for sessions and worktree.sparsePaths for large monorepos. Source: [GitHub, 14 Mar](https://github.com/anthropics/claude-code/releases/tag/v2.1.76)."
+  }
+ ]
+}

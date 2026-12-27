@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-03-03",
+ "title": "AI coding digest — 3 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-03&topic=ai",
+ "source": "/data/ai/2026-03-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Cursor 2.6 adds MCP Apps and team plugin marketplaces",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cursor 2.6 brings interactive MCP Apps into agent chats, so tools such as Amplitude charts, Figma diagrams and tldraw whiteboards can render inside the editor. Teams and Enterprise admins can also run private plugin marketplaces and multiple Debug mode sessions at once. Source: [Cursor, 3 Mar](https://cursor.com/changelog/2-6)."
+  },
+  {
+   "idx": 1,
+   "title": "Gemini CLI 0.32.0 adds model steering and task tracking",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Gemini CLI 0.32.0 adds workspace model steering, a task tracker service and an Agent kind for sub-agent classification. Extensions now load in parallel, and the release improves A2A streaming task continuity. Source: [GitHub, 3 Mar](https://github.com/google-gemini/gemini-cli/releases/tag/v0.32.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Qwen Code 0.11.1 uses AGENTS.md as the default context file",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Qwen Code 0.11.1 reads AGENTS.md as its default context file and adds a Ctrl+Y shortcut to retry a failed request. It also improves the authentication dialog and fixes ACP protocol compatibility with the Zed editor. Source: [GitHub, 3 Mar](https://github.com/QwenLM/qwen-code/releases/tag/v0.11.1)."
+  },
+  {
+   "idx": 3,
+   "title": "Cline 3.69.0 restores native file editing for GPT-OSS models",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cline 3.69.0 restores native file editing on OpenAI-compatible GPT-OSS models and improves hooks support for Windows PowerShell. It also retries nested git restores to prevent leftover .git_disabled state in checkpoints and fixes Chinese filename escaping in the diff view. Source: [GitHub, 3 Mar](https://github.com/cline/cline/releases/tag/v3.69.0)."
+  }
+ ]
+}

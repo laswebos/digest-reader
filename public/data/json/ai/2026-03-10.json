@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-03-10",
+ "title": "AI coding digest — 10 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-10&topic=ai",
+ "source": "/data/ai/2026-03-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.72 adds /plan descriptions and an ExitWorktree tool",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.72 lets users give /plan a short description so plan mode starts at once, and adds an ExitWorktree tool to leave a worktree session. It also adds a way to stop cron jobs mid-session and puts more read-only commands on the bash auto-approval list. Source: [GitHub, 10 Mar](https://github.com/anthropics/claude-code/releases/tag/v2.1.72)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-03-06",
+ "title": "AI coding digest — 6 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-06&topic=ai",
+ "source": "/data/ai/2026-03-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex Security enters research preview with an application security agent",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI released Codex Security in research preview for ChatGPT Pro, Enterprise, Business and Edu customers through Codex web, with free usage for the first month. The agent, formerly Aardvark, builds project context to find and patch vulnerabilities, and OpenAI says its beta cohort scanned more than 1.2 million commits and found 792 critical and 10,561 high-severity issues. Source: [OpenAI, 6 Mar](https://openai.com/index/codex-security-now-in-research-preview/)."
+  },
+  {
+   "idx": 1,
+   "title": "Cline 3.71.0 adds GPT-5.4 for ChatGPT subscribers",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cline 3.71.0 makes GPT-5.4 models available to users who sign in with a ChatGPT subscription. It also adds a Notification hook for attention and completion boundaries and improves reconnect handling for streamable HTTP MCP servers. Source: [GitHub, 6 Mar](https://github.com/cline/cline/releases/tag/v3.71.0)."
+  }
+ ]
+}

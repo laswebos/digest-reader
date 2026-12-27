@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-03-07",
+ "title": "AI coding digest — 7 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-07&topic=ai",
+ "source": "/data/ai/2026-03-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.71 adds /loop and in-session cron jobs",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.71 adds a /loop command that runs a prompt or slash command on a recurring interval, plus cron scheduling tools for recurring prompts inside a session. The release also lets users rebind the voice push-to-talk key and adds several common text utilities to the bash auto-approval list. Source: [GitHub, 7 Mar](https://github.com/anthropics/claude-code/releases/tag/v2.1.71)."
+  }
+ ]
+}

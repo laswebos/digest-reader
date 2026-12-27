@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-03-01",
+ "title": "AI coding digest — 1 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-01&topic=ai",
+ "source": "/data/ai/2026-03-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Cognition shows an early build of SWE-1.6",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cognition shared an early preview of SWE-1.6, its next in-house coding model, and says the current checkpoint scores 11% higher than SWE-1.5 on SWE-Bench Pro. The model runs at 950 tokens per second and is in early access for a small group of Windsurf users, and Cognition says it still overthinks and checks its own work too much. Source: [Cognition, 1 Mar](https://cognition.com/blog/swe-1-6-preview)."
+  },
+  {
+   "idx": 1,
+   "title": "ClawJacked lets a malicious site take over a local OpenClaw agent",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Oasis Security showed that a malicious website can open a WebSocket to the local OpenClaw gateway and guess its password at hundreds of attempts per second, because localhost connections skip rate limits. A guessed password lets the site pair as a trusted device and read files or run commands, and OpenClaw fixed the flaw in version 2026.2.26. Source: [BleepingComputer, 1 Mar](https://www.bleepingcomputer.com/news/security/clawjacked-attack-let-malicious-websites-hijack-openclaw-to-steal-data)."
+  }
+ ]
+}

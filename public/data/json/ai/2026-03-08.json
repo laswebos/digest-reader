@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-03-08",
+ "title": "AI coding digest — 8 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-08&topic=ai",
+ "source": "/data/ai/2026-03-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenClaw 2026.3.7 opens a context engine plugin slot",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenClaw 2026.3.7 adds a ContextEngine plugin slot with lifecycle hooks for bootstrap, ingest, assemble, compact, afterTurn and subagent events. Plugins such as lossless-claw can now supply their own context management without changing core compaction logic, and behaviour stays the same when no plugin is set. Source: [GitHub, 8 Mar](https://github.com/openclaw/openclaw/releases/tag/v2026.3.7)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-03-09",
+ "title": "AI coding digest — 9 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-09&topic=ai",
+ "source": "/data/ai/2026-03-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic launches Code Review inside Claude Code",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic launched Code Review in Claude Code as a research preview for Claude for Teams and Enterprise customers. The multi-agent reviewer comments on pull requests in GitHub, focuses on logical errors over style, and costs an estimated $15 to $25 per review on average, according to TechCrunch. Source: [TechCrunch, 9 Mar](https://techcrunch.com/2026/03/09/anthropic-launches-code-review-tool-to-check-flood-of-ai-generated-code)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenClaw 2026.3.8 adds backup create and verify commands",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenClaw 2026.3.8 adds openclaw backup create and openclaw backup verify for local state archives, with options to skip the workspace or save only the config. The release also adds a remote gateway token field to macOS onboarding and a silence timeout setting for Talk mode. Source: [GitHub, 9 Mar](https://github.com/openclaw/openclaw/releases/tag/v2026.3.8)."
+  },
+  {
+   "idx": 2,
+   "title": "Qwen Code 0.12.0 adds an HTML viewer for tool results",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Qwen Code 0.12.0 adds an HTML export viewer for tool call results and streaming terminal capture with GIF generation. It also adds custom QC commands for GitHub workflows and fixes Windows command frontmatter parsing. Source: [GitHub, 9 Mar](https://github.com/QwenLM/qwen-code/releases/tag/v0.12.0)."
+  }
+ ]
+}

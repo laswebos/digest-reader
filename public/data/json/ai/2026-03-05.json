@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-03-05",
+ "title": "AI coding digest — 5 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-05&topic=ai",
+ "source": "/data/ai/2026-03-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Cursor Automations runs agents on schedules and events",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cursor Automations lets users start cloud agents from a schedule, a Slack message, a new Linear issue, a merged pull request or a PagerDuty incident, with webhooks for custom events. Each run gets a sandbox, the configured MCPs and a memory tool that learns from past runs. Source: [Cursor, 5 Mar](https://cursor.com/blog/automations)."
+  },
+  {
+   "idx": 1,
+   "title": "Copilot code review moves to an agentic tool-calling architecture",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GitHub made Copilot code review generally available on an agentic tool-calling architecture for Pro, Pro+, Business and Enterprise users. The reviewer now gathers broader repository context such as related code and directory structure before it comments on a change. Source: [GitHub, 5 Mar](https://github.blog/changelog/2026-03-05-copilot-code-review-now-runs-on-an-agentic-architecture/)."
+  },
+  {
+   "idx": 2,
+   "title": "Claude Code 2.1.69 adds a /claude-api skill and voice input in 10 more languages",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.69 adds a /claude-api skill for building with the Claude API and Anthropic SDK, and extends voice speech-to-text to 10 more languages for a total of 20. It also adds an effort-level label to the logo and spinner and an optional session name for /remote-control. Source: [GitHub, 5 Mar](https://github.com/anthropics/claude-code/releases/tag/v2.1.69)."
+  },
+  {
+   "idx": 3,
+   "title": "Windsurf adds GPT-5.4 with reasoning levels",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GPT-5.4 arrived in Windsurf with reasoning levels from none to extra high, priced from 1x to 8x credits for a limited promotional period. It is available to Pro, Teams, Enterprise and trial users. Source: [Windsurf, 5 Mar](https://devin.ai/blog/gpt-54)."
+  }
+ ]
+}

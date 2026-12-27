@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-03-04",
+ "title": "AI coding digest — 4 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-04&topic=ai",
+ "source": "/data/ai/2026-03-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex app comes to Windows with a native agent sandbox",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI released the Codex app for Windows with the same project sidebar, parallel agent threads and review pane as the macOS build. The app runs natively in PowerShell with a new Windows-native sandbox built on restricted tokens, filesystem controls and dedicated sandbox accounts, so agents do not need WSL or a virtual machine. Source: [OpenAI Developers, 4 Mar](https://developers.openai.com/codex/changelog)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.68 makes medium effort the default for Opus 4.6",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.68 sets Opus 4.6 to medium effort by default for Max and Team subscribers and brings back the ultrathink keyword for a high-effort turn. The release also removes Opus 4 and 4.1 from the first-party API, so users with those models pinned move to Opus 4.6. Source: [GitHub, 4 Mar](https://github.com/anthropics/claude-code/releases/tag/v2.1.68)."
+  },
+  {
+   "idx": 2,
+   "title": "Copilot Memory turns on by default for Pro and Pro+ users",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GitHub enabled Copilot Memory by default for all Copilot Pro and Pro+ users in public preview. The feature keeps a repository-level understanding of the codebase so the assistant does not need the same context explained again. Source: [GitHub, 4 Mar](https://github.blog/changelog/2026-03-04-copilot-memory-now-on-by-default-for-pro-and-pro-users-in-public-preview/)."
+  },
+  {
+   "idx": 3,
+   "title": "Cline 3.70.0 publishes API docs and updates token cost as usage arrives",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cline 3.70.0 added API docs for authentication, chat completions and the SDK, and hook payloads now include the model provider and slug. Token and cost updates appear as usage chunks arrive instead of after a tool call finishes. Source: [GitHub, 4 Mar](https://github.com/cline/cline/releases/tag/v3.70.0)."
+  }
+ ]
+}

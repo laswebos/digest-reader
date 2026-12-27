@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-03-18",
+ "title": "AI coding digest — 18 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-18&topic=ai",
+ "source": "/data/ai/2026-03-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Windsurf moves to quota plans and adds a $200 Max tier",
+   "section": "",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Windsurf replaced its credit system with daily and weekly usage quotas across Free, Pro at $20 and Teams at $40 per seat, and added a Max plan at $200 a month. The new plans took effect on 19 March, and existing paid subscribers keep their price with an extra free week to try the new system. Source: [Windsurf, 18 Mar](https://windsurf.com/blog/windsurf-pricing-plans)."
+  },
+  {
+   "idx": 1,
+   "title": "GPT-5.3-Codex becomes GitHub Copilot's first long-term support model",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GitHub named GPT-5.3-Codex its first long-term support model for Copilot Business and Enterprise, keeping it available for 12 months through 4 February 2027. It also becomes the base model for Copilot, replacing GPT-4.1, with a 1x premium request multiplier. Source: [GitHub, 18 Mar](https://github.blog/changelog/2026-03-18-gpt-5-3-codex-long-term-support-in-github-copilot/)."
+  },
+  {
+   "idx": 2,
+   "title": "Claude Code 2.1.79 adds Console login and fixes print-mode hangs",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.79 adds a --console flag to claude auth login for Anthropic Console API billing and a turn-duration toggle in /config. It also fixes claude -p hanging when spawned without explicit stdin and Ctrl+C not working in print mode. Source: [GitHub, 18 Mar](https://github.com/anthropics/claude-code/releases/tag/v2.1.79)."
+  },
+  {
+   "idx": 3,
+   "title": "Kilo Code 7.0.50 adds per-message undo and redo",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Kilo Code 7.0.50 adds undo and redo with a revert button for each message in the VS Code extension. It also removes the Always Allow button, updates mDNS defaults to kilo.local and improves session retry logic. Source: [GitHub, 18 Mar](https://github.com/Kilo-Org/kilocode/releases/tag/v7.0.50)."
+  }
+ ]
+}

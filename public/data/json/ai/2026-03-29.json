@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-03-29",
+ "title": "AI coding digest — 29 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-29&topic=ai",
+ "source": "/data/ai/2026-03-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenCode 1.3.4 adds prompt slots",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenCode 1.3.4 adds a prompt slot feature and moves session compaction to an effect-based architecture. It also upgrades OpenTUI to 0.1.91 and updates Effect to 4.0.0-beta.42. Source: [GitHub, 29 Mar](https://github.com/anomalyco/opencode/releases/tag/v1.3.4)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.87 fixes Cowork Dispatch message delivery",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.87 fixes a bug where messages in Cowork Dispatch were not delivered. It is a small fix release with no other listed changes. Source: [GitHub, 29 Mar](https://github.com/anthropics/claude-code/releases/tag/v2.1.87)."
+  }
+ ]
+}

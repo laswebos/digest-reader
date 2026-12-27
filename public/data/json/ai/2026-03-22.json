@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-03-22",
+ "title": "AI coding digest — 22 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-22&topic=ai",
+ "source": "/data/ai/2026-03-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenCode 1.3.0 adds GitLab Agent Platform support and Git-backed review",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenCode 1.3.0 adds full support for the GitLab Agent Platform, with automatic discovery of workflow models and WebSocket tool calls that use local tools. It also adds Git-backed session review for uncommitted changes and branch diffs, and removes the Anthropic OAuth plugin. Source: [GitHub, 22 Mar](https://github.com/anomalyco/opencode/releases/tag/v1.3.0)."
+  }
+ ]
+}
