@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T07:02:38.406Z",
+ "stamp": "2026-12-27T07:09:05.912Z",
  "generated": "2026-12-27",
  "topics": [
   "ai",
@@ -35,7 +35,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "launches"
   ],
   "2026-05-03": [
    "ai",
@@ -46,7 +47,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "review"
   ],
   "2026-05-04": [
    "ai",
@@ -112,7 +114,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "launches"
   ],
   "2026-05-10": [
    "ai",
@@ -123,7 +126,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "review"
   ],
   "2026-05-11": [
    "ai",
@@ -189,7 +193,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "launches"
   ],
   "2026-05-17": [
    "ai",
@@ -200,7 +205,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "review"
   ],
   "2026-05-18": [
    "ai",
@@ -266,7 +272,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "launches"
   ],
   "2026-05-24": [
    "ai",
@@ -277,7 +284,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "review"
   ],
   "2026-05-25": [
    "ai",
@@ -343,7 +351,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "launches"
   ],
   "2026-05-31": [
    "ai",
@@ -354,7 +363,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "review"
   ],
   "2026-06-01": [
    "ai",
@@ -4897,6 +4907,11 @@
   "ht/2026-12-25": "HT project digest — 25 Dec 2026",
   "ht/2026-12-26": "HT project digest — 26 Dec 2026",
   "ht/2026-12-27": "HT project digest — 27 Dec 2026",
+  "launches/2026-05-02": "Startups and product launches digest — 2 May 2026",
+  "launches/2026-05-09": "Startups and product launches digest — 9 May 2026",
+  "launches/2026-05-16": "Startups and product launches digest — 16 May 2026",
+  "launches/2026-05-23": "Startups and product launches digest — 23 May 2026",
+  "launches/2026-05-30": "Startups and product launches digest — 30 May 2026",
   "launches/2026-06-06": "Startups and product launches digest — 06 Jun 2026",
   "launches/2026-06-13": "Startups and product launches digest — 13 Jun 2026",
   "launches/2026-06-20": "Startups and product launches digest — 20 Jun 2026",
@@ -4927,6 +4942,11 @@
   "launches/2026-12-12": "Startups and product launches digest — 12 Dec 2026",
   "launches/2026-12-19": "Startups and product launches digest — 19 Dec 2026",
   "launches/2026-12-26": "Startups and product launches digest — 26 Dec 2026",
+  "review/2026-05-03": "Week in review — 3 May 2026",
+  "review/2026-05-10": "Week in review — 10 May 2026",
+  "review/2026-05-17": "Week in review — 17 May 2026",
+  "review/2026-05-24": "Week in review — 24 May 2026",
+  "review/2026-05-31": "Week in review — 31 May 2026",
   "review/2026-06-07": "Week in review — 07 Jun 2026",
   "review/2026-06-14": "Week in review — 14 Jun 2026",
   "review/2026-06-21": "Week in review — 21 Jun 2026",

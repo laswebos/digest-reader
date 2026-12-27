@@ -1,0 +1,49 @@
+{
+ "topic": "launches",
+ "date": "2026-05-30",
+ "title": "Startups and product launches digest — 30 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-30&topic=launches",
+ "source": "/data/launches/2026-05-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Wandesk puts a whole desktop in a browser tab",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "The product offers docs, sheets, slides, 3D, CAD and boards, plus storage, SQLite and a Python sandbox, with an assistant across all of it. It syncs between devices and led 30 May with 392 points. Launch: [producthunt.com/products/wandesk-ai](https://producthunt.com/products/wandesk-ai). Maker: [wandesk.ai](https://wandesk.ai). Source: [Product Hunt, 30 May](https://www.producthunt.com/leaderboard/daily/2026/5/30)."
+  },
+  {
+   "idx": 1,
+   "title": "Wingbits AI watches the sky and tells you when something changes",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Users describe what to watch, such as military aircraft in a region or a GPS jamming spike, and get an alert when it happens. It runs on its own network of more than 5,600 antennas in 120 countries. It placed second with 254 points. Launch: [producthunt.com/products/wingbits](https://producthunt.com/products/wingbits). Maker: [wingbits.com](https://wingbits.com). Source: [Product Hunt, 30 May](https://www.producthunt.com/leaderboard/daily/2026/5/30)."
+  },
+  {
+   "idx": 2,
+   "title": "Ava 2.0 closes the loop on an AI sales rep",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Artisan rebuilt its autonomous sales development agent so it can carry a lead from first contact to a booked meeting. It was among the top launches of 30 May with 369 points. Launch: [producthunt.com/products/artisan-3](https://producthunt.com/products/artisan-3). Maker: [artisan.co](https://artisan.co). Source: [ProductList, 30 May](https://productlist.info/daily/2026-05-30)."
+  },
+  {
+   "idx": 3,
+   "title": "Openstatus checks MCP servers the way a client would",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The health checker talks to a server as a real AI client, not with a simple ping, so it finds broken tools and slow answers. It reached 198 points. Launch: [producthunt.com/products/openstatus](https://producthunt.com/products/openstatus). Maker: [openstatus.dev](https://openstatus.dev). Source: [Product Hunt, 30 May](https://www.producthunt.com/leaderboard/daily/2026/5/30)."
+  }
+ ]
+}

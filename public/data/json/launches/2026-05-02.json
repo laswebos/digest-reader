@@ -1,0 +1,49 @@
+{
+ "topic": "launches",
+ "date": "2026-05-02",
+ "title": "Startups and product launches digest — 2 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-02&topic=launches",
+ "source": "/data/launches/2026-05-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Schole turns the work you already do into a lesson",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "The tool reads what a person is doing at work and builds short, task-based lessons around it. It aims at teams that want training inside the working day. It was the top launch of 2 May with 305 points. Launch: [producthunt.com/products/schole-2](https://producthunt.com/products/schole-2). Maker: [schole.ai](https://schole.ai). Source: [Product Hunt, 2 May](https://www.producthunt.com/leaderboard/daily/2026/5/2)."
+  },
+  {
+   "idx": 1,
+   "title": "Manus sells a cloud computer for agents",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Cloud Computer gives an agent a machine of its own, away from the user's laptop. The agent runs software and bots there while the person does something else. It placed second on the day. Launch: [producthunt.com/products/manus](https://producthunt.com/products/manus). Maker: [manus.im](https://manus.im). Source: [Product Hunt, 2 May](https://www.producthunt.com/leaderboard/daily/2026/5/2)."
+  },
+  {
+   "idx": 2,
+   "title": "Feather edits photos with models that stay on the Mac",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "The editor fills, selects and stacks photos on the machine, with no upload. It needs an Apple silicon Mac and costs once, not monthly. It reached 239 points. Launch: [producthunt.com/products/feather](https://producthunt.com/products/feather). Maker: [producthunt.com/products/feather](https://producthunt.com/products/feather). Source: [Product Hunt, 2 May](https://www.producthunt.com/leaderboard/daily/2026/5/2)."
+  },
+  {
+   "idx": 3,
+   "title": "Ara builds a business from a text thread",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "The product lets a founder set up and run a small business by sending messages. It was seventh on the day with 120 points. Launch: [producthunt.com/products/dereference-the-100x-ide](https://producthunt.com/products/dereference-the-100x-ide). Maker: [producthunt.com/products/dereference-the-100x-ide](https://producthunt.com/products/dereference-the-100x-ide). Source: [Product Hunt, 2 May](https://www.producthunt.com/leaderboard/daily/2026/5/2)."
+  }
+ ]
+}

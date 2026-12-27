@@ -1,0 +1,39 @@
+{
+ "topic": "launches",
+ "date": "2026-05-16",
+ "title": "Startups and product launches digest — 16 May 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-05-16&topic=launches",
+ "source": "/data/launches/2026-05-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Loova Agents runs an AI video studio for ads and product shots",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "The workspace makes video, product images and ad campaigns with several models and agents in one place. It targets marketers and small brands. It topped 16 May with 387 points. Launch: [producthunt.com/products/loova-agents](https://producthunt.com/products/loova-agents). Maker: [loova.ai](https://loova.ai). Source: [Product Hunt, 16 May](https://www.producthunt.com/leaderboard/daily/2026/5/16)."
+  },
+  {
+   "idx": 1,
+   "title": "Agentmemory gives coding agents a memory that fits the context",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The open-source tool stores what an agent learned and returns only what matters, which it says cuts tokens per session by up to 95% against pasting a CLAUDE.md. It keeps every memory searchable. It reached 307 points. Launch: [producthunt.com/products/agent-memory-dev](https://producthunt.com/products/agent-memory-dev). Maker: [producthunt.com/products/agent-memory-dev](https://producthunt.com/products/agent-memory-dev). Source: [Product Hunt, 16 May](https://www.producthunt.com/leaderboard/daily/2026/5/16)."
+  },
+  {
+   "idx": 2,
+   "title": "mysoft.ai opens a marketplace that takes any AI tool",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Builders list agents, workflows, custom GPTs, prompt packs, software and consulting, and the site handles payment and trust. It launched on Product Hunt on 16 May with eight sellers and 18 listings. The first hundred sellers pay 5% commission for life. Launch: [mysoft.ai](https://mysoft.ai). Maker: [mysoft.ai](https://mysoft.ai). Source: [LinkedIn, 16 May](https://linkedin.com/pulse/builder-who-saw-gap-decided-fill-ai-startup-imapact-vmgtc)."
+  }
+ ]
+}

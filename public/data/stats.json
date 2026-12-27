@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T07:02:38.406Z",
+ "stamp": "2026-12-27T07:09:05.912Z",
  "generated": "2026-12-27",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,9 +8,9 @@
   "last": "2026-12-27",
   "daily": 241
  },
- "files": 2229,
- "items": 9053,
- "digests": 2229,
+ "files": 2239,
+ "items": 9073,
+ "digests": 2239,
  "sections": 26,
  "categories": [
   {
@@ -30,12 +30,12 @@
    "count": 643
   },
   {
-   "name": "Institutional",
-   "count": 418
+   "name": "Dev tools",
+   "count": 419
   },
   {
-   "name": "Dev tools",
-   "count": 416
+   "name": "Institutional",
+   "count": 418
   },
   {
    "name": "Paper",
@@ -83,7 +83,7 @@
   },
   {
    "name": "AI",
-   "count": 122
+   "count": 127
   },
   {
    "name": "Rates",
@@ -134,16 +134,16 @@
    "count": 55
   },
   {
+   "name": "B2B",
+   "count": 52
+  },
+  {
    "name": "Price rise",
    "count": 49
   },
   {
-   "name": "B2B",
-   "count": 46
-  },
-  {
    "name": "Consumer",
-   "count": 44
+   "count": 49
   },
   {
    "name": "People",
@@ -155,7 +155,7 @@
   },
   {
    "name": "Open source",
-   "count": 27
+   "count": 28
   },
   {
    "name": "Ending soon",
@@ -265,11 +265,11 @@
    "id": "launches",
    "label": "Startups and product launches",
    "weekly": true,
-   "days": 30,
-   "items": 299,
-   "first": "2026-06-06",
+   "days": 35,
+   "items": 319,
+   "first": "2026-05-02",
    "last": "2026-12-26",
-   "md": 30
+   "md": 35
   },
   {
    "id": "review",
@@ -290,12 +290,12 @@
   },
   {
    "date": "2026-05-02",
-   "topics": 9,
-   "items": 3
+   "topics": 10,
+   "items": 7
   },
   {
    "date": "2026-05-03",
-   "topics": 9,
+   "topics": 10,
    "items": 0
   },
   {
@@ -325,12 +325,12 @@
   },
   {
    "date": "2026-05-09",
-   "topics": 9,
-   "items": 4
+   "topics": 10,
+   "items": 8
   },
   {
    "date": "2026-05-10",
-   "topics": 9,
+   "topics": 10,
    "items": 3
   },
   {
@@ -360,12 +360,12 @@
   },
   {
    "date": "2026-05-16",
-   "topics": 9,
-   "items": 5
+   "topics": 10,
+   "items": 8
   },
   {
    "date": "2026-05-17",
-   "topics": 9,
+   "topics": 10,
    "items": 1
   },
   {
@@ -395,12 +395,12 @@
   },
   {
    "date": "2026-05-23",
-   "topics": 9,
-   "items": 11
+   "topics": 10,
+   "items": 16
   },
   {
    "date": "2026-05-24",
-   "topics": 9,
+   "topics": 10,
    "items": 4
   },
   {
@@ -430,12 +430,12 @@
   },
   {
    "date": "2026-05-30",
-   "topics": 9,
-   "items": 4
+   "topics": 10,
+   "items": 8
   },
   {
    "date": "2026-05-31",
-   "topics": 9,
+   "topics": 10,
    "items": 8
   },
   {
