@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-08-03",
+ "title": "Algo trading digest — 3 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-03&topic=algo",
+ "source": "/data/algo/2026-08-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > BSE rewrites the pre-open auction in equity derivatives",
+   "section": "Industry and regulation",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The pre-open session stays 15 minutes but order entry now closes at 9:05 instead of 9:08. Limit and market orders take part in the equilibrium price, stop-loss orders are not allowed, and algo limit plus market orders in the first five minutes are permitted. Source: [BSE notice 20260803-36, 3 Aug](https://www.bseindia.com/downloads/UploadDocs/Notices/20260803-36/20260803-36.pdf)."
+  },
+  {
+   "idx": 1,
+   "title": "Industry and regulation > Mandate without Managers: Automated Market Makers as Verifiable Portfolio Products",
+   "section": "Industry and regulation",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Automated market makers (AMMs) are typically interpreted and evaluated as decentralized exchanges. Source: [arXiv, 3 Aug](https://arxiv.org/abs/2608.02917)."
+  },
+  {
+   "idx": 2,
+   "title": "Industry and regulation > Methodology for Modelling Token Economies and Performing Event Impact Analysis with DeTEcT",
+   "section": "Industry and regulation",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The objective of this paper is to provide a methodology for applying the DeTEcT framework to modelling token economies, to formalise the configuration of the simulation environment, and to introduce. Source: [arXiv, 3 Aug](https://arxiv.org/abs/2608.02475)."
+  }
+ ]
+}

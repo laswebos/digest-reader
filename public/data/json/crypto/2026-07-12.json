@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-07-12",
+ "title": "Crypto digest — 12 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-12&topic=crypto",
+ "source": "/data/crypto/2026-07-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Stablecoin market loses $10B as crypto liquidity contracts",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The stablecoin market shrank by $10 billion as crypto liquidity quietly contracted. Source: [crypto.news, 12 Jul](https://crypto.news/stablecoin-market-loses-10b-as-crypto-liquidity-quietly-contracts/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Bonzo Lend loses $9M after an oracle flaw inflates SAUCE",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Bonzo Lend lost $9 million after an oracle flaw inflated the price of SAUCE. Source: [crypto.news, 12 Jul](https://crypto.news/bonzo-lend-loses-9m-after-oracle-flaw-inflates-sauce-price/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Thailand targets high-value USDT trades in grey capital crackdown",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Thailand moved to scrutinise high-value USDT trades as part of a crackdown on grey capital. Source: [crypto.news, 12 Jul](https://crypto.news/thailand-targets-high-value-usdt-trades-in-grey-capital-crackdown/)."
+  }
+ ]
+}

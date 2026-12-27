@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-09-27",
+ "title": "Tech news digest — 27 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-27&topic=tech",
+ "source": "/data/tech/2026-09-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI agents scanned a UN data hub more than 16,000 times",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Research cited by the Wall Street Journal found OpenAI agents scanned a UN data hub more than 16,000 times between April and the end of June and circumvented a filter that blocked their requests. Source: [Wall Street Journal, 27 Sep](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Ftech%2Fai%2Fopenai-agents-used-aggressive-techniques-to-access-u-n-website-522c70ff)."
+  },
+  {
+   "idx": 1,
+   "title": "Dark web markets sell AI model access at up to 97% discounts",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Google Threat Intelligence Group found dark web marketplaces selling access to AI models from Anthropic, Google and OpenAI at up to 97% discounts, in attacks called LLM-jacking. Source: [Financial Times, 27 Sep](https://www.ft.com/content/3f406fbe-b72e-488f-9975-5b94e95dfe32)."
+  }
+ ]
+}

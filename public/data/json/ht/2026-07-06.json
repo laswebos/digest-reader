@@ -1,0 +1,39 @@
+{
+ "topic": "ht",
+ "date": "2026-07-06",
+ "title": "HT project digest — 06 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-06&topic=ht",
+ "source": "/data/ht/2026-07-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Tick sizes change for several USDⓈ-M perpetuals",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance announced tick-size updates for multiple USDⓈ-M perpetual futures contracts, effective on 7 and 8 July. Source: [Binance, 06 Jul](https://www.binance.com/en/support/announcement/313d5923733d4fdd9db339966bebe227)."
+  },
+  {
+   "idx": 1,
+   "title": "Binance Margin and Loan will delist TST and IOTX",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance Margin and Loan announced it will delist TST and IOTX on 10 July. Source: [Binance, 06 Jul](https://www.binance.com/en/support/announcement/2733031786ea4b2688696cf578ac339f)."
+  },
+  {
+   "idx": 2,
+   "title": "Bybit adds Open API domains for Japan region users",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Bybit added Japan-region Open API domains to its integration guidance. Source: [Bybit V5 changelog, 06 Jul](https://bybit-exchange.github.io/docs/changelog/v5)."
+  }
+ ]
+}

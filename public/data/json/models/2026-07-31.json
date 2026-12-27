@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-07-31",
+ "title": "AI models and offers digest — 31 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-31&topic=models",
+ "source": "/data/models/2026-07-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > DeepSeek V4 Flash matches GPT-5.6 Luna at about 60% lower cost",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "DeepSeek rolled out the official V4 Flash API in public beta. Artificial Analysis scores it 50 on its Intelligence Index, matching Gemini 3.6 Flash. Source: [The Decoder, 31 Jul](https://the-decoder.com/new-deepseek-flash-model-matches-openais-gpt-5-6-luna-at-roughly-60-percent-lower-cost/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Google DeepMind unveils Gemini Robotics 2",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Gemini Robotics 2 combines several AI models into one system to control robots of different shapes, from tabletop arms to humanoids. Source: [The Decoder, 31 Jul](https://the-decoder.com/google-deepmind-unveils-gemini-robotics-2-to-power-robots-of-all-shapes-from-tabletop-arms-to-humanoids/)."
+  },
+  {
+   "idx": 2,
+   "title": "Open and uncensored models, third-party gateways > Thinking Machines releases Inkling-Small, a 276B open model",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Inkling-Small has 276B total and 12B active parameters, and Thinking Machines says it bets on efficiency over size. Source: [The Decoder, 31 Jul](https://the-decoder.com/thinking-machines-bets-on-efficiency-over-size-with-its-second-model-inkling-small/)."
+  }
+ ]
+}

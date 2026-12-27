@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-07-22",
+ "title": "Finance digest — 22 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-22&topic=finance",
+ "source": "/data/finance/2026-07-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Alphabet Q2 revenue beats with Google Cloud up 82%",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Alphabet reported second-quarter revenue up 24% year on year to $119.8 billion, above $116.9 billion expected, with Google Cloud up 82% to $24.8 billion. Source: [Alphabet, 22 Jul](https://s206.q4cdn.com/479360582/files/doc_financials/2026/q2/2026q2-alphabet-earnings-release.pdf)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Tesla posts negative free cash flow of $1.1B",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Tesla reported negative second-quarter free cash flow of $1.1 billion, its first in over two years, partly on higher AI and robotics investment. Source: [Reuters, 22 Jul](https://www.reuters.com/business/media-telecom/elon-musks-tesla-posts-cash-burn-capex-surges-ai-robotaxi-push-2026-07-22/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > IBM Q2 revenue edges up 1% and misses estimates",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "IBM reported second-quarter revenue up 1% year on year to $17.2 billion against $17.6 billion expected, with infrastructure revenue down 7%. Source: [CNBC, 22 Jul](https://www.cnbc.com/2026/07/22/ibm-q2-earnings-report-2026.html)."
+  }
+ ]
+}

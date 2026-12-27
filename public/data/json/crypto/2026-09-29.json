@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-29",
+ "title": "Crypto digest — 29 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-29&topic=crypto",
+ "source": "/data/crypto/2026-09-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Ethereum schedules Glamsterdam on Sepolia for 6 October",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Ethereum scheduled the Glamsterdam upgrade for the Sepolia testnet on 6 October, before mainnet activation. Source: [Cointelegraph, 29 Sep](https://cointelegraph.com/news/ethereum-glamsterdam-upgrade-sepolia)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Morgan Stanley launches a Digital Asset Lab",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Morgan Stanley set up a Digital Asset Lab to test stablecoins and DeFi with clients and partners. Source: [crypto.news, 29 Sep](https://crypto.news/morgan-stanley-launches-digital-asset-lab-stablecoins/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > ECB wants to test AI-powered digital euro payments",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "The European Central Bank said it plans to test AI agents making payments in a digital euro prototype. Source: [crypto.news, 29 Sep](https://crypto.news/ecb-wants-to-test-ai-powered-digital-euro-payments/)."
+  }
+ ]
+}

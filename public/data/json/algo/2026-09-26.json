@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-09-26",
+ "title": "Algo trading digest — 26 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-26&topic=algo",
+ "source": "/data/algo/2026-09-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Packets, transactions and queues: design principles for HFT systems",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A measurement study of more than a year of CME market data tests the single-threaded event-loop rule for high-frequency trading systems and derives design principles for multi-threaded ones. Source: [arXiv, 26 Sep](https://arxiv.org/abs/2609.32848)."
+  },
+  {
+   "idx": 1,
+   "title": "Code and libraries for algo trading > vectorbt v1.1.1",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "vectorbt published version 1.1.1 of its vectorised backtesting library. Source: [GitHub, 26 Sep](https://github.com/polakowo/vectorbt/releases/tag/v1.1.1)."
+  }
+ ]
+}

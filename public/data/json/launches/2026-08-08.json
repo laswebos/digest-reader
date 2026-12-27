@@ -1,0 +1,59 @@
+{
+ "topic": "launches",
+ "date": "2026-08-08",
+ "title": "Startups and product launches digest — 8 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-08&topic=launches",
+ "source": "/data/launches/2026-08-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AgentSky runs cloud-hosted agents on any harness and any model",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The service offers on-demand cloud agents across harnesses and models, and took first place on 3 August with 441 upvotes. Source: [Product Hunt, 3 Aug](https://www.producthunt.com/posts/agentsky)."
+  },
+  {
+   "idx": 1,
+   "title": "Hey Noah is a proactive assistant that talks to your network",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "The assistant manages calendars, relationships and follow-ups across email, text and WhatsApp. It finished first on 4 August with 535 upvotes. Source: [Product Hunt, 4 Aug](https://www.producthunt.com/posts/hey-noah)."
+  },
+  {
+   "idx": 2,
+   "title": "AdAnt AI writes social ads and was the most-voted launch of August",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "It describes itself as Claude for viral, high-converting social ads and took 587 upvotes on 5 August, the highest of the month. Source: [Product Hunt, 5 Aug](https://www.producthunt.com/posts/adant-ai)."
+  },
+  {
+   "idx": 3,
+   "title": "Cloudflare OS is an open-source base for a company AI system",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "The project bills itself as a way to build the AI operating system for a company and won 6 August with 439 upvotes. Source: [Product Hunt, 6 Aug](https://www.producthunt.com/posts/cloudflare-os-2)."
+  },
+  {
+   "idx": 4,
+   "title": "Coldtea.ai aims to make software self-driving",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The developer tool won 7 August with 470 upvotes and 76 comments. Source: [Product Hunt, 7 Aug](https://www.producthunt.com/posts/coldtea)."
+  }
+ ]
+}

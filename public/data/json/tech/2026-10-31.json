@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-10-31",
+ "title": "Tech news digest — 31 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-31&topic=tech",
+ "source": "/data/tech/2026-10-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI lowers the target for its new round to $20bn",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "After earlier reports of a $30bn raise at a $1.25tn valuation, the target fell to $20bn with a first close expected below it. The Financial Times reported that a group of investors from the United Arab Emirates will lead. Source: [TechCrunch, 31 Oct](https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round)."
+  },
+  {
+   "idx": 1,
+   "title": "A judge lets the NAACP lawsuit over xAI data-centre pollution proceed",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The suit against xAI's Memphis data centre can go forward. It concerns gas turbines at the site and their effect on nearby residents. Source: [TechCrunch, 31 Oct](https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/). Why it matters: air permits for AI data centres can now be tested in court."
+  }
+ ]
+}

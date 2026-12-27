@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-27",
+ "title": "Crypto digest — 27 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-27&topic=crypto",
+ "source": "/data/crypto/2026-09-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitget hacker routes 4 BTC through Wasabi CoinJoin",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "The Bitget attacker moved 4 BTC through the Wasabi CoinJoin mixer to obscure the trail of the stolen funds. Source: [crypto.news, 27 Sep](https://crypto.news/bitget-hacker-routes-4-btc-through-wasabi-coinjoin/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > SEC staff: token buybacks do not make a crypto a security if the network works",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "SEC staff said open-market token buybacks do not turn a crypto asset into a security when the network is sufficiently decentralised. Source: [Decrypt, 27 Sep](https://decrypt.co/379398/sec-staff-token-buybacks-dont-make-crypto-security)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Payward expands Kraken with a $2bn acquisition push",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Payward, Kraken's parent, began a $2bn acquisition effort to expand its trading and payments businesses. Source: [crypto.news, 27 Sep](https://crypto.news/payward-expands-kraken-with-2b-acquisition-push/)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-07-22",
+ "title": "AI coding digest — 22 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-22&topic=ai",
+ "source": "/data/ai/2026-07-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code runs /code-review as a background subagent",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.218 moves code review into a background subagent, so review work no longer fills the main conversation. Source: [Claude Code release, 22 Jul](https://github.com/anthropics/claude-code/releases/tag/v2.1.218)."
+  },
+  {
+   "idx": 1,
+   "title": "Cline Code for macOS ships its first public desktop app",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cline released the first signed, notarized desktop app for macOS to run and inspect Cline agent sessions outside the editor. Source: [Cline release, 22 Jul](https://github.com/cline/cline/releases/tag/desktop-v0.0.2)."
+  }
+ ]
+}

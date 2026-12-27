@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-07-30",
+ "title": "AI coding digest — 30 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-30&topic=ai",
+ "source": "/data/ai/2026-07-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Study tests whether self-repair feedback helps small code models fix programs",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A preregistered placebo-controlled study in arXiv looks at self-repair feedback in small frozen code models. The title frames the result as falsification, not exposure. Source: [arXiv, 30 Jun](https://arxiv.org/abs/2606.31511v1)."
+  }
+ ]
+}

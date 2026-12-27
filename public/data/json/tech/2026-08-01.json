@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-08-01",
+ "title": "Tech news digest — 1 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-01&topic=tech",
+ "source": "/data/tech/2026-08-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Ten advances in mathematics and theoretical computer science",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI shares new results on long-standing open problems in mathematics and theoretical computer science, including advances in geometry, cryptography, and complexity. Source: [OpenAI, 1 Aug](https://openai.com/index/ten-advances-in-mathematics/)."
+  },
+  {
+   "idx": 1,
+   "title": "EU will mandate labels on authentic-looking AI content starting August 2",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "It is a matter not only of customer protection, it’s also a matter of democracy protection.\". Source: [Engadget, 1 Aug](https://www.engadget.com/2227966/eu-mandate-labels-on-authentic-looking-ai-content/)."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "topic": "review",
+ "date": "2026-08-02",
+ "title": "Week in review — 2 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-02&topic=review",
+ "source": "/data/review/2026-08-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AI coding",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "No item was verified for this week in the backfill."
+  },
+  {
+   "idx": 1,
+   "title": "Models",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "No item was verified for this week in the backfill."
+  },
+  {
+   "idx": 2,
+   "title": "Tech",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "No item was verified for this week in the backfill."
+  },
+  {
+   "idx": 3,
+   "title": "Finance",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "No item was verified for this week in the backfill."
+  },
+  {
+   "idx": 4,
+   "title": "Investments",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "No item was verified for this week in the backfill."
+  },
+  {
+   "idx": 5,
+   "title": "Crypto",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "No item was verified for this week in the backfill."
+  },
+  {
+   "idx": 6,
+   "title": "Algo",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "No item was verified for this week in the backfill."
+  },
+  {
+   "idx": 7,
+   "title": "Hardware",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "tinycore-redpill 1.4.2.5 stopped resetting network interfaces at boot and extended the BMI2-free custom-modules path to DSM 7.4.1. Source: [tinycore-redpill, 1 Aug](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.2.5)."
+  },
+  {
+   "idx": 8,
+   "title": "HT",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "No item was verified for this week in the backfill."
+  }
+ ]
+}

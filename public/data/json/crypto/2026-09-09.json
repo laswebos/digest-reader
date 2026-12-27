@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-09",
+ "title": "Crypto digest — 09 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-09&topic=crypto",
+ "source": "/data/crypto/2026-09-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Consensys to split MetaMask into its own company",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Consensys said it would spin MetaMask out as a standalone company under its control, while staying silent on plans for an initial public offering. Source: [CoinDesk, 9 Sep](https://www.coindesk.com/business/2026/09/09/consensys-to-split-metamask-into-its-own-firm-while-staying-silent-on-ipo)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Circle buys Tazapay in a $400m all-stock deal",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Circle agreed to buy Singapore-based payments firm Tazapay in an all-stock deal valued at $400m to expand USDC into emerging markets. Source: [crypto.news, 9 Sep](https://crypto.news/circle-buys-tazapay-in-400m-all-stock-deal/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Tether pushes into private credit with a $400m fund",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Tether partnered with asset manager Fasanara on a $400m private credit fund, expanding the stablecoin issuer's investments beyond reserves. Source: [CoinDesk, 9 Sep](https://www.coindesk.com/business/2026/09/09/tether-pushes-into-private-credit-with-usd400-million-fund-with-fasanara)."
+  }
+ ]
+}

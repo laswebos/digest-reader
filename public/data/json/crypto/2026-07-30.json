@@ -1,0 +1,49 @@
+{
+ "topic": "crypto",
+ "date": "2026-07-30",
+ "title": "Crypto digest — 30 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-30&topic=crypto",
+ "source": "/data/crypto/2026-07-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > MoonPay launches PayBox for crypto payments inside ChatGPT",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "MoonPay introduced PayBox, a tool for crypto payments through ChatGPT. Source: [crypto.news, 30 Jul](https://crypto.news/moonpay-launches-paybox-for-chatgpt-crypto-payments/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Coinbase shares fall after a $1.36 per share quarterly loss",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Coinbase shares dropped after the exchange reported a second-quarter loss of $1.36 per share. Source: [crypto.news, 30 Jul](https://crypto.news/coinbase-shares-fall-after-1-36-per-share-q2-loss/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Strategy posts an $8.33B loss as its Bitcoin holdings sink",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Strategy reported an $8.33 billion loss as the value of its Bitcoin holdings fell. Source: [crypto.news, 30 Jul](https://crypto.news/strategy-posts-8-33b-loss-as-bitcoin-holdings-sink/)."
+  },
+  {
+   "idx": 3,
+   "title": "World > The merged CLARITY Act text lands, and here is what changed",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Lawmakers released the merged CLARITY Act text, with changes to how crypto assets and exchanges would be regulated. Source: [crypto.news, 30 Jul](https://crypto.news/clarity-act-merged-draft-what-is-in-it/)."
+  }
+ ]
+}

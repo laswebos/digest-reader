@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-10-26",
+ "title": "Algo trading digest — 26 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-26&topic=algo",
+ "source": "/data/algo/2026-10-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > Cboe widens what counts as a trading platform in its EDGA fee schedule",
+   "section": "Industry and regulation",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Cboe EDGA filed a rule change, effective on filing, that adds a use-based category to its definition of a trading platform. It now covers any system through which orders of others are executed, including a broker crossing system not filed as an ATS, a systematic internaliser, and a tokenised or blockchain environment. Source: [Federal Register, 26 Oct](https://www.federalregister.gov/documents/2026/10/26/2026-21746/self-regulatory-organizations-cboe-edga-exchange-inc-notice-of-filing-and-immediate-effectiveness-of). Why it matters: fee rules now reach venues that do not look like exchanges."
+  }
+ ]
+}

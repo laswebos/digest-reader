@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-08-12",
+ "title": "AI models and offers digest — 12 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-12&topic=models",
+ "source": "/data/models/2026-08-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Grok 4.6 ships with a 500K context and $2 and $6 pricing",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "xAI released Grok 4.6 with SpaceXAI and Cursor, built for long-running agents and visual work. It matches GPT-5.6 Sol on the Artificial Analysis Intelligence Index, and the first week came with twice the included usage in Cursor and Grok Build. Source: [Cursor blog, 12 Aug](https://cursor.com/blog/grok-4-6), [xAI model card, 12 Aug](https://media.x.ai/v1/website/card-4p6-4cd2dc57.pdf)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > ByteDance prices Seed 2.1 Turbo at $0.50 and $2.50",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The multimodal coding and agent model carries a 262K context at that rate. Source: [CSuite, 27 Aug](http://csuite.so/blog/ai-models-roundup-august-2026)."
+  }
+ ]
+}

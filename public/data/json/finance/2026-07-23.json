@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-07-23",
+ "title": "Finance digest — 23 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-23&topic=finance",
+ "source": "/data/finance/2026-07-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Intel Q2 revenue rises 25% to $16.1B",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Intel reported second-quarter revenue up 25% year on year to $16.1 billion, above $14.42 billion expected, its fastest sales growth in about 15 years. Source: [CNBC, 23 Jul](https://www.cnbc.com/2026/07/23/intel-intc-earnings-report-q2-2026.html)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Tesla falls 14.5% and Alphabet 6.9% on AI spending worries",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Tesla stock closed down 14.52% and Alphabet closed down 6.89% after both signalled higher AI spending, amid worries about returns. Source: [CNBC, 23 Jul](https://www.cnbc.com/2026/07/23/tesla-tsla-alphabet-googl-stock-today.html)."
+  }
+ ]
+}

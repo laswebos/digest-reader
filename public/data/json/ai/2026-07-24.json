@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-07-24",
+ "title": "AI coding digest — 24 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-24&topic=ai",
+ "source": "/data/ai/2026-07-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.219 makes Claude Opus 5 the default Opus model",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release adds Claude Opus 5 with a 1M-token context and fast mode priced at $10 input and $50 output per million tokens. It also adds the sandbox.network controls. Source: [Claude Code release, 24 Jul](https://github.com/anthropics/claude-code/releases/tag/v2.1.219)."
+  }
+ ]
+}

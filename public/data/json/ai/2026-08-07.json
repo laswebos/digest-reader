@@ -1,0 +1,30 @@
+{
+ "topic": "ai",
+ "date": "2026-08-07",
+ "title": "AI coding digest — 7 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-07&topic=ai",
+ "source": "/data/ai/2026-08-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Auto mode becomes the default in Claude Code for paid plans",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases",
+    "Game changer"
+   ],
+   "text": "Anthropic said auto mode becomes the default for new sessions on Pro, Max and Team plans from 14 August, and that the classifier overhead is no longer charged to those plans. A pinned default stays as it is. Source: [Claude blog, 7 Aug](https://claude.com/resources/articles/auto-mode-default-in-claude-code), [InfoWorld, 11 Aug](https://www.infoworld.com/article/4207959/anthropic-makes-claude-codes-auto-mode-default-for-paid-users.html).\n\nWhy it matters: Long jobs run without a prompt for every command; the safety check moves to a classifier."
+  },
+  {
+   "idx": 1,
+   "title": "Codex CLI 0.147.0 adds portable Agent Plugins and approval for me",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Agent Plugins became portable and are discovered across several catalog scopes. Conversations got manually ordered sections and incremental reading of long transcripts, and the --approve-for-me option joined automatic approval review. Source: [Codex CLI release, 7 Aug](https://github.com/openai/codex/releases/tag/rust-v0.147.0)."
+  }
+ ]
+}

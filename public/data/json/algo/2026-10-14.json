@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-10-14",
+ "title": "Algo trading digest — 14 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-14&topic=algo",
+ "source": "/data/algo/2026-10-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Simulated paths cut portfolio turnover by 41% without losing growth",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper pairs a vine copula that simulates return paths with reinforcement learning to pick portfolio weights. On seven assets of US and Chinese equities and gold, an ensemble of ten policies reaches a 34.13% compound annual growth rate and a Sharpe ratio of 2.31 over 22 monthly periods. Mixing simulated and historical data cuts turnover by 41.5%. Source: [arXiv 2610.20037, 14 Oct](https://arxiv.org/abs/2610.20037). Why it matters: turnover, not selection, is where many strategies lose their edge."
+  }
+ ]
+}

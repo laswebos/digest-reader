@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-10-23",
+ "title": "My hardware digest — 23 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-23&topic=hardware",
+ "source": "/data/hardware/2026-10-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Fitbit Air > Google Health 5.11 starts rolling out with the wider workout detection",
+   "section": "Fitbit Air",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Version 5.11 of the Google Health app began rolling out on 23 October. Improved automatic activity tracking is live for the Fitbit Air and for Pixel Watch 3, 4 and 5: more than 100 activities instead of 10, about twice the accuracy, and workouts of 15 minutes or more logged without input. Source: [9to5Google, 23 Oct](https://9to5google.com/2026/10/23/google-health-5-11-release-notes). Why it matters: a tracker you forget to start is only useful if it starts itself."
+  }
+ ]
+}

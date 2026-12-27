@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-08-25",
+ "title": "AI coding digest — 25 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-25&topic=ai",
+ "source": "/data/ai/2026-08-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code native downloads drop from about 340MB to about 75MB",
+   "section": "",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "The native binary is now zstd compressed, so a native install and auto-update download falls from about 340MB to about 75MB on Linux x64. Source: [Claude changelog, 25 Aug](https://claude.com/changelog/claude-code-smaller-install)."
+  },
+  {
+   "idx": 1,
+   "title": "Gemini CLI 0.57.0 fixes OAuth redirects on Cloud Workstations",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Release 0.57.0 resolves the Cloud Workstations proxy redirect URI for OAuth flows and a swallowed directory mismatch in IDE connections. Source: [Gemini CLI release, 25 Aug](https://github.com/google-gemini/gemini-cli/releases/tag/v0.57.0)."
+  }
+ ]
+}

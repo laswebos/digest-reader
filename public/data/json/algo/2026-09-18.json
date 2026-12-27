@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-09-18",
+ "title": "Algo trading digest — 18 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-18&topic=algo",
+ "source": "/data/algo/2026-09-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Adapting the actor model of concurrency to high-frequency trading",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper tests the actor model of concurrency for HFT systems, challenging the rule that a single-threaded event loop is always fastest. Source: [arXiv, 18 Sep](https://arxiv.org/abs/2609.21173)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-10-27",
+ "title": "AI coding digest — 27 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-27&topic=ai",
+ "source": "/data/ai/2026-10-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Writing ultrathink now sets xhigh effort on Claude 5.5 models",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "In Claude Code 2.1.311 a typed ultrathink runs that turn at xhigh effort on Opus 5.5, Sonnet 5.5, Haiku 5.5 and Fable 5.1 through the Anthropic API. On Bedrock, Vertex, Foundry and other providers, model settings are now read from a signed file on downloads.claude.ai. Source: [Claude Code release, 27 Oct](https://github.com/anthropics/claude-code/releases/tag/v2.1.311)."
+  },
+  {
+   "idx": 1,
+   "title": "Delta lets a second developer join a running Claude Code session",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "With the Delta CLI and its Claude Code plugin, /delta share returns a link and a teammate runs /delta join <link> to enter the same thread. The conversation and unfinished code changes are shared, so nobody waits for a commit or reads a pasted summary. It is in beta. Source: [Delta, 27 Oct](https://delta.dev/blog/claude-code-multiplayer)."
+  }
+ ]
+}

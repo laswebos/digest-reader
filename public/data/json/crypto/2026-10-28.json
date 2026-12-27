@@ -1,0 +1,19 @@
+{
+ "topic": "crypto",
+ "date": "2026-10-28",
+ "title": "Crypto digest — 28 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-28&topic=crypto",
+ "source": "/data/crypto/2026-10-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "MENA > ADGM issues the region's first crypto mining guidance",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Abu Dhabi's Registration Authority published guidance on 28 October that treats crypto mining as a licensable commercial activity under code 7230, not a regulated financial service. It covers proof-of-work, proof-of-stake and future consensus methods, and marks the line between mining and regulated finance. Source: [ADGM, 28 Oct](https://adgm.com/media/announcements/adgm-becomes-the-regions-first-international-financial-centre-to-publish-dedicated-crypto-mining-guidance). Why it matters: miners get a licence route without being treated as financial firms."
+  }
+ ]
+}

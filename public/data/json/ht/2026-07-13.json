@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-07-13",
+ "title": "HT project digest — 13 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-13&topic=ht",
+ "source": "/data/ht/2026-07-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Contract size of KORUUSDT perpetuals to change on 15 July",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance Futures announced it will adjust the contract size of the USDⓈ-margined KORUUSDT perpetual contract on 15 July. Source: [Binance, 13 Jul](https://www.binance.com/en/support/announcement/c226162366c54b78a7f98021b38e10c5)."
+  },
+  {
+   "idx": 1,
+   "title": "Binance lists SK Hynix bStocks SKHYB on spot",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance added the bStocks tokenized security SK Hynix (SKHYB) to spot trading. Source: [Binance, 13 Jul](https://www.binance.com/en/support/announcement/c2e92c3c6c8347c197b9091851ec285e)."
+  }
+ ]
+}

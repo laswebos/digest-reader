@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-07-05",
+ "title": "AI coding digest — 05 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-05&topic=ai",
+ "source": "/data/ai/2026-07-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code ported Command & Conquer to native iOS in a few hours",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Using Claude Code and Fable 5, the team ported the 2003 PC game Command & Conquer to native iOS in what it described as a few hours of work. Source: [The Decoder, 05 Jul](https://the-decoder.com/claude-code-and-fable-5-ported-the-2003-pc-game-command-conquer-to-native-ios-in-a-few-hours/)."
+  }
+ ]
+}

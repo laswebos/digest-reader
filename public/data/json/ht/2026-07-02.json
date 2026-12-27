@@ -1,0 +1,59 @@
+{
+ "topic": "ht",
+ "date": "2026-07-02",
+ "title": "HT project digest — 02 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-02&topic=ht",
+ "source": "/data/ht/2026-07-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Last Price Protected mechanism comes to GUAUSDT perpetuals",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance Futures applied its Last Price Protected mechanism to the USDⓈ-margined GUAUSDT perpetual contract. Source: [Binance, 02 Jul](https://www.binance.com/en/support/announcement/0e916c3b0e0f4eee8506ca461f20b7f2)."
+  },
+  {
+   "idx": 1,
+   "title": "GRAM goes live on Earn, margin and futures",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance added Gram (GRAM) across Earn, Buy Crypto, Convert, VIP Loan, Margin and Futures. Source: [Binance, 02 Jul](https://www.binance.com/en/support/announcement/3da0bd5b07bf497db5788fed38d478b0)."
+  },
+  {
+   "idx": 2,
+   "title": "Bybit adds Alpha prediction market endpoints",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Bybit added new REST endpoints for its Alpha prediction market. Source: [Bybit V5 changelog, 02 Jul](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 3,
+   "title": "Bybit Fast Order adds a liquidity field and XML v1 template",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Bybit updated its SBE Fast Order WebSocket API to XML template version 1 and added a liquidity field that marks each fill as maker or taker. Source: [Bybit V5 changelog, 02 Jul](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 4,
+   "title": "PHP ships 8.2.32, 8.3.32, 8.4.23 and 8.5.8",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The PHP project released 8.2.32, 8.3.32, 8.4.23 and 8.5.8 for the 8.2, 8.3, 8.4 and 8.5 branches. Source: [PHP release archive, 02 Jul](https://www.php.net/archive/2026.php)."
+  }
+ ]
+}

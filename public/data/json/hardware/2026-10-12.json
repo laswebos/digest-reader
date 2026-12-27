@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-10-12",
+ "title": "My hardware digest — 12 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-12&topic=hardware",
+ "source": "/data/hardware/2026-10-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > DSM 7.3.2 Update 5 lands with security fixes only",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Synology published DSM 7.3.2-86009 Update 5 on 12 October. The release notes list two fixed vulnerabilities, Synology-SA-26:20 and SA-26:21, and nothing else. Source: [Synology, 12 Oct](https://www.synology.com/en-us/releaseNote/DSM?version=7.3). Why it matters: on a home server, a quiet security update still needs a manual install and a restart."
+  },
+  {
+   "idx": 1,
+   "title": "Fitbit Air > Google says Health Guardian and better activity detection come to Fitbit Air this month",
+   "section": "Fitbit Air",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Google said Health Guardian would reach Fitbit Air and Fitbit Edge for Health Premium subscribers later in October, with a monthly summary of blood pressure and insulin resistance trends. Automatic activity detection would grow from 10 to more than 100 activities and catch about twice as many workouts. Source: [Google, 12 Oct](https://blog.google/products-and-platforms/products/google-health/fitbit-google-health-updates)."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "topic": "ht",
+ "date": "2026-07-10",
+ "title": "HT project digest — 10 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-10&topic=ht",
+ "source": "/data/ht/2026-07-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Capped funding rate changes for SKHYNIXUSDT perpetuals",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance updated the capped funding rate of the USDⓈ-M SKHYNIXUSDT perpetual contract. Source: [Binance, 10 Jul](https://www.binance.com/en/support/announcement/7bd8c31be83b467eaf771d8e362d3203)."
+  },
+  {
+   "idx": 1,
+   "title": "Binance Futures launches the SKHYUSDT perpetual contract",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Futures launched the USDⓈ-margined SKHYUSDT perpetual contract. Source: [Binance, 10 Jul](https://www.binance.com/en/support/announcement/6fe9f6dc91544df88dc24ad41211feff)."
+  },
+  {
+   "idx": 2,
+   "title": "Binance Futures adds more TradFi perpetual contracts",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Futures launched another batch of USDⓈ-margined TradFi perpetual contracts. Source: [Binance, 10 Jul](https://www.binance.com/en/support/announcement/d0833e4ae9b542be90dbf3fe1c960c53)."
+  },
+  {
+   "idx": 3,
+   "title": "Bybit adds depositType 50 for funds that need a website withdrawal",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Bybit added depositType enum 50 to its on-chain deposit record endpoints: those funds are not credited and must be withdrawn from the Bybit website. Source: [Bybit V5 changelog, 10 Jul](https://bybit-exchange.github.io/docs/changelog/v5)."
+  }
+ ]
+}

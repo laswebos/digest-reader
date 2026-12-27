@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-09-07",
+ "title": "Tech news digest — 07 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-07&topic=tech",
+ "source": "/data/tech/2026-09-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI launches ChatGPT Images 2.5 with a Sketch tool",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI launched ChatGPT Images 2.5, which it says cuts image generation latency by up to 50% compared with Images 2.0. The update adds a Sketch feature for drawing inside ChatGPT. Source: [OpenAI, 08 Sep](https://openai.com/index/introducing-chatgpt-images-2-5)."
+  },
+  {
+   "idx": 1,
+   "title": "Google DeepMind releases AlphaGenome Atlas, a 1PB dataset",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google DeepMind published AlphaGenome Atlas, a one-petabyte dataset of predicted molecular effects for all roughly 9 billion possible single-letter DNA changes in the human genome. Source: [Google, 08 Sep](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas/)."
+  },
+  {
+   "idx": 2,
+   "title": "Researchers build an AI zero-click worm that spreads through WeChat accounts",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Researchers said they used AI to build a zero-click worm that can hack WeChat accounts and spread across iOS and Android. Tencent says it fixed the vulnerability. Source: [New York Times, 08 Sep](https://smry.ai/proxy?url=https%3A%2F%2Fwww.nytimes.com%2F2026%2F09%2F08%2Fus%2Fpolitics%2Fcalif-ai-worm-wechat-hack.html)."
+  }
+ ]
+}

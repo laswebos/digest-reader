@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-08-29",
+ "title": "Algo trading digest — 29 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-29&topic=algo",
+ "source": "/data/algo/2026-08-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "The Convergence Rate of Stochastic Tracking with Application to Optimal Execution",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "These bounds yield sharp explicit rates that specialize to. Source: [arXiv, 29 Aug](https://arxiv.org/abs/2608.29468)."
+  },
+  {
+   "idx": 1,
+   "title": "M3: A State-Event Generative Foundation Model for Market Microstructure Dynamics",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Market microstructure simulation aims to model how liquidity and order events coevolve in electronic financial markets. Source: [arXiv, 29 Aug](https://arxiv.org/abs/2608.19227)."
+  },
+  {
+   "idx": 2,
+   "title": "Improving Swaption Calibration in Factor HJM Stochastic Volatility Models: A First-Order Correction to Frozen Swap-Rate Loadings",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The factor HJM stochastic volatility model introduced by Sepp and Rakhmonov (2025) obtains tractable swaption pricing by freezing the nonlinear swap-rate loading along a deterministic expected-state path. Source: [arXiv, 29 Aug](https://arxiv.org/abs/2608.29423)."
+  }
+ ]
+}

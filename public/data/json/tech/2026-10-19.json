@@ -1,0 +1,19 @@
+{
+ "topic": "tech",
+ "date": "2026-10-19",
+ "title": "Tech news digest — 19 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-19&topic=tech",
+ "source": "/data/tech/2026-10-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Apple bans apps that hide AI nudify features until after review",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Apple changed its App Store guidelines to bar apps that use AI to make offensive content, and apps that look harmless during review and switch on harmful features after approval. Apps that host user content must filter it, offer reporting and let users block accounts. Source: [TechCrunch, 19 Oct](https://techcrunch.com/2026/10/19/apple-updates-guidelines-to-ban-nudify-apps-masquerading-as-regular-apps-to-pass-review), [Apple, 19 Oct](https://developer.apple.com/news/?id=vvzx6cul). Why it matters: a review process can now be failed by what an app does after approval."
+  }
+ ]
+}

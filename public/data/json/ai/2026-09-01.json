@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-09-01",
+ "title": "AI coding digest — 01 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-01&topic=ai",
+ "source": "/data/ai/2026-09-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code makes Fable 5.1 the default Fable model",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code v2.1.257 adds Claude Fable 5.1 as the default Fable model, with a 1M-token context window, $10 per million input tokens and $50 per million output tokens, and $0.25 cache reads. The same version adds time format and time zone settings and a Containment Escape rule in auto mode for cloud metadata fetches, egress evasion and cross-tenant reach. Source: [Claude Code release, 01 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.257)."
+  },
+  {
+   "idx": 1,
+   "title": "GitHub puts Claude Fable 5.1 in Copilot for paid plans",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GitHub made Claude Fable 5.1 available in Copilot for Pro+, Max, Business and Enterprise users, with a gradual rollout across VS Code, Visual Studio, Copilot CLI, the coding agent, GitHub Mobile and JetBrains IDEs. Source: [GitHub Changelog, 01 Sep](https://blog.github.com/changelog/2026-09-01-claude-fable-5-1-generally-available-in-github-copilot)."
+  },
+  {
+   "idx": 2,
+   "title": "Claude Code 2.1.258 patches a macOS 12 launch failure",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.258 fixes a regression from 2.1.255 that stopped Claude Code from starting on macOS 12 Monterey. It also fixes remote and scheduled sessions that failed with a message about empty user content after a re-sent permission approval. Source: [Claude Code release, 01 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.258)."
+  }
+ ]
+}

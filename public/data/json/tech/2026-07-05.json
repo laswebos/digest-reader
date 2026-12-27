@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-07-05",
+ "title": "Tech news digest — 05 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-05&topic=tech",
+ "source": "/data/tech/2026-07-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AWS stops taking new Mechanical Turk customers",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Amazon's Mechanical Turk will no longer accept new customers and the crowdsourcing service is being placed in maintenance mode. Source: [The Register, 03 Jul](https://www.theregister.com/off-prem/2026/07/03/amazons-mechanical-turk-to-stop-accepting-new-customers-and-not-even-ai-can-save-it/5266274)."
+  },
+  {
+   "idx": 1,
+   "title": "Uber halts food delivery plans in five European countries",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Sources told the Financial Times that Uber stopped plans to launch food delivery in five of the seven European countries it had targeted. Source: [Financial Times, 05 Jul](https://www.ft.com/content/53f631ef-98e4-4eec-92e4-3dd023ed25f5)."
+  },
+  {
+   "idx": 2,
+   "title": "Tesla starts a driverless Robotaxi service in Miami",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Tesla rolled out Robotaxi service in Miami without a safety monitor, its fifth city, as it aims to reach a dozen cities. Source: [The Information, 05 Jul](https://www.theinformation.com/briefings/tesla-expands-robotaxi-service-miami)."
+  }
+ ]
+}

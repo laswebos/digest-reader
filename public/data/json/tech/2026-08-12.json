@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-08-12",
+ "title": "Tech news digest — 12 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-12&topic=tech",
+ "source": "/data/tech/2026-08-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "CFTC declares market emergency, orders Kalshi to continue to operate in New York",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The CFTC exercised its emergency authority in response to KalshiEX, LLC’s notification of a market emergency and ordered the exchange to continue to operate in accordance with the Commodity Exchange. Source: [Cftc, 12 Aug](https://www.cftc.gov/PressRoom/PressReleases/9281-26)."
+  },
+  {
+   "idx": 1,
+   "title": "Company Offering '100% Human-Written, Never AI' Medical Research Is 100% AI",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Research Gold's team of human methodologists are either AI generated or using the identity of real people without their permission. Source: [404 Media, 12 Aug](https://www.404media.co/company-offering-100-human-written-never-ai-peer-review-is-entirely-ai/)."
+  }
+ ]
+}

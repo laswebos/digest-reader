@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-09-13",
+ "title": "Algo trading digest — 13 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-13&topic=algo",
+ "source": "/data/algo/2026-09-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Crypto market structure and quant research > Public opinion as an option: hedging spot crypto volatility with Kalshi event contracts",
+   "section": "Crypto market structure and quant research",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper proposes allocating part of a crypto portfolio to Kalshi crypto event contracts to hedge spot volatility. Source: [arXiv, 13 Sep](https://arxiv.org/abs/2609.14267)."
+  }
+ ]
+}

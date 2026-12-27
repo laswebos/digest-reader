@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-09-04",
+ "title": "AI models and offers digest — 04 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-04&topic=models",
+ "source": "/data/models/2026-09-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Open and uncensored models, third-party gateways > InclusionAI publishes Ling 3.0 Flash VL with open weights",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "InclusionAI released Ling 3.0 Flash VL as an open-weight vision and language model on Hugging Face. Source: [InclusionAI on Hugging Face, 04 Sep](https://huggingface.co/inclusionAI/Ling-3.0-flash-VL)."
+  }
+ ]
+}

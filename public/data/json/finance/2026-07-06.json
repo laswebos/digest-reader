@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-07-06",
+ "title": "Finance digest — 06 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-06&topic=finance",
+ "source": "/data/finance/2026-07-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > US Treasury draft report warns on AI market risks",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "A draft US Treasury Department report is set to warn about risks in the AI market, likening key aspects to the dotcom bubble. Source: [NOTUS, 06 Jul](https://www.notus.org/economy/treasury-internal-report-warning-dangers-ai-bubble)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Csquare seeks up to $1.35B in an IPO",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Brookfield-backed data center company Csquare sought to raise up to $1.35 billion in an IPO, selling 50 million shares. Source: [Bloomberg, 06 Jul](https://www.bloomberg.com/news/articles/2026-07-06/brookfield-s-data-center-firm-csquare-seeks-1-35-billion-in-ipo)."
+  }
+ ]
+}

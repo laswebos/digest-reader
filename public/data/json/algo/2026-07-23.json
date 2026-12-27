@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-07-23",
+ "title": "Algo trading digest — 23 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-23&topic=algo",
+ "source": "/data/algo/2026-07-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Crypto market structure and quant research > Are cryptocurrencies real financial bubbles?",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper tests whether cryptocurrencies show the statistical signs of real financial bubbles using quantitative analyses. Source: [arXiv, 23 Jul](https://arxiv.org/abs/2607.21826v1)."
+  }
+ ]
+}

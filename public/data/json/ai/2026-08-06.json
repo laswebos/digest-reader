@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-08-06",
+ "title": "AI coding digest — 6 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-06&topic=ai",
+ "source": "/data/ai/2026-08-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "CodeGrep finds the file before the agent spends its budget on grep",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "CodeGrep is a 14B retrieval agent trained to send parallel grep, glob and read calls and hand candidate files to a frozen coding agent. On all 500 SWE-Bench Verified instances it raised the resolve rate from 25.8% to 27.0% with 15% fewer rounds and 19% fewer tokens. Source: [arXiv 2608.05886, 6 Aug](https://arxiv.org/abs/2608.05886)."
+  }
+ ]
+}

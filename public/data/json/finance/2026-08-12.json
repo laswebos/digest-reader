@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-08-12",
+ "title": "Finance digest — 12 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-12&topic=finance",
+ "source": "/data/finance/2026-08-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "MENA > CPI In-Line, But Markets Split Sharply",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "US July CPI landed exactly on consensus this morning: headline at 3.4% year-over-year (prior 3.5%), core at 2.5% year-over-year (prior 2.6%), and monthly at +0.1%. Source: [Daily Market Report, 12 Aug](https://dailymarket.report/archive/2026-08-12.html)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > August 12 | Global Markets Review: Treasuries Surrender Energy Premium as the Curve Awaits July CPI",
+   "section": "MENA",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "On August 11, markets partly reversed Monday's roughly 5% oil shock. Source: [Goodman Macro, 12 Aug](https://www.goodman-macro.com/en/articles/20260812-main/)."
+  }
+ ]
+}

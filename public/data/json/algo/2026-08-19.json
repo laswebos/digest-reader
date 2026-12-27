@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-08-19",
+ "title": "Algo trading digest — 19 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-19&topic=algo",
+ "source": "/data/algo/2026-08-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Concentrated Liquidity Provision via Reinforcement Learning",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Automated market makers (AMMs) are a cornerstone of decentralised finance. Source: [arXiv, 19 Aug](https://arxiv.org/abs/2608.19389)."
+  },
+  {
+   "idx": 1,
+   "title": "Deep-MKV-TS: Path-Dependent McKean--Vlasov Control for Financial Time Series Generation",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The stochastic dynamics are chosen by matching selected path and volatility features of generated scenarios to those observed in the data. Source: [arXiv, 19 Aug](https://arxiv.org/abs/2608.19394)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-09-30",
+ "title": "Finance digest — 30 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-30&topic=finance",
+ "source": "/data/finance/2026-09-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > 10-year Treasury yield reaches 5.26% while oil falls more than 3.5%",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "On 29 September the 2-year Treasury yield fell 3 basis points to 4.89% and the 10-year rose 2 to 5.26%, widening the spread to 37 basis points. The S&P 500 fell 0.17% and the Nasdaq 100 rose 0.21%. WTI dropped 3.56% to $89.30 a barrel as Saudi Arabia restored its East-West pipeline to Yanbu, and gold rose 1.06% to $4,212.70. Source: [Goodman Macro, 30 Sep](https://www.goodman-macro.com/en/articles/20260930-main/)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Arab capital market trading reaches $825bn in first nine months",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Trading value across Arab capital markets reached about $825bn in the first nine months of 2026, up 18% from a year before, while combined market capitalisation stood at about $4.3 trillion at the end of September. Source: [Economy Middle East, 30 Sep](https://economymiddleeast.com/news/arab-capital-markets-record-825-billion-trading-during-9m-2026-up-18-percent)."
+  }
+ ]
+}

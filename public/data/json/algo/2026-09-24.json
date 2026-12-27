@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-09-24",
+ "title": "Algo trading digest — 24 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-24&topic=algo",
+ "source": "/data/algo/2026-09-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > ASIC strengthens AI trading safeguards under its market integrity rules",
+   "section": "Industry and regulation",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "ASIC finalised changes to its Market Integrity Rules requiring securities and futures participants to test, monitor and govern trading systems and algorithms, including AI-enabled ones. The rules take effect in 2028 with an 18-month transition. Source: [ASIC, 24 Sep](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-226mr-asic-strengthens-ai-trading-safeguards-and-streamlines-market-integrity-rules)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Architecture of European electricity trading markets for AI-supported trading",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Walter Kurz and Wojtek Stricker map the multi-layer design of European electricity trading across forward, day-ahead and intraday markets and its requirements for AI-supported trading. Source: [arXiv, 24 Sep](https://arxiv.org/abs/2609.29108)."
+  },
+  {
+   "idx": 2,
+   "title": "Code and libraries for algo trading > CCXT v4.5.84",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "CCXT published version 4.5.84 of its exchange trading library. Source: [GitHub, 24 Sep](https://github.com/ccxt/ccxt/releases/tag/v4.5.84)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-08-16",
+ "title": "My hardware digest — 16 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-16&topic=hardware",
+ "source": "/data/hardware/2026-08-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > tinycore-redpill 1.4.3.0 fixes friend-kernel builds run without a terminal",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Prerelease tag lookup no longer fails TLS verification without a CA bundle, files written through sudo on a friend kernel stay readable to the tc user, and the build progress bar no longer errors when no controlling terminal is attached. Source: [tinycore-redpill v1.4.3.0, 16 Aug](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.3.0)."
+  }
+ ]
+}

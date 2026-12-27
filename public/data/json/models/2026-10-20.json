@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-10-20",
+ "title": "AI models and offers digest — 20 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-20&topic=models",
+ "source": "/data/models/2026-10-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Discounts and price comparisons > A 12-hour prompt cache arrives on the OpenAI API at 2.5 times the write price",
+   "section": "Discounts and price comparisons",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "OpenAI added a 12-hour caching option. A cache write with the longer life costs 2.5 times the input token price, so a long-lived cache is a trade against reads. Source: [LimitWatch, 20 Oct](https://ailimitwatch.com/entries/2026-10-20-openai-openai-api-prompt-caching/)."
+  }
+ ]
+}

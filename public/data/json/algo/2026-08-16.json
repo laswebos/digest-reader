@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-08-16",
+ "title": "Algo trading digest — 16 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-16&topic=algo",
+ "source": "/data/algo/2026-08-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "A contribution to the critique of blockchain censorship",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A contribution to the critique of blockchain censorship. Source: [arXiv, 16 Aug](https://arxiv.org/abs/2608.15640)."
+  },
+  {
+   "idx": 1,
+   "title": "Toward Decentralized Carbon Trading in Indonesia: A Public-Blockchain Architecture for Tokenized Real-World Assets",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Indonesia has established a regulated carbon market supported by national registry infrastructure and the IDXCarbon exchange. Source: [arXiv, 16 Aug](https://arxiv.org/abs/2608.15597)."
+  },
+  {
+   "idx": 2,
+   "title": "Self-Supervised Auxiliary Task Discovery for Stable Reinforcement Learning in Stock Trading",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Reinforcement learning has gained increasing attention as a data-driven approach for stock trading. Source: [arXiv, 16 Aug](https://arxiv.org/abs/2608.15841)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-10-09",
+ "title": "AI models and offers digest — 09 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-09&topic=models",
+ "source": "/data/models/2026-10-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Credits, trials, student and startup programs > Mistral Managed Deployments need a paid plan in public preview",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Managed Deployments entered public preview with a paid plan (Pay-as-you-go or Enterprise) and a quota. A free account cannot open one during the preview. Source: [Mistral AI, 09 Oct](https://docs.mistral.ai/resources/release-notes/2026-10-09-managed-deployments-public-preview)."
+  },
+  {
+   "idx": 1,
+   "title": "Discounts and price comparisons > OpenAI bills hosted sandboxes only during active turns",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Sandbox compute for the Agents API is now charged while a turn is active, not while a sandbox sits idle between turns. Source: [LimitWatch, 09 Oct](https://ailimitwatch.com/entries/2026-10-09-openai-openai-agents-api-hosted-sandboxes/)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-08-28",
+ "title": "Algo trading digest — 28 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-28&topic=algo",
+ "source": "/data/algo/2026-08-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "RetailAgent: Structured Adverse Timing in Self-Conditioned Multimodal LLM Trading Agents",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "In financial markets, a sequential policy that reacts systematically to price movements may become predictable to other market participants. Source: [arXiv, 28 Aug](https://arxiv.org/abs/2608.28399)."
+  },
+  {
+   "idx": 1,
+   "title": "Market-Informed Valuation of GMMB Riders with Surrender Options under a Heston Stochastic-Local Volatility Model",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The guarantee is written on the fee-deducted account value and is considered both in its terminal-only form and in the presence of. Source: [arXiv, 28 Aug](https://arxiv.org/abs/2608.28397)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-09-24",
+ "title": "Tech news digest — 24 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-24&topic=tech",
+ "source": "/data/tech/2026-09-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Meta adds video chat, email addresses and computer use to Muse",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Meta said users will be able to video chat with its Muse agent, that agents will get their own email addresses, and that Muse will get computer use on Mac and support for smart glasses. Source: [The Verge, 24 Sep](https://www.theverge.com/tech/999454/meta-muse-ai-agent-video-chat-connect-2026)."
+  },
+  {
+   "idx": 1,
+   "title": "Island raises $400m at a $6.4bn valuation for agent security",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Enterprise browser security startup Island raised $400m led by Evolution Equity Partners at a $6.4bn valuation and plans to grow its staff to 1,500. Source: [CNBC, 24 Sep](https://www.cnbc.com/2026/09/24/island-ai-cybersecurity-funding.html)."
+  },
+  {
+   "idx": 2,
+   "title": "DNEG's Brahma AI raises $150m at a $2bn valuation",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Brahma AI, the AI unit of VFX company DNEG whose customers include Warner Bros. and the NBA, raised $150m led by Multiples at a $2bn post-money valuation. Source: [CNBC, 24 Sep](https://www.cnbc.com/2026/09/24/enterprise-ai-brahma-fundraise-dneg-dune.html)."
+  }
+ ]
+}

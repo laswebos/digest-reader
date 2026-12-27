@@ -1,0 +1,81 @@
+{
+ "topic": "review",
+ "date": "2026-08-09",
+ "title": "Week in review — 9 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-09&topic=review",
+ "source": "/data/review/2026-08-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AI coding",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Claude Code shipped 2.1.222 to 2.1.226 from 4 to 8 August and closed three permission and sandbox bypasses. Anthropic said auto mode becomes the default for Pro, Max and Team plans on 14 August. Codex CLI 0.146.1 and 0.147.0 added stricter approval review, portable Agent Plugins and approval for me. Sources: [The Founder's Wire, 10 Aug](https://dreaming.press/posts/2026-08-10-founders-wire-claude-code-codex-permission-fixes-qwen-open-weights.html), [Claude blog, 7 Aug](https://claude.com/resources/articles/auto-mode-default-in-claude-code), [Codex CLI, 7 Aug](https://github.com/openai/codex/releases/tag/rust-v0.147.0)."
+  },
+  {
+   "idx": 1,
+   "title": "Models",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Alibaba opened Qwen3.8-Max at $2 and $6 with a 1M context. Meta released Muse Spark 1.2 with the Muse Code terminal agent. GPT-5.6 Luna became the free default in ChatGPT. Sources: [Capital and Compute, 14 Aug](https://capitalandcompute.net/blog/new-ai-models-august-2026), [Meta AI Research, 5 Aug](https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2), [CSuite, 27 Aug](http://csuite.so/blog/ai-models-roundup-august-2026)."
+  },
+  {
+   "idx": 2,
+   "title": "Tech",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "AMD guided third-quarter revenue to $13 billion and the shares fell. Anthropic signed a $10 billion computing deal with Volta, an Nvidia-backed cloud startup. Google moved Demis Hassabis to chairman and Alphabet chief scientist while Jeff Dean left to start Discovery Loop. OpenAI paused parts of Astra after it passed its critical cybersecurity threshold. Sources: [Bloomberg, 4 Aug](https://www.bloomberg.com/news/articles/2026-08-04/amd-sales-outlook-disappoints-investors-after-ai-fueled-rally), [Bloomberg, 4 Aug](https://www.bloomberg.com/news/articles/2026-08-04/anthropic-inks-10-billion-computing-deal-with-new-cloud-startup), [MIT Technology Review, 6 Aug](https://www.technologyreview.com/2026/08/06/1141278), [TechCrunch, 7 Aug](https://techcrunch.com/2026/08/07/openai-says-it-slowed-astra-model-development-over-security-concerns)."
+  },
+  {
+   "idx": 3,
+   "title": "Finance",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Gold held near $4,080 an ounce as talk of a Hormuz deal pared rate-hike bets. Source: [Bloomberg, 3 Aug](https://www.bloomberg.com/news/articles/2026-08-03/gold-steady-as-middle-east-talks-weigh-on-interest-rate-outlook)."
+  },
+  {
+   "idx": 4,
+   "title": "Investments",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "JPMorgan said hedge funds gave up almost 3% of their gains in July but are still up about 8% this year. Source: [Reuters, 4 Aug](https://www.reuters.com/business/finance/hedge-funds-2026-gains-dented-by-tech-trades-july-jpmorgan-says-2026-08-04)."
+  },
+  {
+   "idx": 5,
+   "title": "Crypto",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The Senate opened the first procedural stage on the Clarity Act, which then missed its August window. Source: [CoinDesk, 8 Aug](https://www.coindesk.com/policy/2026/08/08/u-s-senate-opens-first-stage-of-crypto-clarity-act-voting-to-give-bill-a-chance-next-month)."
+  },
+  {
+   "idx": 6,
+   "title": "Algo",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "BSE rewrote its equity derivatives pre-open auction, and a paper showed how order imbalance maps onto skew, quote width and effective carry. Sources: [BSE, 3 Aug](https://www.bseindia.com/downloads/UploadDocs/Notices/20260803-36/20260803-36.pdf), [arXiv, 7 Aug](https://arxiv.org/abs/2608.07690)."
+  },
+  {
+   "idx": 7,
+   "title": "Hardware",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "No item was verified for this week in the backfill."
+  },
+  {
+   "idx": 8,
+   "title": "HT",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Binance changed the tick size on eight USDⓈ-M perpetual contracts from 6 August. WordPress 7.0.3 closed twelve issues. Sources: [Binance, 5 Aug](https://www.binance.com/en/support/announcement/detail/be5c80d75197412b86d0faa1c5efd146), [WordPress.org, 6 Aug](https://wordpress.org/news/2026/08/wordpress-7-0-3-release/)."
+  }
+ ]
+}

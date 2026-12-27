@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-10-19",
+ "title": "AI coding digest — 19 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-19&topic=ai",
+ "source": "/data/ai/2026-10-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Attackers break into OpenCode Console and use users' AI keys",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "OpenCode said attackers entered an older system overnight and reached 1.4% of OpenCode Console users, a platform where some users store the API keys for their AI services. The company mailed every affected user and said users without a mail were not affected. It described the incident as a large-scale distillation attack. Source: [TechCrunch, 19 Oct](https://techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts). Why it matters: an agent's key file is a billing target, not only a code risk."
+  },
+  {
+   "idx": 1,
+   "title": "Copilot deprecates six models, including GPT-5.5 and Grok 4.5",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "GitHub deprecated Gemini 3.7 Flash, GPT-5.5, GPT-5.4, GPT-5.4 mini, GPT-5 mini and Grok 4.5 in Copilot, and points users to Gemini 3.8 Flash, GPT-6.1 Sol, GPT-6 Luna and Grok 4.7. Source: [GitHub changelog, 19 Oct](https://github.blog/changelog/2026-10-19-github-copilot-models-deprecated-on-october-19-2026/)."
+  },
+  {
+   "idx": 2,
+   "title": "Copilot adds an API to control which models a team can use",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The model policy API now sets allowed models at enterprise, enterprise-team, agent-app and organization level, so a policy can be applied and read without the settings pages. Source: [GitHub changelog, 19 Oct](https://github.blog/changelog/2026-10-19-copilot-model-policy-api-for-enterprise-orgs-and-teams/)."
+  }
+ ]
+}

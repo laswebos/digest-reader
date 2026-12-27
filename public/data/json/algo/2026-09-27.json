@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-09-27",
+ "title": "Algo trading digest — 27 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-27&topic=algo",
+ "source": "/data/algo/2026-09-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Taming the Greeks: option portfolios with inductive biases",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper presents a deep learning framework for systematic options trading that embeds hedging behaviour through explicit control of portfolio-level Greeks. Source: [arXiv, 27 Sep](https://arxiv.org/abs/2609.33767)."
+  },
+  {
+   "idx": 1,
+   "title": "Crypto market structure and quant research > Oracle-parametrised constant function market makers",
+   "section": "Crypto market structure and quant research",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Amini and Feinstein introduce AMMs whose quoted price depends on both pool reserves and an external oracle price, and analyse their pricing properties. Source: [arXiv, 27 Sep](https://arxiv.org/abs/2609.33799)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Evolution of market microstructure in the age of AI",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Irene Aldridge reviews how trading rules that turn orders into prices have been rebuilt from floor trading to electronic books and AI-driven markets. Source: [arXiv, 27 Sep](https://arxiv.org/abs/2609.33058)."
+  }
+ ]
+}

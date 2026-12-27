@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-09-05",
+ "title": "My hardware digest — 05 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-05&topic=hardware",
+ "source": "/data/hardware/2026-09-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Yandex Station > YandexStation v3.22.0 fixes local music playback and improves Music Assistant",
+   "section": "Yandex Station",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "The Home Assistant integration for Yandex Station fixed local music playback, improved Music Assistant support, added a ventilation fan device type and made other changes. Source: [AlexxIT, 5 Sep](https://github.com/AlexxIT/YandexStation/releases/tag/v3.22.0)."
+  }
+ ]
+}

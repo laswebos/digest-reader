@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-07-12",
+ "title": "AI coding digest — 12 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-12&topic=ai",
+ "source": "/data/ai/2026-07-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code gets a built-in browser that can read, click and type",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Anthropic added a browser to Claude Code, letting the agent open external websites, read them and interact with pages on its own. Source: [The Decoder, 12 Jul](https://the-decoder.com/claude-code-now-has-a-built-in-browser-that-lets-the-ai-read-click-and-type-on-external-websites/)."
+  }
+ ]
+}

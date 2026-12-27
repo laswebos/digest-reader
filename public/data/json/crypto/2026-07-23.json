@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-07-23",
+ "title": "Crypto digest — 23 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-23&topic=crypto",
+ "source": "/data/crypto/2026-07-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > EU sanctions 14 crypto operators and 94 banks over Russia",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The EU targeted 14 crypto operators and 94 banks in a new round of Russia sanctions. Source: [crypto.news, 23 Jul](https://crypto.news/eu-targets-crypto-operators-and-banks-russia-sanctions/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Robinhood CEO Vlad Tenev's X account hacked in a $10M scam",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Robinhood CEO Vlad Tenev's X account was hacked to promote a memecoin scam worth about $10 million. Source: [crypto.news, 23 Jul](https://crypto.news/robinhood-ceo-x-account-hacked-in-10m-memecoin-scam/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Ripple targets a $2T payment network with the Notabene deal",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Ripple agreed to buy compliance firm Notabene as it targets a $2 trillion payment network. Source: [crypto.news, 23 Jul](https://crypto.news/ripple-targets-2t-dollar-payment-network-with-notabene/)."
+  }
+ ]
+}

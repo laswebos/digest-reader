@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-09-06",
+ "title": "My hardware digest — 06 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-06&topic=hardware",
+ "source": "/data/hardware/2026-09-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > tinycore-redpill v1.4.4.1 adds save guidance and safe command-line rollback",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Alpine-redpill v1.4.4.0 and v1.4.4.1 validate the loader command line and add consistent save-result dialogs that tell the user whether a setting applied immediately or after a reboot, with a safe rollback for command-line changes. Source: [PeterSuh-Q3, 6 Sep](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.4.1)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-09-08",
+ "title": "Tech news digest — 08 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-08&topic=tech",
+ "source": "/data/tech/2026-09-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Meta launches Muse, a personal AI agent on a dedicated cloud VM",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Meta launched Muse, a personal AI agent that runs on a dedicated virtual machine in Meta's cloud, initially in the US with support for its AI glasses promised. It is powered by Muse Spark 1.3 and is free for up to 100 million tokens a week, with $20 and $100 monthly tiers. Source: [Axios, 08 Sep](https://www.axios.com/2026/09/08/meta-debuts-muse-personal-ai-agent)."
+  },
+  {
+   "idx": 1,
+   "title": "Qualcomm signs a custom silicon deal with Amazon for AWS inference",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Qualcomm signed a data centre infrastructure deal with Amazon Web Services to provide multiple generations of customised silicon for AI inference. Qualcomm shares rose about 5%. Source: [CNBC, 08 Sep](https://www.cnbc.com/2026/09/08/qualcomm-amazon-data-center-infrastructure-deal.html)."
+  },
+  {
+   "idx": 2,
+   "title": "Samsung and TSMC commit to ASML High NA EUV and 12-inch masks",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Samsung and TSMC committed to using ASML's High NA EUV machines by 2028 and 2030, joining Intel. All four agreed to move from 6-inch to 12-inch photomasks for AI chips. Source: [Bloomberg, 08 Sep](https://www.bloomberg.com/news/articles/2026-09-08/asml-tsmc-samsung-intel-back-12-inch-masks-for-ai-chips)."
+  }
+ ]
+}

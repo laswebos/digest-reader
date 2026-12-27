@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-09-17",
+ "title": "My hardware digest — 17 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-17&topic=hardware",
+ "source": "/data/hardware/2026-09-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GeekMagic SmallTV Pro > smalltv-mod v2.15.0 adds a WireGuard image for the NM-TV-154",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The classic ESP32 NM-TV-154 board can now run the WireGuard client. The release provides a second image for that board, smalltv-mod-firmware-esp32-wg.bin, with the same partition table and pin map; the standard image and other boards are unchanged. Source: [giovi321, 17 Sep](https://github.com/giovi321/smalltv-mod/releases/tag/v2.15.0)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-08-05",
+ "title": "AI models and offers digest — 5 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-05&topic=models",
+ "source": "/data/models/2026-08-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Meta ships Muse Spark 1.2 with a terminal agent called Muse Code",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Meta released Muse Code in beta, a terminal coding agent, and Muse Spark 1.2, a coding-focused update to 1.1 with more training compute on code and whole-repository tasks. The two were co-trained so the model works best inside that harness. Source: [Meta AI Research, 5 Aug](https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2), [Capital and Compute, 14 Aug](https://capitalandcompute.net/blog/new-ai-models-august-2026)."
+  },
+  {
+   "idx": 1,
+   "title": "Discounts and price comparisons > OpenAI prices transcription at $0.0045 a minute",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "GPT Transcribe lands 25% under whisper-1. Think Fast 2.0, the speech-to-speech model teased in July, also went live at $0.08 a minute. Source: [CSuite, 27 Aug](http://csuite.so/blog/ai-models-roundup-august-2026)."
+  }
+ ]
+}

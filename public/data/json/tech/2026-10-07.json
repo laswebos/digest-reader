@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-10-07",
+ "title": "Tech news digest — 07 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-07&topic=tech",
+ "source": "/data/tech/2026-10-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "San Francisco bans new data centres for 45 days",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Board of Supervisors voted unanimously for a 45-day moratorium on new data centres inside the city, effective at once. Officials can extend it for about two years while they write permanent rules. Source: [Bloomberg, 07 Oct](https://www.bloomberg.com/news/articles/2026-10-07/san-francisco-passes-data-center-moratorium-in-hometown-of-ai). Why it matters: the city where the AI boom started now says no to its buildings."
+  },
+  {
+   "idx": 1,
+   "title": "Samsung posts a near ninefold profit rise and TSMC sales jump 51%",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Samsung Electronics reported a quarterly operating profit almost nine times higher than a year before, and TSMC's quarterly revenue rose 51% as AI demand held. Samsung's shares fell 2.4% in Seoul anyway. Source: [Bloomberg, 07 Oct](https://www.bloomberg.com/news/articles/2026-10-07/samsung-reaches-new-profit-record-with-memory-chip-windfall)."
+  }
+ ]
+}

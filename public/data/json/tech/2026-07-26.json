@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-07-26",
+ "title": "Tech news digest — 26 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-26&topic=tech",
+ "source": "/data/tech/2026-07-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Shein IPO filing shows Q1 revenue of $9.05B",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Shein's IPO prospectus showed first-quarter revenue of $9.05 billion, up 1% year on year, and a $99 million loss as US tariffs hit. Source: [Reuters, 26 Jul](https://www.reuters.com/legal/transactional/shein-reveals-key-financials-ahead-hong-kong-ipo-2026-07-26/)."
+  },
+  {
+   "idx": 1,
+   "title": "CXMT raises $9.8B in a hugely oversubscribed Shanghai IPO",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Chinese memory maker CXMT raised $9.8 billion in a heavily oversubscribed Shanghai listing and is set for a large debut pop. Source: [Bloomberg, 26 Jul](https://www.bloomberg.com/news/articles/2026-07-26/memory-frenzy-primes-china-champion-cxmt-for-historic-debut)."
+  },
+  {
+   "idx": 2,
+   "title": "Verizon signs a $1B+ dark-fiber deal for Google data centers",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Verizon CEO Dan Schulman said Verizon will provide dark-fiber connectivity for Google's data centers in a deal worth more than $1 billion. Source: [Reuters, 26 Jul](https://www.reuters.com/business/media-telecom/verizon-signs-deal-with-google-worth-over-1-billion-2026-07-24/)."
+  }
+ ]
+}

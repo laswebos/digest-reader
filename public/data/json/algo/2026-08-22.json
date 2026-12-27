@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-08-22",
+ "title": "Algo trading digest — 22 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-22&topic=algo",
+ "source": "/data/algo/2026-08-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Short-horizon mean reversion in cryptocurrency markets: a matched cross-market measurement",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "At 15-minute horizons, directional mean reversion is far stronger and more pervasive in cryptocurrency markets than in US equities: scored under one matched, strictly out-of-sample protocol, 90% of 183 Binance. Source: [arXiv, 22 Aug](https://arxiv.org/abs/2608.21888)."
+  }
+ ]
+}

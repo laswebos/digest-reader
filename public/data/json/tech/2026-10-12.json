@@ -1,0 +1,19 @@
+{
+ "topic": "tech",
+ "date": "2026-10-12",
+ "title": "Tech news digest — 12 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-12&topic=tech",
+ "source": "/data/tech/2026-10-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Microsoft plans more than a million Maia 300 chips next year",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Maia 300 is Microsoft's third custom AI chip. A rack holds 96 chips and draws about 167 kilowatts, and Microsoft says it gives about 40% more compute per megawatt than leading GPU systems. The compute die uses 2-nanometer chiplets from TSMC. Source: [Reuters, 12 Oct](https://www.reuters.com/business/microsoft-plans-huge-deployment-its-own-ai-chips-with-an-eye-saving-costs-2026-10-12). Why it matters: the largest cloud buyer of GPUs now builds a large share of its own."
+  }
+ ]
+}

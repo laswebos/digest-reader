@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-30",
+ "title": "Crypto digest — 30 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-30&topic=crypto",
+ "source": "/data/crypto/2026-09-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Base completes the Cobalt upgrade for tokenized assets",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Coinbase's Base network completed its Cobalt upgrade, adding tools for tokenized assets including onchain compliance checks. Source: [Cointelegraph, 30 Sep](https://cointelegraph.com/news/base-cobalt-upgrade-tokenized-finance-b20-kyc)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Cboe's new S&P deal opens the door to tokenized options",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Cboe's licensing deal with S&P Dow Jones Indices cleared the way for tokenized options on S&P benchmarks. Source: [Decrypt, 30 Sep](https://decrypt.co/379619/cboes-sp-deal-tokenized-options)."
+  },
+  {
+   "idx": 2,
+   "title": "World > UK crypto regulatory application window opens with February deadline",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The UK opened its crypto authorisation application window, with firms given until February to file under the FCA regime. Source: [CoinDesk, 30 Sep](https://www.coindesk.com/policy/2026/09/30/the-clock-s-ticking-uk-s-crypto-regulatory-application-window-opens-with-february-deadline)."
+  }
+ ]
+}

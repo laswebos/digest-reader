@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-08-28",
+ "title": "AI coding digest — 28 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-28&topic=ai",
+ "source": "/data/ai/2026-08-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.248 adds a restricted mode with no shell tools",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Restricted mode runs with --restricted or CLAUDE_CODE_RESTRICTED=1, removes the built-in tools that run commands or code, drops WebFetch unless it is named in --tools, keeps file tools inside the working directory and refuses bypassPermissions. Source: [Authority AI Tools, 28 Aug](https://authorityaitools.com/blog/claude-code-2-1-248-august-2026)."
+  },
+  {
+   "idx": 1,
+   "title": "RealSWE: realistic prompts cut agent resolution rates by 6.4 points",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors find that 88% of real user prompts carry only a problem statement, against 7% of benchmark problems, and that 87% of real prompts are casually written against 94% of benchmark problems being formal. Feeding realistic input changed model rankings. Source: [arXiv 2608.27831, 28 Aug](https://arxiv.org/abs/2608.27831)."
+  }
+ ]
+}

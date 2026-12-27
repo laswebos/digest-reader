@@ -1,0 +1,49 @@
+{
+ "topic": "ht",
+ "date": "2026-07-27",
+ "title": "HT project digest — 27 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-27&topic=ht",
+ "source": "/data/ht/2026-07-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance introduces Smart Money Signal Auto-Copy for futures",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance introduced Smart Money Signal Auto-Copy, which turns signal insights into automated futures trades. Source: [Binance, 27 Jul](https://www.binance.com/en/support/announcement/29fbef18add84302bda7d4ff98111262)."
+  },
+  {
+   "idx": 1,
+   "title": "Binance Capital Connect publishes delisting and access criteria",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance published the delisting and access criteria for its Capital Connect service. Source: [Binance, 27 Jul](https://www.binance.com/en/support/announcement/5a8ae66176794fe79cd0f250b3ec05e5)."
+  },
+  {
+   "idx": 2,
+   "title": "Binance Futures lists more TradFi perpetual contracts",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Futures launched multiple USDⓈ-margined TradFi perpetual contracts. Source: [Binance, 27 Jul](https://www.binance.com/en/support/announcement/a827177a387e4ebea830110ba222ca48)."
+  },
+  {
+   "idx": 3,
+   "title": "Bybit adds a Get Referral Code endpoint",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Bybit added a Get Referral Code endpoint that returns the current user's referral codes and registration links. Source: [Bybit V5 changelog, 27 Jul](https://bybit-exchange.github.io/docs/changelog/v5)."
+  }
+ ]
+}

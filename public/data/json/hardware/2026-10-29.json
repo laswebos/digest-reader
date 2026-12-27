@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-10-29",
+ "title": "My hardware digest — 29 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-29&topic=hardware",
+ "source": "/data/hardware/2026-10-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Yandex Station > An emergency update reached millions of Stations over a certificate flaw",
+   "section": "Yandex Station",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Yandex updated millions of active smart speakers and most YaOS televisions after a flaw in eMudhra certificates allowed superuser access. The update went out between 21 and 23 October and installed itself without user action. It removes the compromised certificates, rewrites the vulnerable system files and closes ADB access. A factory reset brings the vulnerable firmware back. Source: [iXBT, 29 Oct](https://www.ixbt.com/news/2026/10/29/milliony-iandeks-stancii-i-televizorov-s-yaos-polucili-ekstrennoe-obnovlenie-bezopasnosti.html). Why it matters: a factory reset undoes the fix, so the box comes back exposed."
+  }
+ ]
+}

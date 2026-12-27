@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-10-13",
+ "title": "My hardware digest — 13 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-13&topic=hardware",
+ "source": "/data/hardware/2026-10-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Yandex Station > YandexStation 3.22.3 adds Station 3 Pro and repairs the cloud API",
+   "section": "Yandex Station",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "The Home Assistant integration added the Yandex Station 3 Pro model and fixed its cloud API calls. The release also covers earlier work on external text-to-speech and new smart home device types. Source: [AlexxIT, 13 Oct](https://github.com/AlexxIT/YandexStation/releases/tag/v3.22.3). Why it matters: the cloud API is the only route into a Station that is not rooted."
+  }
+ ]
+}

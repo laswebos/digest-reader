@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-07-13",
+ "title": "Finance digest — 13 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-13&topic=finance",
+ "source": "/data/finance/2026-07-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Apple shares rise 16% from late June",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Apple's stock is up 16% since 25 June, adding about $650 billion in market value and pushing the shares back toward record territory. Source: [Bloomberg, 13 Jul](https://www.bloomberg.com/news/articles/2026-07-13/apple-s-600-billion-rally-fueled-by-traders-fleeing-ai-selloff)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Shein targets a $40B+ valuation for a Hong Kong IPO",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Sources told the Wall Street Journal that Shein is targeting a valuation above $40 billion after winning Beijing's approval for a Hong Kong IPO as early as the third quarter. Source: [Wall Street Journal, 13 Jul (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Fbusiness%2Fretail%2Fshein-targets-over-40-billion-valuation-after-china-nod-for-ipo-6f414bbb)."
+  }
+ ]
+}

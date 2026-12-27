@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-09-20",
+ "title": "Algo trading digest — 20 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-20&topic=algo",
+ "source": "/data/algo/2026-09-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Financial language models for news-based trading",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper turns firm-specific news into structured decision signals with financial language models and reports trading tests. Source: [arXiv, 20 Sep](https://arxiv.org/abs/2609.23703)."
+  }
+ ]
+}

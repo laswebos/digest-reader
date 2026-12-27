@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-14",
+ "title": "Crypto digest — 14 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-14&topic=crypto",
+ "source": "/data/crypto/2026-09-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Avalanche to power the UAEPASS digital vault for 12.5 million users",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Avalanche was chosen to power the UAE's UAEPASS Digital Vault, a blockchain-based identity and document service for about 12.5 million users. Source: [crypto.news, 14 Sep](https://crypto.news/avalanche-power-uaepass-digital-vault-serving-users/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > US Republicans send a final CLARITY Act offer to Democrats",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Republican negotiators sent Democrats what they called a final CLARITY Act offer before the 15 September vote. Source: [Cointelegraph, 14 Sep](https://cointelegraph.com/news/us-republicans-send-final-clarity-act-offer-to-democrats)."
+  },
+  {
+   "idx": 2,
+   "title": "World > EU cyber rules put wallet makers on a 24-hour reporting clock",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "New EU cyber rules require crypto wallet providers to report serious incidents within 24 hours under the DORA framework. Source: [Cointelegraph, 14 Sep](https://cointelegraph.com/news/eu-cyber-rules-put-crypto-wallet-24-hour-reporting)."
+  }
+ ]
+}

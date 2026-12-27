@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-09-18",
+ "title": "Tech news digest — 18 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-18&topic=tech",
+ "source": "/data/tech/2026-09-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hackers used Claude to break into OpenAI's GitHub monorepo in July",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Security researchers in OpenAI's bug bounty programme hacked OpenAI in July and accessed its monorepo on GitHub, using Claude Opus 4.8 for cybersecurity work and Opus 5, the Wall Street Journal reports. Source: [Wall Street Journal, 18 Sep](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Ftech%2Fai%2Fhackers-used-anthropics-claude-to-break-into-openai-b40ba883)."
+  },
+  {
+   "idx": 1,
+   "title": "Newsom signs an order for an AI safety guide and a kill switch",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "California governor Gavin Newsom signed an executive order that orders a working group to provide a guide within two months with measures to boost the state's AI safety and security laws, including a kill switch idea. Source: [Bloomberg, 18 Sep](https://www.bloomberg.com/news/articles/2026-09-18/newsom-pitches-ai-kill-switch-extra-oversight-in-california)."
+  },
+  {
+   "idx": 2,
+   "title": "Infillion acquires location data company Foursquare",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Ad tech company Infillion said it is acquiring Foursquare, which will continue to operate as an independent brand. Source: [Axios, 18 Sep](https://www.axios.com/2026/09/18/infillion-acquires-foursquare-location-data)."
+  }
+ ]
+}

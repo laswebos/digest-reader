@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-07-15",
+ "title": "AI models and offers digest — 15 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-15&topic=models",
+ "source": "/data/models/2026-07-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Open and uncensored models, third-party gateways > PrismML's Bonsai 27B is an open reasoning model that fits on an iPhone",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Bonsai 27B is based on Qwen3.6 27B and runs natively on Apple devices via MLX, according to PrismML. Source: [The Decoder, 15 Jul](https://the-decoder.com/bonsai-27b-is-a-full-open-reasoning-model-that-fits-on-an-iphone/)."
+  }
+ ]
+}

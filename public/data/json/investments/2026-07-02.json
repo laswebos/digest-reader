@@ -1,0 +1,29 @@
+{
+ "topic": "investments",
+ "date": "2026-07-02",
+ "title": "Investments digest — 02 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-02&topic=investments",
+ "source": "/data/investments/2026-07-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hedge funds > Global VC funding hits a record $510B in the first half",
+   "section": "Hedge funds",
+   "cat": "Allocation",
+   "cats": [
+    "Allocation"
+   ],
+   "text": "Crunchbase reported global venture funding of $510 billion in the first half of 2026, with OpenAI and Anthropic taking $217 billion, or 43% of the total. Source: [Crunchbase News, 02 Jul](https://news.crunchbase.com/venture/global-startup-exits-ipo-ma-soar-ai-q2-h1-2026/)."
+  },
+  {
+   "idx": 1,
+   "title": "Hedge funds > A Hong Kong SK Hynix leveraged ETF grows into a $13B fund",
+   "section": "Hedge funds",
+   "cat": "Allocation",
+   "cats": [
+    "Allocation"
+   ],
+   "text": "Bloomberg looks at the CSOP SK Hynix Leveraged ETF, which trades in Hong Kong and became the world's largest single-stock leveraged ETF at $13 billion. Source: [Bloomberg, 01 Jul](https://www.bloomberg.com/news/features/2026-07-01/how-a-13-billion-leveraged-etf-drives-volatility-in-a-key-ai-memory-stock)."
+  }
+ ]
+}

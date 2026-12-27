@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-07-22",
+ "title": "My hardware digest — 22 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-22&topic=hardware",
+ "source": "/data/hardware/2026-07-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > TinyCore-redpill v1.4.2.0 slims down DSM .pat downloads",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Alpine-redpill v1.4.2.0 slims downloaded Synology .pat files radically, as part of a stability batch across mshell and xTCRP. Source: [tinycore-redpill release, 22 Jul](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.2.0)."
+  },
+  {
+   "idx": 1,
+   "title": "Xpenology > TinyCore-redpill v1.4.1.2 shows a memory diagnostic when builds fail",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "TinyCore-redpill v1.4.1.2 makes build failures show a RAM, swap and tmpfs diagnostic and improves swap for low-memory machines. Source: [tinycore-redpill release, 22 Jul](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.1.2)."
+  }
+ ]
+}

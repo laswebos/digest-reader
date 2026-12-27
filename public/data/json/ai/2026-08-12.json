@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-08-12",
+ "title": "AI coding digest — 12 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-12&topic=ai",
+ "source": "/data/ai/2026-08-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Forked subagents in Claude Code start with your whole conversation",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "A forked subagent inherits the full conversation and the prompt cache, so it starts with the context you already built instead of rediscovering it. The changelog entry is dated 12 August; the feature became generally available on 13 August. Source: [Claude changelog, 12 Aug](https://claude.com/changelog/claude-code-subagent-forking)."
+  }
+ ]
+}

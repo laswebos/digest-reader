@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-10-07",
+ "title": "AI coding digest — 07 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-07&topic=ai",
+ "source": "/data/ai/2026-10-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Haiku 5.5 costs a tenth of Haiku 4.5 on short prompts",
+   "section": "",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Haiku 5.5 is priced at $0.10 per million input tokens and $0.50 per million output tokens for prompts up to 100,000 tokens. Above that the rates are $0.50 and $2.50, five times higher. Haiku 4.5 was $1 and $5. The new model counts about 30% more tokens for the same text, so a job is not automatically a tenth of the old bill. Source: [Anthropic, 07 Oct](https://www.anthropic.com/claude-haiku-5-5). Why it matters: cheap subagents become practical, but token counts and long-prompt surcharges decide the real cost."
+  },
+  {
+   "idx": 1,
+   "title": "Local sandboxing is generally available in GitHub Copilot",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Copilot CLI, the Copilot app and VS Code sessions that use Agent Host can now limit an agent's access to files, networks and credentials on the machine. GitHub includes it with Copilot at no extra cost. Source: [GitHub changelog, 07 Oct](https://github.blog/changelog/2026-10-07-local-sandboxing-for-github-copilot-now-generally-available)."
+  },
+  {
+   "idx": 2,
+   "title": "Codex CLI 0.161.0 makes Daybreak an explicit opt-in",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 0.161.0 sets GPT-6.1 Sol as the default in the bundled and Amazon Bedrock catalogs and adds /mcp login <name>. The Daybreak feature for cybersecurity work no longer turns on from a single setting: it needs --enable cli_daybreak or features.cli_daybreak=true. Source: [Codex release, 07 Oct](https://github.com/openai/codex/releases/tag/rust-v0.161.0)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-08-26",
+ "title": "AI coding digest — 26 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-26&topic=ai",
+ "source": "/data/ai/2026-08-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex CLI 0.150.0 references other tasks with @ mentions",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Tasks can be referenced with @ mentions, and an agent can read, create or message tasks from the terminal. The release also changes /copy and permission-mode switching. Source: [Codex CLI release, 26 Aug](https://github.com/openai/codex/releases/tag/rust-v0.150.0)."
+  }
+ ]
+}

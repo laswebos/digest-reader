@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-07-31",
+ "title": "Tech news digest — 31 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-31&topic=tech",
+ "source": "/data/tech/2026-07-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Google Earth's AI feature can make fake satellite images",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "A researcher showed that Google Earth's Nano Banana 2 feature lets users create fake satellite images, including a nuclear plant in Iran. Source: [Digital Digging, 31 Jul](https://www.digitaldigging.org/p/how-to-plant-a-nuclear-plant-in-iran)."
+  },
+  {
+   "idx": 1,
+   "title": "New York sues Kalshi as the CFTC files an emergency motion",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "New York sued Kalshi for alleged violations of state gambling laws, and the CFTC filed an emergency motion to stop the state. Source: [Reuters, 31 Jul](https://www.reuters.com/world/new-york-sues-kalshi-follows-coinbase-gemini-lawsuits-2026-07-31/)."
+  },
+  {
+   "idx": 2,
+   "title": "Microsoft adds about $450B in market value in one day",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Microsoft's stock closed up 15.5%, adding about $450 billion in market value, the largest single-day gain for a company. Source: [Bloomberg, 30 Jul](https://www.bloomberg.com/news/articles/2026-07-30/microsoft-eyes-history-with-490-billion-pop-in-market-value)."
+  },
+  {
+   "idx": 3,
+   "title": "Tesla prepared to separate its China unit before a possible SpaceX merger",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Sources told the Wall Street Journal that Tesla prepared to separate its China unit before a potential SpaceX merger, with advisers weighing a sale, spinoff or closing the business. Source: [Wall Street Journal, 31 Jul (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Fbusiness%2Fautos%2Ftesla-weighs-sale-of-china-business-to-pave-way-for-potential-spacex-merger-5ae26026)."
+  }
+ ]
+}

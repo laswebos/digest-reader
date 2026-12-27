@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-09-10",
+ "title": "HT project digest — 10 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-10&topic=ht",
+ "source": "/data/ht/2026-09-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit V5 option API lets baseCoin be All",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "A Bybit V5 documentation change adds All as a baseCoin value for option endpoints, so one request can cover all option base coins. Source: [Bybit docs commit, 10 Sep](https://github.com/bybit-exchange/docs/commit/388083bef056cabe1afb22ca823dee09cf8d9044)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-08-02",
+ "title": "AI coding digest — 2 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-02&topic=ai",
+ "source": "/data/ai/2026-08-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Practical online KV cache compaction for long agent runs",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The study tests ways to compact the KV cache while an agent keeps working, because long tool-and-reasoning trails make the cache the main inference cost. It reports which compaction choices keep answers stable. Source: [arXiv, 2 Aug](https://arxiv.org/abs/2608.01209)."
+  },
+  {
+   "idx": 1,
+   "title": "RefactorAssist: Agentic Refinement for Reliable Code Refactoring",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Code refactoring aims to enhance the internal structure of source code without affecting its functional behavior. Source: [arXiv, 2 Aug](https://arxiv.org/abs/2608.00924)."
+  },
+  {
+   "idx": 2,
+   "title": "Claim Plane: Reliability Gains and the Limits of Selective Concurrency for Parallel Coding Agents: A 30-Pair, Three-Seed Confirmatory Study of Deterministic Pre-Write Admission",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Parallel coding agents can produce locally valid changes that fail when combined. Source: [arXiv, 2 Aug](https://arxiv.org/abs/2608.00947)."
+  }
+ ]
+}

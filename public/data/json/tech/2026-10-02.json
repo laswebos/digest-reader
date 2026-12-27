@@ -1,0 +1,19 @@
+{
+ "topic": "tech",
+ "date": "2026-10-02",
+ "title": "Tech news digest — 02 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-02&topic=tech",
+ "source": "/data/tech/2026-10-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "California man charged over $300m of Nvidia chips sent to China",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Federal prosecutors arrested Greg Lui, owner of Earthmade Computer, and charged him with shipping servers holding restricted Nvidia chips to buyers in China without licences between 2023 and 2024. Source: [Bloomberg, 02 Oct](https://www.bloomberg.com/news/articles/2026-10-02/man-charged-by-us-with-illegally-shipping-nvidia-chips-to-china)."
+  }
+ ]
+}

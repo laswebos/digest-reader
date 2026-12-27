@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-10-29",
+ "title": "AI models and offers digest — 29 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-29&topic=models",
+ "source": "/data/models/2026-10-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Open and uncensored models, third-party gateways > Mistral puts improved Mistral Large 4 weights out under an open licence",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "After three more weeks of reinforcement learning, Mistral published the improved Mistral Large 4 as open weights under the Mistral Ecosystem Open-Weight licence, with a list price of $0.70 input and $2.10 output per million tokens. Source: [Mistral AI, 29 Oct](https://mistral.ai/news/mistral-large-4-oss). Why it matters: the same weights can now run on your own hardware at a published price."
+  },
+  {
+   "idx": 1,
+   "title": "Discounts and price comparisons > Mistral Large 4 falls on AI Gateway with the new weights",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "AI Gateway moved to the updated weights under the same model ID and lowered input, cached input and output prices with them, so an existing model string needed no change. Source: [Vercel, 29 Oct](https://vercel.com/changelog/mistral-large-4-updated-weights-and-lower-pricing-on-ai-gateway)."
+  }
+ ]
+}

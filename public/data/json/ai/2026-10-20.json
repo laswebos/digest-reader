@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-10-20",
+ "title": "AI coding digest — 20 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-20&topic=ai",
+ "source": "/data/ai/2026-10-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Cursor makes its Agent SDK generally available",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "An agent is now a folder of code that you test with evals and deploy to Cursor or to your own infrastructure. It can be started from pull requests and CI on GitHub, GitLab and Bitbucket, and from Slack, webhooks and cron. Source: [Cursor, 20 Oct](https://cursor.com/blog/agent-sdk). Why it matters: agents become a deployable artifact with tests, not a chat window."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.304 teaches auto mode about your project",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.304 adds /auto-mode-setup, which reads the project and recent sessions to describe the environment to the auto mode classifier. On Pro and Max it also warns when resuming an old conversation would use a noticeable share of the five-hour window. Version 2.1.305 fixed a fault where all requests failed if tool search was rejected on Vertex, Bedrock and other providers. Source: [Claude Code release, 20 Oct](https://github.com/anthropics/claude-code/releases/tag/v2.1.304)."
+  }
+ ]
+}

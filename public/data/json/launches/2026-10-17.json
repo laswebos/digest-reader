@@ -1,0 +1,139 @@
+{
+ "topic": "launches",
+ "date": "2026-10-17",
+ "title": "Startups and product launches digest — 17 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-17&topic=launches",
+ "source": "/data/launches/2026-10-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Pancake is a data warehouse and runner for revenue agents",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Pancake joins a company's go-to-market data in one warehouse, learns from its campaigns and runs the revenue workflows the company's own agents ask for. Launch: [Pancake on Product Hunt](https://www.producthunt.com/products/pancake-6). Maker: [pancake.ai](https://pancake.ai). Source: Product Hunt, 14 Oct."
+  },
+  {
+   "idx": 1,
+   "title": "Inferock shows what your model calls actually cost",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Inferock-bench is a local proxy in front of OpenAI, Anthropic, Gemini or OpenRouter calls. It records tokens, failures and retries, then prints a receipt of what was billed against what was used. Launch: [Inferock on Product Hunt](https://www.producthunt.com/products/inferock). Maker: [github.com/inferock/inferock-bench](https://github.com/inferock/inferock-bench). Source: Product Hunt, 14 Oct."
+  },
+  {
+   "idx": 2,
+   "title": "Retriever AI runs a browser agent to find leads or apply for jobs",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Retriever is a free browser agent for lead finding, outreach and job applications, built on its own open-source training environments for web workflows. Launch: [Retriever AI on Product Hunt](https://www.producthunt.com/products/rtrvr-ai). Maker: [rtrvr.ai](https://rtrvr.ai/). Source: Product Hunt, 14 Oct."
+  },
+  {
+   "idx": 3,
+   "title": "Tiden checks that a coding agent built what you asked for",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Tiden keeps intent as requirements that branch and merge like code, checks every change against that record in your own environment, and lets no model grade the diff. It works beside Claude Code, Cursor, Codex and Copilot. Launch: [Tiden on Product Hunt](https://www.producthunt.com/products/tiden). Maker: [tiden.ai](https://tiden.ai). Source: Product Hunt, 14 Oct."
+  },
+  {
+   "idx": 4,
+   "title": "Reason is a cheaper coding agent that opens pull requests",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Reason runs in the cloud or locally, writes code, runs tests and opens a pull request, and is used from a Mac app, terminal, web or Slack. Its makers say it scored above Codex and Pi on Terminal Bench 4.0 and DeepSWE while costing 22% less. Launch: [Reason on Product Hunt](https://www.producthunt.com/products/dereference-the-100x-ide). Maker: [reasonmachines.com](https://reasonmachines.com). Source: Product Hunt, 14 Oct."
+  },
+  {
+   "idx": 5,
+   "title": "Exodus moves an app to Cloud Run with your coding agent",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Exodus checks the app on your machine, shows the bill today against the bill on Cloud Run, and hands the agent a task list built from more than 50 playbooks of real migrations. Launch: [Exodus for Google Cloud Run on Product Hunt](https://www.producthunt.com/products/exodus-by-elim-io). Maker: [exodus.elim.io](https://exodus.elim.io/). Source: Product Hunt, 14 Oct."
+  },
+  {
+   "idx": 6,
+   "title": "Specreel turns a URL or a Playwright run into a narrated demo",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Specreel walks an app in a real browser and records narrated, shareable demos, or renders them from your test traces on every green build so a demo cannot go stale. Launch: [Specreel on Product Hunt](https://www.producthunt.com/products/specreel). Maker: [specreel.dev](https://specreel.dev/). Source: Product Hunt, 14 Oct."
+  },
+  {
+   "idx": 7,
+   "title": "Microsoft shows Maia 300, its next inference chip",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Maia 300 has eight HBM4 stacks, TSMC N2P compute chiplets and 96-accelerator racks, and Microsoft claims 40% more tokens per megawatt. Production starts in 2027 and Azure Maia is to scale to multi-gigawatt deployments. Launch: [Microsoft Maia 300 on Product Hunt](https://www.producthunt.com/products/microsoft-maia-300). Maker: [blogs.microsoft.com](https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/). Source: Product Hunt, 14 Oct."
+  },
+  {
+   "idx": 8,
+   "title": "Jockey makes a video library searchable and understood",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Jockey from TwelveLabs uses its Marengo and Pegasus models to search, analyse and write text about video at library scale. Launch: [Jockey on Product Hunt](https://www.producthunt.com/products/twelvelabs). Maker: [twelvelabs.io](https://www.twelvelabs.io). Source: Product Hunt, 16 Oct."
+  },
+  {
+   "idx": 9,
+   "title": "Harness is one command centre for every coding agent",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Harness shows Claude Code at work and Codex at home side by side, answers agents by voice from a phone, and encrypts end to end. It also lists 49 harnesses for CAD, circuits, robots, games and music. Free on Mac and Linux. Launch: [Harness by Autonomous on Product Hunt](https://www.producthunt.com/products/harness-by-autonomous). Maker: [autonomous.ai/harness](https://www.autonomous.ai/harness). Source: Product Hunt, 16 Oct."
+  },
+  {
+   "idx": 10,
+   "title": "SignWith sells e-signatures per document instead of by subscription",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Three documents a month are free, then credit packs from $9. Every account gets signing order, email one-time codes, an audit trail and a completion certificate, and sending works from an API or an MCP client. Launch: [SignWith on Product Hunt](https://www.producthunt.com/products/signwith). Maker: [signwith.co](https://signwith.co/). Source: Product Hunt, 16 Oct."
+  },
+  {
+   "idx": 11,
+   "title": "Pomerado turns an awkward website into a tool for an agent",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Pomerado wraps a site such as Google Flights, Zillow or a legacy portal into an MCP or API endpoint, and hosts, authenticates and maintains the integration. Launch: [Pomerado on Product Hunt](https://www.producthunt.com/products/pomerado). Maker: [pomerado.ai](https://pomerado.ai). Source: Product Hunt, 16 Oct."
+  },
+  {
+   "idx": 12,
+   "title": "Parallax runs many coding agents on your own subscriptions",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Parallax runs Claude Code, Codex and 40 other agents with more than 240 models in one app, merges pull requests in one click and falls back to the next subscription when one runs out. Launch: [Parallax on Product Hunt](https://www.producthunt.com/products/parallax-5). Maker: [conifer.build/parallax](https://www.conifer.build/parallax/). Source: Product Hunt, 16 Oct."
+  }
+ ]
+}

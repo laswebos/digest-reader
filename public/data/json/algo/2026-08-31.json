@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-08-31",
+ "title": "Algo trading digest — 31 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-31&topic=algo",
+ "source": "/data/algo/2026-08-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > A survey maps agentic trading from factor mining to risk",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The survey covers five stages: factor mining, signal discovery, portfolio construction, order execution and risk management, and reviews the workflows, systems and evaluation methods in each. Source: [arXiv 2608.31041, 31 Aug](https://arxiv.org/abs/2608.31041)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Metaorder modelling and identification from public data",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Market-order flow in financial markets exhibits long-range correlations. Source: [arXiv, 31 Aug](https://arxiv.org/abs/2608.30999)."
+  },
+  {
+   "idx": 2,
+   "title": "Research and strategy ideas > Optimal Block Time for AMM Liquidity Providers under Jump-Diffusion Prices",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Loss-versus-Rebalancing (LVR) is the dominant adverse-selection cost borne by liquidity providers on automated market makers. Source: [arXiv, 31 Aug](https://arxiv.org/abs/2608.30321)."
+  }
+ ]
+}

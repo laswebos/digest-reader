@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-09-04",
+ "title": "My hardware digest — 04 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-04&topic=hardware",
+ "source": "/data/hardware/2026-09-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > RR 26.9.0 fixes boot-partition expansion and cloning on large disks",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "RR 26.9.0 makes the p3 partition expand automatically on boot disks of 64GB and larger, and fixes cloning compatibility with 64GB-plus and eMMC disks. It updates the hdddb add-on to v3.6.139, fixes NVIDIA compute card detection in cpuinfo, and refreshes the r8168, r8126, yt6801, ch35x_38x and igc drivers. Source: [RROrg, 4 Sep](https://github.com/RROrg/rr/releases/tag/26.9.0)."
+  }
+ ]
+}

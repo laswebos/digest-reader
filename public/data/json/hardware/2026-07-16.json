@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-07-16",
+ "title": "My hardware digest — 16 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-16&topic=hardware",
+ "source": "/data/hardware/2026-07-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > TinyCore-redpill v1.4.0.0 starts the move from TinyCore to Alpine Linux",
+   "section": "Xpenology",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "TinyCore-redpill v1.4.0.0 opens the alpine-redpill branch and begins the migration of the loader runtime from TinyCore to Alpine Linux with musl. Source: [tinycore-redpill release, 16 Jul](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.0.0)."
+  }
+ ]
+}

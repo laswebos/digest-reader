@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-10-27",
+ "title": "AI models and offers digest — 27 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-27&topic=models",
+ "source": "/data/models/2026-10-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Liquid AI releases the LFM3 family from 1.7B to 2B",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The LFM3 line covers a 1.7B text model and its base version, a 2B vision-language model, a 2B audio model and a 2B omni model. Source: [Liquid AI, 27 Oct](https://www.liquid.ai/blog/lfm3)."
+  },
+  {
+   "idx": 1,
+   "title": "Free models and free tiers > Ollama renames its Free cloud tier to Pay as you go",
+   "section": "Free models and free tiers",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "The Free tier on ollama.com/pricing is now called Pay as you go, and the card inclusions on Free and Pro changed with it. Pro stays at $20 a month, or $200 a year, and Max at $100 a month. Source: [LimitWatch, 27 Oct](https://ailimitwatch.com/entries/2026-10-27-ollama-ollama-cloud-pay-as-you-go/)."
+  }
+ ]
+}

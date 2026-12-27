@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-10-07",
+ "title": "Algo trading digest — 07 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-07&topic=algo",
+ "source": "/data/algo/2026-10-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > An options agent that keeps the news loses money out of sample",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper builds an agent that trades options on equities and SPY, guided by option-implied return distributions. Over six out-of-sample months it returns 18.3% with a Sharpe ratio of 1.60 and a maximum drawdown of 8.96%. News helps when building teacher trajectories, but keeping news in the reinforcement-learning step turns the 18.3% into −2.7%. Source: [arXiv 2610.10407, 07 Oct](https://arxiv.org/abs/2610.10407). Why it matters: the data that teaches an agent is not always the data that should train it."
+  }
+ ]
+}

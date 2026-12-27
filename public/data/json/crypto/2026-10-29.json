@@ -1,0 +1,19 @@
+{
+ "topic": "crypto",
+ "date": "2026-10-29",
+ "title": "Crypto digest — 29 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-29&topic=crypto",
+ "source": "/data/crypto/2026-10-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Funds start leaving Binance hot wallets in the largest crypto theft on record",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Unauthorised transfers began at about 16:20 ET on 29 October from Binance hot wallets on several blockchains, and grew to about $6.4bn. Binance paused withdrawals and said it would cover all losses itself. Chainalysis attributed the theft to TraderTraitor, a North Korean group, and linked the coins to last month's Bitget theft. Source: [Chainalysis, 30 Oct](https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response). Why it matters: hot wallets at the largest venue held more than the company could lose."
+  }
+ ]
+}

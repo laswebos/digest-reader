@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-09-15",
+ "title": "AI coding digest — 15 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-15&topic=ai",
+ "source": "/data/ai/2026-09-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.273 adds gateway hint headers and an MCP disconnect notice",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.273 adds opt-in gateway hint headers such as x-claude-code-request-class and x-claude-code-agent-type under CLAUDE_CODE_GATEWAY_HINT_HEADERS=1, and a notification when an MCP server disconnects mid-session. Version 2.1.272 carries bug fixes only. Source: [Claude Code release, 15 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.273)."
+  },
+  {
+   "idx": 1,
+   "title": "Cline launches Cline Desktop for open-weight models",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Cline released a native desktop app for working with open-weight models. It imports tasks from Claude Code and Codex, adds scheduled runs, web search, voice input and a marketplace for plugins, MCP servers and skills. Source: [Cline release, 15 Sep](https://github.com/cline/cline/releases/tag/cli-v3.0.62)."
+  },
+  {
+   "idx": 2,
+   "title": "Kilo Code 7.7.0 lets users drag tabs into the prompt and explain denials",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Kilo Code 7.7.0 lets users mention sessions, worktrees, terminals and open documents by dragging their tab or card into the prompt. Permission denials can include feedback so the agent can adjust before retrying. Gemini CLI 0.60.0 shipped the same day. Source: [Kilo Code release, 15 Sep](https://github.com/Kilo-Org/kilocode/releases/tag/v7.7.0)."
+  }
+ ]
+}

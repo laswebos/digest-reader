@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-09-29",
+ "title": "AI coding digest — 29 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-29&topic=ai",
+ "source": "/data/ai/2026-09-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.285 adds a switch for WebFetch and claude --desktop",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.285 adds CLAUDE_CODE_DISABLE_WEB_FETCH to turn off the WebFetch tool, claude --desktop to open the Claude desktop app on a directory or session, and claude plugin configure to show a plugin's options. Source: [Claude Code release, 29 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.285)."
+  },
+  {
+   "idx": 1,
+   "title": "Codex CLI 0.159.1 makes GPT-6.1 Sol the default",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Codex CLI 0.159.1 adds GPT-6.1 Sol as the default model in the bundled catalog and in the Amazon Bedrock Mantle and Runtime catalogs. Version 0.159.0 adds opt-in instant_interrupt so new input can steer Codex during long responses, and 0.159.2 stops console windows flashing on Windows. Source: [Codex release, 29 Sep](https://github.com/openai/codex/releases/tag/rust-v0.159.1)."
+  },
+  {
+   "idx": 2,
+   "title": "Gemini CLI 0.62.0 ships on 29 September",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Gemini CLI reached version 0.62.0 on 29 September. The same day the month report of Tesseract lists Crush 0.97.0 and 0.97.1, Grok Build 1.0.45, MiniMax Code 0.5.9 and Qwen Code 0.24.7. Source: [Gemini CLI release, 29 Sep](https://github.com/google-gemini/gemini-cli/releases/tag/v0.62.0)."
+  }
+ ]
+}

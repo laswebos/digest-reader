@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-02",
+ "title": "Crypto digest — 02 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-02&topic=crypto",
+ "source": "/data/crypto/2026-09-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Fogo mainnet returns after recovery of 237 million stolen tokens",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Fogo's mainnet came back online after validators recovered 237 million tokens taken in an earlier attack, restoring block production. Source: [crypto.news, 2 Sep](https://crypto.news/fogo-mainnet-back-online-after-recovery-of-237-million-stolen-tokens/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Core DAO plans emergency hard fork after validator excess rewards",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Core DAO moved to an emergency hard fork after validators drew more rewards than intended from the network's emission schedule. Source: [Cointelegraph, 2 Sep](https://cointelegraph.com/news/core-dao-emergency-hard-fork-excess-validator-rewards)."
+  },
+  {
+   "idx": 2,
+   "title": "World > New Jersey asks the Supreme Court to weigh in on prediction markets",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "New Jersey became the first US state to petition the Supreme Court in its fight with prediction-market operators over state gambling authority. Source: [CoinDesk, 2 Sep](https://www.coindesk.com/policy/2026/09/02/new-jersey-becomes-first-state-to-ask-supreme-court-to-weigh-in-on-prediction-markets)."
+  }
+ ]
+}

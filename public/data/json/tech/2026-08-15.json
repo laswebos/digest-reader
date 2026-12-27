@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-08-15",
+ "title": "Tech news digest — 15 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-15&topic=tech",
+ "source": "/data/tech/2026-08-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "The Government Is Monitoring Anti-Flock TikTok and Instagram Accounts",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Documents from law enforcement spy centers show the government is warning cops of \"extensive and ongoing chatter on social media\" about methods to \"physically destroy Flock LPR cameras.\". Source: [404 Media, 15 Aug](https://www.404media.co/the-government-is-monitoring-anti-flock-tiktok-and-instagram-accounts/)."
+  },
+  {
+   "idx": 1,
+   "title": "Europe's scorched landscapes seen from space after summer heatwaves",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "From glaciers shrinking to an exposed shipwreck, satellites capture the impact of extreme heat and drought. Source: [BBC, 15 Aug](https://www.bbc.com/news/articles/c4gxy0wqqd9o)."
+  },
+  {
+   "idx": 2,
+   "title": "Suspecting court of using AI, man injected prompts in filings to try to win case",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Judge warns pro se litigants are using chatbots wrong and getting desperate. Source: [Ars Technica, 15 Aug](https://arstechnica.com/tech-policy/2026/08/suspecting-court-of-using-ai-man-injected-prompts-in-filings-to-try-to-win-case/)."
+  }
+ ]
+}

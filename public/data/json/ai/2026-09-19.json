@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-09-19",
+ "title": "AI coding digest — 19 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-19&topic=ai",
+ "source": "/data/ai/2026-09-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.278 shows where the auto mode classifier runs",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.278 adds an Auto mode server row to /status that shows whether the session's auto mode classifier runs on the server. Source: [Claude Code release, 19 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.278)."
+  }
+ ]
+}

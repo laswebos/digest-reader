@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-08-03",
+ "title": "AI coding digest — 3 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-03&topic=ai",
+ "source": "/data/ai/2026-08-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "How Well Do LLMs Generate Taxonomies in the SE Domain? A Multi-perspective Evaluation Framework",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Taxonomies provide a shared conceptual framework for organizing heterogeneous observations in software engineering (SE) research. Source: [arXiv, 3 Aug](https://arxiv.org/abs/2608.01592)."
+  },
+  {
+   "idx": 1,
+   "title": "Coding Agents as Test-Suite Auditors: Finding What Official Suites Miss While Approaching What They Catch",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Online-judge verdicts and the datasets and benchmarks built on them are treated as ground truth for evaluating and training large language models for code. Source: [arXiv, 3 Aug](https://arxiv.org/abs/2608.01715)."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-07-29",
+ "title": "Tech news digest — 29 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-29&topic=tech",
+ "source": "/data/tech/2026-07-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Microsoft Azure grows 43% in the fourth quarter",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Microsoft reported Azure and other cloud revenue up 43% year on year, above estimates of 40%, and said Azure revenue in fiscal 2026 exceeded targets. Source: [CNBC, 29 Jul](https://www.cnbc.com/2026/07/29/microsoft-msft-q4-earnings-report-2026.html)."
+  },
+  {
+   "idx": 1,
+   "title": "Microsoft Q4 capex rises 70% to $41B",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Microsoft reported fourth-quarter capital spending up 70% year on year to $41 billion, while an accounting change lowered its 2026 capex forecast to $175 billion from $190 billion. Source: [Reuters, 29 Jul](https://www.reuters.com/business/microsoft-tops-quarterly-cloud-growth-estimates-easing-spending-concerns-2026-07-29/)."
+  },
+  {
+   "idx": 2,
+   "title": "Meta Q2 revenue rises 28% but cash flow falls 91%",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Meta reported second-quarter revenue up 28% year on year to $60.8 billion, below forecasts for the third quarter. Free cash flow fell 91% to $784 million, and Meta now expects 2026 capex of $130B to $145B. Source: [Meta, 29 Jul](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Second-Quarter-2026-Results/default.aspx)."
+  },
+  {
+   "idx": 3,
+   "title": "Qualcomm Q3 revenue falls 4% as Apple orders shrink",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Qualcomm reported third-quarter revenue down 4% to $9.95 billion and expects Apple revenue to fall faster. It forecast fourth-quarter profit below estimates. Source: [Reuters, 29 Jul](https://www.reuters.com/business/retail-consumer/qualcomm-forecasts-weak-quarterly-profit-expects-apple-revenue-drop-accelerate-2026-07-29/)."
+  },
+  {
+   "idx": 4,
+   "title": "EU plans to designate ChatGPT and Roblox as very large platforms",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The European Commission plans to designate OpenAI's ChatGPT and Roblox as very large online platforms under the Digital Services Act. Source: [Bloomberg, 29 Jul](https://www.bloomberg.com/news/articles/2026-07-29/chatgpt-roblox-to-fall-under-strictest-eu-rules-for-platforms)."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-08-04",
+ "title": "Tech news digest — 4 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-04&topic=tech",
+ "source": "/data/tech/2026-08-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AMD guides to $13 billion and investors wanted more",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "AMD said third-quarter revenue would be $13 billion, plus or minus $300 million. Analysts predicted $12.5 billion on average, but some estimates were well above $13 billion, and the shares fell. Source: [Bloomberg, 4 Aug](https://www.bloomberg.com/news/articles/2026-08-04/amd-sales-outlook-disappoints-investors-after-ai-fueled-rally)."
+  },
+  {
+   "idx": 1,
+   "title": "Anthropic signs a $10 billion computing deal with Volta",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Anthropic agreed to use a data centre managed by Volta Infrastructure Holdings, a months-old cloud startup backed by Nvidia. People familiar with the matter said the contract is not public. Source: [Bloomberg, 4 Aug](https://www.bloomberg.com/news/articles/2026-08-04/anthropic-inks-10-billion-computing-deal-with-new-cloud-startup)."
+  },
+  {
+   "idx": 2,
+   "title": "Apple says more ex-employees may have taken confidential data to OpenAI",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Apple says its trade secrets investigation into OpenAI has widened. Source: [TechCrunch, 4 Aug](https://techcrunch.com/2026/08/04/apple-says-more-ex-employees-may-have-taken-confidential-data-to-openai/)."
+  },
+  {
+   "idx": 3,
+   "title": "U.S. used 'virtually all' of its long-range precision missiles during Iran war",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Army has used up much of its stockpile of highly accurate long-range missiles during its war with Iran, people familiar ⁠with the data told Reuters. Source: [CNBC, 4 Aug](https://www.cnbc.com/2026/08/04/us-has-used-virtually-all-of-its-long-range-precision-missiles-report.html)."
+  }
+ ]
+}

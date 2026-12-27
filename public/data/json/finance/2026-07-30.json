@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-07-30",
+ "title": "Finance digest — 30 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-30&topic=finance",
+ "source": "/data/finance/2026-07-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Apple Q3 revenue beats with China up 22%",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Apple reported fiscal third-quarter revenue up 16% year on year to $109.42 billion, above estimates, with net income up 27% to $29.79 billion and China revenue up 22% to $18.82 billion. Source: [Apple, 30 Jul](https://www.businesswire.com/news/home/20260730284687/en/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Amazon Q2 revenue rises 20% to $200.6B",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Amazon reported second-quarter revenue up 20% year on year to $200.6 billion, with net income up 245% to $62.6 billion and operating income up 43% to $27.5 billion. Source: [Amazon, 30 Jul](https://www.businesswire.com/news/home/20260729379483/en/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Situational Awareness sells its stock portfolio to Citadel",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Sources told the Wall Street Journal that AI-focused hedge fund Situational Awareness sold the bulk of its stock portfolio to Ken Griffin's Citadel after suffering heavy losses. Source: [Wall Street Journal, 30 Jul (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Ffinance%2Fcitadel-buys-situational-awarenesss-stock-portfolio-after-big-losses-in-ai-5117159b)."
+  }
+ ]
+}

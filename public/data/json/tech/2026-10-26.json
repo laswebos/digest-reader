@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-10-26",
+ "title": "Tech news digest — 26 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-26&topic=tech",
+ "source": "/data/tech/2026-10-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic files an S-1 for a Nasdaq listing as ANT",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Anthropic, PBC filed a Form S-1 with the SEC for an initial public offering of Class A stock and plans to list on the Nasdaq Global Select Market under the ticker ANT. The number of shares and the price range are not set. Source: [Anthropic, 26 Oct](https://www.anthropic.com/news/s1-sec). Why it matters: the first big frontier lab to list will set the public benchmark for the sector."
+  },
+  {
+   "idx": 1,
+   "title": "Meta and SpaceX raise tens of billions for AI infrastructure",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Meta said it could raise up to $95bn from selling stock, and SpaceX moved to raise more shortly after. The New York Times reported both as answers to investor questions about the scale of AI spending. Source: [The New York Times, 26 Oct](https://www.nytimes.com/2026/10/26/business/meta-spacex-artificial-intelligence.html)."
+  }
+ ]
+}

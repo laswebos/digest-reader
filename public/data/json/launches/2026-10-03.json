@@ -1,0 +1,149 @@
+{
+ "topic": "launches",
+ "date": "2026-10-03",
+ "title": "Startups and product launches digest — 03 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-03&topic=launches",
+ "source": "/data/launches/2026-10-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "ZooWork ships AI agents to a client for domain experts",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "ZooWork lets an expert build an agent in a visual builder and a developer ship the same agent through a managed API. Launch: [ZooWork on Product Hunt](https://www.producthunt.com/products/zoowork). Maker: [zoowork.ai](https://zoowork.ai). Source: Product Hunt, 03 Oct."
+  },
+  {
+   "idx": 1,
+   "title": "Miso books flights and hotels inside iMessage",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Miso searches live flight and hotel options, learns travel preferences and completes the booking in the same Messages thread, with support at any hour. Launch: [miso.com on Product Hunt](https://www.producthunt.com/products/miso-com). Maker: [miso.com](https://www.miso.com). Source: Product Hunt, 03 Oct."
+  },
+  {
+   "idx": 2,
+   "title": "Prefer acts on AI search visibility instead of reporting it",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Prefer shows how ChatGPT, Claude, Gemini and Perplexity describe a brand, finds where the brand is missing and runs agents to fix it. Launch: [Prefer on Product Hunt](https://www.producthunt.com/products/prefer-2). Maker: [tryprefer.com](https://tryprefer.com). Source: Product Hunt, 03 Oct."
+  },
+  {
+   "idx": 3,
+   "title": "Kindle 2026 is smaller, faster and has a flush front",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Amazon's redesigned 6-inch e-reader is smaller and lighter, opens books 30% faster, and comes in a 32GB aluminium version for the first time. Launch: [Kindle 2026 on Product Hunt](https://www.producthunt.com/products/kindle-2026). Maker: [amazon.com/kindle](https://www.amazon.com/kindle/). Source: Product Hunt, 03 Oct."
+  },
+  {
+   "idx": 4,
+   "title": "Cubicle shows your coding agents as people in an office",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Cubicle renders Claude Code, Codex, Gemini CLI and Paperclip agents at desks, raising a hand when they need you, with Telegram alerts for their questions. It is read-only by design, MIT licensed and installed with one npx command. Launch: [Cubicle on Product Hunt](https://www.producthunt.com/products/cubicle-2). Maker: [github.com/caglarutkuguler/cubicle](https://github.com/caglarutkuguler/cubicle). Source: Product Hunt, 03 Oct."
+  },
+  {
+   "idx": 5,
+   "title": "SCMD lets you review what Claude Code remembers about you",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "SCMD is a local deck for the persistent memories Claude Code stores: keep, delete, skip, undo or rewrite each one, with staged decisions and a restorable trash. No telemetry and no dependencies. Launch: [SCMD on Product Hunt](https://www.producthunt.com/products/scmd). Maker: [github.com/nelsonjohnsolo/scmd](https://github.com/nelsonjohnsolo/scmd). Source: Product Hunt, 03 Oct."
+  },
+  {
+   "idx": 6,
+   "title": "Notchware fills the MacBook notch with alerts",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Notchware turns the notch into a live island for now playing, battery, volume, brightness, Focus and Wi-Fi. The Pro version adds Codex, Claude Code and Cursor alerts. Native SwiftUI, no account and no analytics. Launch: [Notchware on Product Hunt](https://www.producthunt.com/products/notchware). Maker: [ballmac.com/notchware](https://ballmac.com/notchware). Source: Product Hunt, 03 Oct."
+  },
+  {
+   "idx": 7,
+   "title": "Gauth puts an AI tutor on an infinite whiteboard",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Gauth's Digital Canvas is an AI study platform with step-by-step solving, interactive tutoring and study tools on one endless board instead of a chat thread. Launch: [Gauth Unlimited Digital Canvas on Product Hunt](https://www.producthunt.com/products/gauth-ai-course). Maker: [gauth.com](https://www.gauth.com/). Source: Product Hunt, 02 Oct."
+  },
+  {
+   "idx": 8,
+   "title": "Veltrix answers revenue questions for an online shop",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Veltrix connects QuickBooks, HubSpot and other tools and answers plain-language questions about why revenue changed and what to do next. Launch: [Veltrix AI on Product Hunt](https://www.producthunt.com/products/veltrix-ai). Maker: [veltrix.com](https://veltrix.com). Source: Product Hunt, 02 Oct."
+  },
+  {
+   "idx": 9,
+   "title": "Famulor answers calls and follows up in WhatsApp",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Famulor deploys voice agents that take every inbound call, run outbound campaigns and follow up over WhatsApp, email and SMS, built in a visual flow editor with no code. Launch: [Famulor on Product Hunt](https://www.producthunt.com/products/famulor-telephony-ai). Maker: [famulor.io](https://www.famulor.io). Source: Product Hunt, 02 Oct."
+  },
+  {
+   "idx": 10,
+   "title": "Bambu Lab R1 brings automation to CO2 laser cutting",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "The R1 is a 55W CO2 laser cutter that aligns optics, places material and tracks the surface for you, with a 600 × 300 mm bed and an optional conveyor for runs up to 3 metres. Launch: [Bambu Lab R1 on Product Hunt](https://www.producthunt.com/products/bambu-lab-r1). Maker: [bambulab.com/en-us/r1](https://bambulab.com/en-us/r1). Source: Product Hunt, 02 Oct."
+  },
+  {
+   "idx": 11,
+   "title": "Open Inspector reads a site's design system from any page",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "The extension inspects layout, styles, colour, type and assets and exports design tokens. It asks for no site access and makes no network requests. MIT, no account. Launch: [Open Inspector on Product Hunt](https://www.producthunt.com/products/open-inspector). Maker: [patlf.github.io/open-inspector](https://patlf.github.io/open-inspector/). Source: Product Hunt, 02 Oct."
+  },
+  {
+   "idx": 12,
+   "title": "Yedric puts a natural-language agent inside your SaaS",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Yedric adds an embeddable agent that turns a user's request into actions the product already performs, which a developer can wire up in under 30 minutes. Launch: [Yedric.ai on Product Hunt](https://www.producthunt.com/products/yedric-ai). Maker: [yedric.ai](https://www.yedric.ai/). Source: Product Hunt, 01 Oct."
+  },
+  {
+   "idx": 13,
+   "title": "Polylane investigates production issues and opens a fix",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Polylane joins code, infrastructure and observability data, investigates an issue and opens a pull request with the fix before the team is awake. Launch: [Polylane on Product Hunt](https://www.producthunt.com/products/polylane). Maker: [polylane.com](https://polylane.com). Source: Product Hunt, 01 Oct."
+  }
+ ]
+}

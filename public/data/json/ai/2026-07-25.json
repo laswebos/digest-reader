@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-07-25",
+ "title": "AI coding digest — 25 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-25&topic=ai",
+ "source": "/data/ai/2026-07-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic says Opus 5 may have solved browser prompt injection",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Anthropic reported that its Claude Opus 5 model resisted browser-based prompt injection attempts that usually fool AI agents. Source: [The Decoder, 25 Jul](https://the-decoder.com/opus-5-may-have-solved-browser-based-prompt-injection-the-biggest-security-flaw-haunting-ai-agents/)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.220 is a bug-fix release",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.220 brings bug fixes and reliability improvements and adds no new features. Source: [Claude Code release, 25 Jul](https://github.com/anthropics/claude-code/releases/tag/v2.1.220)."
+  }
+ ]
+}

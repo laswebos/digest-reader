@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-07-21",
+ "title": "My hardware digest — 21 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-21&topic=hardware",
+ "source": "/data/hardware/2026-07-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > RR 26.7.4 arrives as a small follow-up",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "RR 26.7.4 is the latest July update to the loader, with its changelog pointing to the comparison against 26.7.3. Source: [rr release, 21 Jul](https://github.com/RROrg/rr/releases/tag/26.7.4)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-09-12",
+ "title": "AI coding digest — 12 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-12&topic=ai",
+ "source": "/data/ai/2026-09-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.270 fixes a permission prompt regression",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.270 fixes read-only git commands in Bash that unexpectedly asked for permission after a session had been running for a while, a regression from 2.1.269. Source: [Claude Code release, 12 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.270)."
+  }
+ ]
+}

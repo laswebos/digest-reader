@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-09-02",
+ "title": "Tech news digest — 02 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-02&topic=tech",
+ "source": "/data/tech/2026-09-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "FBI investigates sale of scans of 153 million drivers' licences",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The FBI is investigating a leak of digital scans of 153 million US and Canadian drivers' licences offered on a Russian cybercrime forum, including the licence of US defence secretary Pete Hegseth. The data is suspected to come from an identity authentication service provider. Source: [Tom's Hardware, 02 Sep](https://www.tomshardware.com/tech-industry/cyber-security/fbi-investigating-153-million-us-and-canadian-drivers-licenses-leaked-on-russian-cybercrime-forum-including-that-of-us-secdef-pete-hegseth-data-is-suspected-to-have-come-from-an-id-authentication-service-provider)."
+  },
+  {
+   "idx": 1,
+   "title": "New York City schools ban generative AI for elementary and middle school pupils",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "New York City's school system will ban generative AI for elementary and middle school students. The ban covers teaching of pupils below ninth grade. Source: [Politico, 02 Sep](https://www.politico.com/news/2026/09/02/nyc-school-system-to-ban-generative-ai-for-elementary-middle-school-students-01061364)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenAI faces more lawsuits tied to the Tumbler Ridge shooting",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Victims and witnesses of the February mass shooting in Tumbler Ridge, Canada, filed a new round of lawsuits against OpenAI. The suspect had spent days talking to ChatGPT before the attack. Source: [TechCrunch, 02 Sep](https://techcrunch.com/2026/09/02/openai-faces-30-more-lawsuits-tied-to-tumbler-ridge-shooting/)."
+  },
+  {
+   "idx": 3,
+   "title": "Dell unveils the 14S student laptop at IFA 2026",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Dell announced the Dell 14S, a student laptop with Intel Wildcat Lake chips, an aluminium build and a starting configuration of 8GB of RAM and 256GB of storage. The price was not fully announced. Source: [The Verge, 02 Sep](https://www.theverge.com/gadgets/987839/dell-14s-student-laptop-ifa-2026-price-specs)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-07-27",
+ "title": "Algo trading digest — 27 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-27&topic=algo",
+ "source": "/data/algo/2026-07-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > One other option pricing scheme",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper proposes a further option pricing scheme alongside existing numerical methods. Source: [arXiv, 27 Jul](https://arxiv.org/abs/2607.24680v1)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Variational quantum conditional Boltzmann machines for time series",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper tests variational quantum conditional Boltzmann machines on time-series forecasting and compares architectures under symmetric hyperparameter evaluation. Source: [arXiv, 27 Jul](https://arxiv.org/abs/2607.24065v1)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > The fundamental structure of risk: from characteristics to covariance",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper links firm characteristics to the covariance structure of returns through a model of fundamental risk. Source: [arXiv, 27 Jul](https://arxiv.org/abs/2607.24410v1)."
+  }
+ ]
+}

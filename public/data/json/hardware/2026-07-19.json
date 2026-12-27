@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-07-19",
+ "title": "My hardware digest — 19 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-19&topic=hardware",
+ "source": "/data/hardware/2026-07-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > TinyCore-redpill v1.4.1.1 fixes xTCRP boxes falling back to the stale branch",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "TinyCore-redpill v1.4.1.1 fixes xTCRP (Buildroot friend-kernel) boxes silently falling back to the stale main branch. Source: [tinycore-redpill release, 19 Jul](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.1.1)."
+  },
+  {
+   "idx": 1,
+   "title": "Xpenology > RR 26.7.3 fixes boot disks on sdp and small-memory upgrades",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "RR 26.7.3 fixes a boot disk on sdp not being recognised, sizes tmpfs to RAM below 8GB to avoid upgrade failures, and improves network handling for model and RR updates. Source: [rr release, 19 Jul](https://github.com/RROrg/rr/releases/tag/26.7.3)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-08-18",
+ "title": "Algo trading digest — 18 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-18&topic=algo",
+ "source": "/data/algo/2026-08-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > A market maker learns to quote on several price levels at once",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The reinforcement learning framework submits market and limit orders of varying sizes across multiple levels of the limit order book while controlling inventory. The objective is trading revenue net of inventory risk. Source: [arXiv 2608.18195, 18 Aug](https://arxiv.org/abs/2608.18195)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > COS-TT-CHF: A Tensor-Train Characteristic-Function COS Method for Multi-Asset Option Pricing",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "This paper considers European multi-asset option pricing under Lévy and affine characteristic-function models. Source: [arXiv, 18 Aug](https://arxiv.org/abs/2608.17636)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Self-Consistent Adjoint Policy Iteration for Constrained Dynamic Portfolio Choice",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Each outer step re-evaluates a fixed-latent open-loop backpropagation-through-time (OL-BPTT) adjoint after deployment and solves the constrained update. Source: [arXiv, 18 Aug](https://arxiv.org/abs/2608.17808)."
+  }
+ ]
+}

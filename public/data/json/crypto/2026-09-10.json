@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-10",
+ "title": "Crypto digest — 10 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-10&topic=crypto",
+ "source": "/data/crypto/2026-09-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Liquid Network resumes block production after $320m exploit",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Liquid Network restored block production after the exploit, while Blockstream and the project's federation faced questions over the recovery of the funds. Source: [Cointelegraph, 10 Sep](https://cointelegraph.com/news/liquid-network-resumes-block-production-after-320m-exploit)."
+  },
+  {
+   "idx": 1,
+   "title": "World > DOJ targets the Xinbi Guarantee network and restrains over $52m",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The US Department of Justice moved against the Xinbi Guarantee network, a crypto money-laundering service, with Tether's help restraining more than $52m. Source: [crypto.news, 10 Sep](https://crypto.news/doj-targets-xinbi-guarantee-network-restrains-over-52m-in-crypto/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > PayPal launches PYUSDx after $100m milestone",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "PayPal introduced PYUSDx, a platform that lets developers issue dollar tokens backed by PYUSD, after its stablecoin passed a $100m milestone. Source: [crypto.news, 10 Sep](https://crypto.news/paypal-launches-pyusdx-after-100m-milestone/)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-07-02",
+ "title": "Algo trading digest — 02 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-02&topic=algo",
+ "source": "/data/algo/2026-07-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Short-term trend following has stopped paying since 2009, a microstructure study finds",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Using about 100 liquid futures contracts over 19 years, the paper gives a microstructure account of why short-term trend following stopped delivering reliable returns around 2009. Source: [arXiv, 02 Jul](https://arxiv.org/abs/2607.01550v1)."
+  },
+  {
+   "idx": 1,
+   "title": "Crypto market structure and quant research > Audit of filter rules in algorithmic DEX trading on Solana",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper audits a production filter stack against 13 days of post-rejection market observations on Solana DEX trading, across 2,402 rejected trades and 99,510 follow-up samples. Source: [arXiv, 02 Jul](https://arxiv.org/abs/2607.02830v2)."
+  }
+ ]
+}

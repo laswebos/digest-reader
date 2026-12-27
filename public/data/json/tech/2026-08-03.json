@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-08-03",
+ "title": "Tech news digest — 3 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-03&topic=tech",
+ "source": "/data/tech/2026-08-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Qwen3.8-Max: A New Bar for Coding and Cowork",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "今天，我们正式发布了Qwen3.8-Max，这是目前Qwen家族中最强大的模型。这也标志着Qwen-Max级别的模型将首次开源权重——权重将于下周开源，敬请期待。 Qwen3.8-Max基于Qwen3.5的架构基础构建，参数规模扩展至2.4万亿，在编程、办公、科研以及长周期任务等方面实现了全面提升。它不仅能应对更具挑战性的问题，还能更可靠地端到端完成复杂任务，输出值得信赖的成果。. Source: [Qwen, 3 Aug](https://qwen.ai/blog?id=qwen3.8)."
+  },
+  {
+   "idx": 1,
+   "title": "ICE Collected Nearly 1M People's DNA Last Year–Including Young Children",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Internal documents show ICE's DNA collection has skyrocketed in the second Trump administration. Source: [Wired, 3 Aug](https://www.wired.com/story/ice-dna-collection-fbi-codis/)."
+  },
+  {
+   "idx": 2,
+   "title": "The AI bubble is popping; we just don't know it yet",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Weird times in earnings-land, and we're talking about it on The Reg's home grown podcast. Source: [The Register, 3 Aug](https://www.theregister.com/ai-and-ml/2026/08/03/the-ai-bubble-is-already-popping-we-just-dont-know-it-yet/5282004)."
+  }
+ ]
+}

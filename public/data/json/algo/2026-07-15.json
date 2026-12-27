@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-07-15",
+ "title": "Algo trading digest — 15 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-15&topic=algo",
+ "source": "/data/algo/2026-07-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > How much of a 10-K matters for full-text and risk-factor sentiment",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper compares the value of full-text sentiment with risk-factor sentiment from 10-K filings and shows how aggregation changes the result. Source: [arXiv, 15 Jul](https://arxiv.org/abs/2607.14174v1)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Is deep hedging reinforcement learning?",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper examines what the deep hedging framework of Buehler et al. (2019) really is, comparing its simulation-trained neural policy with reinforcement learning. Source: [arXiv, 15 Jul](https://arxiv.org/abs/2607.13353v2)."
+  },
+  {
+   "idx": 2,
+   "title": "Crypto market structure and quant research > Detecting unusual crypto trading patterns with complexity measures",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper proposes a diagnostic framework that uses complexity measures to find artificial transaction patterns and possible manipulation on crypto exchanges. Source: [arXiv, 15 Jul](https://arxiv.org/abs/2607.13916v1)."
+  }
+ ]
+}

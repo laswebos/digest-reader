@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-08-24",
+ "title": "AI coding digest — 24 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-24&topic=ai",
+ "source": "/data/ai/2026-08-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "SWE Refactor Bench: only 5.4% of runs finish a whole-repository migration",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Across 520 runs from 8 frontier models and 26 model-effort settings, 28 runs passed all three stages and 13 of the 20 tasks got no accepted solution. The best model scored 47.0 out of 100, and agents scored 5.6 on language rewrites against 31.4 on build toolchain rewrites. Source: [arXiv 2608.23564, 24 Aug](https://arxiv.org/abs/2608.23564)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-07-29",
+ "title": "Finance digest — 29 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-29&topic=finance",
+ "source": "/data/finance/2026-07-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Meta Q2 revenue rises 28%, but forecasts disappoint",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Meta reported second-quarter revenue up 28% year on year to $60.8 billion and family daily active people up 3% to 3.6 billion. It forecast third-quarter revenue below estimates and the stock fell. Source: [Meta, 29 Jul](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Second-Quarter-2026-Results/default.aspx)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Qualcomm Q3 revenue falls 4% to $9.95B",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Qualcomm reported third-quarter revenue down 4% year on year to $9.95 billion, forecast fourth-quarter profit below estimates and expects Apple revenue to fall faster. Source: [Reuters, 29 Jul](https://www.reuters.com/business/retail-consumer/qualcomm-forecasts-weak-quarterly-profit-expects-apple-revenue-drop-accelerate-2026-07-29/)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-09-10",
+ "title": "Tech news digest — 10 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-10&topic=tech",
+ "source": "/data/tech/2026-09-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bending Spoons agrees to buy Miro for $1.36bn",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Bending Spoons agreed to acquire workplace-collaboration platform Miro in an all-cash transaction valuing it at $1.36bn. Source: [Bloomberg, 10 Sep](https://www.bloomberg.com/news/articles/2026-09-10/bending-spoons-agrees-to-buy-workspace-miro-for-1-36-billion)."
+  },
+  {
+   "idx": 1,
+   "title": "Nasdaq invests in Kraken parent Payward at a $21bn valuation",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Nasdaq invested in Payward, the parent of crypto exchange Kraken, at a $21bn valuation. In March Kraken said it would distribute Nasdaq's tokenized stocks. Source: [Bloomberg, 10 Sep](https://www.bloomberg.com/news/articles/2026-09-10/nasdaq-invests-in-kraken-parent-payward-at-21-billion-valuation)."
+  },
+  {
+   "idx": 2,
+   "title": "Anthropic gives EU agency ENISA access to Mythos 5",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Anthropic gave the EU's cybersecurity agency ENISA testing access to Mythos 5 after months of talks that began in late May. ENISA still lacks access to Mythos 5.1. Source: [Reuters, 10 Sep](https://www.reuters.com/technology/eus-cybersecurity-agency-granted-access-mythos-5-ai-model-commission-says-2026-09-10/)."
+  }
+ ]
+}

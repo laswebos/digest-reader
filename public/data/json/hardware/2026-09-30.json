@@ -1,0 +1,39 @@
+{
+ "topic": "hardware",
+ "date": "2026-09-30",
+ "title": "My hardware digest — 30 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-30&topic=hardware",
+ "source": "/data/hardware/2026-09-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > techo5 adds seven clock faces and weather art for the Show",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The Show gets seven clock faces besides the classic one, chosen to run all day, and a weather landscape that replaces the slideshow photos. The Spot gets the same eight styles laid out for its round screen. Source: [techo5, 30 Sep](https://github.com/HuskerMinion/techo5/commit/0d48ffbf983ba4aab6f8677133d6da0e265ea967)."
+  },
+  {
+   "idx": 1,
+   "title": "Echo Shows > techo5 plays radio without Home Assistant and takes music requests by voice",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Radio stations can play directly on the device without Home Assistant, with station lists ordered near the user's home. Music requests by voice go through Music Assistant on a device that answers directly. Source: [techo5, 30 Sep](https://github.com/HuskerMinion/techo5/commit/632333e5d92694fd876ad9ca9b7d9dd35576580f)."
+  },
+  {
+   "idx": 2,
+   "title": "Fitbit Air > Fitbit Air goes on sale in India on 2 October",
+   "section": "Fitbit Air",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Google announced that Fitbit Air reaches Google Store and retail partners in India on 2 October, with 24/7 heart rate, atrial fibrillation alerts, SpO2, heart rate variability and sleep stages, and automatic workout detection in the Google Health app. Source: [Google, 30 Sep](https://blog.google/intl/en-in/products/hardware/the-all-new-fitbit-air-comes-to-india)."
+  }
+ ]
+}

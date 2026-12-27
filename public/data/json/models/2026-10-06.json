@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-10-06",
+ "title": "AI models and offers digest — 06 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-06&topic=models",
+ "source": "/data/models/2026-10-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Mistral Large 4 opens in public preview at half price for two weeks",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Mistral's new flagship entered public preview on the API with launch pricing of 50% off for two weeks. Source: [Mistral AI, 06 Oct](https://docs.mistral.ai/resources/release-notes/2026-10-06-mistral-large-4-public-preview). Why it matters: the preview window is also the cheapest window, so trials started there cost half."
+  },
+  {
+   "idx": 1,
+   "title": "Credits, trials, student and startup programs > OpenAI cuts its API usage tiers from five to three",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The paid API tiers are now Build, Launch and Grow, reached at $5, $100 and $500 of cumulative spend, with monthly spend ceilings of $500, $5,000 and $200,000. API prices did not change. Source: [LimitWatch, 06 Oct](https://ailimitwatch.com/entries/2026-10-06-openai-openai-api-usage-tiers/)."
+  }
+ ]
+}

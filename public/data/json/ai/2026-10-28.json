@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-10-28",
+ "title": "AI coding digest — 28 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-28&topic=ai",
+ "source": "/data/ai/2026-10-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GitHub brings Copilot into one cloud session across every client",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Copilot cloud sessions are generally available on paid plans. A session starts on github.com, GitHub Mobile, Copilot CLI, the Copilot app, VS Code, or a Slack or Teams conversation, runs in a sandbox managed by GitHub, has no one-hour limit, and keeps its state so it can be resumed from another screen. Source: [GitHub changelog, 28 Oct](https://github.blog/changelog/2026-10-28-work-from-anywhere-with-a-new-connected-copilot-cloud-experience/). Why it matters: the editor stops being the place where agent work lives."
+  },
+  {
+   "idx": 1,
+   "title": "GitHub moves the Actions free allowance to dollars and bills sandboxes",
+   "section": "",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "The included Actions compute changes from standard runner minutes to a shared dollar-based allowance for GitHub Free, Pro, Free for organizations, Team and Enterprise Cloud. Cloud sandboxes draw from the same allowance, and sandbox billing starts in November 2026. The same day, Copilot became part of GitHub Enterprise, with Copilot Standalone at $10 a month and pay-as-you-go usage from the first call. Source: [GitHub changelog, 28 Oct](https://github.blog/changelog/2026-10-28-github-enterprise-now-includes-access-to-github-copilot)."
+  },
+  {
+   "idx": 2,
+   "title": "Agent Merge starts fixing pull requests from github.com",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Agent Merge watches a pull request, fixes failing Actions workflows and resolves merge conflicts. It was already in the Copilot app and VS Code and is now available from pull requests on github.com for paid plans, under organization and enterprise policy. Copilot Memory also became generally available on paid plans. Source: [GitHub changelog, 28 Oct](https://github.blog/changelog/2026-10-28-agent-merge-watches-and-fixes-pull-requests-in-the-cloud/)."
+  }
+ ]
+}

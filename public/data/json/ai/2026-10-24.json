@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-10-24",
+ "title": "AI coding digest — 24 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-24&topic=ai",
+ "source": "/data/ai/2026-10-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code's Monitor tool reaches Bedrock, Vertex and Foundry",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.310 makes the Monitor tool work on Amazon Bedrock, Google Vertex AI and Microsoft Foundry as well as the Anthropic API. The rest of the release is fixes and small improvements. Source: [Claude Code release, 24 Oct](https://github.com/anthropics/claude-code/releases/tag/v2.1.310)."
+  }
+ ]
+}

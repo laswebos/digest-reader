@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-08-01",
+ "title": "My hardware digest — 1 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-01&topic=hardware",
+ "source": "/data/hardware/2026-08-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > tinycore-redpill 1.4.2.5 stops resetting network interfaces at boot",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The legacy TinyCore-only multi-NIC eth reorder and the DHCP and default-route reset left automatic menu startup, which keeps active SSH sessions alive. The BMI2-free custom-modules path now reaches DSM 7.4.1 with a version cap, model-selection correction and picker filtering. Source: [tinycore-redpill v1.4.2.5, 1 Aug](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.2.5)."
+  }
+ ]
+}

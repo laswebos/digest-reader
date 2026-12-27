@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-10-13",
+ "title": "AI models and offers digest — 13 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-13&topic=models",
+ "source": "/data/models/2026-10-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Gemini 4 Argon reaches general availability on the paid API",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "After a restricted start on 30 September, Gemini 4 Argon is generally available on the paid Gemini API and to Google AI Pro and Ultra subscribers in the Gemini app. Source: [Google, 13 Oct](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/). Why it matters: Google's long-horizon model is now open to every paying developer."
+  }
+ ]
+}

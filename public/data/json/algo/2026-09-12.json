@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-09-12",
+ "title": "Algo trading digest — 12 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-12&topic=algo",
+ "source": "/data/algo/2026-09-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > ViperQ: order-flow pattern recognition via auction market theory",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "ViperQ builds reinforcement-learning trading states from auction-market-theory order-flow features rather than price aggregates alone. Source: [arXiv, 12 Sep](https://arxiv.org/abs/2609.13825)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Event-time order-flow memory and subordinated market observables",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors link the long memory of trade signs with the square-root law of market impact using event-time order-flow analysis. Source: [arXiv, 12 Sep](https://arxiv.org/abs/2609.13715)."
+  }
+ ]
+}

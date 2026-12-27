@@ -1,0 +1,40 @@
+{
+ "topic": "models",
+ "date": "2026-09-22",
+ "title": "AI models and offers digest — 22 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-22&topic=models",
+ "source": "/data/models/2026-09-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Anthropic launches Claude Opus 5.5, the first of the Claude 5.5 family",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model",
+    "Game changer"
+   ],
+   "text": "Anthropic released Claude Opus 5.5 with a 1M-token context window on every major cloud from launch. Input costs $4 and output $20 per million tokens, 20% less than Opus 5, cache reads fall 60% to $0.20, and Anthropic says typical workloads cost about 40% less. Output generates more than 30% faster than Opus 5. Source: [Anthropic, 22 Sep](https://www.anthropic.com/claude-opus-5-5). Why it matters: Opus-class work at 40% lower cost changes the default model choice for agents."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > OpenAI releases GPT-6 Sol and GPT-6 Luna together",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "OpenAI released GPT-6 Sol and GPT-6 Luna for ChatGPT Work, Codex and the API. Their listed prices are $2 input and $10 output per million tokens for Sol, and $0.10 input and $0.50 output for Luna. Source: [OpenAI, 22 Sep](https://openai.com/index/introducing-gpt-6-sol-and-luna/)."
+  },
+  {
+   "idx": 2,
+   "title": "Open and uncensored models, third-party gateways > Xiaomi ships MiMo-V2.6 Pro and Flash with open weights",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Xiaomi released MiMo-V2.6-Pro and MiMo-V2.6-Flash as open-weight models. Moondream also released Parakeet Redux and Ultra with open weights on 22 September. Source: [Xiaomi, 22 Sep](https://mimo.xiaomi.com/mimo-v2-6)."
+  }
+ ]
+}

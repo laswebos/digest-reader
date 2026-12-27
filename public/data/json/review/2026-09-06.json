@@ -1,0 +1,81 @@
+{
+ "topic": "review",
+ "date": "2026-09-06",
+ "title": "Week in review — 06 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-06&topic=review",
+ "source": "/data/review/2026-09-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AI coding",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Claude Code makes Fable 5.1 the default Fable model; GitHub puts Claude Fable 5.1 in Copilot for paid plans; Claude Code 2.1.258 patches a macOS 12 launch failure; Claude Code lets admins push managed MCP servers and silence prompts; Cline imports chat history from Claude Code, Codex and opencode. In total the digest carried 12 items this week. Sources: [Claude Code release, 01 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.257), [GitHub Changelog, 01 Sep](https://blog.github.com/changelog/2026-09-01-claude-fable-5-1-generally-available-in-github-copilot), [Claude Code release, 01 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.258), [Claude Code release, 02 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.259), [Cline release, 02 Sep](https://github.com/cline/cline/releases/tag/desktop-v0.0.22)."
+  },
+  {
+   "idx": 1,
+   "title": "Models",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Anthropic releases Claude Fable 5.1 and the restricted Mythos 5.1; Meta releases Muse Voice Transcribe; Google releases Gemini 3.8 Flash and Gemini 3.8 Flash Cyber; Meta ships Muse Spark 1.3 in Muse Code and the Meta Model API; Microsoft publishes VibeVoice-ASR-Streaming in 1.5B and 7B sizes. In total the digest carried 9 items this week. Sources: [Anthropic, 01 Sep](https://www.anthropic.com/claude-fable-and-mythos-5-1), [Meta AI Research, 01 Sep](https://research.meta.ai/blog/introducing-muse-voice-transcribe), [Google, 02 Sep](https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/), [Meta AI Research, 02 Sep](https://research.meta.ai/blog/introducing-muse-spark-1-3), [Microsoft on Hugging Face, 02 Sep](https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B)."
+  },
+  {
+   "idx": 2,
+   "title": "Tech",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "John Ternus takes over as Apple CEO and Tim Cook becomes executive chair; Anthropic signs a $35bn cloud deal with Nvidia-backed Lambda; Nvidia sets DLSS 5 launch for 3 September on RTX 50-series cards; Average cost of a million LLM tokens falls to 97 cents; FBI investigates sale of scans of 153 million drivers' licences. In total the digest carried 19 items this week. Sources: [New York Times, 01 Sep](https://smry.ai/proxy?url=https%3A%2F%2Fwww.nytimes.com%2F2026%2F09%2F01%2Ftechnology%2Fapple-tim-cook-john-ternus.html), [Wall Street Journal, 01 Sep](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Ftech%2Fai%2Fanthropic-signs-35-billion-cloud-deal-backed-by-nvidia-f12622f1), [The Verge, 01 Sep](https://www.theverge.com/tech/986378/nvidia-dlss-5-launch-nba-2k27), [CNBC, 01 Sep](https://www.cnbc.com/2026/09/01/ai-token-prices-lows.html), [Tom's Hardware, 02 Sep](https://www.tomshardware.com/tech-industry/cyber-security/fbi-investigating-153-million-us-and-canadian-drivers-licenses-leaked-on-russian-cybercrime-forum-including-that-of-us-secdef-pete-hegseth-data-is-suspected-to-have-come-from-an-id-authentication-service-provider)."
+  },
+  {
+   "idx": 3,
+   "title": "Finance",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Oil returns above $90 as long Treasury yields rise; Oil surges 5% and September hike odds rise to two-thirds; Treasuries pause as the yen surges and reprices carry trades; Waller's conditional openness to a pause brings hike odds to even; Payrolls rise 162,000 and September hike odds return to about 60%. Sources: [Goodman Macro, 01 Sep](https://www.goodman-macro.com/en/articles/20260901-main/), [Goodman Macro, 02 Sep](https://www.goodman-macro.com/en/articles/20260902-main/), [Goodman Macro, 03 Sep](https://www.goodman-macro.com/en/articles/20260903-main/), [Goodman Macro, 04 Sep](https://www.goodman-macro.com/en/articles/20260904-main/), [Goodman Macro, 05 Sep](https://www.goodman-macro.com/en/articles/20260905-main/)."
+  },
+  {
+   "idx": 4,
+   "title": "Investments",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Greenlight loses 1.2% in August as PG&E and other holdings slide; Benetton family wins approval for a €3bn private markets platform; A $1.6bn trend-following ETF pivots to a huge oil bet as its adviser exits; Nordic CTAs bounce back as trends strengthen. Sources: [Institutional Investor, 1 Sep](https://www.institutionalinvestor.com/article/greenlights-august-loss-cuts-strong-year-date-return), [Bloomberg, 3 Sep](https://www.bloomberg.com/news/articles/2026-09-03/benetton-family-gets-approval-for-3-billion-private-market-fund), [Bloomberg, 4 Sep](https://www.bloomberg.com/news/articles/2026-09-04/a-1-6-billion-quant-etf-pivots-to-huge-oil-bet-as-adviser-exits), [HedgeNordic, 4 Sep](https://hedgenordic.com/2026/09/nordic-ctas-bounce-back-as-trends-strengthen)."
+  },
+  {
+   "idx": 5,
+   "title": "Crypto",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "LSE partners with Kraken parent Payward to tokenize UK stocks; ICE taps tZERO to build a NYSE tokenized securities platform; Cronos restarts after emergency halt over Tectonic exploit; Singapore proposes 100% reserves and a yield ban for stablecoin issuers; Fogo mainnet returns after recovery of 237 million stolen tokens. In total the digest carried 18 items this week. Sources: [crypto.news, 1 Sep](https://crypto.news/london-stock-exchange-partners-with-kraken-parent-to-tokenize-uk-stocks/), [crypto.news, 1 Sep](https://crypto.news/ice-taps-tzero-for-nyse-tokenized-securities-platform/), [crypto.news, 1 Sep](https://crypto.news/cronos-restarts-network-after-emergency-halt-over-tectonic-exploit/), [CoinDesk, 1 Sep](https://www.coindesk.com/policy/2026/09/01/singapore-proposes-100-reserves-and-a-ban-on-yields-for-stablecoin-issuers), [crypto.news, 2 Sep](https://crypto.news/fogo-mainnet-back-online-after-recovery-of-237-million-stolen-tokens/)."
+  },
+  {
+   "idx": 6,
+   "title": "Algo",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "ccxt v4.5.77; Mean-field equilibrium under market impact with heterogeneous forecast horizons; Price manipulation in nonlinear transient impact models; NautilusTrader 2.0.0rc4; CCXT MCP v0.1.2. In total the digest carried 7 items this week. Sources: [GitHub, 1 Sep](https://github.com/ccxt/ccxt/releases/tag/v4.5.77), [arXiv, 2 Sep](https://arxiv.org/abs/2609.03115), [arXiv, 2 Sep](https://arxiv.org/abs/2609.02447), [GitHub, 2 Sep](https://github.com/nautechsystems/nautilus_trader/releases/tag/v2.0.0rc4), [GitHub, 3 Sep](https://github.com/ccxt/ccxt/releases/tag/ccxt-mcp-v0.1.2)."
+  },
+  {
+   "idx": 7,
+   "title": "Hardware",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "RR 26.9.0 fixes boot-partition expansion and cloning on large disks; YandexStation v3.22.0 fixes local music playback and improves Music Assistant; tinycore-redpill v1.4.4.1 adds save guidance and safe command-line rollback. Sources: [RROrg, 4 Sep](https://github.com/RROrg/rr/releases/tag/26.9.0), [AlexxIT, 5 Sep](https://github.com/AlexxIT/YandexStation/releases/tag/v3.22.0), [PeterSuh-Q3, 6 Sep](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.4.1)."
+  },
+  {
+   "idx": 8,
+   "title": "HT",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "UAE sets the exchange-rate rule for VAT on digital currency payments. Sources: [Khaleej Times, 6 Sep](https://www.khaleejtimes.com/business/uae-sets-out-how-crypto-payments-must-be-converted-to-dirhams-for-vat)."
+  }
+ ]
+}

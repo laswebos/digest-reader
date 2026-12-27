@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-07-15",
+ "title": "Tech news digest — 15 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-15&topic=tech",
+ "source": "/data/tech/2026-07-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "IBM shares fall 25% after a weak preliminary quarter",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "IBM stock closed down 25.21%, its worst day since 1987, after preliminary second-quarter revenue of $17.2 billion missed estimates. Source: [CNBC, 14 Jul](https://www.cnbc.com/2026/07/14/ibm-warns-second-quarter-earnings-fell-short-of-expectations.html)."
+  },
+  {
+   "idx": 1,
+   "title": "OnePlus will stop sales in the US and Europe",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Sources said OnePlus will start to cease operations in the US and Europe as early as this week, while Realme exits China in an Oppo restructuring. Source: [Bloomberg, 15 Jul](https://www.bloomberg.com/news/articles/2026-07-15/oneplus-once-popular-with-tech-fans-to-pull-out-of-us-and-europe)."
+  },
+  {
+   "idx": 2,
+   "title": "China bans companions that encourage emotional dependence",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "China put rules into force that forbid companion chatbots from encouraging emotional reliance and ban virtual relationships marketed as replacements for real ones. Source: [Wall Street Journal, 15 Jul (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Ftech%2Fai%2Fchina-wants-more-babiesso-its-cracking-down-on-chatbot-love-affairs-65cd6c82)."
+  }
+ ]
+}

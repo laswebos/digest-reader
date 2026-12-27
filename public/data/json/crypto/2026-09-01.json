@@ -1,0 +1,49 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-01",
+ "title": "Crypto digest — 01 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-01&topic=crypto",
+ "source": "/data/crypto/2026-09-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > LSE partners with Kraken parent Payward to tokenize UK stocks",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The London Stock Exchange agreed to work with Payward, the parent of Kraken, on tokenized UK equities. The plan aims to let investors trade blockchain-based shares backed by listed companies. Source: [crypto.news, 1 Sep](https://crypto.news/london-stock-exchange-partners-with-kraken-parent-to-tokenize-uk-stocks/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > ICE taps tZERO to build a NYSE tokenized securities platform",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Intercontinental Exchange selected tZERO to help build its tokenized securities platform for NYSE-listed stocks, extending exchange-led tokenization in the United States. Source: [crypto.news, 1 Sep](https://crypto.news/ice-taps-tzero-for-nyse-tokenized-securities-platform/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Cronos restarts after emergency halt over Tectonic exploit",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Cronos validators restarted the chain after an emergency halt caused by an exploit in the Tectonic lending protocol that drained millions in crypto. Source: [crypto.news, 1 Sep](https://crypto.news/cronos-restarts-network-after-emergency-halt-over-tectonic-exploit/)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Singapore proposes 100% reserves and a yield ban for stablecoin issuers",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Singapore's central bank proposed that stablecoin issuers hold full reserves and stop paying yields to holders, in a draft framework released on 1 September. Source: [CoinDesk, 1 Sep](https://www.coindesk.com/policy/2026/09/01/singapore-proposes-100-reserves-and-a-ban-on-yields-for-stablecoin-issuers)."
+  }
+ ]
+}

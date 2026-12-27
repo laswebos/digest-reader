@@ -1,0 +1,19 @@
+{
+ "topic": "tech",
+ "date": "2026-10-27",
+ "title": "Tech news digest — 27 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-27&topic=tech",
+ "source": "/data/tech/2026-10-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Oracle widens its Nvidia cloud deal and adds Google and Cerebras chips",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Oracle will scale with Nvidia's Vera Rubin servers to what the companies call multi-gigawatt scale, and will also offer accelerators from Google and Cerebras. No value was disclosed; Nvidia has said Vera Rubin systems can produce up to $40bn of revenue per gigawatt. Source: [Reuters, 27 Oct](https://www.reuters.com/business/oracle-expands-chip-supply-deal-with-nvidia-adds-google-cerebras-offerings-2026-10-27). Why it matters: a large cloud buyer now offers three chip families, not one."
+  }
+ ]
+}

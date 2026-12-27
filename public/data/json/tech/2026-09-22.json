@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-09-22",
+ "title": "Tech news digest — 22 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-22&topic=tech",
+ "source": "/data/tech/2026-09-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Shopify will let Meta's Muse complete purchases with Shop Pay",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Shopify plans to allow Meta's personal AI agent Muse to complete purchases on behalf of users at Shopify-powered stores through its one-tap Shop Pay checkout. Source: [Wall Street Journal, 22 Sep](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Ftech%2Fshopify-to-use-metas-muse-for-agentic-checkout-d23947c0)."
+  },
+  {
+   "idx": 1,
+   "title": "Alibaba's T-Head unveils the Zhenwu V900 AI accelerator",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Alibaba's T-Head unveiled the Zhenwu V900 AI accelerator, which it says triples its predecessor's performance and can scale to clusters of up to 500,000 units. Source: [Bloomberg, 22 Sep](https://www.bloomberg.com/news/articles/2026-09-22/alibaba-unveils-ai-chip-to-drive-20gw-of-data-centers-by-2032)."
+  },
+  {
+   "idx": 2,
+   "title": "Finnish neocloud Verda raises $189m at a $1bn+ valuation",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Finnish neocloud startup Verda raised $189m led by Emergence at a valuation above $1bn. It aims to raise up to $1.5bn in equity and debt in 2026 and up to $10bn in 2027. Source: [Bloomberg, 22 Sep](https://www.bloomberg.com/news/articles/2026-09-22/ai-cloud-startup-verda-raises-189-million-in-funding-round)."
+  }
+ ]
+}

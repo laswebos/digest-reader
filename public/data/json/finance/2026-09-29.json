@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-09-29",
+ "title": "Finance digest — 29 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-29&topic=finance",
+ "source": "/data/finance/2026-09-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Higher Treasury yields hit stocks and gold despite Nvidia's buyback",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "On 28 September the 2-year Treasury yield rose 11 basis points to 4.92% and the 10-year 7 to 5.24%. The S&P 500 fell 0.77% and the Nasdaq 100 1.08%, and gold fell 3.81% to $4,156.70 an ounce. Nvidia added a $150bn buyback authorization and the US and China granted tariff concessions covering about $60bn in goods, but both failed to offset tightening expectations. Source: [Goodman Macro, 29 Sep](https://www.goodman-macro.com/en/articles/20260929-main/)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > UAE and Egypt renew a AED 5bn currency swap for five years",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "The Central Bank of the UAE and the Central Bank of Egypt renewed their currency swap agreement, worth AED 5bn (EGP 69bn), for five years. The agreement is meant to support bilateral trade and financial cooperation. Source: [Central Bank of Egypt, 29 Sep](https://www.cbe.org.eg/en/news-publications/news/2026/09/29/14/28/cbuae-and-central-bank-of-egypt-renew-aed-5-billion)."
+  }
+ ]
+}

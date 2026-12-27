@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-08-24",
+ "title": "My hardware digest — 24 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-24&topic=hardware",
+ "source": "/data/hardware/2026-08-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > nfqws2 for Keenetic moves to the newer NFQWS2 binaries",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Version 1.2.5 changes only the bundled binaries, updated to NFQWS2 v1.0.4 from zapret2. No configuration file or router setting changes with it. Source: [nfqws2-keenetic v1.2.5, 24 Aug](https://github.com/nfqws/nfqws2-keenetic/releases/tag/v1.2.5)."
+  }
+ ]
+}

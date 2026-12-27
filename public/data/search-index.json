@@ -1,7 +1,27 @@
 {
- "stamp": "2026-12-26T09:17:34.467Z",
- "count": 2314,
+ "stamp": "2026-12-27T02:55:26.719Z",
+ "count": 4226,
  "months": [
+  {
+   "month": "2026-07",
+   "count": 598,
+   "file": "/data/search/2026-07.json"
+  },
+  {
+   "month": "2026-08",
+   "count": 482,
+   "file": "/data/search/2026-08.json"
+  },
+  {
+   "month": "2026-09",
+   "count": 496,
+   "file": "/data/search/2026-09.json"
+  },
+  {
+   "month": "2026-10",
+   "count": 336,
+   "file": "/data/search/2026-10.json"
+  },
   {
    "month": "2026-11",
    "count": 1078,

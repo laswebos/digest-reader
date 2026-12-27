@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-07-10",
+ "title": "Algo trading digest — 10 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-10&topic=algo",
+ "source": "/data/algo/2026-07-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > A retrieval-augmented LLM system writes investor briefs",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper builds a retrieval-augmented large language model system that generates fundamental analysis briefs from company reports and macroeconomic documents. Source: [arXiv, 10 Jul](https://arxiv.org/abs/2607.09121v1)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Learning predictive ambiguity sets for distributionally robust optimisation",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper learns ambiguity sets from forecasts so a predict-then-optimise system can protect itself against forecast errors. Source: [arXiv, 10 Jul](https://arxiv.org/abs/2607.09820v1)."
+  },
+  {
+   "idx": 2,
+   "title": "Crypto market structure and quant research > When does order flow matter? Liquidity-state transitions in crypto futures",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "Using Binance BTCUSDT and ETHUSDT futures from 2023 to 2026 with top-20 order book data, the paper separates macro-event effects from persistent liquidity states. Source: [arXiv, 10 Jul](https://arxiv.org/abs/2607.09230v1)."
+  },
+  {
+   "idx": 3,
+   "title": "Crypto market structure and quant research > The quarter-hour effect in crypto futures",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper links periodic bursts in volatility and volume at one-minute, five-minute and quarter-hour marks in six Binance perpetuals to algorithmic participation. Source: [arXiv, 10 Jul](https://arxiv.org/abs/2607.09426v2)."
+  }
+ ]
+}

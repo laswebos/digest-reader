@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-07-08",
+ "title": "Crypto digest — 08 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-08&topic=crypto",
+ "source": "/data/crypto/2026-07-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > EU prepares a MiCA overhaul as the US GENIUS Act reshapes stablecoins",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The EU is preparing a MiCA overhaul while the US GENIUS Act reshapes stablecoin rules, setting up competing regimes. Source: [crypto.news, 08 Jul](https://crypto.news/eu-targets-mica-overhaul-us-genius-act-stablecoin/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Fed flags AI inflation risk as rate hike odds climb above 59%",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "A Federal Reserve warning on AI-driven inflation risk lifted market-implied odds of a rate hike above 59%. Source: [crypto.news, 08 Jul](https://crypto.news/fed-flags-ai-inflation-risk-as-rate-hike-odds-climb/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > XRP Ledger passes 1M AI payments as t54.ai launches a hub",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "The XRP Ledger crossed one million AI payments as Ripple-backed t54.ai launched a new hub. Source: [crypto.news, 08 Jul](https://crypto.news/xrp-ledger-hits-1m-ai-payments-as-t54-ai-launches-hub/)."
+  }
+ ]
+}

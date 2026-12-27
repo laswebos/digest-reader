@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-07-23",
+ "title": "AI models and offers digest — 23 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-23&topic=models",
+ "source": "/data/models/2026-07-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Black Forest Labs launches Flux 3 and Flux-mimic",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Flux 3 generates videos with native audio up to 20 seconds long, a first for Black Forest Labs. Flux-mimic is the lab's first model for robotics. Source: [The Decoder, 23 Jul](https://the-decoder.com/flux-3-generates-videos-with-native-audio-up-to-20-seconds-long-a-first-for-black-forest-labs/)."
+  },
+  {
+   "idx": 1,
+   "title": "Open and uncensored models, third-party gateways > Poolside releases Laguna S 2.1, an open 118B coding model",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Poolside's Laguna S 2.1 is an open-weight model with 118B parameters built for agentic coding and long-horizon work. Source: [The Decoder, 23 Jul](https://the-decoder.com/poolsides-laguna-s-2-1-is-a-small-open-weight-coding-model-that-punches-well-above-its-size/)."
+  }
+ ]
+}

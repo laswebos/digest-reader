@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-08-13",
+ "title": "AI coding digest — 13 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-13&topic=ai",
+ "source": "/data/ai/2026-08-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.232 lets one session message another by name",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release adds @-mentions for live Claude Code sessions and lets SendMessage reach a session by bare name when only one matches. Forked subagents became the default, and non-teammate agents now spawn in the background in interactive sessions. Source: [Authority AI Tools, 14 Aug](https://authorityaitools.com/blog/claude-code-2-1-232-cross-session-auto-mode-august-2026)."
+  }
+ ]
+}

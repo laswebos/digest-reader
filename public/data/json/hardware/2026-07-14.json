@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-07-14",
+ "title": "My hardware digest — 14 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-14&topic=hardware",
+ "source": "/data/hardware/2026-07-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > RR 26.7.2 fixes an i2c recovery loop and Intel drivers",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "RR 26.7.2 fixes the \"i2c SCL is stuck low, exit recovery\" problem, optimises Intel drivers and repairs virtio_gpu and temperature display in cpuinfo. Source: [rr release, 14 Jul](https://github.com/RROrg/rr/releases/tag/26.7.2)."
+  }
+ ]
+}

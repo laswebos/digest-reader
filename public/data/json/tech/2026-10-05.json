@@ -1,0 +1,19 @@
+{
+ "topic": "tech",
+ "date": "2026-10-05",
+ "title": "Tech news digest — 05 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-05&topic=tech",
+ "source": "/data/tech/2026-10-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Morgan Stanley sees a 34% US data-centre power shortfall through 2028",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "The bank estimated a 34% net power shortfall through 2028, about 32 GW, after counting behind-the-meter generation and fuel cells. It said Nvidia and Broadcom are shielded, while memory and optical chip makers carry the risk of delayed builds. Source: [Reuters, 05 Oct](https://www.reuters.com/business/nvidia-broadcom-shielded-ai-power-crunch-hits-chip-supply-chain-says-morgan-2026-10-05). Why it matters: electricity, not silicon, is the limit that decides how fast AI capacity grows."
+  }
+ ]
+}

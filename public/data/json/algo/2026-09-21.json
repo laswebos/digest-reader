@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-09-21",
+ "title": "Algo trading digest — 21 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-21&topic=algo",
+ "source": "/data/algo/2026-09-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Code and libraries for algo trading > CCXT v4.5.82",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "CCXT published version 4.5.82 with exchange fixes and new endpoints. Source: [GitHub, 21 Sep](https://github.com/ccxt/ccxt/releases/tag/v4.5.82)."
+  }
+ ]
+}

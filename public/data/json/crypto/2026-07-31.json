@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-07-31",
+ "title": "Crypto digest — 31 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-31&topic=crypto",
+ "source": "/data/crypto/2026-07-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Uniswap launches Earn with Morpho lending vaults",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Uniswap launched Earn, which routes user deposits into Morpho lending vaults. Source: [crypto.news, 31 Jul](https://crypto.news/uniswap-launches-earn-with-morpho-lending-vaults/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Tether Q2 profit hits $1.5B as USDT supply grows",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Tether reported a second-quarter profit of $1.5 billion as circulation of its USDT stablecoin grew. Source: [crypto.news, 31 Jul](https://crypto.news/tether-q2-profit-hits-1-5b-dollar-as-usdt-supply-grows/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > SBI values its Ripple stake at $41.2B despite the XRP slump",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Japanese brokerage SBI valued its Ripple stake at $41.2 billion even as the XRP price fell. Source: [crypto.news, 31 Jul](https://crypto.news/sbi-values-ripple-stake-at-41-2b-xrp-price-slump/)."
+  }
+ ]
+}

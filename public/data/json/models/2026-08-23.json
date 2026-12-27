@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-08-23",
+ "title": "AI models and offers digest — 23 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-23&topic=models",
+ "source": "/data/models/2026-08-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Discounts and price comparisons > Perplexity halves the cached input price of GLM 5.2",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Cached input fell from $0.26 to $0.14 per million tokens, a 46% cut, on the same day OpenAI restated its Sol prices in its tracker. Source: [ModelCosts, 23 Aug](https://modelcosts.com/changes/august-2026)."
+  }
+ ]
+}

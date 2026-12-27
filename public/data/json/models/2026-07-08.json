@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-07-08",
+ "title": "AI models and offers digest — 08 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-08&topic=models",
+ "source": "/data/models/2026-07-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Mistral enters robotics with the 8B Robostral Navigate model",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Robostral Navigate is an 8B parameter model that steers robots with a single camera and was trained in simulation. Source: [The Decoder, 08 Jul](https://the-decoder.com/mistral-enters-robotics-with-robostral-navigate-an-8b-model-that-steers-robots-using-just-one-camera/)."
+  },
+  {
+   "idx": 1,
+   "title": "Open and uncensored models, third-party gateways > MiniMax plans to open-source a 2.7 trillion parameter model",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "MiniMax said it will open-source a model with 2.7 trillion parameters later this year, according to The Decoder. Source: [The Decoder, 08 Jul](https://the-decoder.com/chinese-ai-startup-minimax-plans-to-open-source-a-2-7-trillion-parameter-model-later-this-year/)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "ht",
+ "date": "2026-08-25",
+ "title": "HT project digest — 25 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-25&topic=ht",
+ "source": "/data/ht/2026-08-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance tightens FILUSDT margin tiers from 28 August",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Leverage and margin tiers change at 06:30 UTC on 28 August, and positions opened before the update are affected. The top 51x to 75x tier now stops at 20,000 USDT notional with a 1.00% maintenance rate instead of 50,000 USDT at 0.60%. Grid strategies may expire. Source: [Binance announcement, 25 Aug](https://www.binance.com/en/support/announcement/detail/4993f59bf68a41b98e786b9a5ae9dee5).\n\nWhy it matters: a position sized against the old tier can be liquidated sooner than the dashboard expects."
+  },
+  {
+   "idx": 1,
+   "title": "Flutter 3.47.2 is the stable hotfix for 3.47",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The hotfix went to the stable channel from the flutter-3.47-candidate branch on 25 August. Source: [Flutter release 3.47.2, 25 Aug](https://github.com/flutter/flutter/releases/tag/3.47.2)."
+  },
+  {
+   "idx": 2,
+   "title": "Notice on New Trading Pairs & Trading Bots Services on Binance Spot",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance published this notice for its futures and spot markets. Source: [Binance, 25 Aug](https://www.binance.com/en/support/announcement/detail/9bf3e55d2add4e74a6c644b899864413)."
+  }
+ ]
+}

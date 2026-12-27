@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-07-18",
+ "title": "Algo trading digest — 18 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-18&topic=algo",
+ "source": "/data/algo/2026-07-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Routing frictions and executable liquidity in fragmented markets",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper studies routing frictions in fragmented markets and how they affect the liquidity a trader can actually execute against. Source: [arXiv, 18 Jul](https://arxiv.org/abs/2609.19013v2)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Herding and liquidity in order-book markets, part II",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The second paper in the series studies fundamental anchoring and how it supports liquidity resilience in order-book markets. Source: [arXiv, 18 Jul](https://arxiv.org/abs/2607.16970v1)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > A practical guide to simulating correlated binary outcomes",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper offers a practical guide to simulating correlated binary outcomes, a common need in credit, defaults and risk models. Source: [arXiv, 18 Jul](https://arxiv.org/abs/2607.16801v1)."
+  },
+  {
+   "idx": 3,
+   "title": "Crypto market structure and quant research > Proof-of-stake dynamics and endogenous volatility harvesting",
+   "section": "Crypto market structure and quant research",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper models proof-of-stake validators and price dynamics, looking at a missing price anchor and endogenous volatility harvesting. Source: [arXiv, 18 Jul](https://arxiv.org/abs/2607.16622v1)."
+  }
+ ]
+}

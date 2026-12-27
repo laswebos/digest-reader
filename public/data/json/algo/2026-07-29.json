@@ -1,0 +1,79 @@
+{
+ "topic": "algo",
+ "date": "2026-07-29",
+ "title": "Algo trading digest — 29 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-29&topic=algo",
+ "source": "/data/algo/2026-07-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Pairs trading from a change-point perspective",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper reframes pairs trading around change points, because cointegration between two assets often breaks during crises and regime shifts. Source: [arXiv, 29 Jul](https://arxiv.org/abs/2612.35567v1)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > M3: a state-event generative foundation model for market microstructure",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper proposes M3, a generative foundation model for market microstructure dynamics built around state events. Source: [arXiv, 29 Jul](https://arxiv.org/abs/2608.19227v3)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Crossing-free probabilistic K-line forecasts without retraining",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper produces probabilistic candlestick forecasts that stay crossing-free without retraining the model. Source: [arXiv, 29 Jul](https://arxiv.org/abs/2607.26792v1)."
+  },
+  {
+   "idx": 3,
+   "title": "Open-source crypto algo projects > Hummingbot v2.16.0 adds a Lambdaplex connector",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Hummingbot v2.16.0 adds a Lambdaplex connector and Bitget limit-make support, among other changes. Source: [hummingbot release, 29 Jul](https://github.com/hummingbot/hummingbot/releases/tag/v2.16.0)."
+  },
+  {
+   "idx": 4,
+   "title": "Open-source crypto algo projects > CCXT 4.5.70 moves docs and speeds up Python",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "CCXT 4.5.70 moves the playground and website under docs and includes Python performance work. Source: [ccxt release, 29 Jul](https://github.com/ccxt/ccxt/releases/tag/v4.5.70)."
+  },
+  {
+   "idx": 5,
+   "title": "Crypto market structure and quant research > Multi-currency AMMs for decentralised forex markets",
+   "section": "Crypto market structure and quant research",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper studies whether multi-currency automated market makers can make decentralised forex feasible and how to design them. Source: [arXiv, 29 Jul](https://arxiv.org/abs/2607.26405v1)."
+  },
+  {
+   "idx": 6,
+   "title": "Crypto market structure and quant research > Where does criticality live before crypto liquidation cascades?",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper studies seven major Bitcoin liquidation cascades, including the $19 billion event, and finds early-warning signals differ by state variable. Source: [arXiv, 29 Jul](https://arxiv.org/abs/2607.27070v1)."
+  }
+ ]
+}

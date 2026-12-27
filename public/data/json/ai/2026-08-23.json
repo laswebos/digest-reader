@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-08-23",
+ "title": "AI coding digest — 23 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-23&topic=ai",
+ "source": "/data/ai/2026-08-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Cline puts out 4.1.14 and 4.1.15 on the same day",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Two editor-extension releases came out on 23 August, with CLI 3.0.57 and an SDK build in the same batch. Source: [Cline release, 23 Aug](https://github.com/cline/cline/releases/tag/v4.1.15)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-08-20",
+ "title": "Algo trading digest — 20 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-20&topic=algo",
+ "source": "/data/algo/2026-08-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Calibrating Inelastic Markets to Options: The Lean Marketron and the Generalized Langevin Equation",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The Marketron model of \\cite{HalperinItkin2025Mark} and its option pricing extension in \\cite{HalperinItkinMarketron2} suffer from structural non-identifiability: an eighteen-parameter space traps solvers in suboptimal local minima and renders economic quantities unmeasurable. Source: [arXiv, 20 Aug](https://arxiv.org/abs/2608.20589)."
+  },
+  {
+   "idx": 1,
+   "title": "From electricity prices to profits: multidimensional probabilistic forecasting for BESS trading",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "This article examines various methods of constructingmultidimensional probabilistic forecasts of electricity prices. Source: [arXiv, 20 Aug](https://arxiv.org/abs/2608.26122)."
+  },
+  {
+   "idx": 2,
+   "title": "The Reconfiguration Premium: Co-movement Structure as an Unspanned Dimension of the Variance Risk Premium",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Hedge ratios, factor models and diversified portfolios all rest on an estimate of which firms move together. Source: [arXiv, 20 Aug](https://arxiv.org/abs/2608.20020)."
+  }
+ ]
+}

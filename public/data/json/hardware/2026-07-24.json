@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-07-24",
+ "title": "My hardware digest — 24 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-24&topic=hardware",
+ "source": "/data/hardware/2026-07-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > TinyCore-redpill v1.4.2.1 adds DSM 7.4.1-90080 support",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "TinyCore-redpill v1.4.2.1 adds DSM 7.4.1-90080 official version support for all supported models. Source: [tinycore-redpill release, 24 Jul](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.2.1)."
+  }
+ ]
+}

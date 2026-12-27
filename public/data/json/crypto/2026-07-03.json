@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-07-03",
+ "title": "Crypto digest — 03 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-03&topic=crypto",
+ "source": "/data/crypto/2026-07-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Standard Chartered wins a MiCA passport as the EU approves 57 firms",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Standard Chartered received a MiCA passport while the EU approved 57 crypto firms to operate across member states. Source: [crypto.news, 03 Jul](https://crypto.news/standard-chartered-wins-mica-passport-amid-57-firms/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Gnosis Pay reveals the flaw behind a $1.5M crypto hack",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Gnosis Pay disclosed a hidden flaw that enabled a $1.5 million crypto hack on its platform. Source: [crypto.news, 03 Jul](https://crypto.news/gnosis-pay-reveals-hidden-flaw-behind-1-5-million-hack/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > ESMA warns Polymarket over EU rules and a possible retail ban",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "ESMA warned Polymarket that its prediction markets must follow EU rules that could trigger a ban on retail access. Source: [crypto.news, 03 Jul](https://crypto.news/esma-warns-polymarket-over-eu-rules-trigger-retail-ban/)."
+  }
+ ]
+}

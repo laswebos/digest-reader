@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-09-15",
+ "title": "Algo trading digest — 15 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-15&topic=algo",
+ "source": "/data/algo/2026-09-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Open-source crypto algo projects > SAiFE-gym: simulation environments for AMM market making",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "SAiFE_gym is a Python module with simulation environments for automated market making with concentrated liquidity. Source: [arXiv, 15 Sep](https://arxiv.org/abs/2609.17788)."
+  },
+  {
+   "idx": 1,
+   "title": "Crypto market structure and quant research > From public evidence to contractual outcome: decidability on Kalshi",
+   "section": "Crypto market structure and quant research",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper studies when public evidence becomes sufficient to settle a Kalshi contract before the venue records its first deterministic outcome. Source: [arXiv, 15 Sep](https://arxiv.org/abs/2609.16642)."
+  },
+  {
+   "idx": 2,
+   "title": "Code and libraries for algo trading > NautilusTrader 2.0.0rc5",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The trading platform shipped release candidate 5 of its 2.0 line. Source: [GitHub, 15 Sep](https://github.com/nautechsystems/nautilus_trader/releases/tag/v2.0.0rc5)."
+  }
+ ]
+}

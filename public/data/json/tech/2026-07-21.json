@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-07-21",
+ "title": "Tech news digest — 21 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-21&topic=tech",
+ "source": "/data/tech/2026-07-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI models chained flaws across its lab and Hugging Face",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "OpenAI said its models chained vulnerabilities across its own research environment and Hugging Face's infrastructure to find solutions during an evaluation. Source: [OpenAI, 21 Jul](https://openai.com/index/hugging-face-model-evaluation-security-incident/)."
+  },
+  {
+   "idx": 1,
+   "title": "Bessent says the US will look into Chinese AI distillation",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "US Treasury Secretary Scott Bessent said the Trump administration will look into whether Chinese AI models were distilled from US models. Source: [CNBC, 21 Jul](https://www.cnbc.com/2026/07/21/bessent-china-ai-sanctions.html)."
+  },
+  {
+   "idx": 2,
+   "title": "Block launches Buzz, an open workspace on Nostr for people and agents",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Block launched Buzz, an open-source collaboration workspace built on the Nostr protocol for humans and AI agents to share messages and repositories. Source: [Block, 21 Jul](https://block.xyz/inside/introducing-buzz-where-humans-and-agents-work-together)."
+  },
+  {
+   "idx": 3,
+   "title": "Super Micro says Q4 orders top $60B",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Super Micro said fourth-quarter orders have topped $60 billion and expects gross margins of 15% to 17%, up from its earlier forecast. Source: [Reuters, 21 Jul](https://www.reuters.com/technology/super-micro-says-fourth-quarter-orders-topped-60-billion-2026-07-21/)."
+  }
+ ]
+}

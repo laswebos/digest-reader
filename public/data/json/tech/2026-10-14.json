@@ -1,0 +1,19 @@
+{
+ "topic": "tech",
+ "date": "2026-10-14",
+ "title": "Tech news digest — 14 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-14&topic=tech",
+ "source": "/data/tech/2026-10-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Jensen Huang says he would cut off a customer building unsafe AI",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The Nvidia chief executive said he would stop supplying chips to a customer that was developing unsafe AI software, and added that he does not think the current level of concern is warranted. Source: [Bloomberg, 14 Oct](https://www.bloomberg.com/news/articles/2026-10-14/nvidia-ceo-says-he-would-cut-off-customers-who-build-unsafe-ai). Why it matters: the main chip supplier is offering to police its own customers."
+  }
+ ]
+}

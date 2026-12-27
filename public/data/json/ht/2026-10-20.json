@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-10-20",
+ "title": "HT digest — 20 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-20&topic=ht",
+ "source": "/data/ht/2026-10-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance caps monthly transaction-history downloads at 100",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "From 20 October GET /fapi/v1/income/asyn and GET /dapi/v1/income/asyn allow 100 requests a month, and the limit is shared between the front-end download page and the API, and between USDⓈ-M and COIN-M contracts. Source: [Binance change log, 20 Oct](https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log). Why it matters: a daily reconciliation job can use a month of quota in a few days."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit adds four referral endpoints; WordPress 7.2 beta 1 ships",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Bybit V5 added calls for referral commission records, campaign rewards, user identity profile and invitations on 20 October. The same day, WordPress 7.2 reached Beta 1, with RC1 on 17 November and the final release on 8 December. Source: [Bybit V5 changelog, 20 Oct](https://github.com/bybit-exchange/docs/blob/master/docs/changelog/v5.mdx) and [WordPress, 20 Oct](https://developer.wordpress.org/news/2026/10/whats-new-for-developers-october-2026)."
+  }
+ ]
+}

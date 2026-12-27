@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-09-02",
+ "title": "AI models and offers digest — 02 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-02&topic=models",
+ "source": "/data/models/2026-09-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Google releases Gemini 3.8 Flash and Gemini 3.8 Flash Cyber",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google released Gemini 3.8 Flash and Gemini 3.8 Flash Cyber. Flash went to developer tools and consumer products; Flash Cyber is limited to trusted defenders in the Fairwind Program. The launch price is $0.75 input and $3.75 output per million tokens, held to 31 December 2026. Source: [Google, 02 Sep](https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Meta ships Muse Spark 1.3 in Muse Code and the Meta Model API",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Meta released Muse Spark 1.3 on 2 September. It is available in Muse Code and the Meta Model API, at $1.25 input and $4.25 output per million tokens according to the month's price list. Source: [Meta AI Research, 02 Sep](https://research.meta.ai/blog/introducing-muse-spark-1-3)."
+  },
+  {
+   "idx": 2,
+   "title": "Open and uncensored models, third-party gateways > Microsoft publishes VibeVoice-ASR-Streaming in 1.5B and 7B sizes",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Microsoft released open weights for VibeVoice-ASR-Streaming in a 1.5B-parameter and a 7B-parameter version, both on Hugging Face. Source: [Microsoft on Hugging Face, 02 Sep](https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B)."
+  }
+ ]
+}

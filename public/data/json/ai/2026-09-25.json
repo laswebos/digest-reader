@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-09-25",
+ "title": "AI coding digest — 25 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-25&topic=ai",
+ "source": "/data/ai/2026-09-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.283 adds an exact-match model allowlist",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.283 adds an availableModelsMatch managed setting; with exact, an availableModels entry allows only the model version it names, so new releases stay blocked. It also adds x-claude-code-prompt-id to the opt-in gateway hint headers. Source: [Claude Code release, 25 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.283)."
+  },
+  {
+   "idx": 1,
+   "title": "Codex CLI 0.157.0 adds GPT-6 Sol and Luna with Bedrock support",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Codex CLI 0.157.0 adds GPT-6 Sol and Luna, including Amazon Bedrock support and migration prompts for older models. Fullscreen transcripts are enabled by default, an f shortcut forks a conversation open in another app, and eligible interactive sessions start a background server automatically. Source: [Codex release, 25 Sep](https://github.com/openai/codex/releases/tag/rust-v0.157.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Kilo Code 7.8.0 streams the Agent Manager browser at high resolution",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Kilo Code 7.8.0 lets localhost previews load public HTTPS pages and public CDN resources through a high-resolution streamed Agent Manager browser, with prompts to install a missing browser and ordering for clipboard actions. Source: [Kilo Code release, 25 Sep](https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.0)."
+  }
+ ]
+}

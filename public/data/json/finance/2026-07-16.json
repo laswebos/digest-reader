@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-07-16",
+ "title": "Finance digest — 16 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-16&topic=finance",
+ "source": "/data/finance/2026-07-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > TSMC Q2 profit rises 77% on AI demand",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "TSMC reported second-quarter revenue up 36% to about $39.45 billion and net income up 77.4% to about $21.9 billion, both above estimates. Source: [CNBC, 16 Jul](https://www.cnbc.com/2026/07/16/tsmc-second-quarter-profit-.html)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Uber to buy Delivery Hero for about $14.8B",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Uber agreed to acquire Delivery Hero in a deal valuing the German food delivery company at about $14.8 billion, or €41.50 per share. Source: [Bloomberg, 16 Jul](https://www.bloomberg.com/news/articles/2026-07-16/uber-agrees-to-buy-delivery-hero-as-food-sector-consolidates)."
+  }
+ ]
+}

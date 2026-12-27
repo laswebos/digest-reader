@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-08-29",
+ "title": "AI coding digest — 29 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-29&topic=ai",
+ "source": "/data/ai/2026-08-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex CLI 0.151.0 lets extensions inspect MCP tool results",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Optional MCP servers get a configurable grace period for tool discovery, and extensions can inspect or replace MCP tool results before the model sees them. A /cd into another directory no longer weakens the sandbox. Source: [Codex CLI release, 29 Aug](https://github.com/openai/codex/releases/tag/rust-v0.151.0)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenAI will stop giving models to SpaceX-owned Cursor",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "OpenAI said it plans to stop providing AI models to Cursor, the coding-tool company now owned by Elon Musk's SpaceX. Reuters reported the move as a further step in the rivalry between Sam Altman and Musk. Source: [Reuters, 29 Aug](https://www.reuters.com/business/media-telecom/openai-end-partnership-with-spacexs-cursor-2026-08-29/)."
+  }
+ ]
+}

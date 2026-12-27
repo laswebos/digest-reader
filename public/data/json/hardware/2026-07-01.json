@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-07-01",
+ "title": "My hardware digest — 01 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-01&topic=hardware",
+ "source": "/data/hardware/2026-07-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > TinyCore-redpill v1.3.0.8 adds icelaked platform support",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "TinyCore-redpill v1.3.0.8 adds the icelaked platform for models including FS3420, RS1626xs+, RS3626xs, RS4826xs+ and RS6426xs+. Source: [tinycore-redpill release, 01 Jul](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.3.0.8)."
+  }
+ ]
+}

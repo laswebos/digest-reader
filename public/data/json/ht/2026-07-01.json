@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-07-01",
+ "title": "HT project digest — 01 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-01&topic=ht",
+ "source": "/data/ht/2026-07-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance removes more spot trading pairs",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance published an updated notice on the removal of spot trading pairs from its platform. Source: [Binance, 01 Jul](https://www.binance.com/en/support/announcement/323b8b8ebe79436ca833cc1e870158af)."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit adds a compliance status field to internal deposit records",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Bybit added a complianceStatus response field to Get Internal Deposit Records for users on the Bybit Turkey site. Source: [Bybit V5 changelog, 01 Jul](https://bybit-exchange.github.io/docs/changelog/v5)."
+  }
+ ]
+}

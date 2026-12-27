@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-08-10",
+ "title": "Crypto digest — 10 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-10&topic=crypto",
+ "source": "/data/crypto/2026-08-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Coinsbuy loses $8.07 million across TRON and Ethereum in under an hour",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "The attacker started with a 5 USDT transaction, drained eight TRON wallets of 6.04 million USDT, and emptied three Ethereum wallets of 1.89 million USDT and 77 ETH. Researchers linked both chains to one operation through the cross-chain swapper Bridgers. Source: [CoinDesk, 10 Aug](https://www.coindesk.com/business/2026/08/10/crypto-exchange-coinsbuy-loses-usd8-million-in-coordinated-two-blockchain-attack)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Bitcoin ETFs take in $850 million after a wallet hack",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "US-listed spot bitcoin funds posted their strongest weekly inflows since April in the week after a hack renewed focus on how digital assets are held. Bloomberg reported the figure on 10 August. Source: [Bloomberg, 10 Aug](https://www.bloomberg.com/news/articles/2026-08-10/bitcoin-btc-etf-inflows-hit-850-million-after-coldcard-wallet-hack)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Bitcoin in the 10 August session",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin sits just below its 200-week moving average at $63,827, with crypto Fear and Greed at 30 (Fear). Source: [Daily Market Report, 10 Aug](https://dailymarket.report/archive/2026-08-10.html)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-08-10",
+ "title": "Algo trading digest — 10 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-10&topic=algo",
+ "source": "/data/algo/2026-08-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "When Cross-Venue Agreement Is Not Price Discovery: Disclosure Frontiers for 24/7 Equity-Perpetual Oracles",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Crypto-listed equity perpetuals trade while the primary cash market is closed, yet still need a mark for margin, funding, and liquidation. Source: [arXiv, 10 Aug](https://arxiv.org/abs/2608.09188)."
+  },
+  {
+   "idx": 1,
+   "title": "CAT Bond Pricing with Kolmogorov--Arnold Networks",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Building on a baseline-plus-residual learning pipeline, we train a KAN on the deviation from a closed-form lognormal baseline price and extract an interpretable symbolic. Source: [arXiv, 10 Aug](https://arxiv.org/abs/2608.19217)."
+  },
+  {
+   "idx": 2,
+   "title": "Scaling laws of Stablecoin Transactions: Evidence from USDT and USDC on the Ethereum blockchain",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Stablecoins have rapidly emerged as an important class of digital assets and a component of the digital financial ecosystem. Source: [arXiv, 10 Aug](https://arxiv.org/abs/2608.09378)."
+  }
+ ]
+}

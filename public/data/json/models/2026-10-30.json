@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-10-30",
+ "title": "AI models and offers digest — 30 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-30&topic=models",
+ "source": "/data/models/2026-10-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Free models and free tiers > Ling 3.1 Flash 1019 is free on AI Gateway until 3 November",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Vercel added Ling 3.1 Flash 1019 to AI Gateway at no charge through 3 November. Source: [Vercel, 30 Oct](https://vercel.com/changelog/ling-3-1-flash-1019-now-available-on-ai-gateway-for-free)."
+  },
+  {
+   "idx": 1,
+   "title": "Ending soon > Claude's Max plan page drops the 5x and 20x tiers",
+   "section": "Ending soon",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "The Max help article now describes one Max plan at $100 a month with five times the Pro usage in every five-hour and weekly window, and points to a separate Ultra plan. The old Max 5x and Max 20x names no longer appear. Source: [LimitWatch, 30 Oct](https://ailimitwatch.com/entries/2026-10-30-anthropic-claude-max-ultra-plans/). Why it matters: a plan name that people budget against has changed, so old price tables mislead."
+  }
+ ]
+}

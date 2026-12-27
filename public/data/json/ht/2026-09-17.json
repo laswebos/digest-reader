@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-09-17",
+ "title": "HT project digest — 17 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-17&topic=ht",
+ "source": "/data/ht/2026-09-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit V5 portfolio margin adds spot and positionValue and caps iceberg sub-orders at 200",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "A Bybit V5 documentation update lets portfolio-margin requests use spot and positionValue, and sets the iceberg sub-order cap at 200. Source: [Bybit docs commit, 17 Sep](https://github.com/bybit-exchange/docs/commit/a36594b9a029137568e8207224a79cb47b0bc223)."
+  }
+ ]
+}

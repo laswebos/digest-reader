@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-10-28",
+ "title": "Algo trading digest — 28 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-28&topic=algo",
+ "source": "/data/algo/2026-10-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > Too many API requests took an exchange data feed offline",
+   "section": "Industry and regulation",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "The EEX Group DataSource REST API was unavailable in the early hours of 28 October because of an unexpected rise in requests. The service was restored and the exchange asked users to keep within the published request limits. Source: [EEX, 30 Oct](https://www.eex.com/en/newsroom/detail?cHash=6f841f782f5f39f2baacd3d5c5b9db53&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=15715). Why it matters: a poll loop with no backoff can take out the feed that the loop needs."
+  }
+ ]
+}

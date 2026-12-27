@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-07-21",
+ "title": "AI models and offers digest — 21 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-21&topic=models",
+ "source": "/data/models/2026-07-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Google ships Gemini 3.6 Flash, 3.5 Flash-Lite and 3.5 Flash Cyber",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google released three Flash models while its frontier 3.5 Pro remains in training. Gemini 3.6 Flash improves coding and knowledge work on up to 17% fewer tokens. Source: [The Decoder, 21 Jul](https://the-decoder.com/google-ships-three-new-gemini-flash-models-but-its-frontier-3-5-pro-remains-lost-in-training/)."
+  },
+  {
+   "idx": 1,
+   "title": "Discounts and price comparisons > Gemini 3.6 Flash is priced below 3.5 Flash",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Google set Gemini 3.6 Flash at $1.50 input and $7.50 output per million tokens, lower than the previous 3.5 Flash. Source: [9to5Google, 21 Jul](https://9to5google.com/2026/07/21/gemini-3-6-flash-launch/)."
+  }
+ ]
+}

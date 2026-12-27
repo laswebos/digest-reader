@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-09-24",
+ "title": "HT project digest — 24 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-24&topic=ht",
+ "source": "/data/ht/2026-09-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "PHP releases security updates 8.5.11, 8.4.26, 8.3.35 and 8.2.34",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "The PHP project published security releases for all supported branches on 24 September and urged users to upgrade. The releases cover PHP 8.5.11, 8.4.26, 8.3.35 and 8.2.34. Source: [php-src, 24 Sep](https://github.com/php/php-src/releases/tag/php-8.5.11)."
+  },
+  {
+   "idx": 1,
+   "title": "UAE opens CMA virtual asset activities to central bank licensees",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Resolution No. 16 of 2026 lets entities licensed by the Central Bank of the UAE, except insurers, conduct the virtual asset activities regulated by the Capital Market Authority, including banks, finance companies, exchange houses and payment service providers. Source: [Pinsent Masons, 24 Sep](https://www.pinsentmasons.com/en-gb/out-law/news/uae-central-bank-licensed-financial-institutions-virtual-asset-market)."
+  }
+ ]
+}

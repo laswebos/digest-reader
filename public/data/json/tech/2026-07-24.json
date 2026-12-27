@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-07-24",
+ "title": "Tech news digest — 24 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-24&topic=tech",
+ "source": "/data/tech/2026-07-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Trump threatens a probe into EU fines on US tech",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Trump said the US will start a probe into EU practices he called \"robbing\" US tech giants with fines. Source: [CNBC, 24 Jul](https://www.cnbc.com/2026/07/24/trump-tariffs-eu-trade-google-apple-tech.html)."
+  },
+  {
+   "idx": 1,
+   "title": "Qualcomm tells customers to expect double-digit price rises",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Qualcomm told customers it plans to raise prices by double-digit percentage points after exhausting its cost savings. Source: [Bloomberg, 24 Jul](https://www.bloomberg.com/news/articles/2026-07-24/qualcomm-tells-customers-that-prices-are-going-up-by-double-digits)."
+  },
+  {
+   "idx": 2,
+   "title": "Midjourney bought astrology app Co-Star",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Midjourney bought Co-Star, an astrology app that uses AI for personalised advice, in the spring and is building on it. Source: [Bloomberg, 24 Jul](https://www.bloomberg.com/news/articles/2026-07-24/ai-startup-midjourney-buys-astrology-app-co-star-and-is-building-its-own-apps)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-09-15",
+ "title": "My hardware digest — 15 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-15&topic=hardware",
+ "source": "/data/hardware/2026-09-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > tinycore-redpill v1.4.4.4 preserves loader version metadata across boot entries",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Boot-entry runtime synchronisation now preserves the loader payload version and update metadata, and DSM runtime information is stored separately so it survives a boot session. Source: [PeterSuh-Q3, 15 Sep](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.4.4)."
+  }
+ ]
+}

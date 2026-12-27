@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-09-21",
+ "title": "AI models and offers digest — 21 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-21&topic=models",
+ "source": "/data/models/2026-09-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > xAI releases Grok 4.7 with a 500,000-token context window",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "xAI released Grok 4.7 for the API, Cursor and Grok Build, with a 500,000-token context window. The listed price is $2 input and $6 output per million tokens for prompts under 200,000 tokens. Source: [xAI, 21 Sep](https://x.ai/news/grok-4-7)."
+  }
+ ]
+}

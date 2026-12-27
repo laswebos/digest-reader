@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-10-26",
+ "title": "AI models and offers digest — 26 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-26&topic=models",
+ "source": "/data/models/2026-10-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > OpenAI puts GPT-6.1 Terra in the API",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "GPT-6.1 Terra is built for visual reasoning, precise computer use and writing, and runs on both the Responses and Chat Completions endpoints. ChatGPT Work and Codex started to get it for Plus and higher plans the same day. Source: [OpenAI, 26 Oct](https://developers.openai.com/api/docs/models/gpt-6.1-terra). Why it matters: a cheaper GPT-6.1 tier reaches both API users and coding agents on the day of launch."
+  }
+ ]
+}

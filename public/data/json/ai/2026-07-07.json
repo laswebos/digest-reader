@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-07-07",
+ "title": "AI coding digest — 07 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-07&topic=ai",
+ "source": "/data/ai/2026-07-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.203 warns before a login expires",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release warns when a login is about to expire so background sessions are not interrupted. It also adds smaller fixes. Source: [Claude Code release, 07 Jul](https://github.com/anthropics/claude-code/releases/tag/v2.1.203)."
+  },
+  {
+   "idx": 1,
+   "title": "Anthropic brings Claude Cowork to web and mobile in beta",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Claude Cowork, the agent that runs multi-step office tasks, opened on web and mobile in beta for Max plan subscribers. Source: [The Decoder, 07 Jul](https://the-decoder.com/anthropics-claude-cowork-ai-agent-is-now-available-on-mobile-and-web/)."
+  }
+ ]
+}

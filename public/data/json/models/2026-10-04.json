@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-10-04",
+ "title": "AI models and offers digest — 04 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-04&topic=models",
+ "source": "/data/models/2026-10-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Free models and free tiers > Together AI lists Tev1 4B Experimental with free output tokens",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The new entry on the price list charges $0.04 per million input tokens and marks output as free. The platform still needs a minimum top-up before a call works, so the model is not free end to end. Source: [Free LLM Intel, 04 Oct](https://free-llm-intel.aishort.top/vendors/together_ai/)."
+  }
+ ]
+}

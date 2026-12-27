@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-10-16",
+ "title": "HT digest — 16 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-16&topic=ht",
+ "source": "/data/ht/2026-10-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Income history loses its page parameter on Binance futures",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "From 16 October GET /fapi/v1/income and GET /dapi/v1/income no longer accept the page parameter. Callers must locate records with startTime and endTime. Source: [Binance change log, 16 Oct](https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log). Why it matters: a dashboard that pages through income stops at the first page."
+  }
+ ]
+}

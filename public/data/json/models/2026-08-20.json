@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-08-20",
+ "title": "AI models and offers digest — 20 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-20&topic=models",
+ "source": "/data/models/2026-08-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Tencent prices Hy-MT2 translation at $0.074 input",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Hy-MT2-30B-A3B is a translation model with 3 billion active parameters, 33 language pairs and an 8K context at $0.074 input and $0.295 output. The compact Hy-MT2-1.8B costs $0.044 and $0.177 for the same coverage. Source: [Capital and Compute, 14 Aug](https://capitalandcompute.net/blog/new-ai-models-august-2026)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Mistral wraps document search into an agentic layer",
+   "section": "New models and updates",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Agentic Search adds a retrieval layer that reads, checks and cites inside long documents, and Mistral reports fewer turns, fewer tokens and lower latency on FinanceBench and OfficeQA Pro. Source: [Mistral, 20 Aug](https://mistral.ai/news/agentic-search)."
+  }
+ ]
+}

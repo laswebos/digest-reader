@@ -1,0 +1,29 @@
+{
+ "topic": "investments",
+ "date": "2026-07-31",
+ "title": "Investments digest — 31 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-31&topic=investments",
+ "source": "/data/investments/2026-07-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hedge funds > Situational Awareness falls about 67% in July but is up 80% in 2026",
+   "section": "Hedge funds",
+   "cat": "Performance",
+   "cats": [
+    "Performance"
+   ],
+   "text": "A letter seen by the Wall Street Journal showed Situational Awareness down about 67% in July but still up about 80% in 2026. Sources said it planned to sell $3.5 billion of assets. Source: [Wall Street Journal, 31 Jul (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Ffinance%2Finvesting%2Fsituational-awareness-down-67-in-july-in-ai-stock-rout-cd19901f)."
+  },
+  {
+   "idx": 1,
+   "title": "Family offices > South Korea will put about $14B into its sovereign wealth fund",
+   "section": "Family offices",
+   "cat": "Allocation",
+   "cats": [
+    "Allocation"
+   ],
+   "text": "South Korea plans to inject about $14 billion into its sovereign wealth fund for strategic investments in AI, data centers and infrastructure after a tech stock rout. Source: [Bloomberg, 30 Jul](https://www.bloomberg.com/news/articles/2026-07-30/korea-plans-14-billion-for-wealth-fund-s-ai-bets-after-rout)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-08-13",
+ "title": "AI models and offers digest — 13 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-13&topic=models",
+ "source": "/data/models/2026-08-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Google opens Gemini 3.7 Flash at half the price of 3.6 Flash",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Gemini 3.7 Flash takes 1,048,576 input tokens and 65,536 output tokens, and costs $0.75 and $3.75 per million tokens until 31 December; the price returns to $1.50 and $7.50 on 1 January 2027. Google reports DeepSWE up from 49.0% to 65.3%, and says the Pro model has no date. Source: [Google blog, 13 Aug](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/), [Reuters, 13 Aug](https://www.reuters.com/business/google-unveils-gemini-37-flash-ai-model-coding-agent-workflows-2026-08-13).\n\nWhy it matters: Half-price coding work, but only until 1 January 2027; cost models must plan the return to list price."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > OpenAI previews an Ultrafast tier that runs GPT-5.6 Sol 14 times faster",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The tier runs on Cerebras and produces up to 750 output tokens a second, starting in the API before other surfaces. Source: [OpenAI, 13 Aug](https://openai.com/index/previewing-ultrafast)."
+  },
+  {
+   "idx": 2,
+   "title": "Free models and free tiers > Gemini 3.7 Flash keeps a free tier at launch",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "The model opened on the Gemini API with a free tier and a covered set of regions, so the price cut applies to paid calls only. Source: [Devlery, 18 Aug](https://devlery.com/en/blog/ai-weekly-2026-w33)."
+  }
+ ]
+}

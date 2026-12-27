@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-25",
+ "title": "Crypto digest — 25 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-25&topic=crypto",
+ "source": "/data/crypto/2026-09-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitget hack losses climb to $387m as North Korea is suspected",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Losses from the Bitget breach rose to $387m, with investigators and the exchange pointing to North Korean hackers as likely suspects. Source: [Decrypt, 25 Sep](https://decrypt.co/379350/bitget-hack-387m-what-happened-why-north-korea-suspect)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Block brings Bitcoin Lightning payments to x402 for AI agents",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Block added Lightning payments to the x402 standard so that AI agents can pay for services in bitcoin. Source: [Cointelegraph, 25 Sep](https://cointelegraph.com/news/block-brings-bitcoin-lightning-payments-to-x402-for-ai-agents)."
+  },
+  {
+   "idx": 2,
+   "title": "World > CoinMarketCap buys CoinGlass to expand derivatives data",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "CoinMarketCap acquired CoinGlass, a derivatives data provider, to add futures, options and liquidation metrics to its platform. Source: [Cointelegraph, 25 Sep](https://cointelegraph.com/news/coinmarketcap-coinglass-expand-crypto-derivatives-data)."
+  }
+ ]
+}

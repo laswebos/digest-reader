@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-10-14",
+ "title": "HT digest — 14 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-14&topic=ht",
+ "source": "/data/ht/2026-10-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit adds one call for instrument summary and increments",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The V5 API gained GET /v5/market/instrument-summary on 14 October. It returns summary data and trading increments for linear and option instruments, which removes a separate call for the step size. Source: [Bybit V5 changelog, 14 Oct](https://github.com/bybit-exchange/docs/blob/master/docs/changelog/v5.mdx)."
+  }
+ ]
+}

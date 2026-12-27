@@ -1,0 +1,59 @@
+{
+ "topic": "finance",
+ "date": "2026-07-01",
+ "title": "Finance digest — 01 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-01&topic=finance",
+ "source": "/data/finance/2026-07-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bending Spoons closes up 40% in its US debut",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bending Spoons, which owns Vimeo and AOL, closed up 40% at a $25.7 billion valuation after raising $1.68 billion in its US IPO. Source: [Bloomberg, 01 Jul](https://www.bloomberg.com/news/articles/2026-07-01/aol-owner-bending-spoons-jumps-6-9-after-1-68-billion-ipo)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Swedish court orders Google to pay nearly $2B to PriceRunner",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Stockholm's Patent and Market Court ordered Google to pay nearly $2 billion to Klarna's PriceRunner in a dispute over abuse of power in comparison shopping. Source: [Bloomberg, 01 Jul](https://www.bloomberg.com/news/articles/2026-07-01/google-ordered-to-pay-klarna-nearly-2-billion-in-antitrust-suit)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Lime closes up 4% in its Nasdaq debut",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Lime shares closed up 4% on their first day on Nasdaq, valuing the scooter company at about $1.7 billion after it and existing holders raised about $174 million. Source: [Reuters, 01 Jul](https://www.reuters.com/business/finance/uber-backed-limes-shares-rise-nasdaq-debut-2026-07-01/)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > Abu Dhabi's MGX closes a $49B fund for AI deals",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "MGX raised $49 billion for one of the largest funds focused on artificial intelligence, beating its $45 billion target, and plans to deploy up to $10 billion a year. Source: [Bloomberg, 01 Jul](https://www.bloomberg.com/news/articles/2026-07-01/uae-abu-dhabi-s-mgx-raises-49-billion-for-one-of-the-biggest-ai-funds-ever)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > Together AI raises $800M led by Saudi Aramco's Prosperity7",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Together AI, which sells access to open-source models, raised $800 million at an $8.3 billion valuation in a round led by Saudi Aramco's Prosperity7. Source: [New York Times, 01 Jul (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.nytimes.com%2F2026%2F07%2F01%2Fbusiness%2Fdealbook%2Ftogether-ai-funding.html)."
+  }
+ ]
+}

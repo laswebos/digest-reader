@@ -1,0 +1,29 @@
+{
+ "topic": "investments",
+ "date": "2026-07-30",
+ "title": "Investments digest — 30 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-30&topic=investments",
+ "source": "/data/investments/2026-07-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hedge funds > Situational Awareness sells its stock portfolio to Citadel",
+   "section": "Hedge funds",
+   "cat": "Performance",
+   "cats": [
+    "Performance"
+   ],
+   "text": "Sources told the Wall Street Journal that AI-focused hedge fund Situational Awareness sold the bulk of its stock portfolio to Ken Griffin's Citadel after suffering deep losses. Source: [Wall Street Journal, 30 Jul (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Ffinance%2Fcitadel-buys-situational-awarenesss-stock-portfolio-after-big-losses-in-ai-5117159b)."
+  },
+  {
+   "idx": 1,
+   "title": "Hedge funds > Situational Awareness keeps a $5B Anthropic stake and stays private",
+   "section": "Hedge funds",
+   "cat": "Launch or closure",
+   "cats": [
+    "Launch or closure"
+   ],
+   "text": "Sources told the Financial Times that Situational Awareness has a $5 billion stake in Anthropic and will continue as a private investment firm. Source: [Financial Times, 30 Jul](https://www.ft.com/content/5fb44089-ecdf-4b48-bc14-1e8b4682b142)."
+  }
+ ]
+}

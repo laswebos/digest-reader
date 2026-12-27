@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-09-16",
+ "title": "My hardware digest — 16 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-16&topic=hardware",
+ "source": "/data/hardware/2026-09-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GeekMagic SmallTV Pro > smalltv-mod v2.14.0 gives notifications types, a queue and longer labels",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The notify API now takes a type preset (info, warning, alert, done, waiting) with a colour, animation, lifetime and priority, each overridable per request. Labels are no longer cut at 20 characters, and an event that arrives while another is on screen waits in a queue instead of being dropped. Source: [giovi321, 16 Sep](https://github.com/giovi321/smalltv-mod/releases/tag/v2.14.0)."
+  }
+ ]
+}

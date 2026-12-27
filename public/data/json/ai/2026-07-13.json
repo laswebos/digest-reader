@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-07-13",
+ "title": "AI coding digest — 13 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-13&topic=ai",
+ "source": "/data/ai/2026-07-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex CLI 0.144.2 rolls back a Guardian auto-review prompt regression",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI restored the earlier Guardian auto-review policy, request format and tool behaviour after rolling back a prompting regression. Source: [Codex release, 13 Jul](https://github.com/openai/codex/releases/tag/rust-v0.144.2)."
+  },
+  {
+   "idx": 1,
+   "title": "Cline CLI 3.0.40 adds a manual API key escape hatch",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cline CLI lets users enter an API key by hand from settings when OAuth fails, and fixes provider configuration not reloading when credentials change. Source: [Cline release, 13 Jul](https://github.com/cline/cline/releases/tag/cli-v3.0.40)."
+  }
+ ]
+}

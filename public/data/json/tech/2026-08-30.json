@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-08-30",
+ "title": "Tech news digest — 30 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-30&topic=tech",
+ "source": "/data/tech/2026-08-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "California lawmakers unanimously pass Linux exemption from age-verification law",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "AB 1856 excludes open-source operating systems from the upcoming Digital Age Assurance Act. Source: [Tom’s Hardware, 30 Aug](https://www.tomshardware.com/software/linux/california-lawmakers-unanimously-pass-linux-exemption-from-age-verification-law-software-distributed-under-the-gpl-mit-bsd-and-apache-licenses-are-exempt)."
+  },
+  {
+   "idx": 1,
+   "title": "Brits would quite like their private messages to stay private",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Polling finds two-thirds don't trust this government, or any future one, with access to their encrypted chats. Source: [The Register, 30 Aug](https://www.theregister.com/security/2026/08/30/turns-out-brits-would-quite-like-their-private-messages-to-stay-private/5292994)."
+  },
+  {
+   "idx": 2,
+   "title": "Google: Lake Ontario/Lake America name change in the U.S. will appear in Maps",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Geographic Names Information System (GNIS) has formally changed the name for \"Lake Ontario\" to \"Lake America\" in the United States. Source: [Google blog, 30 Aug](https://blog.google/products-and-platforms/products/maps/gnis-lake-ontario-lake-america-name-change/)."
+  },
+  {
+   "idx": 3,
+   "title": "Berlin is being blackmailed by hackers",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Kai Wegner says the German capital and city-state would not cave in to a ransom demand for data stolen in a cyber-attack. Source: [BBC, 30 Aug](https://www.bbc.com/news/articles/cm2q7gv3l5qo)."
+  }
+ ]
+}

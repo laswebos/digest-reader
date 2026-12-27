@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-09-17",
+ "title": "AI coding digest — 17 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-17&topic=ai",
+ "source": "/data/ai/2026-09-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.275 adds a send-now key and named gateway sign-in",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.275 adds a send-now key (ctrl+enter or ctrl+x ctrl+s) that interrupts the current turn and sends all queued messages at once, and shows the signed-in account on Claude apps gateway sign-in. Version 2.1.274 adds a memory warning and CLAUDE_CODE_MCP_STARTUP_WAIT_MS. Source: [Claude Code release, 17 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.275)."
+  },
+  {
+   "idx": 1,
+   "title": "Codex CLI 0.155.0 adds experimental voice conversations and task archiving",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Codex CLI 0.155.0 adds experimental /voice conversations with live transcripts and microphone controls, enabled through /experimental. It adds task hiding, archiving and deletion in the agents overview, live reasoning summaries in the status row, and Touch ID checks for MCP requests in local TUI sessions on supported Macs. Source: [Codex release, 17 Sep](https://github.com/openai/codex/releases/tag/rust-v0.155.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Cline works on a remote machine over SSH",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Cline Desktop 0.0.31 adds remote hosts over SSH while the app stays local. A host is added and tested under Settings, Remote, then picked beside the workspace picker; the app uploads a helper binary and starts a loopback-bound Hub on the remote machine. Source: [Cline release, 17 Sep](https://github.com/cline/cline/releases/tag/desktop-v0.0.31)."
+  }
+ ]
+}

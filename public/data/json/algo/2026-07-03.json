@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-07-03",
+ "title": "Algo trading digest — 03 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-03&topic=algo",
+ "source": "/data/algo/2026-07-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Tail risk and optimisation of actively managed ETFs",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Using daily data for 30 actively managed funds from December 2020 to December 2025, the study compares buy-and-hold with portfolio optimisation and tail-risk measures. Source: [arXiv, 03 Jul](https://arxiv.org/abs/2607.03082v1)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Exact conditional simulation of point processes for pathwise market impact",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper proposes a way to simulate conditional point processes exactly so that counterfactual price paths can be built for pathwise market impact estimates. Source: [arXiv, 03 Jul](https://arxiv.org/abs/2607.03239v1)."
+  }
+ ]
+}

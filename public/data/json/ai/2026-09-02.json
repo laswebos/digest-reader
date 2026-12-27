@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-09-02",
+ "title": "AI coding digest — 02 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-02&topic=ai",
+ "source": "/data/ai/2026-09-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code lets admins push managed MCP servers and silence prompts",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.259 adds a managedMcpServers setting so organizations can give every user HTTP or SSE MCP servers, while entries that name a command to run are skipped. It adds --permission-prompts none for unattended headless hosts, where anything that would prompt is denied. Source: [Claude Code release, 02 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.259)."
+  },
+  {
+   "idx": 1,
+   "title": "Cline imports chat history from Claude Code, Codex and opencode",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Cline Desktop 0.0.22 adds an Import button in the Sessions header. It scans the local stores of Claude Code, Codex and opencode and turns the chosen conversations into resumable Cline sessions that run on Cline's own provider and model. Source: [Cline release, 02 Sep](https://github.com/cline/cline/releases/tag/desktop-v0.0.22)."
+  },
+  {
+   "idx": 2,
+   "title": "Kilo Code 7.5.8 previews local apps inside Agent Manager",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Kilo Code 7.5.8 adds a preview of local applications in Agent Manager with embedded developer tools, grouped diagnostics and review-style element feedback. The same release lets users edit queued messages in VS Code before they are sent. Source: [Kilo Code release, 02 Sep](https://github.com/Kilo-Org/kilocode/releases/tag/v7.5.8)."
+  }
+ ]
+}

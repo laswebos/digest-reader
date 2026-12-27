@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-07-09",
+ "title": "Algo trading digest — 09 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-09&topic=algo",
+ "source": "/data/algo/2026-07-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > A structural approach to volatility in prediction markets",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper argues that standard ARCH and GARCH models do not fit prediction markets and proposes a structural approach to forecast their volatility. Source: [arXiv, 09 Jul](https://arxiv.org/abs/2607.08199v3)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Robustness in sequential decision making under evolving uncertainty",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Using high-frequency market data, the paper studies when static decision policies hold up and when robustness must adapt as market dynamics change. Source: [arXiv, 09 Jul](https://arxiv.org/abs/2607.08291v1)."
+  },
+  {
+   "idx": 2,
+   "title": "Crypto market structure and quant research > Causal effects of protocol-fee changes on AMM liquidity provision",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper studies how protocol-fee changes affect liquidity providers in automated market makers, separating fees, adverse selection and liquidity supply. Source: [arXiv, 09 Jul](https://arxiv.org/abs/2607.08525v1)."
+  },
+  {
+   "idx": 3,
+   "title": "Crypto market structure and quant research > A multi-venue Solana and DeFi microstructure data corpus",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "The RED-2400 family v2 provides record-level Solana and DeFi microstructure data across venues to support empirical research. Source: [arXiv, 09 Jul](https://arxiv.org/abs/2610.00005v1)."
+  }
+ ]
+}

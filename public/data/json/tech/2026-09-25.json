@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-09-25",
+ "title": "Tech news digest — 25 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-25&topic=tech",
+ "source": "/data/tech/2026-09-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Microsoft launches a Copilot super app and rebrands Scout as Autopilot",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Microsoft launched its Copilot super app, bundling chat, coding and agents into one interface. It also renamed its AI assistant Scout as Autopilot. Source: [The Verge, 25 Sep](https://www.theverge.com/news/1000532/microsoft-copilot-super-app-chat-coding-autopilot)."
+  },
+  {
+   "idx": 1,
+   "title": "Bill Gates warns AI tools could cause a billion deaths",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Bill Gates warned about the catastrophic risk posed by people with ill intent using the latest AI tools, which he said are powerful enough to cause a billion deaths. Source: [Axios, 25 Sep](https://www.axios.com/2026/09/25/bill-gates-ai-deaths-doom)."
+  },
+  {
+   "idx": 2,
+   "title": "Meta unveils Horizon Create and Horizon Studio for AI games",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Meta unveiled a mobile app called Horizon Create and a web app called Horizon Studio for building games with AI prompts. The games will run on Facebook, Instagram and Horizon. Source: [The Verge, 25 Sep](https://www.theverge.com/games/999972/meta-horizon-create-studio-ai-games)."
+  }
+ ]
+}

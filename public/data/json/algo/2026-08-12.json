@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-08-12",
+ "title": "Algo trading digest — 12 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-12&topic=algo",
+ "source": "/data/algo/2026-08-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AI-Driven Multiscenario Interest Rate Forecasting: A Proof of Concept for Banking Asset Management",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "This study focuses on developing an AI-supported prototype for multiperspective interest rate forecasting that combines classical econometric models with modern artificial intel-ligence methods. Source: [arXiv, 12 Aug](https://arxiv.org/abs/2608.12424)."
+  },
+  {
+   "idx": 1,
+   "title": "Beyond the Skew-Stickiness Ratio: Transport Geometry of Spot-Driven Variance Surface Dynamics",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The dynamics of an implied volatility surface to movements of the underlying is classically described by separate rules: sticky strike, sticky delta and Bergomi's skew-stickiness ratio (SSR). Source: [arXiv, 12 Aug](https://arxiv.org/abs/2608.12493)."
+  },
+  {
+   "idx": 2,
+   "title": "Generative Diffusion Models in Finance: A Survey",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Their appeal is both structural and practical: they offer stable likelihood-based training, strong mode coverage, flexible conditioning, and a stochastic-differential-equation formulation that shares the language of Itô calculus used throughout. Source: [arXiv, 12 Aug](https://arxiv.org/abs/2608.12583)."
+  }
+ ]
+}

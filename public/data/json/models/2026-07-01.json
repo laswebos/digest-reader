@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-07-01",
+ "title": "AI models and offers digest — 01 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-01&topic=models",
+ "source": "/data/models/2026-07-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > OpenAI genomics paper leaks an unannounced Pro lineup",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "An OpenAI genomics paper accidentally listed a Pro lineup of models the company has not announced yet. Source: [The Decoder, 01 Jul](https://the-decoder.com/openai-paper-reveals-three-gpt-5-6-pro-models-breaking-with-single-top-tier-strategy/)."
+  },
+  {
+   "idx": 1,
+   "title": "Discounts and price comparisons > Claude Sonnet 5 hides higher prices behind unchanged token rates",
+   "section": "Discounts and price comparisons",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "The Decoder reports that Claude Sonnet 5 continues Anthropic's pattern of raising effective prices while the listed per-token rates stay the same. Source: [The Decoder, 01 Jul](https://the-decoder.com/claude-sonnet-5-continues-anthropics-pattern-of-hiding-price-increases-behind-unchanged-token-rates/)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-07-16",
+ "title": "Algo trading digest — 16 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-16&topic=algo",
+ "source": "/data/algo/2026-07-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > Discrete-time Kyle models with multiple insiders converge",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper proves existence and convergence for discrete-time Kyle models with several informed insiders. Source: [arXiv, 16 Jul](https://arxiv.org/abs/2607.15057v2)."
+  },
+  {
+   "idx": 1,
+   "title": "Open-source crypto algo projects > CCXT 4.5.66 cuts safeN calls",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "CCXT 4.5.66 is mainly a refactor that reduces calls to safeN in the core library. Source: [ccxt release, 16 Jul](https://github.com/ccxt/ccxt/releases/tag/v4.5.66)."
+  },
+  {
+   "idx": 2,
+   "title": "Crypto market structure and quant research > Do two on-chain pipelines see the same tokens?",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper compares two on-chain observation pipelines on the Solana pump.fun launchpad and measures coverage differences. Source: [arXiv, 16 Jul](https://arxiv.org/abs/2609.18975v2)."
+  }
+ ]
+}

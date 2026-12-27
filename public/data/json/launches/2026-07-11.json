@@ -1,0 +1,89 @@
+{
+ "topic": "launches",
+ "date": "2026-07-11",
+ "title": "Startups and product launches digest — 11 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-11&topic=launches",
+ "source": "/data/launches/2026-07-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Ant is a JavaScript runtime with its own engine, package manager and registry",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Ant is a JavaScript ecosystem built around a runtime with its own JavaScript engine, plus a package manager, the ants.land package registry, an app hosting platform and Ant Desktop for building apps. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=48875377). Maker: [antjs.org](https://antjs.org). Source: [Hacker News, 11 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 1,
+   "title": "ShipThatCode teaches programming by rebuilding Redis, Git and a database",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "ShipThatCode teaches programming by building real systems from scratch, including Redis, Git, a database and a compiler, with every lesson following a choose, write, run loop. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=48871973). Maker: [shipthatcode.com](https://shipthatcode.com). Source: [Hacker News, 11 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 2,
+   "title": "Clx compiles standard Lua to native executables through C++20",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "clx is an ahead-of-time compiler for standard Lua that generates C++20 and builds standalone native executables with GCC, Clang or MSVC. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=48871547). Maker: [github.com/samyeyo/clx](https://github.com/samyeyo/clx). Source: [Hacker News, 11 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 3,
+   "title": "Orbit is an AR and globe tracker for more than 15,000 satellites",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Orbit is an iOS app that shows satellites, planets and constellations in AR, on a 2D map and on a 3D globe, using more than 15,000 objects tracked by CelesTrack together with pass predictions. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=48873501). Maker: [nagylukas.github.io/orbit.html](https://nagylukas.github.io/orbit.html). Source: [Hacker News, 11 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 4,
+   "title": "A list ranks the richest people by the wealth they created for others",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "The Anti-Forbes list answers Jeff Bezos's request for a ranking by wealth created for other people, with every number traceable to an SEC filing and refreshed every 15 minutes. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=48870472). Maker: [anti-forbes-list.vercel.app](https://anti-forbes-list.vercel.app). Source: [Hacker News, 11 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 5,
+   "title": "Reame is a CPU inference server that gets faster as it runs",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Reame is a CPU-first LLM inference server built on llama.cpp, aimed at useful models on free-tier ARM boxes. Its author says rewriting the input made it about 6x faster and more accurate than tuning the engine. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=48873417). Maker: [github.com/swellweb/reame](https://github.com/swellweb/reame). Source: [Hacker News, 11 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 6,
+   "title": "Earth Game turns life goals into quests in an offline CLI",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Earth Game is an offline command-line tool that turns life goals into quests. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=48873486). Maker: [github.com/skorotkiewicz/earth-game](https://github.com/skorotkiewicz/earth-game). Source: [Hacker News, 11 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 7,
+   "title": "Sqlsure runs deterministic semantic checks on AI-generated SQL",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Sqlsure inspects SQL for fan-out double-counting, additivity violations, wrong join keys and policy breaches before a query runs. Its author reports real bugs found in the BIRD and Spider text-to-SQL benchmarks. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=48875342). Maker: [github.com/sqlsure/sqlsure](https://github.com/sqlsure/sqlsure). Source: [Hacker News, 11 Jul](https://news.ycombinator.com/item)."
+  }
+ ]
+}

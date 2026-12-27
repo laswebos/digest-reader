@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-08-24",
+ "title": "Tech news digest — 24 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-24&topic=tech",
+ "source": "/data/tech/2026-08-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Nearly 3M Teslas recalled in China over hidden door handles",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Other brands affected by the recall include Chinese carmakers XPeng, Xiaomi and Geely. Source: [BBC, 24 Aug](https://www.bbc.com/news/articles/c4g6ggdg030o)."
+  },
+  {
+   "idx": 1,
+   "title": "Why older tech is sometimes safer from hackers",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "The fear of hacking has made some people turn to other forms of technology ignored by new generations of cyber criminals. Source: [BBC, 24 Aug](https://www.bbc.com/future/article/20260821-why-older-tech-is-sometimes-safer-from-hackers)."
+  }
+ ]
+}

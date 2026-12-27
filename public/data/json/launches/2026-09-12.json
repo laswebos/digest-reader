@@ -1,0 +1,109 @@
+{
+ "topic": "launches",
+ "date": "2026-09-12",
+ "title": "Startups and product launches digest — 12 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-12&topic=launches",
+ "source": "/data/launches/2026-09-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Youkti tells sales teams which deal is slipping and what to do next",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Youkti is an AI sales tool that remembers every account, conversation and deal, then flags which deal is slipping and which dormant account just showed a signal. Contact data, buying signals and intent are free. Launch: [Youkti on Product Hunt](https://www.producthunt.com/products/youkti). Maker: [youkti.ai](https://youkti.ai/). Source: Product Hunt, 12 Sep."
+  },
+  {
+   "idx": 1,
+   "title": "Cortex turns API specs into docs, typed SDKs and MCP servers",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Cortex is an open-source API knowledge layer that converts OpenAPI, AsyncAPI, GraphQL, gRPC and OpenRPC specs into interactive documentation, typed SDKs in 11 languages and MCP servers for AI agents. Launch: [Cortex on Product Hunt](https://www.producthunt.com/products/cortex-25). Maker: [cortexdocs.dev](https://cortexdocs.dev/). Source: Product Hunt, 12 Sep."
+  },
+  {
+   "idx": 2,
+   "title": "QApilot MCP for Android runs app testing inside your coding agent",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "QApilot is an AI testing platform for mobile apps. Its MCP server lets an AI coding agent create, run and maintain Android app tests from inside the agent. Launch: [QApilot on Product Hunt](https://www.producthunt.com/products/qapilot). Maker: [qapilot.io/play-policy-checker](https://qapilot.io/play-policy-checker). Source: Product Hunt, 12 Sep."
+  },
+  {
+   "idx": 3,
+   "title": "ABrush brings AI models and workflows into a studio for digital artists",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "ABrush puts several AI models and production workflows in the environment artists already use, to cut repetitive production work and speed up iteration while the artist keeps control of the result. Launch: [ABrush on Product Hunt](https://www.producthunt.com/products/abrush-ai-2). Maker: [abrush.ai](https://abrush.ai). Source: Product Hunt, 12 Sep."
+  },
+  {
+   "idx": 4,
+   "title": "Calerto for Mac turns the calendar into full-screen meeting alarms",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Calerto shows a full-screen alert before a meeting instead of a notification, with custom prep time, Apple and Google Calendar sync, a menu bar countdown and data kept on the device. Launch: [Calerto on Product Hunt](https://www.producthunt.com/products/calerto-meeting-alarms). Maker: [apps.apple.com/us/app/calerto-meeting-alarm/id6747410132](https://apps.apple.com/us/app/calerto-meeting-alarm/id6747410132). Source: Product Hunt, 12 Sep."
+  },
+  {
+   "idx": 5,
+   "title": "Kabza turns Indian city maps into a territory game with friends",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Kabza is a free browser game for Noida, Delhi, Gurugram and Bengaluru: drag to send supporters, capture territory and hold 75% of the map. It plays solo against bots or in a room of up to eight. Launch: [Kabza on Product Hunt](https://www.producthunt.com/products/kabza). Maker: [www.playkabza.com](https://www.playkabza.com/). Source: Product Hunt, 12 Sep."
+  },
+  {
+   "idx": 6,
+   "title": "Marked Share shares Markdown documents for review and comment",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Marked Share is a free way to share Markdown and TextBundle documents with images and attachments, let others highlight and comment, and publish blog feeds with RSS and Micro.blog support. Launch: [Marked on Product Hunt](https://www.producthunt.com/products/marked-share). Maker: [share.markedapp.com](https://share.markedapp.com). Source: Product Hunt, 12 Sep."
+  },
+  {
+   "idx": 7,
+   "title": "DockFix 5.0 replaces the macOS Dock with a customisable one",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "DockFix 5.0 changes the macOS Dock's colours, animations, icons and layout into a custom command centre. Launch: [DockFix on Product Hunt](https://www.producthunt.com/products/dockfix). Maker: [www.dockfix.app](https://www.dockfix.app). Source: Product Hunt, 12 Sep."
+  },
+  {
+   "idx": 8,
+   "title": "Wokyintosh is a retro Mac dashboard for a spare display",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Wokyintosh is a free, open-source macOS dashboard styled like a classic Macintosh. It shows a large clock and date, local weather, Apple Music and Spotify now playing, and live CPU, RAM, SSD and network stats. Launch: [Wokyintosh on Product Hunt](https://www.producthunt.com/products/wokyintosh). Maker: [github.com/SalarFarahani/Wokyintosh](https://github.com/SalarFarahani/Wokyintosh). Source: Product Hunt, 12 Sep."
+  },
+  {
+   "idx": 9,
+   "title": "Stackness logs each Claude Code or Codex build like Strava for builders",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "One terminal command makes Stackness log each build when a Claude Code or Codex session ends: agent time, tokens and tools used. Code and prompts stay on the machine, and a profile keeps a shelf of shipped products. Launch: [Stackness on Product Hunt](https://www.producthunt.com/products/stackness). Maker: [stackness.dev](https://stackness.dev). Source: Product Hunt, 12 Sep."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-08-09",
+ "title": "Algo trading digest — 9 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-09&topic=algo",
+ "source": "/data/algo/2026-08-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Retained hidden excess generates memory in price-limited markets",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The daily return of a stock is often restricted to an exchange-imposed band to curb extreme fluctuations. Source: [arXiv, 9 Aug](https://arxiv.org/abs/2608.08625)."
+  },
+  {
+   "idx": 1,
+   "title": "Hybrid Neural-Classical Correction for Frozen Time Series Foundation Models: A Comprehensive Ablation Study on High-Frequency Stock Prediction",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Foundation models for time series forecasting demonstrate impressive zero-shot generalization but often underperform on specialized domains such as high-frequency finance. Source: [arXiv, 9 Aug](https://arxiv.org/abs/2608.08825)."
+  }
+ ]
+}

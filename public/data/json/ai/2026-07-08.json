@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-07-08",
+ "title": "AI coding digest — 08 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-08&topic=ai",
+ "source": "/data/ai/2026-07-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex CLI 0.143.0 turns on remote plugins by default",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI enabled remote plugins by default in Codex, with richer catalog rows, npm marketplace sources and visible remote and local versions. Source: [Codex release, 08 Jul](https://github.com/openai/codex/releases/tag/rust-v0.143.0)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.205 blocks tampering with session transcripts",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The auto mode rules now block edits to session transcript files. The release also fixes --json-schema silently producing unstructured output. Source: [Claude Code release, 08 Jul](https://github.com/anthropics/claude-code/releases/tag/v2.1.205)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-13",
+ "title": "Crypto digest — 13 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-13&topic=crypto",
+ "source": "/data/crypto/2026-09-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Circle's $400m Tazapay deal buys emerging market links",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Circle's $400m acquisition of Tazapay adds local payment licences and payout routes in emerging markets that the company said would take years to build. Source: [CoinDesk, 13 Sep](https://www.coindesk.com/business/2026/09/13/circle-s-usd400m-tazapay-deal-buys-emerging-market-links-that-take-years-to-build)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Chainflip loses 736,442 USDT in a TRON exploit",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Chainflip reported the loss of 736,442 USDT after an attacker exploited a contract on the TRON network. Source: [crypto.news, 13 Sep](https://crypto.news/chainflip-loses-736442-usdt-in-tron-exploit/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > CLARITY Act faces a 15 September Senate test",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The CLARITY Act faced a Senate procedural vote on 15 September, with industry lobbyists warning that a failure could delay US crypto market rules. Source: [crypto.news, 13 Sep](https://crypto.news/clarity-act-faces-sept-15-senate-test/)."
+  }
+ ]
+}

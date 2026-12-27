@@ -1,0 +1,49 @@
+{
+ "topic": "crypto",
+ "date": "2026-07-07",
+ "title": "Crypto digest — 07 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-07&topic=crypto",
+ "source": "/data/crypto/2026-07-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Kraken wins $22M as its co-CEO blasts Operation Chokepoint 2.0",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Kraken won $22 million in a regulatory dispute while co-CEO Arjun Sethi criticised the Operation Chokepoint 2.0 campaign. Source: [crypto.news, 07 Jul](https://crypto.news/kraken-wins-22m-dollars-blasts-operation-chokepoint-2/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > SEC proposes three rules to overhaul crypto markets",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The SEC put forward three major rule proposals aimed at overhauling how crypto assets trade in the US. Source: [crypto.news, 07 Jul](https://crypto.news/sec-targets-market-overhaul-with-major-proposals/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Mizuho cuts its MicroStrategy target but still sees $200+",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Mizuho lowered its price target on MicroStrategy but kept a target above $200 for Strategy shares. Source: [crypto.news, 07 Jul](https://crypto.news/mizuho-slashes-mstr-sees-strategy-topping-200-dollars/)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > Bitcoin Suisse lands an Abu Dhabi licence",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitcoin Suisse obtained a licence in Abu Dhabi to expand its crypto services in the UAE. Source: [crypto.news, 07 Jul](https://crypto.news/bitcoin-suisse-abu-dhabi-license-crypto-expansion/)."
+  }
+ ]
+}

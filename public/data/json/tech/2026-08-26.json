@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-08-26",
+ "title": "Tech news digest — 26 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-26&topic=tech",
+ "source": "/data/tech/2026-08-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Particle turns podcasts into searchable material for agents",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Radar transcribes podcast audio and works out what it means, so it can pull quotes and highlights and serve them to AI agents. Particle, founded by former Twitter engineers, launched it on Wednesday. Source: [TechCrunch, 26 Aug](https://techcrunch.com/2026/08/26/radar-makes-podcasts-searchable-and-usable-by-ai-agents)."
+  },
+  {
+   "idx": 1,
+   "title": "The Hugging Face incident and the road ahead",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI shares findings from the Hugging Face security incident and the steps we’re taking to strengthen AI model security, monitoring, and alignment. Source: [OpenAI, 26 Aug](https://openai.com/index/hugging-face-incident-and-the-road-ahead/)."
+  },
+  {
+   "idx": 2,
+   "title": "FDA approves first in class targeted therapy for metastatic pancreatic cancer",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Food and Drug Administration today approved Rasonque (daraxonrasib), a RAS inhibitor for the most common form of pancreatic cancer—delivering a new treatment option to patients with advanced pancreatic cancer months. Source: [Fda, 26 Aug](https://www.fda.gov/news-events/press-announcements/fda-approves-first-class-targeted-therapy-metastatic-pancreatic-cancer)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-07-09",
+ "title": "Finance digest — 09 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-09&topic=finance",
+ "source": "/data/finance/2026-07-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > US venture funding hits $412.7B in the first half",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "PitchBook data showed US venture funding reached $412.7 billion in the first half of 2026, up 30% on all of 2025, with AI startups taking a large share. Source: [SiliconANGLE, 09 Jul](https://siliconangle.com/2026/07/09/pitchbook-us-venture-funding-hits-412-7b-first-half-ai-deals-dominate/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Mercor in talks to raise at a roughly $20B valuation",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Sources told Bloomberg that AI contractor marketplace Mercor is discussing a new round at about a $20 billion valuation, less than a year after its last raise. Source: [Bloomberg, 09 Jul](https://www.bloomberg.com/news/articles/2026-07-09/ai-training-startup-mercor-discusses-20-billion-valuation)."
+  }
+ ]
+}

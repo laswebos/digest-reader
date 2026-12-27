@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-07-03",
+ "title": "Finance digest — 03 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-03&topic=finance",
+ "source": "/data/finance/2026-07-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Spotify pulls 500,000 streams after suspicious Kalshi wagers",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Spotify removed more than 500,000 streams of Malcolm Todd's \"Earrings\" after a 70% surge in 24 hours took it to number one in the US and coincided with suspicious Kalshi wagers. Source: [Financial Times, 03 Jul](https://www.ft.com/content/2e10851c-9f47-410d-b46e-2a617118b05a)."
+  },
+  {
+   "idx": 1,
+   "title": "World > GoDaddy challenges an Indian order on domain privacy",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "GoDaddy filed a challenge to a New Delhi court ruling that requires domain sellers to stop offering privacy by default, warning it could expose website owners worldwide. Source: [Bloomberg, 02 Jul](https://www.bloomberg.com/news/articles/2026-07-02/chip-industry-urges-us-to-avoid-moves-that-distort-memory-market)."
+  }
+ ]
+}

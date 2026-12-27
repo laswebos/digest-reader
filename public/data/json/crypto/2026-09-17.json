@@ -1,0 +1,49 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-17",
+ "title": "Crypto digest — 17 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-17&topic=crypto",
+ "source": "/data/crypto/2026-09-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Revolut hackers demand $3m in Monero after data breach",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Attackers who obtained Revolut customer data demanded $3m in Monero and threatened to sell the records and leak more data every day. Source: [crypto.news, 17 Sep](https://crypto.news/revolut-hackers-demand-3m-in-monero-after-data-breach/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > S&P Global agrees to acquire OpenZeppelin",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Ratings agency S&P Global agreed to buy smart-contract security firm OpenZeppelin, adding auditing and security tools to its tokenized finance business. Source: [CoinDesk, 17 Sep](https://www.coindesk.com/business/2026/09/17/ratings-giant-s-and-p-global-acquires-openzeppelin-in-tokenized-finance-risk-push)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Ethereum's Glamsterdam upgrade clears a rehearsal",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Ethereum's Glamsterdam upgrade passed a major testnet rehearsal, paving the way for a big jump in transaction capacity. Source: [CoinDesk, 17 Sep](https://www.coindesk.com/tech/2026/09/17/ethereum-s-upcoming-glamsterdam-upgrade-clears-rehearsal-for-a-big-jump-in-capacity)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > Fasset prepares DDSC stablecoin listing as VARA weighs approval",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Stablecoin issuer Fasset prepared to list its DDSC token on Abu Dhabi's regulated venues as Dubai's VARA reviewed approval, working with Dubai Digital Securities Centre. Source: [Fintech News Middle East, 17 Sep](https://fintechnews.ae/33366/abudhabi/ddsc-stablecoin-fasset-listing)."
+  }
+ ]
+}

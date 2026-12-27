@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-10-17",
+ "title": "AI coding digest — 17 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-17&topic=ai",
+ "source": "/data/ai/2026-10-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Replit makes OpenAI its default model provider, CEO says",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Replit no longer works with Anthropic as a partner, Amjad Masad said on stage at TechCrunch Disrupt, and OpenAI is now the preferred partner for Replit Agent. He said after the event that customers can still pick Claude or other models, but that most users stay with the default. Source: [TechCrunch, 17 Oct](https://techcrunch.com/2026/10/17/replit-is-no-longer-working-with-anthropic-ceo-says). Why it matters: defaults move spend, and one large coding platform just moved its default."
+  }
+ ]
+}

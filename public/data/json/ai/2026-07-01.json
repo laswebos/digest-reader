@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-07-01",
+ "title": "AI coding digest — 01 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-01&topic=ai",
+ "source": "/data/ai/2026-07-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.198 moves subagents to the background by default",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Subagents now run in the background, so Claude keeps working while they run and gets a notification when they finish. Earlier versions waited for the subagent to return before continuing. Source: [Claude Code release, 01 Jul](https://github.com/anthropics/claude-code/releases/tag/v2.1.198)."
+  },
+  {
+   "idx": 1,
+   "title": "Anthropic rolls back a hidden Claude Code flag that marked Chinese users",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "After criticism, Anthropic said it is removing a covert Claude Code tracking feature that tried to identify users based in China or linked to Chinese AI labs. Source: [The Information, 01 Jul](https://www.theinformation.com/briefings/anthropic-backtracks-spyware-targeting-chinese-users-controversy)."
+  }
+ ]
+}

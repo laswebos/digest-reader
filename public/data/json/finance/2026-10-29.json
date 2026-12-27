@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-10-29",
+ "title": "Finance digest — 29 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-29&topic=finance",
+ "source": "/data/finance/2026-10-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > The ECB keeps its key rates unchanged as energy prices rise",
+   "section": "World",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "The deposit facility stays at 2.50%, the main refinancing rate at 2.65% and the marginal lending rate at 2.90%. The Governing Council said energy prices pose upside risks to inflation and downside risks to growth, while underlying inflation has stayed broadly stable. Source: [European Central Bank, 29 Oct](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html). Why it matters: the ECB is the first major central bank to name an energy shock as its main risk."
+  },
+  {
+   "idx": 1,
+   "title": "World > US growth runs at 3.4% in the third quarter",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "Real GDP grew at a 3.4% annual rate, up from 2.2% in the second quarter and above the 3.2% forecast. Consumer spending rose 3.8% and imports leapt 19.7%. PCE prices rose 0.5% in September and 3.6% on the year, with core PCE at 3.1%. Source: [BEA, 29 Oct](https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026), [Reuters, 29 Oct](https://www.reuters.com/world/us/us-economic-growth-accelerates-third-quarter-2026-10-29)."
+  }
+ ]
+}

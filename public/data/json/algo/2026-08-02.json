@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-08-02",
+ "title": "Algo trading digest — 2 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-02&topic=algo",
+ "source": "/data/algo/2026-08-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Exactly solvable model for the price diffusivity puzzle under long-range correlated market-order flow",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "In financial market microstructure, it is well established that the price dynamics are approximately described by. Source: [arXiv, 2 Aug](https://arxiv.org/abs/2608.00988)."
+  },
+  {
+   "idx": 1,
+   "title": "Battery Storage Co-Optimization in Day-Ahead and Real-Time Markets with Bayesian Optimization",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Battery Storage Co-Optimization in Day-Ahead and Real-Time Markets with Bayesian Optimization. Source: [arXiv, 2 Aug](https://arxiv.org/abs/2608.00911)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-07-24",
+ "title": "Crypto digest — 24 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-24&topic=crypto",
+ "source": "/data/crypto/2026-07-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > LMAX taps Morgan Stanley to weigh a $5B sale or Nasdaq listing",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "LMAX hired Morgan Stanley to consider a sale worth about $5 billion or a Nasdaq listing. Source: [crypto.news, 24 Jul](https://crypto.news/lmax-taps-morgan-stanley-to-weigh-5b-nasdaq-listing/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > India orders GitHub to remove Jack Dorsey's Bitchat repositories",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "India ordered GitHub to take down the Bitchat offline messaging app built by Jack Dorsey. Source: [crypto.news, 24 Jul](https://crypto.news/india-orders-github-to-remove-jack-dorseys-bitchat/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > DEXE crashes more than 90% as Ceffu transfers raise questions",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The DEXE token fell more than 90% after Ceffu transfers raised questions about DWF Labs. Source: [crypto.news, 24 Jul](https://crypto.news/dexe-crashes-ceffu-transfers-raise-dwf-labs-questions/)."
+  }
+ ]
+}

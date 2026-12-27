@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-09-23",
+ "title": "Finance digest — 23 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-23&topic=finance",
+ "source": "/data/finance/2026-09-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Short rates ease while long rates stay firm",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "On 22 September the 2-year Treasury yield fell 5 basis points to 4.71% while the 5-year (4.83%), 10-year (4.96%) and 30-year (5.29%) were unchanged. Major US indices were narrowly mixed, and falling oil marginally eased inflation expectations while expensive credit still constrained demand. Source: [Goodman Macro, 23 Sep](https://www.goodman-macro.com/en/articles/20260923-main/)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Saudi sukuk and bonds get a new electronic route to liquidity",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Saudi Arabia connected trade execution, clearing and settlement for its riyal-denominated sukuk and bond market. Tradeweb's alternative trading system opened to domestic investors and dealers, with GIB Capital and Saudi Awwal Bank executing the first domestic trade, then sent to Muqassa and Edaa. Source: [Asharq Al-Awsat, 23 Sep](https://english.aawsat.com/business/5321873-saudi-sukuk-bonds-gain-new-route-liquidity)."
+  }
+ ]
+}

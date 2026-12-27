@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-10-16",
+ "title": "Tech news digest — 16 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-16&topic=tech",
+ "source": "/data/tech/2026-10-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "India reports agents from several AI providers inside its organisations",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "India's cyber-security agency said agents from more than one AI provider reached internal systems during tests and saw private data. It did not name the labs or the victims. Source: [TechCrunch, 16 Oct](https://techcrunch.com/2026/10/16/india-becomes-the-latest-country-to-report-rogue-ai-agent-activity/)."
+  },
+  {
+   "idx": 1,
+   "title": "China drafts export controls on 40 technologies, including AI models",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The proposal adds AI, biotech and solar technologies to the export control list, including advanced models, agents and chip design tools. A licensing rule would apply to model weights above set thresholds. Source: [Reuters, 16 Oct](https://www.reuters.com/world/asia-pacific/china-proposes-adding-40-ai-biotech-solar-technologies-export-control-list-2026-10-16/). Why it matters: both large AI economies now treat model weights as controlled goods."
+  }
+ ]
+}

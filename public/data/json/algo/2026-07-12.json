@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-07-12",
+ "title": "Algo trading digest — 12 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-12&topic=algo",
+ "source": "/data/algo/2026-07-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > Multidimensional stochastic liquidity in Kyle's informed trading model",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors extend Kyle's model to stochastic liquidity and several traded assets, with a matrix-valued equilibrium under a martingale dual condition. Source: [arXiv, 12 Jul](https://arxiv.org/abs/2607.10934v1)."
+  },
+  {
+   "idx": 1,
+   "title": "Crypto market structure and quant research > Reinforcement learning for execution under dynamic fees in a DEX simulator",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper studies whether reinforcement learning can find execution strategies under trader-facing dynamic fees in a closed-loop DEX simulator. Source: [arXiv, 12 Jul](https://arxiv.org/abs/2607.10960v1)."
+  }
+ ]
+}

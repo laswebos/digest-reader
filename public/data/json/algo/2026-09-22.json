@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-09-22",
+ "title": "Algo trading digest — 22 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-22&topic=algo",
+ "source": "/data/algo/2026-09-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Open-source crypto algo projects > Hummingbot v2.17.0",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Hummingbot published version 2.17.0 of its open-source crypto market-making bot. Source: [GitHub, 22 Sep](https://github.com/hummingbot/hummingbot/releases/tag/v2.17.0)."
+  }
+ ]
+}

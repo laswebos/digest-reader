@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-07-26",
+ "title": "AI coding digest — 26 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-26&topic=ai",
+ "source": "/data/ai/2026-07-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Cursor's agent swarm lets cheaper models do most coding",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Cursor's agent swarm shows that cheaper models handle most coding work when frontier models plan the tasks. Source: [The Decoder, 26 Jul](https://the-decoder.com/cursors-agent-swarm-suggests-cheaper-models-can-handle-most-coding-when-frontier-models-plan-the-work/)."
+  }
+ ]
+}

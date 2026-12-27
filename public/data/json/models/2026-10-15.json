@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-10-15",
+ "title": "AI models and offers digest — 15 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-15&topic=models",
+ "source": "/data/models/2026-10-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Open and uncensored models, third-party gateways > Meta releases Muse Spark Open at 816B parameters with open weights",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Muse Spark Open has 816B total parameters with 42B active, a 1M-token context and multimodal input, and it is built for coding and agent work. Meta publishes the weights under the Muse Model License with limited commercial terms and calls it the most capable US open-weight model to date. Source: [Meta, 15 Oct](https://research.meta.ai/blog/muse-spark-open). Why it matters: a US lab puts frontier-scale coding weights in public, under a licence with limits."
+  },
+  {
+   "idx": 1,
+   "title": "Discounts and price comparisons > Vercel sells Token Pass for open-weight models at $30 a month",
+   "section": "Discounts and price comparisons",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Token Pass is in early access for Pro teams as a $30 monthly add-on that gives monthly credit for selected open-weight models through AI Gateway. Unused credit does not roll over. Source: [Vercel, 15 Oct](https://vercel.com/changelog/introducing-token-pass)."
+  }
+ ]
+}

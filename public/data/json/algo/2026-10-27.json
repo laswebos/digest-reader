@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-10-27",
+ "title": "Algo trading digest — 27 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-27&topic=algo",
+ "source": "/data/algo/2026-10-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > Wrong prompt dates at the LME pushed settlement by a day",
+   "section": "Industry and regulation",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "The London Metal Exchange reported disruption in downstream processing systems on 27 October. Trading ran normally, but many trades were recorded with incorrect prompt dates, including at the front of the curve. The exchange deferred settlement of all physically settled contracts dated 28 October to 29 October. Source: [FX News Group, 28 Oct](https://fxnewsgroup.com/forex-news/exchanges/lme-issues-statement-on-tech-disruptions-with-certain-of-its-downstream-processing-systems). Why it matters: a bad field in a post-trade system becomes a funding problem the next morning."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Three ETFs beat 60/40 without tuning to the backtest",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors share a framework that backtests hundreds of ETF portfolios over twenty years on a laptop. Without forecasts, portfolios come from risk alone through risk parity and minimum volatility on a factor model fitted by expectation maximisation; with a forecast, they add momentum and ridge regression to a Markowitz step. Simple portfolios of as few as three ETFs beat the standard 60/40 allocation. Source: [arXiv 2610.36491, 27 Oct](https://arxiv.org/abs/2610.36491)."
+  }
+ ]
+}

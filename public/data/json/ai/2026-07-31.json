@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-07-31",
+ "title": "AI coding digest — 31 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-31&topic=ai",
+ "source": "/data/ai/2026-07-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Cline 4.1.0 ships a combined extension package",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cline 4.1.0 turns the stable extension into a combined A/B package that holds the legacy and next extension variants in one VSIX. Source: [Cline release, 31 Jul](https://github.com/cline/cline/releases/tag/v4.1.0)."
+  }
+ ]
+}

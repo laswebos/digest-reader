@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-07-20",
+ "title": "Finance digest — 20 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-20&topic=finance",
+ "source": "/data/finance/2026-07-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > EU fines AliExpress €550M over illegal products",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The EU fined Alibaba's AliExpress €550 million for failing to prevent the sale of illegal products on its marketplace. Source: [Financial Times, 20 Jul](https://www.ft.com/content/13c385e7-600f-471a-858e-6f1970802a10)."
+  },
+  {
+   "idx": 1,
+   "title": "World > CuspAI raises $450M at a $2.6B valuation",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "UK-based CuspAI, which uses AI to cut rare metal use in chipmaking, raised a $450 million Series B at a $2.6 billion valuation. Source: [Bloomberg, 20 Jul](https://www.bloomberg.com/news/articles/2026-07-20/bezos-backs-startup-focused-on-material-discovery-for-chipmaking)."
+  }
+ ]
+}

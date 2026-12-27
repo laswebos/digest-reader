@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-07-01",
+ "title": "Tech news digest — 01 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-01&topic=tech",
+ "source": "/data/tech/2026-07-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Meta plans a cloud business to sell spare AI compute",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Sources told Bloomberg that Meta is preparing a cloud infrastructure business that will sell access to AI compute and models against AWS, Azure and Google Cloud. Meta shares jumped 9%. Source: [Bloomberg, 01 Jul](https://www.bloomberg.com/news/articles/2026-07-01/meta-is-building-a-cloud-business-to-sell-excess-ai-compute). Why it matters: Meta would become a new buyer-and-seller of AI capacity beside the big clouds."
+  },
+  {
+   "idx": 1,
+   "title": "Sony will close the PS3 and PS Vita stores, and go all-digital in 2028",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Sony said all new PlayStation games will be sold only in digital formats from January 2028. It will close the virtual PS3 store in some markets in 2026 and the rest of the PS3 and PS Vita stores in July 2027. Source: [The Verge, 01 Jul](https://www.theverge.com/games/960168/sony-playstation-ps3-vita-store-shut-down)."
+  },
+  {
+   "idx": 2,
+   "title": "Alibaba and AUS will pay $600M to settle a US probe",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Alibaba and its US payment processor AUS agreed to pay $600 million to settle US Justice Department claims that they failed to stop illegal sales of drugs and other products. Source: [Reuters, 01 Jul](https://www.reuters.com/world/alibaba-aus-merchant-services-pay-600-million-resolve-alleged-illegal-2026-07-01/)."
+  },
+  {
+   "idx": 3,
+   "title": "Taiwan detains Super Micro staff in an Nvidia chip smuggling case",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Taiwanese prosecutors detained two Super Micro employees and an Albatron manager after a raid on Super Micro's local offices over Nvidia shipments to China. Source: [Bloomberg, 01 Jul](https://www.bloomberg.com/news/articles/2026-07-01/taiwan-detains-super-micro-workers-probing-smuggling-of-nvidia-chips-to-china)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-07-04",
+ "title": "Tech news digest — 04 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-04&topic=tech",
+ "source": "/data/tech/2026-07-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hong Kong took a record half of China's chip imports",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Official data showed Hong Kong accounted for more than 50% of China's $239 billion in chip imports in the first five months of 2026, a record share. Source: [Bloomberg, 02 Jul](https://www.bloomberg.com/news/articles/2026-07-02/booming-ai-chip-trade-seals-hong-kong-s-role-as-gateway-to-china)."
+  },
+  {
+   "idx": 1,
+   "title": "Micron breaks ground on a $9.3B Hiroshima plant expansion",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Micron started construction on a roughly $9.3 billion expansion in Hiroshima as it ramps up output for AI memory demand. Source: [Bloomberg, 04 Jul](https://www.bloomberg.com/news/articles/2026-07-04/micron-breaks-ground-on-9-billion-western-japan-plant-expansion)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenAI and Nscale's £20B UK Stargate site called a PR stunt",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "A source told The Guardian that 2025 plans for the roughly £20 billion Cobalt site in the UK were a PR stunt, as OpenAI and Nscale failed to deliver. Source: [The Guardian, 04 Jul](https://www.theguardian.com/technology/2026/jul/04/openai-apparent-failure-visit-key-site-questions-stargate-uk-project)."
+  }
+ ]
+}

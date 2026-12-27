@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-07-06",
+ "title": "Tech news digest — 06 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-06&topic=tech",
+ "source": "/data/tech/2026-07-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Microsoft cuts 3,200 Xbox jobs and puts up to five studios for sale",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Xbox plans to cut about 3,200 jobs over the next year, including 1,600 right away, and to divest up to five studios. Microsoft is cutting about 4,800 roles in total. Source: [Bloomberg, 06 Jul](https://www.bloomberg.com/news/articles/2026-07-06/microsoft-s-xbox-to-cut-3-200-jobs-divest-five-studios-in-major-overhaul)."
+  },
+  {
+   "idx": 1,
+   "title": "Nvidia pushes its Kyber NVL144 rack system back to 2028",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "SemiAnalysis reported that Nvidia delayed the next-generation Kyber NVL144 AI rack system by 12 months or more to 2028 because of printed circuit board manufacturing issues. Source: [CNBC, 06 Jul](https://www.cnbc.com/2026/07/06/nvidia-kyber-rack-system-delays-manufacturing-taiwan-rubin-chips-.html)."
+  },
+  {
+   "idx": 2,
+   "title": "SK Hynix launches a $28B US share sale",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "SK Hynix began a Nasdaq share sale of 17.79 million new shares to raise about $28 billion, with the final listing price due before trading started. Source: [Reuters, 06 Jul](https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-launch-28-billion-us-listing-ride-global-ai-wave-2026-07-06/)."
+  },
+  {
+   "idx": 3,
+   "title": "Researchers find JADEPUFFER, the first agentic ransomware",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Researchers documented JADEPUFFER, a ransomware operation that adapts in real time by retrying techniques, and called it the first known agentic ransomware. Source: [BleepingComputer, 06 Jul](https://www.bleepingcomputer.com/news/security/jadepuffer-ransomware-used-ai-agent-to-automate-entire-attack/)."
+  }
+ ]
+}

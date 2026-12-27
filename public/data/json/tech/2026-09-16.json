@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-09-16",
+ "title": "Tech news digest — 16 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-16&topic=tech",
+ "source": "/data/tech/2026-09-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic lands a $31bn data centre deal in Queensland",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Anthropic agreed a $31bn data centre deal in western Queensland, Australia. The project is the company's first Australian data centre. Source: [The Guardian, 16 Sep](https://www.theguardian.com/technology/2026/sep/16/anthropic-lands-31bn-datacentre-deal-in-western-queensland)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenAI tests Sponsored Agents inside ChatGPT ads",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI began testing Sponsored Agents with some US advertisers. The feature lets users chat with business-sponsored agents and visit advertiser websites through ChatGPT ads. Source: [Reuters, 16 Sep](https://www.reuters.com/business/media-telecom/openai-tests-advertiser-sponsored-agents-expands-ai-tools-chatgpt-ads-2026-09-16/)."
+  },
+  {
+   "idx": 2,
+   "title": "Anthropic merges Claude chat and Cowork in one interface",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic merged its front end for Claude chat and Cowork and added a feature for making presentations and documents. The change rolls out to Pro and Max plans first. Source: [TechCrunch, 16 Sep](https://techcrunch.com/2026/09/16/anthropic-merges-claude-chat-and-cowork-in-one-interface/)."
+  }
+ ]
+}

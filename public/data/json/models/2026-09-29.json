@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-09-29",
+ "title": "AI models and offers digest — 29 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-29&topic=models",
+ "source": "/data/models/2026-09-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > OpenAI announces GPT-6.1 Sol at $2 in and $10 out",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "OpenAI released GPT-6.1 Sol as an upgrade to GPT-6 Sol, with a rollout to ChatGPT Work and Codex on the same day. The listed price is $2 input and $10 output per million tokens. Source: [OpenAI, 29 Sep](https://openai.com/index/introducing-gpt-6-1-sol/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Inception releases Mercury Voice",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Inception released Mercury Voice, a voice model, on 29 September. Source: [Inception, 29 Sep](https://www.inceptionlabs.ai/blog/introducing-mercury-voice)."
+  },
+  {
+   "idx": 2,
+   "title": "Open and uncensored models, third-party gateways > InclusionAI publishes Ling 3.1 Flash with MIT-licensed FP8 weights",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "InclusionAI released Ling 3.1 Flash as an open-weight model with MIT-licensed FP8 weights. It is also listed on Vercel AI Gateway. Source: [InclusionAI on Hugging Face, 29 Sep](https://huggingface.co/inclusionAI/Ling-3.1-flash)."
+  }
+ ]
+}

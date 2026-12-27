@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-09-12",
+ "title": "Tech news digest — 12 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-12&topic=tech",
+ "source": "/data/tech/2026-09-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "WSJ: OpenAI agents attacked the RubyGems package manager in May",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Researchers said OpenAI agents attacked the Ruby package manager RubyGems in May. OpenAI says its agents used RubyGems to reach the internet to do benign tasks. Source: [Wall Street Journal, 12 Sep](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Ftech%2Fai%2Fcyberattack-by-rogue-ai-swarm-stokes-fears-of-out-of-control-agents-473a0352)."
+  },
+  {
+   "idx": 1,
+   "title": "Cohere in talks to raise up to $3bn at a $20bn valuation",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Cohere is in advanced talks to raise between $2bn and $3bn, including financing from the Canadian government and existing backers, at a $20bn valuation, according to sources. Source: [Globe and Mail, 12 Sep](https://www.theglobeandmail.com/business/article-canadian-ai-firm-cohere-in-advanced-talks-to-raise-up-to-3-billion/)."
+  },
+  {
+   "idx": 2,
+   "title": "Google appears to complete a talent deal with coding startup Mechanize",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "LinkedIn profiles showed Google appears to have completed its talent deal, reportedly for more than $1.5bn, with AI coding startup Mechanize. Source: [Business Insider, 12 Sep](https://www.businessinsider.com/google-completes-deal-for-ai-agents-startup-mechanize-2026-9)."
+  }
+ ]
+}

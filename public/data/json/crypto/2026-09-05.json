@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-05",
+ "title": "Crypto digest — 05 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-05&topic=crypto",
+ "source": "/data/crypto/2026-09-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > G7 warns quantum threat to crypto needs action",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "G7 finance officials warned that quantum computing threatens the cryptography behind crypto wallets and urged the industry to prepare migration plans. Source: [Decrypt, 5 Sep](https://decrypt.co/377486/g7-warns-quantum-threat-crypto-fixes)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Bitcoin ETF inflows reach $3.8bn in strongest three-week run of 2026",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "US spot bitcoin exchange-traded funds took in $3.8bn over three weeks, their strongest stretch of 2026. Source: [Cointelegraph, 5 Sep](https://cointelegraph.com/markets/bitcoin-etf-inflows-3-8-billion-strongest-three-week-run-2026)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Router Protocol to shut down and burn 303 million ROUTE tokens",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Router Protocol said it would wind down operations and burn 303 million ROUTE tokens, the latest cross-chain project to close. Source: [crypto.news, 5 Sep](https://crypto.news/router-protocol-to-shut-down-burn-303m-route-tokens/)."
+  }
+ ]
+}

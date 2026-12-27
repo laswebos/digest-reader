@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-07-01",
+ "title": "Crypto digest — 01 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-01&topic=crypto",
+ "source": "/data/crypto/2026-07-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin jumps above $60K as Warsh sidesteps the rate path",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin rose above $60,000 as Fed chair candidate Kevin Warsh avoided committing to a rate path. Source: [crypto.news, 01 Jul](https://crypto.news/warsh-sidesteps-rate-path-as-bitcoin-jumps-above-60k/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Tether pulls USDT from Europe as MiCA rules bite",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Tether abandoned its European push as the MiCA stablecoin ban removed USDT from exchanges in the bloc. Source: [crypto.news, 01 Jul](https://crypto.news/tether-abandons-europe-as-mica-ban-wipes-usdt/)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > DMCC and EAK Digital to launch BlockDown Dubai in 2027",
+   "section": "MENA",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "DMCC and EAK Digital announced BlockDown Dubai at Uptown Dubai, set to run in 2027. Source: [crypto.news, 01 Jul](https://crypto.news/dmcc-and-eak-digital-to-launch-blockdown-dubai-at-uptown-dubai-in-2027/)."
+  }
+ ]
+}

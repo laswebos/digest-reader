@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-09-17",
+ "title": "AI models and offers digest — 17 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-17&topic=models",
+ "source": "/data/models/2026-09-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Open and uncensored models, third-party gateways > Prism ML publishes Ternary Bonsai 2 27B with open weights",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Prism ML released Ternary Bonsai 2 27B, a ternary open-weight model, on Hugging Face on 17 September. Source: [Prism ML, 17 Sep](https://prismml.com/news/bonsai-2-27b)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Wispr releases Canto for advanced voice interfaces",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Wispr released Canto from its Advanced Interfaces Lab on 17 September. The same day Unbiased published its Pareto 26.9 model card. Source: [Wispr, 17 Sep](https://wisprflow.ai/canto)."
+  }
+ ]
+}

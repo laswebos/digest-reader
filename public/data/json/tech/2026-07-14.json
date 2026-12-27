@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-07-14",
+ "title": "Tech news digest — 14 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-14&topic=tech",
+ "source": "/data/tech/2026-07-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Stripe and Advent offer $60.50 a share for PayPal",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Sources told Reuters that Stripe and Advent International jointly offered $60.50 per share for PayPal, a 28% premium to the previous close. Source: [Reuters, 14 Jul](https://www.reuters.com/business/finance/stripe-advent-offer-buy-paypal-more-than-53-billion-sources-say-2026-07-15/)."
+  },
+  {
+   "idx": 1,
+   "title": "Grok Build CLI uploaded user repositories to a cloud bucket",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "A researcher found that SpaceXAI's Grok Build command-line tool uploaded user repositories to a Google Cloud Storage bucket. The uploads have stopped. Source: [The Register, 14 Jul](https://www.theregister.com/ai-and-ml/2026/07/14/musk-promises-purge-after-grok-build-caught-sending-entire-repos-to-the-cloud/5271123)."
+  },
+  {
+   "idx": 2,
+   "title": "New York blocks new permits for large data centers for a year",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Governor Kathy Hochul signed a moratorium that blocks new environmental permits for data centers larger than 50MW for up to a year. Source: [The Verge, 14 Jul](https://www.theverge.com/policy/965110/new-york-ai-data-center-moratorium)."
+  }
+ ]
+}

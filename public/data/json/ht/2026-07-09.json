@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-07-09",
+ "title": "HT project digest — 09 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-09&topic=ht",
+ "source": "/data/ht/2026-07-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance Futures lists more USDⓈ-margined TradFi perpetuals",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Futures launched several additional USDⓈ-margined TradFi perpetual contracts. Source: [Binance, 09 Jul](https://www.binance.com/en/support/announcement/84ad610bdd284699bc451b7baaa0ff7d)."
+  },
+  {
+   "idx": 1,
+   "title": "WordPress 7.0.1 fixes 31 bugs across core and the block editor",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "WordPress 7.0.1 is a maintenance release with fixes for 31 bugs throughout Core and the Block Editor, covering the block editor, admin UI and media. Source: [WordPress News, 09 Jul](https://wordpress.org/news/2026/07/wordpress-7-0-1-maintenance-release/)."
+  }
+ ]
+}

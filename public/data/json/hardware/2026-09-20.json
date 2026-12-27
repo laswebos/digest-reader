@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-09-20",
+ "title": "My hardware digest — 20 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-20&topic=hardware",
+ "source": "/data/hardware/2026-09-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > tinycore-redpill v1.4.4.5 adds RS11626xs+ and an optional SAN Manager repair",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Alpine-redpill v1.4.4.5 adds the RS11626xs+ to the epyc7003 device-tree group with the 5.10 kernel profile and a 20-bay rack layout, and makes the Alpine desktop more responsive with an optional SAN Manager repair. Source: [PeterSuh-Q3, 20 Sep](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.4.5)."
+  }
+ ]
+}

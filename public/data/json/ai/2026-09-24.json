@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-09-24",
+ "title": "AI coding digest — 24 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-24&topic=ai",
+ "source": "/data/ai/2026-09-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.282 adds a maxProseWidth setting",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.282 adds a maxProseWidth setting that caps the width of Claude's prose in wide terminals while tables and code blocks keep the full width. It also lists telemetry variables in a project's settings files that were ignored or turned telemetry off. Source: [Claude Code release, 24 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.282)."
+  },
+  {
+   "idx": 1,
+   "title": "Cline 4.1.21 adds the ai& provider for open-weight models",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Cline 4.1.21 adds ai&, an OpenAI-compatible endpoint serving open-weight models from Japan, which reads AIAND_API_KEY and defaults to GLM 5.3. The Cline SDK 0.0.86 adds the same built-in provider. Source: [Cline release, 24 Sep](https://github.com/cline/cline/releases/tag/v4.1.21)."
+  }
+ ]
+}

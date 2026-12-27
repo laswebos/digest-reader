@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-09-16",
+ "title": "AI coding digest — 16 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-16&topic=ai",
+ "source": "/data/ai/2026-09-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Cline queues messages that Enter sends into a running turn",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Cline Desktop 0.0.29 sends queued messages into the running turn when Enter is pressed with an empty composer. The first queued message is picked up at the next turn boundary instead of waiting for the whole turn to end. Source: [Cline release, 16 Sep](https://github.com/cline/cline/releases/tag/desktop-v0.0.29)."
+  }
+ ]
+}

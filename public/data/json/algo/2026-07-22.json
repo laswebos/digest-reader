@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-07-22",
+ "title": "Algo trading digest — 22 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-22&topic=algo",
+ "source": "/data/algo/2026-07-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Retail trader's ruin: why popular signals fail",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper tests five widely promoted retail signal families, including trend, oscillator, candlestick, volume and calendar rules, and finds they do not survive costs out of sample. Source: [arXiv, 22 Jul](https://arxiv.org/abs/2607.20093v1)."
+  },
+  {
+   "idx": 1,
+   "title": "Crypto market structure and quant research > Quantifying sub-optimality in routing for automated market makers",
+   "section": "Crypto market structure and quant research",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper measures how far routing between automated market makers falls from the optimal path. Source: [arXiv, 22 Jul](https://arxiv.org/abs/2607.20762v1)."
+  }
+ ]
+}

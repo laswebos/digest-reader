@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-08-25",
+ "title": "Tech news digest — 25 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-25&topic=tech",
+ "source": "/data/tech/2026-08-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Apple introduces M6 and M5 Ultra",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Apple debuted M6 in the new Mac mini and M5 Ultra in the new Mac Studio, providing an extraordinary leap in performance and AI capabilities. Source: [Apple, 25 Aug](https://www.apple.com/newsroom/2026/08/apple-introduces-m6-and-m5-ultra-for-a-big-leap-in-performance-and-ai-compute/)."
+  },
+  {
+   "idx": 1,
+   "title": "New Mac Studio with M5 Max and M5 Ultra",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Apple announced the new Mac Studio, featuring M5 Max and the all-new M5 Ultra, delivering a monumental leap in AI performance and even faster graphics. Source: [Apple, 25 Aug](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/)."
+  },
+  {
+   "idx": 2,
+   "title": "New Mac mini, featuring M6 and M5 Pro",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Apple announced the new Mac mini with the all-new M6 and powerful M5 Pro, delivering a dramatic boost in performance and more versatility in its supersmall desktop design. Source: [Apple, 25 Aug](https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/)."
+  }
+ ]
+}

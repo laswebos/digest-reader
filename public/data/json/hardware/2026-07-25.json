@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-07-25",
+ "title": "My hardware digest — 25 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-25&topic=hardware",
+ "source": "/data/hardware/2026-07-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > TinyCore-redpill v1.4.2.2 fixes a revision picker hiding the oldest entry",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "TinyCore-redpill v1.4.2.2 fixes the selectversion revision picker still hiding the 12th and oldest entry on some setups. Source: [tinycore-redpill release, 25 Jul](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.2.2)."
+  }
+ ]
+}

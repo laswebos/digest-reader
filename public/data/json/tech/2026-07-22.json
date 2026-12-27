@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-07-22",
+ "title": "Tech news digest — 22 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-22&topic=tech",
+ "source": "/data/tech/2026-07-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Alphabet Q2 revenue rises 24% with Google Cloud up 82%",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Alphabet reported second-quarter revenue up 24% year on year to $119.8 billion, beating estimates. Google Cloud revenue rose 82% to $24.8 billion. Source: [Alphabet, 22 Jul](https://s206.q4cdn.com/479360582/files/doc_financials/2026/q2/2026q2-alphabet-earnings-release.pdf)."
+  },
+  {
+   "idx": 1,
+   "title": "Alphabet reports negative free cash flow of $5.9B",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Google's parent posted negative free cash flow of $5.9 billion in the quarter as AI spending rose, its first cash burn on record. Source: [Financial Times, 22 Jul](https://www.ft.com/content/b02f972c-c764-4006-9377-42563d9d5530)."
+  },
+  {
+   "idx": 2,
+   "title": "Samsung unveils the Galaxy Z Fold 8 Ultra at $2,100 and up",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Samsung announced the $2,100-plus Galaxy Z Fold 8 Ultra with a new Flex Titanium hinge and display that greatly reduces the crease. Source: [9to5Google, 22 Jul](https://9to5google.com/2026/07/22/galaxy-z-fold-8-ultra-goes-official/)."
+  },
+  {
+   "idx": 3,
+   "title": "AMD and Anthropic sign a server deal for tens of billions",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "AMD and Anthropic signed a server deal in which Anthropic will buy up to 2GW of AMD MI450 chips from the first half of 2027. Source: [Wall Street Journal, 22 Jul (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Ftech%2Fai%2Famd-and-anthropic-sign-major-chips-and-investment-deal-4adfdc45)."
+  }
+ ]
+}

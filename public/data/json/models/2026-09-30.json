@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-09-30",
+ "title": "AI models and offers digest — 30 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-30&topic=models",
+ "source": "/data/models/2026-09-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Google introduces Gemini 4 Argon for trusted cyber defenders",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google announced Gemini 4 Argon as its frontier reasoning model for complex coding, agentic, math, science and enterprise work, with a 1M-token context. Access at launch is limited to trusted cyber defenders through the Fairwind Program and early testers; general availability follows on 13 October. Source: [Google, 30 Sep](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Cohere launches Embed 5 Pro and Embed 5 Fast",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Cohere released Embed 5 Pro and Embed 5 Fast, two enterprise embedding models, on 30 September. Fastino released its GLiDE thinking decision model the same day. Source: [Cohere, 30 Sep](https://cohere.com/blog/embed-5)."
+  }
+ ]
+}

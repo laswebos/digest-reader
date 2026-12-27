@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-09-21",
+ "title": "AI coding digest — 21 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-21&topic=ai",
+ "source": "/data/ai/2026-09-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kilo Code 7.7.6 leads the 21 September releases",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Kilo Code shipped version 7.7.6 for VS Code on 21 September. The same day the month report of Tesseract lists GitHub Copilot CLI 1.0.87, Crush 0.96.0 and 0.96.1, MiniMax Code 0.5.1, OpenClaw 2026.7.35, OpenCode 1.18.32 and Qwen Code 0.24.3. Source: [Kilo Code release, 21 Sep](https://github.com/Kilo-Org/kilocode/releases/tag/v7.7.6)."
+  }
+ ]
+}

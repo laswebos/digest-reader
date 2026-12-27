@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-08-17",
+ "title": "Finance digest — 17 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-17&topic=finance",
+ "source": "/data/finance/2026-08-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > The 30-year Treasury yield tops 5.31%, the highest in 19 years",
+   "section": "World",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "The long bond rose more than 4 basis points to 5.311%, its highest since June 2007, as oil rose and investors worried about persistent inflation and government borrowing. The 10-year reached 4.724% and the 2-year 4.182%. Source: [CNBC, 17 Aug](https://www.cnbc.com/2026/08/17/treasury-yields-federal-reserve-fomc-minutes.html)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Geopolitical Jitters Split Equities, Metals Bid",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "So far today, no major US data releases have landed, leaving markets to trade on geopolitical anxiety and positioning. Source: [Daily Market Report, 17 Aug](https://dailymarket.report/archive/2026-08-17.html)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > August 17 | Global Markets Daily: Retail's First Decline Curbs Near-Term Tightening Risk, but Long Treasuries Demand Supply and Real-Rate Compensation",
+   "section": "MENA",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "US July retail and food-service sales released August 14 fell 0.6% to $763.6 billion, the first drop since October and largest in 14 months, against a 0.1% rise expected. Source: [Goodman Macro, 17 Aug](https://www.goodman-macro.com/en/articles/20260817-main/)."
+  }
+ ]
+}

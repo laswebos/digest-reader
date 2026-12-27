@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-10-01",
+ "title": "AI models and offers digest — 01 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-01&topic=models",
+ "source": "/data/models/2026-10-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Discounts and price comparisons > Fireworks raises the serverless price of DeepSeek V4.1 Flash",
+   "section": "Discounts and price comparisons",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "The serverless rate rose for uncached input, cached input and output. All usage is billed at the new rates. Source: [LimitWatch, 01 Oct](https://ailimitwatch.com/entries/2026-10-01-fireworks-fireworks-serverless-deepseek-v4-1-flash/)."
+  },
+  {
+   "idx": 1,
+   "title": "Discounts and price comparisons > Together AI lowers Kimi-K3 on serverless and raises H100 endpoints",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Together cut the serverless price for moonshotai/Kimi-K3, and on the same day it raised the hourly rate for the dedicated H100 80GB endpoint in the 1x size. Both changes bill all usage at the new rate. Source: [LimitWatch, 01 Oct](https://ailimitwatch.com/entries/2026-10-01-together-together-serverless-kimi-k3/)."
+  }
+ ]
+}

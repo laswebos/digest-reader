@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-07-20",
+ "title": "Algo trading digest — 20 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-20&topic=algo",
+ "source": "/data/algo/2026-07-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Optimal market making in prediction markets",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper derives optimal market-making policies for prediction markets. Source: [arXiv, 20 Jul](https://arxiv.org/abs/2607.17991v1)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > AlphaZeroBeta: deep reinforcement learning for market-neutral portfolios",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper applies deep reinforcement learning to build market-neutral portfolios. Source: [arXiv, 20 Jul](https://arxiv.org/abs/2607.18001v1)."
+  }
+ ]
+}

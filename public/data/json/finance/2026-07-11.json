@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-07-11",
+ "title": "Finance digest — 11 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-11&topic=finance",
+ "source": "/data/finance/2026-07-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Elliott builds a stake in CCC and pushes for a sale",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Sources told Bloomberg that activist investor Elliott built a large stake in car insurance software maker CCC, which is exploring a potential sale. Source: [Bloomberg, 10 Jul](https://www.bloomberg.com/news/articles/2026-07-10/hedge-fund-elliott-builds-stake-in-software-firm-ccc)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Circle wins approval for a national digital-currency trust bank",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Circle said US regulators approved its plan to start a national digital-currency trust bank, allowing it to offer more services under federal oversight. Source: [Bloomberg, 10 Jul](https://www.bloomberg.com/news/articles/2026-07-10/stablecoin-firm-circle-gets-approval-for-coveted-us-bank-charter)."
+  }
+ ]
+}

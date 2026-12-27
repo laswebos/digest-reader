@@ -1,0 +1,109 @@
+{
+ "topic": "launches",
+ "date": "2026-07-25",
+ "title": "Startups and product launches digest — 25 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-25&topic=launches",
+ "source": "/data/launches/2026-07-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Brolly is a plain-text weather forecast site",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Brolly gives an at-a-glance forecast in plain text, built after the author found the redesigned UK Met Office site harder to use. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=49049693). Maker: [brolly.sh/forecast/RWFP2qW8](https://brolly.sh/forecast/RWFP2qW8). Source: [Hacker News, 25 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 1,
+   "title": "Writemark is a dependency-free web component for inline Markdown editing",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Writemark renders Markdown while you edit, so writers do not have to work in a plain textarea. It is a single web component that you add with one tag. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=49051130). Source: [Hacker News, 25 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 2,
+   "title": "SpinWin rotates or spins any macOS window from the menu bar",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "SpinWin is an open-source menu bar app that visually rotates any individual window, as many at a time as you like. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=49049638). Maker: [github.com/alokdhir/spinwin](https://github.com/alokdhir/spinwin). Source: [Hacker News, 25 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 3,
+   "title": "Proxmox Bluetooth shares a host's Bluetooth with a VM over the network",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Proxmox Bluetooth passes a host adapter into a Proxmox Linux VM over the network, so controllers can be paired inside ChimeraOS, Bazzite or another Linux guest, even with Intel chips that cannot be passed through. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=49050824). Maker: [github.com/lucid-fabrics/proxmox-bluetooth](https://github.com/lucid-fabrics/proxmox-bluetooth). Source: [Hacker News, 25 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 4,
+   "title": "Minesweeper Raycasted is a raycasted take on Minesweeper",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Minesweeper Raycasted is a raycasted take on Minesweeper, published as a Claude artifact. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=49050803). Maker: [claude.ai/public/artifacts/725f961b-09dc-4a66-8dac-8fefeeb69a1f](https://claude.ai/public/artifacts/725f961b-09dc-4a66-8dac-8fefeeb69a1f). Source: [Hacker News, 25 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 5,
+   "title": "Rudoc is a 4.5MB Rust document converter",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Rudoc is a small Rust document converter built as a lighter alternative to Pandoc, which the author found weighed around 70 MB with many dependencies. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=49052181). Maker: [github.com/asong56/rudoc](https://github.com/asong56/rudoc). Source: [Hacker News, 25 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 6,
+   "title": "Hubo runs implement and review agents until every finding is reconciled",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Hubo sets two agents on one codebase so they spar until every review finding is reconciled. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=49052552). Maker: [github.com/h0ngcha0/hubo](https://github.com/h0ngcha0/hubo). Source: [Hacker News, 25 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 7,
+   "title": "Desktui is a remote desktop client for the terminal",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Desktui brings a remote desktop into the terminal. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=49052913). Maker: [github.com/mishushakov/desktui](https://github.com/mishushakov/desktui). Source: [Hacker News, 25 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 8,
+   "title": "Awsmux fans one AWS CLI command across hundreds of accounts and regions",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Awsmux runs one AWS CLI command across hundreds of accounts and regions in parallel and merges the output, with a built-in MCP server for agents. Its author reports up to 5.4x faster runs and 7.4x fewer tokens in a 150-session benchmark. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=49051043). Maker: [github.com/0hardik1/awsmux](https://github.com/0hardik1/awsmux). Source: [Hacker News, 25 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 9,
+   "title": "Jargo is a Go port of Pipecat for realtime voice agents",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Jargo builds realtime voice AI agents in Go with WebRTC, phone and LiveKit support, STT to LLM to TTS or speech-to-speech pipelines, turn-taking and barge-in. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=49047201). Maker: [github.com/gojargo/jargo](https://github.com/gojargo/jargo). Source: [Hacker News, 25 Jul](https://news.ycombinator.com/item)."
+  }
+ ]
+}

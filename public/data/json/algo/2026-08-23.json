@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-08-23",
+ "title": "Algo trading digest — 23 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-23&topic=algo",
+ "source": "/data/algo/2026-08-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Graph-Based Modeling of Financial Volatility Dynamics",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Accurate forecasting of realized volatility ($RV$) is crucial for risk management and derivatives pricing. Source: [arXiv, 23 Aug](https://arxiv.org/abs/2608.26127)."
+  },
+  {
+   "idx": 1,
+   "title": "Analysis of the Principal Components of Correlation Matrices of S&P 500 Financial Data from an Econophysics Perspective",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "This thesis analyzes the collective dynamics of the S&P 500 from an econophysics perspective, treating the financial market as a complex system. Source: [arXiv, 23 Aug](https://arxiv.org/abs/2608.26128)."
+  }
+ ]
+}

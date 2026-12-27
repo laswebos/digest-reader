@@ -1,0 +1,19 @@
+{
+ "topic": "tech",
+ "date": "2026-10-01",
+ "title": "Tech news digest — 01 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-01&topic=tech",
+ "source": "/data/tech/2026-10-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Nvidia's blind spots laid out by China chip smuggling cases",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "US prosecutors released images and records from cases that moved Nvidia accelerators to China around export controls. Bloomberg reported that chips kept arriving after the rules, and that officials are asking why the company missed warning signs. Source: [Bloomberg, 01 Oct](https://www.bloomberg.com/news/features/2026-10-01/nvidia-faces-questions-over-china-ai-chip-smuggling-cases). Why it matters: export rules that do not stop the hardware invite tighter rules later."
+  }
+ ]
+}

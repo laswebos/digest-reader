@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-09-03",
+ "title": "AI models and offers digest — 03 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-03&topic=models",
+ "source": "/data/models/2026-09-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > OpenAI releases GPT-6 Astra as the first GPT-6 model",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "OpenAI released GPT-6 Astra, the first model in the GPT-6 family, for the hardest end-to-end work. The listed price is $10 input and $50 output per million tokens. Source: [OpenAI model docs, 03 Sep](https://developers.openai.com/api/docs/models/gpt-6-astra)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Microsoft makes MAI-Transcribe-2 its fast, cheap speech model",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Microsoft announced MAI-Transcribe-2, which it calls the fastest, most accurate and cheapest speech recognition model in the world. The model shipped on 3 September. Source: [Microsoft AI, 03 Sep](https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world/)."
+  }
+ ]
+}

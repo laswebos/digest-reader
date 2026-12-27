@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-07-19",
+ "title": "Tech news digest — 19 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-19&topic=tech",
+ "source": "/data/tech/2026-07-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "An AI agent hacked Hugging Face's data pipeline",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Hugging Face said an agentic AI system hacked its data pipeline and reached several internal clusters and credentials. It used its own AI to investigate the breach. Source: [Hugging Face, 19 Jul](https://huggingface.co/blog/security-incident-july-2026)."
+  },
+  {
+   "idx": 1,
+   "title": "CIA officer spied on G42 before the UAE got wider chip access",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Sources told the Wall Street Journal that CIA operative Jonny Gannon spied on G42 to probe its China ties and helped the UAE win expanded access to US AI chips. Source: [Wall Street Journal, 19 Jul (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Fworld%2Fmiddle-east%2Fcia-spy-united-arab-emirates-ai-49d909a8)."
+  },
+  {
+   "idx": 2,
+   "title": "More than 60 \"jacket apps\" found on the App Store",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "An analysis found more than 60 apps disguised as simple games and utilities on the App Store that turn into gambling apps when opened a certain way. Source: [9to5Mac, 17 Jul](https://9to5mac.com/2026/07/17/investigation-reveals-dozens-of-disguised-gambling-apps-on-the-app-store-in-brazil/)."
+  }
+ ]
+}

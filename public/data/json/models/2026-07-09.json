@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-07-09",
+ "title": "AI models and offers digest — 09 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-09&topic=models",
+ "source": "/data/models/2026-07-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > OpenAI launches GPT-5.6 Sol, Terra and Luna and ChatGPT Work",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "OpenAI released the GPT-5.6 family and launched ChatGPT Work, an agent that gathers context from apps and files. Sol costs $5 input and $30 output per million tokens, Terra $2.50 and $15, and Luna $1 and $6. Source: [Axios, 09 Jul](https://www.axios.com/2026/07/09/ai-openai-gpt-release)."
+  },
+  {
+   "idx": 1,
+   "title": "Discounts and price comparisons > Meta prices Muse Spark 1.1 at $1.25 input and $4.25 output per million tokens",
+   "section": "Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Meta set the Muse Spark 1.1 API price at roughly 25% of rival models, squeezing OpenAI and Anthropic on price. Source: [The Decoder, 09 Jul](https://the-decoder.com/metas-muse-spark-1-1-api-pricing-squeezes-openai-and-anthropic-as-the-ai-price-war-heats-up/)."
+  }
+ ]
+}

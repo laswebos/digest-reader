@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-10-16",
+ "title": "AI coding digest — 16 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-16&topic=ai",
+ "source": "/data/ai/2026-10-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Fork subagents become the default in Claude Code 2.1.302",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.302 turns fork subagents on in claude -p, the Agent SDK, the desktop app and VS Code; set CLAUDE_CODE_FORK_SUBAGENT=0 to opt out. CLAUDE_CODE_AUTO_MODE_MODEL picks the model for the client-side auto mode classifier, the Read tool now refuses images over 128 MB instead of loading them, and plugin marketplaces no longer re-clone on every refresh. Source: [Claude Code release, 16 Oct](https://github.com/anthropics/claude-code/releases/tag/v2.1.302). Why it matters: headless runs behave differently after this update, so scripted jobs need one check."
+  },
+  {
+   "idx": 1,
+   "title": "OpenCode 1.19.2 keeps 1.x installs on their own line",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Version 1.19.2 stops update checks from offering 2.x builds to 1.x installs, fixes yarn-managed upgrades, skips 1.x updates for Homebrew Core installs and makes the install script refuse 2.x versions. Version 1.19.3 adds model reasoning options that generate reasoning variants in place of catalog variants. Source: [OpenCode release, 16 Oct](https://github.com/sst/opencode/releases/tag/v1.19.2)."
+  }
+ ]
+}

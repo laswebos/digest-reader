@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-07-31",
+ "title": "Finance digest — 31 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-31&topic=finance",
+ "source": "/data/finance/2026-07-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Situational Awareness assets fall to about $10B",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "A Bloomberg source said Situational Awareness' assets fell to about $10 billion after it liquidated positions to meet margin calls, down from a reported $45 billion in early July. Source: [Bloomberg, 30 Jul](https://www.bloomberg.com/news/articles/2026-07-30/situational-awareness-assets-fall-to-10-billion-after-losses)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Chip stocks rally after strong Microsoft and Lam Research results",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Chip stocks rallied after strong Microsoft and Lam Research earnings, with Lam Research up 18%, Micron up 18% and SanDisk higher. Source: [CNBC, 30 Jul](https://www.cnbc.com/2026/07/30/chip-stock-rally-lam-research-micron-amd.html)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Sony Q1 operating profit rises 40%",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Sony reported first-quarter operating profit up 40% year on year to about $2.92 billion, raised its full-year forecast by 8% and said it secured enough memory supply. Source: [Reuters, 31 Jul](https://www.reuters.com/world/asia-pacific/sony-posts-40-rise-q1-profit-beating-estimates-2026-07-31/)."
+  }
+ ]
+}

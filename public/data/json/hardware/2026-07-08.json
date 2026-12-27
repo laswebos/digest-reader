@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-07-08",
+ "title": "My hardware digest — 08 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-08&topic=hardware",
+ "source": "/data/hardware/2026-07-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > TinyCore-redpill v1.3.0.9 adds epyc7003ntb for the PAS7700",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "TinyCore-redpill v1.3.0.9 adds epyc7003ntb platform support for the PAS7700, supported from DSM 7.4 onwards. Source: [tinycore-redpill release, 08 Jul](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.3.0.9)."
+  },
+  {
+   "idx": 1,
+   "title": "GeekMagic SmallTV Pro > SmallTV-mod v2.0.0 adds a live plane radar",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "SmallTV-mod v2.0.0 adds a live aircraft radar and reorganises the firmware into three self-contained feature modules while keeping a single image. Source: [smalltv-mod release, 08 Jul](https://github.com/giovi321/smalltv-mod/releases/tag/v2.0.0)."
+  }
+ ]
+}

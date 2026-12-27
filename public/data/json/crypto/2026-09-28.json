@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-28",
+ "title": "Crypto digest — 28 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-28&topic=crypto",
+ "source": "/data/crypto/2026-09-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitget CEO says the $388m hack exploited a third-party vulnerability",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Bitget's chief executive said the $388m breach came through a vulnerability in a third-party security provider rather than the exchange's own systems. Source: [Cointelegraph, 28 Sep](https://cointelegraph.com/news/bitget-388m-hack-third-party-security-vulnerability)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Tether says it helped freeze $550m in Iran-linked USDT",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Tether said it helped authorities freeze $550m in USDT tied to Iran-linked activity. Source: [crypto.news, 28 Sep](https://crypto.news/tether-says-it-helped-freeze-550m-in-iran-linked-usdt/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Franklin Templeton brings a $687m tokenized fund to Bybit",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Franklin Templeton made its $687m tokenized money-market fund available on Bybit, extending institutional funds to crypto exchanges. Source: [crypto.news, 28 Sep](https://crypto.news/franklin-templeton-brings-687m-tokenized-fund-to-bybit/)."
+  }
+ ]
+}

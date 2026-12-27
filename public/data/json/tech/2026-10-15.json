@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-10-15",
+ "title": "Tech news digest — 15 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-15&topic=tech",
+ "source": "/data/tech/2026-10-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Amazon launches two wearable or portable listening devices under Bee",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Frontier is a bracelet at $75 and Eclipse a magnetic brick at $100 that attaches to a phone. Both record the day and turn it into reminders and summaries. Amazon devices chief Panos Panay presented them at TechCrunch Disrupt. Source: [BNN Bloomberg, 15 Oct](https://www.bnnbloomberg.ca/business/company-news/2026/10/15/amazon-launches-two-new-portable-ai-listening-devices)."
+  },
+  {
+   "idx": 1,
+   "title": "Anthropic gives outside evaluators employee-level access",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Six people from the non-profit METR now work inside Anthropic with its laptops, offices and internal tools, and may publish what they find without the company's approval. Source: [TechCrunch, 15 Oct](https://techcrunch.com/2026/10/15/anthropic-is-letting-metr-researchers-look-under-the-hood-with-employee-level-access/)."
+  }
+ ]
+}

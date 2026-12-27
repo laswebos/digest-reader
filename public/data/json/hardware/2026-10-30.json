@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-10-30",
+ "title": "My hardware digest — 30 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-30&topic=hardware",
+ "source": "/data/hardware/2026-10-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > KeeneticOS 5.2 beta hides repeater SSID names in the Wi-Fi monitor",
+   "section": "Keenetic",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "A tester reported on 30 October that after 5.2 Beta 1 the Wi-Fi monitor table shows no segment name for extra networks on repeaters, only on the controller, in every band, and the protection column reads off. Going back to 5.1.8 restores the names, and 5.2 Beta 2 shows the same fault. The mesh was a Netcraze Ultra NC-1812 controller with Keenetic Ultra KN-1810 and Speedster KN-3010 extenders. Source: [Keenetic Community, 30 Oct](https://forum.keenetic.ru/topic/31401-52-beta-1-52-beta-2-%D0%BC%D0%BE%D0%BD%D0%B8%D1%82%D0%BE%D1%80-wi-fi-%D0%BD%D0%B5-%D0%BE%D1%82%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B0%D0%B5%D1%82%D1%81%D1%8F-%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D0%B8%D0%B3%D0%BC%D0%B5%D0%BD%D1%82%D0%B0-%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D1%85-%D1%81%D0%B5%D1%82%D0%B5%D0%B9-%D1%83-%D1%80%D0%B5%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BB%D1%8F%D1%82%D0%BE%D1%80%D0%BE%D0%B2). Why it matters: in a beta, check the monitor before you trust it to name a guest network."
+  }
+ ]
+}

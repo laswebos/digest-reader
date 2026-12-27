@@ -1,0 +1,39 @@
+{
+ "topic": "hardware",
+ "date": "2026-09-24",
+ "title": "My hardware digest — 24 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-24&topic=hardware",
+ "source": "/data/hardware/2026-09-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > KeeneticOS 5.1.6 patches OpenSSL and curl and fixes bad NAND block handling",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "KeeneticOS 5.1.6 upgrades OpenSSL to 3.5.8 for CVE-2026-75803 and curl to 8.22.0 for nine CVEs. It fixes DNS-over-HTTPS servers over IPv6, WPA Enterprise restarts, the Controller button toggling guest Wi-Fi across all mesh nodes, automatic re-login from the RMM platform, and bad block handling in NAND memory that could cause unexpected reboots. Source: [Keenetic Giga KN-1011 release notes, 24 Sep](https://support.keenetic.ua/giga/kn-1011/en/146076-os-5-1.html#105724-keeneticos5-1-6)."
+  },
+  {
+   "idx": 1,
+   "title": "GeekMagic SmallTV Pro > smalltv-mod v2.16.0 adds theme clocks, but two images are not safe to install",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Version 2.16.0 adds installable clock-theme packages under Display, Theme clocks, and a settings save that keeps the working configuration if a write fails. Do not install the smalltv-mod-firmware-c2 and smalltv-mod-firmware-esp32-wg images from this release: they are too large for the device's app slot and a serial flash of the factory image does not boot. Use v2.15.0 on the ESP32-C2 and NM-TV-154 WireGuard boards until 3.0.0. Source: [giovi321, 24 Sep](https://github.com/giovi321/smalltv-mod/releases/tag/v2.16.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Fitbit Air > Health Guardian goes live, and Fitbit Air gets two trends behind Premium",
+   "section": "Fitbit Air",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Google launched Health Guardian features in the Google Health app: blood pressure trends, insulin resistance trends and sleep breathing quality. Pixel Watch 3, 4 and 5 users get them free, while Fitbit Air users will see blood pressure and insulin resistance trends later this year only with a Google Health Premium subscription, which costs $9.99 a month or $99 a year. Source: [Google, 24 Sep](https://blog.google/products-and-platforms/products/google-health/health-guardian-features-live)."
+  }
+ ]
+}

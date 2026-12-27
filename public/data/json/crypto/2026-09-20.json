@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-20",
+ "title": "Crypto digest — 20 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-20&topic=crypto",
+ "source": "/data/crypto/2026-09-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Ethereum sets a 2029 quantum target as Hegota takes shape",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Ethereum developers set 2029 for quantum resistance and started scoping the Hegota upgrade that follows Glamsterdam. Source: [crypto.news, 20 Sep](https://crypto.news/ethereum-sets-2029-quantum-target-as-hegota-takes-shape/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Binance Wallet opens tokenized pre-IPO access",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Binance Wallet added access to tokenized pre-IPO shares, letting users buy exposure to private companies before listing. Source: [crypto.news, 20 Sep](https://crypto.news/binance-wallet-opens-tokenized-pre-ipo-access/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Polymarket hit by alleged $10m stolen-card fraud",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Polymarket faced an alleged $10m fraud scheme in which attackers used stolen credit cards to buy stablecoins and place bets. Source: [crypto.news, 20 Sep](https://crypto.news/polymarket-hit-by-alleged-10m-stolen-card-fraud/)."
+  }
+ ]
+}

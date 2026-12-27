@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-07-20",
+ "title": "AI coding digest — 20 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-20&topic=ai",
+ "source": "/data/ai/2026-07-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.216 adds a setting to skip filesystem isolation",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The new sandbox.filesystem.disabled setting turns off filesystem isolation while keeping network egress control on. Source: [Claude Code release, 20 Jul](https://github.com/anthropics/claude-code/releases/tag/v2.1.216)."
+  }
+ ]
+}

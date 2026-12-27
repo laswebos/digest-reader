@@ -1,0 +1,19 @@
+{
+ "topic": "crypto",
+ "date": "2026-10-20",
+ "title": "Crypto digest — 20 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-20&topic=crypto",
+ "source": "/data/crypto/2026-10-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > FINMA approves Switzerland's first spot bitcoin fund for retail investors",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "FINMA cleared a Swiss investment fund that holds bitcoin directly, as an \"other fund for alternative investments\" with particular risks. It waived diversification rules because of bitcoin's trading history and liquidity, and set conditions on custody, operations and disclosures. The regulator did not name the fund or a launch date. Source: [crypto.news, 20 Oct](https://crypto.news/switzerland-finma-retail-bitcoin-etf). Why it matters: a fund under investment law is not the same product as an exchange-traded note."
+  }
+ ]
+}

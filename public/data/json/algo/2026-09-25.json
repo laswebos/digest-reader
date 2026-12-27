@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-09-25",
+ "title": "Algo trading digest — 25 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-25&topic=algo",
+ "source": "/data/algo/2026-09-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Agentic limit order books: phase transitions and market impact",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Jan Rosenzweig studies limit order books populated only by reinforcement-learning agents and finds phase transitions in liquidity and market impact. Source: [arXiv, 25 Sep](https://arxiv.org/abs/2609.31260)."
+  },
+  {
+   "idx": 1,
+   "title": "Crypto market structure and quant research > How much must a private mempool hide? Leakage thresholds for sandwich attacks",
+   "section": "Crypto market structure and quant research",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper derives exact leakage thresholds showing how much information a private mempool must hide to stop sandwich attacks and related MEV. Source: [arXiv, 25 Sep](https://arxiv.org/abs/2609.31379)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-07-09",
+ "title": "Tech news digest — 09 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-09&topic=tech",
+ "source": "/data/tech/2026-07-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "SK Hynix raises $26.5B in the largest US listing by a foreign firm",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "SK Hynix sold 177.9 million ADRs at $149 each, raising $26.5 billion in the largest US market debut by a foreign company. Source: [Bloomberg, 09 Jul](https://www.bloomberg.com/news/articles/2026-07-09/sk-hynix-is-said-to-price-us-share-offering-at-149-apiece-mrdz562z)."
+  },
+  {
+   "idx": 1,
+   "title": "Micron raises US capex to $250B through 2035",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Micron lifted its US capital spending commitment to $250 billion through 2035, adding $50 billion for plants in New York, Idaho and Virginia. Source: [Bloomberg, 09 Jul](https://www.bloomberg.com/news/articles/2026-07-09/micron-boosts-us-spending-to-250-billion-amid-memory-demand)."
+  },
+  {
+   "idx": 2,
+   "title": "Netflix explores live TV and bundles as engagement slips",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Sources told the Wall Street Journal that Netflix executives are worried about falling engagement and are exploring live TV and bundling. Source: [Wall Street Journal, 09 Jul (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Fbusiness%2Fmedia%2Fnetflix-is-exploring-live-tv-and-bundles-as-it-struggles-to-keep-viewers-hooked-e1eb28f6)."
+  }
+ ]
+}

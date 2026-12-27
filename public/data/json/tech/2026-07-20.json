@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-07-20",
+ "title": "Tech news digest — 20 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-20&topic=tech",
+ "source": "/data/tech/2026-07-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AMD will ship Helios rack systems to Microsoft, Meta and OpenAI",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "AMD plans to ship Helios, its first rack-scale AI system to rival Nvidia, to Microsoft, Meta, OpenAI and other buyers later in 2026. Source: [CNBC, 20 Jul](https://www.cnbc.com/2026/07/20/amd-helios-microsoft-ai-nvidia.html)."
+  },
+  {
+   "idx": 1,
+   "title": "Hackers exploit vulnerable WordPress versions to take over sites",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Cybersecurity companies said hackers are actively exploiting vulnerable WordPress versions to take over websites. Source: [TechCrunch, 20 Jul](https://techcrunch.com/2026/07/20/hackers-are-exploiting-recently-patched-wordpress-bugs-putting-millions-of-websites-at-risk/)."
+  },
+  {
+   "idx": 2,
+   "title": "X relaunches its Android app after a year-long rewrite",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "X released a rewritten Android app after a year of work. Nikita Bier called it one of the largest engineering projects at the company. Source: [TechCrunch, 20 Jul](https://techcrunch.com/2026/07/20/x-relaunches-a-rebuilt-android-app-after-year-long-effort/)."
+  },
+  {
+   "idx": 3,
+   "title": "EU fines AliExpress €550M over illegal product sales",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The EU fined Alibaba's AliExpress €550 million for failing to prevent the sale of illegal products on its marketplace. Source: [Financial Times, 20 Jul](https://www.ft.com/content/13c385e7-600f-471a-858e-6f1970802a10)."
+  }
+ ]
+}

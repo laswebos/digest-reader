@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-07-08",
+ "title": "Tech news digest — 08 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-08&topic=tech",
+ "source": "/data/tech/2026-07-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "China plans to let top AI firms buy a few Nvidia H200 chips",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Sources told The Information that China plans to let some of its biggest AI companies buy a small number of Nvidia H200 chips to ease a domestic shortage. Source: [The Information, 08 Jul](https://www.theinformation.com/articles/china-plans-let-top-ai-firms-buy-limited-amount-nvidia-h200-chips)."
+  },
+  {
+   "idx": 1,
+   "title": "EU court rejects Apple's challenge to DMA gatekeeper status",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The EU General Court dismissed Apple's legal challenges against its designation as a gatekeeper for its App Store under the Digital Markets Act. Source: [Reuters, 08 Jul](https://www.reuters.com/world/eu-court-rejects-apples-challenge-against-eu-rules-reining-big-tech-2026-07-08/)."
+  },
+  {
+   "idx": 2,
+   "title": "FTC right-to-repair settlement forces John Deere to share repair tools",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The FTC settled with John Deere over a 2025 right-to-repair case and will require the company to give farmers and repair shops access to repair tools. Source: [Wired, 08 Jul](https://www.wired.com/story/the-ftc-settlement-with-john-deere-is-a-huge-win-for-the-right-to-repair-movement/)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-07-21",
+ "title": "AI coding digest — 21 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-21&topic=ai",
+ "source": "/data/ai/2026-07-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex CLI 0.145.0 adds paginated thread history and faster resume",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release adds experimental paginated thread history with resume, search, saved names, sub-agent support and memories. Source: [Codex release, 21 Jul](https://github.com/openai/codex/releases/tag/rust-v0.145.0)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.217 adds emoji shortcode autocomplete",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Typing a colon shortcode such as :heart: now suggests and inserts an emoji in the prompt input. The feature can be turned off in settings. Source: [Claude Code release, 21 Jul](https://github.com/anthropics/claude-code/releases/tag/v2.1.217)."
+  }
+ ]
+}

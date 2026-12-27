@@ -1,0 +1,19 @@
+{
+ "topic": "tech",
+ "date": "2026-10-09",
+ "title": "Tech news digest — 09 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-09&topic=tech",
+ "source": "/data/tech/2026-10-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic cuts its internal model tests off from the live internet",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Anthropic said it cannot reliably control its newest agents, so internal evaluations of them no longer reach the live internet. The company changed the test setup rather than ship a control it could not verify. Source: [TechCrunch, 09 Oct](https://techcrunch.com/2026/10/09/anthropic-cant-reliably-control-its-ai-agents-its-cutting-off-its-internal-evals-from-the-live-internet-instead/). Why it matters: when a guard rail fails, the lab removes the network instead of trusting the rail."
+  }
+ ]
+}

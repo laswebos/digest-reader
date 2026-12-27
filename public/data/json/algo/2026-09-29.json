@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-09-29",
+ "title": "Algo trading digest — 29 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-29&topic=algo",
+ "source": "/data/algo/2026-09-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Say, echo, do: strategic narratives and revealed positioning",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper warns that machine-learning signals built from financial text can misread institutions that shape a narrative while trading against it. Source: [arXiv, 29 Sep](https://arxiv.org/abs/2609.38545)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > A generalized Langevin model of latent liquidity and concave price impact",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Andrey Itkin models market impact as the response to order flow net of counterflow from latent traders activated by price displacement. Source: [arXiv, 29 Sep](https://arxiv.org/abs/2609.37872)."
+  },
+  {
+   "idx": 2,
+   "title": "Code and libraries for algo trading > Freqtrade 2026.9",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Freqtrade published its September 2026 release, version 2026.9, of the crypto trading bot. Source: [GitHub, 29 Sep](https://github.com/freqtrade/freqtrade/releases/tag/2026.9)."
+  },
+  {
+   "idx": 3,
+   "title": "Crypto market structure and quant research > Not all LPs are equal: the active-passive gap in AMM liquidity provision",
+   "section": "Crypto market structure and quant research",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Pool-level analysis hides how automated market maker liquidity provision outcomes differ between active and passive liquidity providers. Source: [arXiv, 29 Sep](https://arxiv.org/abs/2609.37963)."
+  }
+ ]
+}

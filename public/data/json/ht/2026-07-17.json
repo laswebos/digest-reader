@@ -1,0 +1,39 @@
+{
+ "topic": "ht",
+ "date": "2026-07-17",
+ "title": "HT project digest — 17 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-17&topic=ht",
+ "source": "/data/ht/2026-07-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance postpones the Aerodrome listing",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance said its Aerodrome (AERO) listing, previously announced with a seed tag, would be postponed. Source: [Binance, 17 Jul](https://www.binance.com/en/support/announcement/7b34e8f7921d420d89c3f4ab2f414dff)."
+  },
+  {
+   "idx": 1,
+   "title": "Binance Futures to list SPCXUSD1 perpetuals on 20 July",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Futures announced the USDⓈ-margined SPCXUSD1 perpetual contract for 20 July. Source: [Binance, 17 Jul](https://www.binance.com/en/support/announcement/6cbb1b11a9c843949624cf2eacaac8b4)."
+  },
+  {
+   "idx": 2,
+   "title": "WordPress 7.0.2 fixes one critical and one high severity issue",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "WordPress 7.0.2 is a security release that addresses one critical and one high severity security issue, and the project urges immediate updates. Source: [WordPress News, 17 Jul](https://wordpress.org/news/2026/07/wordpress-7-0-2-release/)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-07-04",
+ "title": "Algo trading digest — 04 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-04&topic=algo",
+ "source": "/data/algo/2026-07-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > A spectral variance ratio for long-horizon portfolio covariance",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper generalises the Lo-MacKinlay variance ratio to decompose long-horizon equity returns into separate return-memory and volatility-memory components across assets. Source: [arXiv, 04 Jul](https://arxiv.org/abs/2607.03858v1)."
+  }
+ ]
+}

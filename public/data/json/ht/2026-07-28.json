@@ -1,0 +1,39 @@
+{
+ "topic": "ht",
+ "date": "2026-07-28",
+ "title": "HT project digest — 28 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-28&topic=ht",
+ "source": "/data/ht/2026-07-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Portfolio margin collateral ratio and leverage tiers to change on 31 July",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance announced updates to the collateral ratio under portfolio margin and to the leverage and margin tiers of USDⓈ-M perpetual contracts, effective on 31 July. Source: [Binance, 28 Jul](https://www.binance.com/en/support/announcement/b4a1a7c64f454abda5b22860cd52c682)."
+  },
+  {
+   "idx": 1,
+   "title": "New spot trading pairs and trading bots services",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance announced new spot trading pairs and new trading bot services, effective on 30 July. Source: [Binance, 28 Jul](https://www.binance.com/en/support/announcement/30b76da5daf8469a9f71b09a7441691e)."
+  },
+  {
+   "idx": 2,
+   "title": "Bybit adds Spot-X Launchpool, Puzzle and Token Splash endpoints",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Bybit added REST endpoints for Spot-X Launchpool projects and staking, the Puzzle project list, and Token Splash projects and user activity. Source: [Bybit V5 changelog, 28 Jul](https://bybit-exchange.github.io/docs/changelog/v5)."
+  }
+ ]
+}

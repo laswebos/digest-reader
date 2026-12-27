@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-09-04",
+ "title": "AI coding digest — 04 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-04&topic=ai",
+ "source": "/data/ai/2026-09-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.261 tells you why an organization policy failed to load",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.261 adds an Organization policy line to /status and claude doctor that names the cause, such as a proxy that does not pass the endpoint through. It also adds bashOutputMaxChars and taskOutputMaxChars settings to raise how much command and background-task output Claude receives inline. Source: [Claude Code release, 04 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.261)."
+  },
+  {
+   "idx": 1,
+   "title": "Kilo Code 7.5.11 explains worktrees and parallel agents in place",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Kilo Code 7.5.11 adds an inline Agent Manager introduction that covers worktrees, parallel agents, pull request status and conflict resolution. Source: [Kilo Code release, 04 Sep](https://github.com/Kilo-Org/kilocode/releases/tag/v7.5.11)."
+  }
+ ]
+}

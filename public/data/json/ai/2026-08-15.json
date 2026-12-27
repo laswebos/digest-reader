@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-08-15",
+ "title": "AI coding digest — 15 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-15&topic=ai",
+ "source": "/data/ai/2026-08-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Small models do the routing between specialised retrieval agents",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The approach trains a small model in stages, then with reinforcement learning, to send each query to the retrieval agent that answers it best. Source: [arXiv, 15 Aug](https://arxiv.org/abs/2608.13780)."
+  }
+ ]
+}

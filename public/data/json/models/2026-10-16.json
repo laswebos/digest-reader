@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-10-16",
+ "title": "AI models and offers digest — 16 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-16&topic=models",
+ "source": "/data/models/2026-10-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Free models and free tiers > Creating a voice from a prompt is free on the OpenAI API",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Prompt-to-voice opened to all API customers. Making the voice from a text prompt costs nothing; speaking with it is billed as a normal GPT-Live session. Source: [LimitWatch, 16 Oct](https://ailimitwatch.com/entries/2026-10-16-openai-openai-api-prompt-to-voice/)."
+  }
+ ]
+}

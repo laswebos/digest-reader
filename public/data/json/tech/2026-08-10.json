@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-08-10",
+ "title": "Tech news digest — 10 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-10&topic=tech",
+ "source": "/data/tech/2026-08-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Muse Glimmer: 30B-parameter model optimized for always-on local agent workflows",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Muse Glimmer is a 30-billion-parameter open agentic model from Meta Superintelligence Labs, optimized for always-on local workflows on consumer hardware. Source: [Meta AI Research, 10 Aug](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model)."
+  },
+  {
+   "idx": 1,
+   "title": "Learning more about Claude's mathematical capabilities",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "An unreleased Claude model improved the lower bound for the fraction of zeroes of the Riemann zeta function that satisfy the hypothesis, raising it from 41.6% to 67.2%. Source: [Anthropic, 10 Aug](https://www.anthropic.com/research/riemann-zeta)."
+  },
+  {
+   "idx": 2,
+   "title": "Amazon backs power plant that may become top source of US climate pollution",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Amazon announces first off-the-grid data center in race to reap AI profits. Source: [Ars Technica, 10 Aug](https://arstechnica.com/tech-policy/2026/08/amazon-funds-biggest-gas-power-plant-in-us-despite-climate-pledge/)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-09-07",
+ "title": "Algo trading digest — 07 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-07&topic=algo",
+ "source": "/data/algo/2026-09-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Regimes in the order flow",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper identifies structural breaks between stable and unstable order-flow regimes and argues they can be detected in real time. Source: [arXiv, 7 Sep](https://arxiv.org/abs/2609.07989)."
+  },
+  {
+   "idx": 1,
+   "title": "Code and libraries for algo trading > CCXT v4.5.78",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "CCXT released version 4.5.78 of its exchange library. Source: [GitHub, 7 Sep](https://github.com/ccxt/ccxt/releases/tag/v4.5.78)."
+  },
+  {
+   "idx": 2,
+   "title": "Open-source crypto algo projects > CCXT MCP v0.1.3",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The MCP server for CCXT was updated with new tools for AI-driven market data and trading. Source: [GitHub, 7 Sep](https://github.com/ccxt/ccxt/releases/tag/ccxt-mcp-v0.1.3)."
+  }
+ ]
+}

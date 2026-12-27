@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-09-14",
+ "title": "Algo trading digest — 14 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-14&topic=algo",
+ "source": "/data/algo/2026-09-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > Gate design and stage-dependent incentives in retail prop-trading evaluations",
+   "section": "Industry and regulation",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper models retail proprietary-trading firms as selling a two-stage product, a paid evaluation and a funded account, and examines how gate design shapes trader incentives and pass rates. Source: [arXiv, 14 Sep](https://arxiv.org/abs/2609.14859)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Strategic index reconstitution: a differential game with mean-field dynamics",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A continuous-time multi-asset game studies how opportunistic traders with different information position around index reconstitution. Source: [arXiv, 14 Sep](https://arxiv.org/abs/2609.15901)."
+  }
+ ]
+}

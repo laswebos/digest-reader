@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-07-17",
+ "title": "Algo trading digest — 17 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-17&topic=algo",
+ "source": "/data/algo/2026-07-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Evaluating large language models for technical market analysis",
+   "section": "Research and strategy ideas",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper benchmarks large language models on technical market analysis tasks. Source: [arXiv, 16 Jul](https://arxiv.org/abs/2607.15414v1)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-10-13",
+ "title": "Algo trading digest — 13 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-13&topic=algo",
+ "source": "/data/algo/2026-10-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > A German retail venue lost trading for two and a half hours",
+   "section": "Industry and regulation",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "Scalable Capital's European Investor Exchange was unavailable from 05:58 to 08:27 UTC on 13 October because of technical problems. Orders on that venue could not be created, cancelled or executed; its other venues were not affected. Source: [Scalable Capital status, 13 Oct](https://losclouds.com/status/scalablecapital/incidents/6217). Why it matters: retail order flow routes to several venues, and one failure delays only part of it."
+  }
+ ]
+}

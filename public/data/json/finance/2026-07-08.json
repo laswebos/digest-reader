@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-07-08",
+ "title": "Finance digest — 08 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-08&topic=finance",
+ "source": "/data/finance/2026-07-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Apple signs a $30B+ chip deal with Broadcom",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Apple reached a deal with Broadcom worth more than $30 billion to make more than 15 billion chips in the US over five years. Source: [Wall Street Journal, 08 Jul (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Ftech%2Fapple-to-spend-30-billion-on-u-s-made-chips-from-broadcom-aaf23490)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Nvidia loses about $1T in market value in under two months",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Nvidia lost roughly $1 trillion in market value in less than two months, dropping 16% from its May all-time high and trading at 18 times forward earnings. Source: [Bloomberg, 08 Jul](https://www.bloomberg.com/news/articles/2026-07-08/nvidia-s-1-trillion-slide-sends-valuation-to-pre-ai-boom-levels)."
+  },
+  {
+   "idx": 2,
+   "title": "World > South Korea's Kospi falls more than 20% from its record",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "South Korea's Kospi index fell more than 20% from its June record, dropping over 5% on Wednesday as Samsung and SK Hynix both dropped 5% or more. Source: [Financial Times, 08 Jul](https://www.ft.com/content/2cb790fc-016b-4b15-a9d8-5b6057592e1a)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-10-28",
+ "title": "AI models and offers digest — 28 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-28&topic=models",
+ "source": "/data/models/2026-10-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Google releases Gemini 4 Carbon",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google published Gemini 4 Carbon on its models blog on 28 October, five weeks after Gemini 4 Argon. Source: [Google, 28 Oct](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/)."
+  },
+  {
+   "idx": 1,
+   "title": "Credits, trials, student and startup programs > ChatGPT Pro and Business subscribers can claim up to $500 of API credit a month",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "An eligible subscriber links an API organization they own and claims the monthly credit from ChatGPT or the API Platform. Source: [LimitWatch, 28 Oct](https://ailimitwatch.com/entries/2026-10-28-openai-chatgpt-pro-business-api-credits/). Why it matters: a ChatGPT subscription now covers part of the API bill as well."
+  }
+ ]
+}

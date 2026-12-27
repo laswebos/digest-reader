@@ -1,0 +1,49 @@
+{
+ "topic": "launches",
+ "date": "2026-08-29",
+ "title": "Startups and product launches digest — 29 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-29&topic=launches",
+ "source": "/data/launches/2026-08-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "PaymentKit keeps billing running when a processor stops",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "The billing product is built to survive a payment processor shutdown and won 24 August with 431 upvotes. Source: [Product Hunt, 24 Aug](https://www.producthunt.com/posts/paymentkit)."
+  },
+  {
+   "idx": 1,
+   "title": "akta.pro sells private company data as an API for agents",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The API provides private company data and signals for agent workloads and took 407 upvotes on 25 August. Source: [Product Hunt, 25 Aug](https://www.producthunt.com/posts/akta-pro)."
+  },
+  {
+   "idx": 2,
+   "title": "x1 builds iPhone apps from an idea to the App Store",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "The no-code builder was the top launch on 26 August with 467 upvotes. Source: [Product Hunt, 26 Aug](https://www.producthunt.com/posts/x1-2)."
+  },
+  {
+   "idx": 3,
+   "title": "PageIndex answers questions across long professional documents",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Every answer carries a citation that jumps to the highlighted source line. It won 28 August with 342 upvotes. Source: [Product Hunt, 28 Aug](https://www.producthunt.com/posts/pageindex-9)."
+  }
+ ]
+}

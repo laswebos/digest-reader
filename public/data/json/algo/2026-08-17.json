@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-08-17",
+ "title": "Algo trading digest — 17 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-17&topic=algo",
+ "source": "/data/algo/2026-08-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Market-by-price data cannot tell you your place in the queue",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper derives constant-memory sharp bounds on the volume that can sit ahead of a limit order under FIFO when order identities are hidden. On five Nasdaq stocks all 110,755 realised outcomes fall inside the set and 97.03% of ten-second outcomes are point identified; touch replay is wrong on 11.33% of cases. Source: [SSRN 7299999, 17 Aug](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7299999)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Overnight and extended-hours orders suffer trade-throughs at every broker",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors placed about 32,000 marketable orders across three brokers in sessions where the order protection rule does not apply. Average price dis-improvement appeared at every broker, concentrated off-exchange, and worsened when one broker moved its routing there. Source: [SSRN 7301379, 17 Aug](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7301379)."
+  }
+ ]
+}

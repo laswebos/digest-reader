@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-09-03",
+ "title": "AI coding digest — 03 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-03&topic=ai",
+ "source": "/data/ai/2026-09-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.260 adds a live /diff panel and prompt-cache diagnosis",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.260 opens a diff panel beside the conversation in fullscreen mode and shows uncommitted changes as Claude edits, toggled with /diff. It also prints a likely cause of prompt-cache misses, such as changed tool definitions or an idle past the TTL, in /cost and the status line. Source: [Claude Code release, 03 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.260)."
+  },
+  {
+   "idx": 1,
+   "title": "Cline's shared Hub discovers Agent Plugins from a user folder",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Cline Desktop 0.0.23 has the shared Hub discover and run Agent Plugins under ~/.agents/plugins. Each package is validated from plugin.json, its Agent Skills become available, and its stdio, Streamable HTTP or SSE MCP servers start automatically. Source: [Cline release, 03 Sep](https://github.com/cline/cline/releases/tag/desktop-v0.0.23)."
+  }
+ ]
+}

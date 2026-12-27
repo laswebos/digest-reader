@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-09-08",
+ "title": "Algo trading digest — 08 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-08&topic=algo",
+ "source": "/data/algo/2026-09-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > The double-edged sword of short-selling bans",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A theoretical model endogenises a regulator's decision to ban short selling to prevent large price drops and shows the conditions under which the ban hurts liquidity and price discovery. Source: [arXiv, 8 Sep](https://arxiv.org/abs/2609.08881)."
+  }
+ ]
+}

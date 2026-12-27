@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-08-20",
+ "title": "AI coding digest — 20 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-20&topic=ai",
+ "source": "/data/ai/2026-08-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex CLI 0.149.0 adds an agents dashboard and a queue command",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "An interactive codex agents dashboard lists, starts, opens, renames and stops tasks, and the new codex queue command sends a message to an existing local or remote session. codex doctor now diagnoses endpoint protection, proxy and network failures and update connectivity. Source: [Codex Releases, 20 Aug](https://x.com/CodexReleases/status/2090546926156431744)."
+  }
+ ]
+}

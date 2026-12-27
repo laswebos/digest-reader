@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-07-27",
+ "title": "AI coding digest — 27 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-27&topic=ai",
+ "source": "/data/ai/2026-07-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "METR tracks when an AI coding agent costs more than a human",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "METR introduced a metric to calculate when an AI agent becomes more expensive than the human it replaces. Source: [The Decoder, 27 Jul](https://the-decoder.com/metr-introduces-a-new-metric-to-calculate-exactly-when-ai-agents-become-more-expensive-than-humans/)."
+  }
+ ]
+}

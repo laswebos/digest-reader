@@ -1,0 +1,59 @@
+{
+ "topic": "launches",
+ "date": "2026-07-18",
+ "title": "Startups and product launches digest — 18 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-18&topic=launches",
+ "source": "/data/launches/2026-07-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "IKEA Complexity Index ranks about 20,000 IKEA products by build effort",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "The site ranks roughly 20,000 IKEA products by build complexity, defined as steps times total parts, and adds an estimated build time and the average ease-of-assembly rating left by ikea.com reviewers. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=48955042). Maker: [ikea.greg.technology/](https://ikea.greg.technology/). Source: [Hacker News, 18 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 1,
+   "title": "Q3Edit edits and plays Quake 3 maps in the browser",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Q3Edit is a browser-based Quake 3 level editor with a Radiant-style layout, brush and patch editing, CSG, terrain sculpting and entity editing. It opens and saves .map files and plays the maps you build directly in the browser. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=48958854). Maker: [q3edit.com](https://q3edit.com). Source: [Hacker News, 18 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 2,
+   "title": "IMAXxing alerts you when good seats open for 70mm The Odyssey shows",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "IMAXxing watches US 70mm IMAX seat maps and sends alerts when good seats for The Odyssey open up. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=48960551). Maker: [imaxxing.io/](https://imaxxing.io/). Source: [Hacker News, 18 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 3,
+   "title": "Workaround unstars GitHub repositories in bulk with AI filters",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Workaround is a web app that unstars GitHub repositories in bulk, with AI filters and AI-assisted discovery and starring. Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=48956548). Maker: [workaround.run/](https://workaround.run/). Source: [Hacker News, 18 Jul](https://news.ycombinator.com/item)."
+  },
+  {
+   "idx": 4,
+   "title": "Signal in the Dark simulates finding someone by light",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "A 3D simulator in Three.js tests a simple question: when finding someone in the dark, is it more effective to shine the light on yourself or on them? Launch: [Show HN on Hacker News](https://news.ycombinator.com/item?id=48955740). Maker: [github.com/skorotkiewicz/signal-in-the-dark](https://github.com/skorotkiewicz/signal-in-the-dark). Source: [Hacker News, 18 Jul](https://news.ycombinator.com/item)."
+  }
+ ]
+}

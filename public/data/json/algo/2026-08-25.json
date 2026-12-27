@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-08-25",
+ "title": "Algo trading digest — 25 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-25&topic=algo",
+ "source": "/data/algo/2026-08-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Forecasting Economically Significant Bitcoin Moves: A Multi-Scale TCN with Profit-Optimized Thresholds",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Bitcoin's future fluctuations are a substantial concern for investments and risk management. Source: [arXiv, 25 Aug](https://arxiv.org/abs/2608.26174)."
+  },
+  {
+   "idx": 1,
+   "title": "Harvesting the Volatility Risk Premium: A Learning-to-Rank Approach",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "This paper develops the first end-to-end application of cross-sectional learning-to-rank to the S&P 500 weekly options (SPXW) zero-day-to-expiration surface, integrated with margin-aware position sizing, an abstention rule driven by model. Source: [arXiv, 25 Aug](https://arxiv.org/abs/2608.24786)."
+  },
+  {
+   "idx": 2,
+   "title": "Lead-Lag Relationships in Financial Markets: A Comparison of Multiple Clustering Algorithms",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Lead-lag relationships are widely used in financial time series, and many clustering algorithms based on them have been developed. Source: [arXiv, 25 Aug](https://arxiv.org/abs/2608.24703)."
+  }
+ ]
+}

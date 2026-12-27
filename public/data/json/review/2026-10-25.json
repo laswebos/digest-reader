@@ -1,0 +1,81 @@
+{
+ "topic": "review",
+ "date": "2026-10-25",
+ "title": "Week in review — 25 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-25&topic=review",
+ "source": "/data/review/2026-10-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AI coding",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Attackers broke into OpenCode Console and ran up charges on users' AI accounts. Cursor made its Agent SDK generally available, Gemini CLI 0.65.0 enforced read-only settings in untrusted folders, and Anthropic donated Agent Skills to the Agentic AI Foundation. Codex 0.164.0 added saved prompts in ten slots and Claude Code's Monitor tool reached Bedrock, Vertex and Foundry. Sources: [TechCrunch, 19 Oct](https://techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts), [Cursor, 20 Oct](https://cursor.com/blog/agent-sdk), [Gemini CLI release, 21 Oct](https://github.com/google-gemini/gemini-cli/releases/tag/v0.65.0), [Anthropic, 22 Oct](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation), [Codex release, 23 Oct](https://github.com/openai/codex/releases/tag/rust-v0.164.0)."
+  },
+  {
+   "idx": 1,
+   "title": "Models",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "MiniMax M3.1 Flash ran free on AI Gateway until 22 October, and a 12-hour prompt cache arrived on the OpenAI API at 2.5 times the write price. Baseten's Mammoth-1 and Elephant-1 were free on AI Gateway for a week, Mistral published Voxtral 3, and Moonshot shipped Kimi K3.1 Pro with a 1M-token context. Sources: [Vercel, 19 Oct](https://vercel.com/changelog/minimax-m3-1-flash-now-available-on-ai-gateway-for-free), [LimitWatch, 20 Oct](https://ailimitwatch.com/entries/2026-10-20-openai-openai-api-prompt-caching/), [Mistral, 22 Oct](https://mistral.ai/news/voxtral-3/), [Kimi, 24 Oct](https://www.kimi.com/blog/kimi-k3-1-pro)."
+  },
+  {
+   "idx": 2,
+   "title": "Tech",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Anthropic's draft results showed an $80.7bn net loss for the first half, and the Nasdaq fell more than 2% as AI spending worries hit chip stocks. OpenAI worked on a $30bn raise at a $1.25tn valuation, then said it would no longer train its models on the live internet. Sources: [Reuters, 20 Oct](https://www.reuters.com/business/anthropic-recorded-net-loss-over-80-billion-first-half-this-year-wsj-reports-2026-10-20), [CNBC, 21 Oct](https://www.cnbc.com/2026/10/21/stock-market-today-live-updates.html), [TechCrunch, 22 Oct](https://techcrunch.com/2026/10/22/openai-working-on-new-30b-raise-at-1-25t-valuation-ahead-of-ipo/), [TechCrunch, 23 Oct](https://techcrunch.com/2026/10/23/openai-says-it-will-no-longer-train-its-ai-models-on-the-live-internet-citing-significant-risks)."
+  },
+  {
+   "idx": 3,
+   "title": "Finance",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Tech stocks rebounded after Friday's selloff, then the Nasdaq dropped more than 2% on AI spending fears and dearer oil. Oil retreated from a six-month high, Brent settled near $117 the next day, and the 10-year Treasury yield climbed back to 5.00%. Sources: [WSJ, 19 Oct](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Flivecoverage%2Fstock-market-today-dow-sp-500-nasdaq-10-19-2026), [Euronext, 20 Oct](https://live.euronext.com/en/financial-news/trading-day-oil-reversal-lifts-spirits), [Bloomberg, 22 Oct](https://www.bloomberg.com/news/articles/2026-10-22/stock-market-today-dow-s-p-live-updates), [Goodman Macro, 23 Oct](https://www.goodman-macro.com/en/articles/20261024-main)."
+  },
+  {
+   "idx": 4,
+   "title": "Investments",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Walleye hired Balyasny's Jordan Tanner and Millennium's Anna Dev, and the SEC and France's AMF signed a supervisory memorandum. Redemption notices fell to 1.62% of assets for October from 2.02% in September. HFR put industry capital at a record $5.64tn after $34.5bn of net inflows, while Arini's credit fund lost 6.9% in the first half of October. All three Goldman strategies lost more than 1% on 22 October, a first since the pandemic. Sources: [Hedgeweek, 19 Oct](https://hedgeweek.com/news/walleye-capital-expands-equities-team-with-hires-from-balyasny-millennium), [SEC, 20 Oct](https://www.sec.gov/newsroom/press-releases/2026-108-sec-amf-announce-supervisory-mou-enhance-cooperation-investment-advisers-investment-service), [Business Wire, 21 Oct](https://www.businesswire.com/news/home/20261021210428/en/SSC-GlobeOp-Forward-Redemption-Indicator-October-Notifications-1.62), [HFR, 22 Oct](https://www.hfr.com/media/market-commentary/hedge-fund-industry-assets-hold-at-record-level-through-rates-tech-volatility), [Reuters, 23 Oct](https://www.reuters.com/markets/wealth/hedge-fund-returns-worsen-this-week-tech-selloff-deepens-2026-10-23)."
+  },
+  {
+   "idx": 5,
+   "title": "Crypto",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "FINMA approved Switzerland's first spot bitcoin fund for retail investors, and Solana switched on Alpenglow at epoch 1064, cutting finality from about 12.8 seconds to roughly 150 milliseconds. The OCC finalised its GENIUS Act stablecoin rules for 18 January 2027. $635.49m left bitcoin funds on 22 October, bitcoin fell under $80,000 on Middle East reports, and Bybit won a full VARA licence for spot trading in Dubai. Sources: [crypto.news, 20 Oct](https://crypto.news/switzerland-finma-retail-bitcoin-etf), [crypto.news, 21 Oct](https://crypto.news/solana-quantumglow-alpenglow-post-quantum-consensus/), [crypto.news, 21 Oct](https://crypto.news/genius-act-rules-finalized-by-occ-ahead-of-january-deadline/), [crypto.news, 24 Oct](https://crypto.news/crypto-rules-bitcoin-solana-weekly-recap), [Caleb & Brown, 26 Oct](https://calebandbrown.com/blog/weekly-rollup-october-26-2026), [Cointelegraph, 23 Oct](https://cointelegraph.com/news/bybit-first-full-dubai-spot-trading-license)."
+  },
+  {
+   "idx": 6,
+   "title": "Algo",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Two papers followed trading agents: one kept 97.5% of gross loss within declared stops, the other found that keeping news in reinforcement learning turned an 18.3% return into −2.7%. A Mamba-3 model learned order-flow imbalance from the message stream at an R² of about 0.59. CIX delayed order acknowledgements for an hour on anomalous message traffic, and copying skilled institutions' executions gave Sharpe ratios of 16 to 63. Sources: [arXiv 2610.26324, 19 Oct](https://arxiv.org/abs/2610.26324), [arXiv 2610.10407, 07 Oct](https://arxiv.org/abs/2610.10407), [arXiv 2610.28753, 20 Oct](https://arxiv.org/abs/2610.28753), [CIX, 22 Oct](https://www.thecix.ca/trading-notices/cix-trading-resolved-order-timeout-market-data-impacts), [arXiv 2610.31141, 22 Oct](https://arxiv.org/abs/2610.31141)."
+  },
+  {
+   "idx": 7,
+   "title": "Hardware",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Google Health 5.11 brought wider automatic activity tracking to the Fitbit Air and took the app to version 5.11 with Health Guardian. Synology put DSM 7.4.1 Update 1 online with security fixes only. Sources: [9to5Google, 23 Oct](https://9to5google.com/2026/10/23/google-health-5-11-release-notes), [Cachem, 24 Oct](https://www.cachem.fr/synology-dsm-7-4-1-update-1)."
+  },
+  {
+   "idx": 8,
+   "title": "HT",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The Ministry of Finance eased e-invoicing duties on 19 October, and Binance capped monthly transaction-history downloads at 100 from 20 October. Bybit added four referral endpoints and WordPress 7.2 reached Beta 1, Bybit's Dubai entity held a VASP licence, and Binance doubled the trailing-stop callback range to 20. Sources: [Ministry of Finance, 19 Oct](https://mof.gov.ae/en/news/ministry-of-finance-amends-electronic-invoicing-regulations-to-ease-the-burden-on-businesses), [Binance change log, 20 and 23 Oct](https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log), [Bybit changelog, 20 Oct](https://github.com/bybit-exchange/docs/blob/master/docs/changelog/v5.mdx), [Bybit, 21 Oct](https://www.bybit.com/press/post/bybit-secures-vara-licence-for-exchange-services-in-dubai-bb294dd6a0a381467c8)."
+  }
+ ]
+}

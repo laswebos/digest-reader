@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-09-15",
+ "title": "Tech news digest — 15 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-15&topic=tech",
+ "source": "/data/tech/2026-09-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Meta plans MTIA 450 chips in 2027 and a broader MTIA 500 rollout",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Meta said it plans to deploy its third-generation MTIA 450 custom AI chip in data centres in the first half of 2027, followed by a broad rollout of the MTIA 500 by the end of 2027. Source: [Bloomberg, 15 Sep](https://www.bloomberg.com/news/articles/2026-09-15/meta-touts-the-cost-saving-benefits-of-latest-in-house-ai-chips)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenAI backs a House plan for outside AI safety evaluators",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "OpenAI backed a provision of the bipartisan FRONTIER Act in the US House that would require AI companies to embed external evaluators to check model safety. Source: [Politico, 15 Sep](https://www.politico.com/news/2026/09/15/openai-backs-bipartisan-house-plan-for-third-party-safety-assessments-01076588)."
+  },
+  {
+   "idx": 2,
+   "title": "Profound raises $180m at a $1.8bn valuation for AI search marketing",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "AI marketing startup Profound raised a $180m Series D led by Sequoia and Kleiner Perkins at a $1.8bn valuation, bringing total funding above $335m. Source: [Bloomberg, 15 Sep](https://www.bloomberg.com/news/articles/2026-09-15/profound-hits-1-8-billion-value-to-boost-brands-in-ai-search)."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-21",
+ "title": "Crypto digest — 21 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-21&topic=crypto",
+ "source": "/data/crypto/2026-09-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin Core 32 enters final testing ahead of 10 October release",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Bitcoin Core 32 moved into final testing with a full release set for 10 October. Source: [crypto.news, 21 Sep](https://crypto.news/bitcoin-core-32-enters-final-testing-ahead-of-release/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > North Korean fake recruiters infect 30,000 devices and steal $10.7m",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "A North Korean campaign that posed as recruiters infected about 30,000 devices and stole $10.7m in crypto. Source: [Cointelegraph, 21 Sep](https://cointelegraph.com/news/north-korean-fake-recruiters-infect-30k-devices-steal-107m-in-crypto)."
+  },
+  {
+   "idx": 2,
+   "title": "World > ECB deploys Pontes to settle tokenized assets in central-bank money",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "The European Central Bank deployed its Pontes platform to settle wholesale tokenized assets in central-bank money. Source: [CoinDesk, 21 Sep](https://www.coindesk.com/business/2026/09/21/ecb-deploys-pontes-platform-to-settle-wholesale-tokenized-assets-in-central-bank-money)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > Saudi Arabia exits China-backed mBridge CBDC project",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Saudi Arabia left the mBridge cross-border CBDC project led by China's central bank and the BIS, the Financial Times reported. Source: [Cointelegraph, 21 Sep](https://cointelegraph.com/news/saudi-arabia-exits-china-backed-mbridge-cbdc-project-ft)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-09-09",
+ "title": "AI coding digest — 09 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-09&topic=ai",
+ "source": "/data/ai/2026-09-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.267 caps thinking effort on every provider",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.267 adds a maxEffortLevel setting, at top level or per model, that caps the effort level on Anthropic, Bedrock, Vertex and Foundry while users can still pick a lower level. It also adds --system-prompt-snapshot off to render the system prompt fresh on every request. Source: [Claude Code release, 09 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.267)."
+  },
+  {
+   "idx": 1,
+   "title": "Codex CLI 0.154.0 puts GPT-6 Astra in the model picker",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Codex CLI 0.154.0 adds GPT-6 Astra to the model picker and the Bedrock catalog, with migration guidance for older models. The same version adds an experimental option to start new sessions in an isolated worktree and lets users answer questions while Codex keeps working. Source: [Codex release, 09 Sep](https://github.com/openai/codex/releases/tag/rust-v0.154.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Cline Desktop 0.0.24 fixes doubled chat text and dropped messages",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Cline Desktop 0.0.24 fixes a live chat stream that doubled text and dropped messages mid-turn. The sidecar had two Hub sockets that both received a session's events, and a session streaming without a client proxy could deliver its history twice. Source: [Cline release, 09 Sep](https://github.com/cline/cline/releases/tag/desktop-v0.0.24)."
+  }
+ ]
+}

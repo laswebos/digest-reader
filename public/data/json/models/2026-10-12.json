@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-10-12",
+ "title": "AI models and offers digest — 12 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-12&topic=models",
+ "source": "/data/models/2026-10-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Meta opens its Muse line with Muse Wonder at $4 in and $20 out",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Muse Wonder is the first model on the Meta Model API, billed at $4 input and $20 output per million tokens, and it is also in Muse Code. A second model, Muse Wonder Full, is for Muse Code subscribers only. Source: [Meta, 12 Oct](https://research.meta.ai/blog/muse-wonder). Why it matters: a new flagship vendor enters with API prices above the current mid-tier."
+  }
+ ]
+}

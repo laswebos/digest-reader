@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-07-17",
+ "title": "Tech news digest — 17 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-17&topic=tech",
+ "source": "/data/tech/2026-07-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "An AWS pricing bug billed some users as much as $1.5T",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Amazon apologised after some AWS users saw bills as high as $1.5 trillion because of an issue with unit pricing in its billing system. Source: [The Guardian, 17 Jul](https://www.theguardian.com/technology/2026/jul/17/amazon-web-services-customers-trillion-dollar-bills-global-glitch)."
+  },
+  {
+   "idx": 1,
+   "title": "Chip and storage stocks fall sharply in the US",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "US shares of chip, memory and storage makers fell sharply, with SanDisk down 12.63%, Seagate 10% and Western Digital also lower. Source: [Financial Times, 17 Jul](https://www.ft.com/content/c92a5a36-55a0-4d04-b84c-d1705976987b)."
+  },
+  {
+   "idx": 2,
+   "title": "San Francisco tells Apple and Google to remove 13 deepfake apps",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "San Francisco sent legal notices to Apple and Google demanding they remove 13 AI apps used to make deepfake nude images. Source: [Wired, 17 Jul](https://www.wired.com/story/san-francisco-demands-apple-and-google-delete-ai-nudify-apps-from-app-stores/)."
+  }
+ ]
+}

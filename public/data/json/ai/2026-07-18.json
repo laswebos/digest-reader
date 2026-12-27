@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-07-18",
+ "title": "AI coding digest — 18 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-18&topic=ai",
+ "source": "/data/ai/2026-07-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex CLI 0.144.6 corrects GPT-5.6 context windows to 272,000 tokens",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The release refreshes bundled instructions for GPT-5.6 Sol, Terra and Luna and corrects their listed context window to 272,000 tokens. Source: [Codex release, 18 Jul](https://github.com/openai/codex/releases/tag/rust-v0.144.6)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.214 fixes single-segment directory allow rules",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "A rule such as Edit(src/**) no longer auto-approves writes to nested directories elsewhere in the tree. Source: [Claude Code release, 18 Jul](https://github.com/anthropics/claude-code/releases/tag/v2.1.214)."
+  }
+ ]
+}

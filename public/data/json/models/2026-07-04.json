@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-07-04",
+ "title": "AI models and offers digest — 04 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-04&topic=models",
+ "source": "/data/models/2026-07-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Open and uncensored models, third-party gateways > Mistral releases Leanstral 1.5, an open model for formal math",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The open-source Leanstral 1.5 scores well on formal math benchmarks and found real bugs in code, according to Mistral. Source: [The Decoder, 04 Jul](https://the-decoder.com/mistrals-open-source-leanstral-1-5-aces-formal-math-benchmarks-and-catches-real-bugs-in-code/)."
+  }
+ ]
+}

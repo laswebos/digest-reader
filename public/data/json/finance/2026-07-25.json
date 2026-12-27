@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-07-25",
+ "title": "Finance digest — 25 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-25&topic=finance",
+ "source": "/data/finance/2026-07-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > China fines Trip.com about $770M for abusing market power",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "China's market regulator said it fined and confiscated about $770 million from Trip.com for abusing its dominant position in online hotels. Source: [Reuters, 25 Jul](https://www.reuters.com/world/asia-pacific/china-fines-tripcom-770-million-over-online-hotel-booking-monopoly-2026-07-25/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > US tech job cuts reach about 140,000 this year",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The Financial Times reported that US tech companies have cut about 140,000 jobs so far in 2026, more than a third of all announced US layoffs. Source: [Financial Times, 25 Jul](https://www.ft.com/content/96a33881-27fd-42cf-8cff-4cbc87fc835f)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Meshy raises about $400M for AI 3D asset generation",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Meshy, whose AI tools generate 3D assets from text and image prompts, raised about $400 million in a Series C. Source: [Tech Funding News, 25 Jul](https://techfundingnews.com/from-mit-research-to-1-5b-unicorn-ethan-hus-meshy-raises-400m-for-ai-powered-3d-creation/)."
+  }
+ ]
+}

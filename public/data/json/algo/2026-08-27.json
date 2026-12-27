@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-08-27",
+ "title": "Algo trading digest — 27 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-27&topic=algo",
+ "source": "/data/algo/2026-08-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Tabular Deep Learning for Algorithmic Trading: Cross-Regime Bayesian Optimisation for Equity Signal Generation",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Algorithmic trading now represents a market exceeding $20 billion, where even marginal gains in signal robustness can translate into economically significant returns. Source: [arXiv, 27 Aug](https://arxiv.org/abs/2608.27076)."
+  },
+  {
+   "idx": 1,
+   "title": "A Temporal Multiplex Graph Neural Network for Systemic Risk Transmission in Global Banking",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "This paper develops a unified framework for assessing systemic risk and identifying contagion channels in the global banking system using a Temporal Heterogeneous Multiplex Graph Neural Network. Source: [arXiv, 27 Aug](https://arxiv.org/abs/2608.27295)."
+  },
+  {
+   "idx": 2,
+   "title": "Pricing and Calibration of Bitcoin Inverse Options via the Rough Bergomi Model",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Bitcoin inverse options, traded on the Deribit exchange and settled in the underlying cryptocurrency rather than in fiat currency, combine extreme and genuinely rough volatility dynamics with a non-linear, currency-dependent. Source: [arXiv, 27 Aug](https://arxiv.org/abs/2608.27575)."
+  }
+ ]
+}

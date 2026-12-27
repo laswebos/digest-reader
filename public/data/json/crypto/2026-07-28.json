@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-07-28",
+ "title": "Crypto digest — 28 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-28&topic=crypto",
+ "source": "/data/crypto/2026-07-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > TradFi perpetuals double to $2B on crypto exchanges",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "CryptoQuant reported that trading in traditional-asset perpetuals on crypto exchanges doubled to about $2 billion. Source: [crypto.news, 28 Jul](https://crypto.news/tradfi-perpetuals-2b-on-crypto-exchanges-cryptoquant/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > JPMorgan and three US banks build shared deposit tokens",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "JPMorgan and three other large US banks are developing shared deposit tokens to compete with stablecoins. Source: [crypto.news, 28 Jul](https://crypto.news/jpmorgan-us-banks-stablecoins-shared-deposit-tokens/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > CLARITY Act odds fall to 34% as the Senate delays a vote",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Prediction market odds on the CLARITY Act passing fell to 34% as the US Senate delayed its vote. Source: [crypto.news, 28 Jul](https://crypto.news/clarity-act-odds-fall-to-34-as-senate-delays-vote/)."
+  }
+ ]
+}

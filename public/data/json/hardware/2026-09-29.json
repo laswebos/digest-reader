@@ -1,0 +1,39 @@
+{
+ "topic": "hardware",
+ "date": "2026-09-29",
+ "title": "My hardware digest — 29 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-29&topic=hardware",
+ "source": "/data/hardware/2026-09-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > techo5 shows update progress while it installs",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "A setup-page change shows the progress of an update while it installs. A related change lets the voice assistant accept a chat-model address without a /v1 suffix. Source: [techo5, 29 Sep](https://github.com/HuskerMinion/techo5/commit/7ef38f6017b13a11cdc072cd40516f7bf5e87e45)."
+  },
+  {
+   "idx": 1,
+   "title": "Xpenology > tinycore-redpill v1.4.4.8 adds optional ACPI fan sensor support",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The release adds a relaxed ACPI resource check for fan sensors under Additional Functions, expands model choices and simplifies build options. Source: [PeterSuh-Q3, 29 Sep](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.4.8)."
+  },
+  {
+   "idx": 2,
+   "title": "Fitbit Air > Google confirms a 30-day extension for the Fitbit Web API",
+   "section": "Fitbit Air",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Google confirmed the legacy Fitbit Web API stays reachable from 30 September to 30 October 2026, moves to unsupported status on 30 September, and shuts down on 30 October. Demo accounts for research studies keep working through 31 December. Source: [Google Health Community, 29 Sep](https://support.google.com/googlehealth/thread/470464840/one-time-30-day-extension-for-fitbit-web-api-shutdown-and-demo-account-lifetime-adjustments)."
+  }
+ ]
+}

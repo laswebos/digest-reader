@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-07-19",
+ "title": "AI coding digest — 19 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-19&topic=ai",
+ "source": "/data/ai/2026-07-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code stops running /verify and /code-review on its own",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Version 2.1.215 makes Claude wait for the user to call /verify or /code-review instead of starting them automatically. Source: [Claude Code release, 19 Jul](https://github.com/anthropics/claude-code/releases/tag/v2.1.215)."
+  }
+ ]
+}

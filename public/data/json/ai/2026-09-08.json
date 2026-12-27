@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-09-08",
+ "title": "AI coding digest — 08 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-08&topic=ai",
+ "source": "/data/ai/2026-09-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.265 adds gateway user telemetry and plugin folders",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.265 sends user.email and user.groups in telemetry from Claude Desktop and Cowork through a Claude apps gateway, matching terminal sessions, and lets --plugin-dir point at a folder of plugins. Version 2.1.266 fixes a 2.1.265 regression that made CLAUDE_CODE_USE_GATEWAY force a cloud-gateway sign-in on proxy setups. Source: [Claude Code release, 08 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.265)."
+  },
+  {
+   "idx": 1,
+   "title": "Gemini CLI 0.59.0 blocks SSRF in MCP OAuth discovery",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Gemini CLI 0.59.0 prevents server-side request forgery in MCP OAuth metadata discovery and authentication. It also keeps explicit versioned Flash model IDs. Source: [Gemini CLI release, 08 Sep](https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0)."
+  }
+ ]
+}

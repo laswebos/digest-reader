@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-10-17",
+ "title": "AI models and offers digest — 17 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-17&topic=models",
+ "source": "/data/models/2026-10-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > DeepSeek re-post-trains V4.1 Flash as the 1017 checkpoint",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The new checkpoint is live on the web, the app and the API, is billed at the Flash price and comes with open weights. Source: [DeepSeek, 17 Oct](https://api-docs.deepseek.com/news/news261017)."
+  },
+  {
+   "idx": 1,
+   "title": "Free models and free tiers > DeepSeek makes its new Search and Fetch API free for two weeks",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "DeepSeek added pricing for web search and fetch, and made both free in DeepSeek Harness, Claude Code and Codex for a limited time. The company said billing starts on 1 November. Source: [Free LLM Intel, 17 Oct](https://free-llm-intel.aishort.top/vendors/deepseek/)."
+  },
+  {
+   "idx": 2,
+   "title": "Ending soon > Muse Glimmer 30B free fine-tuning is extended to 30 November",
+   "section": "Ending soon",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "Fireworks moved the end date of the no-card Muse Glimmer 30B SFT offer from 31 October to 30 November. Source: [Free LLM Intel, 17 Oct](https://free-llm-intel.aishort.top/vendors/fireworks_ai/)."
+  }
+ ]
+}

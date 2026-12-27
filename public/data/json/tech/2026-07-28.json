@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-07-28",
+ "title": "Tech news digest — 28 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-28&topic=tech",
+ "source": "/data/tech/2026-07-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "FCC bans imports of Chinese humanoid robots and power inverters",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The FCC banned importing Chinese humanoid robots and power inverters, citing national security and protection of the US AI buildout. Source: [Reuters, 28 Jul](https://www.reuters.com/world/trump-administration-ban-new-chinese-robots-inverters-protecting-us-ai-buildout-2026-07-28/)."
+  },
+  {
+   "idx": 1,
+   "title": "MCP moves to a fully stateless architecture",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The Agentic AI Foundation updated the Model Context Protocol with a fully stateless architecture, a hardened authentication model and a formal spec. Source: [VentureBeat, 28 Jul](https://venturebeat.com/infrastructure/mcp-just-got-its-biggest-update-ever-heres-what-changes-for-ai-agents)."
+  },
+  {
+   "idx": 2,
+   "title": "Runlayer sues Rippling over alleged trade secret theft",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "AI startup Runlayer sued Rippling, accusing it of stealing trade secrets to build an equivalent product. Source: [Axios, 28 Jul](https://www.axios.com/2026/07/28/coursera-learnvector-andrew-ng)."
+  },
+  {
+   "idx": 3,
+   "title": "SK Hynix Q2 revenue surges 257% but misses estimates",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "SK Hynix reported second-quarter revenue up 257% year on year to about $54.34 billion and operating profit up 557%, both below estimates. Source: [CNBC, 29 Jul](https://www.cnbc.com/2026/07/29/sk-hynix-earnings-profit-revenue-hbm-memory.html)."
+  }
+ ]
+}

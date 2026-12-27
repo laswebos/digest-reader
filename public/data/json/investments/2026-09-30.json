@@ -1,0 +1,39 @@
+{
+ "topic": "investments",
+ "date": "2026-09-30",
+ "title": "Investments digest — 30 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-30&topic=investments",
+ "source": "/data/investments/2026-09-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hedge funds > Ex-GIC commodity trader seeks $300m for Windrise Capital",
+   "section": "Hedge funds",
+   "cat": "Launch or closure",
+   "cats": [
+    "Launch or closure"
+   ],
+   "text": "Hao Dong, a former commodity portfolio manager at Singapore's GIC, is starting Windrise Capital and aims to raise $200m to $300m for a fund focused on raw materials and other assets. It targets a first-quarter 2027 launch after in-principle MAS approval. Source: [Bloomberg, 30 Sep](https://www.bloomberg.com/news/articles/2026-09-30/ex-gic-commodity-trader-seeking-300-million-for-windrise-fund)."
+  },
+  {
+   "idx": 1,
+   "title": "CTAs > Report: trend-following investors lost 1.7% a year to poor timing",
+   "section": "CTAs",
+   "cat": "Performance",
+   "cats": [
+    "Performance"
+   ],
+   "text": "Quantica Capital found that trend-following funds returned 5.9% a year from 2000 to June 2026, while the average invested dollar earned 4.2%, a 1.7-point timing gap equal to 29% of fund returns. Source: [Quantica Capital, 30 Sep](https://quantica-capital.com/en/publication/qi-2026Q3)."
+  },
+  {
+   "idx": 2,
+   "title": "Family offices > SEC proposes wider retail access to private funds",
+   "section": "Family offices",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The SEC approved a proposal to expand retail investor access to private equity and startups, including letting registered advisers charge performance fees of up to 20%. Source: [Bloomberg, 30 Sep](https://www.bloomberg.com/news/articles/2026-09-30/wall-street-regulator-moves-to-expand-access-to-private-funds)."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "topic": "algo",
+ "date": "2026-07-28",
+ "title": "Algo trading digest — 28 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-28&topic=algo",
+ "source": "/data/algo/2026-07-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > Robust hedging valuation adjustment for deep hedging under frictions",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper adds a robust valuation adjustment to deep hedging policies when markets have frictions. Source: [arXiv, 28 Jul](https://arxiv.org/abs/2607.25258v1)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > The risk-neutral crash frontier from option bid-ask quotes",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper derives sharp joint bounds on crash probability and conditional depth from option bid-ask quotes. Source: [arXiv, 28 Jul](https://arxiv.org/abs/2607.25353v5)."
+  },
+  {
+   "idx": 2,
+   "title": "Code and libraries for algo trading > RIDGE: autonomous validation and method discovery for LLM-written option pricing",
+   "section": "Code and libraries for algo trading",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The RIDGE framework validates option pricing code that large language models generate from mathematical specifications and helps discover better methods. Source: [arXiv, 28 Jul](https://arxiv.org/abs/2607.25199v2)."
+  },
+  {
+   "idx": 3,
+   "title": "Open-source crypto algo projects > CCXT 4.5.69 pins sharp to fix a vulnerability",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "CCXT 4.5.69 pins the sharp image library to version 0.35.0 to resolve the sharp and libvips security advisory GHSA-f88m-g3jw-g9cj. Source: [ccxt release, 28 Jul](https://github.com/ccxt/ccxt/releases/tag/v4.5.69)."
+  },
+  {
+   "idx": 4,
+   "title": "Crypto market structure and quant research > OpenMarket: a synchronised Polymarket and Binance dataset",
+   "section": "Crypto market structure and quant research",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "The OpenMarket dataset aligns Polymarket and Binance data for high-frequency prediction-market research. Source: [arXiv, 28 Jul](https://arxiv.org/abs/2607.26245v1)."
+  },
+  {
+   "idx": 5,
+   "title": "Crypto market structure and quant research > Bitcoin runs on a clock: price indicators versus the halving clock",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper argues that many Bitcoin price indicators die out, while the halving clock remains the durable signal. Source: [arXiv, 28 Jul](https://arxiv.org/abs/2607.26188v1)."
+  }
+ ]
+}

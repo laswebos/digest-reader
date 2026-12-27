@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-08-08",
+ "title": "Algo trading digest — 8 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-08&topic=algo",
+ "source": "/data/algo/2026-08-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Where Does Ethereum Validators' Money Go? A Spectral Analysis",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Existing decentralization measures are almost entirely origination-side, quantifying concentration in who mines or validates blocks. Source: [arXiv, 8 Aug](https://arxiv.org/abs/2608.23577)."
+  }
+ ]
+}

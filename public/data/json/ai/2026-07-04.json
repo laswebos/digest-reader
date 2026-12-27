@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-07-04",
+ "title": "AI coding digest — 04 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-04&topic=ai",
+ "source": "/data/ai/2026-07-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "pxpipe hides text in PNGs to cut coding-agent token costs",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The open-source pxpipe tool stores text as images so Claude Code and Fable 5 read it in fewer tokens. Its author reports savings of up to 70%. Source: [The Decoder, 04 Jul](https://the-decoder.com/open-source-tool-pxpipe-hides-text-in-pngs-to-cut-claude-code-and-fable-5-token-costs-up-to-70/)."
+  }
+ ]
+}

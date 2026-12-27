@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-09-28",
+ "title": "Algo trading digest — 28 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-28&topic=algo",
+ "source": "/data/algo/2026-09-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > Saudi CMA puts draft algorithmic-trading restrictions out for consultation",
+   "section": "Industry and regulation",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Capital Market Authority opened a 30-day consultation on draft provisions that would cap algorithmic orders at 20 per executed trade in a security on the main market, excluding highly liquid stocks. Final rules are planned for 1 November. Source: [Argaam, 28 Sep](https://www.argaam.com/en/article/articledetail/id/1939556)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > When hedging changes the payoff: option replication with price impact",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors show that hedging a derivative by trading the underlying changes the payoff being replicated when trading has price impact and execution costs. Source: [arXiv, 28 Sep](https://arxiv.org/abs/2609.36257)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Optimal entry and exit with support and resistance under multi-skew Brownian motion",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Jun Maeda solves optimal entry and exit problems for a price process that is pushed up at support levels and down at resistance levels. Source: [arXiv, 28 Sep](https://arxiv.org/abs/2609.35063)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-07-17",
+ "title": "Crypto digest — 17 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-17&topic=crypto",
+ "source": "/data/crypto/2026-07-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Ripple wins EU-wide access as ESMA adds it to the MiCA register",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Ripple gained EU-wide access after ESMA added the company to its MiCA register. Source: [crypto.news, 17 Jul](https://crypto.news/ripple-wins-eu-wide-access-esma-adds-to-mica-register/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > FTX pushes ahead with a $900M payout",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "FTX is proceeding with a $900 million payout to creditors as hopes of a pardon for Sam Bankman-Fried fade. Source: [crypto.news, 17 Jul](https://crypto.news/ftx-pushes-with-900m-payout-as-sbf-pardon-hopes-fade/)."
+  }
+ ]
+}

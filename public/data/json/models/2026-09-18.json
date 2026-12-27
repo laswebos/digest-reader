@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-09-18",
+ "title": "AI models and offers digest — 18 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-18&topic=models",
+ "source": "/data/models/2026-09-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Alibaba releases Qwen3.8-Omni-Flash and a Qwen audio TTS model",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Qwen published Qwen3.8-Omni-Flash, a multimodal Flash model, on 18 September. Alibaba also added Qwen-Audio-3.1-TTS-Flash to Model Studio the same day. Source: [Qwen, 18 Sep](https://qwen.ai/blog?id=qwen3.8-omni-flash)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > xAI adds Grok Voice Transcribe 2.0, Fish Audio ships Transcribe 1 Pro",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "xAI released Grok Voice Transcribe 2.0 on 18 September. Fish Audio released Transcribe 1 Pro the same day and listed it in its developer changelog. Source: [xAI, 18 Sep](https://x.ai/news/grok-voice-transcribe-2)."
+  }
+ ]
+}

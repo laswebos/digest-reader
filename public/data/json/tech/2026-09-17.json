@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-09-17",
+ "title": "Tech news digest — 17 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-17&topic=tech",
+ "source": "/data/tech/2026-09-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Iran strikes caused permanent customer data loss at AWS in Bahrain and UAE",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Ars Technica reports that Iranian strikes on Amazon data centres caused permanent loss of customer data in AWS facilities in Bahrain and the UAE. Amazon said some data could not be recovered. Source: [Ars Technica, 17 Sep](https://arstechnica.com/gadgets/2026/09/iran-strikes-on-amazon-data-centers-caused-permanent-loss-of-customer-data/)."
+  },
+  {
+   "idx": 1,
+   "title": "US and China experts propose nuclear-style AI safeguards",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "US and Chinese experts proposed nuclear-style AI safeguards, including a dedicated AI military hotline, ahead of planned bilateral talks. Source: [Reuters, 17 Sep](https://www.reuters.com/world/china/us-china-security-experts-propose-nuclear-style-safeguards-ai-risks-2026-09-17/)."
+  },
+  {
+   "idx": 2,
+   "title": "Snap introduces Specs Intelligence across iPhone, Mac and glasses",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Snap introduced Specs Intelligence, an AI assistant designed to work across iPhone, Mac and Specs glasses. Snap calls it an anticipatory AI service and released it in preview on iOS. Source: [The Verge, 17 Sep](https://www.theverge.com/tech/996078/snap-specs-intelligence-ai-agent-ios-mac)."
+  }
+ ]
+}

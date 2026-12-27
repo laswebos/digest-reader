@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-07-12",
+ "title": "Tech news digest — 12 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-12&topic=tech",
+ "source": "/data/tech/2026-07-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "TSMC plans two more advanced packaging plants in Chiayi",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "A Taiwanese minister said TSMC plans two more advanced chip packaging plants in Chiayi Science Park, with all four expected to come online. Source: [Reuters, 12 Jul](https://www.reuters.com/world/asia-pacific/tsmc-add-2-advanced-chip-packaging-plants-chiayi-taiwan-minister-says-2026-07-13/)."
+  },
+  {
+   "idx": 1,
+   "title": "Apple starts taping out the M7 with a bigger AI unit",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Sources told Bloomberg that Apple is taping out the M7 with major neural engine upgrades and plans an M7 Ultra with 1.5TB of memory and an M8 for 2028. Source: [Bloomberg, 12 Jul](https://www.bloomberg.com/news/newsletters/2026-07-12/apple-s-chip-plans-m6-m7-pro-m7-max-m7-ultra-m8-details-touch-macbook-pro)."
+  },
+  {
+   "idx": 2,
+   "title": "EU plans new digital rules to protect children by year-end",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "EU Justice Commissioner Michael McGrath said the Commission will propose new digital rules by the end of the year to protect children online. Source: [Financial Times, 12 Jul](https://www.ft.com/content/25640be5-a5bd-4548-81f9-bd0e16f87f35)."
+  }
+ ]
+}

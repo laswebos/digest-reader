@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-07-29",
+ "title": "AI models and offers digest — 29 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-29&topic=models",
+ "source": "/data/models/2026-07-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Google's Lyria 3.5 lets users edit sections of a generated track",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google launched Lyria 3.5 in Google Flow Music with section-level editing, better lyrics and vocals. Source: [The Decoder, 29 Jul](https://the-decoder.com/googles-lyria-3-5-music-model-now-lets-users-edit-individual-track-sections-without-starting-over/)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > OpenAI's GPT Transcribe improves, but trails ElevenLabs, Google and Mistral",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "GPT Transcribe narrows error rates over its predecessor but still cannot catch ElevenLabs, Google or Mistral on transcription accuracy. Source: [The Decoder, 29 Jul](https://the-decoder.com/gpt-transcribe-improves-on-its-predecessor-but-cant-catch-elevenlabs-google-or-mistral-on-error-rates/)."
+  }
+ ]
+}

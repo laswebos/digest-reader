@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-09-23",
+ "title": "Tech news digest — 23 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-23&topic=tech",
+ "source": "/data/tech/2026-09-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Drone maker Tekever raises $580m at a $6.4bn valuation",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Portuguese surveillance drone maker Tekever raised $580m led by UC Investments at a $6.4bn valuation, after a UK Ministry of Defence contract worth GBP 400m over 10 years. Source: [Reuters, 23 Sep](https://www.reuters.com/business/ai-drone-maker-tekever-valued-64-billion-after-580-million-funding-round-2026-09-23/)."
+  },
+  {
+   "idx": 1,
+   "title": "Dutch NADI launches a EUR 40m AI chip design challenge with Germany",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "NADI, a new DARPA-like Dutch government agency, launched a EUR 40m challenge to accelerate chip design with AI in collaboration with the German agency SPRIND. Source: [Reuters, 23 Sep](https://www.reuters.com/business/german-dutch-strategic-innovation-agencies-collaborate-ai-chip-design-2026-09-23/)."
+  },
+  {
+   "idx": 2,
+   "title": "CanSemi files for a ChiNext IPO seeking about $919m",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Chinese chip foundry CanSemi, which focuses on automotive, industrial and IoT chips, filed for an IPO on the Shenzhen exchange's ChiNext market to raise about $919m. Source: [Bloomberg, 23 Sep](https://www.bloomberg.com/news/articles/2026-09-23/cansemi-tech-joins-china-chip-ipo-wave-with-919-million-deal)."
+  }
+ ]
+}

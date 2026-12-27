@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-09-28",
+ "title": "My hardware digest — 28 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-28&topic=hardware",
+ "source": "/data/hardware/2026-09-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Fitbit Air > Fitbit Web API shutdown may slip to 30 October",
+   "section": "Fitbit Air",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Developers received an email saying the migration deadline for the legacy Fitbit Web API moved from 30 September to 30 October, reportedly because of delays in required Cloud Application Security Assessment work. Developer support was still set to end on 30 September. Source: [Gadgets & Wearables, 28 Sep](https://gadgetsandwearables.com/2026/09/28/fitbit-api-migration-deadline-october-30)."
+  }
+ ]
+}

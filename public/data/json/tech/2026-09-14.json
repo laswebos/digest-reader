@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-09-14",
+ "title": "Tech news digest — 14 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-14&topic=tech",
+ "source": "/data/tech/2026-09-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AI-linked Asian stocks fall after lab leaders call for a slowdown",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "AI-linked stocks across Asia fell on 14 September after US tech leaders called for slowing AI development. SoftBank, Kioxia, SK Hynix, MiniMax and Z.ai each fell more than 5%. Source: [Reuters, 14 Sep](https://www.reuters.com/world/china/ai-linked-asian-stocks-slump-after-top-lab-ceos-call-slowing-down-technologys-2026-09-14/)."
+  },
+  {
+   "idx": 1,
+   "title": "EU prepares a ban on social media and AI chatbots for under-15s",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The European Commission is set to propose a ban on social media and AI chatbots for children under 15, with fines of up to 6% of sales in a draft seen by Bloomberg. Source: [Reuters, 14 Sep](https://www.reuters.com/legal/litigation/eu-is-set-propose-ban-social-media-ai-chatbots-under-15s-2026-09-14/)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenAI buys Glass Imaging in a deal valuing it above $300m",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Sources said OpenAI bought Glass Imaging, which develops AI-powered smartphone camera technology, in a deal valuing it above $300m. The company was valued at about $100m last year. Source: [Wall Street Journal, 14 Sep](https://smry.ai/proxy?url=https%3A%2F%2Fwww.wsj.com%2Ftech%2Fopenai-buys-startup-developing-smartphone-camera-63590370)."
+  }
+ ]
+}

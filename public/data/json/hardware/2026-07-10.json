@@ -1,0 +1,49 @@
+{
+ "topic": "hardware",
+ "date": "2026-07-10",
+ "title": "My hardware digest — 10 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-10&topic=hardware",
+ "source": "/data/hardware/2026-07-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GeekMagic SmallTV Pro > SmallTV-mod v2.4.0 brings per-ticker data sources and cash.ch",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "SmallTV-mod v2.4.0 gives every ticker its own data source, adds a cash.ch integration with a symbol finder, saves multiple WiFi networks and targets two new boards. Source: [smalltv-mod release, 10 Jul](https://github.com/giovi321/smalltv-mod/releases/tag/v2.4.0)."
+  },
+  {
+   "idx": 1,
+   "title": "GeekMagic SmallTV Pro > SmallTV-mod v2.4.1 fixes Yahoo Finance tickers on ESP32",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "SmallTV-mod v2.4.1 fixes Yahoo Finance tickers failing with a fetch error on ESP32 boards by switching the ticker client to HTTP/1.0. Source: [smalltv-mod release, 10 Jul](https://github.com/giovi321/smalltv-mod/releases/tag/v2.4.1)."
+  },
+  {
+   "idx": 2,
+   "title": "GeekMagic SmallTV Pro > SmallTV-mod v2.5.0 adds position tracking and mode rotation",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "SmallTV-mod v2.5.0 turns any ticker into a position with its own profit and loss, adds mode rotation and backup files for settings, and adds self-updates on all three boards. Source: [smalltv-mod release, 10 Jul](https://github.com/giovi321/smalltv-mod/releases/tag/v2.5.0)."
+  },
+  {
+   "idx": 3,
+   "title": "GeekMagic SmallTV Pro > SmallTV-mod v2.5.1 stops radar labels wrapping across the screen",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "SmallTV-mod v2.5.1 fixes aircraft callsigns near the right edge of the radar wrapping to the left edge of the next line. Source: [smalltv-mod release, 10 Jul](https://github.com/giovi321/smalltv-mod/releases/tag/v2.5.1)."
+  }
+ ]
+}

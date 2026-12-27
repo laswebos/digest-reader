@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-10-20",
+ "title": "My hardware digest — 20 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-20&topic=hardware",
+ "source": "/data/hardware/2026-10-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 5 > A Mac owner records the unlock and flash of an Echo Show 5 from one fastboot flag",
+   "section": "Echo Show 5",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The write-up covers an Echo Show 5 first generation, model H23K37, bootloader 44072a3-20240709, with amonet-checkers-v2.0.1 and the fastbrick-20240709 payload. The only awkward step on an Apple Silicon Mac was making macOS fastboot send the unlock payload. It notes that a wrong generation, bootloader build or payload can brick the unit. Source: [Mojowill, 20 Oct](https://www.mojowill.com/geek/echo-show-5-lineageos-macos-home-assistant)."
+  }
+ ]
+}

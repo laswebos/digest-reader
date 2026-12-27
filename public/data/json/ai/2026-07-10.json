@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-07-10",
+ "title": "AI coding digest — 10 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-10&topic=ai",
+ "source": "/data/ai/2026-07-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.206 adds /doctor prompt-cache check and /cd suggestions",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.206 adds directory path suggestions to /cd and a /doctor check that proposes trimming checked-in files that hurt prompt caching. Source: [Claude Code release, 10 Jul](https://github.com/anthropics/claude-code/releases/tag/v2.1.206)."
+  },
+  {
+   "idx": 1,
+   "title": "Bun is rewritten from Zig to Rust in 11 days with Claude Fable 5",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Bun's creator said he rewrote the runtime in Rust using a Claude Fable 5 prerelease in 11 days, writing more than a million lines of code. Source: [The Decoder, 10 Jul](https://the-decoder.com/bun-ditches-zig-for-rust-with-help-from-claude-fable-5-writes-over-a-million-lines-of-code-in-11-days/)."
+  }
+ ]
+}

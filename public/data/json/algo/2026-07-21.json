@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-07-21",
+ "title": "Algo trading digest — 21 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-21&topic=algo",
+ "source": "/data/algo/2026-07-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Candle-based machine-learning signals fail a Binance spot paper-trading audit",
+   "section": "Research and strategy ideas",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "An AI-assisted audit tests whether candle-based models can turn crypto extrema predictions into positive Binance spot paper-trading policies after assumed costs. Source: [arXiv, 21 Jul](https://arxiv.org/abs/2607.19453v1)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > The science and practice of trend-following systems",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper gives a unified framework for designing trend-following systems and derives an exact relationship between profit-and-loss for European trend systems. Source: [arXiv, 21 Jul](https://arxiv.org/abs/2607.19497v1)."
+  }
+ ]
+}

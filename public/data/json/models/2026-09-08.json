@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-09-08",
+ "title": "AI models and offers digest — 08 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-08&topic=models",
+ "source": "/data/models/2026-09-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Inception releases Mercury 2.5",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Inception released Mercury 2.5 on 8 September. It is a small text model in the company's fast-inference line. Source: [Inception, 08 Sep](https://www.inceptionlabs.ai/blog/introducing-mercury-2-5)."
+  },
+  {
+   "idx": 1,
+   "title": "Open and uncensored models, third-party gateways > Desert Ant Labs publishes a suite of 12 on-device models",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Desert Ant Labs released a suite of 12 small on-device models with open weights on Hugging Face and described them in its launch post. Source: [Desert Ant Labs, 08 Sep](https://desertant.com/blog/introducing-desert-ant-labs/)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-08-01",
+ "title": "AI coding digest — 1 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-01&topic=ai",
+ "source": "/data/ai/2026-08-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "CASPER-Change-Aware Slice Prioritization for Efficient Regression Testing of LLM-based systems in software issue resolution domain",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Regression testing for LLM-based systems poses challenges because regression instances provide limited information about system-level regressions. Source: [arXiv, 1 Aug](https://arxiv.org/abs/2608.00378)."
+  },
+  {
+   "idx": 1,
+   "title": "Distilling Reasoning Traces into Advisory Prompts for Software Engineering Tasks",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Language models are widely used for generating and otherwise processing code (e.g., predicting behavior, outputs, or likely inputs), and this paper asks whether better performance can be achieved without always. Source: [arXiv, 1 Aug](https://arxiv.org/abs/2608.00437)."
+  }
+ ]
+}

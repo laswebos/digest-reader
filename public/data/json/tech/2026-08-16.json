@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-08-16",
+ "title": "Tech news digest — 16 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-16&topic=tech",
+ "source": "/data/tech/2026-08-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Stripe will reportedly acquire OpenRouter for $7B+",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenRouter's CEO recently described the startup as Stripe for AI. Source: [TechCrunch, 16 Aug](https://techcrunch.com/2026/08/16/stripe-will-reportedly-acquire-ai-gateway-startup-openrouter-for-7b/)."
+  },
+  {
+   "idx": 1,
+   "title": "Patterns and problems in emerging multi-agent systems",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Here, we share what they mean for AI safety. Source: [Anthropic, 16 Aug](https://www.anthropic.com/research/multiagent-systems)."
+  }
+ ]
+}

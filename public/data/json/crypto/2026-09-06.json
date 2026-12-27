@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-06",
+ "title": "Crypto digest — 06 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-06&topic=crypto",
+ "source": "/data/crypto/2026-09-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Vitalik Buterin reveals Ethereum's transaction redesign",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Ethereum co-founder Vitalik Buterin published a redesign of how transactions are built and validated, aimed at simplifying the protocol. Source: [crypto.news, 6 Sep](https://crypto.news/vitalik-buterin-reveals-ethereums-transaction-redesign/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Tether-backed Orionx to shut down after audit found $7m custody gap",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Orionx, a wallet service backed by Tether, said it would close after an audit found a $7m gap between its reserves and customer balances. Source: [Cointelegraph, 6 Sep](https://cointelegraph.com/news/orionx-shut-down-7-million-move-outside-wallets)."
+  }
+ ]
+}

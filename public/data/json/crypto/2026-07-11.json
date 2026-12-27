@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-07-11",
+ "title": "Crypto digest — 11 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-11&topic=crypto",
+ "source": "/data/crypto/2026-07-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Suspected Hedera exploit sends over $5.8M to Ethereum",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "A suspected exploit on Hedera moved more than $5.8 million to Ethereum as HBAR slipped. Source: [crypto.news, 11 Jul](https://crypto.news/suspected-hedera-exploit-sends-over-5-8m-to-ethereum/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Ripple wins a Luxembourg licence and EU-wide MiCA access",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Ripple obtained a licence in Luxembourg, giving it access to EU markets under MiCA before any US classification. Source: [crypto.news, 11 Jul](https://crypto.news/ripple-wins-europe-before-xrp-wins-clarity-in-america/)."
+  }
+ ]
+}

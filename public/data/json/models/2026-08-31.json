@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-08-31",
+ "title": "AI models and offers digest — 31 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-31&topic=models",
+ "source": "/data/models/2026-08-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Inworld adds two realtime speech models",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Realtime TTS-2 and a Flash version both appear in Inworld's model list on 31 August, the same day as Inception's Mercury preview. Source: [Inworld docs, 31 Aug](https://docs.inworld.ai/tts/tts-models)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > Inception opens Mercury 2.5 as a preview",
+   "section": "New models and updates",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The preview is live on OpenRouter from 31 August, and Inworld put out two realtime TTS models on the same day. Source: [OpenRouter, 31 Aug](https://openrouter.ai/inception/mercury-2.5-preview)."
+  }
+ ]
+}

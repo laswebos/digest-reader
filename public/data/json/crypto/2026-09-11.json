@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-11",
+ "title": "Crypto digest — 11 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-11&topic=crypto",
+ "source": "/data/crypto/2026-09-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Ethereum targets 6 October for Glamsterdam on Sepolia",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Ethereum developers set 6 October for the Glamsterdam upgrade on the Sepolia testnet, the last rehearsal before mainnet. Source: [crypto.news, 11 Sep](https://crypto.news/ethereum-targets-oct-6-for-glamsterdam-on-sepolia/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > India starts tokenizing $620bn corporate bond market",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "India began a pilot to tokenize corporate bonds with settlement in the digital rupee, starting with the country's $620bn corporate debt market. Source: [CoinDesk, 11 Sep](https://www.coindesk.com/markets/2026/09/11/india-starts-tokenizing-usd620-billion-corporate-bond-market-with-digital-rupee-settlement)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Senate Republicans release revised Clarity Act before 15 September vote",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Senate Republicans published a revised Clarity Act draft ahead of a procedural vote set for 15 September, narrowing some provisions on SEC and CFTC roles. Source: [Decrypt, 11 Sep](https://decrypt.co/377928/senate-republicans-revised-clarity-act-draft)."
+  }
+ ]
+}

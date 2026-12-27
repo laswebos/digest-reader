@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-07-06",
+ "title": "AI coding digest — 06 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-06&topic=ai",
+ "source": "/data/ai/2026-07-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.202 adds a dynamic workflow size setting",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.202 adds a \"Dynamic workflow size\" option in /config to control how large Claude makes dynamic workflows, from small to large. Source: [Claude Code release, 06 Jul](https://github.com/anthropics/claude-code/releases/tag/v2.1.202)."
+  },
+  {
+   "idx": 1,
+   "title": "Zhipu AI launches ZCode as a cheaper rival to Claude Code and Codex",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Z.ai released ZCode, an agentic development environment built for its GLM-5.2 model, and pitched it at a fraction of the cost of Claude Code and OpenAI Codex. Source: [The Decoder, 06 Jul](https://the-decoder.com/zhipu-ai-launches-zcode-to-challenge-claude-code-and-openai-codex-at-a-fraction-of-the-cost/)."
+  }
+ ]
+}

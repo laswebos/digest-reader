@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-07-03",
+ "title": "HT project digest — 03 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-03&topic=ht",
+ "source": "/data/ht/2026-07-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance Futures lists DATAIPUSDT and DATAIPUSDC perpetuals",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Futures launched USDⓈ-margined DATAIPUSDT and DATAIPUSDC perpetual contracts. Source: [Binance, 03 Jul](https://www.binance.com/en/support/announcement/98d978c5630041c49a6bd317daa791e8)."
+  },
+  {
+   "idx": 1,
+   "title": "Binance adds AEUR, PYR, SCRT and VANRY to its monitoring tag",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance extended its monitoring tag to AEUR, PYR, SCRT and VANRY. Source: [Binance, 03 Jul](https://www.binance.com/en/support/announcement/999c897add924d01a8b10c26b316690c)."
+  }
+ ]
+}

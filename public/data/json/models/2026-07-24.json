@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-07-24",
+ "title": "AI models and offers digest — 24 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-24&topic=models",
+ "source": "/data/models/2026-07-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Anthropic launches Claude Opus 5 at half the price of Fable 5",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Anthropic released Claude Opus 5, which it says comes close to Fable 5 performance at half the price. It is the new default model in Claude Code. Source: [Anthropic, 24 Jul](https://www.anthropic.com/news/claude-opus-5)."
+  },
+  {
+   "idx": 1,
+   "title": "Open and uncensored models, third-party gateways > German consortium releases Soofi S, an open 30B model in English and German",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "The German AI consortium released Soofi S, an open 30B parameter model that tops benchmarks in both English and German. Source: [The Decoder, 24 Jul](https://the-decoder.com/german-ai-consortium-releases-soofi-s-an-open-30b-model-that-tops-benchmarks-in-both-english-and-german/)."
+  }
+ ]
+}

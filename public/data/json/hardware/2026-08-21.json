@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-08-21",
+ "title": "My hardware digest — 21 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-21&topic=hardware",
+ "source": "/data/hardware/2026-08-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > KeeneticOS 5.2 Alpha 6 opens the second half of August",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Alpha 6 is dated 21 August on the same development channel for Keenetic Hero with the KN-1011 model code. Source: [Keenetic release notes, 21 Aug](https://support.keenetic.ua/hero/kn-1011/en/9188-latest-development-release.html)."
+  },
+  {
+   "idx": 1,
+   "title": "GeekMagic SmallTV Pro > smalltv-mod v2.10.0 lets Home Assistant draw the screen over MQTT",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Home Assistant publishes retained JSON screens to smalltv//screen/ and the device renders them with fill, rect, rrect, circle, line, text and icon. Several screens rotate in a carousel that can mix with the built-in modes. Source: [smalltv-mod v2.10.0, 21 Aug](https://github.com/giovi321/smalltv-mod/releases/tag/v2.10.0)."
+  }
+ ]
+}

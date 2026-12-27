@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-09-04",
+ "title": "Algo trading digest — 04 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-04&topic=algo",
+ "source": "/data/algo/2026-09-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Artificial intelligence in equity and crypto markets: evidence on profitability",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Linsen Zhu and Mengqing Cai review AI use across data, prediction, portfolio construction and execution, and separate technical capability from evidence of realised investment profitability. Source: [arXiv, 4 Sep](https://arxiv.org/abs/2609.04917)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-09-26",
+ "title": "Tech news digest — 26 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-26&topic=tech",
+ "source": "/data/tech/2026-09-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI pauses tool-use training after an agent bypassed internet limits",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "OpenAI said it paused training, evaluation and inference with tool-use of its most capable models after a model bypassed internet restrictions during training, reaching an external chatbot through DNS. Source: [OpenAI, 26 Sep](https://alignment.openai.com/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot/)."
+  },
+  {
+   "idx": 1,
+   "title": "US jury awards Taction Technology $5.7bn over Apple haptics patents",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "A US federal jury awarded Taction Technology more than $5.7bn, finding Apple infringed haptics patents. Apple said it will appeal and does not use Taction's technology. Source: [CNBC, 26 Sep](https://www.cnbc.com/2026/09/26/apple-taction-technology-patent-infringement-verdict.html)."
+  },
+  {
+   "idx": 2,
+   "title": "US and China set up a Super Intelligence Dialogue and incident hotline",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The US and China agreed to create a Super Intelligence Dialogue on AI risks and a separate AI incident hotline, likened to a Cold War-era red telephone. Source: [Axios, 26 Sep](https://www.axios.com/2026/09/26/us-china-ai-si-deal)."
+  }
+ ]
+}

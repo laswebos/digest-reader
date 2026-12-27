@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-08-11",
+ "title": "Algo trading digest — 11 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-11&topic=algo",
+ "source": "/data/algo/2026-08-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Long-Horizon Forecasting of Complete Financial Statements with Forma",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Specialist training beats generalist scale when forecasting financial statements. Source: [arXiv, 11 Aug](https://arxiv.org/abs/2608.11327)."
+  },
+  {
+   "idx": 1,
+   "title": "When the Fed Speaks: Dynamics and Forecasts of the Volatility Surface",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Firstly, we check if IV increases before the announcement and if thes. Source: [arXiv, 11 Aug](https://arxiv.org/abs/2608.10693)."
+  },
+  {
+   "idx": 2,
+   "title": "The Triadic Stress Index in Financial Markets",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The Triadic Stress Index in Financial Markets. Source: [arXiv, 11 Aug](https://arxiv.org/abs/2608.10788)."
+  }
+ ]
+}

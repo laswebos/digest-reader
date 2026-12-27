@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-09-17",
+ "title": "Finance digest — 17 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-17&topic=finance",
+ "source": "/data/finance/2026-09-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Fed hikes 25 basis points and the curve flattens sharply",
+   "section": "World",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "On 16 September the Federal Reserve raised rates by 25 basis points to a target range of 3.75% to 4.00%. Strong August retail sales and rising nonfuel import prices cooled hopes of easing. The 2-year yield reached 4.74%, the dollar index rose 0.69% to 100.34, and crude fell around 3% on expanded Saudi transshipment supplies. Source: [Goodman Macro, 17 Sep](https://www.goodman-macro.com/en/articles/20260917-main/)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > UAE opens a second retail T-Sukuk issuance with a five-year tenor",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "The UAE Ministry of Finance announced a second issuance under its Sovereign Retail T-Sukuk Programme, with a five-year tenor and a minimum subscription of AED 1,000. The first issuance drew orders of AED 445m against an initial target of AED 50m and was raised to AED 100m. Source: [UAE Ministry of Finance, 17 Sep](https://mof.gov.ae/en/news/ministry-of-finance-announces-second-issuance-under-sovereign-retail-t-sukuk-programme-with-five-year-tenor)."
+  }
+ ]
+}

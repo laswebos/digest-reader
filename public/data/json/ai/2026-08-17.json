@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-08-17",
+ "title": "AI coding digest — 17 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-17&topic=ai",
+ "source": "/data/ai/2026-08-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.234 blocks Windows namespace paths before approval",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release rejects NT-namespace paths on five file surfaces that run before approval, and cuts the load cost of the built-in claude-api skill from about 200,000 tokens to about 25,000. It also adds a GitLab merge-request badge and continues a session after a usage limit resets. Source: [Digital Applied, 17 Aug](https://www.digitalapplied.com/blog/claude-code-codex-cli-agent-operator-changes-august)."
+  }
+ ]
+}

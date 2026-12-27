@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-10-07",
+ "title": "AI models and offers digest — 07 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-07&topic=models",
+ "source": "/data/models/2026-10-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Claude Haiku 5.5 lands at $0.10 in and $0.50 out",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Haiku 5.5 is priced at $0.10 input and $0.50 output per million tokens for prompts up to 100,000 tokens, and five times that above the mark. Haiku 4.5 was $1 and $5. Anthropic says the new model counts about 30% more tokens for the same text. Source: [Anthropic, 07 Oct](https://www.anthropic.com/claude-haiku-5-5)."
+  },
+  {
+   "idx": 1,
+   "title": "Free models and free tiers > Max and Team plans start carrying monthly Claude API credit",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Max 5x gets $100 a month and Max 20x $200, Team gets $20 per standard seat and $100 per premium seat, and an organization is capped at $500. The credit needs a linked Console organization, does not roll over, and cannot pay for Claude Code. Source: [Claude Platform, 07 Oct](https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers)."
+  },
+  {
+   "idx": 2,
+   "title": "Ending soon > Hugging Face stops including monthly Inference Providers credit on free accounts",
+   "section": "Ending soon",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "The documentation now lists the monthly free credit as none, so a free account pays for Inference Providers from its own balance. Source: [LimitWatch, 07 Oct](https://ailimitwatch.com/entries/2026-10-07-huggingface-hf-inference-providers-free-monthly-cred/). Why it matters: prototypes that leaned on the free monthly credit now need a paid plan or another host."
+  }
+ ]
+}

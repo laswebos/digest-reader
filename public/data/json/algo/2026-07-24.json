@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-07-24",
+ "title": "Algo trading digest — 24 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-24&topic=algo",
+ "source": "/data/algo/2026-07-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > Herding and liquidity in order-book markets, part III",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The third paper in the series looks at how leverage leads to endogenous liquidity crises when anchoring is weak. Source: [arXiv, 24 Jul](https://arxiv.org/abs/2609.20192v1)."
+  }
+ ]
+}

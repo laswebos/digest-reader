@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-07-03",
+ "title": "AI coding digest — 03 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-03&topic=ai",
+ "source": "/data/ai/2026-07-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.200 stops AskUserQuestion dialogs from auto-continuing",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "AskUserQuestion dialogs no longer continue on their own by default. A user can opt into an idle timeout in /config. Claude Sonnet 5 sessions also stop using the mid-conversation system role for harness reminders. Source: [Claude Code release, 03 Jul](https://github.com/anthropics/claude-code/releases/tag/v2.1.200)."
+  },
+  {
+   "idx": 1,
+   "title": "Cline CLI opens ClinePass to all users",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Cline CLI 3.0.35 enables ClinePass for every CLI user, recovers missing interactive sessions when reading messages, and formats structured commands in history. Source: [Cline release, 03 Jul](https://github.com/cline/cline/releases/tag/cli-v3.0.35)."
+  }
+ ]
+}

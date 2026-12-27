@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-08-14",
+ "title": "Finance digest — 14 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-14&topic=finance",
+ "source": "/data/finance/2026-08-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > US retail sales fall and sentiment slumps, denting September hike odds",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "Retail sales dropped unexpectedly in July and consumer sentiment slumped in early August. The dollar fell, gold found support and oil rose more than $1 a barrel as markets watched tense US-Iran talks; the data cut expectations of a Fed hike next month. Source: [Reuters, 14 Aug](https://www.reuters.com/world/china/global-markets-wrapup-1-2026-08-14), [Reuters, 14 Aug](https://www.reuters.com/business/us-retail-sales-unexpectedly-fall-july-2026-08-14/)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Weak Data Splits Equities and Crypto Heading Into Close",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Two soft US prints are driving today's session: July Retail Sales came in at -0.6% month-over-month against a +0.1% estimate, and the University of Michigan Consumer Sentiment for August printed. Source: [Daily Market Report, 14 Aug](https://dailymarket.report/archive/2026-08-14.html)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > August 14 | Global Financial Markets Daily: Softer PPI Eases Renewed-Tightening Fears, but Long Rates and Supply Premiums Persist",
+   "section": "MENA",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "Milder July PPI lifted intermediate Treasuries and sent US stocks to records. Source: [Goodman Macro, 14 Aug](https://www.goodman-macro.com/en/articles/20260814-main/)."
+  }
+ ]
+}

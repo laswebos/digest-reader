@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-09-02",
+ "title": "Algo trading digest — 02 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-02&topic=algo",
+ "source": "/data/algo/2026-09-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Mean-field equilibrium under market impact with heterogeneous forecast horizons",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Joseph Leclère and Mathieu Rosenbaum model how traders with different forecast horizons interact when market impact depends on aggregate order flow, and derive the resulting mean-field equilibrium. Source: [arXiv, 2 Sep](https://arxiv.org/abs/2609.03115)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Price manipulation in nonlinear transient impact models",
+   "section": "Quant",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Minhyeok Lee classifies transient impact models by the order in which nonlinearity and memory are composed, and shows how that order decides whether price manipulation is impossible. Source: [arXiv, 2 Sep](https://arxiv.org/abs/2609.02447)."
+  },
+  {
+   "idx": 2,
+   "title": "Code and libraries for algo trading > NautilusTrader 2.0.0rc4",
+   "section": "Code and libraries for algo trading",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The event-driven trading platform published release candidate 4 of version 2.0.0. Source: [GitHub, 2 Sep](https://github.com/nautechsystems/nautilus_trader/releases/tag/v2.0.0rc4)."
+  }
+ ]
+}

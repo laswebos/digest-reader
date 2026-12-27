@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-09-25",
+ "title": "My hardware digest — 25 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-25&topic=hardware",
+ "source": "/data/hardware/2026-09-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Fitbit Air > Google Health 5.09 counts workouts from other wearables toward Cardio Load",
+   "section": "Fitbit Air",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Google Health 5.09 for Android and iOS rolls out the Health Guardian features and lets workouts tracked in Garmin, Apple Watch and other apps count toward Cardio Load, provided heart-rate data syncs with the session. Source: [9to5Google, 25 Sep](https://9to5google.com/2026/09/25/google-health-5-09-release-notes)."
+  }
+ ]
+}

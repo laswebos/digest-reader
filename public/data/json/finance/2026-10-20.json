@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-10-20",
+ "title": "Finance digest — 20 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-20&topic=finance",
+ "source": "/data/finance/2026-10-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Oil retreats from a six-month high and Treasury yields fall",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Dow rose about 1% and the S&P 500 0.3% as Brent pulled back from a six-month high. Long-dated Treasury yields fell about 5 basis points. In Asia, South Korea lost 3.5% as a chip company's market debut slumped, and China left its loan rates unchanged for a 17th month. Source: [Reuters via Euronext, 20 Oct](https://live.euronext.com/en/financial-news/trading-day-oil-reversal-lifts-spirits)."
+  },
+  {
+   "idx": 1,
+   "title": "World > IMF and World Bank meetings put debt and AI at the top of the risk list",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Finance ministers and central bankers met in Bangkok. Attendees argued over whether trade imbalances, the AI boom or advanced-economy debt is the biggest threat to financial stability, and Russian officials' in-person presence drew a walkout by nearly half of the IMFC delegates. Source: [CNBC, 20 Oct](https://www.cnbc.com/2026/10/20/imf-debt-yields-russia-china-takeaway-.html)."
+  }
+ ]
+}

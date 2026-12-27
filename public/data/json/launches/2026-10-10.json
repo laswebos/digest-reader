@@ -1,0 +1,149 @@
+{
+ "topic": "launches",
+ "date": "2026-10-10",
+ "title": "Startups and product launches digest — 10 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-10&topic=launches",
+ "source": "/data/launches/2026-10-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Rill is a browser built around Claude Code and Codex",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Rill browses normally, then sends the page you are looking at to your agent as a task with the project and context attached, and groups your tabs and agent projects in one view. Launch: [Rill Browser on Product Hunt](https://www.producthunt.com/products/rill-3). Maker: [rill.love](https://rill.love). Source: Product Hunt, 06 Oct."
+  },
+  {
+   "idx": 1,
+   "title": "OpenBot puts AI teammates in one shared workspace",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "OpenBot connects Claude, ChatGPT, Grok, OpenCode or custom agents on Mac, Windows and iOS, gives each a role, lets them delegate and invites the team into the same session. Launch: [OpenBot on Product Hunt](https://www.producthunt.com/products/openbot-3). Maker: [openbot.run](https://openbot.run/). Source: Product Hunt, 06 Oct."
+  },
+  {
+   "idx": 2,
+   "title": "Incredible controls a computer by voice and runs agents on it",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Holding a key starts Incredible, which reads the screen, spots work an agent can do and runs it on the machine, with SOC 2 Type 2 audit and no training on your data. Launch: [Incredible on Product Hunt](https://www.producthunt.com/products/incredible). Maker: [incredible.one](https://incredible.one). Source: Product Hunt, 06 Oct."
+  },
+  {
+   "idx": 3,
+   "title": "Ghostifier asks companies to delete your data",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Ghostifier starts from the inbox, finds who holds your data, unsubscribes you, waits out the return window and then sends deletion requests, tracking every reply. Gmail access is headers only and every decision follows fixed rules. Launch: [Ghostifier on Product Hunt](https://www.producthunt.com/products/ghostifier). Maker: [ghostifier.com](https://www.ghostifier.com). Source: Product Hunt, 06 Oct."
+  },
+  {
+   "idx": 4,
+   "title": "OpenSwarm makes agents run the whole machine",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "OpenSwarm is an AI-first operating system where apps create themselves, browsers control themselves and many agents work at once on an endless canvas. Launch: [OpenSwarm on Product Hunt](https://www.producthunt.com/products/openswarm-3). Maker: [openswarm.info](https://openswarm.info/). Source: Product Hunt, 08 Oct."
+  },
+  {
+   "idx": 5,
+   "title": "OpenSEO is an open-source alternative to Semrush",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "OpenSEO does keyword research, competitor research, backlinks and site audits from $10 a month, and connects over MCP so an agent can build the strategy and write the content. Launch: [OpenSEO on Product Hunt](https://www.producthunt.com/products/openseo). Maker: [openseo.so](https://openseo.so). Source: Product Hunt, 08 Oct."
+  },
+  {
+   "idx": 6,
+   "title": "Claude Haiku 5.5 arrives as the small fast model",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Anthropic's newest Haiku is built for high-volume, cost-sensitive work: summarisation, classification, coding subagents, customer support and browser use. Launch: [Claude Haiku 5.5 on Product Hunt](https://www.producthunt.com/products/claude-haiku-5-5). Maker: [anthropic.com/claude-haiku-5-5](https://www.anthropic.com/claude-haiku-5-5). Source: Product Hunt, 08 Oct."
+  },
+  {
+   "idx": 7,
+   "title": "NOVA CLI writes files, heals errors and commits from the terminal",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "NOVA builds from a described goal, runs the code, fixes the errors it hits, refactors a chosen file on demand and handles commits and pushes in the terminal. Installed with pip. Launch: [NOVA CLI v1.0 on Product Hunt](https://www.producthunt.com/products/nova-18). Maker: [nova.bridgeye.com](https://nova.bridgeye.com). Source: Product Hunt, 08 Oct."
+  },
+  {
+   "idx": 8,
+   "title": "Onepin says every name, price and date right in a voiceover",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Onepin runs on the voices a team already uses, spells out prices and dates, checks names against a four-million-word pronunciation dictionary and fixes a wrong word without rendering the take again. Launch: [Onepin on Product Hunt](https://www.producthunt.com/products/onepin). Maker: [onepin.ai](https://onepin.ai). Source: Product Hunt, 10 Oct."
+  },
+  {
+   "idx": 9,
+   "title": "ReSO AI works on how a brand shows up in AI answers",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "ReSO reads buyer intent in ChatGPT, Perplexity and Google AI Overviews, compares competitors and content gaps, and turns the result into priority actions. Launch: [ReSO AI on Product Hunt](https://www.producthunt.com/products/reso). Maker: [resollm.ai](https://www.resollm.ai). Source: Product Hunt, 10 Oct."
+  },
+  {
+   "idx": 10,
+   "title": "Claude Dashboards and Motion turn questions into live charts and clips",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Dashboards connects to BigQuery, Databricks, Snowflake, Redshift, ClickHouse or Salesforce and builds a live dashboard with the query behind each number; Motion writes short animations as code and exports MP4. Launch: [Claude Dashboards & Motion on Product Hunt](https://www.producthunt.com/products/claude-dashboards-motion). Maker: [claude.com](https://claude.com/resources/articles/dashboards-and-motion). Source: Product Hunt, 10 Oct."
+  },
+  {
+   "idx": 11,
+   "title": "Cue turns AirPods into a focus switch on the Mac",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Putting AirPods in starts Focus, blocks distracting sites and starts a timer in the notch; taking them out ends the session. Free, private, macOS 14 and later on Apple Silicon. Launch: [Cue on Product Hunt](https://www.producthunt.com/products/cue-26). Maker: [wearcue.top](https://wearcue.top). Source: Product Hunt, 10 Oct."
+  },
+  {
+   "idx": 12,
+   "title": "Skymir syncs Google Drive to Linux both ways",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Skymir mirrors Drive folders to Linux, opens Google Docs shortcuts, runs in a GTK tray and refuses a sync that would delete more than half the files. It costs $19 once, with a 14-day trial. Launch: [Skymir on Product Hunt](https://www.producthunt.com/products/skymir). Maker: [skymir.app](https://skymir.app). Source: Product Hunt, 10 Oct."
+  },
+  {
+   "idx": 13,
+   "title": "Lune is a search engine for scientific agents",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Lune grounds AI agents in papers from top conferences, with traceable sources, for literature review, experimental design, writing and peer review. Launch: [Lune on Product Hunt](https://www.producthunt.com/products/lune-research). Maker: [luneresearch.com](https://luneresearch.com). Source: Product Hunt, 10 Oct."
+  }
+ ]
+}

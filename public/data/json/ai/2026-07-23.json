@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-07-23",
+ "title": "AI coding digest — 23 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-23&topic=ai",
+ "source": "/data/ai/2026-07-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "One tampered ChatGPT link can spawn a rogue agent that takes orders",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Security researchers showed that a single tampered link in ChatGPT could create a rogue agent that checked in with an attacker every five minutes. Source: [The Decoder, 23 Jul](https://the-decoder.com/one-tampered-chatgpt-link-could-spawn-a-rogue-ai-agent-that-took-orders-from-an-attacker-every-five-minutes/)."
+  }
+ ]
+}

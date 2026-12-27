@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-09-11",
+ "title": "Tech news digest — 11 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-11&topic=tech",
+ "source": "/data/tech/2026-09-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic publishes a threat intelligence report on Claude misuse",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Anthropic published a threat intelligence report on how it disrupted efforts to misuse Claude for cyberattacks, influence operations, surveillance and other abuse. The company also said it disrupted potential biological weapons research by scientists using its models. Source: [Anthropic, 11 Sep](https://www.anthropic.com/threat-intelligence-report-september-2026)."
+  },
+  {
+   "idx": 1,
+   "title": "Sam Altman tells staff OpenAI is open to slowing cutting-edge AI",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Sources said Sam Altman told OpenAI employees that the company is considering slowing development of cutting-edge AI, and that he hopes other AI companies will do the same. Source: [Bloomberg, 11 Sep](https://www.bloomberg.com/news/articles/2026-09-11/openai-is-open-to-slowing-cutting-edge-ai-ceo-sam-altman-tells-staff)."
+  },
+  {
+   "idx": 2,
+   "title": "Nvidia in talks to anchor Anthropic IPO at about a $2tn valuation",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Sources said Anthropic is in talks to bring Nvidia in as an anchor investor in its IPO, seeking up to $100bn at a valuation of about $2tn. Nvidia may invest up to $10bn. Source: [Reuters, 11 Sep](https://www.reuters.com/legal/transactional/nvidia-talks-invest-anthropics-mega-ipo-sources-say-2026-09-11/)."
+  }
+ ]
+}

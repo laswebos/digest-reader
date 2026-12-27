@@ -1,0 +1,81 @@
+{
+ "topic": "review",
+ "date": "2026-08-23",
+ "title": "Week in review — 23 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-23&topic=review",
+ "source": "/data/review/2026-08-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AI coding",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Codex CLI 0.148.0 added session forking, Markdown export and Bedrock, and 0.149.0 added an agents dashboard and the queue command. SWE Refactor Bench found that only 5.4% of 520 runs finished a whole-repository migration. Sources: [Codex CLI, 18 Aug](https://github.com/openai/codex/releases/tag/rust-v0.148.0), [Codex Releases, 20 Aug](https://x.com/CodexReleases/status/2090546926156431744), [arXiv, 24 Aug](https://arxiv.org/abs/2608.23564)."
+  },
+  {
+   "idx": 1,
+   "title": "Models",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Anthropic cancelled the September Sonnet 5 price rise, Grok 4.6 reached Amazon Bedrock, Tencent priced Hy-MT2 at $0.074 input, and DeepSeek added vision to V4 Flash at the same price. Sources: [Devlery, 18 Aug](https://devlery.com/en/blog/ai-weekly-2026-w33), [xAI, 19 Aug](https://x.ai/news/grok-4-6-amazon-bedrock), [Capital and Compute, 14 Aug](https://capitalandcompute.net/blog/new-ai-models-august-2026), [ModelDrops, 21 Aug](https://modeldrops.com/releases/2026-08)."
+  },
+  {
+   "idx": 2,
+   "title": "Tech",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Tech companies began a charm offensive against local opposition to data centres. Source: [Bloomberg, 19 Aug](https://www.bloomberg.com/news/features/2026-08-19/tech-tries-charm-offensive-to-save-trillion-dollar-ai-buildout)."
+  },
+  {
+   "idx": 3,
+   "title": "Finance",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Fed minutes showed several policymakers ready to raise rates, with the benchmark held at 3.50%-3.75% and three dissents for a quarter-point increase. Sources: [Reuters, 19 Aug](https://www.reuters.com/business/fed-policymakers-inflation-concerns-increased-july-meeting-minutes-show-2026-08-19)."
+  },
+  {
+   "idx": 4,
+   "title": "Investments",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Hedge funds recovered in the first half of August, with the HFRX Global index up 1.21% and equity hedge up 2.29%. Cambridge Associates raised its hedge fund focus for wealthy Asian clients, and Apex Group opened a co-investment network capped at 100 family offices. Sources: [HFR, 19 Aug](https://www.hfr.com/media/performance-notes/hfrx-indices-mid-august-2026-performance-notes), [Hedgeweek, 17 Aug](https://hedgeweek.com/news/cambridge-associates-turns-to-hedge-funds-to-capture-rising-demand-from-wealthy-investors), [Apex Group, 17 Aug](https://www.apexgroup.com/insights/apex-group-launches-the-inner-circle-new-model-for-family-office-to-family-office-co-investment)."
+  },
+  {
+   "idx": 5,
+   "title": "Crypto",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Bitcoin ETFs posted their largest weekly outflow in six weeks. Bitcoin then jumped 5% to $72,383 as the White House pushed the Clarity Act and $2.7 billion of shorts were liquidated, and the SEC proposed Regulation Crypto Assets. Sources: [Bloomberg, 17 Aug](https://www.bloomberg.com/news/articles/2026-08-17/bitcoin-etfs-see-largest-outflow-in-six-weeks-as-token-stagnates), [CNBC, 20 Aug](https://www.cnbc.com/2026/08/20/bitcoin-surges-as-trump-crypto-execs-lead-final-push-for-clarity-act.html), [Federal Register, 21 Aug](https://www.govinfo.gov/content/pkg/FR-2026-08-21/html/2026-17183.htm)."
+  },
+  {
+   "idx": 6,
+   "title": "Algo",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Two microstructure papers stood out: sharp bounds on queue position from market-by-price data, and trade-throughs in extended and overnight sessions at every broker. A third learned multi-level market making with reinforcement learning. Sources: [SSRN, 17 Aug](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7299999), [SSRN, 17 Aug](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7301379), [arXiv, 18 Aug](https://arxiv.org/abs/2608.18195)."
+  },
+  {
+   "idx": 7,
+   "title": "Hardware",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "smalltv-mod v2.10.0 let Home Assistant draw screens over MQTT, and tinycore-redpill 1.4.3.0 fixed friend-kernel builds without a terminal. Sources: [smalltv-mod, 21 Aug](https://github.com/giovi321/smalltv-mod/releases/tag/v2.10.0), [tinycore-redpill, 16 Aug](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.3.0)."
+  },
+  {
+   "idx": 8,
+   "title": "HT",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "No item was verified for this week in the backfill."
+  }
+ ]
+}

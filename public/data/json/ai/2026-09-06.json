@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-09-06",
+ "title": "AI coding digest — 06 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-06&topic=ai",
+ "source": "/data/ai/2026-09-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.263 is a bug-fix release",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code v2.1.263 carries bug fixes and reliability improvements only. The release notes list no new feature, removal or change in behaviour. Source: [Claude Code release, 06 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.263)."
+  }
+ ]
+}

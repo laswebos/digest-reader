@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-07-19",
+ "title": "Algo trading digest — 19 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-19&topic=algo",
+ "source": "/data/algo/2026-07-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Open-source crypto algo projects > CCXT 4.5.67 adds Paradex and updates Woo docs",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "CCXT 4.5.67 adds API support for Paradex and updates Woo documentation and links. Source: [ccxt release, 19 Jul](https://github.com/ccxt/ccxt/releases/tag/v4.5.67)."
+  },
+  {
+   "idx": 1,
+   "title": "Crypto market structure and quant research > Uniform-loss automated market making for prediction markets",
+   "section": "Crypto market structure and quant research",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper designs an automated market maker for prediction markets with uniform loss, building on market scoring rules. Source: [arXiv, 19 Jul](https://arxiv.org/abs/2607.17428v2)."
+  }
+ ]
+}

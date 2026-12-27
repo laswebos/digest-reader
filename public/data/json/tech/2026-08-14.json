@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-08-14",
+ "title": "Tech news digest — 14 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-14&topic=tech",
+ "source": "/data/tech/2026-08-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Google is making private AI practical with homomorphic encryption",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Today we're excited to showcase HEIR, the latest powerful tool added to our Private Computing Toolkit. Source: [Google blog, 14 Aug](https://blog.google/security/how-google-is-making-private-ai-practical-with-homomorphic-encryption/)."
+  },
+  {
+   "idx": 1,
+   "title": "'Not acceptable': Judge orders Google to make rival app store installs easier",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Judge Donato was not having Google’s ‘anticompetitive friction.’. Source: [The Verge, 14 Aug](https://www.theverge.com/policy/979852/that-is-not-acceptable-judge-orders-google-to-make-rival-app-store-installs-easier)."
+  }
+ ]
+}

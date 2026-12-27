@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-07-15",
+ "title": "AI coding digest — 15 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-15&topic=ai",
+ "source": "/data/ai/2026-07-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI Codex encrypts instructions between agents",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Codex now encrypts instructions passed between AI agents, leaving developers unable to see the internal delegation between them. Source: [The Decoder, 15 Jul](https://the-decoder.com/openais-codex-now-encrypts-instructions-between-ai-agents-leaving-developers-blind-to-internal-delegation/)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.211 can forward subagent text to the parent session",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "A new --forward-subagent-text flag and environment variable include subagent text and thinking in the parent session. Source: [Claude Code release, 15 Jul](https://github.com/anthropics/claude-code/releases/tag/v2.1.211)."
+  }
+ ]
+}

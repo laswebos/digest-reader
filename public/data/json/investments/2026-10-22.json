@@ -1,0 +1,29 @@
+{
+ "topic": "investments",
+ "date": "2026-10-22",
+ "title": "Investments digest — 22 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-22&topic=investments",
+ "source": "/data/investments/2026-10-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hedge funds > Industry capital hits a record $5.64tn and pools at the top",
+   "section": "Hedge funds",
+   "cat": "Allocation",
+   "cats": [
+    "Allocation"
+   ],
+   "text": "Net inflows of $34.5bn beat trading losses of $27.4bn in the third quarter, the 16th straight quarterly rise. Firms above $5bn took about $36.6bn of the inflows while mid-sized firms saw a small outflow. Macro gained 4.3% and CTAs 5.7%, while equity hedge lost 2.1%. Source: [HFR, 22 Oct](https://www.hfr.com/media/market-commentary/hedge-fund-industry-assets-hold-at-record-level-through-rates-tech-volatility). Why it matters: new money now goes to a handful of firms, so concentration risk rises with assets."
+  },
+  {
+   "idx": 1,
+   "title": "Hedge funds > Arini's credit fund loses 6.9% in the first half of October",
+   "section": "Hedge funds",
+   "cat": "Performance",
+   "cats": [
+    "Performance"
+   ],
+   "text": "The London manager's master fund fell 6.9% from 1 to mid-October after being down 15.7% through September, on junk-debt holdings. Sona's master fund lost about 3.1% in the same two weeks, erasing its gains for the year. Source: [Bloomberg, 22 Oct](https://www.bloomberg.com/news/articles/2026-10-22/rapid-junk-rout-amplifies-arini-s-losses-and-erases-sona-s-gains)."
+  }
+ ]
+}

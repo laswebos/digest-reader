@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-08-14",
+ "title": "Algo trading digest — 14 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-14&topic=algo",
+ "source": "/data/algo/2026-08-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Industry and regulation > SEBI speeds up its review of the closing auction",
+   "section": "Industry and regulation",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "India's regulator accelerated talks with high-frequency trading firms and other market players over concerns about the new auction that sets stock closing prices. Source: [Bloomberg, 14 Aug](https://www.bloomberg.com/news/articles/2026-08-14/india-steps-up-review-of-closing-stock-auction-as-concerns-mount)."
+  },
+  {
+   "idx": 1,
+   "title": "Industry and regulation > Tradable Itô Signatures: A Model-Free, Interpretable Framework for Dynamic Hedging",
+   "section": "Industry and regulation",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Tradable Itô Signatures: A Model-Free, Interpretable Framework for Dynamic Hedging. Source: [arXiv, 14 Aug](https://arxiv.org/abs/2608.18120)."
+  },
+  {
+   "idx": 2,
+   "title": "Industry and regulation > Dependence-Informed Sparse Neural Architecture for Stock Return Prediction",
+   "section": "Industry and regulation",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Using neural networks for stock return prediction typically requires choices about depth and hidden-layer width that are difficult to connect to financial interpretation. Source: [arXiv, 14 Aug](https://arxiv.org/abs/2608.14323)."
+  }
+ ]
+}

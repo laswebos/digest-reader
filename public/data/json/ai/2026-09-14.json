@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-09-14",
+ "title": "AI coding digest — 14 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-14&topic=ai",
+ "source": "/data/ai/2026-09-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.271 brings fast mode to Remote sessions",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.271 applies the host's fast-mode setting or /fast to Claude Code Remote sessions on cloud and self-hosted runners where the organization allows it. It also adds mouse support to the /config panel in fullscreen mode. Source: [Claude Code release, 14 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.271)."
+  }
+ ]
+}

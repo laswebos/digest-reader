@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-19",
+ "title": "Crypto digest — 19 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-19&topic=crypto",
+ "source": "/data/crypto/2026-09-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bastion wins conditional OCC approval for a national trust bank charter",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Bastion received conditional approval from the US Office of the Comptroller of the Currency to operate as a national trust bank. Source: [Cointelegraph, 19 Sep](https://cointelegraph.com/news/bastion-wins-conditional-occ-approval-for-national-trust-bank-charter)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Weekly recap: Fed hikes, CLARITY fails, SEC backs tokenized stocks",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "In the week to 19 September the Fed raised rates 25 basis points, the CLARITY Act failed its Senate test and the SEC signalled support for tokenized stocks. Source: [crypto.news, 19 Sep](https://crypto.news/fed-hikes-rates-clarity-fails-sec-backs-tokenized-stocks/)."
+  }
+ ]
+}

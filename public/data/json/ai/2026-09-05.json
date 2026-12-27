@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-09-05",
+ "title": "AI coding digest — 05 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-05&topic=ai",
+ "source": "/data/ai/2026-09-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Meta opens a beta of Muse Code, a terminal coding agent",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Meta AI Research opened a beta of Muse Code, a terminal coding agent for macOS and Linux that runs persistent background agents and keeps a local event log for replays and crash-safe restarts. It uses the new Muse Spark 1.2 model, co-trained with the Muse Code tool harnesses, and ships skills named /plan, /grill and /goal. Source: [Webconsulting Knowledge Base, 05 Sep](https://www.webconsulting.at/en/knowledge-base/4908)."
+  }
+ ]
+}

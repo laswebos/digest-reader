@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-07-30",
+ "title": "Tech news digest — 30 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-30&topic=tech",
+ "source": "/data/tech/2026-07-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Apple Q3 revenue rises 16% to $109.42B",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Apple reported fiscal third-quarter revenue up 16% year on year to $109.42 billion, beating estimates, with net income up 27% to $29.79 billion and China revenue up 22%. Source: [Apple, 30 Jul](https://www.businesswire.com/news/home/20260730284687/en/)."
+  },
+  {
+   "idx": 1,
+   "title": "North Korean group tied to compromised npm packages including axios",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Amazon researchers linked the compromises of four npm packages, including axios, over the past 18 months to a North Korean group. Source: [The Register, 30 Jul](https://www.theregister.com/cyber-crime/2026/07/30/amazon-links-four-poisoned-npm-packages-to-one-north-korean-crew/5281120)."
+  },
+  {
+   "idx": 2,
+   "title": "Wiz finds an Azure CosmosDB flaw that could hit any user",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Wiz said a now-patched flaw in Azure CosmosDB would have let an attacker remotely compromise any user of the service. Source: [Reuters, 30 Jul](https://www.reuters.com/technology/cyber-firm-wiz-says-flaw-could-have-led-mass-exposure-microsoft-cloud-customers-2026-07-30/)."
+  },
+  {
+   "idx": 3,
+   "title": "Nscale will buy Anyscale for about $1.65B",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "London-based Nscale agreed to acquire Anyscale, which helps AI workloads run more efficiently, for about $1.65 billion. Source: [Bloomberg, 30 Jul](https://www.bloomberg.com/news/articles/2026-07-30/nscale-to-buy-ai-software-startup-anyscale-for-1-65-billion)."
+  },
+  {
+   "idx": 4,
+   "title": "Reddit Q2 revenue rises 61% to $805M",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Reddit reported second-quarter revenue up 61% year on year to $805 million, above estimates, and forecast third-quarter revenue ahead of expectations. Source: [CNBC, 30 Jul](https://www.cnbc.com/2026/07/30/reddit-rddt-q2-2026-earnings-report.html)."
+  }
+ ]
+}

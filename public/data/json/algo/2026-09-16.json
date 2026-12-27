@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-09-16",
+ "title": "Algo trading digest — 16 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-16&topic=algo",
+ "source": "/data/algo/2026-09-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Model-free passive execution via order-level shadowing",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper proposes order-level shadowing, a model-free passive execution method, and compares it with schedule-based and liquidity-seeking algorithms. Source: [arXiv, 16 Sep](https://arxiv.org/abs/2609.18019)."
+  }
+ ]
+}

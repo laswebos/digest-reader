@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-10-12",
+ "title": "AI coding digest — 12 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-12&topic=ai",
+ "source": "/data/ai/2026-10-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenCode 2.0.27 lets Code Mode manage Git worktrees",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Code Mode in OpenCode 2.0.27 can create, list and remove Git worktrees, and removing one needs edit approval. The first opencode pair --remote now warns that it opens your server to the network and asks for confirmation, with --yes for scripts. Source: [OpenCode release, 12 Oct](https://github.com/anomalyco/opencode/releases/tag/v2.0.27)."
+  }
+ ]
+}

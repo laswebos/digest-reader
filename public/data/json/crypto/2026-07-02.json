@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-07-02",
+ "title": "Crypto digest — 02 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-02&topic=crypto",
+ "source": "/data/crypto/2026-07-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > TradingView adds round-the-clock Hyperliquid market data",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "TradingView unlocked Hyperliquid markets with round-the-clock data feeds for traders. Source: [crypto.news, 02 Jul](https://crypto.news/tradingview-unlocks-hyperliquid-markets-with-24-7-data/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Ripple-backed OUSD launch hit by a fake issuer scam",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "The launch of Ripple-backed OUSD was disrupted by a fake issuer scam on the XRP Ledger. Source: [crypto.news, 02 Jul](https://crypto.news/ripple-backed-ousd-hit-by-fake-scam-on-xrp-ledger/)."
+  }
+ ]
+}

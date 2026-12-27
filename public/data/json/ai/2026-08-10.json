@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-08-10",
+ "title": "AI coding digest — 10 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-10&topic=ai",
+ "source": "/data/ai/2026-08-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "SWE-Bench ProMax tests refactoring across seven languages",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The benchmark holds 170 expert-curated refactoring tasks taken from real commits in Python, Java, TypeScript, Go, C, C++ and Rust. A task needs coordinated changes across many files that keep behaviour the same. Source: [arXiv 2608.09802, 10 Aug](https://arxiv.org/abs/2608.09802)."
+  }
+ ]
+}

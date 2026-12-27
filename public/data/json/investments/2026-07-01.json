@@ -1,0 +1,29 @@
+{
+ "topic": "investments",
+ "date": "2026-07-01",
+ "title": "Investments digest — 01 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-01&topic=investments",
+ "source": "/data/investments/2026-07-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Family offices > Abu Dhabi's MGX closes a $49B AI fund above target",
+   "section": "Family offices",
+   "cat": "Launch or closure",
+   "cats": [
+    "Launch or closure"
+   ],
+   "text": "MGX raised $49 billion for one of the largest AI-focused funds ever, beating its $45 billion target, and plans to deploy up to $10 billion a year. Source: [Bloomberg, 01 Jul](https://www.bloomberg.com/news/articles/2026-07-01/uae-abu-dhabi-s-mgx-raises-49-billion-for-one-of-the-biggest-ai-funds-ever)."
+  },
+  {
+   "idx": 1,
+   "title": "Family offices > Saudi Aramco's Prosperity7 leads an $800M round in Together AI",
+   "section": "Family offices",
+   "cat": "Allocation",
+   "cats": [
+    "Allocation"
+   ],
+   "text": "Together AI raised $800 million at an $8.3 billion valuation in a round led by Saudi Aramco's Prosperity7, taking its total funding to $1.3 billion. Source: [New York Times, 01 Jul (paid)](https://smry.ai/proxy?url=https%3A%2F%2Fwww.nytimes.com%2F2026%2F07%2F01%2Fbusiness%2Fdealbook%2Ftogether-ai-funding.html)."
+  }
+ ]
+}

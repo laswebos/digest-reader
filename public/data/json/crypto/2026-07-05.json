@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-07-05",
+ "title": "Crypto digest — 05 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-05&topic=crypto",
+ "source": "/data/crypto/2026-07-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Kraken lets tokenized stocks back leveraged crypto trades",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Kraken now accepts tokenized stocks as collateral for leveraged crypto trades. Source: [crypto.news, 05 Jul](https://crypto.news/kraken-lets-tokenized-stocks-power-leveraged-crypto-trades/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Binance outflows triple and ETH withdrawals hit a three-year high",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Binance saw outflows triple while Ethereum withdrawals reached a three-year high. Source: [crypto.news, 05 Jul](https://crypto.news/binance-outflows-triple-as-eth-withdrawals-hit-3-year-high/)."
+  }
+ ]
+}

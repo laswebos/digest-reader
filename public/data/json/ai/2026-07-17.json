@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-07-17",
+ "title": "AI coding digest — 17 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-17&topic=ai",
+ "source": "/data/ai/2026-07-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code /fork copies the conversation into a background session",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.212 makes /fork copy the current conversation into a new background session with its own row in claude agents, so the main chat stays free. Source: [Claude Code release, 17 Jul](https://github.com/anthropics/claude-code/releases/tag/v2.1.212)."
+  }
+ ]
+}

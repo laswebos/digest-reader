@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-07-29",
+ "title": "Crypto digest — 29 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-29&topic=crypto",
+ "source": "/data/crypto/2026-07-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > CFTC loses its bid in Wisconsin to shield prediction markets",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The CFTC lost a court bid in Wisconsin to shield prediction markets from state enforcement. Source: [crypto.news, 29 Jul](https://crypto.news/cftc-loses-wisconsin-bid-to-shield-prediction-markets/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Tether launches USAT on Celo as its second mainnet",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Tether launched its USAT stablecoin on Celo, its second mainnet after Ethereum. Source: [crypto.news, 29 Jul](https://crypto.news/tether-usat-launches-on-celo-as-second-mainnet/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Aviva Investors launches its first tokenized fund on the XRP Ledger",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Aviva Investors launched its first tokenized fund on the XRP Ledger. Source: [crypto.news, 29 Jul](https://crypto.news/aviva-investors-launches-first-tokenized-fund-on-xrpl/)."
+  }
+ ]
+}

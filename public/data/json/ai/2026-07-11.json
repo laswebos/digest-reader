@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-07-11",
+ "title": "AI coding digest — 11 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-11&topic=ai",
+ "source": "/data/ai/2026-07-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Ollama 0.32.0 adds an interactive coding agent to the CLI",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Running ollama now starts an agent that can code and delegate work from the terminal. Source: [Ollama release, 11 Jul](https://github.com/ollama/ollama/releases/tag/v0.32.0)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code turns auto mode on by default for Bedrock, Vertex AI and Foundry",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 2.1.207 no longer needs the CLAUDE_CODE_ENABLE_AUTO_MODE opt-in on Bedrock, Vertex AI and Foundry. It can still be disabled with a setting. Source: [Claude Code release, 11 Jul](https://github.com/anthropics/claude-code/releases/tag/v2.1.207)."
+  }
+ ]
+}

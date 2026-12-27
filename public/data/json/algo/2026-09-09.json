@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-09-09",
+ "title": "Algo trading digest — 09 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-09&topic=algo",
+ "source": "/data/algo/2026-09-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Open-source crypto algo projects > dexamine: a Python package for Uniswap event data",
+   "section": "Open-source crypto algo projects",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "dexamine packages the decoding of Uniswap events on Ethereum into a Python tool for empirical research on decentralised exchange trading and liquidity provision. Source: [arXiv, 9 Sep](https://arxiv.org/abs/2609.10407)."
+  }
+ ]
+}

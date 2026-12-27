@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-07-22",
+ "title": "Crypto digest — 22 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-22&topic=crypto",
+ "source": "/data/crypto/2026-07-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Polymarket takes France to court after regulators block its site",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Polymarket sued France after French regulators blocked access to its website. Source: [crypto.news, 22 Jul](https://crypto.news/polymarket-takes-france-to-court-after-being-blocked/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Tesla holds 11,509 Bitcoin despite a $112M quarterly loss",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Tesla still held 11,509 Bitcoin despite reporting another quarterly loss of $112 million. Source: [crypto.news, 22 Jul](https://crypto.news/tesla-holds-11509-bitcoin-despite-112m-quarterly-loss/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > S&P and Pantera leave Bitcoin out of a new crypto index",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "S&P and Pantera launched a revenue-based crypto index that excludes Bitcoin. Source: [crypto.news, 22 Jul](https://crypto.news/s-p-and-pantera-bitcoin-revenue-based-crypto-index/)."
+  }
+ ]
+}

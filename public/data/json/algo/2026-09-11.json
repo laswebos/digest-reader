@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-09-11",
+ "title": "Algo trading digest — 11 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-11&topic=algo",
+ "source": "/data/algo/2026-09-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Same book, different fills: identifying FIFO execution from aggregate order books",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper shows how aggregate level-2 order book data only partly identify the queue position and fills that price-time priority produces. Source: [arXiv, 11 Sep](https://arxiv.org/abs/2609.13597)."
+  }
+ ]
+}

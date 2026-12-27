@@ -1,0 +1,81 @@
+{
+ "topic": "review",
+ "date": "2026-08-30",
+ "title": "Week in review — 30 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-30&topic=review",
+ "source": "/data/review/2026-08-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AI coding",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Claude Code made native downloads about four times smaller with zstd, Gemini CLI reached 0.57.0, and Codex shipped 0.150.0, 0.150.1 and 0.151.0. Claude Code 2.1.248 added a restricted mode with no shell tools. OpenAI said it will stop giving models to Cursor. Sources: [Claude changelog, 25 Aug](https://claude.com/changelog/claude-code-smaller-install), [Gemini CLI, 25 Aug](https://github.com/google-gemini/gemini-cli/releases/tag/v0.57.0), [Codex CLI, 29 Aug](https://github.com/openai/codex/releases/tag/rust-v0.151.0), [Authority AI Tools, 28 Aug](https://authorityaitools.com/blog/claude-code-2-1-248-august-2026), [Reuters, 29 Aug](https://www.reuters.com/business/media-telecom/openai-end-partnership-with-spacexs-cursor-2026-08-29/)."
+  },
+  {
+   "idx": 1,
+   "title": "Models",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "IBM put Granite 4.2 8B at $0.06 input, GLM-5.3-Flash shipped MIT weights on day one, and Qwen3.8-Flash-Next previewed the Qwen4 architecture. Gemini 3.5 Transcribe and Gemini Omni Flash reached general availability, GLM-5.3 weights came out, and Tencent previewed Hy4 at 774B. Sources: [ModelDrops, 26 Aug](https://modeldrops.com/releases/2026-08), [Google blog, 26 Aug](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe), [Gemini API, 27 Aug](https://ai.google.dev/gemini-api/docs/changelog), [Z.ai, 28 Aug](https://x.com/Zai_org/status/2093354097122455713)."
+  },
+  {
+   "idx": 2,
+   "title": "Tech",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Particle launched Radar, a podcast search engine for agents. A US judge blocked the Pentagon from blacklisting Anthropic, CXMT sued the Pentagon, and OpenAI cut off Cursor. Sources: [TechCrunch, 26 Aug](https://techcrunch.com/2026/08/26/radar-makes-podcasts-searchable-and-usable-by-ai-agents), [Reuters, 28 Aug](https://www.reuters.com/legal/government/us-judge-blocks-pentagons-anthropic-blacklisting-2026-08-28/), [Reuters, 28 Aug](https://www.reuters.com/world/cxmt-sues-pentagon-over-inclusion-list-companies-tied-chinas-military-2026-08-29/)."
+  },
+  {
+   "idx": 3,
+   "title": "Finance",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Gulf stocks fell as Fed Chair Kevin Warsh lifted market-implied odds of a September rate rise to 55.7% from 35.4%. Source: [Reuters, 30 Aug](https://www.reuters.com/world/middle-east/gulf-stocks-fall-fed-rate-hike-bets-rise-after-warsh-remarks-2026-08-30)."
+  },
+  {
+   "idx": 4,
+   "title": "Investments",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "The average CTA lost 0.77% in July and the IASG trend index gave back 2.7%. Asian family offices put money into liquid hedge funds for protection, and Capula built a commodities CTA with an ex-AQR trader. Sources: [Institutional Investor, 24 Aug](https://www.institutionalinvestor.com/article/ctas-hit-trouble-market-trends-reverse), [AsianInvestor Wealth, 26 Aug](https://www.asianinvestorwealth.net/article/hedge-funds-came-back-big-time-asian-family-offices-chase-liquid-protection-an/508262), [Bloomberg, 28 Aug](https://www.bloomberg.com/news/articles/2026-08-28/hedge-fund-capula-launches-new-strategy-in-diversification-push)."
+  },
+  {
+   "idx": 5,
+   "title": "Crypto",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Bitcoin held near $80,000 after its biggest three-day rally since 2023, and spot bitcoin ETFs ran eight days of inflows past $3 billion for August. World Liberty's planned bank is 49% backed by a UAE royal, the WSJ reported. Sources: [CNBC, 24 Aug](https://www.cnbc.com/2026/08/24/crypto-extends-gains-after-biggest-3-day-rally-since-2023.html), [CoinDesk, 27 Aug](https://www.coindesk.com/business/2026/08/27/live-updates-bitcoin-etf-inflows-hit-eight-straight-days-as-august-tops-usd3-billion)."
+  },
+  {
+   "idx": 6,
+   "title": "Algo",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "No item was verified for this week in the backfill."
+  },
+  {
+   "idx": 7,
+   "title": "Hardware",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "nfqws2-keenetic 1.2.5 updated the bundled NFQWS2 binaries to v1.0.4 and nothing else changed. smalltv-mod v2.12.0 freed 8,732 bytes of heap on a short-heap ESP8266, and tinycore-redpill 1.4.3.7 gave static IP up to eight network cards. Sources: [nfqws2-keenetic, 24 Aug](https://github.com/nfqws/nfqws2-keenetic/releases/tag/v1.2.5), [smalltv-mod, 27 Aug](https://github.com/giovi321/smalltv-mod/releases/tag/v2.12.0), [tinycore-redpill, 28 Aug](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.4.3.7)."
+  },
+  {
+   "idx": 8,
+   "title": "HT",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Binance tightened FILUSDT margin tiers from 28 August, affecting open positions, and Flutter 3.47.2 went to the stable channel. Sources: [Binance, 25 Aug](https://www.binance.com/en/support/announcement/detail/4993f59bf68a41b98e786b9a5ae9dee5), [Flutter, 25 Aug](https://github.com/flutter/flutter/releases/tag/3.47.2)."
+  }
+ ]
+}

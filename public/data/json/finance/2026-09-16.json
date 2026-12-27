@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-09-16",
+ "title": "Finance digest — 16 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-16&topic=finance",
+ "source": "/data/finance/2026-09-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Oil surges nearly 4% as the 10-year Treasury yield reaches 5%",
+   "section": "World",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "On 15 September WTI gained nearly 4%, the US 10-year yield reached 5.00% and the S&P 500 fell 0.45%. New York manufacturing orders cooled significantly, yet business costs and selling prices kept rising. Gold fell on a stronger dollar and higher real rates, while some chip stocks rebounded after the previous day's losses. Source: [Goodman Macro, 16 Sep](https://www.goodman-macro.com/en/articles/20260916-main/)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Most Gulf central banks follow the Fed and raise key rates",
+   "section": "MENA",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "After the US Federal Reserve raised its target range by 25 basis points, most Gulf Cooperation Council central banks followed: Saudi Arabia raised its repo rate to 4.50% and reverse repo to 4.00%, the UAE lifted its overnight deposit facility base rate to 3.9%, and Oman raised its repo rate to 4.5%. Source: [Reuters, 16 Sep](https://www.reuters.com/world/middle-east/most-gulf-central-banks-follow-fed-lead-hike-key-interest-rates-2026-09-16)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Saudi debt office closes September sukuk issuance at SAR 1.64bn",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Saudi Arabia's National Debt Management Center closed the September 2026 issuance under its SAR-denominated sukuk programme, allocating SAR 1.640bn across six tranches. The tranches mature between 2029 and later years. Source: [Saudi Ministry of Finance, 16 Sep](https://www.mof.gov.sa/en/mediacenter/News/Pages/News_1692026.aspx)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-10-15",
+ "title": "My hardware digest — 15 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-15&topic=hardware",
+ "source": "/data/hardware/2026-10-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Yandex Station > Morning show, alarms and timers work again on Yandex Stations",
+   "section": "Yandex Station",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Most functions of the Stations, TV Stations and YaOS televisions came back on 15 October, including the morning show, alarms, reminders, timers, weather and answers to questions. The Alice AI chat was partly restored with them. Source: [CNews, 15 Oct](https://www.cnews.ru/news/line/2026-10-15_bolshaya_chast_funktsij_umnyh). Why it matters: an always-on speaker that cannot set a timer is a paperweight in the kitchen."
+  }
+ ]
+}

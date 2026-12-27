@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-09-10",
+ "title": "AI coding digest — 10 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-10&topic=ai",
+ "source": "/data/ai/2026-09-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code gateway pricing now reaches /cost in signed-in clients",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.1.268 gives signed-in Claude Code clients the gateway rates from gateway.yaml through managed settings, so /cost and telemetry match the spend meter. It adds a startup warning when access_control.allow_cidrs is empty. Source: [Claude Code release, 10 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.268)."
+  },
+  {
+   "idx": 1,
+   "title": "Cline Desktop 0.0.25 trims the ChatGPT model picker to usable models",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Cline Desktop 0.0.25 now lists only the Codex models that a ChatGPT plan can use under the ChatGPT Subscription provider. Two code paths had filled the picker from the shared OpenAI catalog, so entries such as GPT-4o and GPT-4.1 appeared among the Codex models. Source: [Cline release, 10 Sep](https://github.com/cline/cline/releases/tag/desktop-v0.0.25)."
+  }
+ ]
+}

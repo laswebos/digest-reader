@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-09-10",
+ "title": "AI models and offers digest — 10 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-10&topic=models",
+ "source": "/data/models/2026-09-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > DeepSeek releases DeepSeek-V4.1-Flash with open weights and API",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "DeepSeek released DeepSeek-V4.1-Flash, the smallest model in its new architecture family, with native visual understanding. It is available as open weights and through the API, and replaces V4 Flash and V4 Flash Vision Exp. Source: [DeepSeek, 10 Sep](https://api-docs.deepseek.com/news/news260910)."
+  },
+  {
+   "idx": 1,
+   "title": "New models and updates > OpenAI puts GPT-Live-1 in the API",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "OpenAI added GPT-Live-1 to its API. The model is listed in the API changelog for 10 September. Source: [OpenAI, 10 Sep](https://openai.com/index/introducing-gpt-live-1-in-the-api/)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Cognition publishes SWE-2, and Cohere adds North Small Translate",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Cognition published SWE-2 on 10 September. The same day Cohere released North Small Translate as an open-weight translation model. Source: [Cognition, 10 Sep](https://cognition.com/blog/swe-2)."
+  }
+ ]
+}

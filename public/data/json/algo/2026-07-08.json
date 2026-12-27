@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-07-08",
+ "title": "Algo trading digest — 08 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-08&topic=algo",
+ "source": "/data/algo/2026-07-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Crypto market structure and quant research > Where does Ethereum validators' money go? A spectral analysis",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper introduces a spectral method that measures concentration on the destination side of Ethereum validator flows, not only who validates blocks. Source: [arXiv, 08 Jul](https://arxiv.org/abs/2608.23577v1)."
+  }
+ ]
+}

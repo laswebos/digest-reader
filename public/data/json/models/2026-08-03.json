@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-08-03",
+ "title": "AI models and offers digest — 3 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-03&topic=models",
+ "source": "/data/models/2026-08-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Alibaba opens Qwen3.8-Max at $2 and $6 per million tokens",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Qwen3.8-Max is a 2.4 trillion parameter mixture-of-experts model with about 95 billion active parameters and a 1M token context. The API opened on 3 August; Alibaba said open weights would follow. Source: [Capital and Compute, 14 Aug](https://capitalandcompute.net/blog/new-ai-models-august-2026)."
+  }
+ ]
+}

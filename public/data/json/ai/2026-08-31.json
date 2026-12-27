@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-08-31",
+ "title": "AI coding digest — 31 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-31&topic=ai",
+ "source": "/data/ai/2026-08-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenClaw 2.0 lands with an easier setup and a rebuilt browser app",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Version 2.0 of the open-source agent comes with a simpler setup and a rebuilt browser app. Source: [TechSpot, 31 Aug](https://www.techspot.com/news/113686-openclaw-20-lands-easier-setup-rebuilt-browser-app.html)."
+  },
+  {
+   "idx": 1,
+   "title": "A few neurons show when an agent misuses a tool",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper detects three failures from sparse activations: invalid arguments, needless calls and skipped calls. It then steers those neurons to cut the errors. Source: [arXiv, 31 Aug](https://arxiv.org/abs/2608.30211)."
+  },
+  {
+   "idx": 2,
+   "title": "Cline's desktop app reaches 0.0.21 on the last day of August",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The desktop build and its beta came out on 31 August, three days after desktop 0.0.20. Source: [Cline release, 31 Aug](https://github.com/cline/cline/releases/tag/desktop-v0.0.21)."
+  }
+ ]
+}

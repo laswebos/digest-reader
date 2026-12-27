@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-10-17",
+ "title": "My hardware digest — 17 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-17&topic=hardware",
+ "source": "/data/hardware/2026-10-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 8 > First LineageOS 18.1 build for the Echo Show 8 (2nd gen) arrives",
+   "section": "Echo Show 8",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "R0rt1z2 published lineage-18.1-athena-v0.1 on 17 October, the first LineageOS 18.1 image for the Echo Show 8 from 2021, codename athena. The release warns that some features are untested and bugs are likely, because the Show 8 uses a different chip from the MT8163 Echoes. Source: [amazon-oss, 17 Oct](https://github.com/amazon-oss/releases/releases/tag/lineage-18.1-athena-v0.1). Why it matters: the 2nd gen Show 8 now has a path off Amazon's firmware at all."
+  }
+ ]
+}

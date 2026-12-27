@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-09-21",
+ "title": "Tech news digest — 21 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-21&topic=tech",
+ "source": "/data/tech/2026-09-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Google unveils Googlebook laptops from five makers at $899 and up",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google unveiled Googlebook hardware with flagship devices from Acer, ASUS, Dell, HP and Lenovo. The laptops offer deep Android integration, come in October and start at $899. Source: [9to5Google, 21 Sep](https://9to5google.com/2026/09/21/googlebook-launch/)."
+  },
+  {
+   "idx": 1,
+   "title": "Nscale S-1: Microsoft and Anthropic are 85% of $103bn in contracts",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Nscale's S-1 filing shows Microsoft and Anthropic account for 85% of its $103bn in total contract value. Only $2.6bn of contract value was active as of late August. Source: [Bloomberg, 21 Sep](https://www.bloomberg.com/news/articles/2026-09-21/anthropic-and-microsoft-dominate-nscale-s-103-billion-in-contracts)."
+  },
+  {
+   "idx": 2,
+   "title": "Z.ai disables ZCode features after a code-upload security issue",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Z.ai open-sourced its coding harness ZCode and disabled certain features after users said ZCode was uploading codebases to overseas servers without consent. Source: [Reuters, 21 Sep](https://www.reuters.com/legal/litigation/chinas-zai-disables-ai-coding-assistant-features-after-security-issue-2026-09-21/)."
+  }
+ ]
+}

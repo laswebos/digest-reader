@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-08-30",
+ "title": "Algo trading digest — 30 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-30&topic=algo",
+ "source": "/data/algo/2026-08-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Who Are a Firm's Economic Peers? Mapping a Latent Information Field with Language Models",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Identifying a firm's economic peers matters for benchmarking, risk measurement, and understanding return dependence, yet a diversified firm may have no single natural peer. Source: [arXiv, 30 Aug](https://arxiv.org/abs/2608.29669)."
+  },
+  {
+   "idx": 1,
+   "title": "Portfolio Risk Bounds without Cross-Asset Return Covariances: Distributional Fields from Language-Model Representations",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Portfolio risk assessment ordinarily relies on reliable estimates of cross-asset return covariances, which are difficult to obtain in short, high-dimensional panels. Source: [arXiv, 30 Aug](https://arxiv.org/abs/2608.29692)."
+  }
+ ]
+}

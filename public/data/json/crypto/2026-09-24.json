@@ -1,0 +1,49 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-24",
+ "title": "Crypto digest — 24 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-24&topic=crypto",
+ "source": "/data/crypto/2026-09-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > EU watchdogs warn quantum computing poses an imminent threat",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "EU financial supervisors warned that quantum computing could soon break the encryption used by blockchains and urged crypto firms to plan migrations. Source: [CoinDesk, 24 Sep](https://www.coindesk.com/tech/2026/09/24/eu-financial-watchdogs-warn-quantum-computing-poses-imminent-threat-to-blockchain-encryption)."
+  },
+  {
+   "idx": 1,
+   "title": "World > UK's largest banks complete first interbank tokenized deposit transactions",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "The UK's biggest banks completed the world's first interbank transactions using tokenized deposits, in a rehearsal for digital pound payments. Source: [CoinDesk, 24 Sep](https://www.coindesk.com/business/2026/09/24/uk-s-largest-banks-complete-world-s-first-interbank-transactions-using-tokenized-deposits)."
+  },
+  {
+   "idx": 2,
+   "title": "World > ARK and Securitize to tokenize a venture fund holding OpenAI and Anthropic",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Cathie Wood's ARK partnered with Securitize to tokenize a venture fund that holds stakes in OpenAI and Anthropic. Source: [CoinDesk, 24 Sep](https://www.coindesk.com/business/2026/09/24/cathie-wood-s-ark-teams-with-securitize-to-tokenize-venture-fund-with-openai-anthropic-stakes)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > UAE opens virtual asset market to CBUAE-licensed institutions",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The UAE Securities and Commodities Authority's board adopted Resolution No. 16 of 2026, allowing institutions licensed by the central bank to offer virtual asset products and services. Source: [Pinsent Masons, 24 Sep](https://www.pinsentmasons.com/en-gb/out-law/news/uae-central-bank-licensed-financial-institutions-virtual-asset-market)."
+  }
+ ]
+}

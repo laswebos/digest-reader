@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-08-05",
+ "title": "Tech news digest — 5 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-05&topic=tech",
+ "source": "/data/tech/2026-08-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Changes at Google DeepMind: Demis Hassabis from CEO to Chair, Jeff Dean departs",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Changes at Google DeepMind: Demis Hassabis from CEO to Chair, Jeff Dean departs. Source: [Google blog, 5 Aug](https://blog.google/company-news/inside-google/message-ceo/next-chapter-ai-momentum/)."
+  },
+  {
+   "idx": 1,
+   "title": "Civilian plane crash in New Mexico tied to military GPS blocking",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Drone warfare is making the skies more dangerous, even for airplanes far from the battlefield. Source: [Wired, 5 Aug](https://www.wired.com/story/a-civilian-plane-crashed-in-new-mexico-was-the-militarys-tech-to-blame/)."
+  },
+  {
+   "idx": 2,
+   "title": "Muse Code and Muse Spark 1.2",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Introducing Muse Code, a terminal coding agent powered by Muse Spark 1.2, with persistent background agents, repository-scale execution, and built-in verification. Source: [Meta AI Research, 5 Aug](https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2)."
+  },
+  {
+   "idx": 3,
+   "title": "Cops Used Flock to Track a Man Across State Lines for a Pretextual Weed Search",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The vehicle travels to Michigan frequently which is a known source state for marijuana as it is legal there,\" a probable cause justification reads. Source: [404 Media, 5 Aug](https://www.404media.co/cops-used-flock-to-track-a-man-across-state-lines-to-create-pretext-to-search-his-car-for-weed/)."
+  }
+ ]
+}

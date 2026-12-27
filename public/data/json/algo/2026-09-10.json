@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-09-10",
+ "title": "Algo trading digest — 10 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-10&topic=algo",
+ "source": "/data/algo/2026-09-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Deep learning of robust market making under regime-switching order flow",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The authors train market-making policies that hold up when order flow switches regimes, benchmarking against Avellaneda-Stoikov and Guéant-Lehalle-Fernandez-Tapia models. Source: [arXiv, 10 Sep](https://arxiv.org/abs/2609.11614)."
+  }
+ ]
+}

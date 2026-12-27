@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-08-16",
+ "title": "AI coding digest — 16 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-16&topic=ai",
+ "source": "/data/ai/2026-08-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "AgentMemBench scores how agents keep memory over long conversations",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The benchmark measures long-term memory strategies, the part that breaks first when a context window cannot hold months of interaction. Source: [arXiv, 16 Aug](https://arxiv.org/abs/2608.14402)."
+  }
+ ]
+}

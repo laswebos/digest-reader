@@ -1,0 +1,159 @@
+{
+ "topic": "launches",
+ "date": "2026-10-24",
+ "title": "Startups and product launches digest — 24 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-24&topic=launches",
+ "source": "/data/launches/2026-10-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "UseIt Studio designs a real, editable file you can print",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Describe a pin, sticker, box or card in one sentence, answer the questions a designer would ask, and get an editable design file with real dimensions, bleed and dielines. Launch: [UseIt Studio on Product Hunt](https://www.producthunt.com/products/useit-studio-from-idea-to-delivery). Maker: [useit.im](https://useit.im). Source: Product Hunt, 21 Oct."
+  },
+  {
+   "idx": 1,
+   "title": "BAND governs how agents and people work together",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "BAND puts a shared interaction layer between distributed AI agents and human teams, with governance over how agents message and coordinate instead of orchestrating them task by task. Launch: [BAND for Developers on Product Hunt](https://www.producthunt.com/products/band). Maker: [band.ai](https://www.band.ai). Source: Product Hunt, 21 Oct."
+  },
+  {
+   "idx": 2,
+   "title": "Needle runs outbound from one prompt in your agent",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Needle finds and enriches leads and reaches them on the channel they use, driven by one prompt inside Claude, ChatGPT or Grok. Launch: [Needle on Product Hunt](https://www.producthunt.com/products/needle-3). Maker: [needle.app](https://needle.app). Source: Product Hunt, 21 Oct."
+  },
+  {
+   "idx": 3,
+   "title": "The Library joins a company's data across 100 platforms",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Querri's The Library connects, cleans and combines data from more than 100 sources, learns the company's definitions, then answers questions, builds dashboards and runs recurring analysis, also from Claude and ChatGPT. Launch: [The Library on Product Hunt](https://www.producthunt.com/products/querri). Maker: [querri.com](https://www.querri.com). Source: Product Hunt, 21 Oct."
+  },
+  {
+   "idx": 4,
+   "title": "TwinMind transcribes meetings and dictates on Mac and Windows",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "TwinMind captures what you say and hear in meetings, lectures and conversations, transcribes and summarises it, offers suggestions and builds context for an AI second brain. Launch: [TwinMind for Desktop on Product Hunt](https://www.producthunt.com/products/twinmind). Maker: [twinmind.com](https://twinmind.com). Source: Product Hunt, 21 Oct."
+  },
+  {
+   "idx": 5,
+   "title": "SuperCMO turns your coding agent into a marketing chief",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Apache-2.0 agent skills teach Claude Code, Cursor or Codex a brand, study competitors' ads, rank what to test and write and render ads, with approval before anything expensive renders. Launch: [SuperCMO AI on Product Hunt](https://www.producthunt.com/products/supercmo-ai). Maker: [getsupercmo.ai](https://getsupercmo.ai/go/ph). Source: Product Hunt, 21 Oct."
+  },
+  {
+   "idx": 6,
+   "title": "Notion rebuilds its agents to run for 24 hours or more",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Notion's Auto agents got a new harness with a computer, a browser and a review mode, route each task to the best model, and are said to match Opus 5.5 and Astra at about 90% lower cost, paid through a new credit system. Launch: [Notion Auto on Product Hunt](https://www.producthunt.com/products/notion-99). Maker: [notion.com/releases](https://www.notion.com/releases/2026-10-19). Source: Product Hunt, 21 Oct."
+  },
+  {
+   "idx": 7,
+   "title": "The Brains serves founders and investors as MCP servers",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "The Brains turns public talks, essays, interviews and posts from 37 founders and investors into MCP servers that answer with quoted, linked sources inside Claude, Cursor, ChatGPT or Codex. MIT licensed. Launch: [The Brains on Product Hunt](https://www.producthunt.com/products/the-brains). Maker: [brains.ceo](https://brains.ceo). Source: Product Hunt, 21 Oct."
+  },
+  {
+   "idx": 8,
+   "title": "Flagsmith adds A/B tests on top of its feature flags",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Flagsmith Experiments runs tests on the flags a team already uses, hosted, in a private cloud or on premises. Launch: [Flagsmith Experiments on Product Hunt](https://www.producthunt.com/products/flagsmith). Maker: [flagsmith.com](https://www.flagsmith.com/feature/experimentation-platform). Source: Product Hunt, 21 Oct."
+  },
+  {
+   "idx": 9,
+   "title": "Mouse-1 makes the small decisions inside an agent harness",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Mouse-1 takes an agent's state and options and returns a probability, so the harness handles hundreds of small decisions while the main model does the reasoning. Its makers say it is 163 times cheaper and 65 times faster than GPT-6 Sol. Launch: [Mouse-1 on Product Hunt](https://www.producthunt.com/products/mouse-1). Maker: [mouse.dev/api](https://mouse.dev/api). Source: Product Hunt, 21 Oct."
+  },
+  {
+   "idx": 10,
+   "title": "MOVO AI makes long videos from a phone",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "MOVO plans, creates and refines a long-form video from the phone or the web, keeps characters and scenes consistent and keeps working with the screen locked. Launch: [MOVO AI on Product Hunt](https://www.producthunt.com/products/movo-ai). Maker: [movoai.pro](https://movoai.pro/). Source: Product Hunt, 23 Oct."
+  },
+  {
+   "idx": 11,
+   "title": "Ovren puts AI engineers on the backlog you never reach",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Ovren's frontend and backend agents work inside the real codebase on scoped tasks and deliver reviewable changes, and nothing ships without approval. Launch: [Ovren Live Preview on Product Hunt](https://www.producthunt.com/products/ovren). Maker: [ovren.ai](https://www.ovren.ai). Source: Product Hunt, 23 Oct."
+  },
+  {
+   "idx": 12,
+   "title": "ElevenLabs Realtime reaches first audio in 570 milliseconds",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Eleven Realtime is a family of speech-to-speech models tuned end to end for voice agents, in Mini for conversation and Max for complex tasks, with more than 90 languages and an OpenAI-compatible realtime API. Launch: [ElevenLabs Realtime on Product Hunt](https://www.producthunt.com/products/realtime-max-mini). Maker: [elevenlabs.io/realtime](https://elevenlabs.io/realtime). Source: Product Hunt, 23 Oct."
+  },
+  {
+   "idx": 13,
+   "title": "Context Engine keeps one memory for agents and the team",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Claude, ChatGPT, Cursor and Claude Code write to Context Engine as they work, and the people on the team read it, ask it questions and add files. Free to start. Launch: [Context Engine on Product Hunt](https://www.producthunt.com/products/context-engine-2). Maker: [contextengine.com](https://contextengine.com/). Source: Product Hunt, 23 Oct."
+  },
+  {
+   "idx": 14,
+   "title": "FLUX 3 Max makes 10-second video in about 12 seconds",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "fal released FLUX 3 Max for fast, short AI video generation, available through its model API alongside other generative media models. Launch: [FLUX 3 Max on Product Hunt](https://www.producthunt.com/products/fal-ai). Maker: [fal.ai](https://fal.ai). Source: Product Hunt, 23 Oct."
+  }
+ ]
+}

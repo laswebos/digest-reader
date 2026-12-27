@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-10-19",
+ "title": "Algo trading digest — 19 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-19&topic=algo",
+ "source": "/data/algo/2026-10-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Rules and stops kept four trading agents inside their declared risk",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The study followed 2,627 closed positions by four agents from February to August 2026, mostly simulated at a 0.09% round-trip fee with 18% real Hyperliquid orders. Agents kept 97.5% of gross loss within declared stops, and 23 of 24 runs respected a five-position limit. Rule adherence was high even for the losing agent; profit tracked how often each beat its break-even win rate. Source: [arXiv 2610.26324, 19 Oct](https://arxiv.org/abs/2610.26324). Why it matters: following the rules and making money are separate results."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > A spread's uncertainty matters more than its point estimate",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper trains a neural filter to return the full posterior over a residual spread's state for a whole cross-section in one pass. On simulated paths the posterior is no more accurate than a point estimate; its value is that it reports its own uncertainty, which the trading rule can then use. Source: [arXiv 2610.25802, 19 Oct](https://arxiv.org/abs/2610.25802)."
+  }
+ ]
+}

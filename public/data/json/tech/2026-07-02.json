@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-07-02",
+ "title": "Tech news digest — 02 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-02&topic=tech",
+ "source": "/data/tech/2026-07-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Microsoft puts $2.5B into a unit that embeds engineers with customers",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Microsoft formed the Microsoft Frontier Company and is investing $2.5 billion to place 6,000 forward-deployed engineers inside customers to deploy AI systems. Source: [GeekWire, 02 Jul](https://www.geekwire.com/2026/microsoft-announces-2-5b-frontier-company-to-embed-ai-engineers-inside-customers/)."
+  },
+  {
+   "idx": 1,
+   "title": "EU court upholds Google's €4.1B Android antitrust fine",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The European Court of Justice ruled that Google's earlier defeat against a €4.1 billion European Commission penalty over its Android market power should stand. Source: [Bloomberg, 02 Jul](https://www.bloomberg.com/news/articles/2026-07-02/google-loses-eu-court-fight-over-4-1-billion-android-fine)."
+  },
+  {
+   "idx": 2,
+   "title": "Cloudflare gives AI crawlers a 15 September deadline to identify themselves",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Cloudflare set a September 15 deadline for AI companies to separate their crawlers into search, AI training and other uses. Source: [NBC News, 02 Jul](https://www.nbcnews.com/tech/tech-news/cloudflare-sets-ai-crawler-deadline-separate-search-blocked-rcna352446)."
+  },
+  {
+   "idx": 3,
+   "title": "Anthropic has started early work on a custom AI server chip",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Sources told The Information that Anthropic has begun early-stage development of its own AI server chip and has held preliminary talks with suppliers. Source: [The Information, 02 Jul](https://www.theinformation.com/articles/anthropic-talks-samsung-manufacture-custom-ai-chip)."
+  }
+ ]
+}

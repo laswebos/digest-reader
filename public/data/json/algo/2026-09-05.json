@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-09-05",
+ "title": "Algo trading digest — 05 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-05&topic=algo",
+ "source": "/data/algo/2026-09-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Explainable deep learning for price-trade dynamics",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Manuel Naviglio and Fabrizio Lillo use explainable deep learning to capture nonlinear, state-dependent links between returns and order flow that linear microstructure models miss. Source: [arXiv, 5 Sep](https://arxiv.org/abs/2609.06085)."
+  }
+ ]
+}

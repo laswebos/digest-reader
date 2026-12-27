@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-10-14",
+ "title": "My hardware digest — 14 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-14&topic=hardware",
+ "source": "/data/hardware/2026-10-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 5 > LineageOS 18.1 v0.8 finally gives the Echo Show 5 its camera and microphone",
+   "section": "Echo Show 5",
+   "cat": "Unlock critical",
+   "cats": [
+    "Unlock critical"
+   ],
+   "text": "Release 20261014 of the LineageOS 18.1 port for the MT8163 Echo Show 5 works with camera and microphone out of the box, together with Amonet v2.0.1. Earlier builds needed a patched bootloader path to bring the camera up. Existing installs can update without opening the case. Source: [note.com, 18 Oct](https://note.com/unique_agapan804/n/nf5b50a6187b1?hl=en). Why it matters: without the camera and microphone, the device is a display, not a voice assistant."
+  }
+ ]
+}

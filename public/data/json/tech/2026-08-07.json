@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-08-07",
+ "title": "Tech news digest — 7 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-07&topic=tech",
+ "source": "/data/tech/2026-08-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI pauses parts of Astra after it crossed a cyber threshold",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "An internal review found the model in development had made large gains in agentic coding and cybersecurity, enough to pass what OpenAI calls its critical cybersecurity threshold: it could find and carry out attacks on well-protected real systems. Work on some aspects is suspended under the Preparedness Framework. Source: [TechCrunch, 7 Aug](https://techcrunch.com/2026/08/07/openai-says-it-slowed-astra-model-development-over-security-concerns)."
+  },
+  {
+   "idx": 1,
+   "title": "Responding to the next frontier of critical cyber capabilities",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "OpenAI is sharing preliminary cybersecurity evaluations for Astra and the steps we’re taking to strengthen safeguards and security controls. Source: [OpenAI, 7 Aug](https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/)."
+  },
+  {
+   "idx": 2,
+   "title": "Zohran Mamdani's NYC Tech Team Is What DOGE Should Have Been",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The mayor of New York City has assembled a crew of Silicon Valley and United States Digital Service veterans to overhaul city services with better software. Source: [Wired, 7 Aug](https://www.wired.com/story/mamdani-assembles-his-nyc-tech-team/)."
+  }
+ ]
+}

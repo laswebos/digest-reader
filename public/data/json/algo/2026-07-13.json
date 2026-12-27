@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-07-13",
+ "title": "Algo trading digest — 13 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-13&topic=algo",
+ "source": "/data/algo/2026-07-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Open-source crypto algo projects > CCXT 4.5.65 updates exchange code and builds",
+   "section": "Open-source crypto algo projects",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "CCXT 4.5.65 adds exchange and network code changes, covers Atom and Cosmos networks in tests, and replaces the Python setup.py build step. Source: [ccxt release, 13 Jul](https://github.com/ccxt/ccxt/releases/tag/v4.5.65)."
+  }
+ ]
+}

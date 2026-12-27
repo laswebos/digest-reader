@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-09-28",
+ "title": "AI coding digest — 28 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-28&topic=ai",
+ "source": "/data/ai/2026-09-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Sonnet 5.5 becomes the default Sonnet model on the Anthropic API",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code v2.1.284 adds Claude Sonnet 5.5 as the default Sonnet model on the Anthropic API, with a 1M-token context window, $2 per million input tokens, $10 per million output tokens and $0.20 cache reads. The same version adds a Yes, but ask again next time answer to auto mode's prompt before a read outside the working directories. Source: [Claude Code release, 28 Sep](https://github.com/anthropics/claude-code/releases/tag/v2.1.284)."
+  },
+  {
+   "idx": 1,
+   "title": "Codex CLI 0.158.0 adds OAuth client secrets and bearer-token security",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Codex CLI 0.158.0 connects to MCP servers that require pre-registered OAuth client secrets, including through codex mcp add --oauth-client-secret, and secures direct exec-server WebSocket connections with bearer tokens. Fullscreen transcript copy-on-select and right-click paste can be configured, and copies keep Markdown formatting. Source: [Codex release, 28 Sep](https://github.com/openai/codex/releases/tag/rust-v0.158.0)."
+  }
+ ]
+}

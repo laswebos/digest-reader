@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-08-25",
+ "title": "My hardware digest — 25 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-25&topic=hardware",
+ "source": "/data/hardware/2026-08-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > KeeneticOS 5.1.4 fixes the Wi-Fi Monitor order and the Traffic Monitor legend",
+   "section": "Keenetic",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "The main-channel build sorts bands correctly on the Wi-Fi Monitor page and its dashboard card, updates the Wireless Network section on the Segments page and aligns the Traffic Monitor legend. It is dated 25/08/2026. Source: [Keenetic release notes, 25 Aug](https://support.keenetic.ua/hero/kn-1011/en/9109-latest-main-release.html)."
+  }
+ ]
+}

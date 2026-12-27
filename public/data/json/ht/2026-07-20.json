@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-07-20",
+ "title": "HT project digest — 20 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-20&topic=ht",
+ "source": "/data/ht/2026-07-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance Stocks adds API trading",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Stocks now supports API trading. Source: [Binance, 20 Jul](https://www.binance.com/en/support/announcement/95d746cb2b5e4d179c50d0026dd7dfbe)."
+  },
+  {
+   "idx": 1,
+   "title": "Tick sizes change for USDⓈ-M perpetuals on 21 and 22 July",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance announced tick-size updates for multiple USDⓈ-M perpetual futures contracts, effective on 21 and 22 July. Source: [Binance, 20 Jul](https://www.binance.com/en/support/announcement/f74b3070321a4cdaaea15f9dd8ceb0e8)."
+  }
+ ]
+}

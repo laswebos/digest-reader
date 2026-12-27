@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-08-27",
+ "title": "My hardware digest — 27 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-27&topic=hardware",
+ "source": "/data/hardware/2026-08-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GeekMagic SmallTV Pro > smalltv-mod v2.12.0 gives a short-heap ESP8266 8,732 more bytes",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "A second ESP8266 image compiles out Home Assistant screens and the Claude usage meter to free heap, which is what a device needs when the radar scope or a cash.ch ticker goes blank with no error. Nothing changes for devices that already work, and nothing changes on the ESP32 boards. Source: [smalltv-mod v2.12.0, 27 Aug](https://github.com/giovi321/smalltv-mod/releases/tag/v2.12.0)."
+  }
+ ]
+}

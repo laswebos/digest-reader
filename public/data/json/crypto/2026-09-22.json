@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-09-22",
+ "title": "Crypto digest — 22 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-22&topic=crypto",
+ "source": "/data/crypto/2026-09-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Binance takes a $100m stake in Circle under a USDC deal",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Binance bought a $100m stake in Circle as part of a five-year promotion deal for USDC that could reward the exchange with up to 150 million CIRCLE tokens. Source: [Decrypt, 22 Sep](https://decrypt.co/378910/binance-takes-100m-stake-in-circle-under-five-year-usdc-promotion-deal)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Binance probed by US prosecutors over sanctions violations",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "US federal prosecutors opened a probe into Binance over possible sanctions violations, Bloomberg reported. Source: [CoinDesk, 22 Sep](https://www.coindesk.com/policy/2026/09/22/binance-probed-by-u-s-federal-prosecutors-for-sanctions-violations-bloomberg)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Canada's Big Six banks launch an interbank tokenized deposit plan",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Canada's six largest banks teamed up to launch a shared interbank tokenized deposit network. Source: [CoinDesk, 22 Sep](https://www.coindesk.com/business/2026/09/22/canada-s-big-six-banks-unite-to-launch-interbank-tokenized-deposit-initiative)."
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "topic": "launches",
+ "date": "2026-08-01",
+ "title": "Startups and product launches digest — 1 Aug 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-08-01&topic=launches",
+ "source": "/data/launches/2026-08-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "NudgeForMe follows up on threads that went quiet",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "It scans sent mail for threads where nobody replied and drafts a follow-up inside your own mailbox, starting in draft mode for review. It finished first on Product Hunt for 1 August. Source: [Product Hunt, 1 Aug](https://www.producthunt.com/posts/nudgeforme)."
+  },
+  {
+   "idx": 1,
+   "title": "DeepSeek-V4-Flash-0731 offers agent work at Flash prices",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "The launch page billed the model as frontier agent intelligence at Flash prices and placed second on the day. Source: [Product Hunt, 1 Aug](https://www.producthunt.com/posts/deepseek)."
+  },
+  {
+   "idx": 2,
+   "title": "Port22 puts a Mac's coding agents on your phone",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "When an agent waits for permission, the phone buzzes and you tap the option it offered. It attaches to agents you already run, with no wrapper. Maker: [tryport22.com](https://tryport22.com/). Source: [Product Hunt, 1 Aug](https://www.producthunt.com/posts/port22)."
+  },
+  {
+   "idx": 3,
+   "title": "AgentMicro shows Codex task status in the macOS menu bar",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "It supervises parallel Codex Desktop and CLI tasks, shows state, project and elapsed time, and opens the matching task in one click. It reads local metadata only. Maker: [agentmicro.cc](https://agentmicro.cc/). Source: [Product Hunt, 1 Aug](https://www.producthunt.com/posts/agentmicro)."
+  },
+  {
+   "idx": 4,
+   "title": "TerminalWidget sends script output to desktop widgets",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The launch puts command output on Desktop and Home screen widgets instead of a terminal window. Source: [Product Hunt, 1 Aug](https://www.producthunt.com/posts/terminalwidget)."
+  },
+  {
+   "idx": 5,
+   "title": "TraceLLM adds OpenTelemetry tracing to production AI apps",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The tool brings OpenTelemetry instrumentation to running AI applications so teams can trace their calls. Source: [Product Hunt, 1 Aug](https://www.producthunt.com/posts/tracellm)."
+  },
+  {
+   "idx": 6,
+   "title": "EssayKraft writes essays natively on Mac and iPad",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "The launch is a native essay-writing app for Mac and iPad rather than a web editor. Source: [Product Hunt, 1 Aug](https://www.producthunt.com/posts/essaykraft)."
+  },
+  {
+   "idx": 7,
+   "title": "Yamanote 3D lets you ride the Tokyo loop from a browser",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "You walk through an E235 carriage, sit down and get off at stations in a free browser experience built for train sounds and city ambience. Maker: [yamanote-3d.com](https://yamanote-3d.com/). Source: [Product Hunt, 1 Aug](https://www.producthunt.com/posts/yamanote-3d)."
+  },
+  {
+   "idx": 8,
+   "title": "Tandem sells office leasing as an AI-native brokerage",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "The launch describes an AI-native brokerage for office leasing. Source: [Product Hunt, 1 Aug](https://www.producthunt.com/posts/tandem-11)."
+  },
+  {
+   "idx": 9,
+   "title": "Poth Labs calls itself the customer brain for a company",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "The launch positions Poth Labs as a single customer brain for the whole company. Source: [Product Hunt, 1 Aug](https://www.producthunt.com/posts/poth-labs)."
+  },
+  {
+   "idx": 10,
+   "title": "Customer.io ships its Summer Release for customer messaging",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "The release adds new ways to reach customers at the moments that matter, according to the launch page. Source: [Product Hunt, 1 Aug](https://www.producthunt.com/posts/customer-io)."
+  }
+ ]
+}

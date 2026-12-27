@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-07-05",
+ "title": "AI models and offers digest — 05 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-05&topic=models",
+ "source": "/data/models/2026-07-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New models and updates > Baidu's Unlimited OCR reads dozens of pages in one pass",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Baidu released an OCR model that handles dozens of document pages in a single pass by treating memory like human forgetting. Source: [The Decoder, 05 Jul](https://the-decoder.com/baidus-unlimited-ocr-processes-dozens-of-document-pages-in-one-pass-by-treating-memory-like-human-forgetting/)."
+  }
+ ]
+}

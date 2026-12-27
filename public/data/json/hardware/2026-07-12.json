@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-07-12",
+ "title": "My hardware digest — 12 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-12&topic=hardware",
+ "source": "/data/hardware/2026-07-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GeekMagic SmallTV Pro > SmallTV-mod v2.8.2 fixes a memory regression that blanked cash.ch",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "SmallTV-mod v2.8.2 fixes a memory regression from the NTP clock that could blank cash.ch tickers on the ESP8266. Source: [smalltv-mod release, 12 Jul](https://github.com/giovi321/smalltv-mod/releases/tag/v2.8.2)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-09-30",
+ "title": "Algo trading digest — 30 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-30&topic=algo",
+ "source": "/data/algo/2026-09-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > QuantCode model: specialising language models for executable trading code",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Chernysh and Ekhtibarov train a language model specialised for turning natural-language strategy descriptions into executable algorithmic trading code. Source: [arXiv, 30 Sep](https://arxiv.org/abs/2609.39420)."
+  }
+ ]
+}

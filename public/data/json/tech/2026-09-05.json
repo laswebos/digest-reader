@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-09-05",
+ "title": "Tech news digest — 05 Sep 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-09-05&topic=tech",
+ "source": "/data/tech/2026-09-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI rolls GPT-6 Astra out to paid ChatGPT and Codex users",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI began rolling GPT-6 Astra out to Plus, Pro, Enterprise and Business users in ChatGPT Work and Codex and in the API, a day after the model's launch. Source: [9to5Mac, 04 Sep](https://9to5mac.com/2026/09/04/openai-releasing-major-upgrade-to-chatgpt-and-codex-with-gpt-6-astra-details-here/)."
+  },
+  {
+   "idx": 1,
+   "title": "Micro1 offers $12.5m for Spirit Airlines' training data",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "AI training data startup Micro1 offered $12.5m for Spirit Airlines' data. The bid faces hurdles because Spirit already has a $10m deal with Google. Source: [Bloomberg, 04 Sep](https://www.bloomberg.com/news/articles/2026-09-04/ai-startup-micro1-seeks-to-topple-google-s-bid-for-spirit-data)."
+  }
+ ]
+}

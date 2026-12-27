@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-07-07",
+ "title": "Algo trading digest — 07 Jul 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-07-07&topic=algo",
+ "source": "/data/algo/2026-07-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Can reinforcement learning find price manipulation?",
+   "section": "Research and strategy ideas",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The paper tests whether a model-free reinforcement learning agent can find and exploit price manipulation better than a model-based approach that assumes a correct model. Source: [arXiv, 07 Jul](https://arxiv.org/abs/2607.06121v1)."
+  },
+  {
+   "idx": 1,
+   "title": "Code and libraries for algo trading > tsbootstrap adds conformal prediction for time series",
+   "section": "Code and libraries for algo trading",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The tsbootstrap library offers distribution-free uncertainty quantification and conformal prediction for time series, where standard IID bootstrap and conformal methods do not apply. Source: [arXiv, 07 Jul](https://arxiv.org/abs/2607.06690v1)."
+  },
+  {
+   "idx": 2,
+   "title": "Crypto market structure and quant research > Tick bars versus minute bars for crypto, compared at matched frequency",
+   "section": "Crypto market structure and quant research",
+   "cat": "Study",
+   "cats": [
+    "Study"
+   ],
+   "text": "The paper compares six information bar types built from Binance BTCUSDT tick data and one-minute bars for crypto research. Source: [arXiv, 07 Jul](https://arxiv.org/abs/2608.26158v1)."
+  }
+ ]
+}

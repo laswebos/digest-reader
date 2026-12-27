@@ -1,0 +1,29 @@
+{
+ "topic": "investments",
+ "date": "2026-10-13",
+ "title": "Investments digest — 13 Oct 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-10-13&topic=investments",
+ "source": "/data/investments/2026-10-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hedge funds > Only 100 new hedge funds launched in the second quarter",
+   "section": "Hedge funds",
+   "cat": "Launch or closure",
+   "cats": [
+    "Launch or closure"
+   ],
+   "text": "HFR counted about 100 launches in the second quarter, down from 166 in the first three months, and about 70 liquidations after 129 in the first quarter. Equity hedge led both lists, with 40 launches and 31 closures. Source: [HFR, 13 Oct](https://www.hfr.com/media/market-commentary/hedge-fund-liquidations-launches-fall-sharply-as-global-rates-spike). Why it matters: a closed industry gives new managers less room and allocators fewer choices."
+  },
+  {
+   "idx": 1,
+   "title": "Hedge funds > Indonesia's Danantara puts about $3bn into public markets",
+   "section": "Hedge funds",
+   "cat": "Allocation",
+   "cats": [
+    "Allocation"
+   ],
+   "text": "The sovereign fund allocated about $3bn to public markets and plans another $1bn by the end of the year. It targets a 5% hedge fund allocation and is buying AI exposure cautiously. Source: [Asia Asset Management, 13 Oct](https://www.asiaasset.com/sovereign-wealth-funds/indonesia-wealth-fund-danantara-allocates-us3-billion-to-public-markets-targets-further-us1-billion)."
+  }
+ ]
+}
