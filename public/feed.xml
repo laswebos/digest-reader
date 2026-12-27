@@ -62,6 +62,168 @@
     <summary>GitHub pushed v1.0.130-9, -10 and -11 of Copilot CLI in 24 hours. The issue tracker is quiet, with three items closed and none open in the same window, so the patches look like small fixes rather than new features. Source: AI Radar digest, 26 Dec.</summary>
   </entry>
   <entry>
+    <title>Ending soon &gt; Inception shuts the Mercury API on 28 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=0</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Ending soon"/>
+    <summary>Every new account gets 100 million free tokens, but the service itself closes on 28 December and data becomes inaccessible after that. Spend the tokens before Sunday; this is a shutdown, not a claim deadline. No card is needed to sign up. Source: LLM Free Credit, 23 Dec; Inception Labs blog.</summary>
+  </entry>
+  <entry>
+    <title>Ending soon &gt; ElevenLabs Starter: first month for $1 ends 29 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=1</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Ending soon"/>
+    <summary>The Starter plan costs $1 for the first month and $6 a month after that. The offer was checked on the official pricing page on 19 December and ends on 29 December. Source: DimeRadar, 1 Dec; ElevenLabs pricing.</summary>
+  </entry>
+  <entry>
+    <title>New models and updates &gt; Claude Opus 5.6 and Sonnet 5.6 are live at the old prices</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=2</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="New model"/>
+    <summary>Both models carry a 1 million token context at unchanged prices: Opus 5.6 at $4 input and $20 output per million tokens, Sonnet 5.6 at $2 and $10. Both became the default Opus and Sonnet models on most plans. On Perplexity&apos;s Frontier Knowledge Work test Opus 5.6 scores 28.1% against 16.8% for Opus 5.5, and Sonnet 5.6 reaches 21.5% at under half the cost. Source: AIBriefs, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>New models and updates &gt; Google ships Gemini Helium, a cheaper high-volume model</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=3</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="New model"/>
+    <summary>Helium scores 55 on the Artificial Analysis Intelligence Index at xhigh thinking, against 50 for Hydrogen, and matches Hydrogen&apos;s top score at default thinking while using over 40% fewer output tokens. It costs $1.50 per million input tokens and $7.50 output, with a 1 million token context. Google says coding costs fall 20% to 30% at medium thinking. Source: AIBriefs, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>New models and updates &gt; Meta launches Muse Video 2 and Muse Image 2</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=4</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="New model"/>
+    <summary>Muse Video 2 makes 720p clips of 4 to 30 seconds with sound from a prompt plus an optional image, video or audio reference. Pricing is $0.01 per image and $0.08 per second of video. VentureBeat reports it took the top video score from Google. Source: AIBriefs, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>New models and updates &gt; Ant Group releases Ling-3.3-Flash under MIT for agent work</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=5</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="New model"/>
+    <summary>Ling-3.3-Flash is a multimodal model published with open weights under the MIT licence, aimed at agentic tasks. One report so far, so treat the licence and the weights as unconfirmed until the model card is public. Source: Digest AI, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Free models and free tiers &gt; DeepSeek V4.1 Flash free through 31 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=6</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>The free window on DeepSeek V4.1 Flash runs to 31 December. Hy4.1 Flash stays free longer, to 31 January 2027. Both come through third-party gateways, so limits can change without notice. Source: Daily Token Show, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Free models and free tiers &gt; Hy4.1 Flash is free inside OpenCode until 31 January</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=7"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=7</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>OpenCode launched hy4-flash-free on 24 December at $0 per million tokens for a limited time. The offer sits inside the OpenCode editor, not as a general API key, and it ends on 31 January 2027. Source: Which AI Coder, 24 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Free models and free tiers &gt; ScaleDown gives unlimited free use of its models all month</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=8"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=8</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>ScaleDown serves task-specific models for compression, summarising, extraction, classification and tool calling through one API. It offers unlimited free use of all its models from 1 to 31 December, with no rate limits, and lists 50 million free tokens after the promotion. Source: Free Tokens, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Credits, trials, student and startup programs &gt; US students still get 12 months of Google AI Pro free, redeem by 31 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=9"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=9</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>Eligible US college students get 12 months of Google AI Pro, normally $19.99 a month, if they redeem by 31 December. A payment method is needed at sign-up and the plan renews at full price unless cancelled. Students in India get Google AI Plus under the same December deadline. Source: LLM Free Credit, 23 Dec; VelsTech, 23 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Credits, trials, student and startup programs &gt; Huawei Cloud CodeArts credits end on 31 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=10"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=10</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>New users get 300 credits for 30 days plus 50 credits a day on the personal trial plan until 31 December, and student verification adds 4,000 credits for 90 days. Registration must happen by 31 December 00:00 China time and a mainland China account is needed. Source: Huawei Cloud offer page.</summary>
+  </entry>
+  <entry>
+    <title>Credits, trials, student and startup programs &gt; Sakana Code gives $10 in credits to 31 January; Luxor gives $100 for a card</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=11"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=11</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>Sakana Code offers $10 in API credits for one month to new and existing accounts, checked on 26 December and ending 31 January. Luxor Agent Cloud gives $100 in credits to new accounts that add a payment method. Source: Newish, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Credits, trials, student and startup programs &gt; Claude Duet pays $500 a week in promotional credits to 8 January</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=12"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=12</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>Eligible Claude Duet users on paid personal plans and paid Team seats in supported countries get $500 a week in promotional credit from 10 December to 8 January 2027. Anthropic&apos;s help centre confirmed the terms, checked on 25 December. Source: DimeRadar changes, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Discounts and price comparisons &gt; DeepSeek V4.1 Flash drops about 60%</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=13"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=13</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Price cut"/>
+    <summary>DeepSeek V4.1 Flash now costs $0.05 per million input tokens and $0.24 output, down from $0.13 and $0.59, a cut of 60% on a blended basis. The change was recorded on 25 and 26 December. Source: ModelBank, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Discounts and price comparisons &gt; DeepSeek V4 Pro 0813 doubles in price</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=14"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=14</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Price rise"/>
+    <summary>DeepSeek V4 Pro 0813 doubled from $0.66 to $1.32 per million input tokens and from $1.98 to $3.96 output, a change recorded in the OpenRouter catalogue on 26 December. Source: Pobieralnia, 26 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Discounts and price comparisons &gt; The market median falls to $0.72 per million tokens</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=15"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=15</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Price cut"/>
+    <summary>The blended median price of the tracked model list moved from $0.88 to $0.72 per million tokens in the week to 25 December, partly because models joined and left the list. Of the price changes that lasted more than a day, 8 were cuts and 18 were increases. Source: ByteExplained, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Discounts and price comparisons &gt; GitHub Copilot takes 30% off Fusion use and Adaptive reviews to 31 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=16"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=16</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Price cut"/>
+    <summary>Paid Copilot plans get 30% off Copilot Fusion model costs and 30% off automatic code reviews run at Adaptive effort, both until 31 December Pacific time. Manual reviews and the Lite, Balanced and Max effort levels do not qualify. Plan prices stay at $10, $39 and $100 a month. Source: AI Tool Crunch, 25 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Open and uncensored models, third-party gateways &gt; One GitHub list tracks every free token window; check the gateway terms</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=17"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=models&amp;i=17</id>
+    <updated>2026-12-27T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>The free-ai-tokens repository keeps a running list of free model windows, including DeepSeek V4.1 Flash to 31 December, Hy4.1 Flash to 31 January and five Chinese platforms that end on 31 December. It is a list of third-party gateways, not an official provider page. Source: GitHub list, 26 Dec.</summary>
+  </entry>
+  <entry>
     <title>US certifies The Metals Company to mine the deep sea</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=tech&amp;i=0"/>
     <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=tech&amp;i=0</id>
@@ -384,167 +546,5 @@
     <category term="algo"/>
     <category term="Paper"/>
     <summary>A December paper, arXiv:2612.05866, uses the GPT-4 launch of March 2023 as a shock across 20 crypto assets. During acute news shocks effective spreads narrowed, but intraday flash-crash tail risk rose 48.30% and the breadth of simultaneous crashes rose 54.57%. The author calls it the consensus trap: same models, same direction, one order flow. Source: Coriva paper review, 26 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Echo Show 5 &gt; Kiosk Satellite image cronos 2026.12.7 loads newer Pryon wake-word dumps</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=hardware&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=hardware&amp;i=0</id>
-    <updated>2026-12-27T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Firmware"/>
-    <summary>The 26 December build reads each Pryon library&apos;s own dependencies instead of a fixed list of 14, so dumps from newer Fire OS builds that link libacecommon.so and libacennaclient.so now load. Missing dependencies are reported in pryond status and load errors go to logcat. Install it from the Firmware entity in Home Assistant: EchoService downloads it, checks it and restarts the Show into TWRP. Source: GitHub release, 26 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Echo Shows &gt; techo5 replaces Amazon software with Alpine Linux on both Echo Show 5 generations</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=hardware&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=hardware&amp;i=1</id>
-    <updated>2026-12-27T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Firmware"/>
-    <summary>HuskerMinion/techo5 installs a small Linux system instead of Android, with no Alexa and no Amazon cloud, and runs as a Home Assistant voice satellite with an on-device wake word, SSH and A/B over-the-air updates. It covers the Echo Show 5 first and second generation, so it is a direct alternative to the LineageOS image on cronos. Source: Explorineer, 21 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Keenetic &gt; KeeneticOS 5.2.3 reaches the dev channel for Hero; Giga page still on 5.2.2</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=hardware&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=hardware&amp;i=2</id>
-    <updated>2026-12-27T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Firmware"/>
-    <summary>The development channel lists KeeneticOS 5.2.3 for Keenetic Hero (KN-1012) on 23 December, after 5.2.2 on 14 December. The Giga (KN-1011) page in your mesh does not list 5.2.3 yet, so the pair can run different dev builds for a while. Dev channel releases go out about weekly and can carry bugs. Source: Keenetic support, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>GeekMagic SmallTV Pro &gt; GeekMagic HACS integration drives the cube without flashing it</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=hardware&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=hardware&amp;i=3</id>
-    <updated>2026-12-27T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Fix"/>
-    <summary>The GeekMagic Display integration for Home Assistant renders the whole picture on the Home Assistant side and uploads it over Wi-Fi, so the stock firmware only has to display it. It is documented to work with SmallTV Ultra, SmallTV-PRO and the Smart Weather Clock, with 18 widgets, 19 layouts and 18 themes. No ESPHome flash and no case opening. Source: Home Assistant Pro, 26 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Binance changed margin tiers of seven USDⓈ-M perps on 26 December</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=0</id>
-    <updated>2026-12-27T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Breaking change"/>
-    <summary>At 06:30 UTC on 26 December Binance updated leverage and margin tiers for MANTRAUSDT, FOGOUSDT, RVNUSDT, SKLUSDT, HYPERUSDT, KNCUSDT and PROMUSDT. Existing positions opened before the change are affected, and running futures grids can expire. What it means for HT: any strategy holding these symbols needs its size and liquidation maths rechecked against the new tiers. Source: Binance Announcements, 26 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Bybit V5 adds isPLP and speedBumpMs to order and instrument responses</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=1</id>
-    <updated>2026-12-27T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Breaking change"/>
-    <summary>The 24 December V5 changelog adds an isPLP field to order history and open/closed orders, and isPLP plus speedBumpMs to instrument info. What it means for HT: the Bybit spot copy-trading parser should ignore the new fields cleanly, and speedBumpMs carries the millisecond delay that Bybit plans to apply to 35 markets from 29 December. Source: Bybit docs, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Bybit speed bump starts 29 December and moves fill prices</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=2</id>
-    <updated>2026-12-27T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Breaking change"/>
-    <summary>From 5 a.m. Eastern on 29 December, orders in 35 stock, fund and commodity perp markets wait 12 milliseconds before they trade, and the price can move in that window. What it means for HT: copy trading on those markets can fill worse than the signal price, so the slippage model and the copy ratio need a buffer. Source: The Antlers American, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Security roundup: active campaign against WordPress file-upload plugins</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=3</id>
-    <updated>2026-12-27T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Security"/>
-    <summary>Censys reported on 23 December an active campaign against WordPress file-upload plugins, and the week brought critical advisories for WooCommerce add-ons and a widely used Laravel package. WordPress core, PHP, Laravel, Next.js and Flutter had no new security release in that window. What it means for HT: audit every file-upload and form plugin on the dashboard sites this week. Source: Hyrrokkin roundup, 27 Dec.</summary>
-  </entry>
-  <entry>
-    <title>PHP security branch releases fix 15 CVEs, five of them critical</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=4</id>
-    <updated>2026-12-27T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Releases"/>
-    <summary>PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 came out on 17 December with fixes for 15 vulnerabilities: five critical, three high and seven medium, all affecting every supported branch. One is a MySQL string escaping bypass with the gb18030 charset that can lead to SQL injection. What it means for HT: check the PHP version on the WordPress dashboards and move to the matching patched build. Source: Patchstack, 17 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Flutter 3.50.4 lands; production advice points at 3.47.9</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=5</id>
-    <updated>2026-12-27T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Releases"/>
-    <summary>Flutter 3.50.4 came out on 22 December, the fourth patch since 3.50.0 in November. A December version guide recommends keeping production apps on 3.47.9 because it has been quiet for 55 days, while 3.50 gets another month of patches. What it means for HT: max-journal has no forced upgrade, and staying on 3.47.9 avoids chasing four patches in six weeks. Source: Guibai, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Binance retires the SBE 3:4 schema on 7 January 2027</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-27&amp;topic=ht&amp;i=6</id>
-    <updated>2026-12-27T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Breaking change"/>
-    <summary>Binance reminded spot API users on 23 December that the SBE 3:4 schema retires on 7 January 2027, six months after deprecation, and updated its production schema lifecycle file. What it means for HT: any dashboard or bot on Binance spot SBE must move to the current schema before that date. Source: Binance spot API changelog, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI resets Codex limits twice for the holiday weekend</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=0</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Price cut"/>
-    <summary>Thibault Sottiaux of OpenAI confirmed that the Christmas Day limit reset has reached most accounts, and that a second global reset lands by 16:00 PST on 26 December. The extra capacity covers the CLI, the IDE extensions and cloud agent runs. Source: AICrier, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Copilot CLI ships three patches in a day to fix startup speed</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=1</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Releases"/>
-    <summary>Versions 1.0.130-7 to 1.0.130-9 came out within 24 hours. They speed up CLI start when the package cache is empty, and tune the default judge for Assisted Permissions so long automatic reviews use fewer AI credits. Source: GitHub, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Codex CLI moves to 0.181.0 alphas</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=2</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Releases"/>
-    <summary>Two alpha builds, 0.181.0-alpha.21 and 0.181.0-alpha.22, came out on 25 December. Nothing in them is stable yet, so keep 0.180.0 for daily work. Source: Codex CLI release, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Orca keeps the top spot: 18,897 stars gained in a week</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=3</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Dev tools"/>
-    <summary>The fleet tool for coding agents now has 213,337 stars, up 18,897 in the seven days to 26 December. It runs bots on your own subscriptions and takes orders from Slack and GitHub. Source: What&apos;s Trending, 26 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Flowith cuts its monthly plan from $19.90 to $9.99</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=4</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Price cut"/>
-    <summary>The change was recorded on 25 December. In the same snapshot, the Layer plan went the other way, from $10 to $60 a month. Source: AgentGid, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Claude Code&apos;s creator says 95% of his work now runs in Projects and the cloud</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=ai&amp;i=5</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Dev tools"/>
-    <summary>Boris Cherny told an interviewer that he delegates almost everything to Claude Code Projects, runs agents in the cloud and leaves auto mode on. He keeps one thread per task. Source: ChainCatcher, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Ending soon &gt; Mistral 5 Flash and Nano are half price on OpenRouter until 31 December</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=models&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-26&amp;topic=models&amp;i=0</id>
-    <updated>2026-12-26T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Price cut"/>
-    <summary>Both models run at 50% off until the end of the month. Flash can build a explorable 3D browser scene from a one-line prompt. Source: OpenRouter, 25 Dec.</summary>
   </entry>
 </feed>

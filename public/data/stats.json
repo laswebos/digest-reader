@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T05:14:28.879Z",
+ "stamp": "2026-12-27T05:17:50.210Z",
  "generated": "2026-12-27",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,9 +8,9 @@
   "last": "2026-12-27",
   "daily": 210
  },
- "files": 1948,
- "items": 8705,
- "digests": 1948,
+ "files": 1949,
+ "items": 8723,
+ "digests": 1949,
  "sections": 26,
  "categories": [
   {
@@ -55,7 +55,7 @@
   },
   {
    "name": "New model",
-   "count": 233
+   "count": 237
   },
   {
    "name": "Allocation",
@@ -106,16 +106,16 @@
    "count": 88
   },
   {
+   "name": "Free tier",
+   "count": 87
+  },
+  {
    "name": "Price cut",
-   "count": 83
+   "count": 86
   },
   {
    "name": "Fix",
    "count": 81
-  },
-  {
-   "name": "Free tier",
-   "count": 79
   },
   {
    "name": "Data",
@@ -130,12 +130,12 @@
    "count": 49
   },
   {
-   "name": "Earnings",
+   "name": "Price rise",
    "count": 47
   },
   {
-   "name": "Price rise",
-   "count": 46
+   "name": "Earnings",
+   "count": 47
   },
   {
    "name": "B2B",
@@ -159,7 +159,7 @@
   },
   {
    "name": "Ending soon",
-   "count": 23
+   "count": 25
   },
   {
    "name": "Game changer",
@@ -185,11 +185,11 @@
    "id": "models",
    "label": "AI models and offers",
    "weekly": false,
-   "days": 171,
-   "items": 819,
+   "days": 172,
+   "items": 837,
    "first": "2026-06-01",
-   "last": "2026-12-26",
-   "md": 171
+   "last": "2026-12-27",
+   "md": 172
   },
   {
    "id": "tech",
@@ -1330,8 +1330,8 @@
   },
   {
    "date": "2026-12-27",
-   "topics": 8,
-   "items": 53
+   "topics": 9,
+   "items": 71
   }
  ],
  "feed": {
