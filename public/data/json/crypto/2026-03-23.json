@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-03-23",
+ "title": "Crypto digest — 23 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-23&topic=crypto",
+ "source": "/data/crypto/2026-03-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > SEC sends crypto and Form PF rule proposals to the White House",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The SEC sent two proposed rules to the White House Office of Management and Budget: one on digital assets with an innovation exemption, and one that overhauls Form PF disclosures for hedge funds and private equity. OMB posted them on Monday after they arrived on 20 March. Chairman Paul Atkins had previewed the digital-asset proposal at the Digital Chamber's Blockchain Summit. Source: [Bloomberg, 23 Mar](https://www.bloomberg.com/news/articles/2026-03-23/white-house-reviewing-sec-s-crypto-hedge-fund-disclosure-plans)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Dubai's crypto hub tests its war risk as attacks hit property and airspace",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Crypto workers in Dubai are weighing their risk as missile and drone attacks hit the city's property and gold markets and airspace closures become common, crypto.news reported. Some are leaving, and the conflict has again drawn attention to bitcoin as a way to hold value that can move across borders. The report said Dubai's role as a crypto hub is being tested. Source: [crypto.news, 23 Mar](https://crypto.news/dubais-crypto-hub-collides-with-irans-war-math)."
+  }
+ ]
+}

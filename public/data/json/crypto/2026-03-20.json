@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-03-20",
+ "title": "Crypto digest — 20 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-20&topic=crypto",
+ "source": "/data/crypto/2026-03-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Senators and the White House reach an agreement on stablecoin yield",
+   "section": "World",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Key Senate negotiators, including Angela Alsobrooks and Thom Tillis, and the White House reached an agreement in principle on how to treat stablecoin yield in market-structure legislation. The issue had held up the CLARITY Act, which would split crypto oversight between the SEC and the CFTC. A spokesperson for Alsobrooks said ethics and illicit-finance issues in the wider bill are not resolved. Source: [The Block, 20 Mar](https://www.theblock.co/news/regulation/2026-03-20-lawmakers-breakthrough-agreement-in-principle-stablecoin-yield-sweeping-crypto-bill-394554)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Animoca Brands invests in Ava Labs with a Middle East focus",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Animoca Brands made a strategic investment in Ava Labs and formed a partnership that starts in the Middle East and Asia. The plan covers capital deployment, product integrations and support for projects on Avalanche. Early work includes identity tools and real-world asset tokenization in entertainment and digital identity. Source: [LARA on the Block, 20 Mar](https://laraontheblock.com/animoca-brands-makes-strategic-investment-in-ava-labs-focusing-on-middle-east/)."
+  }
+ ]
+}

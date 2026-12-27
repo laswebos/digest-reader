@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T15:47:43.018Z",
+ "stamp": "2026-12-27T16:48:00.096Z",
  "generated": "2026-12-27",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,9 +8,9 @@
   "last": "2026-12-27",
   "daily": 302
  },
- "files": 2672,
- "items": 9936,
- "digests": 2672,
+ "files": 2703,
+ "items": 10011,
+ "digests": 2703,
  "sections": 26,
  "categories": [
   {
@@ -23,11 +23,11 @@
   },
   {
    "name": "Markets",
-   "count": 1049
+   "count": 1073
   },
   {
    "name": "Regulation",
-   "count": 691
+   "count": 702
   },
   {
    "name": "Institutional",
@@ -47,7 +47,7 @@
   },
   {
    "name": "Policy",
-   "count": 285
+   "count": 293
   },
   {
    "name": "Tech and upgrades",
@@ -67,7 +67,7 @@
   },
   {
    "name": "Breach",
-   "count": 209
+   "count": 213
   },
   {
    "name": "Firmware",
@@ -166,12 +166,24 @@
    "count": 12
   },
   {
+   "name": "Stablecoins",
+   "count": 11
+  },
+  {
    "name": "Game changer",
+   "count": 10
+  },
+  {
+   "name": "Exchanges",
    "count": 10
   },
   {
    "name": "Flows",
    "count": 9
+  },
+  {
+   "name": "DeFi",
+   "count": 7
   },
   {
    "name": "Unlock critical",
@@ -233,11 +245,11 @@
    "id": "crypto",
    "label": "Crypto",
    "weekly": false,
-   "days": 256,
-   "items": 2163,
-   "first": "2026-04-01",
+   "days": 287,
+   "items": 2238,
+   "first": "2026-03-01",
    "last": "2026-12-27",
-   "md": 256
+   "md": 287
   },
   {
    "id": "algo",
@@ -293,158 +305,158 @@
  "byDay": [
   {
    "date": "2026-03-01",
-   "topics": 5,
-   "items": 7
+   "topics": 6,
+   "items": 8
   },
   {
    "date": "2026-03-02",
-   "topics": 5,
-   "items": 14
-  },
-  {
-   "date": "2026-03-03",
-   "topics": 5,
-   "items": 13
-  },
-  {
-   "date": "2026-03-04",
-   "topics": 5,
-   "items": 13
-  },
-  {
-   "date": "2026-03-05",
-   "topics": 5,
-   "items": 13
-  },
-  {
-   "date": "2026-03-06",
-   "topics": 5,
-   "items": 12
-  },
-  {
-   "date": "2026-03-07",
-   "topics": 5,
-   "items": 4
-  },
-  {
-   "date": "2026-03-08",
-   "topics": 5,
-   "items": 3
-  },
-  {
-   "date": "2026-03-09",
-   "topics": 5,
-   "items": 14
-  },
-  {
-   "date": "2026-03-10",
-   "topics": 5,
-   "items": 13
-  },
-  {
-   "date": "2026-03-11",
-   "topics": 5,
-   "items": 10
-  },
-  {
-   "date": "2026-03-12",
-   "topics": 5,
-   "items": 16
-  },
-  {
-   "date": "2026-03-13",
-   "topics": 5,
-   "items": 10
-  },
-  {
-   "date": "2026-03-14",
-   "topics": 5,
-   "items": 4
-  },
-  {
-   "date": "2026-03-15",
-   "topics": 5,
-   "items": 6
-  },
-  {
-   "date": "2026-03-16",
-   "topics": 5,
-   "items": 15
-  },
-  {
-   "date": "2026-03-17",
-   "topics": 5,
-   "items": 12
-  },
-  {
-   "date": "2026-03-18",
-   "topics": 5,
+   "topics": 6,
    "items": 17
   },
   {
-   "date": "2026-03-19",
-   "topics": 5,
-   "items": 13
+   "date": "2026-03-03",
+   "topics": 6,
+   "items": 16
   },
   {
-   "date": "2026-03-20",
-   "topics": 5,
-   "items": 13
+   "date": "2026-03-04",
+   "topics": 6,
+   "items": 16
   },
   {
-   "date": "2026-03-21",
-   "topics": 5,
-   "items": 4
+   "date": "2026-03-05",
+   "topics": 6,
+   "items": 16
   },
   {
-   "date": "2026-03-22",
-   "topics": 5,
-   "items": 4
-  },
-  {
-   "date": "2026-03-23",
-   "topics": 5,
-   "items": 12
-  },
-  {
-   "date": "2026-03-24",
-   "topics": 5,
-   "items": 11
-  },
-  {
-   "date": "2026-03-25",
-   "topics": 5,
-   "items": 13
-  },
-  {
-   "date": "2026-03-26",
-   "topics": 5,
+   "date": "2026-03-06",
+   "topics": 6,
    "items": 14
   },
   {
+   "date": "2026-03-07",
+   "topics": 6,
+   "items": 5
+  },
+  {
+   "date": "2026-03-08",
+   "topics": 6,
+   "items": 5
+  },
+  {
+   "date": "2026-03-09",
+   "topics": 6,
+   "items": 17
+  },
+  {
+   "date": "2026-03-10",
+   "topics": 6,
+   "items": 15
+  },
+  {
+   "date": "2026-03-11",
+   "topics": 6,
+   "items": 12
+  },
+  {
+   "date": "2026-03-12",
+   "topics": 6,
+   "items": 20
+  },
+  {
+   "date": "2026-03-13",
+   "topics": 6,
+   "items": 12
+  },
+  {
+   "date": "2026-03-14",
+   "topics": 6,
+   "items": 6
+  },
+  {
+   "date": "2026-03-15",
+   "topics": 6,
+   "items": 8
+  },
+  {
+   "date": "2026-03-16",
+   "topics": 6,
+   "items": 18
+  },
+  {
+   "date": "2026-03-17",
+   "topics": 6,
+   "items": 15
+  },
+  {
+   "date": "2026-03-18",
+   "topics": 6,
+   "items": 20
+  },
+  {
+   "date": "2026-03-19",
+   "topics": 6,
+   "items": 16
+  },
+  {
+   "date": "2026-03-20",
+   "topics": 6,
+   "items": 15
+  },
+  {
+   "date": "2026-03-21",
+   "topics": 6,
+   "items": 5
+  },
+  {
+   "date": "2026-03-22",
+   "topics": 6,
+   "items": 7
+  },
+  {
+   "date": "2026-03-23",
+   "topics": 6,
+   "items": 14
+  },
+  {
+   "date": "2026-03-24",
+   "topics": 6,
+   "items": 15
+  },
+  {
+   "date": "2026-03-25",
+   "topics": 6,
+   "items": 15
+  },
+  {
+   "date": "2026-03-26",
+   "topics": 6,
+   "items": 16
+  },
+  {
    "date": "2026-03-27",
-   "topics": 5,
-   "items": 10
-  },
-  {
-   "date": "2026-03-28",
-   "topics": 5,
-   "items": 5
-  },
-  {
-   "date": "2026-03-29",
-   "topics": 5,
-   "items": 5
-  },
-  {
-   "date": "2026-03-30",
-   "topics": 5,
+   "topics": 6,
    "items": 13
   },
   {
+   "date": "2026-03-28",
+   "topics": 6,
+   "items": 6
+  },
+  {
+   "date": "2026-03-29",
+   "topics": 6,
+   "items": 6
+  },
+  {
+   "date": "2026-03-30",
+   "topics": 6,
+   "items": 17
+  },
+  {
    "date": "2026-03-31",
-   "topics": 5,
-   "items": 15
+   "topics": 6,
+   "items": 18
   },
   {
    "date": "2026-04-01",

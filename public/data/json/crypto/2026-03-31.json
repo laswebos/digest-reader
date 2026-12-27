@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-03-31",
+ "title": "Crypto digest — 31 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-31&topic=crypto",
+ "source": "/data/crypto/2026-03-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin ends the first quarter down about 22%",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin fell about 22% in the first quarter of 2026, after a 25% drop in the last quarter of 2025. The token has trailed the S&P 500 for nearly six months, a stretch one analyst told CoinDesk has never happened. Its 200-week moving average sits near $59,000, a level it has held above since early February. Source: [CoinDesk, 31 Mar](https://www.coindesk.com/markets/2026/03/31/bitcoin-held-firm-in-march-but-remains-in-historic-underperformance-stretch)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Dubai's VARA sets a rulebook for virtual asset derivatives",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Dubai's VARA introduced a regulatory framework for exchange-traded derivatives in virtual assets. WAM said the move makes Dubai one of the first places to bring crypto derivatives under a purpose-built rulebook. Licensed providers can offer derivatives within a set perimeter, subject to approval and compliance rules. Source: [WAM, 31 Mar](https://www.wam.ae/en/article/bzhbpg5-dubai-establishes-regulatory-framework-for-virtual)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Saudi-backed LifeDAO launches a Shariah-compliant stablecoin savings vault",
+   "section": "MENA",
+   "cat": "DeFi",
+   "cats": [
+    "DeFi"
+   ],
+   "text": "The LifeDAO, a community-owned digital bank, launched a Shariah-compliant stablecoin savings vault with a target yield of 3% to 6%. The vault holds only USDC and USDT. The technology comes from Takadao, a Saudi blockchain startup backed by Draper Associates, Istari Ventures and Wahed Ventures. Source: [LARA on the Block, 31 Mar](https://laraontheblock.com/the-lifedao-community-owned-nobank-launches-stablecoin-savings-vault/)."
+  }
+ ]
+}

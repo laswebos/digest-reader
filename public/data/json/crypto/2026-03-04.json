@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-03-04",
+ "title": "Crypto digest — 4 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-04&topic=crypto",
+ "source": "/data/crypto/2026-03-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Kraken wins a Federal Reserve master account for its Wyoming bank",
+   "section": "World",
+   "cat": "Exchanges",
+   "cats": [
+    "Exchanges"
+   ],
+   "text": "Kraken Financial, Kraken's Wyoming-chartered bank, won a master account at the Federal Reserve, approved by the Kansas City Fed. The account gives Kraken direct access to the Fedwire payment system. The account is limited: Kraken gets no interest on reserves and no access to emergency lending. Source: [CoinDesk, 4 Mar](https://www.coindesk.com/business/2026/03/04/kraken-becomes-first-crypto-company-to-secure-fed-master-account-access-wsj)."
+  },
+  {
+   "idx": 1,
+   "title": "World > SEC sends crypto securities framework to the White House",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The SEC sent commission-level interpretive guidance to the White House on how federal securities laws apply to crypto assets. The text is now in interagency review and is expected to include a token taxonomy. The move is part of a wider push by Chairman Paul Atkins to set crypto rules. Source: [The Block, 4 Mar](https://www.theblock.co/news/regulation/2026-03-04-sec-submits-framework-white-house-392337)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Islamic Development Bank Institute wins a US patent for a blockchain consensus method",
+   "section": "MENA",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Islamic Development Bank Institute in Saudi Arabia received a US patent for a blockchain consensus method called Proof-of-Use. The method ties the right to validate blocks to how much a participant uses the network, not to mining hardware or token holdings. Acting Director General Sami Al Suwailem said the institute is looking for partners to commercialise it. Source: [LARA on the Block, 4 Mar](https://laraontheblock.com/islamic-development-bank-in-ksa-receives-blockchain-patent)."
+  }
+ ]
+}

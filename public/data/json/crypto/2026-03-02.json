@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-03-02",
+ "title": "Crypto digest — 2 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-02&topic=crypto",
+ "source": "/data/crypto/2026-03-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Qivalis, a group of 12 European banks, lines up exchanges for its euro stablecoin",
+   "section": "World",
+   "cat": "Stablecoins",
+   "cats": [
+    "Stablecoins"
+   ],
+   "text": "Qivalis, a group of 12 European banks, is in advanced talks with exchanges and market makers to list its planned euro stablecoin, CoinDesk reported. The token is set to launch in the second half of 2026 and will be backed one-to-one by bank deposits and short-term euro government debt. The group includes ING, UniCredit, BNP Paribas, CaixaBank and BBVA. Source: [CoinDesk, 2 Mar](https://www.coindesk.com/business/2026/03/02/eu-banks-euro-pegged-stablecoin-in-talks-with-crypto-exchanges-to-ensure-liquidity)."
+  },
+  {
+   "idx": 1,
+   "title": "World > US spot bitcoin and ether ETFs lose more than $9 billion in four months",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "US spot bitcoin ETFs lost $6.39 billion over four straight months, the longest monthly outflow streak since the funds launched in January 2024, SoSoValue data showed. Ether ETFs lost another $2.76 billion. Bitcoin was near $67,000 after peaking above $126,000 in early October. Source: [CoinDesk, 2 Mar](https://www.coindesk.com/markets/2026/03/02/over-usd9-billion-flees-bitcoin-and-ether-etfs-in-four-months)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > AlloyX partners with Bahrain FinTech Bay after stablecoin approval in principle",
+   "section": "MENA",
+   "cat": "Stablecoins",
+   "cats": [
+    "Stablecoins"
+   ],
+   "text": "AlloyX, a subsidiary of Nasdaq-listed Solowin Holdings, partnered with Bahrain FinTech Bay after getting in-principle approval from the Central Bank of Bahrain for stablecoin issuance. The partners will work on regulated stablecoin use cases with payment and technology firms. AlloyX CEO Thomas Zhu said the tie-up supports compliant stablecoin solutions in Bahrain. Source: [LARA on the Block, 2 Mar](https://laraontheblock.com/alloyx-partnered-with-bahrain-fintech-bay-after-receiving-in-principle-approval)."
+  }
+ ]
+}

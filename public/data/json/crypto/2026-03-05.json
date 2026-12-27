@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-03-05",
+ "title": "Crypto digest — 5 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-05&topic=crypto",
+ "source": "/data/crypto/2026-03-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > ICE buys a stake in OKX at a $25 billion valuation",
+   "section": "World",
+   "cat": "Exchanges",
+   "cats": [
+    "Exchanges"
+   ],
+   "text": "Intercontinental Exchange, the parent of the New York Stock Exchange, made a minority investment in OKX at a $25 billion valuation and took a board seat. Bloomberg reported the stake was about $200 million. ICE will license OKX spot prices for US futures, and OKX will offer ICE US futures and tokenized NYSE equities to its customers. Source: [ICE, 5 Mar](https://ir.theice.com/press/news-details/2026/ICE-Makes-Investment-in-OKX-Establishing-Strategic-Relationship)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Solv Protocol loses about $2.7 million from a Bitcoin yield vault",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Solv Protocol said an exploit in one of its Bitcoin Reserve Offering vaults drained 38.0474 SolvBTC, worth about $2.7 million. Fewer than 10 users were affected. Researchers said the attacker used a double-minting flaw to inflate 135 BRO into about 567 million tokens, and Solv said it would cover losses and offered a 10% bounty. Source: [The Block, 5 Mar](https://www.theblock.co/news/regulation/2026-03-05-solv-protocol-says-exploit-drained-2-7-million-from-bitcoin-yield-vault-392492)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > ADI Chain and Chainlink link up for the UAE's dirham stablecoin",
+   "section": "MENA",
+   "cat": "Stablecoins",
+   "cats": [
+    "Stablecoins"
+   ],
+   "text": "ADI Foundation, the Abu Dhabi institutional blockchain platform founded by IHC's digital arm Sirius International Holding, partnered with Chainlink to bring its oracle network and cross-chain messaging to ADI Chain. ADI Chain is set to host DDSC, the dirham-backed stablecoin started by IHC and First Abu Dhabi Bank and licensed by the Central Bank of the UAE. Chainlink will supply price data, reserve transparency and links to off-chain systems for stablecoins and tokenized funds. Source: [GlobeNewswire, 5 Mar](https://www.globenewswire.com/news-release/2026/03/05/3250335/0/en/adi-foundation-and-chainlink-announce-official-partnership-to-accelerate-stablecoin-and-tokenization-strategy-across-the-middle-east-africa-and-asia.html)."
+  }
+ ]
+}

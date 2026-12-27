@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-03-26",
+ "title": "Crypto digest — 26 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-26&topic=crypto",
+ "source": "/data/crypto/2026-03-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Moonwell foils a governance attack that cost the attacker about $1,800",
+   "section": "World",
+   "cat": "DeFi",
+   "cats": [
+    "DeFi"
+   ],
+   "text": "An attacker spent about $1,800 to buy 40.17 million MFAM tokens and then pushed a malicious Moonwell governance proposal past quorum in about 11 minutes. The proposal targeted control of seven lending markets, the comptroller and the oracle, putting about $1.08 million at risk. Moonwell canceled the proposal the same day. Source: [The Block, 26 Mar](https://www.theblock.co/news/defi/2026-03-26-moonwell-governance-attack-395272)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > VARA grants Relm's XBASE a virtual asset service provider licence",
+   "section": "MENA",
+   "cat": "Exchanges",
+   "cats": [
+    "Exchanges"
+   ],
+   "text": "Dubai's VARA granted XBASE Virtual Assets Broker & Dealer Services, which trades as Relm and sits under XBD Group, a virtual asset service provider licence. VARA said the licence is active, not just issued. It allows spot over-the-counter trading for institutional and qualified investors. Source: [LARA on the Block, 26 Mar](https://laraontheblock.com/dubai-virtual-asset-authority-grants-new-crypto-license-to-relm-subsidiary-xbase/)."
+  }
+ ]
+}

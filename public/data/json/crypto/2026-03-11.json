@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-03-11",
+ "title": "Crypto digest — 11 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-11&topic=crypto",
+ "source": "/data/crypto/2026-03-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > SEC and CFTC sign a deal to coordinate crypto rules",
+   "section": "World",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The SEC and the CFTC signed a memorandum of understanding that creates a Joint Harmonization Initiative to coordinate rulemaking, examinations and enforcement. The CFTC listed a fit-for-purpose framework for crypto assets among six priority areas. The work is co-led by Meghan Tente of the CFTC and Robert Teply of the SEC. Source: [CFTC, 11 Mar](https://www.cftc.gov/PressRoom/PressReleases/9192-26)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Bybit opens direct AED trading pairs",
+   "section": "MENA",
+   "cat": "Exchanges",
+   "cats": [
+    "Exchanges"
+   ],
+   "text": "Bybit opened direct AED trading pairs, letting eligible users deposit dirhams through local UAE bank transfers and trade without first converting to another currency. The first pairs were USDT/AED, BTC/AED, ETH/AED and SOL/AED. Bybit's Derek Dai said local deposits, withdrawals and trading would support responsible market participation. Source: [LARA on the Block, 11 Mar](https://laraontheblock.com/bybit-crypto-exchange-appoints-country-manager-to-oversee-mena)."
+  }
+ ]
+}

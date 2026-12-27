@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-03-09",
+ "title": "Crypto digest — 9 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-09&topic=crypto",
+ "source": "/data/crypto/2026-03-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Strategy buys 17,994 bitcoin for $1.28 billion",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Strategy said it bought 17,994 bitcoin for about $1.28 billion between 2 and 8 March, at an average price of about $70,946. The company now holds 738,731 bitcoin at an average cost of about $75,862. It paid with about $900 million from issuing 6.3 million common shares and about $377 million from selling 3.7 million STRC preferred shares. Source: [crypto.news, 9 Mar](https://crypto.news/strategy-buys-17994-bitcoin-treasury-company-2026)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Gondi exploit drains 78 NFTs worth about $230,000",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "NFT lending platform Gondi contained an exploit in its Sell & Repay contract that drained 78 NFTs in about 40 transactions. The items included 44 Art Blocks pieces, 10 Doodles and two Beeple works from his Spring Collection, with Blockaid estimating the loss at about $230,000. Gondi disabled the contract and said it would repay victims from protocol fees. Source: [The Block, 9 Mar](https://www.theblock.co/news/regulation/2026-03-09-nft-platform-gondi-moves-users-whole-230000-contract-exploit-392909)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Bybit names a MENA country manager and keeps its Gulf plans",
+   "section": "MENA",
+   "cat": "Exchanges",
+   "cats": [
+    "Exchanges"
+   ],
+   "text": "Bybit appointed Derek Dai as its MENA country manager and said it will not cut back its Gulf business despite the regional conflict. Co-CEO Helen Liu said the exchange is deepening its presence, not reassessing it. Dai will lead market expansion, regulatory work, institutional partnerships and local products, with a focus on wider AED access and bank links. Source: [Cointelegraph, 9 Mar](https://cointelegraph.com/news/bybit-expands-middle-east-operations-despite-regional-conflict)."
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T15:47:43.018Z",
+ "stamp": "2026-12-27T16:48:00.096Z",
  "generated": "2026-12-27",
  "topics": [
   "ai",
@@ -20,217 +20,248 @@
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-02": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-03": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-04": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-05": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-06": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-07": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-08": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-09": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-10": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-11": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-12": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-13": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-14": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-15": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-16": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-17": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-18": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-19": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-20": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-21": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-22": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-23": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-24": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-25": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-26": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-27": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-28": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-29": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-30": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-03-31": [
    "ai",
    "models",
    "tech",
    "finance",
-   "investments"
+   "investments",
+   "crypto"
   ],
   "2026-04-01": [
    "ai",
@@ -4803,6 +4834,37 @@
   "investments/2026-12-25": "Investments digest — 25 Dec 2026",
   "investments/2026-12-26": "Investments digest — 26 Dec 2026",
   "investments/2026-12-27": "Investments digest — 27 Dec 2026",
+  "crypto/2026-03-01": "Crypto digest — 1 Mar 2026",
+  "crypto/2026-03-02": "Crypto digest — 2 Mar 2026",
+  "crypto/2026-03-03": "Crypto digest — 3 Mar 2026",
+  "crypto/2026-03-04": "Crypto digest — 4 Mar 2026",
+  "crypto/2026-03-05": "Crypto digest — 5 Mar 2026",
+  "crypto/2026-03-06": "Crypto digest — 6 Mar 2026",
+  "crypto/2026-03-07": "Crypto digest — 7 Mar 2026",
+  "crypto/2026-03-08": "Crypto digest — 8 Mar 2026",
+  "crypto/2026-03-09": "Crypto digest — 9 Mar 2026",
+  "crypto/2026-03-10": "Crypto digest — 10 Mar 2026",
+  "crypto/2026-03-11": "Crypto digest — 11 Mar 2026",
+  "crypto/2026-03-12": "Crypto digest — 12 Mar 2026",
+  "crypto/2026-03-13": "Crypto digest — 13 Mar 2026",
+  "crypto/2026-03-14": "Crypto digest — 14 Mar 2026",
+  "crypto/2026-03-15": "Crypto digest — 15 Mar 2026",
+  "crypto/2026-03-16": "Crypto digest — 16 Mar 2026",
+  "crypto/2026-03-17": "Crypto digest — 17 Mar 2026",
+  "crypto/2026-03-18": "Crypto digest — 18 Mar 2026",
+  "crypto/2026-03-19": "Crypto digest — 19 Mar 2026",
+  "crypto/2026-03-20": "Crypto digest — 20 Mar 2026",
+  "crypto/2026-03-21": "Crypto digest — 21 Mar 2026",
+  "crypto/2026-03-22": "Crypto digest — 22 Mar 2026",
+  "crypto/2026-03-23": "Crypto digest — 23 Mar 2026",
+  "crypto/2026-03-24": "Crypto digest — 24 Mar 2026",
+  "crypto/2026-03-25": "Crypto digest — 25 Mar 2026",
+  "crypto/2026-03-26": "Crypto digest — 26 Mar 2026",
+  "crypto/2026-03-27": "Crypto digest — 27 Mar 2026",
+  "crypto/2026-03-28": "Crypto digest — 28 Mar 2026",
+  "crypto/2026-03-29": "Crypto digest — 29 Mar 2026",
+  "crypto/2026-03-30": "Crypto digest — 30 Mar 2026",
+  "crypto/2026-03-31": "Crypto digest — 31 Mar 2026",
   "crypto/2026-04-01": "Crypto digest — 1 Apr 2026",
   "crypto/2026-04-02": "Crypto digest — 2 Apr 2026",
   "crypto/2026-04-03": "Crypto digest — 3 Apr 2026",
