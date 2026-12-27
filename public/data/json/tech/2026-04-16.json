@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-04-16",
+ "title": "Tech news digest — 16 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-16&topic=tech",
+ "source": "/data/tech/2026-04-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Police email 75,000 suspected DDoS buyers in global operation",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Europol said a global police operation targeted for-hire DDoS services and sent emails to more than 75,000 people who paid for them. The operation led to four arrests and the takedown of 53 domains. Such services let criminals knock sites offline without hacking skills or their own infrastructure. Source: [TechCrunch, 16 Apr](https://techcrunch.com/2026/04/16/european-police-email-75000-people-asking-them-to-stop-ddos-attacks/)."
+  },
+  {
+   "idx": 1,
+   "title": "Intel refreshes non-Ultra Core laptop CPUs with new silicon",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Intel refreshed its non-Ultra Core laptop CPUs with new silicon for the first time in years. Previous non-Ultra Core chips used the older Raptor Lake architecture from 2022 and 2023. The update brings newer CPU and GPU designs to cheaper laptops. Source: [Ars Technica, 16 Apr](https://arstechnica.com/gadgets/2026/04/intels-non-ultra-core-cpus-are-new-silicon-this-year-for-a-change/)."
+  },
+  {
+   "idx": 2,
+   "title": "Netflix co-founder Reed Hastings to leave the board",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Netflix co-founder and chair Reed Hastings will leave the board when his term ends in June. The company said he is stepping aside to focus on philanthropy and other pursuits. The news came in Netflix's first-quarter earnings report. Source: [TechCrunch, 16 Apr](https://techcrunch.com/2026/04/16/netflix-co-founder-and-chair-reed-hastings-to-leave-board/)."
+  }
+ ]
+}

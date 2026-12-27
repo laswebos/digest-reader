@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-04-21",
+ "title": "Tech news digest — 21 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-21&topic=tech",
+ "source": "/data/tech/2026-04-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Mozilla says Mythos found 271 flaws before Firefox 150",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Mozilla said early access to Anthropic's Mythos Preview helped it find and fix 271 security vulnerabilities before releasing Firefox 150. Firefox CTO Bobby Holley said the result shows defenders can finally get ahead. The model is limited to a small group of partners over misuse concerns, and the Firefox result adds data to the debate over how much it changes security. Source: [Ars Technica, 21 Apr](https://arstechnica.com/ai/2026/04/mozilla-anthropics-mythos-found-271-zero-day-vulnerabilities-in-firefox-150/)."
+  },
+  {
+   "idx": 1,
+   "title": "Framework Laptop 13 Pro is the first major chassis revision",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Framework announced the Laptop 13 Pro, the first major revision to its original modular laptop. It adds Intel Core Ultra Series 3 CPUs, a bigger battery and a touchscreen. Framework has shipped six generations of system boards for the Laptop 13 in five years, and this model changes more than the components. Source: [Ars Technica, 21 Apr](https://arstechnica.com/gadgets/2026/04/framework-laptop-13-pro-is-the-first-major-revision-to-the-original-framework-laptop/)."
+  },
+  {
+   "idx": 2,
+   "title": "Meta will record staff keystrokes for AI training",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Meta plans to record employees' keystrokes and mouse movements to train its AI models. The company has a new internal tool that turns clicks and keystrokes into training data. Reuters first reported the plan, which shows how far tech companies are going for new sources of AI training data. Source: [TechCrunch, 21 Apr](https://techcrunch.com/2026/04/21/meta-will-record-employees-keystrokes-and-use-it-to-train-its-ai-models/)."
+  }
+ ]
+}

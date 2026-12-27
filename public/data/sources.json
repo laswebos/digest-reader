@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T08:22:48.440Z",
+ "stamp": "2026-12-27T09:03:22.205Z",
  "check": {
   "dates": [
    "2026-12-22"
@@ -20,7 +20,7 @@
  },
  "summary": {
   "sources": 1134,
-  "items": 9205,
+  "items": 9297,
   "checked": 305,
   "ok": 253,
   "blocked": 45,
@@ -39,6 +39,26 @@
    "last": "2026-12-12",
    "checked": 4,
    "ok": 4,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T09:00:43.915Z",
+   "health": "ok"
+  },
+  {
+   "host": "techcrunch.com",
+   "items": 846,
+   "days": 98,
+   "topics": [
+    "ai",
+    "models",
+    "tech",
+    "finance",
+    "investments",
+    "review"
+   ],
+   "last": "2026-12-27",
+   "checked": 18,
+   "ok": 18,
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:43.915Z",
@@ -66,26 +86,6 @@
    "health": "ok"
   },
   {
-   "host": "techcrunch.com",
-   "items": 788,
-   "days": 71,
-   "topics": [
-    "ai",
-    "models",
-    "tech",
-    "finance",
-    "investments",
-    "review"
-   ],
-   "last": "2026-12-27",
-   "checked": 18,
-   "ok": 18,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T09:00:43.915Z",
-   "health": "ok"
-  },
-  {
    "host": "arxiv.org",
    "items": 534,
    "days": 179,
@@ -105,8 +105,8 @@
   },
   {
    "host": "arstechnica.com",
-   "items": 357,
-   "days": 49,
+   "items": 391,
+   "days": 69,
    "topics": [
     "ai",
     "models",

@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-04-22",
+ "title": "Tech news digest — 22 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-22&topic=tech",
+ "source": "/data/tech/2026-04-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Google splits its eighth-generation TPUs into training and inference chips",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Google announced its eighth-generation TPUs in two versions: TPU8t for training and TPU 8i for inference. The company says the split fits the agent era, which it argues needs different hardware from earlier AI systems. Google's cloud AI runs mostly on its own TPUs rather than Nvidia accelerators. Source: [Ars Technica, 22 Apr](https://arstechnica.com/ai/2026/04/google-unveils-two-new-tpus-designed-for-the-agentic-era/)."
+  },
+  {
+   "idx": 1,
+   "title": "Microsoft issues an emergency ASP.NET Core patch",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Microsoft issued an emergency patch for ASP.NET Core to fix a high-severity flaw that lets unauthenticated attackers gain SYSTEM privileges on Linux and macOS. The bug, CVE-2026-40372, affects versions 10.0.0 to 10.0.6 of the Microsoft.AspNetCore.DataProtection package. A faulty check of cryptographic signatures lets attackers forge authentication payloads during HMAC validation. Source: [Ars Technica, 22 Apr](https://arstechnica.com/security/2026/04/microsoft-issues-emergency-update-for-macos-and-linux-asp-net-threat/)."
+  },
+  {
+   "idx": 2,
+   "title": "Tesla stays profitable in Q1 as car sales rise 6%",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Tesla reported a profitable first quarter, with net income of $477 million. Revenue rose 16% to $22.4 billion and car sales grew a little over 6%, while energy storage revenue fell 12% to $2.4 billion. Services revenue rose 42%. Source: [Ars Technica, 22 Apr](https://arstechnica.com/cars/2026/04/tesla-reports-q1-2026-earnings-still-profitable/)."
+  }
+ ]
+}

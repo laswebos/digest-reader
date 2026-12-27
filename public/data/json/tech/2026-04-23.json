@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-04-23",
+ "title": "Tech news digest — 23 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-23&topic=tech",
+ "source": "/data/tech/2026-04-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Meta plans to cut 8,000 jobs, about 10% of staff",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Meta plans to cut 10% of its staff, about 8,000 jobs, and will not fill 6,000 open roles, according to Bloomberg. An internal memo said the cuts begin on May 20. Reuters had reported earlier on the layoff plan. Source: [TechCrunch, 23 Apr](https://techcrunch.com/2026/04/23/meta-job-cuts-10-percent-8000-employees/)."
+  },
+  {
+   "idx": 1,
+   "title": "Microsoft offers its first voluntary retirement buyouts",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Microsoft offered voluntary retirement buyouts to US employees for the first time in its 51-year history. Staff qualify if their age plus years of service totals 70 or more, with some exceptions. CNBC and Bloomberg reported the plan. Source: [TechCrunch, 23 Apr](https://techcrunch.com/2026/04/23/microsoft-offers-buyout-for-up-to-7-of-u-s-employees/)."
+  },
+  {
+   "idx": 2,
+   "title": "CISA nominee Sean Plankey asks to withdraw",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Sean Plankey asked the White House to withdraw his nomination to run CISA, citing a Senate holdup. The move leaves the federal cybersecurity agency without a permanent leader after a year of temporary leadership. Plankey had been chosen twice for the job. Source: [TechCrunch, 23 Apr](https://techcrunch.com/2026/04/23/trumps-pick-to-run-us-cyber-agency-cisa-asks-to-drop-out/)."
+  },
+  {
+   "idx": 3,
+   "title": "US weighs action over China's 'industrial-scale' AI theft",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The US is preparing action against what it calls China's industrial-scale theft of American AI labs' intellectual property, the Financial Times reported. The dispute centres on distillation, where firms use another lab's model outputs to train cheaper copies. Google, Anthropic and OpenAI have all made such accusations in recent months. Source: [Ars Technica, 23 Apr](https://arstechnica.com/tech-policy/2026/04/us-accuses-china-of-industrial-scale-ai-theft-china-says-its-slander/)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-04-26",
+ "title": "Tech news digest — 26 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-26&topic=tech",
+ "source": "/data/tech/2026-04-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Amazon reshapes its podcast business around monetisation",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Amazon's podcast business changed a lot in six months, according to the New York Times. After cutting more than 100 jobs at its Wondery studio in August 2025, Amazon kept the Wondery brand and now looks to monetise everything. Amazon insisted at the time that it was not shutting Wondery down. Source: [TechCrunch, 26 Apr](https://techcrunch.com/2026/04/26/amazons-new-podcast-strategy-monetize-everything/)."
+  },
+  {
+   "idx": 1,
+   "title": "EPFL software lets robots share skills across different hardware",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Researchers at EPFL built a framework called Kinematic Intelligence that lets robots transfer skills when they switch hardware. The team compares it to setting up a new phone, where apps and contacts move across with you. The work is described in a Science Robotics paper. Source: [Ars Technica, 26 Apr](https://arstechnica.com/science/2026/04/kinematic-intelligence-helps-robots-learn-their-limits/)."
+  }
+ ]
+}

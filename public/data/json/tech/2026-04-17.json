@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-04-17",
+ "title": "Tech news digest — 17 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-17&topic=tech",
+ "source": "/data/tech/2026-04-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "New Fire Sticks block sideloading from outside Amazon's store",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Amazon will no longer release Fire Sticks that can sideload Android apps or other software from outside its app store. An update to Amazon's developer site confirms that the two newest Fire Sticks block sideloading. The change removes a feature that Fire TV users have long used to install third-party apps. Source: [Ars Technica, 17 Apr](https://arstechnica.com/gadgets/2026/04/amazon-wont-release-fire-sticks-that-support-sideloading-anymore/)."
+  },
+  {
+   "idx": 1,
+   "title": "Meta raises Quest headset prices by $50 to $100",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Meta raised Quest VR headset prices by $50 to $100, or 12% to 20%, from April 19. The company blamed a global surge in memory chip prices that is hitting consumer electronics. Ars notes that Meta's own large AI data centre spending is part of the demand pushing memory costs up. Source: [Ars Technica, 17 Apr](https://arstechnica.com/ai/2026/04/metas-ai-spending-spree-is-helping-make-its-quest-headsets-more-expensive/)."
+  },
+  {
+   "idx": 2,
+   "title": "Hackers exploit newly published Windows Defender flaws",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Hackers broke into at least one organization by using three Windows flaws that a researcher published online, according to Huntress. The flaws, called BlueHammer, UnDefend and RedSun, involve Windows Defender and were unpatched when the attacks were seen. The researcher had released both details and exploit code. Source: [TechCrunch, 17 Apr](https://techcrunch.com/2026/04/17/hackers-are-abusing-unpatched-windows-security-flaws-to-hack-into-organizations/)."
+  },
+  {
+   "idx": 3,
+   "title": "Sanctioned exchange Grinex halts after a crypto heist",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Grinex, a US-sanctioned crypto exchange registered in Kyrgyzstan, halted operations after a heist and blamed Western special services. The exchange reported $13 million stolen, while researchers at TRM found about 70 drained addresses and put the total at $15 million. TRM and Elliptic have not said how the attackers got past the exchange's defences. Source: [Ars Technica, 17 Apr](https://arstechnica.com/security/2026/04/russia-friendly-exchange-says-western-special-service-behind-15-million-cyberattack/)."
+  }
+ ]
+}

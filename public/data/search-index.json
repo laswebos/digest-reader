@@ -1,10 +1,10 @@
 {
- "stamp": "2026-12-27T08:22:48.440Z",
- "count": 9205,
+ "stamp": "2026-12-27T09:03:22.205Z",
+ "count": 9297,
  "months": [
   {
    "month": "2026-04",
-   "count": 132,
+   "count": 224,
    "file": "/data/search/2026-04.json"
   },
   {

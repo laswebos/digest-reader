@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-04-03",
+ "title": "Tech news digest — 3 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-03&topic=tech",
+ "source": "/data/tech/2026-04-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "EU cyber agency blames TeamPCP for Commission data breach",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "CERT-EU blamed the cybercrime group TeamPCP for the hack at the European Commission. About 92 GB of compressed data was taken from a compromised AWS account, including names, email addresses and email contents. The ShinyHunters gang later leaked the stolen data online, the agency said. Source: [TechCrunch, 3 Apr](https://techcrunch.com/2026/04/03/europes-cyber-agency-blames-hacking-gangs-for-massive-data-breach-and-leak/)."
+  },
+  {
+   "idx": 1,
+   "title": "Rome court orders Netflix to refund Italian subscribers",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "A Rome court ruled that Netflix price rises in Italy in 2017, 2019, 2021 and 2024 were unlawful. Netflix must refund affected customers up to €500, depending on their plan. The consumer group Movimento Consumatori brought the case under Italy's Consumer Code. Source: [Ars Technica, 3 Apr](https://arstechnica.com/gadgets/2026/04/netflix-ordered-to-refund-subscribers-up-to-e500-for-unlawful-price-hikes/)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenClaw flaw gave admin access without authentication",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "A recently fixed flaw in the OpenClaw AI agent tool let attackers gain admin access without authentication. OpenClaw takes broad control of a user's computer, apps and accounts, so a security miss has large reach. The case shows the risk of giving an agent wide permissions. Source: [Ars Technica, 3 Apr](https://arstechnica.com/security/2026/04/heres-why-its-prudent-for-openclaw-users-to-assume-compromise/)."
+  }
+ ]
+}

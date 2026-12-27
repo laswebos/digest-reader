@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-04-20",
+ "title": "Tech news digest — 20 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-20&topic=tech",
+ "source": "/data/tech/2026-04-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Tim Cook to step down as Apple CEO; John Ternus takes over",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Apple said Tim Cook will step down as CEO on September 1, with hardware chief John Ternus taking over. Cook, who succeeded Steve Jobs in 2011, will become executive chairman, and Ternus will join the board. Cook leaves a business worth about $4 trillion with annual revenue more than four times higher than when he started. Source: [TechCrunch, 20 Apr](https://techcrunch.com/2026/04/20/tim-cook-stepping-down-as-apple-ceo-john-ternus-taking-over/)."
+  },
+  {
+   "idx": 1,
+   "title": "Amazon puts $5 billion more into Anthropic, with $100B AWS pledge",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Amazon invested another $5 billion in Anthropic, bringing its total to $13 billion. Anthropic agreed to spend more than $100 billion on AWS over 10 years and get up to 5 GW of new computing capacity. The deal is the latest circular AI agreement that ties an investment to cloud spending. Source: [TechCrunch, 20 Apr](https://techcrunch.com/2026/04/20/anthropic-takes-5b-from-amazon-and-pledges-100b-in-cloud-spending-in-return/)."
+  },
+  {
+   "idx": 2,
+   "title": "Vercel breach traced to an employee's Context AI login",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Vercel said hackers breached its internal systems and accessed customer data, and the attackers claim to be selling sensitive credentials online. Vercel traced the breach to Context AI: an employee downloaded a Context AI app and connected it to a Google-hosted corporate account, which let hackers take over the account via OAuth. The attackers reached internal systems, including unencrypted credentials. Source: [TechCrunch, 20 Apr](https://techcrunch.com/2026/04/20/app-host-vercel-confirms-security-incident-says-customer-data-was-stolen-via-breach-at-context-ai/)."
+  },
+  {
+   "idx": 3,
+   "title": "Deezer says 44% of daily uploads are AI-generated music",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Deezer said 44% of all new music uploaded to its platform each day is AI-generated, about 75,000 tracks a day and more than two million a month. AI music still makes up only 1% to 3% of streams. Deezer said it detects 85% of those streams as fraudulent and demonetises them. Source: [TechCrunch, 20 Apr](https://techcrunch.com/2026/04/20/deezer-says-44-of-songs-uploaded-to-its-platform-daily-are-ai-generated/)."
+  }
+ ]
+}

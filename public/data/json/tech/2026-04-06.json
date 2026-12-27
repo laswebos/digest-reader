@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-04-06",
+ "title": "Tech news digest — 6 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-06&topic=tech",
+ "source": "/data/tech/2026-04-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Apple asks the Supreme Court to review its App Store fee fight",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Apple plans to ask the US Supreme Court to review its long-running App Store fee case with Epic Games. The appeals court granted Apple a pause on a ruling that limits its fees on external payments, and Epic immediately challenged that pause. The fight now heads back to the top court. Source: [TechCrunch, 6 Apr](https://techcrunch.com/2026/04/06/apple-epic-games-lawsuit-supreme-court-appeal-app-store-commission/)."
+  },
+  {
+   "idx": 1,
+   "title": "North Korean hackers hijacked the Axios open source project",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "North Korean hackers hijacked the widely used Axios open source project on March 31 after building trust with its developers over weeks. The attack was part of a longer campaign against maintainers of popular projects. Such projects can reach millions of devices, which makes them a target for state hackers and criminals. Source: [TechCrunch, 6 Apr](https://techcrunch.com/2026/04/06/north-koreas-hijack-of-one-of-the-webs-most-used-open-source-projects-was-likely-weeks-in-the-making/)."
+  },
+  {
+   "idx": 2,
+   "title": "Netflix launches a stand-alone app for kids games",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Netflix launched a stand-alone kids games app called Netflix Playground. It comes with a Netflix subscription and has no ads or in-app purchases. The launch includes games based on characters from children's shows, and Netflix says the library will grow. Source: [TechCrunch, 6 Apr](https://techcrunch.com/2026/04/06/netflix-launches-a-standalone-app-for-kids-games/)."
+  }
+ ]
+}

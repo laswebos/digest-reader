@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-04-28",
+ "title": "Tech news digest — 28 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-28&topic=tech",
+ "source": "/data/tech/2026-04-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Australia drafts a levy on Big Tech for news",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Australia proposed a law that would make Meta, Google and TikTok pay for the journalism they use or face a levy of up to 2.25% on local revenue. The rate falls to 1.5% if enough deals with media outlets are made. The government estimates the plan could return A$200 million to A$250 million a year to Australian journalism. Source: [TechCrunch, 28 Apr](https://techcrunch.com/2026/04/28/australia-forces-big-tech-firms-to-pay-for-news-or-face-a-2-25-tax/)."
+  },
+  {
+   "idx": 1,
+   "title": "GitHub moves Copilot to usage-based billing in June",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "GitHub will move Copilot to usage-based billing from June 1. The company says the current request and premium-request allowances hide a wide range of backend costs. GitHub argues the change is needed to keep Copilot sustainable as inference costs rise. Source: [Ars Technica, 28 Apr](https://arstechnica.com/ai/2026/04/github-will-start-charging-copilot-users-based-on-their-actual-ai-usage/)."
+  },
+  {
+   "idx": 2,
+   "title": "Humanoid robots will sort luggage at Haneda Airport",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Japan Airlines will test humanoid robots as baggage handlers and cargo loaders at Tokyo's Haneda Airport from May 2026. The trial is meant to ease labour shortages as airport visitor numbers grow. If it works, the robots could also clean aircraft cabins, and the tests are set to run until 2028. Source: [Ars Technica, 28 Apr](https://arstechnica.com/ai/2026/04/japan-airlines-tests-having-robots-instead-of-humans-handle-travelers-luggage/)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-04-10",
+ "title": "Tech news digest — 10 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-10&topic=tech",
+ "source": "/data/tech/2026-04-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "France plans to move some government PCs from Windows to Linux",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "France plans to move some government computers from Microsoft Windows to the open source Linux operating system. The government said the shift will reduce its reliance on US technology. Linux is free to download and has many distributions for different uses. Source: [TechCrunch, 10 Apr](https://techcrunch.com/2026/04/10/france-to-ditch-windows-for-linux-to-reduce-reliance-on-us-tech/)."
+  },
+  {
+   "idx": 1,
+   "title": "YouTube raises US prices for Premium and Music",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "YouTube raised US prices for Premium and Music. The individual Premium plan went from $13.99 to $15.99 a month and the family plan from $22.99 to $26.99. Premium Lite also rose by a dollar to $8.99. Source: [TechCrunch, 10 Apr](https://techcrunch.com/2026/04/10/youtube-premium-youtube-music-subscription-price-increase/)."
+  },
+  {
+   "idx": 2,
+   "title": "Microsoft overhauls the Windows Insider beta program",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Microsoft is overhauling the Windows Insider Program again, saying it wants the beta builds to be more predictable. The change follows the company's pledge to improve Windows quality. Details came in a post from Microsoft's Alec Oot, after earlier hints in the quality commitment post. Source: [Ars Technica, 10 Apr](https://arstechnica.com/gadgets/2026/04/microsoft-makes-it-easier-for-windows-insider-testers-to-actually-get-new-features/)."
+  }
+ ]
+}

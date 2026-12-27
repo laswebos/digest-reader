@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-04-08",
+ "title": "Tech news digest — 8 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-08&topic=tech",
+ "source": "/data/tech/2026-04-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "WireGuard cannot ship Windows updates after Microsoft locks account",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "WireGuard creator Jason Donenfeld said Microsoft locked his developer account, so he cannot sign drivers or ship Windows updates. WireGuard is open source and underpins VPN products such as Mullvad. Donenfeld said Microsoft did not notify him, and he is at least the second developer to report such a lockout. Source: [TechCrunch, 8 Apr](https://techcrunch.com/2026/04/08/wireguard-vpn-developer-cant-ship-software-updates-after-microsoft-locks-account/)."
+  },
+  {
+   "idx": 1,
+   "title": "Hackers steal and leak internal LAPD documents",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Hackers stole and leaked a large set of internal Los Angeles Police Department documents. The files include officer personnel records, internal affairs investigations and discovery papers with witness names and medical data, the Los Angeles Times reported. The city said the breach hit a digital storage system at the city Attorney's Office, and the World Leaks gang was linked to the attack. Source: [TechCrunch, 8 Apr](https://techcrunch.com/2026/04/08/hackers-steal-and-leak-sensitive-lapd-police-documents/)."
+  },
+  {
+   "idx": 2,
+   "title": "Motorola raises Moto G prices by up to 50%",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Motorola raised prices on its 2026 budget phones by 33% to 50% without an announcement. The Moto G Play, Moto G and Moto G Power went from $180, $200 and $300 to $250, $300 and $400. The new Moto G Stylus also costs $100 more than last year's model, as memory shortages push phone prices up. Source: [Ars Technica, 8 Apr](https://arstechnica.com/gadgets/2026/04/motorolas-budget-phones-are-now-up-to-50-more-expensive-as-memory-shortage-drags-on/)."
+  }
+ ]
+}

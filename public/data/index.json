@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T08:22:48.440Z",
+ "stamp": "2026-12-27T09:03:22.205Z",
  "generated": "2026-12-27",
  "topics": [
   "ai",
@@ -17,123 +17,153 @@
  "days": {
   "2026-04-01": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-02": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-03": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-04": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-05": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-06": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-07": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-08": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-09": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-10": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-11": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-12": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-13": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-14": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-15": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-16": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-17": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-18": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-19": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-20": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-21": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-22": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-23": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-24": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-25": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-26": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-27": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-28": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-29": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-04-30": [
    "ai",
-   "models"
+   "models",
+   "tech"
   ],
   "2026-05-01": [
    "ai",
@@ -3400,6 +3430,36 @@
   "models/2026-12-25": "AI models and offers digest — 25 Dec 2026",
   "models/2026-12-26": "AI models and offers digest — 26 Dec 2026",
   "models/2026-12-27": "AI models and offers digest — 27 Dec 2026",
+  "tech/2026-04-01": "Tech news digest — 1 Apr 2026",
+  "tech/2026-04-02": "Tech news digest — 2 Apr 2026",
+  "tech/2026-04-03": "Tech news digest — 3 Apr 2026",
+  "tech/2026-04-04": "Tech news digest — 4 Apr 2026",
+  "tech/2026-04-05": "Tech news digest — 5 Apr 2026",
+  "tech/2026-04-06": "Tech news digest — 6 Apr 2026",
+  "tech/2026-04-07": "Tech news digest — 7 Apr 2026",
+  "tech/2026-04-08": "Tech news digest — 8 Apr 2026",
+  "tech/2026-04-09": "Tech news digest — 9 Apr 2026",
+  "tech/2026-04-10": "Tech news digest — 10 Apr 2026",
+  "tech/2026-04-11": "Tech news digest — 11 Apr 2026",
+  "tech/2026-04-12": "Tech news digest — 12 Apr 2026",
+  "tech/2026-04-13": "Tech news digest — 13 Apr 2026",
+  "tech/2026-04-14": "Tech news digest — 14 Apr 2026",
+  "tech/2026-04-15": "Tech news digest — 15 Apr 2026",
+  "tech/2026-04-16": "Tech news digest — 16 Apr 2026",
+  "tech/2026-04-17": "Tech news digest — 17 Apr 2026",
+  "tech/2026-04-18": "Tech news digest — 18 Apr 2026",
+  "tech/2026-04-19": "Tech news digest — 19 Apr 2026",
+  "tech/2026-04-20": "Tech news digest — 20 Apr 2026",
+  "tech/2026-04-21": "Tech news digest — 21 Apr 2026",
+  "tech/2026-04-22": "Tech news digest — 22 Apr 2026",
+  "tech/2026-04-23": "Tech news digest — 23 Apr 2026",
+  "tech/2026-04-24": "Tech news digest — 24 Apr 2026",
+  "tech/2026-04-25": "Tech news digest — 25 Apr 2026",
+  "tech/2026-04-26": "Tech news digest — 26 Apr 2026",
+  "tech/2026-04-27": "Tech news digest — 27 Apr 2026",
+  "tech/2026-04-28": "Tech news digest — 28 Apr 2026",
+  "tech/2026-04-29": "Tech news digest — 29 Apr 2026",
+  "tech/2026-04-30": "Tech news digest — 30 Apr 2026",
   "tech/2026-05-01": "Tech news digest — 1 May 2026",
   "tech/2026-05-02": "Tech news digest — 2 May 2026",
   "tech/2026-05-03": "Tech news digest — 3 May 2026",

@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-04-25",
+ "title": "Tech news digest — 25 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-25&topic=tech",
+ "source": "/data/tech/2026-04-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Maine governor vetoes a data centre moratorium",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Maine Governor Janet Mills vetoed a bill that would have paused permits for new data centres until November 1, 2027. The bill, LD 307, would have been the first statewide moratorium on data centres in the US. It also proposed a 13-person council to study data centre construction. Source: [TechCrunch, 25 Apr](https://techcrunch.com/2026/04/25/maines-governor-vetoes-data-center-moratorium/)."
+  },
+  {
+   "idx": 1,
+   "title": "Anthropic tests a marketplace run by AI agents",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic ran a pilot called Project Deal, a classifieds marketplace where AI agents bought and sold real goods for real money on behalf of their owners. It involved 69 self-selected Anthropic employees, each with a $100 budget paid in gift cards, trading with co-workers. The company called it only a pilot experiment. Source: [TechCrunch, 25 Apr](https://techcrunch.com/2026/04/25/anthropic-created-a-test-marketplace-for-agent-on-agent-commerce/)."
+  }
+ ]
+}

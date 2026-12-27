@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-04-13",
+ "title": "Tech news digest — 13 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-13&topic=tech",
+ "source": "/data/tech/2026-04-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Booking.com confirms hackers may have accessed customer data",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Booking.com confirmed that hackers may have accessed customers' personal data, including names, email addresses, phone numbers and booking details. The travel giant sent notices to affected customers. Messages told users that third parties may have accessed booking information linked to their reservation. Source: [TechCrunch, 13 Apr](https://techcrunch.com/2026/04/13/booking-com-confirms-hackers-accessed-customers-data/)."
+  },
+  {
+   "idx": 1,
+   "title": "FBI seizes W3LL phishing operation and detains its developer",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "The FBI said it dismantled a global phishing operation called W3LL that targeted more than 17,000 victims and stole passwords and multi-factor authentication codes. The bureau worked with Indonesian police, who detained the alleged developer and seized key domains. The operation's website now shows an FBI seizure notice. Source: [TechCrunch, 13 Apr](https://techcrunch.com/2026/04/13/fbi-announces-takedown-of-phishing-operation-that-targeted-thousands-of-victims/)."
+  },
+  {
+   "idx": 2,
+   "title": "Roblox adds age-based Kids and Select accounts",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Roblox introduced two account types for younger users: Roblox Kids for ages five to nine and Roblox Select for ages nine to 15. Age checks, which Roblox made mandatory in January for chat, will assign users to the right type. Users who have not completed a check can only play a limited set of games rated for younger audiences. Source: [TechCrunch, 13 Apr](https://techcrunch.com/2026/04/13/roblox-introduces-kids-and-select-accounts-for-age-appropriate-access-to-games-and-chat/)."
+  }
+ ]
+}

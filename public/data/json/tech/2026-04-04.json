@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-04-04",
+ "title": "Tech news digest — 4 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-04&topic=tech",
+ "source": "/data/tech/2026-04-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code subscribers must pay extra to use OpenClaw",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Anthropic told Claude Code subscribers that from noon Pacific on April 4 they can no longer use subscription limits with third-party harnesses such as OpenClaw. Those uses must go through a separate pay-as-you-go option billed outside the subscription. The change makes third-party use of Claude Code more expensive. Source: [TechCrunch, 4 Apr](https://techcrunch.com/2026/04/04/anthropic-says-claude-code-subscribers-will-need-to-pay-extra-for-openclaw-support/)."
+  },
+  {
+   "idx": 1,
+   "title": "Colorado bill seeks to narrow the state's right-to-repair law",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Colorado has passed right-to-repair laws for wheelchairs, farm equipment and consumer electronics since 2022. A new state bill would narrow those rules, and repair advocates say it shows how companies limit fixes and upgrades. Similar bills now exist in every US state and have passed in eight. Source: [Ars Technica, 4 Apr](https://arstechnica.com/tech-policy/2026/04/tech-companies-are-trying-to-neuter-colorados-landmark-right-to-repair-law/)."
+  }
+ ]
+}

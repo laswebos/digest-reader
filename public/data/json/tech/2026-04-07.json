@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-04-07",
+ "title": "Tech news digest — 7 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-07&topic=tech",
+ "source": "/data/tech/2026-04-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Intel joins SpaceX and Tesla in the Terafab chip project",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Intel said it will join SpaceX and Tesla in the Terafab chip factory project in Texas. Intel said its ability to design, make and package high-performance chips will help the plan reach 1 TW per year of compute. The company did not give the size or scope of its role. Source: [TechCrunch, 7 Apr](https://techcrunch.com/2026/04/07/intel-signs-on-to-elon-musks-terafab-chips-project/)."
+  },
+  {
+   "idx": 1,
+   "title": "Russian hackers take over home routers to steal passwords",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Researchers and governments warned that Russian military hackers known as Fancy Bear, or APT28, hijacked thousands of home and small-office routers. The hackers redirected traffic to steal passwords and access tokens. The campaign is part of the group's long record of espionage, including the 2016 DNC breach. Source: [TechCrunch, 7 Apr](https://techcrunch.com/2026/04/07/russian-government-hackers-broke-into-thousands-of-home-routers-to-steal-passwords/)."
+  },
+  {
+   "idx": 2,
+   "title": "White House budget proposes a $700 million cut at CISA",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Trump administration proposed cutting CISA's 2027 budget by at least $707 million. The cut is part of a wider budget plan that also includes privatising airport security. The proposal cites claims that election misinformation programs were used to target the president. Source: [TechCrunch, 7 Apr](https://techcrunch.com/2026/04/07/cisa-budget-cuts-700-million-cybersecurity-agency-trump/)."
+  },
+  {
+   "idx": 3,
+   "title": "Chrome adds vertical tabs and a cleaner reading mode",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google added vertical tabs to Chrome after years of resistance. The tabs move to the side of the window so users can read full page titles and manage tab groups. Once turned on, vertical tabs stay the default until the user changes them back. Source: [TechCrunch, 7 Apr](https://techcrunch.com/2026/04/07/chrome-is-finally-getting-vertical-tabs/)."
+  }
+ ]
+}

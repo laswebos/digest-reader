@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-04-02",
+ "title": "Tech news digest — 2 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-02&topic=tech",
+ "source": "/data/tech/2026-04-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Rowhammer attacks take root control of servers with Nvidia GPUs",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Researchers showed three Rowhammer attacks that can give full root control of a server running Nvidia GPUs. The attacks flip bits in GPU memory and then hijack the CPU. Shared cloud GPUs make the risk worse because many users can share one card. Source: [Ars Technica, 2 Apr](https://arstechnica.com/security/2026/04/new-rowhammer-attacks-give-complete-control-of-machines-running-nvidia-gpus/)."
+  },
+  {
+   "idx": 1,
+   "title": "Hims & Hers says hackers stole customer support tickets",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Hims & Hers said hackers broke into its third-party customer support ticketing system between February 4 and 7. The stolen tickets held personal information that customers had sent to support. The company filed a breach notice with the California attorney general. Source: [TechCrunch, 2 Apr](https://techcrunch.com/2026/04/02/telehealth-giant-hims-hers-says-its-customer-support-system-was-hacked/)."
+  },
+  {
+   "idx": 2,
+   "title": "Amazon adds a 3.5% fuel surcharge for sellers",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Amazon added a 3.5% fuel surcharge for sellers that use its distribution network. The company called the fee temporary but gave no end date, and said it will review the policy as markets change. The war in Iran has pushed up oil and transport costs. Source: [TechCrunch, 2 Apr](https://techcrunch.com/2026/04/02/amazon-hits-sellers-with-fuel-surcharge-as-iran-war-roils-global-energy-markets/)."
+  }
+ ]
+}

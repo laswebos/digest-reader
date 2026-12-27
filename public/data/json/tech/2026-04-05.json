@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-04-05",
+ "title": "Tech news digest — 5 Apr 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-04-05&topic=tech",
+ "source": "/data/tech/2026-04-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "CBP facility security details leaked on public Quizlet cards",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "A public Quizlet flashcard set appears to have exposed confidential security procedures at Customs and Border Protection sites around Kingsville, Texas. The set stayed public until March 20, when it was made private shortly after WIRED contacted a linked phone number. WIRED could not verify that the creator worked for CBP. Source: [Ars Technica, 5 Apr](https://arstechnica.com/security/2026/04/cbp-facility-codes-sure-seem-to-have-leaked-via-online-flashcards/)."
+  },
+  {
+   "idx": 1,
+   "title": "Microsoft terms call Copilot 'for entertainment purposes only'",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Microsoft's Copilot terms of use label the tool as for entertainment purposes only, a line that drew attention on social media. The terms appear to have last been updated in October 2025. The wording sits awkwardly with Microsoft's push to sell Copilot to corporate customers. Source: [TechCrunch, 5 Apr](https://techcrunch.com/2026/04/05/copilot-is-for-entertainment-purposes-only-according-to-microsofts-terms-of-service/)."
+  }
+ ]
+}
