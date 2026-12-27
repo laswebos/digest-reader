@@ -1,0 +1,39 @@
+{
+ "topic": "hardware",
+ "date": "2026-03-29",
+ "title": "My hardware digest — 29 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-29&topic=hardware",
+ "source": "/data/hardware/2026-03-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > Netcraze Viva and Keenetic Speedster do not form a mesh",
+   "section": "Keenetic",
+   "cat": "Router",
+   "cats": [
+    "Router"
+   ],
+   "text": "A user on the Keenetic forum paired a Netcraze Viva as controller with a Keenetic Speedster as extender, with the mode switch on B and a factory reset. After connecting the cable the extender worked as a repeater but never showed in the Mesh Wi-Fi system menu. The post asks whether the WAN or a LAN port should be used. Source: [Keenetic forum, 29 Mar](https://forum.keenetic.ru/topic/28242-mesh-%D0%B8%D0%B7-netcraze-viva%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9-%D0%B8-keenetic-speedster%D1%80%D0%B5%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BB%D1%8F%D1%82%D0%BE%D1%80/)."
+  },
+  {
+   "idx": 1,
+   "title": "Xpenology > Arc disables IPv6 in its ramdisk",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Arc turned off IPv6 in its loader ramdisk. The change came with a GRUB update and several boot test commits on 29 March, including a 'back to old' revert. By the end of the day the boot code was back to its earlier state. Source: [GitHub, 29 Mar](https://github.com/AuxXxilium/arc/commit/81089e18112b236e58a2c8a1f06f918fb309cf63)."
+  },
+  {
+   "idx": 2,
+   "title": "GeekMagic SmallTV Pro > Summer time switch does not apply to Night Mode",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "A user reports that switching to summer time does not change Night Mode on firmware 3.4.80EN. The issue was seen in the Bitcoin app. The report is closed. Source: [GitHub, 29 Mar](https://github.com/GeekMagicClock/smalltv-pro/issues/177)."
+  }
+ ]
+}

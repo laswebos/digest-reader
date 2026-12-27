@@ -1,0 +1,39 @@
+{
+ "topic": "ht",
+ "date": "2026-03-30",
+ "title": "HT project digest — 30 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-30&topic=ht",
+ "source": "/data/ht/2026-03-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance lists the BASEDUSDT perpetual on 30 March",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance opens BASEDUSDT perpetual trading on 30 March at 10:00 UTC. The contract has up to 50x leverage, a 0.0001 tick size and capped funding of ±2% every four hours. What it means for HT: add BASEDUSDT to the scanner with its 50x leverage cap. Source: [Binance, 30 Mar](https://www.binance.com/en/support/announcement/detail/63341635f7b94af2835eba2dc72d07d4)."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit stops using DAI as a collateral and lending asset",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Bybit will suspend DAI borrowing and lending on 31 March at 08:00 UTC. DAI stops being accepted as collateral on 6 April at 08:00 UTC. What it means for HT: if the copy-trading bot or any account side uses DAI margin, convert the balance before 6 April. Source: [Bybit, 30 Mar](https://announcements.bybit.com/en/article/discontinuation-of-dai-as-collateral-and-lending-asset-blt156b577baaf76670)."
+  },
+  {
+   "idx": 2,
+   "title": "Elementor 4.0 makes the Atomic Editor stable by default",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Elementor 4.0 and Elementor Pro 4.0 make the Atomic Editor stable and turn it on by default for new sites. The release adds syncing between Atomic Variables, classes and global styles, a self-hosted video element and, in Pro, Atomic Forms and a new Interactions system. A fix covers pasting into the Custom CSS field. What it means for HT: test Elementor 4.0 on a staging copy of any dashboard that uses it before updating the live site. Source: [Elementor, 30 Mar](https://elementor.com/pro/changelog)."
+  }
+ ]
+}

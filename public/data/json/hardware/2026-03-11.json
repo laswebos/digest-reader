@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-03-11",
+ "title": "My hardware digest — 11 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-11&topic=hardware",
+ "source": "/data/hardware/2026-03-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 5 > amonet-cronos v1.1.2 adds support for newer Fire OS builds",
+   "section": "Echo Show 5",
+   "cat": "Unlock",
+   "cats": [
+    "Unlock"
+   ],
+   "text": "Developer Rortiz2 updated the Echo Show 5 unlock package to amonet-cronos-v1.1.2. The update adds support for LKs with build description 7b1780d-20210416_071610, which he linked to Fire OS around 6.5.4.5. The payload itself did not change, so unlocked devices do not need the update, and a member confirmed it works. Source: [XDA, 11 Mar](https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-show-5-2nd-gen-2021-cronos.4772596/page-18)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "ht",
+ "date": "2026-03-24",
+ "title": "HT project digest — 24 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-24&topic=ht",
+ "source": "/data/ht/2026-03-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit accepts BYUSDT for repayment and launches DualAssets APIs",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Bybit V5 Manual Repay, Repay Liability and Manual Repay Without Asset Conversion endpoints now accept BYUSDT after a rollout from 17 March that finished on 24 March. The same changelog entry launches Advanced-Earn DualAssets APIs and WebSockets and adds options support to Get Mark Price Kline. What it means for HT: if the bot calculates liability repayment costs, add BYUSDT to the repayment asset list. Source: [Bybit, 24 Mar](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 1,
+   "title": "WordPress 7.0 Release Candidate 1 begins string freeze",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "WordPress 7.0 Release Candidate 1 starts the hard string freeze and sets the final release date for 9 April 2026. It can be installed with the Beta Tester plugin, the zip file, WP-CLI or Playground. RC1 slipped from the planned 19 March. What it means for HT: run one dashboard on RC1 and check plugin notices before the April release. Source: [WordPress News, 24 Mar](https://wordpress.org/news/2026/03/wordpress-7-0-release-candidate-1)."
+  },
+  {
+   "idx": 2,
+   "title": "UAE central bank law brings DeFi platforms into scope, law firm says",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "A TLP Advisors analysis published on Mondaq says the new CBUAE law adds payment services using virtual assets and promotion of licensed financial activities to the list of licensed activities. It extends the perimeter to people who facilitate such activities through DeFi structures, apps and technology platforms, and says platforms cannot depend on decentralisation to stay outside regulation. Affected firms have until 16 September 2026 to assess whether they are in scope. What it means for HT: if HT offers any fiat or payment flow for UAE users, document before 16 September whether the new CBUAE perimeter applies. Source: [Mondaq, 24 Mar](https://www.mondaq.com/financial-services/1762588/function-over-form-what-the-uaes-new-cbuae-law-means-for-fintech-defi-and-technology-providers)."
+  }
+ ]
+}

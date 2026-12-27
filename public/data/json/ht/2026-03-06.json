@@ -1,0 +1,39 @@
+{
+ "topic": "ht",
+ "date": "2026-03-06",
+ "title": "HT project digest — 6 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-06&topic=ht",
+ "source": "/data/ht/2026-03-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance sets 23 April as the end date for legacy futures WebSocket URLs",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance opened three dedicated WebSocket base URLs for USDⓈ-M futures: /public for high-frequency data, /market for regular market data and /private for user data. Both raw and combined streams work, and /private accepts multiple listen keys. New endpoints are live now, and legacy WebSocket URLs are retired on 23 April 2026. What it means for HT: move the futures bot's market and user streams to the new URLs now and search the code for old WebSocket paths. Source: [Binance, 6 Mar](https://www.binance.com/en/support/announcement/detail/ebf9b0aa9eca4ff3804eef6fb09ba32a)."
+  },
+  {
+   "idx": 1,
+   "title": "Meta Box flaw lets Contributor users delete any file on the server",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Meta Box up to 5.11.1 has an arbitrary file deletion flaw (CVE-2025-14675, CVSS 7.2) in its ajax_delete_file function, because file paths are not checked enough. A Contributor-level user can delete files such as wp-config.php, which can lead to code execution. Version 5.11.2 fixes it. What it means for HT: if any WordPress dashboard uses Meta Box, update it to 5.11.2 and review Contributor accounts. Source: [Wordfence, 6 Mar](https://www.wordfence.com/threat-intel/vulnerabilities/id/036467de-95bb-4bfd-9522-df8dc17f3102)."
+  },
+  {
+   "idx": 2,
+   "title": "VARA issues an alert against MEXC",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Unlock Blockchain reported that VARA issued an investor alert against MEXC Estonia OÜ and MEXC Global LTD, saying neither holds a licence to serve clients in or from Dubai. The alert is based on Dubai Law No. 4 of 2022, which set up VARA, and says no MEXC promotion is approved. Users are told to check providers on VARA's public register. What it means for HT: check that no HT referral, chart link or affiliate points HT users to MEXC from Dubai. Source: [Unlock Blockchain, 6 Mar](https://www.unlock-bc.com/en/vara-issues-alert-against-mexc-over-unlicensed-activity)."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "topic": "launches",
+ "date": "2026-03-21",
+ "title": "Startups and product launches digest — 21 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-21&topic=launches",
+ "source": "/data/launches/2026-03-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Design Agent by Lokuma gives coding agents a designer to call",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Design Agent is a design layer that AI coding agents such as OpenClaw, Claude Code and Codex can call as a designer. It helps the agent reason about layout, typography and visual balance for landing pages, websites and campaign pages. Launch: [Product Hunt](https://www.producthunt.com/products/lokuma-ai). Maker: [agent.lokuma.ai](http://agent.lokuma.ai). Source: [Product Hunt, 21 Mar](https://www.producthunt.com/leaderboard/daily/2026/3/21)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Cowork Projects pools tasks, files and memory in one workspace",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Projects in Claude Cowork brings tasks, files, instructions and memory into one focused desktop workspace. It keeps work local and reusable so context carries across tasks for individuals and teams. Launch: [Product Hunt](https://www.producthunt.com/products/claude-cowork-projects). Maker: [x.com/claudeai/status/2035025492617961704](https://x.com/claudeai/status/2035025492617961704). Source: [Product Hunt, 21 Mar](https://www.producthunt.com/leaderboard/daily/2026/3/21)."
+  },
+  {
+   "idx": 2,
+   "title": "Fractal ships ChatGPT apps from plan to deployment",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Fractal handles architecture planning, coding, testing and deployment for ChatGPT apps. The maker says apps ship in minutes rather than weeks as ChatGPT becomes an app store. Launch: [Product Hunt](https://www.producthunt.com/products/fractal-2). Maker: [usefractal.dev](https://usefractal.dev). Source: [Product Hunt, 21 Mar](https://www.producthunt.com/leaderboard/daily/2026/3/21)."
+  },
+  {
+   "idx": 3,
+   "title": "Vite+ is a unified web toolchain from the Vite team",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Vite+ is a unified toolchain from VoidZero, the team behind Vite, Vitest, Rolldown and Oxc. It aims to cover the web build toolchain in one package. Launch: [Product Hunt](https://www.producthunt.com/products/vite-alpha). Maker: [voidzero.dev](https://voidzero.dev). Source: [Product Hunt, 21 Mar](https://www.producthunt.com/leaderboard/daily/2026/3/21)."
+  },
+  {
+   "idx": 4,
+   "title": "Cursor Glass unifies agents, repos and cloud tasks in one interface",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Cursor Glass is a unified workspace for managing agents, repositories and cloud tasks. Its Cloud Handoff feature lets an agent move mid-task between a local machine and a cloud environment, and it runs on Composer 2. Launch: [Product Hunt](https://www.producthunt.com/products/glass-4). Maker: [cursor.com/glass](https://cursor.com/glass). Source: [Product Hunt, 21 Mar](https://www.producthunt.com/leaderboard/daily/2026/3/21)."
+  },
+  {
+   "idx": 5,
+   "title": "Contral is an agentic IDE that teaches while you build",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Contral is an agentic IDE that explains what it does while the user builds. It is listed under AI coding agents and developer tools. Launch: [Product Hunt](https://www.producthunt.com/products/contral). Maker: [contral.ai](https://contral.ai). Source: [Product Hunt, 21 Mar](https://www.producthunt.com/leaderboard/daily/2026/3/21)."
+  },
+  {
+   "idx": 6,
+   "title": "murmur lets you practise hard phone calls with an AI before the real one",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "murmur is an iOS app that rehearses phone calls with an AI that plays the other person by voice and then gives feedback. It has more than 40 built-in scenarios, such as doctor calls, rent talks and job interviews, plus custom ones. Launch: [Product Hunt](https://www.producthunt.com/products/murmur-7). Maker: [callmurmur.com](https://callmurmur.com). Source: [Product Hunt, 21 Mar](https://www.producthunt.com/leaderboard/daily/2026/3/21)."
+  },
+  {
+   "idx": 7,
+   "title": "Replit Agent 4 runs parallel agents from one canvas",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Replit Agent 4 lets users design on an infinite canvas and run parallel agents. Requests can be given in any order, and the agent puts them in sequence and runs them. Launch: [Product Hunt](https://www.producthunt.com/products/replit-agent-4). Maker: [blog.replit.com/introducing-agent-4-built-for-creativity](https://blog.replit.com/introducing-agent-4-built-for-creativity). Source: [Product Hunt, 21 Mar](https://www.producthunt.com/leaderboard/daily/2026/3/21)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-03-15",
+ "title": "My hardware digest — 15 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-15&topic=hardware",
+ "source": "/data/hardware/2026-03-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > Tinycore Redpill v1.2.8.0 drops the term Jot in favour of Direct-Boot",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Tinycore Redpill v1.2.8.0 replaces the term Jot with Direct-Boot across the build scripts. The change standardises the loader wording. The release was published on 15 March. Source: [GitHub, 15 Mar](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.2.8.0)."
+  }
+ ]
+}

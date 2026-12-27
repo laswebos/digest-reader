@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-03-02",
+ "title": "HT project digest — 2 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-02&topic=ht",
+ "source": "/data/ht/2026-03-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance changes tick sizes for 12 USDⓈ-M perpetuals on 5 March",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance set new tick sizes for 12 perpetual contracts from 5 March, including MYXUSDT from 0.001 to 0.0001, GRIFFAINUSDT and 4USDT from 0.00001 to 0.000001, and AUSDT, MIRAUSDT, SCRTUSDT, HEIUSDT, DRIFTUSDT, ZKCUSDT, LAYERUSDT and LISTAUSDT from 0.0001 to 0.00001. A2ZUSDT moves from 0.000001 to 0.0000001, and any bot that caches tickSize from /fapi/v1/exchangeInfo must load it again. What it means for HT: reload exchangeInfo after 5 March and check grid step sizes on these 12 symbols. Source: [Binance, 2 Mar](https://www.binance.com/en/support/announcement/detail/f0e08ccaf57d4cc8a719b67337706763)."
+  },
+  {
+   "idx": 1,
+   "title": "dio 5.9.2 fixes kIsWeb behaviour and adds httpVersion to Response.extra",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Version 5.9.2 of the dio HTTP client for Dart and Flutter fixes kIsWeb across different Flutter SDK versions and provides httpVersion in Response.extra when the IO adapter is used. No newer dio release followed until the end of June. What it means for HT: bump dio in the max-journal app and run the API client tests on web and mobile. Source: [pub.dev, 2 Mar](https://pub.dev/packages/dio/versions/5.9.2)."
+  }
+ ]
+}

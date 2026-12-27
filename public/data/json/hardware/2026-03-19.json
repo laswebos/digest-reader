@@ -1,0 +1,59 @@
+{
+ "topic": "hardware",
+ "date": "2026-03-19",
+ "title": "My hardware digest — 19 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-19&topic=hardware",
+ "source": "/data/hardware/2026-03-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > KeeneticOS 5.0.8 preview fixes the management port and reboots with IP cameras",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "KeeneticOS 5.0.8 appeared in the Changelog 5.0 thread on 19 March, and the main-channel page dates it 24 March. Fixes cover the management port number setting, WS-Discovery Hello messages kept on Bridge0 by default, the single hardware button for Wi-Fi and reboots caused by some IP cameras. Source: [Keenetic forum, 19 Mar](https://forum.keenetic.com/topic/21084-changelog-50/)."
+  },
+  {
+   "idx": 1,
+   "title": "Xpenology > Arc 3.1.0 released with refreshed modules and patches",
+   "section": "Xpenology",
+   "cat": "NAS",
+   "cats": [
+    "NAS"
+   ],
+   "text": "Arc 3.1.0 was published on 19 March with updated addons, modules, configs, patches, custom files and LKMs. The notes split builds into Apex, limited to DSM-compatible hardware, and Evo, which keeps full hardware support. It ships img, ova, vhd, vhdx and vmdk images plus an update zip. Source: [GitHub, 19 Mar](https://github.com/AuxXxilium/arc/releases/tag/3.1.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Xpenology > Tinycore Redpill v1.2.8.3 lets users supply their own device-tree file",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Tinycore Redpill v1.2.8.3 adds a user DTS file mapping feature. Users can now supply their own device-tree mapping. The release was published on 19 March. Source: [GitHub, 19 Mar](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.2.8.3)."
+  },
+  {
+   "idx": 3,
+   "title": "Xpenology > Xpenology forum opens a thread for DSM 7.3.2-86009 Update 3",
+   "section": "Xpenology",
+   "cat": "NAS",
+   "cats": [
+    "NAS"
+   ],
+   "text": "The Xpenology forum opened a thread for DSM 7.3.2-86009 Update 3 on 19 March. March replies report the update working with ArcLoader 3.0.7 on a Dell Optiplex 3060, a DVA3221 and a DS3622xs+, with RR 26.3.0, and with Tinycore Redpill v1.2.7.8 on a DVA1622 in Proxmox. A 28 March reply reports ARC v3.0.9 on a DS920+. Source: [Xpenology forum, 19 Mar](https://xpenology.com/forum/topic/71613-dsm-732-86009-update-3/)."
+  },
+  {
+   "idx": 4,
+   "title": "GeekMagic SmallTV Pro > SmallTV Pro repository gets a '2026 optimize' commit",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The SmallTV Pro firmware repository received a commit labelled '2026 optimize' on 19 March. It is one of only two commits to the repository in March. The change came a day before a new bug report on weather units. Source: [GitHub, 19 Mar](https://github.com/GeekMagicClock/smalltv-pro/commit/378598d65ea9dcb4f43c1c45214e185de6c4b565)."
+  }
+ ]
+}

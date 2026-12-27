@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-03-16",
+ "title": "HT project digest — 16 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-16&topic=ht",
+ "source": "/data/ht/2026-03-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance adds an ap field to mark price streams",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The USDⓈ-M change log adds a new ap field to Mark-Price-Stream and Mark-Price-Stream-for-All-market, carrying the mark price moving average. Parsers with strict schemas must accept the extra field. What it means for HT: update the mark-price parser in the futures bot to accept the new ap field. Source: [Binance, 16 Mar](https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log)."
+  }
+ ]
+}

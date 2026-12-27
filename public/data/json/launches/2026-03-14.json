@@ -1,0 +1,89 @@
+{
+ "topic": "launches",
+ "date": "2026-03-14",
+ "title": "Startups and product launches digest — 14 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-14&topic=launches",
+ "source": "/data/launches/2026-03-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Agent 37 gives you a managed OpenClaw instance for $3.99 a month",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Agent 37 offers a managed, isolated OpenClaw container with one vCPU, 4GB of RAM and full terminal access for $3.99 a month. The maker claims 30-second setup, links to Gmail, Slack and more than 850 apps, and support for background tasks and 24/7 workflows. Launch: [Product Hunt](https://www.producthunt.com/products/agent-37). Maker: [www.agent37.com](https://www.agent37.com). Source: [Product Hunt, 14 Mar](https://www.producthunt.com/leaderboard/daily/2026/3/14)."
+  },
+  {
+   "idx": 1,
+   "title": "Struct is an AI agent that finds the root cause of engineering alerts",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Struct is an observability tool built for agentic teams that watches code points in a compressed format and lets agents query them as standard OpenTelemetry. The maker claims 20x faster and 10x cheaper operation, 20x less CPU, and free use up to 10GB a month. Launch: [Product Hunt](https://www.producthunt.com/products/struct-2). Maker: [struct.ai](https://struct.ai). Source: [Product Hunt, 14 Mar](https://www.producthunt.com/leaderboard/daily/2026/3/14)."
+  },
+  {
+   "idx": 2,
+   "title": "Lemon turns spoken instructions into finished messages on Mac and Windows",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Lemon is an AI writing assistant for Mac and Windows: the user describes what to say and it writes the full message in any app. It also does dictation and takes meeting notes without a bot joining the call. Launch: [Product Hunt](https://www.producthunt.com/products/lemon-3). Maker: [heylemon.ai](https://heylemon.ai). Source: [Product Hunt, 14 Mar](https://www.producthunt.com/leaderboard/daily/2026/3/14)."
+  },
+  {
+   "idx": 3,
+   "title": "Socra teaches through Socratic dialogue",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Socra is an AI learning platform built on Socratic dialogue and adaptive tutoring. It turns conversations into structured knowledge using questioning, goal setting and personal feedback. Launch: [Product Hunt](https://www.producthunt.com/products/socra-socratic-ai-tutor-partner). Maker: [hisocra.com](https://hisocra.com). Source: [Product Hunt, 14 Mar](https://www.producthunt.com/leaderboard/daily/2026/3/14)."
+  },
+  {
+   "idx": 4,
+   "title": "Campee is a free planning poker tool with no account",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Campee is a planning poker tool for agile teams that needs no account and shows no ads. The maker says it uses no tracking and starts a session in seconds. Launch: [Product Hunt](https://www.producthunt.com/products/campee-planning-poker-online). Maker: [www.campee.app](https://www.campee.app). Source: [Product Hunt, 14 Mar](https://www.producthunt.com/leaderboard/daily/2026/3/14)."
+  },
+  {
+   "idx": 5,
+   "title": "Tellus turns a parent's spoken stories into a memoir and a picture book",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Tellus records a parent's spoken memories and turns them into a memoir and an illustrated children's storybook. It needs no writing, only voice recordings. Launch: [Product Hunt](https://www.producthunt.com/products/tellus-3). Maker: [tellus-yourstory.com](https://tellus-yourstory.com). Source: [Product Hunt, 14 Mar](https://www.producthunt.com/leaderboard/daily/2026/3/14)."
+  },
+  {
+   "idx": 6,
+   "title": "OpenMolt lets code create and manage AI agents",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "OpenMolt is an open-source tool for building programmatic AI agents in Node.js that think, plan and act using tools, integrations and memory. Agents are driven from the codebase itself. Launch: [Product Hunt](https://www.producthunt.com/products/openmolt). Maker: [openmolt.dev](https://openmolt.dev). Source: [Product Hunt, 14 Mar](https://www.producthunt.com/leaderboard/daily/2026/3/14)."
+  },
+  {
+   "idx": 7,
+   "title": "Startup Archive keeps a snapshot of a startup before it shuts down",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Startup Archive captures a visual snapshot of a startup before the founder shuts it down. The snapshot can go into a portfolio and shows how the site changed over time. Launch: [Product Hunt](https://www.producthunt.com/products/startup-archive-2). Maker: [startuparchive.io](https://startuparchive.io). Source: [Product Hunt, 14 Mar](https://www.producthunt.com/leaderboard/daily/2026/3/14)."
+  }
+ ]
+}

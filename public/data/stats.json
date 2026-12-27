@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-27T17:35:37.843Z",
+ "stamp": "2026-12-27T21:23:55.060Z",
  "generated": "2026-12-27",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,14 +8,14 @@
   "last": "2026-12-27",
   "daily": 302
  },
- "files": 2734,
- "items": 10084,
- "digests": 2734,
+ "files": 2805,
+ "items": 10219,
+ "digests": 2805,
  "sections": 26,
  "categories": [
   {
    "name": "Releases",
-   "count": 1332
+   "count": 1354
   },
   {
    "name": "Business",
@@ -27,15 +27,15 @@
   },
   {
    "name": "Regulation",
-   "count": 713
+   "count": 720
+  },
+  {
+   "name": "Dev tools",
+   "count": 441
   },
   {
    "name": "Institutional",
    "count": 438
-  },
-  {
-   "name": "Dev tools",
-   "count": 430
   },
   {
    "name": "Paper",
@@ -66,16 +66,16 @@
    "count": 245
   },
   {
+   "name": "Firmware",
+   "count": 237
+  },
+  {
    "name": "Breach",
    "count": 213
   },
   {
-   "name": "Firmware",
-   "count": 204
-  },
-  {
    "name": "Breaking change",
-   "count": 159
+   "count": 174
   },
   {
    "name": "Funding",
@@ -83,11 +83,11 @@
   },
   {
    "name": "AI",
-   "count": 140
+   "count": 146
   },
   {
    "name": "Security",
-   "count": 131
+   "count": 139
   },
   {
    "name": "Rates",
@@ -134,20 +134,20 @@
    "count": 69
   },
   {
+   "name": "B2B",
+   "count": 57
+  },
+  {
+   "name": "Consumer",
+   "count": 57
+  },
+  {
    "name": "Price rise",
    "count": 56
   },
   {
-   "name": "B2B",
-   "count": 54
-  },
-  {
    "name": "People",
    "count": 51
-  },
-  {
-   "name": "Consumer",
-   "count": 50
   },
   {
    "name": "Test",
@@ -155,7 +155,7 @@
   },
   {
    "name": "Open source",
-   "count": 33
+   "count": 38
   },
   {
    "name": "Ending soon",
@@ -198,8 +198,24 @@
    "count": 7
   },
   {
+   "name": "Unlock",
+   "count": 7
+  },
+  {
+   "name": "Voice",
+   "count": 5
+  },
+  {
+   "name": "Router",
+   "count": 4
+  },
+  {
    "name": "Unlock critical",
    "count": 4
+  },
+  {
+   "name": "NAS",
+   "count": 2
   }
  ],
  "topics": [
@@ -277,31 +293,31 @@
    "id": "hardware",
    "label": "Hardware",
    "weekly": false,
-   "days": 155,
-   "items": 324,
-   "first": "2026-04-01",
+   "days": 179,
+   "items": 375,
+   "first": "2026-03-01",
    "last": "2026-12-27",
-   "md": 155
+   "md": 179
   },
   {
    "id": "ht",
    "label": "HT project",
    "weekly": false,
-   "days": 166,
-   "items": 414,
-   "first": "2026-04-01",
+   "days": 188,
+   "items": 466,
+   "first": "2026-03-02",
    "last": "2026-12-27",
-   "md": 166
+   "md": 188
   },
   {
    "id": "launches",
    "label": "Startups and product launches",
    "weekly": true,
-   "days": 39,
-   "items": 345,
-   "first": "2026-04-04",
+   "days": 43,
+   "items": 377,
+   "first": "2026-03-07",
    "last": "2026-12-26",
-   "md": 39
+   "md": 43
   },
   {
    "id": "review",
@@ -317,158 +333,158 @@
  "byDay": [
   {
    "date": "2026-03-01",
-   "topics": 7,
-   "items": 10
+   "topics": 10,
+   "items": 12
   },
   {
    "date": "2026-03-02",
-   "topics": 7,
-   "items": 19
+   "topics": 9,
+   "items": 22
   },
   {
    "date": "2026-03-03",
-   "topics": 7,
-   "items": 19
-  },
-  {
-   "date": "2026-03-04",
-   "topics": 7,
-   "items": 18
-  },
-  {
-   "date": "2026-03-05",
-   "topics": 7,
-   "items": 20
-  },
-  {
-   "date": "2026-03-06",
-   "topics": 7,
-   "items": 18
-  },
-  {
-   "date": "2026-03-07",
-   "topics": 7,
-   "items": 5
-  },
-  {
-   "date": "2026-03-08",
-   "topics": 7,
-   "items": 6
-  },
-  {
-   "date": "2026-03-09",
-   "topics": 7,
-   "items": 20
-  },
-  {
-   "date": "2026-03-10",
-   "topics": 7,
-   "items": 17
-  },
-  {
-   "date": "2026-03-11",
-   "topics": 7,
-   "items": 15
-  },
-  {
-   "date": "2026-03-12",
-   "topics": 7,
+   "topics": 9,
    "items": 23
   },
   {
+   "date": "2026-03-04",
+   "topics": 9,
+   "items": 23
+  },
+  {
+   "date": "2026-03-05",
+   "topics": 9,
+   "items": 22
+  },
+  {
+   "date": "2026-03-06",
+   "topics": 9,
+   "items": 22
+  },
+  {
+   "date": "2026-03-07",
+   "topics": 10,
+   "items": 15
+  },
+  {
+   "date": "2026-03-08",
+   "topics": 10,
+   "items": 8
+  },
+  {
+   "date": "2026-03-09",
+   "topics": 9,
+   "items": 23
+  },
+  {
+   "date": "2026-03-10",
+   "topics": 9,
+   "items": 21
+  },
+  {
+   "date": "2026-03-11",
+   "topics": 9,
+   "items": 18
+  },
+  {
+   "date": "2026-03-12",
+   "topics": 9,
+   "items": 29
+  },
+  {
    "date": "2026-03-13",
-   "topics": 7,
-   "items": 16
+   "topics": 9,
+   "items": 20
   },
   {
    "date": "2026-03-14",
-   "topics": 7,
-   "items": 6
+   "topics": 10,
+   "items": 17
   },
   {
    "date": "2026-03-15",
-   "topics": 7,
-   "items": 10
+   "topics": 10,
+   "items": 12
   },
   {
    "date": "2026-03-16",
-   "topics": 7,
-   "items": 22
+   "topics": 9,
+   "items": 24
   },
   {
    "date": "2026-03-17",
-   "topics": 7,
-   "items": 18
+   "topics": 9,
+   "items": 23
   },
   {
    "date": "2026-03-18",
-   "topics": 7,
-   "items": 22
+   "topics": 9,
+   "items": 23
   },
   {
    "date": "2026-03-19",
-   "topics": 7,
-   "items": 19
+   "topics": 9,
+   "items": 26
   },
   {
    "date": "2026-03-20",
-   "topics": 7,
-   "items": 18
+   "topics": 9,
+   "items": 22
   },
   {
    "date": "2026-03-21",
-   "topics": 7,
-   "items": 5
+   "topics": 10,
+   "items": 15
   },
   {
    "date": "2026-03-22",
-   "topics": 7,
+   "topics": 10,
    "items": 9
   },
   {
    "date": "2026-03-23",
-   "topics": 7,
-   "items": 16
-  },
-  {
-   "date": "2026-03-24",
-   "topics": 7,
-   "items": 18
-  },
-  {
-   "date": "2026-03-25",
-   "topics": 7,
-   "items": 18
-  },
-  {
-   "date": "2026-03-26",
-   "topics": 7,
+   "topics": 9,
    "items": 19
   },
   {
+   "date": "2026-03-24",
+   "topics": 9,
+   "items": 23
+  },
+  {
+   "date": "2026-03-25",
+   "topics": 9,
+   "items": 24
+  },
+  {
+   "date": "2026-03-26",
+   "topics": 9,
+   "items": 22
+  },
+  {
    "date": "2026-03-27",
-   "topics": 7,
-   "items": 16
+   "topics": 9,
+   "items": 19
   },
   {
    "date": "2026-03-28",
-   "topics": 7,
-   "items": 7
-  },
-  {
-   "date": "2026-03-29",
-   "topics": 7,
-   "items": 6
-  },
-  {
-   "date": "2026-03-30",
-   "topics": 7,
+   "topics": 10,
    "items": 20
   },
   {
+   "date": "2026-03-29",
+   "topics": 10,
+   "items": 9
+  },
+  {
+   "date": "2026-03-30",
+   "topics": 9,
+   "items": 23
+  },
+  {
    "date": "2026-03-31",
-   "topics": 7,
-   "items": 21
+   "topics": 9,
+   "items": 23
   },
   {
    "date": "2026-04-01",

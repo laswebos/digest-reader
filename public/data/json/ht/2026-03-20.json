@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-03-20",
+ "title": "HT project digest — 20 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-20&topic=ht",
+ "source": "/data/ht/2026-03-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit adds copy trading and advanced bot controls to its AI Trading Skills Hub",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Bybit upgraded its AI Trading Skills Hub so users can find recommended lead traders with AI and start leader-follower relationships. It also lets bots create, close and manage spot grid, DCA, futures grid, futures martingale and futures combo bots with take-profit, stop-loss and trailing-stop controls. Bybit added two-source verification to the hub, which it said on 13 March exposes 253 API endpoints. What it means for HT: review whether the copy-trading flow should support Bybit's AI lead-trader discovery and its bot controls. Source: [PR Newswire, 20 Mar](https://www.prnewswire.com/news-releases/bybit-enhances-ai-trading-skills-hub-with-copy-trading-advanced-bots-and-institutional-grade-security-upgrades-302719714.html)."
+  },
+  {
+   "idx": 1,
+   "title": "PublishPress Revisions has an unauthenticated SQL injection flaw",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "PublishPress Revisions up to 3.7.23 has an unauthenticated SQL injection flaw (CVE-2026-32539, CVSS 7.5). Attackers can inject SQL through a request parameter without logging in. Version 3.7.24 fixes it. What it means for HT: update PublishPress Revisions on any dashboard that uses it. Source: [Wordfence, 20 Mar](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/revisionary/publishpress-revisions-duplicate-posts-submit-approve-and-schedule-content-changes-3723-unauthenticated-sql-injection)."
+  }
+ ]
+}

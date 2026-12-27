@@ -1,0 +1,49 @@
+{
+ "topic": "ht",
+ "date": "2026-03-12",
+ "title": "HT project digest — 12 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-12&topic=ht",
+ "source": "/data/ht/2026-03-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "PHP 8.4.19 and 8.5.4 fix memory and lazy-object crashes",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "PHP 8.4.19 and 8.5.4 were released on 12 March as bug-fix updates with no security fixes. Core changes fix a corrupted zend_mm_heap on AArch64 LTO builds and assertion failures in lazy objects and LazyProxy Reflection, among other fixes in cURL, Date, DOM, MBString and Opcache. What it means for HT: plan a PHP patch on the dashboards after the usual PHPUnit and staging checks. Source: [PHP, 12 Mar](https://www.php.net/releases/8_4_19.php)."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit V5 adds a Set Delta Neutral Mode endpoint",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The Bybit V5 changelog adds Set Delta Neutral Mode at /v5/account/set-delta-mode and adds a deltaEnable field to Get Trade Behaviour Config. Account mode state has to be re-read for each account. What it means for HT: read the new deltaEnable field in the Bybit account sync and do not assume the old account-mode response. Source: [Bybit, 12 Mar](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 2,
+   "title": "WordPress 7.0 Beta 5 adds an admin bar command palette shortcut",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "WordPress 7.0 Beta 5 bundles more than 100 updates since Beta 3 and adds a command palette shortcut in the admin bar for logged-in editors. The final release is scheduled for 9 April 2026, and the beta can be tested with the Beta Tester plugin or WP-CLI. What it means for HT: test the admin bar shortcut and plugins on a staging copy before 7.0 ships in April. Source: [WordPress News, 12 Mar](https://wordpress.org/news/2026/03/wordpress-7-0-beta-5)."
+  },
+  {
+   "idx": 3,
+   "title": "Pix for WooCommerce flaw lets anyone upload executable files",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Pix for WooCommerce up to 1.5.0 has an unauthenticated arbitrary file upload flaw (CVE-2026-3891) rated 9.8 Critical, because the plugin allows uploads of dangerous file types. Version 1.6.0 fixes it. What it means for HT: update or remove the plugin from any WooCommerce dashboard today. Source: [Wordfence, 12 Mar](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/payment-gateway-pix-for-woocommerce/pix-for-woocommerce-150-unauthenticated-arbitrary-file-upload)."
+  }
+ ]
+}

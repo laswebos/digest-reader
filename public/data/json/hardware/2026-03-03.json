@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-03-03",
+ "title": "My hardware digest — 3 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-03&topic=hardware",
+ "source": "/data/hardware/2026-03-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 5 > More RAM is not possible on the Echo Show 5, developer says",
+   "section": "Echo Show 5",
+   "cat": "Unlock",
+   "cats": [
+    "Unlock"
+   ],
+   "text": "In the cronos LineageOS thread a member asked whether soldering two 1 GB DDR3L chips could double the RAM to 2 GB. Developer Rortiz2 replied that the unlock uses the Echo Show 5 1st-gen preloader, which sets up only one memory bank of 1 GB. No kernel work can expose more memory, and the member accepted the answer. Source: [XDA, 3 Mar](https://xdaforums.com/t/rom-unofficial-11-cronos-lineageos-18-1-for-the-amazon-echo-show-5-2021.4772598/page-6)."
+  },
+  {
+   "idx": 1,
+   "title": "Keenetic > KeeneticOS 5.1 Alpha 4 fixes a NAND write error that blocked updates",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "KeeneticOS 5.1 Alpha 4 was posted to the official changelog with one core fix. The fix targets the non-page-aligned NAND write error that blocked system updates (NDM-4307). It covers the 5.1 device list, including Hero/Giga KN-1011 and Sprinter KN-3710. Source: [Keenetic forum, 3 Mar](https://forum.keenetic.com/topic/24363-changelog-51)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-03-02",
+ "title": "My hardware digest — 2 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-02&topic=hardware",
+ "source": "/data/hardware/2026-03-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > Echo Show MT8163 device tree updates its copyright headers",
+   "section": "Echo Shows",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The shared Echo Show MT8163 device tree, used to build LineageOS 18.1 for cronos and other Amazon devices, received a copyright header update for 2025–2026. The commit is by Ben Grisdale (bengris32). It is the only change to the tree in March. Source: [GitHub, 2 Mar](https://github.com/amazon-oss/android_device_amazon_mt8163-common/commit/7b08e6cce5e65d16e8dc4df1c9fdcca11d60c70c)."
+  }
+ ]
+}

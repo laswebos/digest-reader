@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-03-16",
+ "title": "My hardware digest — 16 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-16&topic=hardware",
+ "source": "/data/hardware/2026-03-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 5 > Echo Show 5 stuck on the Amazon logo, owner asks about returning to Fire OS",
+   "section": "Echo Show 5",
+   "cat": "Unlock",
+   "cats": [
+    "Unlock"
+   ],
+   "text": "A member posted that his Echo Show 5 is stuck on the Amazon logo and that developer options were never enabled. He asked whether he can follow the 'Fully going back to FireOS' steps. Replies ran from 16 to 24 March, and he opened a separate thread on 20 March. Source: [XDA, 16 Mar](https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-show-5-2nd-gen-2021-cronos.4772596/page-18)."
+  }
+ ]
+}

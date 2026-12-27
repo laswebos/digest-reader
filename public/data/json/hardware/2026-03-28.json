@@ -1,0 +1,59 @@
+{
+ "topic": "hardware",
+ "date": "2026-03-28",
+ "title": "My hardware digest — 28 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-28&topic=hardware",
+ "source": "/data/hardware/2026-03-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > KeeneticOS 5.1 Beta 0.1 fixes a web-interface CVE and adds an access point page",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "KeeneticOS 5.1 Beta 0.1 fixes a security issue in the web-interface service tracked as CVE-2026-28753 (NDM-4368). It adds eSIM, SMS and USSD support for built-in 5G and 4G modems on Wi-Fi extenders, and turns off app traffic statistics by default on models with under 256 MB of RAM. A new Access Points page drew tester reports of hidden 5 GHz access points on some models. Source: [Keenetic forum, 28 Mar](https://forum.keenetic.com/topic/24363-changelog-51)."
+  },
+  {
+   "idx": 1,
+   "title": "Xpenology > Tinycore Redpill v1.2.8.7 changes how DSM reinstall boots from GRUB",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Tinycore Redpill v1.2.8.7 changes the loading method for the last inactive GRUB boot entry, used for DSM reinstallation (Junior). The release was published on 28 March. Source: [GitHub, 28 Mar](https://github.com/PeterSuh-Q3/tinycore-redpill/releases/tag/v1.2.8.7)."
+  },
+  {
+   "idx": 2,
+   "title": "Xpenology > Arc reworks boot code and updates ramdisk",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Arc published four commits on 28 March: a menu cleanup, a ramdisk update, a boot cleanup and a boot rework. The series was followed by a day of boot tests and fixes on 29 March. Source: [GitHub, 28 Mar](https://github.com/AuxXxilium/arc/commit/e2a681fa0f659123e35299bdd042c1f42eaf2c52)."
+  },
+  {
+   "idx": 3,
+   "title": "GeekMagic SmallTV Pro > CoinGecko app shows a JSON error after loading",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "A user reports a JSON error in the CoinGecko app after it loads, with a custom list of bitcoin, ethereum and ripple. The report is open. It was filed on firmware 3.4.80. Source: [GitHub, 28 Mar](https://github.com/GeekMagicClock/smalltv-pro/issues/176)."
+  },
+  {
+   "idx": 4,
+   "title": "Yandex Station > Yandex.Station Intents v0.6.5 can run an action with no automation",
+   "section": "Yandex Station",
+   "cat": "Voice",
+   "cats": [
+    "Voice"
+   ],
+   "text": "Release v0.6.5 of Yandex.Station Intents adds an action parameter, so a spoken phrase can start a Home Assistant action directly, such as starting a timer. The release adds an icon for the integration in the integrations list. The component works with Station speakers including Midi, Mini 2, Lite 2 and Max. Source: [GitHub, 28 Mar](https://github.com/dext0r/ha-yandex-station-intents/releases/tag/v0.6.5)."
+  }
+ ]
+}

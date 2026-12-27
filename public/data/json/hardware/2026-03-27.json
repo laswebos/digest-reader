@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-03-27",
+ "title": "My hardware digest — 27 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-27&topic=hardware",
+ "source": "/data/hardware/2026-03-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > Arc reorders its loader menu",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Arc changed the order of items in its loader menu. The commit, 'arc: change menu order', was the only change to the repository that day. Two days later the loader ramdisk disabled IPv6. Source: [GitHub, 27 Mar](https://github.com/AuxXxilium/arc/commit/08ba31ad76bacdc1c19fc41fdefa499deb931f06)."
+  }
+ ]
+}

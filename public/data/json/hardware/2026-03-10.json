@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-03-10",
+ "title": "My hardware digest — 10 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-10&topic=hardware",
+ "source": "/data/hardware/2026-03-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GeekMagic SmallTV Pro > Stocks app shows extra decimal places on some prices",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "A user reports that some stock prices in the SmallTV Pro Stocks app show extra decimals, such as 83.69997 instead of 83.70 or 90.00001 instead of 90.00. Brent and crude oil both show the problem. The issue is open. Source: [GitHub, 10 Mar](https://github.com/GeekMagicClock/smalltv-pro/issues/173)."
+  }
+ ]
+}

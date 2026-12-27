@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-03-05",
+ "title": "HT project digest — 5 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-05&topic=ht",
+ "source": "/data/ht/2026-03-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance documents new WebSocket base URL paths",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The Binance USDⓈ-M futures change log records the new WebSocket base paths: /public and /market for market streams, and /private for user data streams on wss://fstream.binance.com. The change log links an important WebSocket change notice. What it means for HT: update the bot's stream URL builder to the new paths before the old URLs stop answering. Source: [Binance, 5 Mar](https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log)."
+  },
+  {
+   "idx": 1,
+   "title": "VARA orders KuCoin to stop serving Dubai clients",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "VARA's investor alert names Phoenixfin Pte Ltd, MEK Global Limited, Peken Global Limited and KuCoin Exchange EU GmbH as firms that may serve Dubai residents without approval. It ordered them to stop unlicensed virtual asset activity and said KuCoin holds no licence in or from Dubai. Any KuCoin promotion or solicitation in Dubai is not approved. What it means for HT: do not add KuCoin as a data or execution venue for HT users in Dubai, and check the VARA register before any new exchange link. Source: [VARA, 5 Mar](https://www.vara.ae/en/regulations/regulatory-notices/vara-investor-and-marketplace-alert-phoenixfin-pte-ltd-mek-global-limited-peken-global-limited-and-kucoin-exchange-eu-gmbh-commercially-advertising-as-kucoin)."
+  }
+ ]
+}

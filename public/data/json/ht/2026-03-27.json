@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-03-27",
+ "title": "HT project digest — 27 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-27&topic=ht",
+ "source": "/data/ht/2026-03-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "VARA register lists a new advisory licence for RIV Technologies",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "VARA's public register shows RIV Technologies FZE holding licence VL/26/03/002 for advisory services, granted on 27 March and marked active. The licence covers institutional and qualified investors only. Its CMA registration number is CMA-VASP-0000100-0043. What it means for HT: check the public register before giving any HT customer a VARA licence reference, and note that this licence does not cover trading. Source: [VARA, 27 Mar](https://www.vara.ae/en/licenses-and-register/public-register/riv-technologies-fze)."
+  },
+  {
+   "idx": 1,
+   "title": "Wordfence flags an unpatched 9.8 RCE in ACPT Pro",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Wordfence's weekly report for 16 to 22 March lists ACPT Pro up to 2.0.47 with an unauthenticated remote code execution flaw (CVE-2026-25470) rated 9.8 Critical and unpatched. The same report covers Aimogen Pro (CVE-2026-4038) and Kali Forms up to 2.4.9 at 9.8. No fix is available for ACPT Pro at the time of the report. What it means for HT: if any dashboard uses ACPT Pro, disable it until a patch arrives. Source: [Wordfence, 27 Mar](https://www.wordfence.com/blog/2026/03/wordfence-intelligence-weekly-wordpress-vulnerability-report-march-16-2026-to-march-22-2026)."
+  }
+ ]
+}

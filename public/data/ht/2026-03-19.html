@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HT project digest — 19 Mar 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head>
+<h1>HT project digest — 19 Mar 2026</h1>
+<p>News that touches HT: Binance futures, Bybit spot copy trading, the WordPress and PHP dashboards, and the Flutter max-journal app.</p>
+<h3>1. <span class="cat">Breaking change</span> Bybit doubles the spot orderbook Level 200 push rate</h3>
+<p>From 19 March at 07:00 UTC, Bybit pushes spot Level 200 orderbook data every 100 ms instead of every 200 ms. It doubles the message rate for bots that subscribe to this stream. What it means for HT: halve the rate-limit and CPU budgets in the spot copy-trading worker, or subscribe to a lower depth. Source: <a href="https://bybit-exchange.github.io/docs/changelog/v5">Bybit, 19 Mar</a>.</p>
+<h3>2. <span class="cat">Breaking change</span> Binance cuts historicalTrades history from three months to one month</h3>
+<p>Binance&#x27;s change log says GET /fapi/v1/historicalTrades and GET /dapi/v1/historicalTrades now return only the last month of trades, down from three months. Backfill and trade-replay jobs that expect longer history will miss data. What it means for HT: archive trade history inside the bot and change any backfill that reads further than one month. Source: <a href="https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log">Binance, 19 Mar</a>.</p>
+</body></html>

@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-03-17",
+ "title": "My hardware digest — 17 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-17&topic=hardware",
+ "source": "/data/hardware/2026-03-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > Netcraze is the EAEU brand for Keenetic routers",
+   "section": "Keenetic",
+   "cat": "Router",
+   "cats": [
+    "Router"
+   ],
+   "text": "An article on 17 March explains that Netcraze, formerly Keenetic's EAEU partner, now ships routers under its own brand. Netcraze devices keep the same model names, design and support for the local Mesh Wi-Fi system and cloud app. Keenetic support notes say a mesh that mixes EAEU and EU or TR region codes is not guaranteed to work. Source: [wifi.kz, 17 Mar](https://wifi.kz/news/setevoe-oborudovanie-netcraze-nachalo)."
+  },
+  {
+   "idx": 1,
+   "title": "Xpenology > Arc returns its zImage compression to gzip",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Arc changed its zImage compression back to gzip. The commit reverts an earlier change. The repository saw no other commit that day. Source: [GitHub, 17 Mar](https://github.com/AuxXxilium/arc/commit/0f9fdd4df983555642dc75bc12c94883bf4bc58b)."
+  }
+ ]
+}

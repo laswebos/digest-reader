@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-03-12",
+ "title": "My hardware digest — 12 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-12&topic=hardware",
+ "source": "/data/hardware/2026-03-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Shows > Aftermath tells how the Echo Show 5 unlock works",
+   "section": "Echo Shows",
+   "cat": "Unlock",
+   "cats": [
+    "Unlock"
+   ],
+   "text": "Aftermath published a feature by Chris Person on unlocking the Echo Show 5 and Echo Show 8 1st gen with XDA exploits and running LineageOS instead of Fire OS. The piece quotes developer Rortiz2 on why the MediaTek chips made the unlock possible. It also notes how little storage these models have. Source: [Aftermath, 12 Mar](https://aftermath.site/amazon-echo-show-jailbreak-lineageos)."
+  },
+  {
+   "idx": 1,
+   "title": "Yandex Station > Yandex gives all Stations its advanced AI model",
+   "section": "Yandex Station",
+   "cat": "Voice",
+   "cats": [
+    "Voice"
+   ],
+   "text": "Yandex said owners of all Stations and TV Stations, including Midi, Mini 2, Lite 2 and Max, now get the advanced AI model that was part of the paid Alisa Plus option. The company reports better answers in 60% of blind comparisons, 9.9% fewer clarifying questions and answers about 37% longer. No firmware build changed, because the model runs in the cloud. Source: [Yandex, 12 Mar](https://yandex.ru/company/news/12-03-2026-04)."
+  }
+ ]
+}

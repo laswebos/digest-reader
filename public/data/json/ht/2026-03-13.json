@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-03-13",
+ "title": "HT project digest — 13 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-13&topic=ht",
+ "source": "/data/ht/2026-03-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit changes maximum spot order sizes on 17 March",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Bybit will change the maximum order quantity for market, limit and post-only orders on some spot pairs from 17 March at 08:00 UTC. ACSUSDT rises from 5,900,000 to 14,610,000, ARBUSDT from 620,000 to 1,370,000 and USDYUSDT from 50,000 to 250,000, while ALMANAKUSDT falls from 2,053,000 to 723,000 and AXSUSDT from 9,918 to 4,903. Existing orders keep the old limits. What it means for HT: re-read instrument limits from the Bybit API for spot copy trading before placing orders on 17 March. Source: [Bybit, 13 Mar](https://announcements.bybit.com/en/article/notice-on-adjustment-to-maximum-spot-trade-quantity-bltaf295cca91beda38)."
+  },
+  {
+   "idx": 1,
+   "title": "Binance will delist seven perpetuals on 17 and 18 March",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance will close positions and settle USDⓈ-M VFYUSDT, 1000WHYUSDT and BDXNUSDT on 17 March at 09:00 UTC, and COIN-M ALGOUSD, SANDUSD, ENSUSD and ATOMUSD on 18 March at 09:00 UTC. The contracts are removed after settlement. What it means for HT: remove these seven symbols from the scanner and close bot grids on them before 17 March. Source: [Binance, 13 Mar](https://www.binance.com/en/support/announcement/detail/f6ebc17e4dbd451b873d9ef25c801237)."
+  }
+ ]
+}

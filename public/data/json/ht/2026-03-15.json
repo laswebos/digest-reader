@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-03-15",
+ "title": "HT project digest — 15 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-15&topic=ht",
+ "source": "/data/ht/2026-03-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "WordPress 7.0 adds viewport-based block visibility",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "WordPress 7.0 lets editors show or hide blocks per device (desktop, tablet, mobile) from the block toolbar, List View and command palette. A new viewport key extends the blockVisibility metadata. Hidden blocks stay in the DOM and are hidden with CSS, unlike blockVisibility false, which stops rendering. What it means for HT: use the new viewport setting for responsive blocks in dashboard pages and check that hidden blocks do not leak data. Source: [Make WordPress Core, 15 Mar](https://make.wordpress.org/core/2026/03/15/block-visibility-in-wordpress-7-0)."
+  }
+ ]
+}

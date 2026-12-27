@@ -1,0 +1,39 @@
+{
+ "topic": "ht",
+ "date": "2026-03-26",
+ "title": "HT project digest — 26 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-26&topic=ht",
+ "source": "/data/ht/2026-03-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance lists META, NVDA and GOOGL perpetuals for equity exposure",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance opens METAUSDT, NVDAUSDT and GOOGLUSDT equity perpetuals on 26 March at 14:30, 14:40 and 14:50 UTC. Each has up to 10x leverage, a 0.01 tick size and a 5 USDT minimum order value. Funding is capped at ±2.00% and settles every eight hours, with multi-asset mode supported. What it means for HT: add the three equity perps to the scanner with 10x caps and eight-hour funding. Source: [Binance, 26 Mar](https://www.binance.com/en/support/announcement/detail/1aa8f5f80e4a4afcab149e653fd3113d)."
+  },
+  {
+   "idx": 1,
+   "title": "WordPress 7.0 Release Candidate 2 continues final testing",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "WordPress 7.0 Release Candidate 2 was published by Mary Hubbard ahead of the 9 April release. The project warns against running RC builds on production or critical sites. What it means for HT: keep RC2 on staging only and update the live dashboards after the 9 April release. Source: [WordPress News, 26 Mar](https://wordpress.org/news/2026/03/wordpress-7-0-release-candidate-2)."
+  },
+  {
+   "idx": 2,
+   "title": "Unlock Blockchain: Relm wins a full VARA licence",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Unlock Blockchain reported that Relm, the brand for XBD Holdings entity XBASE Virtual Assets Broker & Dealer Services, holds VARA licence VL/17/03/001 issued on 19 March for broker-dealer services. The licence limits Relm to spot over-the-counter trading for institutional and qualified investors only. VARA lists the licence as active. What it means for HT: note the licence reference and check the VARA register before treating Relm as a regulated counterparty. Source: [Unlock Blockchain, 26 Mar](https://www.unlock-bc.com/en/relm-wins-full-vara-license-in-dubai)."
+  }
+ ]
+}

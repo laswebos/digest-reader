@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-03-21",
+ "title": "My hardware digest — 21 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-21&topic=hardware",
+ "source": "/data/hardware/2026-03-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > KeeneticOS 5.1 Alpha 7 removes AFP file sharing",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "KeeneticOS 5.1 Alpha 7 removes support for Apple Filing Protocol in favour of SMB (NDM-4352). The build also improves cached DNS answers for FQDN-based routes and fixes a DDNS error. The Sprinter KN-3710 release-note page carries the same 21 March date. Source: [Keenetic help center, 21 Mar](https://support.keenetic.com/sprinter/kn-3710/en/54094-os-5-1-alpha-7.html)."
+  },
+  {
+   "idx": 1,
+   "title": "Xpenology > Arc adds back pstate code and rewrites module functions",
+   "section": "Xpenology",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Arc restored the pstate code in its boot scripts and rewrote the module functions, among six commits on 21 March. Other commits clean up init code and update the local build. All are signed by AuxXxilium. Source: [GitHub, 21 Mar](https://github.com/AuxXxilium/arc/commit/784cc057ebb87ef58a3991c00e9ad822d41575e7)."
+  }
+ ]
+}

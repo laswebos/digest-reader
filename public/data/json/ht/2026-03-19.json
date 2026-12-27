@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-03-19",
+ "title": "HT project digest — 19 Mar 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-03-19&topic=ht",
+ "source": "/data/ht/2026-03-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit doubles the spot orderbook Level 200 push rate",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "From 19 March at 07:00 UTC, Bybit pushes spot Level 200 orderbook data every 100 ms instead of every 200 ms. It doubles the message rate for bots that subscribe to this stream. What it means for HT: halve the rate-limit and CPU budgets in the spot copy-trading worker, or subscribe to a lower depth. Source: [Bybit, 19 Mar](https://bybit-exchange.github.io/docs/changelog/v5)."
+  },
+  {
+   "idx": 1,
+   "title": "Binance cuts historicalTrades history from three months to one month",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance's change log says GET /fapi/v1/historicalTrades and GET /dapi/v1/historicalTrades now return only the last month of trades, down from three months. Backfill and trade-replay jobs that expect longer history will miss data. What it means for HT: archive trade history inside the bot and change any backfill that reads further than one month. Source: [Binance, 19 Mar](https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log)."
+  }
+ ]
+}
