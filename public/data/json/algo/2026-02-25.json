@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-02-25",
+ "title": "Algo trading digest — 25 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-25&topic=algo",
+ "source": "/data/algo/2026-02-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Dynamic-weight AMMs tested as tokenised portfolio vehicles",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "Willetts and Harrington study two live QuantAMM pools, one on Ethereum and one on Base, with block-level arbitrage analysis and loss-versus-rebalancing benchmarks. Mainnet rebalancing became more efficient over time, while Base met or beat perfect-rebalancing baselines. Source: [arXiv, 25 Feb](https://arxiv.org/abs/2602.22069)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Nasdaq commits to 23/5 trading and equity tokenisation",
+   "section": "Quant",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "At its 2026 investor day Nasdaq raised its medium-term revenue outlook and said it will move to 23 hours a day, five days a week trading and tokenise equities later this year, subject to regulatory approval. CEO Adena Friedman called 23/5 the first step before equity tokenisation. Source: [Nasdaq, 25 Feb](https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-raises-medium-term-revenue-outlook-and-outlines-strategy)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > CFTC Enforcement warns on prediction-market misconduct",
+   "section": "Quant",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The CFTC's Division of Enforcement issued an advisory on its authority over event contracts after two Kalshi cases that involved misuse of non-public information. One trader was fined $2,246.36 and suspended for five years, and another was fined $20,397.58 and suspended for two years. Source: [CFTC, 25 Feb](https://www.cftc.gov/PressRoom/PressReleases/9185-26)."
+  }
+ ]
+}

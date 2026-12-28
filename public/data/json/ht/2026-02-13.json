@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-02-13",
+ "title": "HT project digest — 13 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-13&topic=ht",
+ "source": "/data/ht/2026-02-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit will delist the OMUSDT perpetual on 20 February",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Bybit will delist the OMUSDT perpetual contract on 20 February at 09:00 UTC. Open positions close at the 30-minute average index price and active and conditional orders cancel automatically. What it means for HT: Close OM positions and cancel its orders before 20 February. Source: [Bybit, 13 Feb](https://announcements.bybit.com/en/article/delisting-of-omusdt-perpetual-contract-bltcede555762dfaeb9/)."
+  }
+ ]
+}

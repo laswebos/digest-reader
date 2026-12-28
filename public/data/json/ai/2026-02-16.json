@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-02-16",
+ "title": "AI coding digest — 16 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-16&topic=ai",
+ "source": "/data/ai/2026-02-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "First in-the-wild infostealer found stealing OpenClaw secrets",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Hudson Rock reported a Vidar-variant infostealer that took a victim's .openclaw configuration, including API keys and auth tokens. It was the first observed malware built to steal OpenClaw secrets. Source: [BleepingComputer, 16 Feb](https://www.bleepingcomputer.com/news/security/infostealer-malware-found-stealing-openclaw-secrets-for-first-time)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenClaw 2026.2.15 adds rich Discord prompts",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenClaw 2026.2.15 lets agents send Discord Components v2 prompts with buttons, selects, modals and attachment-backed file blocks. It also improves rich interactive agent prompts across channels. Source: [GitHub, 16 Feb](https://github.com/openclaw/openclaw/releases/tag/v2026.2.15)."
+  }
+ ]
+}

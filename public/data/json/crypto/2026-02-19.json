@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-02-19",
+ "title": "Crypto digest — 19 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-19&topic=crypto",
+ "source": "/data/crypto/2026-02-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin, ether and XRP ETFs bleed while Solana draws inflows",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Bitcoin spot ETFs saw $133.3 million of net outflows on 18 February, led by BlackRock's IBIT at $84.2 million and Fidelity's FBTC at $49 million, while ether funds lost $41.8 million. Solana ETFs drew $2.4 million, and bitcoin ETF net assets stood at $83.6 billion, about 6.3% of bitcoin's market value. Source: [CoinDesk, 19 Feb](https://www.coindesk.com/markets/2026/02/19/bitcoin-ether-xrp-etfs-bleed-while-solana-bucks-outflow-trend)."
+  },
+  {
+   "idx": 1,
+   "title": "World > SEC staff allow a 2% haircut on payment stablecoins for broker-dealers",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The SEC Division of Trading and Markets issued an FAQ saying staff would not object if a broker-dealer applied a 2% haircut to proprietary payment stablecoin positions when it computes net capital under Rule 15c3-1. Commissioner Hester Peirce welcomed the guidance. Source: [SEC, 19 Feb](https://www.sec.gov/newsroom/speeches-statements/peirce-stablecoin-021926-cutting-two-would-do)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > VARA issues a consumer alert on Dubai's real-estate tokenisation pilot",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "VARA said Phase 1 of the Dubai Land Department and VARA Real Estate Tokenisation Pilot is complete and Phase 2 is testing secondary-market mechanisms. It warned that some entities cite the pilot in marketing without the necessary regulatory approvals. Source: [VARA, 19 Feb](https://media.umbraco.io/dwtc/gurb1ttd/vara-consumer-and-marketplace-alert-update-on-the-real-estate-tokenisation-pilot.pdf)."
+  }
+ ]
+}

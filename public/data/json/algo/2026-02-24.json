@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-02-24",
+ "title": "Algo trading digest — 24 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-24&topic=algo",
+ "source": "/data/algo/2026-02-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Bayesian parametric portfolio policies for factor timing",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "Miguel Herculano puts a prior on a factor-timing weight function, updates it on realised utility and averages weights over the posterior. With 242 predictors and five factors the method adds 2.08 percentage points a year from timing, mostly from aggregate anomaly returns. Source: [arXiv, 24 Feb](https://arxiv.org/abs/2602.21173)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Bloomberg adds a conversational AI interface to the Terminal",
+   "section": "Quant",
+   "cat": "Tools",
+   "cats": [
+    "Tools"
+   ],
+   "text": "Bloomberg added ASKB, a conversational AI interface to the Terminal, built on a network of AI agents and several commercial and open-weight language models. Fi-desk reported the launch on 24 February. Source: [Fi-desk, 24 Feb](https://www.fi-desk.com/bloomberg-terminal-gains-conversational-ai-interface)."
+  }
+ ]
+}

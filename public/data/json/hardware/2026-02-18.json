@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-02-18",
+ "title": "My hardware digest — 18 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-18&topic=hardware",
+ "source": "/data/hardware/2026-02-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GeekMagic SmallTV Pro > SmallTV Pro owner asks for custom names in the Bitcoin app",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Issue 171 asks for custom labels for Bitcoin app pairs, such as Bitcoin instead of BTCUSDT. The owner pointed the user to the CoinGecko app and later added the request in version 3.3.79. Source: [GitHub, 18 Feb](https://github.com/GeekMagicClock/smalltv-pro/issues/171)."
+  }
+ ]
+}

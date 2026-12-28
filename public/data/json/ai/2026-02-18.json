@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-02-18",
+ "title": "AI coding digest — 18 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-18&topic=ai",
+ "source": "/data/ai/2026-02-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenClaw 2026.2.17 adds opt-in 1M context for Claude models",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenClaw 2026.2.17 added opt-in 1M-token context beta support for Opus and Sonnet models through a model params.context1m setting. The flag maps to Anthropic's context-1m beta header. Source: [GitHub, 18 Feb](https://github.com/openclaw/openclaw/releases/tag/v2026.2.17)."
+  },
+  {
+   "idx": 1,
+   "title": "Copilot coding agent supports Windows projects and code referencing",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "The Copilot coding agent can now work on Windows projects and shows code referencing that links its changes back to sources. Claude Opus 4.6 also reached Visual Studio, JetBrains, Xcode and Eclipse. Source: [GitHub, 18 Feb](https://github.blog/changelog/2026-02-18-copilot-coding-agent-supports-code-referencing)."
+  }
+ ]
+}

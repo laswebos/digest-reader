@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-02-19",
+ "title": "Tech news digest — 19 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-19&topic=tech",
+ "source": "/data/tech/2026-02-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Google releases Gemini 3.1 Pro",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google released Gemini 3.1 Pro as a preview through the Gemini API, Vertex AI, the Gemini app and NotebookLM. Google said the model scores significantly higher on complex problem-solving benchmarks, a week after the Gemini 3 Deep Think update. Source: [TechCrunch, 19 Feb](https://techcrunch.com/2026/02/19/googles-new-gemini-pro-model-has-record-benchmark-scores-again)."
+  },
+  {
+   "idx": 1,
+   "title": "Artemis II clears its second wet dress rehearsal without hydrogen leaks",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "NASA finished a second wet dress rehearsal for Artemis II at T-29 seconds, with none of the hydrogen leaks that marred the first test. Teams loaded more than 700,000 gallons of liquid oxygen and liquid hydrogen the day before. Source: [SpaceNews, 19 Feb](https://spacenews.com/nasa-completes-second-artemis-2-fueling-test)."
+  },
+  {
+   "idx": 2,
+   "title": "ShinyHunters breach at Figure hits about 967,000 records",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "About 967,000 user records were compromised at blockchain lender Figure Technology Solutions after an employee was social-engineered, and ShinyHunters leaked more than 2.4 GB of data. The records include names, dates of birth, emails, postal addresses and phone numbers, according to Have I Been Pwned. Source: [SecurityWeek, 19 Feb](https://www.securityweek.com/nearly-1-million-user-records-compromised-in-figure-data-breach/0)."
+  }
+ ]
+}

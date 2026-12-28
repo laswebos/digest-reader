@@ -1,0 +1,59 @@
+{
+ "topic": "finance",
+ "date": "2026-02-04",
+ "title": "Finance digest — 4 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-04&topic=finance",
+ "source": "/data/finance/2026-02-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Alphabet beats estimates but guides 2026 capex up to $185 billion",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Alphabet's fourth-quarter revenue rose 18% to $113.83 billion with earnings of $2.82 per share, and Google Cloud grew 48% to $17.66 billion. Its 2026 capex guidance of $175 billion to $185 billion, against $91.45 billion spent in 2025, hit the stock. Source: [CNBC, 4 Feb](https://www.cnbc.com/2026/02/04/alphabet-googl-q4-2025-earnings.html)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Gold rebounds above $5,000 after its biggest one-day gain since 2008",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Spot gold rose 2.2% to $5,044.74 an ounce after jumping 5.9% the day before, its largest daily gain since November 2008. Gold had hit a record $5,594.82 the previous week. Source: [Reuters, 4 Feb](https://www.reuters.com/world/india/gold-extends-rally-jumps-over-2-after-best-day-since-2008-2026-02-04)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > UAE PMI hits an 11-month high of 54.9 on record order growth",
+   "section": "MENA",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The S&P Global UAE PMI rose to 54.9 in January from 54.2 in December, and the new orders sub-index jumped to 60.0 from 57.2, the fastest in 22 months. Input cost inflation reached an 18-month high while selling-price rises stayed marginal. Source: [Reuters, 4 Feb](https://www.reuters.com/world/middle-east/uae-non-oil-private-sector-growth-boosted-by-jump-demand-january-pmi-shows-2026-02-04)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > CBUAE reports money supply M1 up 2.2% in December",
+   "section": "MENA",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The Central Bank of the UAE said M1 rose 2.2% to AED 1,071.5 billion at end-December from AED 1,048.1 billion at end-November. The monetary base rose 5.4% to AED 895.7 billion, helped by a 63.4% jump in banks' current and overnight accounts at the central bank. Source: [CBUAE, 4 Feb](https://centralbank.ae/media/nqgl2v3p/summary-report_monthly-monetary-banking-developments_ea.pdf)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > Dubai residential sales reach AED 55.18 billion in January",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Dubai recorded 15,756 residential transactions worth AED 55.18 billion in January, up 43.9% in value and 19.1% in volume from a year earlier. Off-plan deals made up 71.27% of the total, with 11,229 sales worth AED 39.33 billion. Source: [Zawya, 4 Feb](https://www.zawya.com/en/press-release/research-studies/dubai-residential-property-transactions-reach-aed-55.18nlm-in-january-2026-up-43.9-year-on-year-364827)."
+  }
+ ]
+}

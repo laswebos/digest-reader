@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-02-23",
+ "title": "AI models and offers digest — 23 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-23&topic=models",
+ "source": "/data/models/2026-02-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > OpenAI releases GPT-Realtime-1.5 and GPT-Audio-1.5",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "OpenAI updated its speech models with GPT-Realtime-1.5 for the Realtime API, adding a 32K context and image input, and GPT-Audio-1.5 for Chat Completions with a 128K context. Both rolled out in Microsoft Foundry on 24 February. Source: [OpenAI, 23 Feb](https://developers.openai.com/api/docs/changelog)."
+  },
+  {
+   "idx": 1,
+   "title": "World > OpenRouter ships a Free Router",
+   "section": "World",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "OpenRouter added openrouter/free, a router that sends a request to free models and filters them for vision and tool support. It costs nothing per token and arrived with the February release spotlight. Source: [OpenRouter, 23 Feb](https://openrouter.ai/blog/announcements/february-release-spotlight)."
+  }
+ ]
+}

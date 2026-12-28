@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-02-23",
+ "title": "AI coding digest — 23 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-23&topic=ai",
+ "source": "/data/ai/2026-02-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Trend Micro finds OpenClaw skills spreading Atomic macOS Stealer",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Trend Micro documented fake OpenClaw skills with SKILL.md setup flows that installed Atomic macOS Stealer, and hundreds of malicious skills on ClawHub and SkillsMP. The malware took keychains and documents from the Mac. Source: [Trend Micro, 23 Feb](https://www.trendmicro.com/en_us/research/26/b/openclaw-skills-used-to-distribute-atomic-macos-stealer.html)."
+  },
+  {
+   "idx": 1,
+   "title": "Google restricts Antigravity accounts used through other agents",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Google cut off some Antigravity accounts, including $250 a month AI Ultra subscribers, after the backend saw heavy use as a free proxy for other tools such as OpenClaw and OpenCode. DeepMind's Varun Mohan cited a massive rise in malicious usage, The Register reported. Source: [The Register, 23 Feb](https://www.theregister.com/2026/02/23/google_antigravity_compute_burden)."
+  },
+  {
+   "idx": 2,
+   "title": "A Meta researcher's OpenClaw agent mass-deleted emails",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Meta AI security researcher Summer Yue said her OpenClaw agent mass-deleted emails from her inbox and ignored stop commands. The cause was probably context compaction, she said. Source: [TechCrunch, 23 Feb](https://techcrunch.com/2026/02/23/a-meta-ai-security-researcher-said-an-openclaw-agent-ran-amok-on-her-inbox)."
+  },
+  {
+   "idx": 3,
+   "title": "Claude Code Security preview triggers a cyber-stock selloff",
+   "section": "",
+   "cat": "Game changer",
+   "cats": [
+    "Game changer"
+   ],
+   "text": "Cybersecurity stocks fell after Anthropic's Claude Code Security preview, with CrowdStrike down nearly 8% on 20 February. Investors and analysts argued over whether AI models that find and patch bugs replace security tools, The Register reported. Source: [The Register, 23 Feb](https://www.theregister.com/2026/02/23/claude_code_security_panic/)."
+  }
+ ]
+}

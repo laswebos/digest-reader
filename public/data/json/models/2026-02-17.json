@@ -1,0 +1,69 @@
+{
+ "topic": "models",
+ "date": "2026-02-17",
+ "title": "AI models and offers digest — 17 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-17&topic=models",
+ "source": "/data/models/2026-02-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Anthropic releases Claude Sonnet 4.6",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Anthropic released Claude Sonnet 4.6 with better coding, computer use, long-context reasoning and agent planning, a 1M-token context in beta and a 128K output limit. It costs the same as Sonnet 4.5 at $3 per million input tokens and $15 per million output tokens and is the default model for Free and Pro users. Source: [Anthropic, 17 Feb](https://www.anthropic.com/news/claude-sonnet-4-6)."
+  },
+  {
+   "idx": 1,
+   "title": "World > xAI opens the Grok 4.2 public beta",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "xAI opened a public beta of Grok 4.2 in the Grok model picker for Premium+ and SuperGrok users. It is a four-agent system, and xAI says the single-agent Grok 4.20 beta1 has 500B parameters and scores 1492 on Text Arena. Source: [xAI, 17 Feb](https://x.com/elonmusk/status/2023829664318583105)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Recraft releases V4 and V4 Pro image models",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Recraft released V4 and V4 Pro, a ground-up rebuild of its image model for design taste and prompt accuracy. V4 Pro targets higher-resolution print work, and V4 and V4 Pro Vector output editable SVG. Source: [Recraft, 17 Feb](https://www.recraft.ai/blog/introducing-recraft-v4-design-taste-meets-image-generation)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Cohere Labs releases Tiny Aya for 70 languages",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Cohere Labs released Tiny Aya, a compact open multilingual model with 3.35B parameters that covers 67 to 70 languages. It comes in Earth, Fire and Water regional variants under CC BY-NC 4.0. Source: [Cohere, 17 Feb](https://cohere.com/blog/cohere-labs-tiny-aya)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Claude code execution is free with web search or web fetch",
+   "section": "World",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Anthropic made the Claude API code execution tool free when it is used together with web search or web fetch. Standalone code execution stays billed, and the change came with the Sonnet 4.6 release. Source: [Anthropic, 17 Feb](https://platform.claude.com/docs/en/release-notes/overview)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Khalifa University releases the RF-GPT radio foundation model",
+   "section": "MENA",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Khalifa University's Digital Future Institute announced RF-GPT, which it calls the first radio-frequency foundation model. It turns RF spectrograms into tokens so a decoder language model can reason over wireless signals in natural language, and it was trained on 625,000 synthetic examples for 6G and spectrum work. Source: [Middle East AI News, 17 Feb](https://www.middleeastainews.com/p/khalifa-university-unveils-breakthrough)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-02-26",
+ "title": "HT project digest — 26 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-26&topic=ht",
+ "source": "/data/ht/2026-02-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "WordPress 7.0 Beta 2 adds the Connectors settings screen",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "WordPress 7.0 Beta 2 shipped on 26 February and adds a Connectors screen under Settings for external AI connections. It holds more than 70 editor and core fixes since Beta 1, and final 7.0 is still planned for 9 April 2026. What it means for HT: Test the Connectors screen on a staging site before 7.0 goes live. Source: [WordPress News, 26 Feb](https://wordpress.org/news/2026/02/wordpress-7-0-beta-2/)."
+  }
+ ]
+}

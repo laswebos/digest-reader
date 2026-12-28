@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-02-20",
+ "title": "HT project digest — 20 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-20&topic=ht",
+ "source": "/data/ht/2026-02-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "WordPress 7.0 Beta 1 ships one day late",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "WordPress 7.0 Beta 1 shipped on 20 February after the planned 19 February date was missed to fix core test failures. Beta 1 carries real-time collaboration and groundwork for AI clients. What it means for HT: Test 7.0 Beta 1 on a copy of the WordPress dashboards, not on live sites. Source: [WordPress News, 20 Feb](https://wordpress.org/news/2026/02/wordpress-7-0-beta-1/)."
+  },
+  {
+   "idx": 1,
+   "title": "Wholesale Lead Capture plugin up to 2.0.3.1 allows unauthenticated file upload",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Wholesale Lead Capture for WooCommerce up to 2.0.3.1 has an unauthenticated arbitrary file upload flaw due to missing file-type checks. Wordfence published it with CVSS 9.8 as CVE-2026-27540, fixed in 2.0.3.2, and blocked 3,051 attacks in 24 hours. What it means for HT: Remove the plugin or update it to 2.0.3.2 at once on any site that runs it. Source: [Wordfence, 20 Feb](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/woocommerce-wholesale-lead-capture/woocommerce-wholesale-lead-capture-1178-unauthenticated-arbitrary-file-upload)."
+  }
+ ]
+}

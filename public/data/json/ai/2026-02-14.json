@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-02-14",
+ "title": "AI coding digest — 14 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-14&topic=ai",
+ "source": "/data/ai/2026-02-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenCode 1.2.0 moves its data into one SQLite database",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenCode 1.2.0 migrated all flat files in its data directory into a single SQLite database on first run. The release also made session list filtering faster. Source: [GitHub, 14 Feb](https://github.com/anomalyco/opencode/releases/tag/v1.2.0)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenClaw 2026.2.13 adds Discord voice messages",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenClaw 2026.2.13 lets Discord users send voice messages with waveform previews from local audio files. It also adds a configurable Discord presence. Source: [GitHub, 14 Feb](https://github.com/openclaw/openclaw/releases/tag/v2026.2.13)."
+  }
+ ]
+}

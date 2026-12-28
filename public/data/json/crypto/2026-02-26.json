@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-02-26",
+ "title": "Crypto digest — 26 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-26&topic=crypto",
+ "source": "/data/crypto/2026-02-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin touches near $70,000 before fading as altcoins lead",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin came within reach of $70,000 before pulling back to about $68,300, a nearly 5% swing from the session high to an overnight low of $67,700. Ether, solana, cardano and dogecoin all outperformed bitcoin on the day. Source: [CoinDesk, 26 Feb](https://www.coindesk.com/markets/2026/02/26/bitcoin-touches-usd70k-before-fading-as-altcoins-lead-the-strongest-bounce-in-weeks)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > UAE Public Prosecution warns against unlicensed digital fundraising",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The UAE Public Prosecution issued a legal warning against unlicensed digital fundraising, as reported by WAM on 26 February. The warning covers online appeals and crypto-based collection without a permit. Source: [WAM, 26 Feb](https://www.wam.ae/en/article/173d8j7-public-prosecution-warns-against-unlicensed)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-02-13",
+ "title": "Tech news digest — 13 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-13&topic=tech",
+ "source": "/data/tech/2026-02-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Applied Materials jumps 11% on AI-driven tool orders",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Applied Materials guided to quarterly revenue of about $7.65 billion, above analysts' average estimate of about $7.01 billion, and its shares rose 11%. CEO Gary Dickerson tied the outlook to accelerating investment in AI computing, and Lam Research and KLA gained 1 to 3%. Source: [Reuters, 13 Feb](https://www.reuters.com/technology/applied-materials-jumps-ai-demand-drives-chipmaking-tool-orders-2026-02-13)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenAI cuts off GPT-4o and four other legacy models",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI stopped providing access to five legacy ChatGPT models, including GPT-4o, GPT-5, GPT-4.1, GPT-4.1 mini and o4-mini. GPT-4o had been central to lawsuits over self-harm and delusional behaviour and was still OpenAI's highest-scoring model on a sycophancy test. Source: [TechCrunch, 13 Feb](https://techcrunch.com/2026/02/13/openai-removes-access-to-controversial-chatgpt-4o-model)."
+  },
+  {
+   "idx": 2,
+   "title": "Meta reportedly plans facial recognition for its smart glasses",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The New York Times reported that Meta plans to add a facial-recognition feature, called Name Tag internally, to its smart glasses as soon as this year. The feature would let a wearer identify people through Meta's AI assistant, and Meta has weighed safety and privacy risks since early last year. Source: [TechCrunch, 13 Feb](https://techcrunch.com/2026/02/13/meta-plans-to-add-facial-recognition-to-its-smart-glasses-report-claims)."
+  }
+ ]
+}

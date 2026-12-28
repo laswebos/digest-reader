@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-02-22",
+ "title": "Tech news digest — 22 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-22&topic=tech",
+ "source": "/data/tech/2026-02-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "UAE says it foiled AI-backed cyberattacks on vital sectors",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "The UAE said it stopped a series of AI-backed attacks that involved network infiltration, ransomware deployment and systematic phishing. State-run WAM cited the UAE Cybersecurity Council, which warned of a qualitative shift in methods. Source: [Bloomberg, 22 Feb](https://www.bloomberg.com/news/articles/2026-02-22/uae-says-it-foiled-a-wave-of-cyberattacks-on-vital-sectors)."
+  },
+  {
+   "idx": 1,
+   "title": "Samsung adds Perplexity to Galaxy AI",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Samsung said Galaxy S26 users can call Perplexity with the phrase hey, Plex, alongside Bixby and Gemini. The assistant gets access to Samsung Notes, Clock, Gallery, Reminder, Calendar and some third-party apps as part of what Samsung calls a multi-agent ecosystem. Source: [The Verge, 22 Feb](https://www.theverge.com/tech/882921/samsung-is-adding-perplexity-to-galaxy-ai)."
+  }
+ ]
+}

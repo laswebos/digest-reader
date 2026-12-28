@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-02-10",
+ "title": "My hardware digest — 10 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-10&topic=hardware",
+ "source": "/data/hardware/2026-02-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Fitbit Air > Gadgetbridge 0.89.0 adds Health Connect sync and no Fitbit Air support",
+   "section": "Fitbit Air",
+   "cat": "Watch",
+   "cats": [
+    "Watch"
+   ],
+   "text": "Gadgetbridge 0.89.0 added Health Connect sync, opt-in device internet access and support for CMF Buds 2, several Galaxy, Garmin and Colmi models. The changelog lists no Fitbit support, and there is no Fitbit Air product yet. Source: [Gadgetbridge, 10 Feb](https://gadgetbridge.org/blog/release-0_89_00/)."
+  }
+ ]
+}

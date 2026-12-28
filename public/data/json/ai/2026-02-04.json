@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-02-04",
+ "title": "AI coding digest — 4 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-04&topic=ai",
+ "source": "/data/ai/2026-02-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude and Codex become coding agents inside GitHub Copilot",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "GitHub opened a public preview that lets Copilot Pro+ and Enterprise users assign work to Claude or Codex agents from github.com, GitHub Mobile and VS Code. Each agent session costs one premium request during the preview. Source: [GitHub, 4 Feb](https://github.blog/changelog/2026-02-04-claude-and-codex-are-now-available-in-public-preview-on-github)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenClaw 2026.2.2 adds Feishu and Lark support",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenClaw 2026.2.2 adds a Feishu/Lark plugin and an Agents dashboard in the web UI for managing agent files, tools, skills and models. It also ships a set of onboarding and Control UI documentation updates. Source: [GitHub, 4 Feb](https://github.com/openclaw/openclaw/releases/tag/v2026.2.2)."
+  },
+  {
+   "idx": 2,
+   "title": "Claude Code 2.1.31 adds a resume hint on exit",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.31 prints a hint on exit that shows how to continue the same session later. It also fixes full-width space input from Japanese IMEs in checkbox prompts. Source: [GitHub, 4 Feb](https://github.com/anthropics/claude-code/releases/tag/v2.1.31)."
+  }
+ ]
+}

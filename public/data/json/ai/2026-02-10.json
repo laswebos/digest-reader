@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-02-10",
+ "title": "AI coding digest — 10 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-10&topic=ai",
+ "source": "/data/ai/2026-02-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Microsoft Patch Tuesday fixes five GitHub Copilot flaws",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Microsoft's February Patch Tuesday fixed five flaws in GitHub Copilot across VS Code with Copilot Chat, Visual Studio and the JetBrains plugin, three of them remote code execution. One was CVE-2026-21518, a command injection bug listed by NVD. Source: [NVD, 10 Feb](https://nvd.nist.gov/vuln/detail/cve-2026-21518)."
+  },
+  {
+   "idx": 1,
+   "title": "Cognition's Devin autofixes pull request review comments",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Devin can now reply to and fix review comments on its pull requests, from Devin Review and from other bots. It also fixes lint and CI failures before the next review round. Source: [Cognition, 10 Feb](https://cognition.com/blog/closing-the-agent-loop-devin-autofixes-review-comments)."
+  },
+  {
+   "idx": 2,
+   "title": "Claude Code 2.1.39 improves terminal rendering",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.39 improved terminal rendering performance and now shows fatal errors instead of swallowing them. It also fixed a process that hung after a session closed. Source: [GitHub, 10 Feb](https://github.com/anthropics/claude-code/releases/tag/v2.1.39)."
+  }
+ ]
+}

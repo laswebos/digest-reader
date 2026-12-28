@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-02-11",
+ "title": "Tech news digest — 11 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-11&topic=tech",
+ "source": "/data/tech/2026-02-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Microsoft says attackers exploit critical zero-days in Windows and Office",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Microsoft said hackers are actively exploiting critical zero-day flaws to target Windows and Office users. TechCrunch reported the warning on 11 February. Source: [TechCrunch, 11 Feb](https://techcrunch.com/2026/02/11/microsoft-says-hackers-are-exploiting-critical-zero-day-bugs-to-target-windows-and-office-users/)."
+  },
+  {
+   "idx": 1,
+   "title": "Modal Labs in talks at a $2.5 billion valuation",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "AI inference startup Modal Labs was negotiating a round at about $2.5 billion, with General Catalyst in talks to lead, according to sources cited by TechCrunch. That is more than double its $1.1 billion valuation from a round less than five months earlier. Source: [TechCrunch, 11 Feb](https://techcrunch.com/2026/02/11/ai-inference-startup-modal-labs-in-talks-to-raise-at-2-5b-valuation-sources-say/)."
+  }
+ ]
+}

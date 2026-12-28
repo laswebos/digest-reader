@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-02-03",
+ "title": "Tech news digest — 3 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-03&topic=tech",
+ "source": "/data/tech/2026-02-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "NASA delays Artemis II to March after a hydrogen leak",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "NASA stopped a two-day wet dress rehearsal about five minutes from launch when sensors saw rising liquid-hydrogen leaks at the base of the SLS rocket. NASA dropped the February window and set March 6 to 9 and 11 for the 10-day, four-astronaut lunar flyby. Source: [NASA, 3 Feb](https://www.nasa.gov/blogs/missions/2026/02/03/nasa-conducts-artemis-ii-fuel-test-eyes-march-for-launch-opportunity)."
+  },
+  {
+   "idx": 1,
+   "title": "Intel says it will build data-centre GPUs to challenge Nvidia",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "Intel CEO Lip-Bu Tan said Intel will develop data-centre GPUs and has hired Qualcomm's Eric Demmers to lead the work. Demmers reports to data-centre chief Kevork Kechichian, Reuters reported from the Cisco AI Summit. Source: [Reuters, 3 Feb](https://www.reuters.com/business/intel-ceo-says-company-will-make-gpus-has-hired-lead-executive-2026-02-03)."
+  }
+ ]
+}

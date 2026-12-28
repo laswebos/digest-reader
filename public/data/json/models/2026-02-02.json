@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-02-02",
+ "title": "AI models and offers digest — 2 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-02&topic=models",
+ "source": "/data/models/2026-02-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > StepFun releases Step 3.5 Flash under Apache 2.0",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "StepFun released Step 3.5 Flash, an open-weight sparse mixture-of-experts reasoning model with 196B total and about 11B active parameters. It has a 256K-token context, three-way multi-token prediction, Apache 2.0 weights and an API. Source: [StepFun, 2 Feb](https://www.stepfun.com/news/step-3-5-flash-launch)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Codex comes to ChatGPT Free and Go for a limited time",
+   "section": "World",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "OpenAI included Codex in ChatGPT Free and Go for a limited time when it launched the Codex app. Paid plans got doubled Codex rate limits across the app, CLI, IDE and cloud, and the change came with the app launch. Source: [OpenAI, 2 Feb](https://openai.com/index/introducing-the-codex-app)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Dicta publishes the technical report for its Hebrew LLM family",
+   "section": "MENA",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Dicta published a technical report for Dicta-LM 3.0, its open-weight Hebrew large language model family in 24B, 12B and 1.7B sizes. Each size has base and chat variants, a 64K context and tool calling, built on Mistral, Nemotron and Qwen bases. Source: [arXiv, 2 Feb](https://arxiv.org/abs/2602.02104)."
+  }
+ ]
+}

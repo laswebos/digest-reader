@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-02-19",
+ "title": "Algo trading digest — 19 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-19&topic=algo",
+ "source": "/data/algo/2026-02-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > LSEG launches Model-as-a-Service with Societe Generale",
+   "section": "Quant",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "LSEG launched Model-as-a-Service, a governed marketplace where institutions can host, distribute and analyse models. Societe Generale joined as a provider of seven datasets and analytics across fixed income, FX, ESG and equities, and the service uses Model Context Protocol connectors to reach tools such as Microsoft Copilot Studio. Source: [ACCESS Newswire, 19 Feb](https://www.accessnewswire.com/newsroom/en/exchange-traded-funds/lseg-launches-model-as-a-service-1139228)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > New options ATS to challenge wholesaler dominance",
+   "section": "Quant",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Optimal Market Technologies, a new FINRA-approved broker-dealer, announced a US listed options platform backed by Optiver, Virtu Financial, Akuna and BSC Ventures. The platform lets five primary market makers compete directly for retail order flow when it becomes available later in the first quarter. Source: [Optimal Market Technologies, 19 Feb](https://optimalmarkettech.com/optimal-market-technologies-launches-new-options-execution-platform-backed-by-leading-global-market-makers)."
+  }
+ ]
+}

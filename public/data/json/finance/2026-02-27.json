@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-02-27",
+ "title": "Finance digest — 27 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-27&topic=finance",
+ "source": "/data/finance/2026-02-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Hot PPI reading and AI jitters give stocks their worst month in a year",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "January producer prices rose 0.5% on the month against 0.3% expected, and core PPI rose 0.8% against 0.3%. The Dow fell 521.28 points, or 1.05%, to 48,977.92 and all three main indexes posted their largest monthly declines in a year as markets priced a 94.1% chance of a Fed hold in March. Source: [CNBC, 27 Feb](https://www.cnbc.com/2026/02/27/us-treasury-yields-investors-await-wholesale-inflation-reading.html)."
+  },
+  {
+   "idx": 1,
+   "title": "World > CPP Investments and Equinix to buy atNorth for about $4 billion",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "CPP Investments and Equinix agreed to buy Nordic data-centre operator atNorth for about $4 billion. Reuters reported the deal on 27 February. Source: [Reuters, 27 Feb](https://www.reuters.com/legal/transactional/cpp-equinix-buy-nordic-data-center-operator-atnorth-4-billion-deal-2026-02-27)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Brent rises to $72.69 and gold to $5,241 on geopolitical risk",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Brent crude rose about 2.6% to $72.69 a barrel and WTI gained about 2.7% to $66.94, both near seven-month highs on geopolitical risk and stalled nuclear talks. Gold rose for a third session to $5,241 an ounce on safe-haven demand and US trade-policy uncertainty. Source: [WAM, 27 Feb](https://www.wam.ae/en/article/byy9un2-brent-rises-7269-gold-trades-5241-dollars-amid)."
+  }
+ ]
+}

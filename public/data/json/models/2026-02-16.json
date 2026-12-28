@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-02-16",
+ "title": "AI models and offers digest — 16 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-16&topic=models",
+ "source": "/data/models/2026-02-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Alibaba releases Qwen3.5-397B-A17B with vision",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Alibaba released Qwen3.5-397B-A17B, a native vision-language mixture-of-experts model with 397B total and 17B active parameters. It has a 262,144-token native context, extends to about 1,010,000, supports 201 languages and has Apache 2.0 weights. Source: [Qwen, 16 Feb](https://qwen.ai/blog?id=qwen3.5)."
+  }
+ ]
+}

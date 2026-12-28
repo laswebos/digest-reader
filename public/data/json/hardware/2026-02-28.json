@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-02-28",
+ "title": "My hardware digest — 28 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-28&topic=hardware",
+ "source": "/data/hardware/2026-02-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 5 > Guide shows how to unlock cronos with amonet and install LineageOS 18.1",
+   "section": "Echo Show 5",
+   "cat": "Unlock",
+   "cats": [
+    "Unlock"
+   ],
+   "text": "A Japanese note.com guide walks through BLU-unlocking the Echo Show 5 (2021) with amonet-cronos-v2.0.2 and flashing lineage-18.1-cronos-v0.6. It warns that first-boot setup crashes after unlock unless the device was registered to an Amazon account first. Source: [note, 28 Feb](https://note.com/neen696/n/n1350c0af3a28)."
+  }
+ ]
+}

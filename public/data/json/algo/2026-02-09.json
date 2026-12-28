@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-02-09",
+ "title": "Algo trading digest — 9 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-09&topic=algo",
+ "source": "/data/algo/2026-02-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Interest rates and equity valuations: only pure discount shocks pass through",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "Gormsen and Lazarus split real-rate moves into growth, risk and pure discounting shocks. Only pure discounting shocks pass one-for-one into equity valuations, and that component explains 80% of cross-country valuation changes since 1990. Source: [NBER, 9 Feb](https://www.nber.org/papers/w34814)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Jump Trading takes stakes in Kalshi and Polymarket for liquidity",
+   "section": "Quant",
+   "cat": "Quant",
+   "cats": [
+    "Quant"
+   ],
+   "text": "Jump Trading was set to receive a fixed equity stake in Kalshi and a Polymarket stake that grows with the trading capacity it gives Polymarket's US operation. Terms and ownership percentages were not disclosed. Source: [Bloomberg, 9 Feb](https://www.bloomberg.com/news/articles/2026-02-09/jump-trading-poised-to-gain-stakes-in-kalshi-and-polymarket)."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "topic": "models",
+ "date": "2026-02-12",
+ "title": "AI models and offers digest — 12 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-12&topic=models",
+ "source": "/data/models/2026-02-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Z.ai releases GLM-5 with 744B parameters",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Z.ai released GLM-5, an open-weight mixture-of-experts model with 744B total and 40B active parameters, trained on 28.5 trillion tokens. It uses DeepSeek Sparse Attention, has a 200K context, a 128K output limit and MIT weights. Source: [Z.ai, 12 Feb](https://z.ai/blog/glm-5)."
+  },
+  {
+   "idx": 1,
+   "title": "World > MiniMax releases M2.5 at $0.30 per million input tokens",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "MiniMax released M2.5, a reinforcement-learning-trained model that scores 80.2% on SWE-bench Verified and 76.3% on BrowseComp. It costs $0.30 per million input tokens and $2.40 per million output tokens, and it was free for a week in Kilo Code. Source: [MiniMax, 12 Feb](https://www.minimax.io/news/minimax-m25)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Google upgrades Gemini 3 Deep Think",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google released an upgraded Gemini 3 Deep Think with 84.6% on the verified ARC-AGI-2 benchmark and a Codeforces Elo of 3455. It is live in the Gemini app for AI Ultra subscribers and in early API access. Source: [Google, 12 Feb](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-deep-think/)."
+  },
+  {
+   "idx": 3,
+   "title": "World > ByteDance releases Seedance 2.0 for audio and video",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "ByteDance Seed released Seedance 2.0, a multimodal model that generates audio and video together from text, image, audio and video input. It makes multi-shot clips up to 15 seconds with dual-channel audio, and it is on Jimeng AI, Doubao and Volcano Ark. Source: [ByteDance Seed, 12 Feb](https://seed.bytedance.com/en/blog/official-launch-of-seedance-2-0)."
+  },
+  {
+   "idx": 4,
+   "title": "World > OpenAI retires codex-mini-latest from the API",
+   "section": "World",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "OpenAI shut down codex-mini-latest in the API on 12 February as announced in November 2025, along with the legacy local shell tool. Developers should move to gpt-5-codex-mini. Source: [OpenAI, 12 Feb](https://developers.openai.com/docs/deprecations)."
+  }
+ ]
+}

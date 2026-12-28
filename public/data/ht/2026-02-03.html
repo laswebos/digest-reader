@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HT project digest — 3 Feb 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head>
+<h1>HT project digest — 3 Feb 2026</h1>
+<p>News that touches HT: Binance futures, Bybit spot copy trading, the WordPress and PHP dashboards, and the Flutter max-journal app.</p>
+<h3>1. <span class="cat">Breaking change</span> Binance changes tick sizes for several USDⓈ-M perpetuals from 9 February</h3>
+<p>Binance will change tick sizes on 9 February at 07:00 UTC, for example IRYSUSDT from 0.000001 to 0.00001 and ZAMAUSDT from 0.0001 to 0.00001. Existing orders keep the old tick, and API users must read the new values from GET /fapi/v1/exchangeInfo. What it means for HT: Re-read tick sizes in any bot or script that rounds prices on these contracts. Source: <a href="https://www.binance.com/en/support/announcement/detail/093b607141f84dff8379f17fcf6db7b8">Binance, 3 Feb</a>.</p>
+<h3>2. <span class="cat">Releases</span> WordPress 6.9.1 maintenance release fixes 49 bugs</h3>
+<p>WordPress 6.9.1 shipped with fixes for 49 bugs across core and the block editor, in a short-cycle release after 6.9. It covers the block editor, mail and classic themes. What it means for HT: Update the WordPress dashboards to 6.9.1 as part of the next maintenance window. Source: <a href="https://wordpress.org/news/2026/02/wordpress-6-9-1-maintenance-release/">WordPress News, 3 Feb</a>.</p>
+<h3>3. <span class="cat">Releases</span> go_router 17.1.0 adds a TypedQueryParameter annotation</h3>
+<p>go_router 17.1.0 was published on pub.dev and needs Dart 3.9 or later. It adds a TypedQueryParameter annotation that overrides parameter names in TypedGoRoute constructors. What it means for HT: Check the Flutter app&#x27;s router dependency and run its tests before the bump. Source: <a href="https://pub.dev/packages/go_router/versions/17.1.0/changelog">pub.dev, 3 Feb</a>.</p>
+</body></html>

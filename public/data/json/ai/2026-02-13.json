@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-02-13",
+ "title": "AI coding digest — 13 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-13&topic=ai",
+ "source": "/data/ai/2026-02-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GitHub Agentic Workflows enter technical preview",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "GitHub Agentic Workflows entered a technical preview that lets developers describe an outcome in Markdown and have an AI coding agent carry it out inside GitHub Actions. The workflows run with GitHub's sandboxing and permissions model. Source: [GitHub, 13 Feb](https://github.blog/ai-and-ml/github-copilot/automate-repository-tasks-with-github-agentic-workflows)."
+  },
+  {
+   "idx": 1,
+   "title": "Cursor fixes a sandbox escape through Git hooks",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Cursor fixed a sandbox escape (CVE-2026-26268) where a prompt-injected agent could write .git config and hooks to run code outside the sandbox without user interaction. The fix shipped in Cursor 2.5. Source: [GitHub, 13 Feb](https://github.com/cursor/cursor/security/advisories/GHSA-8pcm-8jpx-hv8r)."
+  },
+  {
+   "idx": 2,
+   "title": "Claude Code 2.1.41 adds auth subcommands",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.41 added the claude auth login, claude auth status and claude auth logout subcommands. It also put a three-minute timeout on AWS auth refresh so it no longer hangs forever. Source: [GitHub, 13 Feb](https://github.com/anthropics/claude-code/releases/tag/v2.1.41)."
+  }
+ ]
+}

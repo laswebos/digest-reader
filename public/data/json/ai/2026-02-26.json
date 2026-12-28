@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-02-26",
+ "title": "AI coding digest — 26 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-26&topic=ai",
+ "source": "/data/ai/2026-02-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude and Codex expand to Copilot Business and Pro",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "After Enterprise and Pro+, Claude and Codex agents became available to Copilot Business and Pro users at no extra subscription. Each session costs one premium request during the preview. Source: [GitHub, 26 Feb](https://github.blog/changelog/2026-02-26-claude-and-codex-now-available-for-copilot-business-pro-users)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.59 adds auto-memory and /copy",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.59 saves useful context to auto-memory automatically, managed with /memory. It also added a /copy command with an interactive picker when code blocks are present. Source: [GitHub, 26 Feb](https://github.com/anthropics/claude-code/releases/tag/v2.1.59)."
+  },
+  {
+   "idx": 2,
+   "title": "Cursor Bugbot Autofix proposes fixes for PR issues",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cursor's Bugbot can now start cloud agents to fix the issues it finds on pull requests and propose the fix. Cursor says more than 35% of Autofix changes are merged into the base PR. Source: [Cursor, 26 Feb](https://cursor.com/changelog/02-26-26)."
+  }
+ ]
+}

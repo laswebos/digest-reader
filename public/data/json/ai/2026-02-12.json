@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-02-12",
+ "title": "AI coding digest — 12 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-12&topic=ai",
+ "source": "/data/ai/2026-02-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic raises $30 billion at a $380 billion valuation",
+   "section": "",
+   "cat": "Game changer",
+   "cats": [
+    "Game changer"
+   ],
+   "text": "Anthropic raised $30 billion in a Series G round at a $380 billion post-money valuation. The company said Claude Code run-rate revenue passed $2.5 billion, more than double its level at the start of 2026. Source: [Anthropic, 12 Feb](https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenAI releases GPT-5.3-Codex-Spark",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI released GPT-5.3-Codex-Spark in research preview, a smaller model for real-time coding that serves more than 1,000 tokens per second to ChatGPT Pro users in the Codex app, CLI and VS Code extension. It is the first milestone of OpenAI's partnership with Cerebras. Source: [OpenAI, 12 Feb](https://openai.com/index/introducing-gpt-5-3-codex-spark)."
+  },
+  {
+   "idx": 2,
+   "title": "Cursor opens a long-running agents preview",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cursor opened a research preview of long-running agents at cursor.com/agents for Ultra, Teams and Enterprise users. In tests the agents ran tasks for 25 to 36 hours and produced much larger pull requests with comparable merge rates. Source: [Cursor, 12 Feb](https://cursor.com/blog/long-running-agents)."
+  }
+ ]
+}

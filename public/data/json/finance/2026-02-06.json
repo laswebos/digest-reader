@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-02-06",
+ "title": "Finance digest — 6 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-06&topic=finance",
+ "source": "/data/finance/2026-02-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Dow closes above 50,000 for the first time as chip stocks soar",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The Dow rose 1,206.95 points, or 2.47%, to a record 50,115.67 and the S&P 500 gained 1.97% to 6,932.30. Nvidia rose 7.8%, AMD 8.3% and Broadcom 7.1%, while Amazon fell 5.6%. Source: [Reuters, 6 Feb](https://www.reuters.com/business/futures-stabilize-after-tech-rout-amazon-slides-ai-capex-lift-2026-02-06)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Bitcoin rebounds above $70,000 after touching a near 16-month low",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin fell to $60,017.60, its lowest since October 2024, then jumped more than 11% to $70,231, its biggest one-day gain since March 2023. It was still down about 8% on the week. Source: [Reuters, 6 Feb](https://www.reuters.com/business/finance/bitcoin-cusp-60000-investors-flee-risky-bets-2026-02-06)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Aldar and Dubai Holding add AED 38 billion of Dubai developments",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "The two partners expanded their joint venture with two plots that will deliver almost 14,000 homes with a combined gross development value above AED 38 billion. The first is a roughly 4 million square metre community opposite Nad Al Sheba planned for a 2026 launch, and the second is an ultra-luxury scheme on Palm Jebel Ali with sales from 2027. Source: [Dubai Holding, 6 Feb](https://www.dubaiholding.com/en/media-hub/press-releases/aldar-and-dubai-holding-expand-strategic-joint-venture-with-aed-38-billion-in-new-developments-in-dubai)."
+  }
+ ]
+}

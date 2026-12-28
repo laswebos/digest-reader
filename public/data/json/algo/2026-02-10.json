@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-02-10",
+ "title": "Algo trading digest — 10 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-10&topic=algo",
+ "source": "/data/algo/2026-02-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Man Group shows an agentic workflow for trend-following research",
+   "section": "Research and strategy ideas",
+   "cat": "Tools",
+   "cats": [
+    "Tools"
+   ],
+   "text": "Man Institute published a piece on AlphaTrend, a specialised agent for trend-following signal research. The authors frame agentic AI as a trade-off between flexibility and depth of research, and argue it shortens the discovery and evaluation loop rather than replacing the researcher. Source: [Man Group, 10 Feb](https://www.man.com/insights/alphatrend-agentic-research-workflows)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Partially active automated market makers cut loss versus rebalancing",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "Sunghun Ko introduces PA-AMMs, which split reserves into active and passive parts and re-divide them at the top of each block. The design lowers loss versus rebalancing and raises liquidity provider wealth against plain constant-function market makers. Source: [arXiv, 10 Feb](https://arxiv.org/abs/2602.09887)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > CME Group plans single stock futures",
+   "section": "Quant",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "CME Group said it will launch single stock futures from this summer, pending regulatory review. The cash-settled contracts would cover more than 50 top US stocks from the S&P 500, Nasdaq-100 and Russell 1000, including Alphabet, Meta, Nvidia and Tesla. Source: [CME Group, 10 Feb](https://www.cmegroup.com/media-room/press-releases/2026/2/10/cme_group_to_launchsinglestockfutures.html)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > Qube's China quant fund grows past $2 billion",
+   "section": "Quant",
+   "cat": "Quant",
+   "cats": [
+    "Quant"
+   ],
+   "text": "Qube Research & Technologies' Dao China long-only fund grew to more than $2 billion from about $190 million a year earlier. The strategy returned 98% from its November 2022 launch to the end of January 2026, beating the CSI All Share by 57 percentage points in dollar terms. Source: [Hedgeweek, 10 Feb](https://hedgeweek.com/qube-expands-china-quant-fund-tenfold-to-more-than-2bn)."
+  }
+ ]
+}

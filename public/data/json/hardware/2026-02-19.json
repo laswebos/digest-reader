@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-02-19",
+ "title": "My hardware digest — 19 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-19&topic=hardware",
+ "source": "/data/hardware/2026-02-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Xpenology > CPU shimming fails for 3rd-gen Intel and older on DSM 7.3.2",
+   "section": "Xpenology",
+   "cat": "NAS",
+   "cats": [
+    "NAS"
+   ],
+   "text": "Peter Suh opened redpill-lkm5 issue 15 about kernel panics on Ivy Bridge-era CPUs with DSM 7.3.2 modules from RR and MSHELL. He wrote that the only release said to work is ARC 3.09 Beta. Source: [GitHub, 19 Feb](https://github.com/XPEnology-Community/redpill-lkm5/issues/15)."
+  }
+ ]
+}

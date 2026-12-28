@@ -1,0 +1,49 @@
+{
+ "topic": "finance",
+ "date": "2026-02-20",
+ "title": "Finance digest — 20 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-20&topic=finance",
+ "source": "/data/finance/2026-02-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Supreme Court strikes down Trump's IEEPA tariffs 6–3",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Supreme Court held 6–3 that the 1977 International Emergency Economic Powers Act does not authorise tariffs, invalidating duties of 10% to 50%. Chief Justice Roberts wrote the majority opinion. Source: [Reuters, 20 Feb](https://www.reuters.com/legal/government/us-supreme-court-rejects-trumps-global-tariffs-2026-02-20)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Trump orders a temporary 10% global tariff to replace the struck-down duties",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Hours after the ruling, Trump invoked Section 122 of the Trade Act of 1974 to impose a temporary 10% global tariff for 150 days. He also ordered new probes under other statutes. Source: [Reuters, 20 Feb](https://www.reuters.com/world/china/trump-orders-temporary-10-global-tariff-replace-duties-struck-down-by-us-supreme-2026-02-20)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Fourth-quarter GDP grows only 1.4% as core PCE inflation runs at 3.0%",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "Advance fourth-quarter GDP rose at a 1.4% annual rate against a 2.5% estimate, with the government shutdown estimated to have subtracted about one percentage point. Core PCE prices rose 0.4% on the month and 3.0% from a year earlier. Source: [CNBC, 20 Feb](https://www.cnbc.com/2026/02/20/pce-inflation-december-2025.html)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > Abu Dhabi real estate sets a record AED 142 billion in 2025",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "The Abu Dhabi Real Estate Centre reported 2025 transactions of AED 142 billion across 42,814 deals, up 44% in value and 52% in volume. Sales and purchases added AED 99.4 billion from 25,604 deals, and mortgages AED 42.7 billion from 17,210. Source: [WAM, 20 Feb](https://www.wam.ae/en/article/byu3sru-abu-dhabi-real-estate-hits-record-aed142-billion)."
+  }
+ ]
+}

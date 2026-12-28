@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-02-03",
+ "title": "My hardware digest — 3 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-03&topic=hardware",
+ "source": "/data/hardware/2026-02-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GeekMagic SmallTV Pro > Blog shows the SmallTV Pro working with Home Assistant over ESPHome",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Neil Turner published a guide that connects the SmallTV Pro to Home Assistant and shows how to flash ESPHome through the stock firmware's web upload tool. It is a third-party write-up, not a GeekMagic firmware release. Source: [Neil Turner, 3 Feb](https://neilturner.me.uk/2026/02/03/geekmagic-smalltv-pro-home-assistant)."
+  }
+ ]
+}

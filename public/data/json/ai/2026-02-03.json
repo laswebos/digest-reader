@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-02-03",
+ "title": "AI coding digest — 3 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-03&topic=ai",
+ "source": "/data/ai/2026-02-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.30 adds PDF page ranges to the Read tool",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.30 lets the Read tool take a pages parameter for PDFs, such as pages 1-5. Large PDFs over 10 pages now return a lightweight reference instead of the whole file. Source: [GitHub, 3 Feb](https://github.com/anthropics/claude-code/releases/tag/v2.1.30)."
+  },
+  {
+   "idx": 1,
+   "title": "Anthropic patches two Claude Code bypasses",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Anthropic published advisories for a ZSH path-restriction bypass that allowed arbitrary file writes (CVE-2026-24053) and a trusted-domain validation bypass that let Claude Code send requests to attacker domains (CVE-2026-24052). Both bugs are fixed in current releases. Source: [GitHub, 3 Feb](https://github.com/anthropics/claude-code/security/advisories/GHSA-q728-gf8j-w49r)."
+  },
+  {
+   "idx": 2,
+   "title": "Windsurf ships Tab v2 with an aggression setting",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cognition rebuilt Windsurf's Tab completion model and pipeline as Tab v2, claiming an average 54% increase in characters per prediction and 25 to 75% more accepted code. Users can now set how far Tab suggests through a new aggression control. Source: [Windsurf, 3 Feb](https://windsurf.com/blog/windsurf-tab-2)."
+  },
+  {
+   "idx": 3,
+   "title": "GitHub Copilot turns on new models as soon as they ship",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "GitHub simplified model enablement for individual Copilot users, so newly released models become usable at once for Free, Pro and Pro+ without a policy or settings step. GitHub said that removes the need to enable each new model by hand. Source: [GitHub, 3 Feb](https://github.blog/changelog/2026-02-03-simplified-copilot-model-enablement-experience-for-individual-users)."
+  }
+ ]
+}

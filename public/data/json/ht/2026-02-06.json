@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-02-06",
+ "title": "HT project digest — 6 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-06&topic=ht",
+ "source": "/data/ht/2026-02-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance lists the TRIAUSDT perpetual with up to 50x leverage",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance launched the TRIAUSDT perpetual on 6 February at 12:15 UTC with up to 50x leverage, a 0.00001 tick and 4-hour funding. Settlement is in USDT with a 5 USDT minimum notional. What it means for HT: Check that TRIAUSDT suits the risk rules before trading it with leverage. Source: [Binance, 6 Feb](https://www.binance.com/en/support/announcement/466fc5b69ff0407a96285327761edcf0)."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit changes tick sizes for USDT perpetuals and spot pairs from 9 February",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Bybit will adjust tick sizes for selected USDT perpetual contracts from 9 February at 02:30 UTC. A separate notice on the same day changed spot pair tick sizes at 08:00 UTC. What it means for HT: Review price rounding in Bybit bots before 9 February. Source: [Bybit, 6 Feb](https://announcements.bybit.com/en/article/change-tick-size-for-usdt-perpetual-contract-feb-9-2026-bltf87724ebf8ec1920/)."
+  }
+ ]
+}

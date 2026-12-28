@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-02-23",
+ "title": "Crypto digest — 23 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-23&topic=crypto",
+ "source": "/data/crypto/2026-02-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin dips under $64,500 and triggers about $500 million of liquidations",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin's slide erased weekend gains and pushed the Fear and Greed Index back into extreme fear, with about 140,000 traders liquidated across roughly $500 million of positions. The largest single hit was a $61.5 million bitcoin long on HTX's BTC/USDT pair. Source: [crypto.news, 23 Feb](https://crypto.news/bitcoin-dips-under-64-5k-as-500m-liquidations-hit-140k-traders)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Binance revives tokenised stock trading with Ondo Finance",
+   "section": "World",
+   "cat": "Exchanges",
+   "cats": [
+    "Exchanges"
+   ],
+   "text": "Binance listed 10 tokenised US stocks, ETFs and commodity-linked products issued by Ondo Finance on its Binance Alpha platform. It is Binance's first such service in nearly five years, after it shelved a similar plan under regulatory pressure. Source: [CoinDesk, 23 Feb](https://www.coindesk.com/business/2026/02/23/binance-brings-back-tokenized-stocks-trading-with-ondo-finance-deal)."
+  }
+ ]
+}

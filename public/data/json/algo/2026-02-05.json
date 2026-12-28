@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-02-05",
+ "title": "Algo trading digest — 5 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-05&topic=algo",
+ "source": "/data/algo/2026-02-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > On the skew stickiness ratio",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "Masaaki Fukasawa derives a ratio that measures how much implied skew moves with the level of volatility under a rough-volatility model. The paper gives a way to compare model predictions with market skew data. Source: [arXiv, 5 Feb](https://arxiv.org/abs/2602.05241)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Quant funds fell about 1% in January as stock pickers gained",
+   "section": "Quant",
+   "cat": "Quant",
+   "cats": [
+    "Quant"
+   ],
+   "text": "Reuters, citing a bank note, said long-short equity managers gained 2.7% in January while quantitative hedge funds lost around 1% in aggregate. Multi-strategy firms including Balyasny, Citadel and Point72 returned between 1% and 3%. Source: [Reuters, 5 Feb](https://www.reuters.com/markets/wealth/hedge-funds-jump-into-volatile-january-reap-returns-2026-02-05)."
+  }
+ ]
+}

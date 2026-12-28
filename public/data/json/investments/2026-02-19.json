@@ -1,0 +1,29 @@
+{
+ "topic": "investments",
+ "date": "2026-02-19",
+ "title": "Investments digest — 19 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-19&topic=investments",
+ "source": "/data/investments/2026-02-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hedge funds > HFRX data shows hedge funds slightly negative in mid-February",
+   "section": "Hedge funds",
+   "cat": "Performance",
+   "cats": [
+    "Performance"
+   ],
+   "text": "As of 17 February the HFRX Global Hedge Fund Index was down 0.19% for the month, with macro down 0.73% and relative value up 0.12%. HFR cited a shift from risk-on to risk-off in the AI trade and weakness in software stocks. Source: [HFR, 19 Feb](https://www.hfr.com/media/performance-notes/hfrx-indices-mid-february-2026-performance-notes)."
+  },
+  {
+   "idx": 1,
+   "title": "CTAs > Simplify lists a 35 basis point managed-futures replication ETF",
+   "section": "CTAs",
+   "cat": "Funds",
+   "cats": [
+    "Funds"
+   ],
+   "text": "Simplify Asset Management listed the Simplify DBi CTA Managed Futures Index ETF, ticker SDMF, on NYSE Arca on 19 February. The swap-based index fund comes at 35 basis points against roughly 85 basis points for the original DBMF. Source: [ETF Trends, 19 Feb](https://www.etftrends.com/institutional-income-strategies-content-hub/simplify-expands-alternatives-lineup-sdmf-launch)."
+  }
+ ]
+}

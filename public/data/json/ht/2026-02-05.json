@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-02-05",
+ "title": "HT project digest — 5 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-05&topic=ht",
+ "source": "/data/ht/2026-02-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance Futures will delist RVVUSDT and YALAUSDT on 10 February",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance Futures will close positions and auto-settle RVVUSDT and YALAUSDT at 09:00 UTC on 10 February. New orders are blocked from 08:00 UTC, and the contracts are delisted after settlement. What it means for HT: Close any open RVV or YALA positions before the 10 February cut-off. Source: [Binance, 5 Feb](https://www.binance.com/en/support/announcement/detail/9ac36fb4f2ad4bf2b3b27f9c9224739c)."
+  },
+  {
+   "idx": 1,
+   "title": "Yoast SEO up to 26.8 has an authenticated stored XSS flaw",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Yoast SEO up to version 26.8 is open to stored cross-site scripting by Contributor-level users through the yoast-schema block attribute. Wordfence published the flaw on 5 February with CVSS 6.4 and the ID CVE-2026-1293. What it means for HT: Update Yoast SEO on every WordPress dashboard that gives editors Contributor access. Source: [Wordfence, 5 Feb](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/wordpress-seo/yoast-seo-268-authenticated-contributor-stored-cross-site-scripting-via-yoast-schema-block-attribute)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-02-04",
+ "title": "Algo trading digest — 4 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-04&topic=algo",
+ "source": "/data/algo/2026-02-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > LLM as a risk manager for lead-lag trading in prediction markets",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The paper pairs Granger-causality discovery with an LLM that re-ranks candidate leader-follower pairs in Kalshi economics markets. The win rate rose from 51.4% to 54.5% and the average losing trade shrank from $649 to $347. Source: [arXiv, 4 Feb](https://arxiv.org/abs/2602.07048)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Osaka Exchange adopts Nasdaq Eqlipse for derivatives trading",
+   "section": "Quant",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Japan Exchange Group's Osaka Exchange chose Nasdaq's Eqlipse Trading and Market Surveillance platforms for its next derivatives infrastructure. Nasdaq called the deal an expansion of its technology partnerships in Japan. Source: [Nasdaq, 4 Feb](https://ir.nasdaq.com/news-releases/news-release-details/japans-osaka-exchange-adopts-nasdaq-eqlipse-trading-and)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Exegy builds an overnight consolidated best bid and offer feed",
+   "section": "Quant",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Exegy announced an overnight consolidated feed that combines all three after-hours trading systems: Bruce ATS, Blue Ocean ATS and MOON ATS. The feed aims to give a SIP-like overnight best bid and offer, and Exegy expects Bruce and MOON to connect in the first quarter. Source: [Exegy, 4 Feb](https://www.exegy.com/overnight-bbo-feed)."
+  }
+ ]
+}

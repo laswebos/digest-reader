@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-02-21",
+ "title": "Algo trading digest — 21 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-21&topic=algo",
+ "source": "/data/algo/2026-02-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Overreaction as a momentum signal for intraday AAPL trading",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "Lis, Ślepaczuk and Sakowski build an intraday Apple dataset that combines volatility-normalised returns with transformer-extracted Twitter emotion features. Classifiers beat benchmark overreaction rules at the shortest horizons, while classical behavioural momentum wins near 10 minutes, with volatility and negative emotions driving predictions. Source: [arXiv, 21 Feb](https://arxiv.org/abs/2602.18912)."
+  }
+ ]
+}

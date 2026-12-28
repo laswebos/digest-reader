@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-02-03",
+ "title": "AI models and offers digest — 3 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-03&topic=models",
+ "source": "/data/models/2026-02-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Z.ai releases GLM-OCR under the MIT licence",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Z.ai released GLM-OCR, a 0.9-billion-parameter multimodal OCR model with a CogViT encoder and a GLM decoder. It has MIT weights and runs on vLLM, SGLang and Ollama. Source: [Z.ai, 3 Feb](https://docs.bigmodel.cn/cn/update/new-releases)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Alibaba releases Qwen3-Coder-Next",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Alibaba released Qwen3-Coder-Next, an open-weight coding agent model with 80B total and 3B active parameters. It has a 262,144-token native context, Apache 2.0 weights and a reported 70.6% score on SWE-bench Verified. Source: [Qwen, 3 Feb](https://qwen.ai/blog?id=qwen3-coder-next)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Khalifa University releases the RedSage cybersecurity model",
+   "section": "MENA",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Khalifa University in Abu Dhabi, with the University of Bonn and the University of Milan, released RedSage, an open 8B cybersecurity-specialist model. It comes in base, instruct and DPO versions and is reported to beat Qwen3-32B on security tasks at ICLR 2026. Source: [Middle East AI News, 3 Feb](https://www.middleeastainews.com/p/khalifa-university-researchers-build)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-02-25",
+ "title": "My hardware digest — 25 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-25&topic=hardware",
+ "source": "/data/hardware/2026-02-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 8 > Developer says the crown and cronos exploit will not work on athena",
+   "section": "Echo Show 8",
+   "cat": "Unlock",
+   "cats": [
+    "Unlock"
+   ],
+   "text": "Rortiz2 told an Echo Show 8 owner in the crown unlock thread that the existing amonet packages will not work, so the 2nd-gen Echo Show 8 has no unlock yet. The first athena LineageOS 18.1 build only came in October 2026. Source: [XDA, 25 Feb](https://xdaforums.com/posts/90500147/)."
+  },
+  {
+   "idx": 1,
+   "title": "GeekMagic SmallTV Pro > SmallTV Pro owner asks for small quality of life changes",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Issue 172 asks for text from a remote JSON URL, control over weather scrolling text and a way to turn off listings such as Gecko. The owner said the listings could be turned off in version 3.4.80. Source: [GitHub, 25 Feb](https://github.com/GeekMagicClock/smalltv-pro/issues/172)."
+  }
+ ]
+}

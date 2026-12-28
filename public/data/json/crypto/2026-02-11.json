@@ -1,0 +1,49 @@
+{
+ "topic": "crypto",
+ "date": "2026-02-11",
+ "title": "Crypto digest — 11 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-11&topic=crypto",
+ "source": "/data/crypto/2026-02-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > SEC chair Atkins faces questions on crypto enforcement at a House hearing",
+   "section": "World",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "SEC Chairman Paul Atkins told the House Financial Services Committee he supports the CLARITY Act and that he and CFTC Chairman Mike Selig would pursue a token taxonomy through Project Crypto. Democrats pressed him on the SEC's reversal of former crypto enforcement actions. Source: [CoinDesk, 11 Feb](https://www.coindesk.com/policy/2026/02/11/sec-s-paul-atkins-grilled-on-crypto-enforcement-pull-back-including-with-justin-sun-tron)."
+  },
+  {
+   "idx": 1,
+   "title": "World > BlackRock puts BUIDL on Uniswap and buys UNI",
+   "section": "World",
+   "cat": "DeFi",
+   "cats": [
+    "DeFi"
+   ],
+   "text": "BlackRock said it will bring its Treasury-backed BUIDL token to Uniswap for institutional trading. As part of the tie-up it is buying an undisclosed amount of the UNI token, Fortune reported. Source: [Fortune, 11 Feb](https://fortune.com/2026/02/11/blackrock-uniswap)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > CBUAE approves the dirham-backed stablecoin DDSC on ADI Chain",
+   "section": "MENA",
+   "cat": "Stablecoins",
+   "cats": [
+    "Stablecoins"
+   ],
+   "text": "IHC, Sirius International Holding and First Abu Dhabi Bank said the Central Bank of the UAE approved the AED-backed stablecoin DDSC to go live. It is backed 1:1 by dirham reserves on ADI Chain, an institutional Layer-2 blockchain, with FAB as banking partner and custodian of reserves. Source: [WAM, 11 Feb](https://www.wam.ae/en/article/172j8aa-cbuae-approves-launch-uae-dirham-backed-stablecoin)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > Al Ain court orders a broker to repay $124,361 after crypto losses",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Al Ain's civil court ruled that a broker breached an agreed strategy by using high-risk strategies and oversized leveraged trades that wiped out an investor's account. The court ended the arrangement, ordered repayment and awarded Dh10,000 in moral damages. Source: [Gulf News, 11 Feb](https://gulfnews.com/uae/crime/uae-court-orders-broker-to-repay-124000-after-crypto-losses-1.500439161)."
+  }
+ ]
+}

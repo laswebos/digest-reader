@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-02-10",
+ "title": "AI models and offers digest — 10 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-10&topic=models",
+ "source": "/data/models/2026-02-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > ElevenLabs releases Eleven v3 Conversational for dialogue",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "ElevenLabs released Eleven v3 Conversational, a text-to-speech model built on Eleven v3 and tuned for real-time dialogue. It powers Expressive Mode for ElevenAgents in more than 90 languages. Source: [ElevenLabs, 10 Feb](https://elevenlabs.io/blog/introducing-expressive-mode)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Alibaba releases Qwen-Image-2.0",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Alibaba released Qwen-Image-2.0, an image generation and editing model with native 2K resolution and strong typography for infographics, slides and posters. It follows 1K-token instructions and is available in Qwen Chat. Source: [Qwen, 10 Feb](https://qwen.ai/blog?id=qwen-image-2.0)."
+  },
+  {
+   "idx": 2,
+   "title": "World > LLM Gateway takes 20% off 26 Alibaba Cloud Qwen models",
+   "section": "World",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "LLM Gateway added an automatic 20% discount on 26 Alibaba Cloud Qwen models, including Qwen3 Max, Qwen3 Coder, QwQ and the vision and image models. The discount needs no promo code. Source: [LLM Gateway, 10 Feb](https://llmgateway.io/blog/alibaba-cloud-qwen-models-20-percent-off)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-02-14",
+ "title": "AI models and offers digest — 14 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-14&topic=models",
+ "source": "/data/models/2026-02-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > ByteDance releases the Seed2.0 model series",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "ByteDance Seed released Seed2.0, a series with Pro, Lite and Mini general agent models plus a Code model. The models upgrade visual, chart and long-video understanding. Source: [ByteDance Seed, 14 Feb](https://seed.bytedance.com/en/blog/seed-2-0-official-launch)."
+  }
+ ]
+}

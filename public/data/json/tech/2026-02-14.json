@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-02-14",
+ "title": "Tech news digest — 14 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-14&topic=tech",
+ "source": "/data/tech/2026-02-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "NASA vows to fix SLS fuelling problems before Artemis III",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "NASA Administrator Jared Isaacman said NASA is looking at ways to prevent the fuel-leak problems of the Space Launch System before Artemis III, the first crewed lunar landing attempt since Apollo. Hydrogen leaks traced to ground support equipment cut short a 2 February rehearsal, and Artemis II stayed on the pad for a second test. Source: [Ars Technica, 14 Feb](https://arstechnica.com/space/2026/02/nasa-chief-vows-to-solve-sls-rocket-fueling-issues-before-artemis-iii/)."
+  },
+  {
+   "idx": 1,
+   "title": "DHS reportedly sends hundreds of subpoenas to Google, Reddit, Discord and Meta",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Department of Homeland Security reportedly sent hundreds of subpoenas to Google, Reddit, Discord and Meta to unmask accounts that criticised ICE. TechCrunch reported the subpoenas on 14 February. Source: [TechCrunch, 14 Feb](https://techcrunch.com/2026/02/14/homeland-security-reportedly-sent-hundreds-of-subpoenas-seeking-to-unmask-anti-ice-accounts)."
+  }
+ ]
+}

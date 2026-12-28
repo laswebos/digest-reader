@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-02-20",
+ "title": "Algo trading digest — 20 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-20&topic=algo",
+ "source": "/data/algo/2026-02-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Moneyball: finding undervalued pairs with distance, not cointegration",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "Robot Wealth's Kris Longmore argues that cointegration and ADF tests measure statistical properties of a pair rather than whether the spread converges in a tradeable way. He measures distance directly on normalised price series, checking how close two series stay and whether they revert after they separate. Source: [Robot Wealth, 20 Feb](https://robotwealth.com/moneyball-finding-undervalued-pairs-using-unconventional-metrics)."
+  }
+ ]
+}

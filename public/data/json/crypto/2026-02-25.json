@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-02-25",
+ "title": "Crypto digest — 25 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-25&topic=crypto",
+ "source": "/data/crypto/2026-02-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin bounces to $68,500 in a short squeeze as ether reclaims $2,000",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin gained more than 6% to about $68,500, ether rose 10% and SOL, DOGE, ADA and LINK each gained more than 10%. Nearly $400 million of leveraged bearish bets were liquidated in 24 hours. Source: [CoinDesk, 25 Feb](https://www.coindesk.com/markets/2026/02/25/bitcoin-climbs-to-usd67-500-circle-leads-crypto-stocks-higher-as-bounce-strengthens)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Circle beats on fourth-quarter revenue as USDC circulation jumps 72%",
+   "section": "World",
+   "cat": "Stablecoins",
+   "cats": [
+    "Stablecoins"
+   ],
+   "text": "Circle reported USDC in circulation of $75.3 billion at year-end, up 72%, and total revenue and reserve income of $770 million, up 77%. Net income from continuing operations was $133 million, and Circle shares rose nearly 30% in afternoon trading. Source: [Reuters, 25 Feb](https://www.reuters.com/technology/circles-fourth-quarter-revenue-rises-strong-stablecoin-circulation-2026-02-25)."
+  },
+  {
+   "idx": 2,
+   "title": "World > OCC proposes rules to implement the GENIUS Act",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Office of the Comptroller of the Currency issued a proposed rule for permitted payment stablecoin issuers and foreign issuers under its jurisdiction, plus custody activities by OCC-supervised entities. Bloomberg noted the proposal would also restrict branded stablecoins through white-label platforms and rewards tied to them. Source: [OCC, 25 Feb](https://occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-9.html)."
+  }
+ ]
+}

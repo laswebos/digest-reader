@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-02-20",
+ "title": "AI models and offers digest — 20 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-20&topic=models",
+ "source": "/data/models/2026-02-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "MENA > Jais 2 gets GGUF files and native llama.cpp support",
+   "section": "MENA",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Inception updated its Jais-2 family with Jais-2-8B-Chat-GGUF and Jais-2-70B-Chat-GGUF quantised files on Hugging Face. The same day, llama.cpp build b8106 added native JAIS-2 architecture support for the 8B and 70B models. Source: [Hugging Face, 20 Feb](https://huggingface.co/collections/inceptionai/jais-2-family)."
+  }
+ ]
+}

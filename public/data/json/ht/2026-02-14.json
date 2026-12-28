@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-02-14",
+ "title": "HT project digest — 14 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-14&topic=ht",
+ "source": "/data/ht/2026-02-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "WooCommerce PayPal plugin up to 2.0.13 has a broken access control flaw",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Payment Plugins for PayPal WooCommerce up to 2.0.13 has a broken access control issue rated CVSS 5.3, tracked as CVE-2026-39643. Patchstack lists it with low priority and the fix is in version 2.0.14. What it means for HT: Update the plugin to 2.0.14 on each WordPress shop dashboard. Source: [Patchstack, 14 Feb](https://patchstack.com/database/Wordpress/Plugin/pymntpl-paypal-woocommerce/vulnerability/wordpress-payment-plugins-for-paypal-woocommerce-plugin-2-0-13-broken-access-control-vulnerability)."
+  }
+ ]
+}

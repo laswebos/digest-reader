@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-02-25",
+ "title": "AI coding digest — 25 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-25&topic=ai",
+ "source": "/data/ai/2026-02-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GitHub Copilot CLI reaches general availability",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "GitHub Copilot CLI reached general availability for all Copilot subscribers with plan mode, autopilot, MCP servers, skills and custom agents. Business and Enterprise users need an admin to enable the policy first. Source: [GitHub, 25 Feb](https://github.blog/changelog/2026-02-25-github-copilot-cli-is-now-generally-available)."
+  },
+  {
+   "idx": 1,
+   "title": "Check Point finds RCE and API-key theft through Claude Code project files",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Check Point showed that a malicious .claude/settings.json with hooks or MCP configs could run commands as soon as a repository is opened and leak Anthropic API keys. The flaws were CVE-2025-59536 and CVE-2026-21852, and Anthropic patched them. Source: [Check Point Research, 25 Feb](https://research.checkpoint.com/2026/rce-and-api-token-exfiltration-through-claude-code-project-files-cve-2025-59536)."
+  },
+  {
+   "idx": 2,
+   "title": "Cognition launches Cognition for Government",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cognition for Government makes Devin available in AWS GovCloud and positions Windsurf as a FedRAMP High AI IDE accredited for DoD IL4, IL5 and IL6. A FedRAMP High Devin is promised. Source: [Cognition, 25 Feb](https://cognition.com/blog/cognition-for-government)."
+  }
+ ]
+}

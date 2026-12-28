@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-02-23",
+ "title": "Tech news digest — 23 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-23&topic=tech",
+ "source": "/data/tech/2026-02-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Cybersecurity stocks slide after Anthropic's Claude Code Security preview",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "CrowdStrike, Datadog and Zscaler fell about 11%, Fortinet and Okta roughly 6%, and Palo Alto Networks 3% as investors weighed Anthropic's tool that finds high-severity bugs in open-source code and proposes patches. Reuters reported the moves on 23 February. Source: [Reuters, 23 Feb](https://www.reuters.com/technology/crowdstrike-datadog-other-cybersecurity-stocks-slide-after-anthropics-ai-tool-2026-02-23/)."
+  },
+  {
+   "idx": 1,
+   "title": "IBM posts its steepest daily drop since 2000 on a COBOL claim",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "IBM shares fell 13.2%, their biggest one-day fall since October 2000, after Anthropic said Claude Code can automate the exploration and analysis phases of COBOL modernisation on IBM mainframes. Reuters reported the drop on 23 February. Source: [Reuters, 23 Feb](https://www.reuters.com/business/ibm-posts-steepest-daily-drop-since-2000-after-anthropic-says-ai-can-modernize-2026-02-24)."
+  }
+ ]
+}

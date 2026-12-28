@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-02-11",
+ "title": "Finance digest — 11 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-11&topic=finance",
+ "source": "/data/finance/2026-02-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > January payrolls beat at 130,000, but benchmark revisions cut 862,000 jobs",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "Nonfarm payrolls rose 130,000 in January against forecasts of about 55,000 to 70,000, and the unemployment rate fell to 4.3% from 4.4%. Annual benchmark revisions showed 862,000 fewer jobs in the 12 months to March 2025, cutting 2025 job growth to 181,000. Source: [BLS, 11 Feb](https://www.bls.gov/news.release/archives/empsit_02112026.htm)."
+  },
+  {
+   "idx": 1,
+   "title": "World > SOLV Energy raises $512.5 million in a US IPO",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Solar and battery storage firm SOLV Energy sold 20.5 million shares at $25 each, at the top of its range, valuing it at about $5 billion. It was one of 12 US IPOs in 2026 that together raised about $5 billion. Source: [Reuters, 11 Feb](https://www.reuters.com/business/energy/solv-energy-raises-5125-million-us-ipo-2026-02-11)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Central Bank of the UAE approves a dirham-backed stablecoin",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "IHC, Sirius International Holding and First Abu Dhabi Bank said the Central Bank of the UAE approved the dirham-backed stablecoin DDSC to go live on ADI Chain. The token targets high-value settlement, treasury and trade flows for institutional and government users. Source: [WAM, 11 Feb](https://www.wam.ae/en/article/172j8aa-cbuae-approves-launch-uae-dirham-backed-stablecoin)."
+  }
+ ]
+}

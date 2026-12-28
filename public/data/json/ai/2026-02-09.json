@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-02-09",
+ "title": "AI coding digest — 9 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-09&topic=ai",
+ "source": "/data/ai/2026-02-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Cursor releases Composer 1.5",
+   "section": "",
+   "cat": "Game changer",
+   "cats": [
+    "Game changer"
+   ],
+   "text": "Cursor released Composer 1.5, its in-house coding model trained with 20 times more reinforcement learning compute than Composer 1. Cursor tuned it for a balance of speed and intelligence, with thinking tokens. Source: [Cursor, 9 Feb](https://cursor.com/blog/composer-1-5)."
+  },
+  {
+   "idx": 1,
+   "title": "GPT-5.3-Codex becomes generally available in GitHub Copilot",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "GitHub made GPT-5.3-Codex generally available to Copilot Pro, Pro+, Business and Enterprise users. It appears in VS Code, GitHub Mobile, Copilot CLI and the Copilot coding agent at the same time. Source: [GitHub, 9 Feb](https://github.blog/changelog/2026-02-09-gpt-5-3-codex-is-now-generally-available-for-github-copilot)."
+  },
+  {
+   "idx": 2,
+   "title": "Clinejection shows prompt injection can poison Cline's release pipeline",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Adnan Khan showed that a prompt injection in Cline's Claude-powered GitHub issue triage workflow could poison the Actions cache. From there an attacker could reach the tokens that publish the VS Code, OpenVSX and npm releases. Source: [Adnan Khan, 9 Feb](https://adnanthekhan.com/posts/clinejection)."
+  },
+  {
+   "idx": 3,
+   "title": "135,000 OpenClaw instances are exposed to the internet",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "SecurityScorecard's STRIKE team tracked about 135,000 internet-exposed OpenClaw instances, up from around 40,000. More than 50,000 were still open to a flaw that already had a patch, and thousands were linked to earlier breaches, The Register reported. Source: [The Register, 9 Feb](https://www.theregister.com/security/2026/02/09/openclaw-instances-open-to-the-internet-present-ripe-targets/5043770)."
+  }
+ ]
+}

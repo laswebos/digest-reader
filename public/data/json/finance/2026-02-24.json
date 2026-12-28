@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-02-24",
+ "title": "Finance digest — 24 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-24&topic=finance",
+ "source": "/data/finance/2026-02-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > S&P 500 rebounds 0.77% as AMD jumps on the Meta deal",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The S&P 500 rose 0.77% to 6,890.07 and the Nasdaq gained 1.04% to 22,863.68 as Anthropic's partnership disclosures eased AI-disruption fears. AMD gained about 8.7% on an agreement to deploy up to 6 gigawatts of Instinct GPUs with Meta, and consumer confidence came in at 91.2. Source: [CNBC, 24 Feb](https://www.cnbc.com/2026/02/23/stock-market-today-live-updates.html)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Bitcoin heads for its worst month since 2022",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin fell as much as 2.64% to $62,858, taking its February loss past 19%, its worst monthly run since June 2022. The coin is about 50% below its early-October record of $126,272. Source: [Mint, 24 Feb](https://www.livemint.com/market/cryptocurrency/bitcoin-prices-crash-19-in-february-set-for-worst-monthly-fall-in-almost-4-years-more-pain-ahead-11771919103228.html)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Report says the $10 billion NEOM–DSV logistics venture is not operating",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "AGBI reported that the $10 billion NEOM–DSV logistics joint venture remains non-operational, with no capital allocated. DSV said the venture has not started. Source: [AGBI, 24 Feb](https://www.agbi.com/construction/2026/02/neom-uncertainty-leaves-10bn-joint-venture-in-limbo)."
+  }
+ ]
+}

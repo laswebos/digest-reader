@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-02-10",
+ "title": "Crypto digest — 10 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-10&topic=crypto",
+ "source": "/data/crypto/2026-02-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Memecoins lead gains as bitcoin stalls below $70,000",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Memecoins outperformed while bitcoin was little changed over 24 hours and ether declined, even as sentiment gauges stayed in extreme fear. Perpetual exchange Merkle Trade was also reported to be shutting down less than two years after raising $2.1 million. Source: [CoinDesk, 10 Feb](https://www.coindesk.com/markets/2026/02/10/memecoins-lead-crypto-market-gains-as-biggest-tokens-languish)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Zand and Ripple partner on AEDZ and RLUSD stablecoins",
+   "section": "MENA",
+   "cat": "Stablecoins",
+   "cats": [
+    "Stablecoins"
+   ],
+   "text": "Dubai digital bank Zand and Ripple said they will explore support for Ripple USD inside Zand's regulated custody and direct liquidity between Zand's AEDZ stablecoin and RLUSD. The plan includes issuing AEDZ on the XRP Ledger. Source: [Zand, 10 Feb](https://zand.ae/en/news/zand-and-ripple-in-strategic-partnership-to-power-digital-economy-with-stablecoin-and-blockchain-innovations)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > UAE presents virtual-currency legislation at an Arab counter-terrorism meeting",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "A UAE delegation presented a working paper on its virtual-currency laws and the risk that terrorist groups misuse crypto at a meeting of Arab justice, interior and foreign ministry officials in Cairo. Talks covered misuse of cryptocurrencies, drones and digital apps in terrorist financing. Source: [WAM, 10 Feb](https://www.wam.ae/en/article/byo5he7-uae-presents-virtual-currency-legislation-arab)."
+  }
+ ]
+}

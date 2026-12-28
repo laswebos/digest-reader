@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-02-01",
+ "title": "Tech news digest — 1 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-01&topic=tech",
+ "source": "/data/tech/2026-02-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "SpaceX files with the FCC for up to a million orbital data-centre satellites",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "SpaceX asked the FCC for permission to build a constellation of up to one million satellites for AI inference and edge computing, in shells between 500 km and 2,000 km. The filing was made late on 30 January and reported on 1 February. Source: [Tom's Hardware, 1 Feb](https://www.tomshardware.com/tech-industry/spacex-formalizes-plan-to-build-1-million-satellite-orbital-data-center-system-fcc-filing-sketches-out-plans-but-over-packed-orbits-could-be-limiting-factor)."
+  },
+  {
+   "idx": 1,
+   "title": "India offers a 20-year tax holiday for foreign data centres",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "India's Finance Minister Nirmala Sitharaman said in the Union budget that overseas services delivered from Indian data centres will be tax-exempt through 2047. Sales to Indian users through local units stay taxable. Source: [TechCrunch, 1 Feb](https://techcrunch.com/2026/02/01/india-offers-zero-taxes-through-2047-to-lure-global-ai-workloads/)."
+  }
+ ]
+}

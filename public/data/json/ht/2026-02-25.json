@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-02-25",
+ "title": "HT project digest — 25 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-25&topic=ht",
+ "source": "/data/ht/2026-02-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance sets new tick sizes for nine USDⓈ-M perpetuals from 27 February",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance will change tick sizes on 27 February at 07:00 UTC for SOLVUSDT, FLUXUSDT, DEGENUSDT, SEIUSDT, KOMAUSDT, BRETTUSDT, NEIROUSDT, SWARMSUSDT and TRUSTUSDT. Existing orders keep the old tick. What it means for HT: Read the new tick sizes from exchangeInfo before placing orders on these nine contracts. Source: [Binance, 25 Feb](https://www.binance.com/en/support/announcement/detail/5f7fa3af3efa43cdae0716427defb95b)."
+  }
+ ]
+}

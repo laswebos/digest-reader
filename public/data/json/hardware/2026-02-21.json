@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-02-21",
+ "title": "My hardware digest — 21 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-21&topic=hardware",
+ "source": "/data/hardware/2026-02-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > KeeneticOS 5.1 Alpha 2 fixes mesh display for wired clients",
+   "section": "Keenetic",
+   "cat": "Router",
+   "cats": [
+    "Router"
+   ],
+   "text": "Alpha 2 fixes how the Wi-Fi System mesh connection is shown for wired client devices, the only mesh entry in the February 5.1 builds. It also adds per-interface switches for SSDP and WS-Discovery and an LTE dual-SIM schedule. Source: [Keenetic forum, 21 Feb](https://forum.keenetic.com/topic/24363-changelog-51/)."
+  }
+ ]
+}

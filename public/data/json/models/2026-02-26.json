@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-02-26",
+ "title": "AI models and offers digest — 26 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-26&topic=models",
+ "source": "/data/models/2026-02-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Google releases Nano Banana 2",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Google released Nano Banana 2, also called Gemini 3.1 Flash Image, which brings Nano Banana Pro reasoning to Flash speed. It makes images from 512px to 4K, is the default image model in the Gemini app and rolled out to Search AI Mode, Lens and Flow. Source: [Google, 26 Feb](https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Google sets a 9 March shutdown for Gemini 3 Pro Preview",
+   "section": "World",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "Google said gemini-3-pro-preview shuts down on 9 March 2026, and that the -latest alias moves to Gemini 3.1 Pro Preview on 6 March. Developers should migrate to gemini-3.1-pro-preview. Source: [Google AI Developers Forum, 26 Feb](https://discuss.ai.google.dev/t/migrate-from-gemini-3-pro-preview-to-gemini-3-1-pro-preview-before-march-9-2026/127062)."
+  }
+ ]
+}

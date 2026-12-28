@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-02-28",
+ "title": "Algo trading digest — 28 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-28&topic=algo",
+ "source": "/data/algo/2026-02-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Do machine learning models need to be sector experts?",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "Hanauer, Soebhag, Stam and Hoogteijling of Robeco test a hybrid model that combines a generalist and sector specialist models. The hybrid improves out-of-sample predictability over both, with similar results in international markets. Source: [SSRN, 28 Feb](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5224253)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > AQR's Jordan Brooks on multi-asset strategies and asset allocation",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "AQR published an interview with Jordan Brooks in the Journal of Portfolio Management on multi-asset strategies and asset allocation. The interview was posted on 28 February. Source: [AQR, 28 Feb](https://www.aqr.com/Insights/Research/Journal-Article/An-Interview-with-Jordan-Brooks-Multi-Asset-Strategies-and-Asset-Allocation)."
+  }
+ ]
+}

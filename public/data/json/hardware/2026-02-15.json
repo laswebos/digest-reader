@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-02-15",
+ "title": "My hardware digest — 15 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-15&topic=hardware",
+ "source": "/data/hardware/2026-02-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > KeeneticOS 5.1 Alpha 1 adds DoH authentication, DuckDNS and IPv6 access lists",
+   "section": "Keenetic",
+   "cat": "Router",
+   "cats": [
+    "Router"
+   ],
+   "text": "The first 5.1 alpha added basic access authentication for DNS-over-HTTPS server addresses, a DuckDNS preset and IPv6 access lists. It lists no fix for the KN-1011 or KN-3710 of its own. Source: [Keenetic forum, 15 Feb](https://forum.keenetic.com/topic/24363-changelog-51/)."
+  }
+ ]
+}

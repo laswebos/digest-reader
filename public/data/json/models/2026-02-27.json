@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-02-27",
+ "title": "AI models and offers digest — 27 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-27&topic=models",
+ "source": "/data/models/2026-02-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Anthropic gives open-source maintainers six months of Claude Max 20x",
+   "section": "World",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Anthropic's Claude for Open Source programme gives eligible maintainers six months of Claude Max 20x, worth about $1,200. The rule is a core team member of a public repository with more than 5,000 GitHub stars. Source: [Analytics India Magazine, 27 Feb](https://analyticsindiamag.com/ai-news/anthropic-is-giving-away-claude-max-to-open-source-maintainers)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Chutes retires its free Early Access tier",
+   "section": "World",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "Chutes said Early Access loses its TEE models at once and keeps 200 daily requests until 15 March. The plan retires after that, and Chutes offers users one month of Base or a $5 credit. Source: [Chutes, 27 Feb](https://chutes.ai/news/community-announcement-february)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Habibi Arabic-dialect TTS framework released",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "An SJTU X-LANCE-led team released Habibi, an open text-to-speech framework that covers more than 20 Arabic dialects. The team said it is the first model family to unite over 20 Arabic dialects in one system. Source: [SCMP, 27 Feb](https://www.scmp.com/news/china/article/3344955/meet-habibi-chinese-ai-uniting-20-arabic-dialects-middle-east-first)."
+  }
+ ]
+}

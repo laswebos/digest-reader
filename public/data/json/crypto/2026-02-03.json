@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-02-03",
+ "title": "Crypto digest — 3 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-03&topic=crypto",
+ "source": "/data/crypto/2026-02-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Step Finance says $40 million was stolen from executives' devices",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Solana-based DeFi analytics platform Step Finance detected a breach on 31 January and concluded that losses were about $40 million. CertiK had first estimated the stolen amount at 261,854 SOL, about $28.9 million. Source: [BleepingComputer, 3 Feb](https://www.bleepingcomputer.com/news/security/step-finance-says-compromised-execs-devices-led-to-40m-crypto-theft)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > DIFC firms told to apply the UAE Virtual Assets Travel Rule",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "ADGM's Financial Services Regulatory Authority issued a notice relaying the UAE's Virtual Assets Travel Rule decision, which all financial institutions and virtual asset service providers must apply. The regulator warned it will act against firms, including their directors and senior management, if they fail to apply the rule. Source: [ADGM FSRA, 3 Feb](https://assets.adgm.com/download/assets/FCCP+-+Notice+No.+25+of+2026+NAMLCFTC+Decision+regarding+The+United+Arab+Emirates%E2%80%99+Virtual+Assets+Travel+Rule.pdf/3b7c18f800f311f19c65f29f17b2a3e2)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Billiton Diamond and Ctrl Alt tokenise AED 1 billion of diamonds",
+   "section": "MENA",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Billiton Diamond and tokenisation firm Ctrl Alt said more than AED 1 billion, over $280 million, of certified polished diamonds held in the UAE had been tokenised on the XRP Ledger. Ripple custody secures the assets, and a wider rollout depends on approval from Dubai's VARA. Source: [CoinDesk, 3 Feb](https://www.coindesk.com/markets/2026/02/03/ripple-backed-custody-secures-usd280-million-diamond-tokenization-push-in-uae)."
+  }
+ ]
+}

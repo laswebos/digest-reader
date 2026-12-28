@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-02-21",
+ "title": "Tech news digest — 21 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-21&topic=tech",
+ "source": "/data/tech/2026-02-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "88 countries adopt the New Delhi Declaration on AI",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The India AI Impact Summit closed with the New Delhi Declaration on AI Impact, endorsed by 88 countries and international organisations including the US, China, the UK and France. The declaration rests on seven pillars, from democratising AI resources to energy efficiency. Source: [The Indian Express, 21 Feb](https://indianexpress.com/article/business/india-ai-impact-summit-delhi-declaration-democratising-ai-us-china-signatories-10544880)."
+  },
+  {
+   "idx": 1,
+   "title": "AI-assisted hacker breached 600+ FortiGate firewalls in five weeks",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Amazon CISO CJ Moses said a Russian-speaking hacker used several generative AI services to breach more than 600 FortiGate firewalls in 55 countries between 11 January and 18 February, without any exploits. BleepingComputer reported the finding on 21 February. Source: [BleepingComputer, 21 Feb](https://www.bleepingcomputer.com/news/security/amazon-ai-assisted-hacker-breached-600-fortigate-firewalls-in-5-weeks)."
+  }
+ ]
+}

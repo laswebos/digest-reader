@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-02-27",
+ "title": "Tech news digest — 27 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-27&topic=tech",
+ "source": "/data/tech/2026-02-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI raises $110 billion at a $730 billion pre-money valuation",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI raised $110 billion, with $50 billion from Amazon and $30 billion each from Nvidia and SoftBank, at a $730 billion pre-money valuation. The $840 billion post-money round is one of the largest private rounds ever. Source: [TechCrunch, 27 Feb](https://techcrunch.com/2026/02/27/openai-raises-110b-in-one-of-the-largest-private-funding-rounds-in-history)."
+  },
+  {
+   "idx": 1,
+   "title": "Trump directs agencies to stop using Anthropic, and the Pentagon brands it a supply-chain risk",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "President Trump directed federal agencies to stop using Anthropic technology with a six-month phase-out, and Defense Secretary Pete Hegseth said the Pentagon would designate Anthropic a supply-chain risk. Reuters reported that the Pentagon struck a deal with OpenAI at the same time. Source: [Reuters, 27 Feb](https://www.reuters.com/world/us/trump-says-he-is-directing-federal-agencies-cease-use-anthropic-technology-2026-02-27)."
+  },
+  {
+   "idx": 2,
+   "title": "NASA scraps the 2027 Artemis III Moon landing",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "NASA Administrator Jared Isaacman said Artemis III will become an in-orbit test mission with spacesuit work in microgravity and a rendezvous with a lander, not a 2027 landing. NASA now targets two crewed landings in 2028 with Artemis IV and Artemis V. Source: [Scientific American, 27 Feb](https://www.scientificamerican.com/article/nasa-scraps-2027-artemis-iii-moon-landing-in-favor-of-2028-mission)."
+  },
+  {
+   "idx": 3,
+   "title": "India blocks the developer platform Supabase",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "India ordered ISPs to block Supabase under Section 69A of the IT Act on 24 February, and supabase.co became unreachable on JioFiber, Airtel and ACT Fibernet. India is the platform's fourth-largest traffic source at about 9% of global visits. Source: [TechCrunch, 27 Feb](https://techcrunch.com/2026/02/27/india-disrupts-access-to-popular-developer-platform-supabase-with-blocking-order/)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-02-02",
+ "title": "Tech news digest — 2 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-02&topic=tech",
+ "source": "/data/tech/2026-02-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "SpaceX acquires xAI in the largest M&A deal on record",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "SpaceX absorbed xAI in a deal that values SpaceX at $1 trillion and xAI at $250 billion. Elon Musk framed the deal around building data centres in space ahead of a SpaceX IPO. Source: [TechCrunch, 2 Feb](https://techcrunch.com/2026/02/02/elon-musk-spacex-acquires-xai-data-centers-space-merger)."
+  },
+  {
+   "idx": 1,
+   "title": "Waymo raises $16 billion at a $126 billion valuation",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Waymo raised $16 billion in a round led by Dragoneer, DST Global and Sequoia, nearly tripling its 2024 valuation of $45 billion. Waymo said it tripled rides to 15 million in 2025, about 400,000 a week across six U.S. cities. Source: [Reuters, 2 Feb](https://www.reuters.com/business/waymo-valued-126-billion-latest-financing-2026-02-02)."
+  },
+  {
+   "idx": 2,
+   "title": "Wiz finds a hole in Moltbook that exposed a million credentials",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Wiz found that Moltbook, a social network for AI agents, leaked data on more than 6,000 owners and over a million credentials through an unsecured database. The finding was reported on 2 February. Source: [Reuters, 2 Feb](https://www.reuters.com/legal/litigation/moltbook-social-media-site-ai-agents-had-big-security-hole-cyber-firm-wiz-says-2026-02-02)."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "topic": "finance",
+ "date": "2026-02-18",
+ "title": "Finance digest — 18 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-18&topic=finance",
+ "source": "/data/finance/2026-02-18.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Fed minutes show officials split, with most wanting more disinflation first",
+   "section": "World",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "Minutes of the January meeting showed the vast majority of the 19 participants saw signs the job market had stabilised and most judged the policy rate close to neutral. Several said cuts would likely be appropriate only if inflation kept falling, and the S&P 500 rose 0.6% to 6,881.31 that day. Source: [AP, 18 Feb](https://apnews.com/article/inflation-jobs-fed-trump-d7aabc066d5a3a330022963289abc0c0)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Vestwell raises $385 million at a $2 billion valuation",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Savings platform Vestwell raised $385 million at a $2 billion valuation. Reuters reported the round on 18 February. Source: [Reuters, 18 Feb](https://www.reuters.com/technology/savings-platform-vestwell-raises-385-million-2-billion-valuation-2026-02-18)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Qatar CPI rises 2.28% from a year earlier in January",
+   "section": "MENA",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "Qatar's Consumer Price Index reached 109.90 points in January, down 2.22% on the month but up 2.28% from January 2025. Recreation and culture, miscellaneous goods and restaurants led the monthly decline. Source: [Arab News, 18 Feb](https://www.arabnews.com/node/2633519)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > UAE bourses rebound on the first day of Ramadan",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Abu Dhabi's ADX rose 1.239% to 10,756.36 and Dubai's DFM gained 1.208% to 6,765.07 on the first trading day of Ramadan. Aletihad reported the close on 18 February. Source: [Aletihad, 18 Feb](https://en.aletihad.ae/news/business/4645834/uae-stock-markets-see-strong-rebound-on-first-day-of-ramadan)."
+  }
+ ]
+}

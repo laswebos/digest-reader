@@ -1,0 +1,49 @@
+{
+ "topic": "finance",
+ "date": "2026-02-25",
+ "title": "Finance digest — 25 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-25&topic=finance",
+ "source": "/data/finance/2026-02-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Nvidia posts a record $68.1 billion quarter and guides to $78 billion",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Nvidia reported fourth-quarter revenue of $68.13 billion, up 20% on the quarter and 73% from a year earlier, with adjusted earnings of $1.62 per share. Data-centre revenue was $62.3 billion, and Nvidia guided the next quarter to $78 billion while assuming no China data-centre compute revenue. Source: [CNBC, 25 Feb](https://www.cnbc.com/2026/02/25/nvidia-nvda-earnings-report-q4-2026.html)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Engie to buy UK Power Networks for £10.5 billion",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Engie agreed to buy 100% of UK Power Networks for an equity value of £10.5 billion, about $14.2 billion. Engie called it its largest move into regulated electricity networks and said the UK will become its second-largest country of activity. Source: [Engie, 25 Feb](https://en.newsroom.engie.com/news/engie-announces-the-acquisition-of-uk-power-networks-uk-s-best-in-class-electricity-distribution-network-42503-314df.html)."
+  },
+  {
+   "idx": 2,
+   "title": "World > OCC proposes the first US federal stablecoin rule under the GENIUS Act",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Office of the Comptroller of the Currency issued a 376-page proposed rule for permitted payment stablecoin issuers covering reserves, redemption, capital and audits. Comments are due 60 days after publication in the Federal Register. Source: [Paul Hastings, 25 Feb](https://www.paulhastings.com/thought-leadership/daily-financial-regulation-update-thursday-february-26-2026)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > CBUAE partners with Core42 on a sovereign financial cloud",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "The Central Bank of the UAE partnered with G42's Core42 to build what it calls the world's first sovereign financial cloud services infrastructure. The central bank announced the partnership on 25 February. Source: [CBUAE, 25 Feb](https://www.centralbank.ae/media/21me4pex/cbuae-and-core42-launch-the-world-s-first-sovereign-financial-cloud-to-strengthen-uae-s-financial-resilience-and-competitiveness-en.pdf)."
+  }
+ ]
+}

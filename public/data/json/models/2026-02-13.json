@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-02-13",
+ "title": "AI models and offers digest — 13 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-13&topic=models",
+ "source": "/data/models/2026-02-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > ByteDance releases Seedream 5.0 Lite",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "ByteDance Seed released Seedream 5.0 Lite, an image model that adds reasoning, world knowledge and real-time web search for time-sensitive content. It launched on Jimeng AI and Volcano Ark. Source: [ByteDance Seed, 13 Feb](https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite)."
+  }
+ ]
+}

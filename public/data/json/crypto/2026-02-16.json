@@ -1,0 +1,49 @@
+{
+ "topic": "crypto",
+ "date": "2026-02-16",
+ "title": "Crypto digest — 16 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-16&topic=crypto",
+ "source": "/data/crypto/2026-02-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Crypto funds log a fourth straight week of outflows",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Digital asset funds shed $173 million in the week, taking the four-week total to $3.74 billion, with the US accounting for $403 million of outflows. Trading volumes fell to $27 billion from a record $63 billion the week before. Source: [crypto.news, 16 Feb](https://crypto.news/crypto-funds-bleed-for-fourth-week)."
+  },
+  {
+   "idx": 1,
+   "title": "World > OKX wins a Payment Institution licence in Europe",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "OKX said it secured a Payment Institution licence in the EU, enabling stablecoin-based payment services. The licence extends its OKX Pay product under European regulatory oversight. Source: [OKX, 16 Feb](https://www.okx.com/learn/modernizing-everyday-payments-in-europe)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Animoca Brands secures a VARA VASP licence in Dubai",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Animoca Brands said it received a VASP licence for virtual asset broker-dealer services and virtual asset management and investment services in and from Dubai, excluding DIFC. VARA's register shows the licence issued on 5 February 2026. Source: [Cointelegraph, 16 Feb](https://cointelegraph.com/news/animoca-brands-dubai-vara-vasp-license-middle-east)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > Abu Dhabi's Sustainable Bitcoin Protocol tokenises clean-energy mining",
+   "section": "MENA",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Hub71 startup Sustainable Bitcoin Protocol issues digital tokens that represent bitcoin mining powered by renewable energy or methane reduction. The tokens give institutional investors an ESG-linked way to hold bitcoin exposure while paying a premium to cleaner miners. Source: [Aletihad, 16 Feb](https://en.aletihad.ae/news/business/4645401/abu-dhabi-startup-turns-clean-bitcoin-mining-into-tradable-t)."
+  }
+ ]
+}

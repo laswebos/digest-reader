@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-02-02",
+ "title": "Algo trading digest — 2 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-02&topic=algo",
+ "source": "/data/algo/2026-02-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > B3 changes listed-derivatives fees and its HFT programme for crypto",
+   "section": "Quant",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "B3 brought version 4.3 of its listed-derivatives fee policy into effect on 2 February. Under the high-frequency trading programme, the bitcoin contract ADV threshold dropped from 10,000 to 3,000 contracts, and the crypto HFT programme is now open only to legal entities. Source: [B3, 2 Feb](https://www.b3.com.br/data/files/8D/81/21/EC/69B0C91076A8EEB9AC094EA8/CL%20005-2026-VPC%20Changes%20to%20the%20Fee%20Policy%20for%20Listed%20Derivatives%20and%20new%20Fee%20Structure%20document.pdf)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Hyperliquid proposes HIP-4 outcome contracts for prediction markets",
+   "section": "Quant",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Hyperliquid detailed HIP-4, a proposal to add fully collateralised outcome contracts that support prediction markets and options-style derivatives with no margin or liquidations. The proposal would start on testnet with curated markets, and the HYPE token rose about 10% in the day before. Source: [CoinDesk, 2 Feb](https://www.coindesk.com/markets/2026/02/02/hyperliquid-s-hype-higher-by-10-on-plans-to-add-prediction-markets-and-options)."
+  }
+ ]
+}

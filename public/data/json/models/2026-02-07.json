@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-02-07",
+ "title": "AI models and offers digest — 7 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-07&topic=models",
+ "source": "/data/models/2026-02-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Opus 4.6 fast mode costs up to six times the standard rate",
+   "section": "World",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Anthropic opened fast mode for Opus 4.6 as a research preview with a waitlist, at $30 per million input tokens and $150 per million output for prompts up to 200K tokens. A 50% introductory discount ran to 16 February, and current Pro and Max users got $50 in extra usage credit. Source: [The Decoder, 7 Feb](https://the-decoder.com/anthropics-new-claude-fast-mode-trades-your-wallet-for-speed-at-a-steep-6x-markup)."
+  }
+ ]
+}

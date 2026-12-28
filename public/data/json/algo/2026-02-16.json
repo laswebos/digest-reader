@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-02-16",
+ "title": "Algo trading digest — 16 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-16&topic=algo",
+ "source": "/data/algo/2026-02-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Fast alphas as a tactical overlay for intraday trend trading",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "Zarattini and Pagani test a streak-based mean-reversion signal on 5-minute SPY data from 2007 to 2026. It earns about 31.9% gross compound return with a Sharpe above 2 but is unprofitable after commissions, yet as an execution overlay on intraday trend following it adds about 200 basis points a year and lifts Sharpe from 0.87 to 0.99. Source: [SSRN, 16 Feb](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6247138)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > QAOA, simulated annealing and HRP compared for direct indexing",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The paper compares a quantum-inspired QAOA approach with simulated annealing and hierarchical risk parity for direct indexing portfolios. It reports Sharpe ratios of 1.81, 1.31 and 0.98 respectively, with turnover of 76.8% for the QAOA portfolio. Source: [arXiv, 16 Feb](https://arxiv.org/abs/2602.14827)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > Jane Street more than doubles options payment for order flow",
+   "section": "Quant",
+   "cat": "Quant",
+   "cats": [
+    "Quant"
+   ],
+   "text": "Robinhood and Schwab together received $569 million of options payment for order flow in the fourth quarter of 2025, and Jane Street more than doubled its options payments on the quarter. Citadel took 34% of $841.1 million paid to retail brokers for 1.97 billion routed contracts, with IMC at 25% and Jane Street at 13%. Source: [Global Trading, 16 Feb](https://www.globaltrading.net/jane-street-doubles-options-pfof-gains-retail-market-share-at-robinhood-schwab)."
+  }
+ ]
+}

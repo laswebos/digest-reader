@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-02-16",
+ "title": "Tech news digest — 16 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-16&topic=tech",
+ "source": "/data/tech/2026-02-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "EU Parliament disables AI features on members' devices over security fears",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The European Parliament told members by email that it had disabled built-in AI features on corporate tablets because its IT department could not guarantee the security of the tools' data. POLITICO saw the email and reported it was driven by cybersecurity and data-protection concerns. Source: [POLITICO Europe, 16 Feb](https://www.politico.eu/article/eu-parliament-blocks-ai-features-over-cyber-privacy-fears)."
+  },
+  {
+   "idx": 1,
+   "title": "India AI Impact Summit opens in New Delhi",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Top executives from OpenAI, Google and Anthropic, including Sam Altman, Sundar Pichai, Dario Amodei and Demis Hassabis, joined world leaders at the India AI Impact Summit in New Delhi. The summit was the first of its kind in the developing world, with more than 250,000 delegates expected. Source: [Reuters, 16 Feb](https://www.reuters.com/business/retail-consumer/openai-google-india-hosts-global-ai-summit-2026-02-16)."
+  }
+ ]
+}

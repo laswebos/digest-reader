@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-02-28",
+ "title": "AI coding digest — 28 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-28&topic=ai",
+ "source": "/data/ai/2026-02-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.63 adds /simplify and /batch commands",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.63 added bundled /simplify and /batch slash commands. It also fixed local slash command output such as /cost appearing as a user-sent message. Source: [GitHub, 28 Feb](https://github.com/anthropics/claude-code/releases/tag/v2.1.63)."
+  }
+ ]
+}

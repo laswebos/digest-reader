@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-02-20",
+ "title": "Crypto digest — 20 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-20&topic=crypto",
+ "source": "/data/crypto/2026-02-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > BNP Paribas issues a tokenised money market fund share class on Ethereum",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "BNP Paribas Asset Management issued a tokenised share class of a French money market fund on public Ethereum through its AssetFoundry platform. Access was restricted to authorised participants as a one-off, limited intra-group experiment. Source: [BNP Paribas, 20 Feb](https://group.bnpparibas/en/press-release/bnp-paribas-explores-public-blockchain-infrastructure-for-money-market-fund-tokenisation)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Dubai Land Department and Ctrl Alt start Phase Two of property tokenisation",
+   "section": "MENA",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Ten properties worth more than $5 million, or AED 18.5 million, were tokenised in the pilot, and about 7.8 million tokens are now eligible for resale in a controlled secondary market. All on-chain transactions run on the XRP Ledger with Ripple Custody securing the assets. Source: [Ctrl Alt, 20 Feb](https://www.ctrl-alt.ae/press-releases/ctrl-alt-dld-phase-two)."
+  }
+ ]
+}

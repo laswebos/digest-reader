@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-02-04",
+ "title": "AI models and offers digest — 4 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-04&topic=models",
+ "source": "/data/models/2026-02-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Mistral releases Voxtral Transcribe 2",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Mistral released two speech-to-text models: Voxtral Mini Transcribe V2, with speaker diarization, word timestamps and 13 languages, and Voxtral Realtime. Realtime is a 4B model with sub-200ms latency and Apache 2.0 weights. Source: [Mistral, 4 Feb](https://mistral.ai/news/voxtral-transcribe-2)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Kimi K2.5 API arrives with a 50% input price cut",
+   "section": "World",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Moonshot made the Kimi K2.5 model available through its API and cut input prices by 50% against the earlier K2 Turbo API. Moonshot says Turbo-level performance is now the default. Source: [Moonshot, 4 Feb](https://forum.moonshot.ai/t/kimi-k2-5-api-is-now-available/218)."
+  }
+ ]
+}

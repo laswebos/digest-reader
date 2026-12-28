@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-02-05",
+ "title": "AI coding digest — 5 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-05&topic=ai",
+ "source": "/data/ai/2026-02-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic releases Claude Opus 4.6 with a 1M-token context window",
+   "section": "",
+   "cat": "Game changer",
+   "cats": [
+    "Game changer"
+   ],
+   "text": "Anthropic released Claude Opus 4.6 with better planning, code review and long-horizon agentic work, and a 1M-token context window in beta. The price stayed at $5 per million input tokens and $25 per million output tokens. Source: [Anthropic, 5 Feb](https://www.anthropic.com/news/claude-opus-4-6)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.32 ships agent teams and automatic memory",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.32 added agent teams as a research preview, where several Claude Code agents work on a task in parallel and the user can take over a teammate with Shift+Up or Shift+Down. The release also added Opus 4.6 and automatic memory. Source: [GitHub, 5 Feb](https://github.com/anthropics/claude-code/releases/tag/v2.1.32)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenAI releases GPT-5.3-Codex",
+   "section": "",
+   "cat": "Game changer",
+   "cats": [
+    "Game changer"
+   ],
+   "text": "OpenAI released GPT-5.3-Codex, which combines GPT-5.2-Codex coding performance with stronger reasoning and about 25% faster operation. It also takes real-time steering better while it works. Source: [OpenAI, 5 Feb](https://openai.com/index/introducing-gpt-5-3-codex)."
+  },
+  {
+   "idx": 3,
+   "title": "China's MIIT warns OpenClaw poses security risks",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "China's Ministry of Industry and Information Technology warned that OpenClaw poses security risks when it is configured badly. It cited exposed instances and the risk of data leaks, according to Reuters. Source: [Reuters, 5 Feb](https://www.reuters.com/world/china/china-warns-security-risks-linked-openclaw-open-source-ai-agent-2026-02-05)."
+  }
+ ]
+}

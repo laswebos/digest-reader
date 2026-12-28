@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-02-26",
+ "title": "Tech news digest — 26 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-26&topic=tech",
+ "source": "/data/tech/2026-02-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Google launches Nano Banana 2",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google released Nano Banana 2, also called Gemini 3.1 Flash Image, a faster successor to its viral image model that brings Nano Banana Pro features to free users. It rolls out in the Gemini app, AI Mode and Lens in Search, and Flow. Source: [Reuters, 26 Feb](https://www.reuters.com/world/asia-pacific/google-rolls-out-nano-banana-2-after-viral-success-ai-image-generation-tool-2026-02-26)."
+  },
+  {
+   "idx": 1,
+   "title": "ManoMano breach affects 38 million customers",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "European DIY retailer ManoMano confirmed that unauthorized access through a third-party customer-service subcontractor exposed personal data tied to 38 million people. The access was identified in January 2026. Source: [BleepingComputer, 26 Feb](https://www.bleepingcomputer.com/news/security/european-dyi-chain-manomano-data-breach-impacts-38-million-customers)."
+  }
+ ]
+}

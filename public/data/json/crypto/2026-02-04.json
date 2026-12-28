@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-02-04",
+ "title": "Crypto digest — 4 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-04&topic=crypto",
+ "source": "/data/crypto/2026-02-04.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Tether scales back its planned raise to $5 billion",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Tether's advisers floated a $5 billion raise after investors pushed back on a proposed $500 billion valuation, a large step down from earlier talks of up to $20 billion. The Financial Times reported the change. Source: [The Block, 4 Feb](https://www.theblock.co/news/business/2026-02-04-tether-floats-5-billion-raise-after-investor-pushback-on-500-billion-valuation-target-ft-388404)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Saudi Arabia completes its first end-to-end tokenised property deed transfer",
+   "section": "MENA",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "The National Housing Company and the Real Estate Development Fund linked a tokenised property deed directly to the kingdom's Real Estate Registry through droppRWA's blockchain layer. Zawya later reported the settlement took 66 seconds against days under the usual process. Source: [Crypto Reporter, 4 Feb](https://www.crypto-reporter.com/press-releases/saudi-arabia-completes-first-end-to-end-tokenized-property-deed-transaction-using-dropprwa-sovereign-grade-infrastructure-121864)."
+  }
+ ]
+}

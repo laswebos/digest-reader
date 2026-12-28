@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-02-03",
+ "title": "Finance digest — 3 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-03&topic=finance",
+ "source": "/data/finance/2026-02-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Santander to buy Webster Financial for $12.2 billion",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Santander offered 2.0548 of its shares plus $48.75 in cash per Webster share, aiming to create a top-10 US retail and commercial bank. The deal is expected to close in the second half of 2026 with about $800 million of synergies, and Santander's US-listed shares fell 6.4%. Source: [Reuters, 3 Feb](https://www.reuters.com/legal/transactional/santander-buy-webster-financial-122-billion-deal-2026-02-03)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > Saudi non-oil PMI slips to a six-month low of 56.3",
+   "section": "MENA",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The Riyad Bank Saudi Arabia PMI fell to 56.3 in January from 57.4 in December, still well above the 50.0 no-change mark. New orders rose to 61.9 from 61.8, and firms reported higher input costs and wages. Source: [Reuters, 3 Feb](https://www.reuters.com/world/middle-east/saudi-arabias-non-oil-private-sector-growth-slows-january-costs-rise-pmi-shows-2026-02-03)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Qatar PMI edges up to 50.4 and Kuwait PMI stays at 53",
+   "section": "MENA",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "S&P Global's Qatar PMI rose to 50.4 in January from 50.0, just above the no-change mark. Kuwait's PMI held at 53, while Egypt and Qatar saw mixed activity. Source: [Arab News, 3 Feb](https://www.arabnews.com/business/kuwait-pmi-signals-expansion-at-53-as-egypt-qatar-see-mixed-activity-sp-global-2631574)."
+  }
+ ]
+}

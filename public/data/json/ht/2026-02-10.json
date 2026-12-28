@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-02-10",
+ "title": "HT project digest — 10 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-10&topic=ht",
+ "source": "/data/ht/2026-02-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit V5 adds broker rate-limit endpoints",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The 10 February Bybit V5 changelog entry added Set Rate Limit, Get Rate Limit Cap and Get All Rate Limits for brokers. It also updated Modify Master API Key. What it means for HT: Broker integrations on Bybit can now set rate limits per sub-account. Source: [Bybit V5 changelog, 10 Feb](https://github.com/bybit-exchange/docs/blob/master/docs/changelog/v5.mdx)."
+  }
+ ]
+}

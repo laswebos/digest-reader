@@ -1,0 +1,89 @@
+{
+ "topic": "launches",
+ "date": "2026-02-28",
+ "title": "Startups and product launches digest — 28 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-28&topic=launches",
+ "source": "/data/launches/2026-02-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude in Excel lets you chat with a spreadsheet",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Claude in Excel is Anthropic's add-in that lets you ask questions about an open workbook, adjust assumptions, debug errors and build models without leaving Excel. Answers include cell-level citations and formula links stay intact. Launch: [Product Hunt](https://www.producthunt.com/products/claude/launches/claude-in-excel). Maker: [claude.com/claude-for-excel](https://claude.com/claude-for-excel). Source: [Product Hunt, 28 Feb](https://www.producthunt.com/leaderboard/daily/2026/2/28)."
+  },
+  {
+   "idx": 1,
+   "title": "Pixel runs ads across six platforms from one prompt",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Pixel creates, launches and optimises ads on LinkedIn, Meta, Google, Microsoft, Reddit and X from a single prompt. It generates creatives, unifies audiences and moves budgets and bids in real time. Launch: [Product Hunt](https://www.producthunt.com/products/pixel-10). Maker: [getpixel.ai](https://getpixel.ai). Source: [Product Hunt, 28 Feb](https://www.producthunt.com/leaderboard/daily/2026/2/28)."
+  },
+  {
+   "idx": 2,
+   "title": "Google AI Edge Gallery brings on-device function calling to iPhone",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Google brought its on-device AI showcase app to iOS with agentic demos such as Mobile Actions and Tiny Garden. Offline function calling runs on the 270M FunctionGemma model, so voice commands can create calendar events, open maps or switch on the flashlight. Launch: [Product Hunt](https://www.producthunt.com/products/google/launches/google-ai-edge-gallery-3). Maker: [apps.apple.com/us/app/google-ai-edge-gallery/id6749645337](https://apps.apple.com/us/app/google-ai-edge-gallery/id6749645337). Source: [Product Hunt, 28 Feb](https://www.producthunt.com/leaderboard/daily/2026/2/28)."
+  },
+  {
+   "idx": 3,
+   "title": "Producer AI by Google Labs is an AI co-producer for music",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Producer AI is an AI music studio where you chat with an agentic producer to write lyrics, generate and remix songs, build custom instruments and make music videos. It is now powered by Lyria 3 with SynthID watermarking, and Producer joined Google Labs on 24 February. Launch: [Product Hunt](https://www.producthunt.com/products/google). Maker: [producer.ai](https://producer.ai). Source: [Product Hunt, 28 Feb](https://www.producthunt.com/leaderboard/daily/2026/2/28)."
+  },
+  {
+   "idx": 4,
+   "title": "theORQL wants to be Cursor for frontend work in Chrome",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "theORQL is an AI developer tool that reads the UI so you can build and debug frontend work in Chrome and VS Code. Its Product Hunt entry lists some categories that do not match its tagline. Launch: [Product Hunt](https://www.producthunt.com/products/stop-coding-blind-ai-that-sees-the-ui). Maker: [theorql.com](https://theorql.com). Source: [Product Hunt, 28 Feb](https://www.producthunt.com/leaderboard/daily/2026/2/28)."
+  },
+  {
+   "idx": 5,
+   "title": "SellShots makes AI product photos from one picture",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "SellShots turns one product photo into a full AI photoshoot with studio, lifestyle and model shots. The images are sized for Amazon, Etsy and Shopify listings. Launch: [Product Hunt](https://www.producthunt.com/products/sellshots-2). Maker: [sellshots.co](https://sellshots.co). Source: [Product Hunt, 28 Feb](https://www.producthunt.com/leaderboard/daily/2026/2/28)."
+  },
+  {
+   "idx": 6,
+   "title": "Solace tunes a Mac's appearance to the day",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Solace is a macOS menu-bar app that adapts the Mac's look with solar scheduling, weather-aware dark mode, wallpaper sync and evening warmth. It collects no data and costs $4.99 once. Launch: [Product Hunt](https://www.producthunt.com/products/solace-8). Maker: [theodorehq.com/solace](https://theodorehq.com/solace). Source: [Product Hunt, 28 Feb](https://www.producthunt.com/leaderboard/daily/2026/2/28)."
+  },
+  {
+   "idx": 7,
+   "title": "PromptURLs turns any prompt into a shareable link",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "PromptURLs makes pre-filled, shareable prompt links for ChatGPT, Claude, Gemini, Perplexity and Grok. It is free, needs no sign-up and keeps the prompt private. Launch: [Product Hunt](https://www.producthunt.com/products/prompturls). Maker: [prompturls.com](https://prompturls.com). Source: [Product Hunt, 28 Feb](https://www.producthunt.com/leaderboard/daily/2026/2/28)."
+  }
+ ]
+}

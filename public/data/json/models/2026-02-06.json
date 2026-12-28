@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-02-06",
+ "title": "AI models and offers digest — 6 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-06&topic=models",
+ "source": "/data/models/2026-02-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > X API moves to pay-per-use pricing with Grok credits",
+   "section": "World",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "X launched pay-per-use API pricing with no monthly subscription, and moved legacy Free-tier users over with a one-time $10 voucher. Pay-per-use users can earn up to 20% back in xAI Grok API credits. Source: [X Developers, 6 Feb](https://devcommunity.x.com/t/announcing-the-launch-of-x-api-pay-per-use-pricing/256476)."
+  }
+ ]
+}

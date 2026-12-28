@@ -1,0 +1,89 @@
+{
+ "topic": "launches",
+ "date": "2026-02-21",
+ "title": "Startups and product launches digest — 21 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-21&topic=launches",
+ "source": "/data/launches/2026-02-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Rork Max builds native Swift apps in the browser",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Rork Max is a browser-based AI builder for native Swift apps across iPhone, iPad, Apple Watch, Apple TV and Vision Pro. It runs real cloud Macs with Xcode, installs on a device in one click and also sets up RevenueCat payments and analytics. Launch: [Product Hunt](https://www.producthunt.com/products/rork-app-for-ios). Maker: [rork.com/max](https://rork.com/max). Source: [Product Hunt, 21 Feb](https://www.producthunt.com/leaderboard/daily/2026/2/21)."
+  },
+  {
+   "idx": 1,
+   "title": "Lyria 3 by Google DeepMind makes custom songs inside Gemini",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Lyria 3 is Google DeepMind's music-generation model, now in the Gemini app in beta. It turns a photo or a thought into a 30-second track with vocals and cover art. Launch: [Product Hunt](https://www.producthunt.com/products/lyria-3-by-google-deepmind). Maker: [gemini.google/overview/music-generation](https://gemini.google/overview/music-generation). Source: [Product Hunt, 21 Feb](https://www.producthunt.com/leaderboard/daily/2026/2/21)."
+  },
+  {
+   "idx": 2,
+   "title": "git-lrc runs a free AI code review on every commit",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "git-lrc is a git hook from hexmos that runs an AI review on every diff at commit time. It looks for removed logic, relaxed constraints, costly cloud calls and leaked credentials, free and without limits. Launch: [Product Hunt](https://www.producthunt.com/products/git-lrc). Maker: [hexmos.com/livereview/git-lrc](https://hexmos.com/livereview/git-lrc). Source: [Product Hunt, 21 Feb](https://www.producthunt.com/leaderboard/daily/2026/2/21)."
+  },
+  {
+   "idx": 3,
+   "title": "WANotifier is a WhatsApp marketing and automation tool",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "WANotifier covers lead capture, engagement, conversion and repeat purchases over WhatsApp. It is a Meta Tech Partner with 0% markup on WhatsApp API charges and cites more than 5,000 customers. Launch: [Product Hunt](https://www.producthunt.com/products/wanotifier). Maker: [wanotifier.com](https://wanotifier.com). Source: [Product Hunt, 21 Feb](https://www.producthunt.com/leaderboard/daily/2026/2/21)."
+  },
+  {
+   "idx": 4,
+   "title": "Prism Videos generates and edits AI video in one workspace",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Prism Videos generates image and video assets from several models, organises them in projects and assembles them in a timeline editor. It works in the browser without local downloads and supports templates and one-click asset recreation. Launch: [Product Hunt](https://www.producthunt.com/products/prism-videos). Maker: [www.prismvideos.com](https://www.prismvideos.com). Source: [Product Hunt, 21 Feb](https://www.producthunt.com/leaderboard/daily/2026/2/21)."
+  },
+  {
+   "idx": 5,
+   "title": "Macky connects to your Mac terminal from an iPhone",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Macky is an iPhone app for reaching your Mac terminal and screen from away from the desk. It targets people who want to control their machine remotely. Launch: [Product Hunt](https://www.producthunt.com/products/macky-2). Maker: [macky.dev](https://macky.dev). Source: [Product Hunt, 21 Feb](https://www.producthunt.com/leaderboard/daily/2026/2/21)."
+  },
+  {
+   "idx": 6,
+   "title": "PulseKit puts key metrics in widgets across Apple devices",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "PulseKit turns metrics from tools such as Product Hunt, LinkedIn, Discord and DeFiLlama into Home Screen widgets. It aims to be the layer before the dashboard rather than a full dashboard. Launch: [Product Hunt](https://www.producthunt.com/products/pulsekit). Maker: [www.pulsekit.io](https://www.pulsekit.io). Source: [Product Hunt, 21 Feb](https://www.producthunt.com/leaderboard/daily/2026/2/21)."
+  },
+  {
+   "idx": 7,
+   "title": "Woise records website feedback with voice and screen capture",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Woise lets users report bugs or request features by recording their screen with voice, then transcribes the voice into text. Product teams get short, clear reports instead of vague messages. Launch: [Product Hunt](https://www.producthunt.com/products/woise-2). Maker: [www.woise.app](https://www.woise.app). Source: [Product Hunt, 21 Feb](https://www.producthunt.com/leaderboard/daily/2026/2/21)."
+  }
+ ]
+}

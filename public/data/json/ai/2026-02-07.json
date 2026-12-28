@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-02-07",
+ "title": "AI coding digest — 7 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-07&topic=ai",
+ "source": "/data/ai/2026-02-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Opus 4.6 fast mode arrives in Claude Code",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.36 added fast mode for Opus 4.6, enabled and controlled with the /fast command. Fast mode runs the same model at higher output speed and is billed as extra usage. Source: [GitHub, 7 Feb](https://github.com/anthropics/claude-code/releases/tag/v2.1.36)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenClaw 2026.2.6 adds Opus 4.6 and GPT-5.3-Codex support",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenClaw 2026.2.6 added support for Anthropic Opus 4.6 and OpenAI Codex GPT-5.3-Codex with forward-compatible fallbacks. It also brought provider updates for the new models. Source: [GitHub, 7 Feb](https://github.com/openclaw/openclaw/releases/tag/v2026.2.6)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenClaw partners with VirusTotal to scan ClawHub skills",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenClaw teamed up with VirusTotal to scan every ClawHub skill after the malware wave. The partnership puts multi-engine scans on skills before and after they are published, according to OpenClaw. Source: [OpenClaw, 7 Feb](https://openclaw.ai/blog/virustotal-partnership)."
+  }
+ ]
+}

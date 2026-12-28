@@ -1,0 +1,49 @@
+{
+ "topic": "ht",
+ "date": "2026-02-12",
+ "title": "HT project digest — 12 Feb 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-02-12&topic=ht",
+ "source": "/data/ht/2026-02-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "PHP 8.5.3 and 8.4.18 are bug-fix releases",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The PHP project announced PHP 8.5.3 and PHP 8.4.18 on 12 February as bug-fix releases. Users on the 8.5 and 8.4 branches were told to upgrade. What it means for HT: Update PHP on the servers behind the WordPress dashboards to 8.4.18 or 8.5.3. Source: [php.net, 12 Feb](https://www.php.net/archive/2026.php)."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit V5 moves USDC contracts to fee group 8",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "The 12 February Bybit V5 changelog entry updates Get Fee Group Structure and splits USDC contracts into a new fee group with groupId 8. What it means for HT: Any fee calculation that assumes USDC and USDT share a fee group must change. Source: [Bybit V5 changelog, 12 Feb](https://raw.githubusercontent.com/bybit-exchange/docs/master/docs/changelog/v5.mdx)."
+  },
+  {
+   "idx": 2,
+   "title": "Bybit lists the AZTECUSDT perpetual in the Innovation Zone",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Bybit listed the AZTECUSDT perpetual contract with up to 25x leverage. It sits in the Innovation Zone. What it means for HT: Add AZTECUSDT to the Bybit watchlist only if the higher risk fits the plan. Source: [Bybit, 12 Feb](https://announcements.bybit.com/en-US/article/new-listing-aztecusdt-perpetual-contract-in-innovation-zone-with-up-to-25x-leverage-blt96ec34bf38b94055/)."
+  },
+  {
+   "idx": 3,
+   "title": "VARA grants Flipster an in-principle approval",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Unlock Blockchain reported that Flipster received an in-principle approval from VARA, with spot trading expected as the first regulated activity. An in-principle approval does not permit commercial operations yet. What it means for HT: The approval lets Flipster finish the remaining regulatory and technical work in Dubai. Source: [Unlock Blockchain, 12 Feb](https://www.unlock-bc.com/en/vara-in-principle-approval-flipster-crypto-uae)."
+  }
+ ]
+}
