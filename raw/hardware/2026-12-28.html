@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My hardware digest — 28 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>My hardware digest — 28 Dec 2026</h1>
+<p>Only your own devices and mods. Every item names its source.</p>
+<h2>Echo Show 5 and Echo Show 8</h2>
+<h3>1. techo5 v1.6.90 adds a new start logo, speaker EQ and a faster camera</h3>
+<p>The 28 December build adds a smaller, sharper start logo with moving waves that stays the same from power-on to the clock. It adds Bass, Treble and Speaker EQ on the Sound tab of the setup page, and camera pictures on the Echo Show 5 2nd gen now run at about 9 frames a second instead of 7, at higher processor use. An earlier build the same day, v1.6.89, made the word "Stop" work better while the device talks or plays music, added a Home Assistant switch for each add-on, and kept the settings page open during an install. Source: <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.90">techo5 v1.6.90, 28 Dec</a>; <a href="https://github.com/HuskerMinion/techo5/releases/tag/v1.6.89">v1.6.89, 27 Dec</a>.</p>
+<h3>2. The kiosk LineageOS image got a build for the Echo Dot, none for cronos or athena</h3>
+<p>The Kiosk Satellite project released image 2026.12.4 for the Echo Dot 5th gen (cannoli) on 27 December. It fixes SPI-NAND resume on boards with Winbond flash, so <code>ubi0</code> attaches and the device boots fully after runtime power management. The release is only for model C2N6L4 and does not apply to your cronos or athena units. Source: <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/releases/tag/cannoli-2026.12.4">lineageos-echo-kiosk-satellite, 27 Dec</a>.</p>
+<h2>Keenetic routers</h2>
+<h3>3. No new KeeneticOS build for Giga or Sprinter</h3>
+<p>The newest KeeneticOS release is still 5.2.3 in the preview channel, from 23 December, and 5.2.2 in the main channel. Keenetic publishes no build for the Giga (KN-1011) or the Sprinter (KN-3710) after that date, so there is nothing new to install today. Source: <a href="https://support.keenetic.com/hero/kn-1011/en/9134-latest-preview-release.html">Keenetic release notes, 23 Dec</a>.</p>
+<h2>Xpenology</h2>
+<h3>4. Arc loader stays at 5.0.17</h3>
+<p>Arc loader has no release after 5.0.17 on 25 December. The loader page shows refreshed addons, configs and custom packages with the 26.12.25 stamp, but the loader version and the boot image are the same. Source: <a href="https://xpenology.tech/loader">Xpenology loader page, 27 Dec</a>.</p>
+<h2>GeekMagic SmallTV Pro</h2>
+<h3>5. smalltv-mod 3.26.1 repairs the slow theme clocks that 3.26.0 introduced</h3>
+<p>Version 3.26.0 came out on 27 December with a second heap in instruction RAM for the ESP8266 standard image, so the Home Assistant store, the MQTT client and the HTTPS buffers no longer take regular memory. It also adds a loop watch that restarts the device when the main loop stalls for 60 seconds or free memory stays under 4 KB for 2 minutes. Theme clocks on that build animate at about half speed, so install 3.26.1 instead. Source: <a href="https://github.com/giovi321/smalltv-mod/releases/tag/v3.26.1">smalltv-mod v3.26.1, 27 Dec</a>.</p>
+<h2>Yandex Station</h2>
+<h3>6. No confirmed root method for firmware 0.381 on Mini 2</h3>
+<p>An owner asked on 27 December whether root and network ADB work on firmware build 0.381.1.0.4963128614.20261217 on the Mini 2 (YNDX-00021) and build 0.381.1.15.4975417207.20261222 on Station 2. The wiki has confirmed results only on older builds. The same day brought a report that the firmware server was down. What it means for you: do not start a root attempt on a Mini 2 with 0.381 until someone confirms it. Source: <a href="https://github.com/Marker284/yandex-station-extended/issues/286">yandex-station-extended issue 286, 27 Dec</a>.</p>
+<h2>Google Fitbit Air</h2>
+<h3>7. Google Health now returns sleep restlessness per night</h3>
+<p>A SparkyFitness pull request on 27 December reads <code>shortAwakenings</code> from the Google Health API and stores the restless spans, because Google Health shows restlessness for each night and the app imported only awake, REM, light and deep sleep. The total time does not change the sleep score. What it means for you: an app that reads your Fitbit Air sleep data must request this field, or the restlessness picture is missing. Source: <a href="https://github.com/CodeWithCJ/SparkyFitness/pull/4557">SparkyFitness pull request 4557, 27 Dec</a>.</p>
+<h3>8. fitbit-air relay now sends you to Android settings when notifications stop</h3>
+<p>The fitbit-air project merged a change on 27 December that guides the user through Android notification settings when the relay stops posting, instead of failing silently. Source: <a href="https://github.com/ThoreKoritzius/fitbit-air/pull/95">fitbit-air pull request 95, 27 Dec</a>.</p>
+<h2>Sources with nothing new in the last 24 hours</h2>
+<ul><li>Amazon Echo unlock guides on XDA: no new post for cronos or athena.</li><li>amonet and TWRP for cronos: no new commit.</li><li>4PDA threads for Giga and Sprinter: no new firmware report.</li><li>TCRP and RR loaders: no new release.</li><li>Google Health API status page: no incident, last updated 27 December.</li></ul>
+</body></html>
