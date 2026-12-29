@@ -1,0 +1,109 @@
+{
+ "topic": "launches",
+ "date": "2026-01-03",
+ "title": "Startups and product launches digest — 3 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-03&topic=launches",
+ "source": "/data/launches/2026-01-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Flux builds personal AI agents that live inside iMessage",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Flux is a platform for building conversational agents that run inside messaging apps such as iMessage and WhatsApp. The pitch is that agents should meet users where they already chat, as friends, tutors or assistants. It is listed as a no-code AI agent builder. Launch: [Product Hunt](https://www.producthunt.com/products/flux-14). Maker: [tryflux.ai](https://tryflux.ai). Source: [Product Hunt, 3 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/3)."
+  },
+  {
+   "idx": 1,
+   "title": "DaysAround rebuilds your travel history from iPhone photos",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "DaysAround is a travel-log app that reconstructs which countries you have visited from your iPhone photos, scanned on the device with nothing uploaded. It shows days per country, which helps with tax residency, visa warnings and Schengen limits. Launch: [Product Hunt](https://www.producthunt.com/products/daysaround). Maker: [daysaround.app](https://daysaround.app). Source: [Product Hunt, 3 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/3)."
+  },
+  {
+   "idx": 2,
+   "title": "Ultracite v7 is a zero-config linter and formatter for JS and TS",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Ultracite v7 is an opinionated linter and formatter for JavaScript and TypeScript projects built on top of Biome. It gives modern web projects a preconfigured setup with almost no configuration. The project is open source. Launch: [Product Hunt](https://www.producthunt.com/products/ultracite). Maker: [www.ultracite.ai](https://www.ultracite.ai). Source: [Product Hunt, 3 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/3)."
+  },
+  {
+   "idx": 3,
+   "title": "Still is a private Android journal without streaks or goals",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Still is a minimal Android journaling app with no streaks, moods, goals, accounts or social features. It is positioned as a quiet, private space to write for clarity. Launch: [Product Hunt](https://www.producthunt.com/products/still-write-for-yourself). Maker: [play.google.com/store/apps/details?id=com.luby.still](https://play.google.com/store/apps/details?id=com.luby.still). Source: [Product Hunt, 3 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/3)."
+  },
+  {
+   "idx": 4,
+   "title": "NoteTabs adds Notepad++-style tabs to a native macOS editor",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "NoteTabs is a native macOS text editor with horizontal tabs and auto-save and auto-restore. It works directly on local files with no database and no manual save step. Launch: [Product Hunt](https://www.producthunt.com/products/notetabs). Maker: [notetabs.azurewebsites.net](https://notetabs.azurewebsites.net). Source: [Product Hunt, 3 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/3)."
+  },
+  {
+   "idx": 5,
+   "title": "CalendarJet offers AI scheduling on a booking page on your own domain",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "CalendarJet is an AI scheduling platform for coaches, agencies and founders. It provides branded booking pages on a custom domain and AI scheduling by voice. Pricing is listed as a $27 one-time offer, normally $497. Launch: [Product Hunt](https://www.producthunt.com/products/calendarjet). Maker: [www.calendarjet.com](https://www.calendarjet.com). Source: [Product Hunt, 3 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/3)."
+  },
+  {
+   "idx": 6,
+   "title": "Notchification shows build progress in the MacBook notch",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Notchification is a macOS menu-bar app that shows compile and build progress in the MacBook notch. It works with Xcode, Android Studio and the Claude Code command line so you can see when a build is still running. Launch: [Product Hunt](https://www.producthunt.com/products/notchification). Maker: [notchification.carrd.co](https://notchification.carrd.co). Source: [Product Hunt, 3 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/3)."
+  },
+  {
+   "idx": 7,
+   "title": "8udget is an offline-first budget and investment tracker",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "8udget tracks budgets, recurring bills, goals, stocks and crypto, with data kept on the device by default. It imports bank statements and ships on iOS, Android, Web and Mac from one Flutter and Rust codebase. It is free to start. Launch: [Product Hunt](https://www.producthunt.com/products/8udget). Maker: [8udget.my](https://8udget.my). Source: [Product Hunt, 3 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/3)."
+  },
+  {
+   "idx": 8,
+   "title": "Rest Now is an open-source screen break timer",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Rest Now is a lightweight screen-break timer for macOS and Windows with more than 50 guided eye, body and breathing exercises. It pauses automatically during calls and keeps all data local. Launch: [Product Hunt](https://www.producthunt.com/products/rest-now-screen-break-timer). Maker: [www.restnow.xyz](https://www.restnow.xyz). Source: [Product Hunt, 3 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/3)."
+  },
+  {
+   "idx": 9,
+   "title": "Mnexium AI gives LLM apps persistent structured memory",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "Mnexium AI is a persistent memory layer for LLM applications, with chat history, semantic recall and user profiles that follow a user across sessions. It works with ChatGPT, Claude or any other model and needs no vector database or custom pipeline. Launch: [Product Hunt](https://www.producthunt.com/products/mnexium-ai). Maker: [mnexium.com](https://mnexium.com). Source: [Product Hunt, 3 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/3)."
+  }
+ ]
+}

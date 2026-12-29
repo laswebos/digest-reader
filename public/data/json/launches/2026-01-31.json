@@ -1,0 +1,109 @@
+{
+ "topic": "launches",
+ "date": "2026-01-31",
+ "title": "Startups and product launches digest — 31 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-31&topic=launches",
+ "source": "/data/launches/2026-01-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "ClaudeUsageBar shows remaining Claude usage in the macOS menu bar",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "ClaudeUsageBar is a free, open-source macOS menu-bar app that shows how much Claude usage you have left and warns before you reach the limit. It is described as lightweight and native. Launch: [Product Hunt](https://www.producthunt.com/products/claudeusagebar). Maker: [claudeusagebar.com](https://claudeusagebar.com). Source: [Product Hunt, 31 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/31)."
+  },
+  {
+   "idx": 1,
+   "title": "Pretty Prompt rewrites any text into a better prompt in one click",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Pretty Prompt is a Chrome extension and web app that rewrites text into a structured prompt without leaving the browser. It works inside ChatGPT, Gemini, Claude, Perplexity and Lovable. Launch: [Product Hunt](https://www.producthunt.com/products/pretty-prompt). Maker: [www.pretty-prompt.com](https://www.pretty-prompt.com). Source: [Product Hunt, 31 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/31)."
+  },
+  {
+   "idx": 2,
+   "title": "skills.sh is Vercel's open directory of agent skills",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "skills.sh is Vercel's open catalogue of reusable skills for AI agents. A skill is installed with one command using npx skills add. The directory gives agents ready-made procedures without custom setup. Launch: [Product Hunt](https://www.producthunt.com/products/vercel). Maker: [skills.sh](https://skills.sh). Source: [Product Hunt, 31 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/31)."
+  },
+  {
+   "idx": 3,
+   "title": "Herodot AI narrates the history of landmarks you photograph",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Herodot AI is an AI travel guide that tells the story of a landmark or artwork from a photo or a map question. It covers history, architecture and local traditions. It is available on iOS and Android. Launch: [Product Hunt](https://www.producthunt.com/products/herodot-ai). Maker: [herodot.ai](https://herodot.ai). Source: [Product Hunt, 31 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/31)."
+  },
+  {
+   "idx": 4,
+   "title": "DestMate wakes Android users before their stop through earphones",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "DestMate is a location-based alarm for Android that wakes you as you near your stop and plays only through earphones. It includes a time failsafe, missed-stop alerts, ETA tracking, QR alarm sharing and offline maps. Launch: [Product Hunt](https://www.producthunt.com/products/destmate-travel-alarm). Maker: [destmate.com](http://destmate.com). Source: [Product Hunt, 31 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/31)."
+  },
+  {
+   "idx": 5,
+   "title": "AI Proctor by Qlay turns a phone into a second exam camera",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "AI Proctor uses a smartphone as a second camera for online exams and interviews. Object-detection AI flags unauthorised devices and suspicious head, hand or body movement in real time. It is pitched to test administrators and hiring teams and lists free options. Launch: [Product Hunt](https://www.producthunt.com/products/ai-proctor-by-qlay-2). Maker: [qlay.ai](https://qlay.ai). Source: [Product Hunt, 31 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/31)."
+  },
+  {
+   "idx": 6,
+   "title": "RUSTWA is an unofficial WhatsApp Web REST API written in Rust",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "RUSTWA is a free, unofficial WhatsApp Web REST API written in Rust that uses headless Chrome to send and receive messages. It supports text and media, webhooks, multi-session QR login and a web dashboard. The maker left out group management, stories and reactions on purpose. Launch: [Product Hunt](https://www.producthunt.com/products/rustwa). Maker: [gitlab.com/buyungb/rustwa](https://gitlab.com/buyungb/rustwa). Source: [Product Hunt, 31 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/31)."
+  },
+  {
+   "idx": 7,
+   "title": "DoppelIQ Atlas tests marketing ideas on simulated consumers",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "DoppelIQ Atlas runs plain-language questions against 100,000 simulated consumer twins built on US demographic and aspiration data. It has a qualitative Twin Chat mode and a quantitative Twin Survey mode to pre-test messaging, pricing and launches in minutes. It is listed as freemium. Launch: [Product Hunt](https://www.producthunt.com/products/doppeliq-atlas). Maker: [doppeliq.ai/](https://doppeliq.ai/). Source: [Product Hunt, 31 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/31)."
+  },
+  {
+   "idx": 8,
+   "title": "PageSpeed.cloud turns PageSpeed reports into action items",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "PageSpeed.cloud is a free AI layer on top of Google PageSpeed Insights that converts technical reports into prioritised, implementation-ready tasks for Core Web Vitals, performance, accessibility and SEO. It added shareable report links at launch. Launch: [Product Hunt](https://www.producthunt.com/products/pagespeed-cloud). Maker: [www.pagespeed.cloud](https://www.pagespeed.cloud). Source: [Product Hunt, 31 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/31)."
+  },
+  {
+   "idx": 9,
+   "title": "Supatrack is a social calorie tracker built around squads",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Supatrack is a nutrition and calorie-tracking app where users join squads, take on challenges and get accountability instead of tracking alone. It also includes nutritionist podcasts. It is free on iOS and Android. Launch: [Product Hunt](https://www.producthunt.com/products/supatrack-2). Maker: [apps.apple.com/gb/app/supatrack-social-nutrition/id6749211003](https://apps.apple.com/gb/app/supatrack-social-nutrition/id6749211003). Source: [Product Hunt, 31 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/31)."
+  }
+ ]
+}

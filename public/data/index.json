@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-29T20:05:49.745Z",
+ "stamp": "2026-12-29T20:34:14.304Z",
  "generated": "2026-12-29",
  "topics": [
   "ai",
@@ -46,7 +46,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "launches"
   ],
   "2026-01-04": [
    "ai",
@@ -57,7 +58,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "review"
   ],
   "2026-01-05": [
    "ai",
@@ -123,7 +125,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "launches"
   ],
   "2026-01-11": [
    "ai",
@@ -134,7 +137,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "review"
   ],
   "2026-01-12": [
    "ai",
@@ -200,7 +204,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "launches"
   ],
   "2026-01-18": [
    "ai",
@@ -211,7 +216,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "review"
   ],
   "2026-01-19": [
    "ai",
@@ -277,7 +283,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "launches"
   ],
   "2026-01-25": [
    "ai",
@@ -288,7 +295,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "review"
   ],
   "2026-01-26": [
    "ai",
@@ -354,7 +362,8 @@
    "crypto",
    "algo",
    "hardware",
-   "ht"
+   "ht",
+   "launches"
   ],
   "2026-02-01": [
    "ai",
@@ -4089,7 +4098,8 @@
    "investments",
    "crypto",
    "algo",
-   "hardware"
+   "hardware",
+   "ht"
   ],
   "2026-12-29": [
    "ai",
@@ -7369,7 +7379,13 @@
   "ht/2026-12-25": "HT project digest — 25 Dec 2026",
   "ht/2026-12-26": "HT project digest — 26 Dec 2026",
   "ht/2026-12-27": "HT project digest — 27 Dec 2026",
+  "ht/2026-12-28": "HT project digest — 28 Dec 2026",
   "ht/2026-12-29": "HT project digest — 29 Dec 2026",
+  "launches/2026-01-03": "Startups and product launches digest — 3 Jan 2026",
+  "launches/2026-01-10": "Startups and product launches digest — 10 Jan 2026",
+  "launches/2026-01-17": "Startups and product launches digest — 17 Jan 2026",
+  "launches/2026-01-24": "Startups and product launches digest — 24 Jan 2026",
+  "launches/2026-01-31": "Startups and product launches digest — 31 Jan 2026",
   "launches/2026-02-07": "Startups and product launches digest — 7 Feb 2026",
   "launches/2026-02-14": "Startups and product launches digest — 14 Feb 2026",
   "launches/2026-02-21": "Startups and product launches digest — 21 Feb 2026",
@@ -7417,6 +7433,10 @@
   "launches/2026-12-12": "Startups and product launches digest — 12 Dec 2026",
   "launches/2026-12-19": "Startups and product launches digest — 19 Dec 2026",
   "launches/2026-12-26": "Startups and product launches digest — 26 Dec 2026",
+  "review/2026-01-04": "Week in review — 4 Jan 2026",
+  "review/2026-01-11": "Week in review — 11 Jan 2026",
+  "review/2026-01-18": "Week in review — 18 Jan 2026",
+  "review/2026-01-25": "Week in review — 25 Jan 2026",
   "review/2026-02-01": "Week in review — 1 Feb 2026",
   "review/2026-02-08": "Week in review — 8 Feb 2026",
   "review/2026-02-15": "Week in review — 15 Feb 2026",

@@ -1,0 +1,99 @@
+{
+ "topic": "launches",
+ "date": "2026-01-24",
+ "title": "Startups and product launches digest — 24 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-24&topic=launches",
+ "source": "/data/launches/2026-01-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Humans in the Loop is a free Slack community for agentic coding",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Humans in the Loop is a free Slack community for people who use AI to build software. Topics include Claude Code, Cursor, MCP servers, AI code review and agentic coding practice. Launch: [Product Hunt](https://www.producthunt.com/products/humans-in-the-loop). Maker: [humansintheloop.tech](https://humansintheloop.tech). Source: [Product Hunt, 24 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/24)."
+  },
+  {
+   "idx": 1,
+   "title": "BrainLoom turns PDF highlights into linked flashcards on the desktop",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "BrainLoom is a local-first learning app that turns PDF highlights into flashcards, with each card linked back to its source text. It also has an infinite canvas and a smart paste tool. Windows version 1.0 shipped first, with a $29 lifetime licence for the first 150 users. Launch: [Product Hunt](https://www.producthunt.com/products/brainloom). Maker: [brainloom.app](https://brainloom.app). Source: [Product Hunt, 24 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/24)."
+  },
+  {
+   "idx": 2,
+   "title": "GetThis turns voice, text or screenshots into structured tasks",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "GetThis takes a voice note, typed text or a screenshot of a chat and converts it into organised tasks. It sorts brain dumps, grocery lists and to-dos into categories. Launch: [Product Hunt](https://www.producthunt.com/products/getthis). Maker: [getthis.day](https://getthis.day). Source: [Product Hunt, 24 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/24)."
+  },
+  {
+   "idx": 3,
+   "title": "Sometimes: A Poem Arrives sends poetry matched to the moment",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Sometimes: A Poem Arrives is an iOS poetry app that chooses a poem based on the time of day, weather and season. It is tagged under art and writing. Launch: [Product Hunt](https://www.producthunt.com/products/sometimes-a-poem-arrives). Maker: [sometimes.deftmag.com](https://sometimes.deftmag.com). Source: [Product Hunt, 24 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/24)."
+  },
+  {
+   "idx": 4,
+   "title": "Youtube Custom Playback adds speeds from 0.25x to 16x",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Youtube Custom Playback is a Chrome extension that adds granular playback speeds from 0.25x to 16x to YouTube's native settings menu. It is aimed at power learners and analysts. Launch: [Product Hunt](https://www.producthunt.com/products/youtube-custom-playback). Maker: [youtube-playback.space](https://youtube-playback.space). Source: [Product Hunt, 24 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/24)."
+  },
+  {
+   "idx": 5,
+   "title": "Meal Planner is a Notion template for food and diet tracking",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Meal Planner is a Notion template, sold through Gumroad, for tracking what you eat and reaching weight or health goals. It tracks calories and meals. Launch: [Product Hunt](https://www.producthunt.com/products/meal-planner-macro-tracker). Maker: [matthewnotion.gumroad.com/l/mealplanner](https://matthewnotion.gumroad.com/l/mealplanner). Source: [Product Hunt, 24 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/24)."
+  },
+  {
+   "idx": 6,
+   "title": "TrendEdge gives retail traders alternative-data scores on stocks",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "TrendEdge offers alternative-data signals such as Reddit sentiment, web traffic and hiring trends with daily AI scores for stocks on major exchanges. It has real-time alerts and a mock trading mode that asks for a written thesis before a trade. It is a research and learning tool rather than an execution platform. Launch: [Product Hunt](https://www.producthunt.com/products/trendedge). Maker: [trendedgeai.com/signup](https://trendedgeai.com/signup). Source: [Product Hunt, 24 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/24)."
+  },
+  {
+   "idx": 7,
+   "title": "Contractso turns contracts into interactive e-signature documents",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "Contractso is an e-signature platform where contracts can include checkboxes and radio groups that collect data during signing. It adds an audit trail, SMS two-factor checks, QR verification and white-labelling. Free options exist. Launch: [Product Hunt](https://www.producthunt.com/products/contractso-2). Maker: [www.contractso.com/](https://www.contractso.com/). Source: [Product Hunt, 24 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/24)."
+  },
+  {
+   "idx": 8,
+   "title": "Whisk Automation generates Google Whisk images in bulk",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Whisk Automation is a Chrome extension for bulk AI image generation with Google Whisk. It is aimed at users who need many images at once. Launch: [Product Hunt](https://www.producthunt.com/products/whisk-automation). Maker: [whiskautomation.com/](https://whiskautomation.com/). Source: [Product Hunt, 24 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/24)."
+  }
+ ]
+}

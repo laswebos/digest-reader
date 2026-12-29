@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-29T20:05:49.745Z",
+ "stamp": "2026-12-29T20:34:14.304Z",
  "generated": "2026-12-29",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,14 +8,14 @@
   "last": "2026-12-29",
   "daily": 363
  },
- "files": 3361,
- "items": 11347,
- "digests": 3361,
+ "files": 3371,
+ "items": 11401,
+ "digests": 3371,
  "sections": 29,
  "categories": [
   {
    "name": "Releases",
-   "count": 1539
+   "count": 1540
   },
   {
    "name": "Business",
@@ -27,15 +27,15 @@
   },
   {
    "name": "Regulation",
-   "count": 794
+   "count": 795
+  },
+  {
+   "name": "Dev tools",
+   "count": 470
   },
   {
    "name": "Institutional",
    "count": 468
-  },
-  {
-   "name": "Dev tools",
-   "count": 463
   },
   {
    "name": "Paper",
@@ -75,15 +75,15 @@
   },
   {
    "name": "Breaking change",
-   "count": 209
+   "count": 213
+  },
+  {
+   "name": "AI",
+   "count": 168
   },
   {
    "name": "Security",
    "count": 162
-  },
-  {
-   "name": "AI",
-   "count": 157
   },
   {
    "name": "Funding",
@@ -126,6 +126,10 @@
    "count": 90
   },
   {
+   "name": "Consumer",
+   "count": 88
+  },
+  {
    "name": "Research",
    "count": 83
   },
@@ -138,12 +142,8 @@
    "count": 71
   },
   {
-   "name": "Consumer",
-   "count": 66
-  },
-  {
    "name": "B2B",
-   "count": 62
+   "count": 66
   },
   {
    "name": "People",
@@ -163,7 +163,7 @@
   },
   {
    "name": "Open source",
-   "count": 41
+   "count": 45
   },
   {
    "name": "Game changer",
@@ -307,21 +307,21 @@
    "id": "ht",
    "label": "HT project",
    "weekly": false,
-   "days": 221,
-   "items": 534,
+   "days": 222,
+   "items": 540,
    "first": "2026-01-03",
    "last": "2026-12-29",
-   "md": 221
+   "md": 222
   },
   {
    "id": "launches",
    "label": "Startups and product launches",
    "weekly": true,
-   "days": 47,
-   "items": 409,
-   "first": "2026-02-07",
+   "days": 52,
+   "items": 457,
+   "first": "2026-01-03",
    "last": "2026-12-26",
-   "md": 47
+   "md": 52
   },
   {
    "id": "review",
@@ -347,12 +347,12 @@
   },
   {
    "date": "2026-01-03",
-   "topics": 9,
-   "items": 2
+   "topics": 10,
+   "items": 12
   },
   {
    "date": "2026-01-04",
-   "topics": 9,
+   "topics": 10,
    "items": 2
   },
   {
@@ -382,12 +382,12 @@
   },
   {
    "date": "2026-01-10",
-   "topics": 9,
-   "items": 6
+   "topics": 10,
+   "items": 15
   },
   {
    "date": "2026-01-11",
-   "topics": 9,
+   "topics": 10,
    "items": 6
   },
   {
@@ -417,12 +417,12 @@
   },
   {
    "date": "2026-01-17",
-   "topics": 9,
-   "items": 3
+   "topics": 10,
+   "items": 13
   },
   {
    "date": "2026-01-18",
-   "topics": 9,
+   "topics": 10,
    "items": 2
   },
   {
@@ -452,12 +452,12 @@
   },
   {
    "date": "2026-01-24",
-   "topics": 9,
-   "items": 3
+   "topics": 10,
+   "items": 12
   },
   {
    "date": "2026-01-25",
-   "topics": 9,
+   "topics": 10,
    "items": 4
   },
   {
@@ -487,8 +487,8 @@
   },
   {
    "date": "2026-01-31",
-   "topics": 9,
-   "items": 8
+   "topics": 10,
+   "items": 18
   },
   {
    "date": "2026-02-01",
@@ -2142,8 +2142,8 @@
   },
   {
    "date": "2026-12-28",
-   "topics": 8,
-   "items": 71
+   "topics": 9,
+   "items": 77
   },
   {
    "date": "2026-12-29",

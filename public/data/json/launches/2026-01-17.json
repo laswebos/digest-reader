@@ -1,0 +1,109 @@
+{
+ "topic": "launches",
+ "date": "2026-01-17",
+ "title": "Startups and product launches digest — 17 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-17&topic=launches",
+ "source": "/data/launches/2026-01-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Sled runs a coding agent from your phone with voice",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Sled is a voice interface that connects a phone to a coding agent running on your own machine over Tailscale, so code never leaves your computer. You speak, the agent works and the result is read back. It works with Claude Code, OpenAI Codex and Gemini CLI, and it is free and open source. Launch: [Product Hunt](https://www.producthunt.com/products/sled-voice-interface-for-claude-code). Maker: [sled.layercode.com/](https://sled.layercode.com/). Source: [Product Hunt, 17 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/17)."
+  },
+  {
+   "idx": 1,
+   "title": "Dewdrop resurfaces forgotten bookmarks as daily emails",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Dewdrop connects to a Raindrop.io account, picks forgotten bookmarks at random and emails a short digest each day. It is fully automated and free to use. Launch: [Product Hunt](https://www.producthunt.com/products/dewdrop-2). Maker: [dewdropapp.com/](https://dewdropapp.com/). Source: [Product Hunt, 17 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/17)."
+  },
+  {
+   "idx": 2,
+   "title": "Chessmaster AI is an Android chess coach with 70 levels",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Chessmaster AI is an Android chess app with an adaptive AI opponent across 70 progressive levels and personalised coaching. It requires payment, and the maker says a web version is in progress. Launch: [Product Hunt](https://www.producthunt.com/products/chessmaster-ai). Maker: [play.google.com/store/apps/details?id=chess.shuvo.app](https://play.google.com/store/apps/details?id=chess.shuvo.app). Source: [Product Hunt, 17 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/17)."
+  },
+  {
+   "idx": 3,
+   "title": "StealthHound blocks browser fingerprinting in Chrome",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "StealthHound is a Chrome extension that detects and blocks browser fingerprinting and silent tracking without cookies or logins. It shows low, medium or high risk signals, gives live alerts and blocks threats automatically. It runs fully on the local machine with no data collection. Launch: [Product Hunt](https://www.producthunt.com/products/stealthhound). Maker: [stealthhound.netlify.app/](https://stealthhound.netlify.app/). Source: [Product Hunt, 17 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/17)."
+  },
+  {
+   "idx": 4,
+   "title": "LinkNotch turns the MacBook notch into a bookmark drawer",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "LinkNotch is a native macOS utility that turns the MacBook notch into a link drawer opened by hover or click. It groups links into sections such as Work and General so you can jump to frequent URLs from any app. Launch: [Product Hunt](https://www.producthunt.com/products/linknotch-link-drawer-for-your-macbook). Maker: [trylinknotch.com/](https://trylinknotch.com/). Source: [Product Hunt, 17 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/17)."
+  },
+  {
+   "idx": 5,
+   "title": "Colloqio runs AI chat models entirely on the device",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Colloqio is an AI chat app that runs lightweight language models on the device with no cloud, no API calls and no subscription. It works offline. The launch listed the app as coming soon to iOS, with an optional premium tier. Launch: [Product Hunt](https://www.producthunt.com/products/colloqio-offline-ai-chat-app). Maker: [colloqio.app/](https://colloqio.app/). Source: [Product Hunt, 17 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/17)."
+  },
+  {
+   "idx": 6,
+   "title": "KanjiLens translates and teaches Japanese manga in the browser",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "KanjiLens is a Chrome extension that scans manga panels and overlays translations, readings, meanings and furigana in place. It also offers one-click image translation, hover kanji tooltips, custom mnemonics and a flashcard deck. Paid plans are listed on its site. Launch: [Product Hunt](https://www.producthunt.com/products/kanjilens). Maker: [chromewebstore.google.com/detail/kanji-lens/ckjjddnhcmemdhdhbephoegfdjklhhld](https://chromewebstore.google.com/detail/kanji-lens/ckjjddnhcmemdhdhbephoegfdjklhhld). Source: [Product Hunt, 17 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/17)."
+  },
+  {
+   "idx": 7,
+   "title": "Enote is a fast desktop notes app for macOS",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Enote is a macOS notes app built around speed, with global shortcuts for new notes, image notes by drag and drop and a floating always-on-top window. It supports Markdown and has free and paid options. It is macOS only for now. Launch: [Product Hunt](https://www.producthunt.com/products/enote). Maker: [apps.apple.com/us/app/enote-easy-sticky-notes/id6753107770](https://apps.apple.com/us/app/enote-easy-sticky-notes/id6753107770). Source: [Product Hunt, 17 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/17)."
+  },
+  {
+   "idx": 8,
+   "title": "SuperFam combines family documents, money and location in one app",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "SuperFam is a privacy-first family app for iOS and Android with document and password sharing, shared budgets and bills, and location sharing with arrival alerts. It uses end-to-end encryption and on-device storage. The launch expanded it from an India beta to 20 countries. Launch: [Product Hunt](https://www.producthunt.com/products/superfam-2). Maker: [www.superfam.app/](https://www.superfam.app/). Source: [Product Hunt, 17 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/17)."
+  },
+  {
+   "idx": 9,
+   "title": "LiFE RPG 2.0 turns self-improvement into a role-playing game",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "LiFE RPG 2.0 is a relaunch of the gamified productivity system that turns goals into quests and levels. It is built around templates and has region-based pricing. Launch: [Product Hunt](https://www.producthunt.com/products/life-rpg). Maker: [www.liferpg.site/](https://www.liferpg.site/). Source: [Product Hunt, 17 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/17)."
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "topic": "launches",
+ "date": "2026-01-10",
+ "title": "Startups and product launches digest — 10 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-10&topic=launches",
+ "source": "/data/launches/2026-01-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Settle It creates a one-line poll to settle small decisions",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Settle It is a poll tool where you type a question, share a link and watch votes arrive. It is built for everyday choices such as where to eat or when to meet, with no account and no setup. Launch: [Product Hunt](https://www.producthunt.com/products/settle-it). Maker: [settleit.now/](https://settleit.now/). Source: [Product Hunt, 10 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/10)."
+  },
+  {
+   "idx": 1,
+   "title": "Burner Note sends self-destructing notes with zero knowledge",
+   "section": "",
+   "cat": "Open source",
+   "cats": [
+    "Open source"
+   ],
+   "text": "Burner Note is a free, ad-free, open-source service for secure text notes that are erased after they are read. It uses AES-256-CBC encryption signed with a message authentication code. Launch: [Product Hunt](https://www.producthunt.com/products/burner-note). Maker: [burnernote.com](https://burnernote.com). Source: [Product Hunt, 10 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/10)."
+  },
+  {
+   "idx": 2,
+   "title": "Pane is an AI agent that edits cells directly in a spreadsheet grid",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Pane is an agentic spreadsheet where the AI changes cells and formulas in the grid itself. The launch claims human-level precision for edits. Launch: [Product Hunt](https://www.producthunt.com/products/pane). Maker: [paneapp.com](https://paneapp.com). Source: [Product Hunt, 10 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/10)."
+  },
+  {
+   "idx": 3,
+   "title": "Warbl writes replies on X from a browser extension",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Warbl is an AI Chrome extension that generates replies on X in one click. It uses personalised voice profiles, web search and image analysis to shape the replies. Launch: [Product Hunt](https://www.producthunt.com/products/warbl-engage-faster-on-x). Maker: [warbl.tw](https://warbl.tw). Source: [Product Hunt, 10 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/10)."
+  },
+  {
+   "idx": 4,
+   "title": "HtmlDrag gives any HTML page a freeform visual canvas",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "HtmlDrag lets you upload HTML, paste code or clone a public page, then edit text, images, tables and layouts directly on a freeform canvas. Selected elements can be refined with AI while the surrounding structure stays intact. It exports standalone HTML and shareable preview links. Launch: [Product Hunt](https://www.producthunt.com/products/htmldrag). Maker: [htmldrag.com](https://htmldrag.com). Source: [Product Hunt, 10 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/10)."
+  },
+  {
+   "idx": 5,
+   "title": "VPN Peek checks from the menu bar that a VPN is working",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "VPN Peek is a macOS menu-bar app that monitors VPN status and detects DNS and IPv6 leaks. It notifies you when the VPN drops or traffic leaks. It works with any VPN provider and is free with an optional one-time Pro unlock. Launch: [Product Hunt](https://www.producthunt.com/products/vpn-peek). Maker: [apps.apple.com/us/app/vpn-peek/id6757384027](https://apps.apple.com/us/app/vpn-peek/id6757384027). Source: [Product Hunt, 10 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/10)."
+  },
+  {
+   "idx": 6,
+   "title": "Tangle is an intention-setting app from the founders of Twitter and Pinterest",
+   "section": "",
+   "cat": "Consumer",
+   "cats": [
+    "Consumer"
+   ],
+   "text": "Tangle is a social intention app from West Co., founded by Biz Stone and Evan Sharp. Users set daily intentions, reflect and share progress with an inner circle. It is free on iPhone and Android and limited to adults. Launch: [Product Hunt](https://www.producthunt.com/products/tangle-4). Maker: [tangle.com](https://tangle.com). Source: [Product Hunt, 10 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/10)."
+  },
+  {
+   "idx": 7,
+   "title": "JusBook Scheduler books meetings through a shared availability link",
+   "section": "",
+   "cat": "B2B",
+   "cats": [
+    "B2B"
+   ],
+   "text": "JusBook Scheduler lets you set availability and share a smart booking link so others can book without back-and-forth. It supports workflows, dependencies and team use cases. Launch: [Product Hunt](https://www.producthunt.com/products/jusbook). Maker: [schedule.jusbook.com](https://schedule.jusbook.com). Source: [Product Hunt, 10 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/10)."
+  },
+  {
+   "idx": 8,
+   "title": "AI Thumbnail recreates a YouTube thumbnail layout with your text",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "AI Thumbnail lets you upload a thumbnail you like, then analyses its layout, hierarchy and text placement and rebuilds it with your headline and optional face. It produces two variations per generation for A/B testing. It is a paid tool. Launch: [Product Hunt](https://www.producthunt.com/products/ai-thumbnail). Maker: [aithumbnail.gg](https://aithumbnail.gg). Source: [Product Hunt, 10 Jan](https://www.producthunt.com/leaderboard/daily/2026/1/10)."
+  }
+ ]
+}
