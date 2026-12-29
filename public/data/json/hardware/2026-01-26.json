@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-01-26",
+ "title": "My hardware digest — 26 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-26&topic=hardware",
+ "source": "/data/hardware/2026-01-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > KeeneticOS 5.0.4 reaches the main channel for the KN-1011 and KN-3710",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The release-notes pages for both the Hero KN-1011 and the Sprinter KN-3710 date 5.0.4 to 26 January and mark 5.0 as the stable channel. The cumulative notes add an eSIM management page, a source-address option for iperf3, VRRP v2 and v3 through the CLI and per-segment IPv6 switches. They also add a redesigned Internet card and a DNS-based routes tab. Source: [Keenetic Support, 26 Jan](https://support.keenetic.com/hero/kn-1011/en/100116-os-5-0.html)."
+  }
+ ]
+}

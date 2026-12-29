@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-01-28",
+ "title": "Algo trading digest — 28 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-28&topic=algo",
+ "source": "/data/algo/2026-01-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > ICE launches Reddit signals and sentiment for systematic strategies",
+   "section": "Quant",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "ICE said the service turns anonymised, aggregated real-time Reddit streams into real-time and historical sentiment scores plus a daily company graph. It is delivered through the ICE Consolidated Feed. The product aims to shorten the lag before social signals reach institutional strategies. Source: [Business Wire, 28 Jan](https://www.businesswire.com/news/home/20260128760263/en/Intercontinental-Exchange-Launches-Reddit-Signals-and-Sentiment-Tool-Providing-Actionable-Market-Indicators-for-Investors)."
+  }
+ ]
+}

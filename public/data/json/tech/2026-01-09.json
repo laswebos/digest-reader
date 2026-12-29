@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-01-09",
+ "title": "Tech news digest — 9 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-09&topic=tech",
+ "source": "/data/tech/2026-01-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI and SoftBank put $1 billion into SB Energy for Stargate",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI and SoftBank Group each invested $500 million in SoftBank-owned SB Energy, which will build and run OpenAI's 1.2-gigawatt site in Milam County, Texas. SB Energy also secured $800 million in preferred equity from Ares. Source: [OpenAI, 9 Jan](https://openai.com/index/stargate-sb-energy-partnership)."
+  },
+  {
+   "idx": 1,
+   "title": "SK hynix shows a 16-layer HBM4 stack at CES",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "SK hynix displayed a 16-layer HBM4 stack with 48GB at CES, built on its 12-layer 36GB part that reached 11.7 Gbps per pin. TrendForce said Nvidia is the only HBM4 client for Rubin so far, and that higher per-pin speed targets pushed HBM4 mass production to no earlier than the end of the first quarter. Source: [TrendForce, 9 Jan](https://www.trendforce.com/news/2026/01/09/news-nvidia-demand-fuels-hbm4-race-12-layer-ramps-16-layer-push-by-sk-hynix-samsung-and-micron)."
+  }
+ ]
+}

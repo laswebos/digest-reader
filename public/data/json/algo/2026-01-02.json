@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-01-02",
+ "title": "Algo trading digest — 2 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-02&topic=algo",
+ "source": "/data/algo/2026-01-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > One-second subslots raise CEX-DEX arbitrage activity on Ethereum",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The paper models an arbitrageur whose DEX transaction may fail to land, so execution risk becomes part of the decision. Simulations calibrated on Binance and Uniswap v3 data from July to September 2025 show that one-second subslots raise arbitrage transaction counts by 535% and volume by 203% against a 12-second slot baseline. Lower outcome variance improves risk-adjusted returns. Source: [arXiv, 2 Jan](https://arxiv.org/abs/2601.00738)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > LLM agents for cardinality-constrained efficient frontiers",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "An agentic framework automates heuristic development and workflow steps for the cardinality-constrained mean-variance portfolio problem. On benchmark problems it matches state-of-the-art algorithms with acceptable worst-case loss. The aim is to cut the manual heuristic work behind efficient-frontier construction. Source: [arXiv, 2 Jan](https://arxiv.org/abs/2601.00770)."
+  }
+ ]
+}

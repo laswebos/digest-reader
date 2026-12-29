@@ -1,0 +1,29 @@
+{
+ "topic": "hardware",
+ "date": "2026-01-29",
+ "title": "My hardware digest — 29 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-29&topic=hardware",
+ "source": "/data/hardware/2026-01-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 8 > New XDA thread asks about unlocking the Echo Show 8 2nd gen and gets a no",
+   "section": "Echo Show 8",
+   "cat": "Unlock",
+   "cats": [
+    "Unlock"
+   ],
+   "text": "A new thread titled Amazon Echo show 8 2nd opened on 29 January asking whether a bootloader unlock, TWRP or root exists for the Echo Show 8 Gen 2. The first reply on 31 January was simply that as of right now, no. Later posts in the thread examine athena's MT8183 USB IDs and preloader. Source: [XDA Forums, 29 Jan](https://xdaforums.com/t/amazon-echo-show-8-2nd.4777173/post-90466423)."
+  },
+  {
+   "idx": 1,
+   "title": "Xpenology > Tinycore Redpill adds DS716 and DS216 models and fixes a product version duplicate",
+   "section": "Xpenology",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Commits on 29 January added support for the DS716 and DS216 models in the model menu and added new models to models.json. Another commit fixed a duplicate entry for product version 7.2 and added 7.3. The work led into the v1.2.7.1 release. Source: [GitHub, 29 Jan](https://github.com/PeterSuh-Q3/tinycore-redpill/commit/cf626240fad6)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-01-12",
+ "title": "Tech news digest — 12 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-12&topic=tech",
+ "source": "/data/tech/2026-01-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Apple and Google confirm a multi-year deal to build Apple's next models on Gemini",
+   "section": "",
+   "cat": "Game changer",
+   "cats": [
+    "Game changer"
+   ],
+   "text": "In a joint statement, Apple and Google said the next generation of Apple Foundation Models will be based on Google's Gemini models and cloud technology. The deal covers future Apple Intelligence features, including a more personalized Siri due this year, and the companies did not disclose the terms. Source: [Google, 12 Jan](https://blog.google/company-news/inside-google/company-announcements/joint-statement-google-apple)."
+  },
+  {
+   "idx": 1,
+   "title": "Italy cuts Amazon's record antitrust fine to €752.4 million",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Italy's antitrust authority reduced the fine on Amazon to €752.4 million, about $878.2 million, from the original €1.128 billion. The penalty came from Amazon's logistics and marketplace conduct. Source: [Reuters, 12 Jan](https://www.reuters.com/world/italy-antitrust-cuts-amazon-record-fine-8782-million-2026-01-12)."
+  },
+  {
+   "idx": 2,
+   "title": "Malicious npm packages pose as n8n community nodes",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Researchers found malicious npm packages disguised as n8n community nodes, such as fake Google Ads connectors, that stole OAuth tokens and API keys from enterprise workflows. The packages formed a supply-chain attack on the automation platform. Source: [CSO Online, 12 Jan](https://www.csoonline.com/article/4115417/malicious-npm-packages-target-n8n-automation-platform-in-a-supply-chain-attack.html)."
+  }
+ ]
+}

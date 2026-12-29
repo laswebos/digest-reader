@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-01-17",
+ "title": "AI coding digest — 17 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-17&topic=ai",
+ "source": "/data/ai/2026-01-17.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.11 and 2.1.12 fix MCP connection and message rendering bugs",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.11 fixed excessive MCP connection requests for HTTP and SSE transports. The next release, 2.1.12, fixed a message rendering bug. Source: [GitHub, 17 Jan](https://github.com/anthropics/claude-code/releases/tag/v2.1.12)."
+  }
+ ]
+}

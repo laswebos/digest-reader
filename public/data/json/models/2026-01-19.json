@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-01-19",
+ "title": "AI models and offers digest — 19 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-19&topic=models",
+ "source": "/data/models/2026-01-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Z.ai releases GLM-4.7-Flash as an open, free model",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Z.ai released GLM-4.7-Flash, a 30B total and 3B active hybrid-thinking mixture-of-experts model under the MIT license with a 200K context. It replaces GLM-4.5-Flash on BigModel.cn and is free to call, and the model card reports 59.2 on SWE-bench Verified and 91.6 on AIME 25. Source: [Z.ai, 19 Jan](https://www.zhipuai.cn/zh/news/148)."
+  },
+  {
+   "idx": 1,
+   "title": "World > GLM-4.7-FlashX priced at $0.07 input and $0.40 output per million tokens",
+   "section": "World",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "Z.ai listed the paid GLM-4.7-FlashX variant at $0.07 per million input tokens and $0.40 per million output tokens, with cached input at $0.01. Cache storage is free for a limited time. Source: [Z.ai, 19 Jan](https://docs.z.ai/guides/overview/pricing)."
+  }
+ ]
+}

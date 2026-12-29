@@ -1,0 +1,69 @@
+{
+ "topic": "finance",
+ "date": "2026-01-20",
+ "title": "Finance digest — 20 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-20&topic=finance",
+ "source": "/data/finance/2026-01-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Wall Street posts its worst day in three months on the Greenland tariff shock",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The S&P 500 fell 2.06% to 6,796.86, the Dow 1.76% and the Nasdaq 2.39%, the biggest drops since 10 October, as the tariff threat revived the sell-America trade. The 10-year Treasury yield spiked to 4.299%, its highest since 3 September. Gold and silver reached record highs. Source: [Reuters, 20 Jan](https://www.reuters.com/business/sp-nasdaq-futures-slide-one-month-lows-greenland-concerns-2026-01-20)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Japan's 40-year yield tops 4% for the first time as Takaichi calls a snap election",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "After Prime Minister Sanae Takaichi called an 8 February election and pledged a consumption tax cut, a weak 20-year auction triggered a selloff in Japanese government bonds. The 40-year yield rose above 4% for the first time, and the 10-year yield jumped to a 27-year high of 2.38%. The move fed into weakness in global government bonds. Source: [Reuters, 20 Jan](https://www.reuters.com/world/asia-pacific/buyers-flee-japanese-debt-takaichi-hits-ground-spending-2026-01-20)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Netflix beats on the holiday quarter and crosses 325 million paid memberships",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Netflix reported Q4 revenue of $12.051 billion, up 17.6%, net income of $2.42 billion and diluted EPS of $0.56. Operating income rose 30% to $2.96 billion, and 2025 ad revenue more than doubled to over $1.5 billion. Shares fell about 4% after hours as the Warner Bros bidding war overshadowed the results. Source: [Netflix via SEC, 20 Jan](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000033/ex991_q425.htm)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Netflix switches to an all-cash $27.75 per share bid for Warner Bros",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Netflix amended its December agreement to pay $27.75 per WBD share entirely in cash, replacing a mix of cash and Netflix stock. The deal still values the studio and HBO Max business at about $72 billion in equity and $82.7 billion in enterprise value. The WBD board unanimously backed the revised offer, which aims to shut out Paramount's hostile bid. Source: [Reuters, 20 Jan](https://www.reuters.com/business/finance/netflix-submits-amended-all-cash-offer-warner-bros-wins-board-support-2026-01-20)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Bank of England publishes final Basel 3.1 rules for January 2027",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Prudential Regulation Authority issued Policy Statement PS1/26 with the final Basel 3.1 implementation rules, plus related statements on Pillar 2A and the small domestic deposit taker regime. The rules take effect on 1 January 2027. The internal-model approach for market risk is deferred to 1 January 2028. Source: [Bank of England, 20 Jan](https://www.bankofengland.co.uk/prudential-regulation/publication/2026/january/implementation-of-the-basel-3-1-final-rules-policy-statement)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > QIA and Goldman Sachs sign an MoU targeting $25 billion of investment",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Qatar Investment Authority will target a combined $25 billion of commitments to Goldman Sachs Asset Management funds and co-investment opportunities. QIA will act as an anchor investor across private-market strategies and direct investments. The agreement also covers cooperation on M&A and Qatar's capital markets. Source: [Goldman Sachs, 20 Jan](https://www.goldmansachs.com/pressroom/press-releases/2026/qatar-investment-authority-and-goldman-sachs-sign-mou)."
+  }
+ ]
+}

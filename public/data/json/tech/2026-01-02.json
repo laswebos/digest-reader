@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-01-02",
+ "title": "Tech news digest — 2 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-02&topic=tech",
+ "source": "/data/tech/2026-01-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Sedgwick confirms a cyber incident at its government-services unit",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Claims administrator Sedgwick confirmed a cyber incident at Sedgwick Government Solutions. The TridentLocker gang claimed the attack on New Year's Eve and said it took 3.4 GB of data from an isolated file-transfer system. Source: [The Record, 2 Jan](https://therecord.media/sedgwick-cyber-incident-ransomware)."
+  },
+  {
+   "idx": 1,
+   "title": "Covenant Health breach grows to 478,188 patients",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Covenant Health in Andover, Massachusetts, raised its 2025 breach count from 7,864 to 478,188 people, including 284,529 in Maine. The Qilin gang had claimed 852 GB of files, and notification letters went out on 31 December. Source: [The Record, 2 Jan](https://therecord.media/covenant-health-breach-qilin)."
+  },
+  {
+   "idx": 2,
+   "title": "More than 10,000 Fortinet firewalls still open to 2FA bypass attacks",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Fortinet warned of renewed attacks that abuse a 2020 flaw, CVE-2020-12812, which lets an attacker bypass two-factor authentication by changing the case of a username on some configurations. Shadowserver tracked more than 10,000 unpatched firewalls online, over 1,300 of them in the United States. Source: [BleepingComputer, 2 Jan](https://www.bleepingcomputer.com/news/security/over-10-000-fortinet-firewalls-exposed-to-ongoing-2fa-bypass-attacks)."
+  }
+ ]
+}

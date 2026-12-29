@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-01-21",
+ "title": "Tech news digest — 21 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-21&topic=tech",
+ "source": "/data/tech/2026-01-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Cisco patches an exploited RCE zero-day in Unified Communications",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Cisco fixed a remote code execution flaw, CVE-2026-20045, in Unified CM, Unified CM SME, Unity Connection and Webex Calling Dedicated Instance. Cisco PSIRT confirmed exploitation attempts, and CISA added the flaw to its known exploited vulnerabilities list with an 11 February deadline. Source: [BleepingComputer, 21 Jan](https://www.bleepingcomputer.com/news/security/cisco-fixes-unified-communications-rce-zero-day-exploited-in-attacks)."
+  },
+  {
+   "idx": 1,
+   "title": "72.7 million Under Armour accounts leak after ransomware theft",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Have I Been Pwned listed 72.7 million Under Armour accounts that appeared on a cybercrime forum on 18 January, from a November 2025 intrusion claimed by the Everest gang. The records include names, emails, birthdates and purchase details, and Under Armour said it found no evidence that UA.com or payment systems were affected. Source: [The Register, 21 Jan](https://www.theregister.com/2026/01/21/under_armour_everest)."
+  },
+  {
+   "idx": 2,
+   "title": "A backdoor in LA-Studio Element Kit for Elementor affects 20,000 sites",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Wordfence reported a backdoor in the LA-Studio Element Kit for Elementor plugin that let unauthenticated attackers create administrator users through the lakit_bkrole parameter. The vendor patched the flaw in version 1.6.0 on 14 January. Source: [Wordfence, 21 Jan](https://www.wordfence.com/blog/2026/01/20000-wordpress-sites-affected-by-backdoor-vulnerability-in-la-studio-element-kit-for-elementor-wordpress-plugin)."
+  }
+ ]
+}

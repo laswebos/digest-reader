@@ -1,0 +1,69 @@
+{
+ "topic": "hardware",
+ "date": "2026-12-29",
+ "title": "My hardware digest — 29 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-29&topic=hardware",
+ "source": "/data/hardware/2026-12-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic issues fixes for a MediaTek Wi-Fi hole, but only in Preview",
+   "section": "",
+   "cat": "Fix",
+   "cats": [
+    "Fix"
+   ],
+   "text": "Keenetic advisory KEN-PSA-2026-WD01 covers flaws in the MediaTek Wi-Fi driver, one of them high with CVE-2026-79062, plus CVE-2025-20674. Someone within radio range of the network can disrupt it or get network access. The fix is in KeeneticOS 5.2.3, in the Preview channel only; the 4.3 Long Term Support update is not out yet. Source: [Keenetic security advisory, 23 Dec](https://keenetic.com.tr/en/security)."
+  },
+  {
+   "idx": 1,
+   "title": "TECHO5 adds a Linux 6.18 kernel to first-generation Echo Shows",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "TECHO5, open firmware that replaces Fire OS with Alpine Linux and Home Assistant, puts out v1.6.90. It lets a first-generation Echo Show 8 move to its own Linux 6.18 kernel and back again, and v1.6.88 on 25 December did the same for the first-generation Echo Show 5. The older 4.9 system stays as fallback. Source: [Nedved Tech, 28 Dec](https://www.nedvedtech.com/post/2026/12/28/techo5-echo-show-home-assistant-alpine-linux)."
+  },
+  {
+   "idx": 2,
+   "title": "ARC loader reaches 5.0.17",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The ARC loader for Xpenology, the DSM 7.x boot image, is at 5.0.17 with addons dated 26.12.25, modules 26.12.22 and patches 26.05.30. The build is dated 25 December and comes as img, ova, vhdx and vmdk images. Source: [GitHub, 25 Dec](https://github.com/AuxXxilium/arc/releases/tag/5.0.17)."
+  },
+  {
+   "idx": 3,
+   "title": "OpenStation 2.0.46 adds the stock Yandex echo control",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenStation v2.0.46, for the first Yandex Station, can load the stock Yandex VQE echo control from the device itself, changes the AEC3 pre-gain to +10 dB, fixes Marketplace API 23 and balances the assistant volume. Most of it is off by default and set in the web panel. Source: [GitHub, 27 Dec](https://github.com/Olegu621/OPENSTATION/releases/tag/v2.0.46)."
+  },
+  {
+   "idx": 4,
+   "title": "keenetic-mcp 0.6.0 adds KeenDNS and fixes a lost-config bug",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The Keenetic MCP server v0.6.0 works over a KeenDNS name with an HTTPS certificate check, and fixes an init bug that could lose saved routers. KeenDNS needs KeeneticOS 5.2 or newer. Source: [GitHub, 28 Dec](https://github.com/salatmaster/keenetic-mcp/releases/tag/v0.6.0)."
+  },
+  {
+   "idx": 5,
+   "title": "keenetic-xray-go runs again on 128 MB routers",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "keenetic-xray-go v0.32.137 fixes a crash on routers with 128 MB of RAM. The release ships an unpacked IPK for those models, and install.sh picks the right file. Source: [GitHub, 27 Dec](https://github.com/kuzzrus/keenetic-xray-go/releases/tag/v0.32.137)."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-01-09",
+ "title": "AI coding digest — 9 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-09&topic=ai",
+ "source": "/data/ai/2026-01-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic blocks third-party harnesses from using Claude subscriptions",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Anthropic tightened its safeguards so third-party tools can no longer use Claude subscriptions by posing as Claude Code, and said this use violates its terms of service. Some accounts were banned by mistake in the rollout, and Claude Code team member Thariq Shihipar said Anthropic lifted the bans it knew about. Source: [VentureBeat, 9 Jan](https://venturebeat.com/technology/anthropic-cracks-down-on-unauthorized-claude-usage-by-third-party-harnesses)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenCode 1.1.10 turns off its local server unless a user opts in",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenCode 1.1.10 turned off its local server unless a user explicitly opts in. Earlier versions started the server on every run, and a researcher later showed that this let a website run code on the machine (CVE-2026-22812). Source: [GitHub, 9 Jan](https://github.com/anomalyco/opencode/releases/tag/v1.1.10)."
+  },
+  {
+   "idx": 2,
+   "title": "Cline 3.48.0 adds a Skills system",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cline 3.48.0 added a Skills system for reusable, on-demand agent instructions. It also added web search tooling to the Cline provider and zai-glm-4.7 to the Cerebras model list. Source: [GitHub, 9 Jan](https://github.com/cline/cline/releases/tag/v3.48.0)."
+  },
+  {
+   "idx": 3,
+   "title": "Claude Code 2.1.2 fixes a bash command injection flaw",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.2 added Windows Package Manager install detection, clickable file links in tool output and a Shift+Tab shortcut in plan mode for auto-accept edits. It also fixed a command injection vulnerability in bash command processing, where malformed input could run arbitrary commands. Source: [GitHub, 9 Jan](https://github.com/anthropics/claude-code/releases/tag/v2.1.2)."
+  }
+ ]
+}

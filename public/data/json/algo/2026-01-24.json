@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-01-24",
+ "title": "Algo trading digest — 24 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-24&topic=algo",
+ "source": "/data/algo/2026-01-24.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Learning optimal liquidation with closing auctions",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The paper studies liquidation where continuous trading is followed by a closing auction, using a projected clearing-price signal to link the phases. It compares DQN with projected DDPG, TD3 and SAC on rough-Heston and historical price paths. All learners beat Avellaneda-Stoikov and TWAP references, and auction access helps. Source: [arXiv, 24 Jan](https://arxiv.org/abs/2601.17247)."
+  }
+ ]
+}

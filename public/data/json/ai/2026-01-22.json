@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-01-22",
+ "title": "AI coding digest — 22 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-22&topic=ai",
+ "source": "/data/ai/2026-01-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Cursor 2.4 adds subagents, Agent Skills and image generation",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cursor 2.4 added subagents that run in parallel with their own context, custom prompts, tool access and models, plus support for Agent Skills in the editor and CLI. The release also added image generation from the agent and clarification questions that the agent can ask without blocking. Source: [Cursor, 22 Jan](https://cursor.com/changelog/2-4)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.16 adds a task management system with dependencies",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.16 added a new task management system with dependency tracking. It also added native plugin management in the VS Code extension and let OAuth users browse and resume remote Claude sessions from the Sessions dialog. Source: [GitHub, 22 Jan](https://github.com/anthropics/claude-code/releases/tag/v2.1.16)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "algo",
+ "date": "2026-01-12",
+ "title": "Algo trading digest — 12 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-12&topic=algo",
+ "source": "/data/algo/2026-01-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Energy-based models for non-convex index tracking",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The paper recasts cardinality-constrained index tracking as inference on an Ising Hamiltonian and samples portfolios with GPU block Gibbs sampling. On a 100-stock S&P 500 universe from 2023 to 2025 it posted 4.31% annual tracking error against 5.66% to 6.30% for baselines. Total return was 128.63% against 79.61% for the index. Source: [arXiv, 12 Jan](https://arxiv.org/abs/2601.07792)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > Feature engineering beats deep learning in investor flow prediction",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The paper tests ICA, wavelet coherence and attention-LSTM on 2.79 million observations across 2,439 Korean equities from 2020 to 2024. A simple linear model on normalised flows reached a Sharpe of 1.30 and 272.6% cumulative return. The full pipeline yielded a Sharpe of 0.07 and a loss of 5.1%. Source: [arXiv, 12 Jan](https://arxiv.org/abs/2601.07131)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > CFTC replaces its technology advisory committee with an innovation committee",
+   "section": "Quant",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Chairman Michael Selig launched the Innovation Advisory Committee to advise on AI, blockchain and cloud computing in derivatives markets. Participants of the CEO Innovation Council are expected as charter members. Nominations close on 31 January 2026. Source: [CFTC, 12 Jan](https://www.cftc.gov/PressRoom/PressReleases/9167-26)."
+  }
+ ]
+}

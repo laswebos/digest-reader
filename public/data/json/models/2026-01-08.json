@@ -1,0 +1,49 @@
+{
+ "topic": "models",
+ "date": "2026-01-08",
+ "title": "AI models and offers digest — 8 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-08&topic=models",
+ "source": "/data/models/2026-01-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > AI21 releases Jamba2 under Apache 2.0",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "AI21 released Jamba2, a second-generation open-weight hybrid model family under Apache 2.0. It includes a 3B dense model for devices and a Mini mixture-of-experts model with 52B total and 12B active parameters, with a 256K-token context. Source: [AI21, 8 Jan](https://www.ai21.com/blog/introducing-jamba2/)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Amp makes its agent free with $10 a day in ad-funded credits",
+   "section": "World",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Amp gave every user a daily $10 credit grant, about $300 a month, for its smart and rush agent modes without a payment method. The credits are funded by ads, and users can opt out of the free credits. Source: [Amp, 8 Jan](https://ampcode.com/news/amp-free-frontier)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Google makes Gmail AI features free for personal accounts",
+   "section": "World",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Google moved Help Me Write, AI summaries and personalized Suggested Replies out of the paid tier for personal Gmail accounts. The features are available on web, Android and iOS. Source: [9to5Google, 8 Jan](https://9to5google.com/2026/01/08/gmail-ai-free-features)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > PeerJ study tests LLMs on Arabic grammar correction",
+   "section": "MENA",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A PeerJ Computer Science study benchmarked large language models on Arabic grammatical error correction. Fine-tuned GPT-4o led at 78% BLEU, while few-shot ALLaM and fine-tuned Llama each scored 74%. Source: [PeerJ, 8 Jan](https://peerj.com/articles/cs-3486)."
+  }
+ ]
+}

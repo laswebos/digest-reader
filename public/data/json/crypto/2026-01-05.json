@@ -1,0 +1,69 @@
+{
+ "topic": "crypto",
+ "date": "2026-01-05",
+ "title": "Crypto digest — 5 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-05&topic=crypto",
+ "source": "/data/crypto/2026-01-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Ledger customer data exposed through payment processor Global-e",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Ledger customers were notified that names, contact details and order information such as products and prices were improperly accessed in a breach at third-party merchant Global-e. The number of affected customers was not disclosed. Ledger said its own network, wallets, passwords and recovery phrases were not affected. Source: [CoinDesk, 5 Jan](https://www.coindesk.com/markets/2026/01/05/crypto-wallet-firm-ledger-faces-data-breach-through-global-e-partner)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Kontigo loses about $341,000 in a two-stage authentication bypass",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Kontigo disclosed a 5 January attack that hit 1,005 users and drained 340,905 USDT. A follow-on attack on 8 January took 56,913 USDC from 258 of the same wallets. The attacker reused wallet session tokens from embedded-wallet provider Thirdweb captured in the first breach. Source: [Kontigo, 5 Jan](https://www.kontigo.com/en/article/security-incident-postmortem-unauthorized-account-access)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Grayscale's ETHE becomes the first US ether fund to pay out staking rewards",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Grayscale's Ethereum Staking ETF paid out $9,397,326, or $0.083178 per share, from staking rewards earned between 6 October and 31 December 2025. The fund also changed its name to Grayscale Ethereum Staking ETF. Source: [Grayscale via SEC, 5 Jan](https://www.sec.gov/Archives/edgar/data/1725210/000119312526002696/staking_distribution_pr_.htm)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Starknet outage reverts 18 minutes of activity",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Starknet halted block production after a bug mis-processed a transaction. Activity between 09:24 and 09:42 UTC was dropped and the network was unavailable until 14:17 UTC. Sequencing was paused on purpose for safety while a fix was deployed. Source: [Starknet, 5 Jan](https://www.starknet.io/blog/starknet-incident-report-january-5-2026)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > Binance completes its move to an ADGM-regulated structure",
+   "section": "MENA",
+   "cat": "Game changer",
+   "cats": [
+    "Game changer"
+   ],
+   "text": "Binance moved its global platform to three ADGM-licensed entities under the FSRA: Nest Exchange Limited, Nest Clearing and Custody Limited, and Nest Trading Limited. The change took effect on 5 January at 10:00 UTC with new terms of use. It was the first global exchange with a full ADGM licence suite. Source: [Binance, 5 Jan](https://www.binance.com/en/support/announcement/detail/a4a7d00e88224224b55293be07724334)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > OKX partners with ZagTrader for institutional access across MENA",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "OKX announced a regional partnership with Abu Dhabi-based capital-markets fintech ZagTrader. The tie-up gives direct institutional connectivity between the Zag Financial Network and OKX across MENA. ZagTrader will supply front-to-back order and execution systems configured for OKX. Source: [ZagTrader, 5 Jan](http://www.zagtrader.com/press-releases/okx-becomes-first-global-exchange-to-partner-with-zagtrader)."
+  }
+ ]
+}

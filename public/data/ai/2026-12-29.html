@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI coding digest — 29 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>AI coding digest — 29 Dec 2026</h1>
+<p>Tools for people who build software. Six items from the last day.</p>
+<h3>1. <span class="cat">Breaking change</span> Anthropic says a Claude Code outage may have damaged files</h3>
+<p>Anthropic said on 27 December that an outage in Claude Code on the web and in Claude Cowork may have left some files missing or damaged. A cloud provider caused it, and files written between about 10:40 and 11:30 UTC that day are at risk. Source: <a href="https://news.leverageai.io/reports/2026-12-28-daily">Leverage AI, 28 Dec</a>.</p>
+<p><em>Why it matters: any run that wrote files in that window needs a check against your own copy.</em></p>
+<h3>2. <span class="cat">Releases</span> Codex CLI ships another alpha with no notes</h3>
+<p>OpenAI tagged Codex CLI 0.181.0-alpha.34 on 28 December with two assets and no changelog. The project put out eight alphas in the last day. Source: <a href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34">GitHub, 28 Dec</a>.</p>
+<h3>3. <span class="cat">Dev tools</span> Codex resets usage limits a third time for the holidays</h3>
+<p>OpenAI reset Codex usage limits again for some accounts and plans. The reset is temporary, not a permanent increase. Check remaining hours in ChatGPT settings or with /status in the CLI. Source: <a href="https://thewincentral.com/openai-codex-usage-limits-third-holiday-reset/">The WinCentral, 28 Dec</a>.</p>
+<h3>4. <span class="cat">Security</span> The MCP git server leaked tokens, and 2.10.0 fixes it</h3>
+<p>MCP reference servers v2.10.0 fix a token leak through error messages in mcp-server-git, and the filesystem server adds a 4 MiB read cap. The package needs Python 3.11 or newer, so pip on older Python still installs the old version. Source: <a href="https://ai-digest.fjgarciahurtado.com/digest/2026/12/2026-12-28">AI digest, 28 Dec</a>.</p>
+<h3>5. <span class="cat">Security</span> GitHub now blocks Anthropic tokens in pushes by default</h3>
+<p>GitHub secret scanning added detectors for Anthropic and Baseten keys. Since 26 December push protection stops Anthropic OAuth tokens and client secrets by default, so such a push fails instead of reaching the remote. Source: <a href="https://ai-digest.fjgarciahurtado.com/digest/2026/12/2026-12-28">AI digest, 28 Dec</a>.</p>
+<h3>6. <span class="cat">Dev tools</span> vLLM 0.36.0 speaks the Anthropic Messages API</h3>
+<p>vLLM 0.36.0 accepts the Anthropic Messages API, so tools written for the Claude API can point at a local open model. That gives a cheap path for tests that do not need a hosted model. Source: <a href="https://ai-digest.fjgarciahurtado.com/digest/2026/12/2026-12-28">AI digest, 28 Dec</a>.</p>
+<h2 class="plain">Notes</h2>
+<p class="note">Claude Code has had no release since v2.1.358 on 24 December. Gemini CLI, Copilot CLI and the official Anthropic SDKs had nothing new in this window.</p>
+</body></html>

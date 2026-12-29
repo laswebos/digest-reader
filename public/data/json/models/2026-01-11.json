@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-01-11",
+ "title": "AI models and offers digest — 11 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-11&topic=models",
+ "source": "/data/models/2026-01-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Anthropic introduces Claude for Healthcare",
+   "section": "World",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Anthropic launched Claude for Healthcare, a HIPAA-ready set of tools for providers, payers and health technology companies. It launched alongside life-sciences resources on Claude. Source: [Anthropic, 11 Jan](https://anthropic.com/news/healthcare-life-sciences)."
+  }
+ ]
+}

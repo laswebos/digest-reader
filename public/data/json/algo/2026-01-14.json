@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-01-14",
+ "title": "Algo trading digest — 14 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-14&topic=algo",
+ "source": "/data/algo/2026-01-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Bayesian robust trading with adversarial synthetic market data",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The method pairs a macro-conditioned GAN data generator with a two-player zero-sum Bayesian Markov game in which an adversary perturbs macro indicators. A trader agent keeps a quantile belief network and seeks a robust equilibrium through Bayesian fictitious self-play. Across nine instruments it beat nine baselines and handled extreme events such as COVID. Source: [arXiv, 14 Jan](https://arxiv.org/abs/2601.17008)."
+  }
+ ]
+}

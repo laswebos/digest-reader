@@ -1,0 +1,39 @@
+{
+ "topic": "ht",
+ "date": "2026-01-09",
+ "title": "HT project digest — 9 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-09&topic=ht",
+ "source": "/data/ht/2026-01-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance delists 23 low-liquidity spot pairs",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance removed 23 spot pairs after a periodic market-quality review. The change took effect at 06:00 UTC on 9 January, and automated spot trading bots on those pairs were shut down. The underlying tokens stayed tradable on other pairs. What it means for HT: Check spot bot pair lists for the 23 removed pairs before the next run. Source: [crypto.news, 9 Jan](https://crypto.news/binance-axes-23-spot-pairs-on-jan-9-in-market-quality-liquidity-cleanup)."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit adjusts tick sizes for a large batch of spot pairs",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Bybit announced new tick sizes for spot pairs on 9 January, effective 12 January at 10:00 UTC. Examples include ALMANAKUSDT moving from 0.00001 to 0.000001 and INJUSDT from 0.01 to 0.001. BLASTUSDT moves from 0.000001 to 0.0000001. What it means for HT: Update price rounding in spot bots that trade these pairs. Source: [Bybit, 9 Jan](https://announcements.bybit.com/en/article/updates-on-tick-size-for-spot-pairs-blta678afd107bb41b6)."
+  },
+  {
+   "idx": 2,
+   "title": "WooCommerce Square up to 5.1.1 lets unauthenticated users read stored card tokens",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "WooCommerce Square up to 5.1.1 has an insecure direct object reference in get_token_by_id, tracked as CVE-2025-13457 with CVSS 7.5. Missing validation on a user-controlled key lets unauthenticated attackers read card-on-file tokens. Wordfence published the flaw on 9 January. What it means for HT: Update WooCommerce Square if any WordPress shop on the HT stack uses it. Source: [Wordfence Intelligence, 9 Jan](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/woocommerce-square/woocommerce-square-511-unauthenticated-insecure-direct-object-reference-to-sensitive-information-exposure-in-get-token-by-id)."
+  }
+ ]
+}

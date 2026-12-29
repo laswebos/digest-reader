@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-01-31",
+ "title": "Algo trading digest — 31 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-31&topic=algo",
+ "source": "/data/algo/2026-01-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > Freqtrade 2026.1 adds Hyperliquid HIP-3 markets and richer UI metrics",
+   "section": "Quant",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The release adds Hyperliquid HIP-3 market support and futures balance reporting that includes profit and loss. Its Docker base image moves from Debian bookworm to trixie. The freqUI now shows CAGR, Calmar, Sortino, Sharpe and SQN metrics. Source: [GitHub, 31 Jan](https://github.com/freqtrade/freqtrade/releases/tag/2026.1)."
+  }
+ ]
+}

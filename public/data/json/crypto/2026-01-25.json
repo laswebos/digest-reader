@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-01-25",
+ "title": "Crypto digest — 25 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-25&topic=crypto",
+ "source": "/data/crypto/2026-01-25.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > SwapNet and Aperture Finance lose about $17 million from a shared flaw",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "SwapNet and Aperture Finance suffered attacks from a common input-validation vulnerability, with combined losses of about $17 million. Affected Matcha Meta user funds accounted for more than $13 million of the total. Source: [BlockSec, 25 Jan](https://blocksec.com/blog/newsletter-january-2026)."
+  },
+  {
+   "idx": 1,
+   "title": "World > South Korea delays its phase-two digital asset law",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The FSC postponed its submission of the Basic Act on Digital Assets to the National Assembly, which had been scheduled for January. Lawmakers disagree on capping controlling shareholders' equity stakes in exchanges and on who may issue won-pegged stablecoins. Work on listed-company crypto trading and spot ETFs is stalled behind it. Source: [Chosun Biz, 25 Jan](https://biz.chosun.com/en/en-finance/2026/01/25/GSZZT243HNHRPEB27KJTM6ADZU)."
+  }
+ ]
+}

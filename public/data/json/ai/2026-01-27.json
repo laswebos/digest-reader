@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-01-27",
+ "title": "AI coding digest — 27 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-27&topic=ai",
+ "source": "/data/ai/2026-01-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Clawdbot is renamed Moltbot after Anthropic trademark concerns",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Clawdbot was renamed Moltbot on 27 January after Anthropic raised trademark concerns over the similarity to Claude. The Register reported that the rename did not end security worries about exposed instances. Source: [The Register, 27 Jan](https://www.theregister.com/2026/01/27/clawdbot_moltbot_security_concerns)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.20 adds PR status to the prompt footer",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.20 added PR review status to the prompt footer, vim history navigation with arrow keys and loading CLAUDE.md from extra --add-dir folders. It also fixed session compaction issues that could load full history on resume. Source: [GitHub, 27 Jan](https://github.com/anthropics/claude-code/releases/tag/v2.1.20)."
+  },
+  {
+   "idx": 2,
+   "title": "Cline 3.54.0 adds native tool calls for Ollama",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cline 3.54.0 added native tool calls for the Ollama provider and made Sonnet 4.5 the default Amazon Bedrock model id. It also stopped infinite retry loops when replace_in_file fails and stripped notebook outputs from context. Source: [GitHub, 27 Jan](https://github.com/cline/cline/releases/tag/v3.54.0)."
+  },
+  {
+   "idx": 3,
+   "title": "Codex CLI 0.92.0 adds dynamic tools and a thread archive RPC",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Codex CLI 0.92.0 let app-server API v2 threads inject dynamic tools at startup and added a thread/unarchive RPC to restore archived sessions. It also added an explorer role for multi-agent collaboration and made cached web_search the default. Source: [GitHub, 27 Jan](https://github.com/openai/codex/releases/tag/rust-v0.92.0)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-01-16",
+ "title": "Tech news digest — 16 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-16&topic=tech",
+ "source": "/data/tech/2026-01-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenAI confirms ads are coming to ChatGPT Free and Go",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI said it will begin testing ads in ChatGPT for logged-in adult users in the United States on the Free and Go tiers in the coming weeks. The ads will sit at the bottom of answers and be clearly labeled, and Pro, Business and Enterprise stay ad-free. Source: [Reuters, 16 Jan](https://www.reuters.com/business/openai-begin-testing-ads-chatgpts-free-go-tiers-2026-01-16)."
+  },
+  {
+   "idx": 1,
+   "title": "TikTok rolls out new EU age-detection technology",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "TikTok said it will deploy a system across the EU in the coming weeks that analyses profile data, posted videos and behaviour to predict accounts held by children under 13. Flagged accounts go to specialist moderators, with appeals through facial age estimation, a credit card or a government ID. Source: [The Guardian, 16 Jan](https://www.theguardian.com/technology/2026/jan/16/tiktok-to-strengthen-age-verification-technology-across-eu)."
+  },
+  {
+   "idx": 2,
+   "title": "PHP 8.5.2 released as a bugfix update",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The PHP team released PHP 8.5.2, a bugfix release that it recommends for all users of PHP 8.5. PHP 8.4.17 and 8.3.30 also reached platforms in January. Source: [PHP, 16 Jan](https://www.php.net/releases/8_5_2.php)."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-01-09",
+ "title": "AI models and offers digest — 9 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-09&topic=models",
+ "source": "/data/models/2026-01-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Baseten shuts down Qwen3 235B A22B Instruct 2507",
+   "section": "World",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "Baseten shut off its API for Qwen3 235B A22B Instruct 2507 at 5pm Pacific on 9 January, and requests now return errors. Baseten recommended DeepSeek V3.2 instead. Source: [Baseten, 9 Jan](https://www.baseten.co/resources/changelog/model-api-deprecation-qwen3-235b-instruct-2507)."
+  }
+ ]
+}

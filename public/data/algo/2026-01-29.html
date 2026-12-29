@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Algo trading digest — 29 Jan 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head>
+<h1>Algo trading digest — 29 Jan 2026</h1>
+<p>Algo trading research and quant. Every item names its source.</p>
+<h2>Research and strategy ideas</h2>
+<h3>1. <span class="cat">Research</span> Diverse approaches to optimal execution schedule generation</h3>
+<p>The paper applies MAP-Elites quality-diversity search to trade execution, producing a set of scheduling policies indexed by liquidity and volatility. Specialists gain 8% to 10% inside their niches. In a calibrated simulator a PPO policy with CNN features reached 2.13 bps arrival slippage against 5.23 bps for VWAP on 4,900 out-of-sample orders. Source: <a href="https://arxiv.org/abs/2601.22113">arXiv, 29 Jan</a>.</p>
+<h3>2. <span class="cat">Research</span> AlphaCFG: grammar-guided alpha discovery</h3>
+<p>AlphaCFG uses an alpha-oriented context-free grammar to define a sized tree search space and casts factor discovery as a tree-structured Markov decision process. Grammar-aware Monte Carlo tree search with syntax-sensitive networks solves it. On Chinese and US equity data it beat baselines in search efficiency and trading profit. Source: <a href="https://arxiv.org/abs/2601.22119">arXiv, 29 Jan</a>.</p>
+<h2>Quant</h2>
+<h3>1. <span class="cat">Releases</span> ccxt v4.5.35 adds Bybit margin mode and moves OKX WebSocket to instidcode</h3>
+<p>The release adds fetchMarginMode for Bybit and BingX fetchFundingHistory, and moves the OKX WebSocket to instidcode. It also cuts the overhead of safeBool, safeList and safeDict by about 70%. It was one of at least four January tags, starting with v4.5.31 on 6 January. Source: <a href="https://github.com/ccxt/ccxt/releases/tag/v4.5.35">GitHub, 29 Jan</a>.</p>
+</body></html>

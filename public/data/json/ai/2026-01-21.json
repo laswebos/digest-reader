@@ -1,0 +1,49 @@
+{
+ "topic": "ai",
+ "date": "2026-01-21",
+ "title": "AI coding digest — 21 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-21&topic=ai",
+ "source": "/data/ai/2026-01-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GitHub Copilot CLI adds plan mode and live steering",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GitHub Copilot CLI added a plan mode that builds a plan before editing, advanced reasoning models and the ability to steer the conversation while the agent works. The update also added background delegation, automatic context management and repository memory. Source: [GitHub, 21 Jan](https://github.blog/changelog/2026-01-21-github-copilot-cli-plan-before-you-build-steer-as-you-go)."
+  },
+  {
+   "idx": 1,
+   "title": "gh copilot now installs and runs the Copilot CLI",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GitHub CLI users can now run gh copilot to install and run the GitHub Copilot CLI. GitHub said the old Copilot in the CLI extension is deprecated in favour of the agentic Copilot CLI. Source: [GitHub, 21 Jan](https://github.blog/changelog/2026-01-21-install-and-use-github-copilot-cli-directly-from-the-github-cli)."
+  },
+  {
+   "idx": 2,
+   "title": "Cognition launches Devin Review for GitHub pull requests",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cognition launched Devin Review, an AI code review tool for public and private GitHub pull requests that is free during early release. Users can open it at devinreview.com, run npx devin-review or use app.devin.ai/review, and it reviews work from humans and agents. Source: [Cognition, 21 Jan](https://cognition.com/blog/devin-review)."
+  },
+  {
+   "idx": 3,
+   "title": "Gemini CLI 0.25.0 adds multi-scope skills and admin extension controls",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Gemini CLI 0.25.0 added multi-scope skill enablement with shadowing fixes and an improved activate_skill tool. It also moved legacy policy handling into the policy engine and added an admin control to disable extensions. Source: [GitHub, 21 Jan](https://github.com/google-gemini/gemini-cli/releases/tag/v0.25.0)."
+  }
+ ]
+}

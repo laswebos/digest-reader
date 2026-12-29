@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-01-14",
+ "title": "HT project digest — 14 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-14&topic=ht",
+ "source": "/data/ht/2026-01-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit delists MEMEFI, RACA, ART, SPEC, XCAD and MYRO",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Bybit will end spot trading in the six USDT pairs after 21 January at 08:00 UTC. Deposits close after 20 January at 08:00 UTC. The tokens are removed from Bybit Convert after 21 January. What it means for HT: Close these six spot positions and cancel their orders before 21 January. Source: [Bybit, 14 Jan](https://announcements.bybit.com/en/article/delisting-of-memefi-raca-art-spec-xcad-and-myro-bltdbb463725cd37abc)."
+  },
+  {
+   "idx": 1,
+   "title": "Element Pack Pro up to 9.0.6 has an authenticated local file inclusion flaw",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Element Pack Pro up to 9.0.6 has a local file inclusion flaw open to Contributor-level users, tracked as CVE-2026-40721 with CVSS 7.5. Wordfence published it on 14 January. A later Element Pack Pro release contains the fix. What it means for HT: Update Element Pack Pro on any Elementor site on the HT stack. Source: [Wordfence Intelligence, 14 Jan](https://www.wordfence.com/blog/2026/01/wordfence-intelligence-weekly-wordpress-vulnerability-report-january-12-2026-to-january-18-2026)."
+  }
+ ]
+}

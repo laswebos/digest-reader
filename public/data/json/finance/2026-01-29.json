@@ -1,0 +1,59 @@
+{
+ "topic": "finance",
+ "date": "2026-01-29",
+ "title": "Finance digest — 29 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-29&topic=finance",
+ "source": "/data/finance/2026-01-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Apple delivers a record $143.8 billion quarter on staggering iPhone demand",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Apple's fiscal first-quarter revenue rose 16% to $143.756 billion and EPS rose 19% to $2.84 against $2.67 expected. iPhone revenue rose 23% to $85.27 billion, Greater China rose 38% to $25.53 billion and Services set a record $30.01 billion. Apple guided to 13–16% revenue growth for the March quarter but flagged memory cost pressure. Source: [Apple via SEC, 29 Jan](https://www.sec.gov/Archives/edgar/data/320193/000032019326000005/a8kex991q1202612272025.htm)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Samsung posts an all-time-high Q4 as memory prices surge",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Samsung reported record quarterly revenue of KRW 93.8 trillion, up 24% from a year earlier, and record operating profit of KRW 20.1 trillion, about $13.9 billion. The chip division posted a record KRW 16.4 trillion operating profit on HBM and conventional DRAM. Full-year revenue was KRW 333.6 trillion with KRW 43.6 trillion operating profit. Source: [Samsung Electronics, 29 Jan](https://news.samsung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2025-results)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Brent hits its highest since September as US pressure on Iran builds",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Brent rose 50 cents, or 0.73%, to $68.9 and WTI added 58 cents, or 0.92%, to $63.79. Both benchmarks were up about 5% from 26 January and at their highest since 29 September. Traders cited President Trump's threats of military strikes on Iran and the arrival of a US naval group in the region. Source: [Reuters, 29 Jan](https://www.reuters.com/business/energy/oil-prices-rise-third-day-increasing-concerns-iran-attack-2026-01-29)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > Saudi Arabia holds its repo rate at 4.25% after the Fed pause",
+   "section": "MENA",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "SAMA's rate history shows no change after the 25bp cut on 10 December 2025, keeping the repo rate at 4.25% and the reverse repo rate at 3.75% through January. The hold followed the Fed's decision to keep US rates steady. Source: [SAMA, 29 Jan](https://www.sama.gov.sa/en-US/MonetaryPolicy/MonetaryPolicyTools/pages/reporate.aspx)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > ADCB posts 2025 net profit of AED 11.445 billion, up 22%",
+   "section": "MENA",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Abu Dhabi Commercial Bank reported full-year 2025 net profit of AED 11.445 billion, up 22% from a year earlier. Fourth-quarter profit was AED 3.342 billion, up 30%. Return on average equity was 15.3%. Source: [ADCB, 29 Jan](https://www.adcb.com/en/multimedia/pdfs/2026/january/Earnings-PressRelease-FY-2025.pdf)."
+  }
+ ]
+}

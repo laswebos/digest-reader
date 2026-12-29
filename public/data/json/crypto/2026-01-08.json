@@ -1,0 +1,59 @@
+{
+ "topic": "crypto",
+ "date": "2026-01-08",
+ "title": "Crypto digest — 8 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-08&topic=crypto",
+ "source": "/data/crypto/2026-01-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Truebit exploited for about $26.44 million through an overflow flaw",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Truebit, a blockchain verification protocol, lost 8,535 ETH, about $26.44 million, through an integer overflow in its token bonding-curve mint pricing. BlockSec said the attacker bought tokens cheaply and drained the pool. Source: [BlockSec, 8 Jan](https://blocksec.com/blog/newsletter-january-2026)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Ethereum activates its final BPO fork and raises blobs to 21",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Ethereum's second and final blob-parameter fork raised the blob target from 10 to 14 and the maximum from 15 to 21. The change completes the parameter-only adjustments of the Fusaka upgrade. Analysts said it could cut layer-2 fees by up to 60%. Source: [Unchained, 8 Jan](https://unchainedcrypto.com/ethereums-latest-bpo-fork-completes-fusaka-upgrades-parameter-tweaks)."
+  },
+  {
+   "idx": 2,
+   "title": "World > India's FIU-IND consolidates AML and travel-rule duties for crypto exchanges",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "FIU-IND issued guidelines requiring reporting entities to collect PAN, a selfie with liveness detection, and the latitude and longitude of the onboarding location with date, time and IP address. Exchanges must register as reporting entities and file suspicious-transaction reports. Source: [The Hindu, 8 Jan](https://www.thehindu.com/business/markets/selfie-penny-drop-mandated-as-kyc-for-crypto-customers-in-india/article70497432.ece)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > Turkey's capital markets board blocks 33 websites for unlicensed crypto services",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Turkey's Capital Markets Board said in its Bulletin 2026/1 that it ordered access blocks on 33 websites that offered unlicensed crypto asset services and leveraged trades abroad to Turkish residents. The order used Article 99/A of the Capital Markets Law. Source: [RegAlert, 8 Jan](https://regalert.today/document/spk-bulletin-2026-1-bulletin-no-2026-1-published-08-january-2026-thursday-254286d5-1572-4ed1-af77-d8cb40266470)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > Binance launches ADGM-regulated perpetual contracts on gold and silver",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Binance launched TradFi perpetual contracts offered by Nest Exchange Limited, an FSRA-recognised investment exchange. The contracts are settled in stablecoin and start with gold and silver. Binance said it was the first global digital-asset platform with a full ADGM licence suite. Source: [PR Newswire, 8 Jan](http://www.prnewswire.com/news-releases/binance-launches-first-regulated-tradfi-perpetual-contracts-settled-in-stablecoin-starting-with-gold-and-silver-302656186.html)."
+  }
+ ]
+}

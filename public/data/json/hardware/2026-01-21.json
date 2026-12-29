@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-01-21",
+ "title": "My hardware digest — 21 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-21&topic=hardware",
+ "source": "/data/hardware/2026-01-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GeekMagic SmallTV Pro > ESPHome 2026.1.0 or 2026.1.1 over-the-air update bricks GeekMagic clocks",
+   "section": "GeekMagic SmallTV Pro",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "A Home Assistant community user reported that ESPHome worked up to 2025.11.2 but an over-the-air update to 2026.1.0 left the device offline with a black screen and unreachable over USB-C. A second user reported on 23 January that 2026.1.1 bricked a previously working unit. Replies on 25 January said ESP8266 units updated fine, which points at ESP32 Pro units. Source: [Home Assistant Community, 21 Jan](https://community.home-assistant.io/t/installing-esphome-on-geekmagic-smart-weather-clock-smalltv-pro/618029?page=17)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-01-13",
+ "title": "Crypto digest — 13 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-13&topic=crypto",
+ "source": "/data/crypto/2026-01-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Senate unveils a long-awaited crypto market structure draft",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Senators released draft legislation that defines when crypto tokens are securities, commodities or otherwise, and gives the CFTC authority over spot crypto markets. It also bars firms from paying interest to consumers solely for holding a stablecoin, while allowing rewards for payments or loyalty programs. Source: [Reuters, 13 Jan](https://www.reuters.com/legal/transactional/us-senators-introduce-long-awaited-bill-define-crypto-market-rules-2026-01-13)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Polygon Labs to acquire Coinme and Sequence for more than $250 million",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Polygon Labs announced agreements to buy Coinme and Sequence for more than $250 million. The deal brings cash and fiat on and off ramps, wallet infrastructure and cross-chain tools for its planned Polygon Open Money Stack. Source: [PR Newswire, 13 Jan](https://prnewswire.com/news-releases/polygon-labs-inks-deal-to-acquire-coinme-sequence-for-250m-to-expand-into-us-licensed-stablecoin-payments-302660006.html)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Kraken-backed SPAC files for a $250 million IPO",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "KRAKacquisition Corp, sponsored by a Kraken affiliate, filed to raise $250 million through 25 million units at $10 each on Nasdaq. The blank-check firm will focus on crypto ecosystem businesses. Kraken had said in November that it filed for its own IPO. Source: [CoinDesk, 13 Jan](https://www.coindesk.com/business/2026/01/13/kraken-backed-spac-files-for-usd250-million-initial-public-offering)."
+  }
+ ]
+}

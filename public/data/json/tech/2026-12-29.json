@@ -1,0 +1,69 @@
+{
+ "topic": "tech",
+ "date": "2026-12-29",
+ "title": "Tech news digest — 29 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-29&topic=tech",
+ "source": "/data/tech/2026-12-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Singapore charges Megaspeed over Nvidia servers",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Singapore charged cloud company Megaspeed International with conspiring to move 576 servers with Nvidia chips, worth about $161.8 million, to another Singapore company. It is the first criminal case against the firm there, and Megaspeed also appears in a US probe of chip routes to China. Source: [TechCrunch, 28 Dec](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore)."
+  },
+  {
+   "idx": 1,
+   "title": "SK Hynix starts mass production of HBM4E memory",
+   "section": "",
+   "cat": "Chips",
+   "cats": [
+    "Chips"
+   ],
+   "text": "SK Hynix began mass production of HBM4E memory for AI accelerators. The company says it gives more performance and better power efficiency than the current type, as its race with Samsung tightens. Source: [ET Tech, 28 Dec](https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms)."
+  },
+  {
+   "idx": 2,
+   "title": "Red Hat takes Ansible Galaxy offline after a zero-day attack",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Red Hat kept Ansible Galaxy, its public registry for automation code, offline from 26 December while it investigates an attack on 7 December. Security firm Lava says an attacker used a critical zero-day hole in the registry. Check any role you pulled from Galaxy in December. Source: [Daily Tech Reader, 28 Dec](https://dailytechreader.com/2026/12/technology-news_0331442093.html)."
+  },
+  {
+   "idx": 3,
+   "title": "Google adds guards so Gemini cannot help break encryption",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Google DeepMind added safeguards to its new Carbon and Neon models to block misuse that could weaken widely used encryption. It announced the change on 27 December. Source: [Mint, 28 Dec](https://livemint.com/ai/google-adds-new-gemini-ai-safeguards-to-prevent-models-from-breaking-internet-encryption-11798428085488.html)."
+  },
+  {
+   "idx": 4,
+   "title": "Trump will let the AI chip export bill become law",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "President Trump said he will let a bill that tightens China's access to advanced AI chips become law without his signature, and warned it will harm relations with Beijing. Chip shares fell after the news. Source: [Reuters, 29 Dec](https://live.euronext.com/en/financial-news/asia-shares-gain-hopes-cuba-tensions-will-be-brief)."
+  },
+  {
+   "idx": 5,
+   "title": "AI work brings more security holes, and maybe more security jobs",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "US tech employers announced 178,450 job cuts through November, TechCrunch reports. More software flaws mean more patching work, so security roles may grow in 2027 while junior programming roles face pressure. Source: [TechCrunch, 28 Dec](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)."
+  }
+ ]
+}

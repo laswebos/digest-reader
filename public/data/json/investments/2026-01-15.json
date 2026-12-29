@@ -1,0 +1,29 @@
+{
+ "topic": "investments",
+ "date": "2026-01-15",
+ "title": "Investments digest — 15 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-15&topic=investments",
+ "source": "/data/investments/2026-01-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hedge funds > Allocators plan to concentrate more capital in large multi-strategies",
+   "section": "Hedge funds",
+   "cat": "Flows",
+   "cats": [
+    "Flows"
+   ],
+   "text": "A Bank of America survey of 280 allocators found average allocations rose to $50 million per fund from $42 million while portfolios shrank to about 18 funds from 20. Some 51% plan to raise hedge fund allocations in 2026, and 62% negotiated more capacity rights against 17% in 2024. Source: [Reuters, 15 Jan](https://www.reuters.com/business/finance/asset-allocators-likely-direct-more-capital-multi-strategy-hedge-funds-2026-bofa-2026-01-15)."
+  },
+  {
+   "idx": 1,
+   "title": "CTAs > CTA returns splinter as some managers post double digits and others stay negative",
+   "section": "CTAs",
+   "cat": "Performance",
+   "cats": [
+    "Performance"
+   ],
+   "text": "Institutional Investor reported that 2025 was a mixed year for trend and macro CTAs after a late surge. QMS Diversified Global Macro and Quantedge posted double-digit returns while several peers stayed deeply negative. Source: [Institutional Investor, 15 Jan](https://www.institutionalinvestor.com/article/premium/cta-performance-splinters-late-surge-lifts-some-not-all)."
+  }
+ ]
+}

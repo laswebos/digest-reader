@@ -1,0 +1,39 @@
+{
+ "topic": "ht",
+ "date": "2026-01-29",
+ "title": "HT project digest — 29 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-29&topic=ht",
+ "source": "/data/ht/2026-01-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance Spot Demo Mode becomes available in the API",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The Binance Spot API changelog entry for 29 January announced that Demo Mode is available through the API. Demo Mode has a separate changelog for maintenance windows. What it means for HT: Test spot bot changes against Demo Mode before running them with real funds. Source: [Binance Spot API changelog, 29 Jan](https://developers.binance.com/docs/binance-spot-api-docs/CHANGELOG)."
+  },
+  {
+   "idx": 1,
+   "title": "Quiz and Survey Master up to 10.3.1 has a SQL injection flaw",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Quiz and Survey Master up to 10.3.1 lets any logged-in user inject database commands, tracked as CVE-2025-67987 with CVSS 8.5. Patchstack disclosed the flaw on 29 January, affecting more than 40,000 sites, and fixed it in 10.3.2. What it means for HT: Update Quiz and Survey Master to 10.3.2 if any dashboard runs quizzes. Source: [Patchstack, 29 Jan](https://patchstack.com/articles/sql-injection-vulnerability-in-quiz-and-survey-master-qsm-plugin-affecting-40k-sites/)."
+  },
+  {
+   "idx": 2,
+   "title": "Flutter 3.38.9 stable hotfix bundles Dart 3.10.8",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Flutter 3.38.9 was published on 29 January and bundles Dart 3.10.8. It was the last stable release in the 3.38 series before 3.38.10 in February. What it means for HT: Move the max-journal app to 3.38.9 and Dart 3.10.8. Source: [FlutterReleases, 29 Jan](https://flutterreleases.com/release/3.38.9)."
+  }
+ ]
+}

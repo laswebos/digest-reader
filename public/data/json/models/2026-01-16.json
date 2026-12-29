@@ -1,0 +1,29 @@
+{
+ "topic": "models",
+ "date": "2026-01-16",
+ "title": "AI models and offers digest — 16 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-16&topic=models",
+ "source": "/data/models/2026-01-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > ChatGPT Go goes global at $8 a month",
+   "section": "World",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "OpenAI rolled out ChatGPT Go to all markets where ChatGPT is available, including the United States, at $8 a month. The tier gives about 10 times more messages, file uploads and image creation than Free, plus more memory, a longer context window and unlimited GPT-5.2 Instant. Source: [OpenAI, 16 Jan](https://openai.com/index/introducing-chatgpt-go)."
+  },
+  {
+   "idx": 1,
+   "title": "World > OpenAI plans to test ads in ChatGPT Free and Go",
+   "section": "World",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "OpenAI said it will start testing ads for logged-in adult users in the United States on the Free and Go tiers in the coming weeks. The ads will appear at the bottom of answers and be clearly labeled, while Pro, Business and Enterprise stay ad-free. Source: [OpenAI, 16 Jan](https://openai.com/index/our-approach-to-advertising-and-expanding-access)."
+  }
+ ]
+}

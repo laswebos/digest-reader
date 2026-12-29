@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-01-07",
+ "title": "Algo trading digest — 7 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-07&topic=algo",
+ "source": "/data/algo/2026-01-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Trade-R1: process-level reasoning checks for LLM trading agents",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "Trade-R1 is a reinforcement learning framework that turns reasoning checks into a retrieval task to reduce reward hacking on noisy market returns. It uses a triangular consistency score over evidence, reasoning chains and decisions as a validity filter. In cross-country asset selection the dynamic-semantic reward variant gave the best generalisation. Source: [arXiv, 7 Jan](https://arxiv.org/abs/2601.03948)."
+  }
+ ]
+}

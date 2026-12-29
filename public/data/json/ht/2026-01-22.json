@@ -1,0 +1,39 @@
+{
+ "topic": "ht",
+ "date": "2026-01-22",
+ "title": "HT project digest — 22 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-22&topic=ht",
+ "source": "/data/ht/2026-01-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit raises maximum order sizes for a list of USDT perpetuals",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Bybit announced higher maximum order sizes for several USDT perpetual contracts, effective 23 January. For RDNTUSDT the maximum market order size rose from 190,600 to 2,200,000 coins. Maximum limit order sizes rose by similar multiples for POPCAT, ZEC, STRK, BCH and FORM. What it means for HT: Update order-size caps in perpetual bots that trade these contracts. Source: [Bybit, 22 Jan](https://announcements.bybit.com/en/article/changes-of-max-order-size-for-usdt-perpetual-contracts-jan-23-2026-bltb03cc69400553b65)."
+  },
+  {
+   "idx": 1,
+   "title": "Contact Form 7 HubSpot integration up to 1.4.3 exposes sensitive data",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "WordPress Integration for Contact Form 7 HubSpot up to 1.4.3 has a sensitive data exposure flaw, tracked as CVE-2026-24559 with CVSS 5.3. It requires a Subscriber-level account and is fixed in 1.4.4. Patchstack published it on 22 January with low priority. What it means for HT: Update the plugin to 1.4.4 if a WordPress form sends leads to HubSpot. Source: [Patchstack, 22 Jan](https://patchstack.com/database/Wordpress/Plugin/cf7-hubspot/vulnerability/wordpress-integration-for-contact-form-7-hubspot-plugin-1-4-3-sensitive-data-exposure-vulnerability)."
+  },
+  {
+   "idx": 2,
+   "title": "VARA issues a circular on enhanced measures for high-risk jurisdictions",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "VARA issued a circular under National Committee Decision 15 of 2025 that took immediate effect. VASPs must apply enhanced due diligence on identity, source of funds and relationship purpose for high-risk countries on the updated FATF lists. They must not open branches or rely on third parties for customer checks in black-list jurisdictions. What it means for HT: Any Dubai VASP service in the HT stack must add the new high-risk country checks. Source: [Global Regulation Tomorrow, 22 Jan](https://www.regulationtomorrow.com/2026/01/vara-issues-circular-enhanced-measures-for-high-risk-jurisdictions)."
+  }
+ ]
+}

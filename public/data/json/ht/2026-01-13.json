@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-01-13",
+ "title": "HT project digest — 13 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-13&topic=ht",
+ "source": "/data/ht/2026-01-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Bybit pauses BNB Smart Chain deposits and withdrawals for wallet maintenance",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Bybit suspended deposits and withdrawals on the BNB Smart Chain network from 02:30 UTC on 13 January for about one hour. Trading was not affected. What it means for HT: Do not send BSC transfers for Bybit accounts in that window; retry after maintenance. Source: [Bybit, 13 Jan](https://announcements.bybit.com/en/article/notice-of-suspension-for-bnb-smart-chain-bsc-network-deposit-and-withdrawal-jan-13-2026--blta26fe419c5b66da5)."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit V5 adds breakEvenPrice and a settleCoin filter",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Bybit added a settleCoin request parameter to Get Trade History for linear, inverse and option contracts. It also added breakEvenPrice to Get Position Info and the private position WebSocket stream. What it means for HT: Position monitors can show the real break-even price from the API instead of recomputing it. Source: [Bybit V5 API changelog, 13 Jan](https://github.com/bybit-exchange/docs/blob/master/docs/changelog/v5.mdx)."
+  }
+ ]
+}

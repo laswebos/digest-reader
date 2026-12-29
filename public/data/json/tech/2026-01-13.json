@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-01-13",
+ "title": "Tech news digest — 13 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-13&topic=tech",
+ "source": "/data/tech/2026-01-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "US opens the door to Nvidia H200 sales to China on a case-by-case basis",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Commerce Department's BIS moved export licences for Nvidia's H200, AMD's MI325X and similar chips to case-by-case review for China and Macau. The rule requires independent US testing and customer screening, and Reuters reported that China cannot receive more than 50% of the volume sold to US customers. Source: [Reuters, 13 Jan](https://www.reuters.com/world/us-eases-regulations-nvidia-h200-chip-exports-china-2026-01-13)."
+  },
+  {
+   "idx": 1,
+   "title": "Meta begins cutting more than 1,000 Reality Labs jobs",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Meta began cutting more than 1,000 jobs in Reality Labs, about 10% of the roughly 15,000-person division. The company moved resources from metaverse and VR work toward AI wearables and phone features. Source: [Bloomberg, 13 Jan](https://www.bloomberg.com/news/articles/2026-01-13/meta-begins-jobs-cuts-after-shifting-focus-from-metaverse-to-phones)."
+  },
+  {
+   "idx": 2,
+   "title": "Chrome 144 and Firefox 147 reach stable",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Chrome 144 reached stable with the declarative geolocation element and the Temporal API, and it begins to remove several Privacy Sandbox APIs, including Private Aggregation and Protected Audience. Firefox 147 shipped on the same day. Source: [Chrome for Developers, 13 Jan](https://developer.chrome.com/release-notes/144)."
+  },
+  {
+   "idx": 3,
+   "title": "Microsoft's January Patch Tuesday fixes 3 zero-days and 114 flaws",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Microsoft's first Patch Tuesday of 2026 fixed three zero-days and 114 flaws, according to BleepingComputer. One of the zero-days was an actively exploited Desktop Window Manager information-disclosure flaw, CVE-2026-20805. Source: [BleepingComputer, 13 Jan](https://www.bleepingcomputer.com/news/microsoft/microsoft-january-2026-patch-tuesday-fixes-3-zero-days-114-flaws)."
+  }
+ ]
+}

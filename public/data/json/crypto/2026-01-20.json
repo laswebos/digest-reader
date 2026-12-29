@@ -1,0 +1,49 @@
+{
+ "topic": "crypto",
+ "date": "2026-01-20",
+ "title": "Crypto digest — 20 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-20&topic=crypto",
+ "source": "/data/crypto/2026-01-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin loses $90,000 as a Japan bond selloff and tariff threats hit risk assets",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin fell below $90,000 to as low as about $87,800 as Japanese government bonds sold off and President Trump renewed tariff threats against Europe over Greenland. CoinGlass showed 183,066 traders liquidated and $1.09 billion in total liquidations, about 93% of them longs. Ether fell about 7% and slipped below $3,000. Source: [CoinDesk, 20 Jan](https://www.coindesk.com/markets/2026/01/21/bitcoin-drop-to-usd89-000-leads-to-usd1-billion-liquidations-for-bullish-btc-bets)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Strategy buys 22,305 BTC for $2.13 billion and passes 700,000 coins",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Strategy bought 22,305 BTC between 12 and 19 January at an average of $95,284, for about $2.13 billion. Holdings reached 709,715 BTC worth about $64.5 billion. The purchase was funded by $1.8 billion of stock sales and $294.3 million of its STRC preferred stock. Source: [The Block, 20 Jan](https://www.theblock.co/post/386103/strategy-bigger-orange-bitcoin-buy)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Hong Kong plans to issue its first stablecoin licences in the first quarter",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Financial Secretary Paul Chan said authorities plan to issue the first batch of stablecoin licences in the first quarter. The licensing regime passed in 2025 requires issuers to meet strict reserve, redemption and risk-management standards. Source: [The Block, 20 Jan](https://www.theblock.co/news/regulation/2026-01-20-hong-kong-issues-stablecoin-licenses-q1-386445)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Makina loses $4.13 million in an oracle manipulation exploit",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "Makina, a DeFi execution protocol with about $100 million in value locked, lost $4.13 million after attackers drained its DUSD and USDC pool on Curve. PeckShield said the attacker used a 280 million USDC flash loan to distort the protocol's price oracle and took about 1,299 ETH. Source: [CoinDesk, 20 Jan](https://www.coindesk.com/markets/2026/01/20/makina-loses-usd4-1-million-in-exploit-tied-to-price-feed-manipulation)."
+  }
+ ]
+}

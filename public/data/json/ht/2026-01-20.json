@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-01-20",
+ "title": "HT project digest — 20 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-20&topic=ht",
+ "source": "/data/ht/2026-01-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "WordPress publishes the 6.9.1 release schedule",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Make WordPress Core set bug scrubs for 20, 22 and 27 January. Release candidate 1 was planned for 29 January and the final release for 3 February 2026. No WordPress core version shipped in January. What it means for HT: Plan a staging test of WordPress 6.9.1 for the first week of February. Source: [Make WordPress Core, 20 Jan](https://make.wordpress.org/core/2026/01/20/wordpress-6-9-1-release-schedule)."
+  }
+ ]
+}

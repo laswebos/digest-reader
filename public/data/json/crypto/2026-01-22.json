@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-01-22",
+ "title": "Crypto digest — 22 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-22&topic=crypto",
+ "source": "/data/crypto/2026-01-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin and ether ETFs bleed about $1 billion in a day as macro volatility bites",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Spot bitcoin ETFs logged $708.7 million in net outflows on 21 January, the largest single-day redemption in about two months, with IBIT down $356.6 million and FBTC down $287.7 million. Spot ether ETFs lost $286.9 million the same day, $250.3 million of it from BlackRock's ETHA. Source: [Invezz, 22 Jan](https://invezz.com/news/2026/01/22/bitcoin-ether-etfs-see-around-1b-in-outflows-as-macro-volatility-spurs-risk-reduction)."
+  },
+  {
+   "idx": 1,
+   "title": "World > BitGo prices its IPO above range and opens up 24.6% on the NYSE",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "BitGo Holdings sold 11.82 million shares at $18 each, above the $15 to $17 range, to raise $212.8 million. The stock opened at $22.43 on 22 January, giving a valuation of about $2.59 billion, and closed at $18.49. It was the first US crypto IPO since a drought in listings. Source: [Reuters, 22 Jan](https://www.reuters.com/business/crypto-custody-firm-bitgos-shares-jump-246-nyse-debut-2026-01-22)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Nomura's Laser Digital launches a tokenized bitcoin yield fund from Dubai",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Laser Digital Asset Management launched the Bitcoin Diversified Yield Fund, targeting about 5% a year on top of bitcoin performance through arbitrage, lending and options. The minimum is $250,000. Laser described it as the first natively tokenized bitcoin yield fund via KAIO, custodied by Komainu. Source: [Laser Digital, 22 Jan](https://laserdigital.com/company-news/laser-digital-asset-management-launches-upgraded-bitcoin-diversified-yield-fund)."
+  }
+ ]
+}

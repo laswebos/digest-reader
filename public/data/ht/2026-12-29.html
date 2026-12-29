@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HT project digest — 29 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>HT project digest — 29 Dec 2026</h1>
+<p>What changes for HT: Binance futures, Bybit spot copy trading, the WordPress dashboards and the Flutter app.</p>
+<h3>1. <span class="cat">Breaking change</span> Bybit drops RPI and adds PLP for some tradfi perps</h3>
+<p>Bybit's V5 changelog for 29 December marks the RPI order type as deprecated and brings PLP into selected tradfi perpetuals. It also adds a <code>taxMarkupEarning</code> field to the broker earning endpoint. Source: <a href="https://github.com/bybit-exchange/docs/blob/master/docs/changelog/v5.mdx">Bybit V5 changelog, 29 Dec</a>.</p>
+<p><em>What it means for HT: if any Bybit order code or the copy-trading mapper reads RPI orderbook fields, plan the switch now.</em></p>
+<h3>2. <span class="cat">Releases</span> Bybit order and instrument responses carry two new fields</h3>
+<p>Since 24 December, order history and open orders return <code>isPLP</code>, and instrument info returns <code>isPLP</code> and <code>speedBumpMs</code> on both market and account endpoints, plus <code>isPlp</code> on the private order stream. Source: <a href="https://github.com/bybit-exchange/docs/blob/master/docs/changelog/v5.mdx">Bybit V5 changelog, 24 Dec</a>.</p>
+<h3>3. <span class="cat">Releases</span> Binance changed tick sizes on nine USDⓈ-M contracts</h3>
+<p>On 23 December at 06:30 UTC Binance made the tick size smaller on DYMUSDT, PLUMEUSDT, JCTUSDT, KNCUSDT, FETUSDT, SPORTFUNUSDT, TACUSDT and others. API users must read the new size from <code>GET /fapi/v1/exchangeInfo</code>, and orders placed before the change keep the old size. Source: <a href="https://www.binance.com/en/support/announcement/detail/764620b5ce504ed8af5bee496cc12ff0">Binance announcement, 22 Dec</a>.</p>
+<h3>4. <span class="cat">Breaking change</span> Binance cut leverage tiers on seven perps</h3>
+<p>From 26 December 06:30 UTC the margin tiers changed for MANTRAUSDT, FOGOUSDT, RVNUSDT, SKLUSDT, HYPERUSDT, KNCUSDT and PROMUSDT. Existing positions are affected, and futures grids can expire because of the new leverage limits. Source: <a href="https://www.binance.com/en/support/announcement/detail/a51df68922034bd39a4dc1fe1bfca4f2">Binance announcement, 22 Dec</a>.</p>
+<h3>5. <span class="cat">Breaking change</span> PHP 8.2 stops getting security fixes on 31 December</h3>
+<p>PHP 8.2 leaves support on 31 December 2026, so dashboards still running it will get no more security patches. The fix is to move to PHP 8.3 or newer before the new year. Source: <a href="https://10cero.es/es/actualidad/vulnerabilidades-plugins-wordpress-php-27-diciembre-2026">10.Cero, 27 Dec</a>.</p>
+<p><em>What it means for HT: check the PHP version on the WordPress servers that host the strategy dashboards this week.</em></p>
+<h3>6. <span class="cat">Security</span> Two WordPress plugins are already being exploited</h3>
+<p>Patchstack marks the Gravity Forms flaw (CVE-2026-118130, file upload) and the Pods flaw (CVE-2026-115511, SQL injection) as known to be exploited, and both let a visitor who is not logged in attack the site. WPML for WooCommerce and WooCommerce Multiple Email Recipients also have fixes. WP Rocket is exploited too: update to 3.24.5 and check for leftover files. Source: <a href="https://mpcode.dev/news/wordpress-plugins-wpml-pods-gravity-forms-december-2026">mpcode.dev, 27 Dec</a>.</p>
+<h3>7. <span class="cat">Regulation</span> UAE tax clocks start on 1 January</h3>
+<p>E-invoicing is mandatory from 1 January 2027 for businesses with revenue of AED 50 million or more, and all others must appoint a provider by 31 March. Unclaimed VAT credits from 2021 lapse, the December VAT return is due 28 January, and VAT on supplies over AED 100,000 paid in cash can no longer be recovered. Source: <a href="https://www.thenationalnews.com/business/economy/2026/12/25/key-tax-changes-coming-up-in-the-uae-in-2027">The National, 25 Dec</a>.</p>
+<h3>8. <span class="cat">Releases</span> Flutter 3.50.4 fixes a GPU memory leak over platform views</h3>
+<p>Flutter 3.50.4 ships Dart 3.14.4 and fixes GPU memory that grew every frame when Flutter drew over a platform view with Impeller on Android. It also fixes hanging interactive <code>flutter pub</code> commands and adds header checks to the local debug tooling. Source: <a href="https://github.com/flutter/flutter/releases/tag/3.50.4">Flutter, 21 Dec</a>.</p>
+<p><em>What it means for HT: the max-journal app gets this with an SDK bump, and the leak matters if any screen hosts a platform view.</em></p>
+<h2 class="plain">What to watch next</h2>
+<p class="note">Bybit's RPI removal date, and the first VAT and e-invoicing filings of 2027.</p>
+<h2 class="plain">Notes</h2>
+<p class="note">VARA's public register had no new entry, DFSA and the Flutter release notes were quiet, and Quantpedia and Alpha Architect published nothing new in this window.</p>
+</body></html>

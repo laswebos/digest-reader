@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-01-29",
+ "title": "AI models and offers digest — 29 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-29&topic=models",
+ "source": "/data/models/2026-01-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > OpenAI to retire GPT-4o, GPT-4.1, GPT-4.1 mini and o4-mini in ChatGPT",
+   "section": "World",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "OpenAI said it will retire GPT-4o, GPT-4.1, GPT-4.1 mini and o4-mini from ChatGPT on 13 February 2026. OpenAI said only about 0.1% of users still pick GPT-4o daily and that API access to these models stays unchanged at that time. Source: [OpenAI, 29 Jan](https://openai.com/index/retiring-gpt-4o-and-older-models)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Google opens Project Genie to AI Ultra subscribers",
+   "section": "World",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google opened Project Genie, based on the Genie 3 world model, to Google AI Ultra subscribers in the United States aged 18 and over. The prototype makes explorable environments in real time at 720p and 24 fps, with generations capped at 60 seconds. Source: [Google DeepMind, 29 Jan](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Alibaba open-sources Qwen3-ASR",
+   "section": "World",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Alibaba released Qwen3-ASR in 1.7B and 0.6B sizes under Apache 2.0, with language identification and recognition for 52 languages and accents. It ships with Qwen3-ForcedAligner-0.6B, a non-autoregressive forced aligner covering 11 languages. Source: [Qwen, 29 Jan](https://qwen.ai/blog?id=qwen3asr)."
+  }
+ ]
+}

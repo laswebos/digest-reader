@@ -1,0 +1,69 @@
+{
+ "topic": "tech",
+ "date": "2026-01-28",
+ "title": "Tech news digest — 28 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-28&topic=tech",
+ "source": "/data/tech/2026-01-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Microsoft reports 17% revenue growth as capex hits $37.5 billion",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Microsoft reported fiscal second-quarter revenue of $81.3 billion, up 17%, operating income of $38.3 billion and net income of $38.5 billion, helped by a roughly $10 billion gain on its OpenAI investment. Capital spending reached $37.5 billion, up about 65% and above consensus, and the shares fell as much as 11% the next day. Source: [Microsoft 8-K, 28 Jan](https://www.sec.gov/Archives/edgar/data/789019/000119312526027198/msft-ex99_1.htm)."
+  },
+  {
+   "idx": 1,
+   "title": "Meta guides 2026 capex to $115 to $135 billion",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Meta reported fourth-quarter revenue of $59.89 billion, up 24%, and net income of $22.77 billion, with advertising at $58.1 billion. It guided 2026 capital spending to $115 to $135 billion, up from $72.2 billion in 2025, and 2026 total expenses to $162 to $169 billion. Source: [Meta 8-K, 28 Jan](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003832/meta-12312025xexhibit991.htm)."
+  },
+  {
+   "idx": 2,
+   "title": "Amazon cuts 16,000 corporate jobs",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Amazon confirmed 16,000 corporate job cuts worldwide, about 10% of its corporate workforce, finishing a plan for about 30,000 reductions since October. An email was sent by mistake early, according to Reuters. Source: [Reuters, 28 Jan](https://www.reuters.com/legal/litigation/amazon-cuts-16000-jobs-globally-broader-restructuring-2026-01-28)."
+  },
+  {
+   "idx": 3,
+   "title": "Tesla posts its first annual revenue decline and invests $2 billion in xAI",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Tesla's 2025 revenue fell to $94.8 billion from $97.7 billion in 2024, its first annual decline, and fourth-quarter net income dropped 61% to $840 million. Tesla also disclosed a $2 billion investment in xAI and a framework agreement with the company. Source: [Tesla 8-K, 28 Jan](https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm)."
+  },
+  {
+   "idx": 4,
+   "title": "China approves ByteDance, Alibaba and Tencent to buy more than 400,000 H200 chips",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Beijing gave ByteDance, Alibaba and Tencent approval to buy more than 400,000 Nvidia H200 chips in total, with other companies in a queue for later approvals. The approvals came with conditions, Reuters reported. Source: [Reuters, 28 Jan](https://www.reuters.com/world/china/china-gives-green-light-importing-first-batch-nvidias-h200-ai-chips-sources-say-2026-01-28)."
+  },
+  {
+   "idx": 5,
+   "title": "Google rebuilds Gemini in Chrome on Gemini 3 with a side panel",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Google updated Gemini in Chrome on macOS, Windows and Chromebook Plus with Gemini 3 and a persistent side panel that can read other open tabs. It also added Nano Banana image editing inside the browser and an auto browse feature for task automation. Source: [Google, 28 Jan](https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-january-2026)."
+  }
+ ]
+}

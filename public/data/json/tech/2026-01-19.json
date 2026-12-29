@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-01-19",
+ "title": "Tech news digest — 19 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-19&topic=tech",
+ "source": "/data/tech/2026-01-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Micron says the memory shortage will last beyond 2026",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Micron said the memory chip shortage intensified over the past quarter and will extend beyond this year because of demand for high-end chips for AI infrastructure. CNBC noted that RAM prices were expected to rise more than 50% in the first quarter and that Micron had sold out its 2026 HBM supply. Source: [Bloomberg, 19 Jan](https://www.bloomberg.com/news/articles/2026-01-19/micron-says-unprecedented-memory-shortage-to-last-beyond-2026)."
+  },
+  {
+   "idx": 1,
+   "title": "Node.js 25.4.0 adds require-module flags",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Node.js 25.4.0 added --require-module and --no-require-module command-line flags and made the --heapsnapshot-near-heap-limit option stable. The release also updates bundled root certificates to NSS 3.117. Source: [GitHub, 19 Jan](https://github.com/nodejs/node/releases/tag/v25.4.0)."
+  }
+ ]
+}

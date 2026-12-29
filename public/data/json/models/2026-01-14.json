@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-01-14",
+ "title": "AI models and offers digest — 14 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-14&topic=models",
+ "source": "/data/models/2026-01-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > GPT-5.2-Codex arrives in the OpenAI API",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "OpenAI made GPT-5.2-Codex available in the API with a 400K-token context window, priced at $1.75 per million input tokens and $14 per million output tokens. The model is tuned for agentic coding in Codex-like environments. Source: [OpenAI Developers, 14 Jan](https://developers.openai.com/docs/changelog)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Z.ai open-sources GLM-Image",
+   "section": "World",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Z.ai released GLM-Image, an open model that pairs an autoregressive understanding model with a diffusion decoder and was initialized from GLM-4-9B-0414. It uses a 7B single-stream DiT decoder and a Glyph Encoder for text inside images, with MIT-licensed weights on Hugging Face. Source: [Z.ai, 14 Jan](https://z.ai/blog/glm-image)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Google splits Gemini 3 Thinking and Pro limits",
+   "section": "World",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Google replaced the shared Gemini 3 reasoning pool with separate limits: Google AI Pro now gets 300 Thinking prompts and 100 Pro prompts a day, and AI Ultra gets 1,500 Thinking and 500 Pro prompts a day. Free users keep basic access to both. Source: [9to5Google, 14 Jan](https://9to5google.com/2026/01/14/gemini-3-usage-limits-update)."
+  }
+ ]
+}

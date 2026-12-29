@@ -1,0 +1,49 @@
+{
+ "topic": "investments",
+ "date": "2026-01-22",
+ "title": "Investments digest — 22 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-22&topic=investments",
+ "source": "/data/investments/2026-01-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Hedge funds > Hedge funds draw $116 billion of net inflows, the most since 2007",
+   "section": "Hedge funds",
+   "cat": "Flows",
+   "cats": [
+    "Flows"
+   ],
+   "text": "HFR data showed about $116 billion of net inflows in 2025, the most since 2007 and the third highest since 1991. Performance added $527 billion and pushed industry assets past a record $5 trillion. Hedgeweek put year-end assets at $5.15 trillion, up $642.8 billion over the year. Source: [Bloomberg, 22 Jan](https://www.bloomberg.com/news/articles/2026-01-22/hedge-funds-gather-116-billion-in-net-inflows-most-since-2007)."
+  },
+  {
+   "idx": 1,
+   "title": "CTAs > Trend followers start 2026 with renewed momentum",
+   "section": "CTAs",
+   "cat": "Performance",
+   "cats": [
+    "Performance"
+   ],
+   "text": "Bloomberg reported that trend-following funds outperformed stocks and bonds in January after a year of false starts, renewing debate over how momentum models are built. ETF Action data showed the managed futures category up 1.39% for the week and 4.59% for the year to date. Source: [Bloomberg, 22 Jan](https://www.bloomberg.com/news/articles/2026-01-22/trend-chasing-quants-soar-just-as-market-whiplash-tests-models)."
+  },
+  {
+   "idx": 2,
+   "title": "Family offices > Italy raises its flat tax on new resident high-net-worth individuals to €300,000",
+   "section": "Family offices",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Italy's 2026 Budget Law lifted the annual substitute tax on foreign-source income for people who move their tax residence to Italy from €200,000 to €300,000. The charge per qualifying family member rose from €25,000 to €50,000. The higher rates apply from 1 January 2026 to new arrivals, while existing beneficiaries keep their status for up to 15 years. Source: [Watson Farley and Williams, 22 Jan](https://www.wfw.com/articles/the-italian-2026-non-domiciled-tax-regime)."
+  },
+  {
+   "idx": 3,
+   "title": "Family offices > Bill Gates' venture fund leads a $110 million round for chip startup Neurophos",
+   "section": "Family offices",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Bill Gates' venture fund, Microsoft's investment arm and Saudi Aramco Ventures invested $110 million in Neurophos. The company designs optical chips that aim to outperform accelerators used to run AI models. Source: [Bloomberg, 22 Jan](https://bloomberg.com/news/articles/2026-01-22/bill-gates-vc-fund-leads-110-million-funding-for-chip-upstart)."
+  }
+ ]
+}

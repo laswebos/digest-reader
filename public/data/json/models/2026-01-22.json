@@ -1,0 +1,19 @@
+{
+ "topic": "models",
+ "date": "2026-01-22",
+ "title": "AI models and offers digest — 22 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-22&topic=models",
+ "source": "/data/models/2026-01-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Alibaba open-sources Qwen3-TTS",
+   "section": "World",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Alibaba released Qwen3-TTS, a speech-generation family in 1.7B and 0.6B sizes with voice cloning, voice design and natural-language voice control. It uses a 12Hz multi-codebook tokenizer, comes under Apache 2.0 and covers 10 major languages plus dialects. Source: [Qwen, 22 Jan](https://qwen.ai/blog?id=qwen3tts-0115)."
+  }
+ ]
+}

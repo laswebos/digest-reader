@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-01-08",
+ "title": "My hardware digest — 8 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-08&topic=hardware",
+ "source": "/data/hardware/2026-01-08.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Echo Show 5 > cronos device tree refreshes proprietary files to a newer Fire OS blob set",
+   "section": "Echo Show 5",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "Commit 6b85844 in the amazon-oss cronos device tree moved the blob baseline from NS6570/6086N to NS6571/6208N. It adds audio-algorithm configs, six mic-firmware files and touch firmware. It is the only cronos code change dated in January 2026 that was verified. Source: [GitHub, 8 Jan](https://github.com/amazon-oss/android_device_amazon_cronos/commit/6b85844f807e54f8e7c26e726bdfc221686310b7)."
+  }
+ ]
+}

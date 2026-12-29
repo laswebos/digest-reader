@@ -1,0 +1,19 @@
+{
+ "topic": "tech",
+ "date": "2026-01-03",
+ "title": "Tech news digest — 3 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-03&topic=tech",
+ "source": "/data/tech/2026-01-03.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Telegram adds AI summaries and Liquid Glass in its first update of 2026",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Telegram's first update of the year adds AI summaries for long channel posts and Instant View pages. It also adds full Liquid Glass interface support on iOS, with a Power Saving setting to reduce interface effects. Source: [Telegram, 3 Jan](https://telegram.org/blog/new-design-ai-summaries)."
+  }
+ ]
+}

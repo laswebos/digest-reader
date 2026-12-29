@@ -1,0 +1,69 @@
+{
+ "topic": "models",
+ "date": "2026-01-05",
+ "title": "AI models and offers digest — 5 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-05&topic=models",
+ "source": "/data/models/2026-01-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Anthropic retires Claude Opus 3",
+   "section": "World",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "Anthropic shut down the claude-3-opus-20240229 model, and requests to it now return errors. Anthropic pointed users to Claude Opus 4.5, which it said offers much better intelligence at a third of the cost. Source: [Claude Platform release notes, 5 Jan](https://platform.claude.com/docs/en/release-notes/overview)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Liquid AI releases the LFM2.5 on-device model family",
+   "section": "World",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Liquid AI released the open-weight LFM2.5 family: LFM2.5-1.2B in Base, Instruct and JP versions, LFM2.5-VL-1.6B for vision with a 32K context, and LFM2.5-Audio-1.5B for speech and text. The family uses the LFM Open License v1.0, and the audio model has an 8 times faster audio detokenizer than LFM2. Source: [Liquid AI, 5 Jan](https://www.liquid.ai/blog/introducing-lfm2-5-the-next-generation-of-on-device-ai)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Gemini 3 grounding with Google Search starts billing",
+   "section": "World",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "Google started billing Gemini 3 requests that use Grounding with Google Search on 5 January 2026. The pricing gives 5,000 prompts a month free and then charges $14 per 1,000 search queries. Source: [Gemini API pricing, 5 Jan](http://web.archive.org/web/20260107081516/https://ai.google.dev/gemini-api/docs/pricing)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Claude Code holiday usage bonus ends",
+   "section": "World",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "Anthropic's holiday bonus that doubled Claude Code limits from 25 to 31 December ended on 1 January, so limits returned to the standard Free, Pro and Max levels. Developers complained about the change, and The Register reported that Anthropic said nothing had been cut. Source: [The Register, 5 Jan](https://www.theregister.com/software/2026/01/05/claude-devs-complain-about-surprise-usage-limits/2461688)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > TII launches Falcon-H1 Arabic in 3B, 7B and 34B sizes",
+   "section": "MENA",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "TII in Abu Dhabi released Falcon-H1 Arabic in 3B, 7B and 34B sizes on a hybrid Mamba-Transformer architecture. TII said the models top the Open Arabic LLM Leaderboard, with the 34B reaching 75.36% and beating Llama-70B and Qwen-72B at less than half the size. Source: [TII, 5 Jan](https://www.tii.ae/news/abu-dhabis-tii-launches-falcon-h1-arabic-establishing-worlds-leading-arabic-ai-model)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > TII releases Falcon-H1R 7B reasoning model",
+   "section": "MENA",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "TII released Falcon-H1R 7B, a decoder-only reasoning model that it says matches or beats reasoning models 2 to 7 times larger. The model uses a two-stage training pipeline and DeepConf confidence-aware pruning, with weights and GGUF quantizations on Hugging Face. Source: [Falcon-LM, 5 Jan](https://falcon-lm.github.io/blog/falcon-h1r-7b)."
+  }
+ ]
+}

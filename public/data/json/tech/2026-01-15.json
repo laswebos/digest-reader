@@ -1,0 +1,39 @@
+{
+ "topic": "tech",
+ "date": "2026-01-15",
+ "title": "Tech news digest — 15 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-15&topic=tech",
+ "source": "/data/tech/2026-01-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "TSMC posts a record quarter and guides 2026 capex to $52 to $56 billion",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "TSMC reported fourth-quarter revenue of NT$1,046.09 billion, about $33.73 billion and up 20.5% from a year earlier, with net income up 35% to NT$505.74 billion and a 62.3% gross margin. It guided 2026 capital spending to $52 to $56 billion, up from $40.9 billion in 2025, and said revenue should grow close to 30% this year. Source: [TSMC, 15 Jan](https://pr.tsmc.com/english/news/3281)."
+  },
+  {
+   "idx": 1,
+   "title": "StackWarp flaw breaks AMD SEV-SNP confidential VMs",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "CISPA researchers disclosed StackWarp, a microarchitectural attack that lets a malicious host admin corrupt the stack pointer inside an AMD SEV-SNP guest and recover keys or bypass OpenSSH authentication. The flaw, CVE-2025-29943, covers Zen 1 through Zen 5; AMD rated it low severity and said EPYC patches shipped from July 2025, but OEM firmware updates are still needed. Source: [The Register, 15 Jan](https://www.theregister.com/2026/01/15/stackwarp_bug_amd_cpus)."
+  },
+  {
+   "idx": 2,
+   "title": "US and Taiwan cut tariffs to 15% in a $250 billion chip investment deal",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The United States and Taiwan agreed to cut tariffs to 15% in exchange for $250 billion in Taiwanese investment in US technology and semiconductor manufacturing. Taiwan's chip firms, including TSMC, are set to expand their US production under the deal. Source: [AP, 15 Jan](https://apnews.com/article/semiconductors-chips-tsmc-taiwan-trump-china-95de4082d5e36a3c0a0b00f613a5df39)."
+  }
+ ]
+}

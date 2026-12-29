@@ -1,0 +1,29 @@
+{
+ "topic": "ht",
+ "date": "2026-01-19",
+ "title": "HT project digest — 19 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-19&topic=ht",
+ "source": "/data/ht/2026-01-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Advanced Custom Fields: Extended up to 0.9.2.1 allows unauthenticated privilege escalation",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "ACF Extended up to 0.9.2.1 lets unauthenticated attackers take the administrator role, tracked as CVE-2025-14533 with CVSS 9.8. The insert_user function did not restrict registerable roles. Wordfence published the flaw on 19 January, fixed in 0.9.2.2. What it means for HT: Update ACF Extended to 0.9.2.2 on every WordPress dashboard at once. Source: [Wordfence Intelligence, 19 Jan](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/acf-extended/advanced-custom-fields-extended-0921-unauthenticated-privilege-escalation-via-insert-user-form-action)."
+  },
+  {
+   "idx": 1,
+   "title": "Bybit launches a spot retail price improvement program with new API fees",
+   "section": "",
+   "cat": "Game changer",
+   "cats": [
+    "Game changer"
+   ],
+   "text": "Bybit introduced a Spot Retail Price Improvement Liquidity Program and a new spot market-maker fee structure for pro and API clients. The change was announced on 19 January. What it means for HT: Check Bybit spot fee tiers if any bot trades as an API pro client. Source: [Bybit, 19 Jan](https://announcements.bybitglobal.com/en/article/bybit-spot-rpi-program-launch-and-api-fee-updates-for-pros-blt777442d5d115f65b)."
+  }
+ ]
+}

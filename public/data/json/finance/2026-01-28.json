@@ -1,0 +1,109 @@
+{
+ "topic": "finance",
+ "date": "2026-01-28",
+ "title": "Finance digest — 28 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-28&topic=finance",
+ "source": "/data/finance/2026-01-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Fed holds at 3.50%–3.75% with two governors dissenting for a cut",
+   "section": "World",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "The FOMC left its target range unchanged after three straight cuts, saying activity is expanding at a solid pace, job gains remain low and inflation remains somewhat elevated. Governors Miran and Waller dissented in favour of a 25bp cut. Powell said the economy has once again surprised with its strength, and the S&P 500 briefly hit 7,000 before closing flat. Source: [Federal Reserve, 28 Jan](https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Bank of Canada holds at 2.25% for a second straight meeting",
+   "section": "World",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "The Bank of Canada kept its overnight rate at 2.25% and projected GDP growth of 1.1% in 2026 and 1.5% in 2027 with inflation near 2%. It noted that fourth-quarter growth likely stalled and unemployment stood at 6.8%. The bank called the review of the US-Mexico-Canada trade pact a key uncertainty. Source: [Bank of Canada, 28 Jan](https://www.bankofcanada.ca/2026/01/fad-press-release-2026-01-28/)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Microsoft beats but record $37.5 billion AI capex and slower Azure growth sink the shares",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Fiscal second-quarter revenue rose 17% to $81.27 billion with adjusted EPS of $4.14 against $3.97 expected. Azure grew 39%, while capex jumped about 66% to $37.5 billion, two thirds on short-lived GPU and CPU assets. Shares fell about 7% after hours and about 11% on Thursday, on track for their worst day since 2020. Source: [Microsoft via SEC, 28 Jan](https://www.sec.gov/Archives/edgar/data/789019/000119312526027198/msft-ex99_1.htm)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Meta beats, guides above the Street and lifts 2026 capex to $115–135 billion",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Meta's Q4 revenue rose 24% to $59.89 billion with EPS of $8.88 and net income of $22.77 billion, up 9%. Its first-quarter 2026 revenue guidance of $53.5–56.5 billion topped the $51.4 billion consensus. Meta guided 2026 capex to $115–135 billion against $72.2 billion in 2025, and shares rose about 8% on Thursday. Source: [Meta via SEC, 28 Jan](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003832/meta-12312025xexhibit991.htm)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Tesla beats estimates but posts its first-ever annual revenue decline",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "Tesla's Q4 revenue fell 3% to $24.90 billion as automotive revenue dropped 11% to $17.69 billion, while adjusted EPS was $0.50 against $0.45 expected. Full-year 2025 revenue fell to $94.8 billion from $97.7 billion. The company also disclosed a $2 billion investment in Elon Musk's xAI. Source: [Reuters, 28 Jan](https://www.reuters.com/business/autos-transportation/tesla-revenue-beats-estimates-despite-weaker-vehicle-deliveries-2026-01-28)."
+  },
+  {
+   "idx": 5,
+   "title": "World > SK hynix posts record Q4 profit as AI memory demand explodes",
+   "section": "World",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "SK hynix's Q4 revenue rose 34% from the prior quarter, up 66% from a year earlier, to KRW 32.83 trillion. Operating profit surged 137% to KRW 19.17 trillion, about $13.5 billion, a 58% margin, ahead of the KRW 17.7 trillion consensus. The company announced its largest-ever share cancellation, and HBM revenue more than doubled in 2025. Source: [Reuters, 28 Jan](https://www.reuters.com/world/asia-pacific/sk-hynix-posts-forecast-beating-q4-profit-huge-ai-demand-2026-01-28)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > CBUAE holds its base rate at 3.65% after the Fed pause",
+   "section": "MENA",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "Following the Fed decision, the Central Bank of the UAE kept its overnight deposit facility base rate at 3.65% and applied a 50bp spread on its standing credit facility. It was the UAE's first rate decision of 2026 after three 25bp cuts between September and December 2025. Source: [WAM, 28 Jan](https://www.wam.ae/en/article/bygeulv-cbuae-maintains-base-rate-365)."
+  },
+  {
+   "idx": 7,
+   "title": "MENA > Qatar Central Bank leaves all rates unchanged",
+   "section": "MENA",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "QCB held its deposit rate at 3.85%, its lending rate at 4.35% and its repo rate at 4.10%, mirroring the Fed pause. Bahrain's Central Bank also held its overnight deposit rate at 4.25%. Source: [QNA, 28 Jan](https://qna.org.qa/en/news/news-details?id=qcb-keeps-interest-rates-unchanged&date=28/01/2026)."
+  },
+  {
+   "idx": 8,
+   "title": "MENA > FAB delivers record 2025 net profit of AED 21.11 billion",
+   "section": "MENA",
+   "cat": "Earnings",
+   "cats": [
+    "Earnings"
+   ],
+   "text": "First Abu Dhabi Bank's net profit rose 24% to AED 21.11 billion, about $5.7 billion, with profit before tax up 27% to AED 25.20 billion. Revenue grew 16% to AED 36.68 billion and non-interest income jumped 36% to AED 16.35 billion. Total assets reached AED 1.40 trillion, up 16%, and the board recommended an 80 fils per share dividend. Source: [FAB, 28 Jan](https://www.bankfab.com/-/media/fab-uds/about-fab/group/media/in-the-media/2026/fab-q4-fy25-pr-en.pdf)."
+  },
+  {
+   "idx": 9,
+   "title": "MENA > Brent settles at $68.40, capping its best January since 2023",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Brent rose 83 cents, or 1.23%, to $68.40 and WTI added 82 cents to $63.21, both the highest since late September, on Iran concerns and a weak dollar. Brent ended January up about 12% and WTI up about 10%, the biggest monthly gains since July 2023. Source: [Reuters, 28 Jan](https://www.reuters.com/business/energy/oil-prices-mixed-us-supply-worries-linger-after-winter-storm-2026-01-28)."
+  }
+ ]
+}

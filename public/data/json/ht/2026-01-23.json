@@ -1,0 +1,19 @@
+{
+ "topic": "ht",
+ "date": "2026-01-23",
+ "title": "HT project digest — 23 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-23&topic=ht",
+ "source": "/data/ht/2026-01-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance pauses BNB Smart Chain deposits and withdrawals for wallet maintenance",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Binance suspended BEP20 deposits and withdrawals from 06:55 UTC on 23 January, with maintenance starting at 07:00 UTC for about one hour. Trading was not affected. What it means for HT: Avoid BEP20 transfers to or from Binance during the maintenance window. Source: [Binance, 23 Jan](https://www.binance.com/en/support/announcement/detail/4d45a91daa214cb2816b2ffdb55a0758)."
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "topic": "crypto",
+ "date": "2026-01-14",
+ "title": "Crypto digest — 14 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-14&topic=crypto",
+ "source": "/data/crypto/2026-01-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin breaks $95,000 and reaches $97,800 on easing inflation",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin jumped more than 4% to break $95,000 and reached $97,800 in US hours, its highest level since 14 November. Ether rose 5% to 7% to about $3,380, clearing $3,300 for the first time in 2026. The move liquidated nearly $700 million of leveraged shorts. Source: [CoinDesk, 14 Jan](https://www.coindesk.com/markets/2026/01/14/bitcoin-and-ether-s-sharp-mechanical-breakouts-liquidate-nearly-usd700-million-short-positions)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Bitcoin ETFs take in $843.6 million, the largest daily inflow in months",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "US spot bitcoin ETFs pulled in $843.6 million on 14 January, with BlackRock's IBIT drawing about $648 million and Fidelity's FBTC about $125 million. Ether ETFs added $175 million. Total US spot bitcoin ETF net assets reached about $128 billion. Source: [CoinDesk, 14 Jan](https://www.coindesk.com/markets/2026/01/15/bitcoin-etfs-take-in-usd830-million-amid-positive-inflows-across-ether-solana-and-xrp)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Alpaca raises $150 million at a $1.15 billion valuation",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Brokerage infrastructure provider Alpaca closed a $150 million Series D led by Drive Capital and Citadel. Its API serves partners including Kraken and SBI Securities. It was one of the largest crypto-related private rounds of the month. Source: [Messari, 14 Jan](https://messari.io/report/crypto-venture-weekly-january-12-16-2026)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Sui mainnet stalls on a validator consensus divergence",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Sui mainnet suffered a prolonged disruption after an internal divergence in validator consensus processing left validators unable to certify new checkpoints. The network resumed normal operation after validators deployed a fix and reprocessed consensus data. The foundation said the issue was not caused by congestion. Source: [Sui Foundation, 14 Jan](https://blog.sui.io/sui-mainnet-network-stall-resolution)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > DKK Digital wins a VARA licence for virtual asset advisory",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "DKK Digital, a subsidiary of DKK Partners, received a VARA virtual asset service provider licence for advisory services in and from Dubai. It adds to its 2025 VARA broker-dealer licence and its SCA approval for stablecoin solutions. The firm targets small and medium businesses, payment firms, fintechs and exchanges. Source: [Lara on the Block, 14 Jan](https://laraontheblock.com/dkk-digital-receives-second-license-in-uae-for-stablecoin-offering-and-wallets)."
+  }
+ ]
+}

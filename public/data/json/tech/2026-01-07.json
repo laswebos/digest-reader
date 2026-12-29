@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-01-07",
+ "title": "Tech news digest — 7 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-07&topic=tech",
+ "source": "/data/tech/2026-01-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "WhatsApp adds member tags, text stickers and event reminders",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "WhatsApp rolled out group tools that let users set a role tag for each member, such as Goalkeeper, and turn any typed word into a sticker through Sticker Search. Users can also set custom early reminders for group events. Source: [Meta Newsroom, 7 Jan](https://about.fb.com/news/2026/01/whatsapp-group-chats-member-tags-text-stickers-event-reminders)."
+  },
+  {
+   "idx": 1,
+   "title": "Spotify adds Listening Activity and Request to Jam to Messages",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Spotify added an opt-in Listening Activity feature that shows friends and family what a user is playing in real time, or the last track. Request to Jam turns that activity into an invite to a shared listening session. Source: [Spotify, 7 Jan](https://newsroom.spotify.com/2026-01-07/listening-activity-request-to-jam-messages-updates)."
+  }
+ ]
+}

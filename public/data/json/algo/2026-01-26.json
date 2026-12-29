@@ -1,0 +1,59 @@
+{
+ "topic": "algo",
+ "date": "2026-01-26",
+ "title": "Algo trading digest — 26 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-26&topic=algo",
+ "source": "/data/algo/2026-01-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Optimal strategy and deep hedging for share repurchase programs",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "A machine-learning framework sets buyback execution and the bank's hedge together, limited by the bank's real trading capacity. Risk measures act directly as objective functions, and the client discount uses indifference pricing. The unified treatment showed substantial performance gains. Source: [arXiv, 26 Jan](https://arxiv.org/abs/2601.18686)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > Hummingbot v2.12.0 adds Hyperliquid HIP-3 support",
+   "section": "Quant",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The market-making framework added support for Hyperliquid HIP-3 markets and dynamic order-book initialisation. The release also adds MQTT performance reporting for controllers and 2-hour candles for Bitget perpetuals. It fixes wrong profit and loss reporting on Bitget perpetual. Source: [GitHub, 26 Jan](https://github.com/hummingbot/hummingbot/releases/tag/v2.12.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > vectorbt v0.28.4 adds an Alpaca custom data source",
+   "section": "Quant",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The vectorised backtesting library added an AlpacaData custom data source. It also fixes size granularity in from_signals and updates Seaborn settings. Several datetime and value-count tests were fixed. Source: [GitHub, 26 Jan](https://github.com/polakowo/vectorbt/releases/tag/v0.28.4)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > Bybit adjusts USDT perpetual tick sizes on 27 January",
+   "section": "Quant",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Bybit announced that tick sizes for listed USDT perpetual contracts would change at 07:30 UTC on 27 January. The exchange cited liquidity and trading experience. Grid and market-making bots must update parameters within the same week. Source: [Bybit, 26 Jan](https://announcements.bybit.com/en/article/change-tick-size-for-usdt-perpetual-contract-jan-27-2026-bltd8041beb0d0d5001)."
+  },
+  {
+   "idx": 4,
+   "title": "Quant > BIS flags faster trading as a liquidity risk in a speech on AI and digital finance",
+   "section": "Quant",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The BIS speech argues that AI can speed up trading and portfolio adjustments, which may intensify short-term price moves. It says faster-moving tokenised claims can strain liquidity and amplify volatility in stress. The remarks came in a speech on the financial stability effects of AI and digital finance. Source: [Bank for International Settlements, 26 Jan](https://www.bis.org/speeches/20260126-financial-stability-implications-artificial-intelligence-and-digital-finance)."
+  }
+ ]
+}

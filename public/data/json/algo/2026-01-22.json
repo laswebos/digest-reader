@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-01-22",
+ "title": "Algo trading digest — 22 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-22&topic=algo",
+ "source": "/data/algo/2026-01-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Quant > Binance to change spot tick sizes on 29 January",
+   "section": "Quant",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance said tick sizes for certain spot pairs will be adjusted at 05:00 UTC on 29 January to increase market liquidity. Tick sizes returned by the API will change, and bots should read them from the exchangeInfo endpoint. Existing orders keep their original tick size. Source: [Binance, 22 Jan](https://www.binance.com/en/support/announcement/detail/802cc7f4c8354199a3e6327ed6886bce)."
+  }
+ ]
+}

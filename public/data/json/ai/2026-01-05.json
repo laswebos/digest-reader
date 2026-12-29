@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-01-05",
+ "title": "AI coding digest — 5 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-05&topic=ai",
+ "source": "/data/ai/2026-01-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Clawdbot 2026.1.5 adds an image model setting and model shorthands",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Clawdbot 2026.1.5 added an image-specific model setting with fallbacks and an image tool that uses it. The release also added built-in model shorthands such as opus, sonnet, gpt and gemini in the config. Source: [GitHub, 5 Jan](https://github.com/openclaw/openclaw/releases/tag/v2026.1.5)."
+  }
+ ]
+}

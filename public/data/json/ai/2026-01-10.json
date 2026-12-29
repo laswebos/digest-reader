@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-01-10",
+ "title": "AI coding digest — 10 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-10&topic=ai",
+ "source": "/data/ai/2026-01-10.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Clawdbot 2026.1.9 adds a Microsoft Teams provider",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Clawdbot 2026.1.9 added a Microsoft Teams provider with polling, attachments and per-channel policy. It also added OpenCode Zen and MiniMax API onboarding, plus token auth profiles with an auth order. Source: [GitHub, 10 Jan](https://github.com/openclaw/openclaw/releases/tag/v2026.1.9)."
+  },
+  {
+   "idx": 1,
+   "title": "Cline 3.49.0 lets users configure an OpenTelemetry collector at runtime",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cline 3.49.0 let users configure an OpenTelemetry collector at runtime. It also removed MiniMax-2.1 from the free model list after the free trial ended. Source: [GitHub, 10 Jan](https://github.com/cline/cline/releases/tag/v3.49.0)."
+  }
+ ]
+}

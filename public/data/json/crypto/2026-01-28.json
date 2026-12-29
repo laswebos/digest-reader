@@ -1,0 +1,59 @@
+{
+ "topic": "crypto",
+ "date": "2026-01-28",
+ "title": "Crypto digest — 28 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-28&topic=crypto",
+ "source": "/data/crypto/2026-01-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Fed holds rates and bitcoin slides 7% within 48 hours",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The FOMC left its target range at 3.50% to 3.75%, with Governors Miran and Waller dissenting in favour of a 25bp cut. Bitcoin slid from about $90,400 to about $83,383 within 48 hours of the decision, a 7.3% decline. Source: [Federal Reserve, 28 Jan](https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Coinbase prediction markets go live in all 50 states through Kalshi",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Coinbase expanded its prediction markets nationwide through its Kalshi partnership, after a limited rollout announced in December. All flow is sourced from CFTC-regulated Kalshi at launch. Source: [The Block, 28 Jan](https://www.theblock.co/news/markets/2026-01-28-coinbase-prediction-markets-go-live-in-all-50-us-states-via-kalshi-387416)."
+  },
+  {
+   "idx": 2,
+   "title": "World > UK advertising watchdog bans Coinbase ads as irresponsible",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The Advertising Standards Authority banned a series of Coinbase's UK ads, ruling that they implied crypto could help viewers escape financial problems and misrepresented investing risks. The ads carried the phrase If everything is fine, don't change anything. Source: [CoinDesk, 28 Jan](https://www.coindesk.com/policy/2026/01/28/uk-advertising-watchdog-bans-coinbase-ads-as-irresponsible)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > ADGM opens a consultation on crypto mining guidance",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "ADGM's Registration Authority published Discussion Paper No. 1 of 2026, inviting feedback on proposed guidance for crypto mining carried out in or from ADGM. The comment period runs to the end of February. Source: [ADGM, 28 Jan](https://www.adgm.com/media/announcements/adgm-registration-authority-publishes-discussion-paper-on-crypto-mining-activities)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > Bybit launches dirham bank deposits and withdrawals for UAE users",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bybit said it now supports direct AED bank deposits and withdrawals for eligible UAE users through a local banking partner. Transfers are usually real-time and can take up to five business days in some cases. The service sits under Bybit's CMA-licensed framework and comes with a 750,000 AED reward pool. Source: [Chainwire, 28 Jan](http://chainwire.org/2026/01/28/bybit-launches-aed-bank-deposits-in-the-uae-with-750000-aed-reward-pool)."
+  }
+ ]
+}

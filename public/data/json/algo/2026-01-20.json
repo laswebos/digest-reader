@@ -1,0 +1,29 @@
+{
+ "topic": "algo",
+ "date": "2026-01-20",
+ "title": "Algo trading digest — 20 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-20&topic=algo",
+ "source": "/data/algo/2026-01-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Look-Ahead-Bench measures look-ahead bias in financial LLMs",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The benchmark measures memorisation bias of LLMs in practical financial workflows using alpha decay across regimes rather than question-and-answer probes. It tests Llama 3.1 8B and 70B and DeepSeek 3.2 against point-in-time inference models. Standard LLMs showed significant look-ahead bias, while the point-in-time models improved with scale. Source: [arXiv, 20 Jan](https://arxiv.org/abs/2601.13770)."
+  },
+  {
+   "idx": 1,
+   "title": "Quant > GIFT City's IFSCA proposes tighter algo-trading rules",
+   "section": "Quant",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The consultation paper would require exchange permission before any participant runs algorithmic trading and conformance testing and audits of algos by exchanges. It also proposes dummy filters on securities without price bands and penalties where orders far outnumber trades. The rules aim to deter order flooding. Source: [IFSCA, 20 Jan](https://ifsca.gov.in/CommonDirect/DownloadFile?fileName=Consultation_Algo_Trading_Final_21JAN2025_20260121_0603.pdf&id=36ff47aaeb9222f627d166fe8655d5a1)."
+  }
+ ]
+}

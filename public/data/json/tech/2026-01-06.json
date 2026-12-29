@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-01-06",
+ "title": "Tech news digest — 6 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-06&topic=tech",
+ "source": "/data/tech/2026-01-06.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Nvidia brings DLSS 4.5 with 6x multi frame generation",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Nvidia used CES 2026 to launch DLSS 4.5, with a second-generation transformer model for Super Resolution and a 6x multi frame generation mode. The 6x mode, which generates up to five extra frames per rendered frame on RTX 50-series cards, was available at once for all RTX GPUs. Source: [GeForce News, 6 Jan](https://www.nvidia.com/en-us/geforce/news/ces-2026-nvidia-geforce-rtx-announcements)."
+  },
+  {
+   "idx": 1,
+   "title": "Samsung and SK hynix reportedly ask 60 to 70% more for server DRAM",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Samsung Electronics and SK hynix pitched first-quarter server DRAM prices 60 to 70% above the fourth quarter of 2025 to Microsoft and Google, Korean media reported. Both companies were also said to prefer quarterly contracts over two- or three-year deals. Source: [TrendForce, 6 Jan](https://www.trendforce.com/news/2026/01/06/news-samsung-sk-reportedly-hike-server-dram-prices-60-70-google-microsoft-in-the-queue)."
+  },
+  {
+   "idx": 2,
+   "title": "D-Link legacy DSL routers hit by an exploited zero-day",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "D-Link warned of an unauthenticated command injection flaw, CVE-2026-0625, in legacy DSL-526B, DSL-2640B, DSL-2740R and DSL-2780B routers. VulnCheck reported exploitation since late November 2025, and D-Link has no firmware fix, so it tells owners to retire the devices. Source: [D-Link, 6 Jan](https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10488)."
+  },
+  {
+   "idx": 3,
+   "title": "xAI closes an upsized $20 billion Series E",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "xAI closed a Series E of $20 billion, above its $15 billion target. Investors included Valor, StepStone, Fidelity, the Qatar Investment Authority, MGX and Baron Capital, with Nvidia and Cisco Investments as strategic investors. Source: [xAI, 6 Jan](https://x.ai/news/series-e)."
+  }
+ ]
+}

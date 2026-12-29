@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-01-11",
+ "title": "AI coding digest — 11 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-11&topic=ai",
+ "source": "/data/ai/2026-01-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "OpenCode RCE showed any website could run code on a local machine",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "A write-up by cy.md showed that OpenCode before version 1.1.10 started an unauthenticated local web server that could run shell commands, open terminals and read files. Before version 1.0.216, any website could use that server to run code on a machine where OpenCode was running, and the flaw is CVE-2026-22812. Source: [cy.md, 11 Jan](https://cy.md/opencode-rce/)."
+  },
+  {
+   "idx": 1,
+   "title": "Clawdbot 2026.1.10 adds a debug report and a Codex CLI fallback",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Clawdbot 2026.1.10 added a table-based status command with a full read-only debug report and a Codex CLI fallback backend with resume support. It also added an OpenAI-compatible /v1/chat/completions endpoint to the gateway. Source: [GitHub, 11 Jan](https://github.com/openclaw/openclaw/releases/tag/v2026.1.10)."
+  },
+  {
+   "idx": 2,
+   "title": "Claude Code 2.1.4 adds a switch to disable background tasks",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.4 added the CLAUDE_CODE_DISABLE_BACKGROUND_TASKS environment variable to turn off background tasks and the Ctrl+B shortcut. It also fixed a stale OAuth token retry when fetching the help-improvement setting. Source: [GitHub, 11 Jan](https://github.com/anthropics/claude-code/releases/tag/v2.1.4)."
+  }
+ ]
+}

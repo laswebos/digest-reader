@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-01-09",
+ "title": "Finance digest — 9 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-09&topic=finance",
+ "source": "/data/finance/2026-01-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > US payrolls rise just 50,000 in December as unemployment falls to 4.4%",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "Nonfarm payrolls rose 50,000 against an estimate of 73,000, and November was revised down to 56,000. The unemployment rate fell to 4.4% from a forecast of 4.5%. Average hourly earnings rose 3.8% from a year earlier. Source: [BLS, 9 Jan](https://www.bls.gov/news.release/archives/empsit_01092026.htm)."
+  },
+  {
+   "idx": 1,
+   "title": "World > China's December CPI rises 0.8% and full-year 2025 prices are flat",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "China's consumer price index rose 0.8% from a year earlier in December, after a 0.2% monthly gain. Food prices rose 1.1% and pork prices fell 14.6%. For all of 2025 the CPI was unchanged from a year earlier. Source: [National Bureau of Statistics of China, 9 Jan](https://www.stats.gov.cn/sj/zxfb/202601/t20260109_1962273.html)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Aktis Oncology prices upsized US IPO at $18 to raise about $318 million",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "The cancer drug developer priced its upsized IPO at $18 per share, raising about $318 million. The deal targets a valuation of up to $945.4 million. Pricing was announced on 8 January. Source: [Reuters, 9 Jan](https://www.reuters.com/business/healthcare-pharmaceuticals/aktis-oncology-prices-upsized-us-ipo-18-per-share-2026-01-09)."
+  }
+ ]
+}

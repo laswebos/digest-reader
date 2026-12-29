@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-01-28",
+ "title": "AI models and offers digest — 28 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-28&topic=models",
+ "source": "/data/models/2026-01-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > xAI launches the Grok Imagine API",
+   "section": "World",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "xAI opened the Grok Imagine API with grok-imagine-video for image-to-video, text-to-video and video editing, including restyling scenes, adding or removing objects and motion control with native audio. xAI also listed a revamped image generation API the same day. Source: [xAI, 28 Jan](https://x.ai/news/grok-imagine-api)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Google publishes exact AI Plus, Pro and Free limits",
+   "section": "World",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Google published the exact Gemini app limits: AI Plus gets 90 Thinking prompts and 30 Gemini 3 Pro prompts a day with a 128K context, while free users get basic access and a 32K context. AI Pro at $19.99 gets 300 Thinking and 100 Pro prompts a day with a 1M context. Source: [9to5Google, 28 Jan](https://9to5google.com/2026/01/28/gemini-app-google-ai-plus)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Arabic.AI and Stanford CRFM build an Arabic LLM benchmark",
+   "section": "MENA",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "Arabic.AI partnered with Stanford's Center for Research on Foundation Models to extend the HELM evaluation into Arabic, mixing open and proprietary models. Arabic.AI said its LLM-X leads across seven benchmarks. Source: [Arabic.AI, 28 Jan](https://arabic.ai/arabic-ai-collaborates-with-stanford-universitys-center)."
+  }
+ ]
+}

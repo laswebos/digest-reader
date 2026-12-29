@@ -1,0 +1,79 @@
+{
+ "topic": "models",
+ "date": "2026-12-29",
+ "title": "AI models and offers digest — 29 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-29&topic=models",
+ "source": "/data/models/2026-12-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Ending soon > Sybil's all-model free period ends on 1 January",
+   "section": "Ending soon",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "Sybil is free on all models until 1 January 2027 at 09:00 PT, and there is no free tier after that. Its live catalogue shrank from 110 to 75 models on 28 December, so check what you rely on before the cutoff. Source: [Daily Token Show, 28 Dec](https://dailytokenshow.com/reports/2026-12-28)."
+  },
+  {
+   "idx": 1,
+   "title": "Ending soon > Chinese claim windows close on 31 December",
+   "section": "Ending soon",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "The Qiniu Conatus, Tencent Cloud TokenHub, SCNet MaaS and Ant Digital DTMaaS invite rewards all stop taking claims on 31 December. DTMaaS credits stay valid for 30 days after you claim them. Source: [Daily Token Show, 28 Dec](https://dailytokenshow.com/reports/2026-12-28)."
+  },
+  {
+   "idx": 2,
+   "title": "New models and updates > Particle-1 appears free on OpenRouter with a 1M context",
+   "section": "New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Particle AI's Particle-1 is the one new free model listed this week, with a 1M token context window. ScaleDown's Toolcall Fast left the free list. Source: [ClawLabs free model list, 28 Dec](https://github.com/ClawLabsAI/free-ai-models/releases/tag/week-2026-12-28)."
+  },
+  {
+   "idx": 3,
+   "title": "Free models and free tiers > Perplexity makes two models free for paying users",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Perplexity stopped charging for tokens on DeepSeek V4.1 Flash and Amazon Ergo 1.0 for paying subscribers, in its apps and command line, through 31 January 2027. Source: [Crypto Briefing, 27 Dec](https://cryptobriefing.com/perplexity-free-deepseek-v4-1-flash-amazon-ergo)."
+  },
+  {
+   "idx": 4,
+   "title": "Free models and free tiers > The free API map moved a lot in December",
+   "section": "Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Free-llm.com counted 38 new providers and 13 closed free tiers between 26 November and 27 December, with 121 free models added and 107 removed. The big tiers at Google AI Studio, Groq, OpenRouter, NVIDIA NIM and Cloudflare stayed free. New: Vaaya gives 200,000 tokens a day at 30 requests a minute, but it needs a GitHub account at least 90 days old. Source: [TAU-HOME, 28 Dec](https://tau-home.com/en/post/free-llm-apis-december-2026-38-providers-added-13-closed)."
+  },
+  {
+   "idx": 5,
+   "title": "Credits, trials, student and startup programs > Fireworks trains two models for free",
+   "section": "Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Fireworks opened a free serverless training tier for GLM 5.3 Flash and Inkling 2 Small: tuning and sampling cost nothing, with no token or money cap, and one free job per model per account at a time. Source: [Fireworks docs, 28 Dec](https://docs.fireworks.ai/fine-tuning/training-api/free-training)."
+  },
+  {
+   "idx": 6,
+   "title": "Open and uncensored models, third-party gateways > The top free open models on OpenRouter",
+   "section": "Open and uncensored models, third-party gateways",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "On the week's public list, Gemma 4 31B scores 80, Gemma 4 26B A4B 77, Nemotron 3 Ultra 43, GLM 5.3 40 and INTELLECT-4 32, all as free variants with 128K or more context. Source: [ClawLabs free model list, 28 Dec](https://github.com/ClawLabsAI/free-ai-models/releases/tag/week-2026-12-28).\n\nCaution: free and open models on third-party gateways can change limits or vanish without notice, and their data handling is set by the gateway, not the model maker."
+  }
+ ]
+}

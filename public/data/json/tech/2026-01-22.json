@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-01-22",
+ "title": "Tech news digest — 22 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-22&topic=tech",
+ "source": "/data/tech/2026-01-22.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "SmarterMail auth bypass is exploited to hijack admin accounts",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Attackers exploited a password-reset API bypass in SmarterMail, CVE-2026-23760, to take over administrator accounts and run code, and SmarterTools fixed it in Build 9511 on 15 January. By 27 January, Shadowserver tracked more than 6,000 SmarterMail servers as likely vulnerable, and CISA added the flaw to its list on 26 January. Source: [BleepingComputer, 22 Jan](https://www.bleepingcomputer.com/news/security/smartermail-auth-bypass-flaw-now-exploited-to-hijack-admin-accounts)."
+  },
+  {
+   "idx": 1,
+   "title": "TikTok finalizes its US joint venture",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "ByteDance finalized the TikTok USDS joint venture, with US and global investors holding 80.1% and ByteDance 19.9%. Oracle, Silver Lake and MGX each hold 15%, and TikTok said the app has more than 200 million US users. Source: [TikTok Newsroom, 22 Jan](https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc)."
+  },
+  {
+   "idx": 2,
+   "title": "Rust 1.93.0 ships",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The Rust project released Rust 1.93.0, its first stable release of the year. It was followed by a point release, 1.93.1, in February. Source: [Rust Blog, 22 Jan](https://blog.rust-lang.org/2026/01/22/Rust-1.93.0/)."
+  },
+  {
+   "idx": 3,
+   "title": "Signal adds pinned messages",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Signal began shipping pinned messages in one-on-one and group chats, starting with Android 7.71, iOS 7.93 and Desktop 7.87. Users can pin up to three messages for 24 hours, 7 days, 30 days or forever, and new group members cannot see messages pinned before they joined. Source: [Signal, 22 Jan](https://aboutsignal.com/news/signal-introduces-pinned-messages)."
+  }
+ ]
+}

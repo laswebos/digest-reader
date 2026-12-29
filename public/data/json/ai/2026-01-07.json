@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-01-07",
+ "title": "AI coding digest — 7 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-07&topic=ai",
+ "source": "/data/ai/2026-01-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.0 adds skill hot reload and forked skill contexts",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.0 lets skills hot-reload as soon as they are created or edited, and adds context: fork so a skill or slash command can run in its own sub-agent context. The release also adds wildcard Bash permission rules, a language setting for replies and hooks in agent and skill frontmatter. Source: [Claude Code changelog, 7 Jan](https://code.claude.com/docs/en/changelog#2-1-0)."
+  },
+  {
+   "idx": 1,
+   "title": "Gemini CLI 0.23.0 moves to the official ACP SDK",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Gemini CLI 0.23.0 moved to the official Agent Client Protocol SDK and added support for HTTP and SSE based MCP servers. The release also added a /auth logout command to clear credentials and auth state. Source: [GitHub, 7 Jan](https://github.com/google-gemini/gemini-cli/releases/tag/v0.23.0)."
+  }
+ ]
+}

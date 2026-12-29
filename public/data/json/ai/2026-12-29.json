@@ -1,0 +1,69 @@
+{
+ "topic": "ai",
+ "date": "2026-12-29",
+ "title": "AI coding digest — 29 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-29&topic=ai",
+ "source": "/data/ai/2026-12-29.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic says a Claude Code outage may have damaged files",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Anthropic said on 27 December that an outage in Claude Code on the web and in Claude Cowork may have left some files missing or damaged. A cloud provider caused it, and files written between about 10:40 and 11:30 UTC that day are at risk. Source: [Leverage AI, 28 Dec](https://news.leverageai.io/reports/2026-12-28-daily).\n\nWhy it matters: any run that wrote files in that window needs a check against your own copy."
+  },
+  {
+   "idx": 1,
+   "title": "Codex CLI ships another alpha with no notes",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "OpenAI tagged Codex CLI 0.181.0-alpha.34 on 28 December with two assets and no changelog. The project put out eight alphas in the last day. Source: [GitHub, 28 Dec](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)."
+  },
+  {
+   "idx": 2,
+   "title": "Codex resets usage limits a third time for the holidays",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "OpenAI reset Codex usage limits again for some accounts and plans. The reset is temporary, not a permanent increase. Check remaining hours in ChatGPT settings or with /status in the CLI. Source: [The WinCentral, 28 Dec](https://thewincentral.com/openai-codex-usage-limits-third-holiday-reset/)."
+  },
+  {
+   "idx": 3,
+   "title": "The MCP git server leaked tokens, and 2.10.0 fixes it",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "MCP reference servers v2.10.0 fix a token leak through error messages in mcp-server-git, and the filesystem server adds a 4 MiB read cap. The package needs Python 3.11 or newer, so pip on older Python still installs the old version. Source: [AI digest, 28 Dec](https://ai-digest.fjgarciahurtado.com/digest/2026/12/2026-12-28)."
+  },
+  {
+   "idx": 4,
+   "title": "GitHub now blocks Anthropic tokens in pushes by default",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "GitHub secret scanning added detectors for Anthropic and Baseten keys. Since 26 December push protection stops Anthropic OAuth tokens and client secrets by default, so such a push fails instead of reaching the remote. Source: [AI digest, 28 Dec](https://ai-digest.fjgarciahurtado.com/digest/2026/12/2026-12-28)."
+  },
+  {
+   "idx": 5,
+   "title": "vLLM 0.36.0 speaks the Anthropic Messages API",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "vLLM 0.36.0 accepts the Anthropic Messages API, so tools written for the Claude API can point at a local open model. That gives a cheap path for tests that do not need a hosted model. Source: [AI digest, 28 Dec](https://ai-digest.fjgarciahurtado.com/digest/2026/12/2026-12-28)."
+  }
+ ]
+}

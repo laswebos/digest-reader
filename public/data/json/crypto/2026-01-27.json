@@ -1,0 +1,29 @@
+{
+ "topic": "crypto",
+ "date": "2026-01-27",
+ "title": "Crypto digest — 27 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-27&topic=crypto",
+ "source": "/data/crypto/2026-01-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Tether launches USA₮ with Anchorage Digital Bank",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Tether launched USA₮, a federally regulated dollar-backed stablecoin designed for the GENIUS Act framework and issued by Anchorage Digital Bank. Cantor Fitzgerald is reserve custodian and preferred primary dealer. Source: [Tether, 27 Jan](https://tether.io/news/tether-announces-the-launch-of-usat-the-federally-regulated-dollar-backed-stablecoin-made-in-america)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Japan's FSA consults on bonds eligible as stablecoin reserves",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The FSA opened a public consultation running to 27 February on draft rules for eligible bond types as stablecoin collateral under the 2025 Payment Services Act changes. Proposed standards limit collateral to highly rated foreign bonds with at least ¥100 trillion, about $648 billion, outstanding. Source: [The Block, 27 Jan](https://www.theblock.co/news/regulation/2026-01-27-japan-bonds-stablecoin-reserves-consultation-387171)."
+  }
+ ]
+}

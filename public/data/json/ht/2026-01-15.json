@@ -1,0 +1,39 @@
+{
+ "topic": "ht",
+ "date": "2026-01-15",
+ "title": "HT project digest — 15 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-15&topic=ht",
+ "source": "/data/ht/2026-01-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Binance Margin removes 14 cross-margin and 24 isolated-margin pairs",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance Margin delisted 14 cross-margin and 24 isolated-margin pairs at 06:00 UTC on 15 January. The list includes AUDIO/BTC, SUSHI/BTC, MTL/BTC, ENS/BTC, NEO/BTC and SHIB/DOGE. What it means for HT: Reprice or remove any margin bot positions on these pairs. Source: [Binance, 15 Jan](https://www.binance.com/en/support/announcement/detail/9a5ed5122b2245b1896349d03cbd6732)."
+  },
+  {
+   "idx": 1,
+   "title": "Binance Spot API requires percent-encoded payloads before signing",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Binance's Spot API changelog set a REST change at about 07:00 UTC on 15 January. Signed endpoints must percent-encode payloads before the signature is computed. Requests that do not follow this rule are rejected with error code -1022. What it means for HT: Update any custom Binance spot signing code to encode the payload first. Source: [Binance Spot API changelog, 15 Jan](https://developers.binance.com/docs/binance-spot-api-docs/CHANGELOG)."
+  },
+  {
+   "idx": 2,
+   "title": "PHP ships 8.5.2, 8.4.17 and 8.3.30",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "PHP 8.5.2, 8.4.17 and 8.3.30 were all released on 15 January. PHP.Watch classifies 8.3.30 as a security update for the security-fixes-only 8.3 branch. Distribution packages followed on 16 January. What it means for HT: Update the PHP dashboards to the latest patch of the branch each one runs. Source: [PHP.net, 15 Jan](https://www.php.net/ChangeLog-8.php)."
+  }
+ ]
+}

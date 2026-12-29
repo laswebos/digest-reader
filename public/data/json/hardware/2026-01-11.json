@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-01-11",
+ "title": "My hardware digest — 11 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-11&topic=hardware",
+ "source": "/data/hardware/2026-01-11.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Yandex Station > Station Lite 2 owner sees firmware build dated 19 December 2025 after setup",
+   "section": "Yandex Station",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "An owner debugging spontaneous wake-ups on a Lite 2 re-ran setup on 11 January, which triggered an update. The smart-home record then showed software version 0.327.1.35 with the build date 19 December 2025. Yandex published no changelog for that build in January. Source: [4PDA, 11 Jan](https://4pda.to/forum/index.php?showtopic=1093313&view=findpost&p=141325911)."
+  }
+ ]
+}

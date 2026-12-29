@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-01-13",
+ "title": "AI coding digest — 13 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-13&topic=ai",
+ "source": "/data/ai/2026-01-13.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GitHub schedules the retirement of select Claude and OpenAI models in Copilot",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "GitHub announced that selected Claude and OpenAI models would be retired from Copilot and named suggested replacements for each. The change affects Copilot users who still pick those models in the model picker. Source: [GitHub, 13 Jan](https://github.blog/changelog/2026-01-13-upcoming-deprecation-of-select-github-copilot-models-from-claude-and-openai)."
+  },
+  {
+   "idx": 1,
+   "title": "Claude Code 2.1.6 adds config search and nested skill discovery",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.6 added search to the /config command, date range filtering to /stats and automatic discovery of skills from nested .claude/skills directories. It also added context window percentage fields to status line input. Source: [GitHub, 13 Jan](https://github.com/anthropics/claude-code/releases/tag/v2.1.6)."
+  },
+  {
+   "idx": 2,
+   "title": "Clawdbot 2026.1.12 renames chat providers to channels",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "Clawdbot 2026.1.12 renamed chat providers to channels across its CLI, RPC and config, and legacy config keys auto-migrate on load. It also added vector search for agent memories and a Synthetic model provider with Moonshot Kimi K2. Source: [GitHub, 13 Jan](https://github.com/openclaw/openclaw/releases/tag/v2026.1.12)."
+  }
+ ]
+}

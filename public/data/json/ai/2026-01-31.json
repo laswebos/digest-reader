@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-01-31",
+ "title": "AI coding digest — 31 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-31&topic=ai",
+ "source": "/data/ai/2026-01-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Censys finds 21,639 OpenClaw instances exposed to the internet",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Censys found 21,639 OpenClaw instances exposed to the public internet as of 31 January, on the default port 18789. OpenClaw listens only on localhost by default, and the project recommends an SSH tunnel for remote access. Source: [Censys, 31 Jan](https://censys.com/blog/openclaw-in-the-wild-mapping-the-public-exposure-of-a-viral-ai-assistant)."
+  },
+  {
+   "idx": 1,
+   "title": "Codex CLI 0.93.0 adds a SOCKS5 proxy and turns smart approvals on by default",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Codex CLI 0.93.0 added an optional SOCKS5 proxy listener and made smart approvals the default, with explicit approval prompts for MCP tool calls. It also added plan mode that streams plans into a dedicated view and an /apps command to browse connectors. Source: [GitHub, 31 Jan](https://github.com/openai/codex/releases/tag/rust-v0.93.0)."
+  }
+ ]
+}

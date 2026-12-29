@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-01-12",
+ "title": "AI coding digest — 12 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-12&topic=ai",
+ "source": "/data/ai/2026-01-12.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Anthropic opens Claude Cowork as a research preview",
+   "section": "",
+   "cat": "Game changer",
+   "cats": [
+    "Game changer"
+   ],
+   "text": "Anthropic opened Claude Cowork as a research preview for Claude Max subscribers on macOS. Cowork uses the same agentic architecture as Claude Code, gives Claude access to a chosen folder and can break large tasks across parallel sub-agents, without the terminal. Source: [Anthropic, 12 Jan](https://claude.com/blog/cowork-research-preview)."
+  },
+  {
+   "idx": 1,
+   "title": "Clawdbot 2026.1.11 makes plugins first-class and adds a voice call plugin",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Clawdbot 2026.1.11 made plugins a first-class feature with a loader and CLI management, and added a Voice Call plugin. It also added modular $include config files and a pre-compaction memory flush turn. Source: [GitHub, 12 Jan](https://github.com/openclaw/openclaw/releases/tag/v2026.1.11)."
+  }
+ ]
+}

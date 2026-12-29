@@ -1,0 +1,49 @@
+{
+ "topic": "finance",
+ "date": "2026-01-05",
+ "title": "Finance digest — 5 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-05&topic=finance",
+ "source": "/data/finance/2026-01-05.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > BoJ's Ueda opens 2026 vowing to keep raising rates",
+   "section": "World",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "Bank of Japan Governor Kazuo Ueda told a bankers' New Year event that the central bank will keep raising rates in line with the economy and inflation. He said wages and prices are highly likely to rise together at a moderate pace. The BoJ raised its policy rate to 0.75%, a 30-year high, on 18 December. Source: [Reuters, 5 Jan](https://www.reuters.com/world/asia-pacific/boj-keep-raising-interest-rates-governor-ueda-says-2026-01-05)."
+  },
+  {
+   "idx": 1,
+   "title": "World > US ISM manufacturing PMI falls to 47.9, lowest since October 2024",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The ISM manufacturing index slipped to 47.9 in December from 48.2 in November, under a forecast of 48.4. It was the tenth straight month of contraction, with factory employment down for an eleventh month. Input prices continued to rise. Source: [Reuters, 5 Jan](http://www.reuters.com/world/us/us-factory-sector-slumped-14-month-low-2025-ended-ism-says-2026-01-05)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Bank of Israel surprises with a 25bp cut to 4.00%",
+   "section": "MENA",
+   "cat": "Rates",
+   "cats": [
+    "Rates"
+   ],
+   "text": "The Monetary Committee lowered the benchmark rate to 4.00% from 4.25%, a second cut in a row. It cited November inflation of minus 0.5% for the month and annual inflation of 2.4%, plus a shekel that gained 3.1% against the dollar since the prior decision. The research department projected GDP growth of 5.2% for 2026 and inflation of 1.7%. Source: [Bank of Israel, 5 Jan](https://www.boi.org.il/media/mcqp5bov/january-5-2026-intrest-rate.pdf)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > ADIA leads a $770 million continuation vehicle for CDH Investments",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "A wholly owned ADIA subsidiary was lead investor in a multi-asset continuation vehicle for CDH Investments' fifth flagship fund. The portfolio was valued at $770 million at the end of December 2024 and holds mainly China-exposed mid and large-cap assets. Source: [ADIA, 5 Jan](https://www.adia.ae/media/azure/adia/media/2023/01/press-release-adia-invests-in-continuation-vehicle-managed-by-cdh-investments.pdf)."
+  }
+ ]
+}

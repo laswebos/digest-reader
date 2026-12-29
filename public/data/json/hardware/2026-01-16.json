@@ -1,0 +1,19 @@
+{
+ "topic": "hardware",
+ "date": "2026-01-16",
+ "title": "My hardware digest — 16 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-16&topic=hardware",
+ "source": "/data/hardware/2026-01-16.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Keenetic > KeeneticOS 5.0.4 preview build dated 16 January for the Hero KN-1011",
+   "section": "Keenetic",
+   "cat": "Firmware",
+   "cats": [
+    "Firmware"
+   ],
+   "text": "The release notes for the KN-1011 list a 5.0.4 build on 16 January with GnuTLS 3.8.11 fixes for five CVEs. The build also sorts DNS-based routing lists. The forum changelog thread posted the 5.0.4 preview the same day. Source: [Keenetic Support, 16 Jan](https://support.keenetic.com/hero/kn-1011/en/53072-os-5-0.html)."
+  }
+ ]
+}

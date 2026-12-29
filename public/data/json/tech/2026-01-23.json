@@ -1,0 +1,29 @@
+{
+ "topic": "tech",
+ "date": "2026-01-23",
+ "title": "Tech news digest — 23 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-23&topic=tech",
+ "source": "/data/tech/2026-01-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Meta pauses teen access to its AI characters globally",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "Meta said teens will lose access to its AI characters across all its apps until a new version with built-in parental controls is ready. The change applies to self-declared teens and to users that Meta's age-prediction technology suspects are teens. Source: [TechCrunch, 23 Jan](https://techcrunch.com/2026/01/23/meta-pauses-teen-access-to-ai-characters-ahead-of-new-version/)."
+  },
+  {
+   "idx": 1,
+   "title": "CISA adds a VMware vCenter flaw to its known exploited list",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "CISA added an out-of-bounds write flaw in Broadcom VMware vCenter Server, CVE-2024-37079, to its Known Exploited Vulnerabilities catalog. The agency cited evidence of active exploitation. Source: [CISA, 23 Jan](https://www.cisa.gov/news-events/alerts/2026/01/23/cisa-adds-one-known-exploited-vulnerability-catalog)."
+  }
+ ]
+}

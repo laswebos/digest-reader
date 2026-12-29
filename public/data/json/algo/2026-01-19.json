@@ -1,0 +1,49 @@
+{
+ "topic": "algo",
+ "date": "2026-01-19",
+ "title": "Algo trading digest — 19 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-19&topic=algo",
+ "source": "/data/algo/2026-01-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > Market making and transient impact in spot FX",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "The note studies dealer market making with quote skewing and interbank hedging under transient rather than instantaneous impact. It explores how risk management interacts with impact resilience at a given decay rate. The work is theoretical rather than empirical. Source: [arXiv, 19 Jan](https://arxiv.org/abs/2601.13421)."
+  },
+  {
+   "idx": 1,
+   "title": "Research and strategy ideas > A learnable wavelet transformer for long-short equity trading",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "WaveLSFormer trains a wavelet filter bank end to end with spectral regularisers and feeds a transformer that outputs a risk-budgeted long-short portfolio. Over five years of hourly data across six industry groups and ten seeds it reached a cumulative return of 0.607 and a Sharpe of 2.157. It beat MLP, LSTM and transformer backbones. Source: [arXiv, 19 Jan](https://arxiv.org/abs/2601.13435)."
+  },
+  {
+   "idx": 2,
+   "title": "Quant > China orders brokers to remove client-dedicated servers from exchange data centres",
+   "section": "Quant",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "The CSRC told brokerages in recent weeks to take client-dedicated servers out of local exchange data centres, Reuters reported. The move hits Chinese and foreign high-frequency traders. One source said it will likely trigger an industry shake-up as fast-trading firms lose a latency edge. Source: [Reuters, 19 Jan](https://www.reuters.com/world/china/china-curbs-flash-boys-access-exchange-data-sources-say-2026-01-19)."
+  },
+  {
+   "idx": 3,
+   "title": "Quant > Paradex outage and rollback: $650,000 refunded after unintended liquidations",
+   "section": "Quant",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "The on-chain perpetuals venue suffered a platform-wide outage on 19 January affecting its user interface, API, bridge and RPC, and force-cancelled all open orders except take-profit and stop-loss orders. Its post-mortem said a database upgrade triggered a race condition that corrupted funding and market data. The venue rolled back the chain and refunded about $650,000 to roughly 200 users. Source: [Cointelegraph, 19 Jan](https://cointelegraph.com/news/paradex-refunds-650k-users-bug-liquidations)."
+  }
+ ]
+}

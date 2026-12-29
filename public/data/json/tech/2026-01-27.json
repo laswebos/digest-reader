@@ -1,0 +1,59 @@
+{
+ "topic": "tech",
+ "date": "2026-01-27",
+ "title": "Tech news digest — 27 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-27&topic=tech",
+ "source": "/data/tech/2026-01-27.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "EU opens a DSA investigation into X over Grok",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The European Commission opened a formal DSA investigation into X and extended its 2023 probe to check whether X assessed and mitigated risks from deploying Grok on the platform. The Commission said the risks include illegal content such as manipulated sexually explicit images that may amount to child sexual abuse material. Source: [European Commission, 27 Jan](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_203)."
+  },
+  {
+   "idx": 1,
+   "title": "EU opens DMA proceedings against Google over Android and search data",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Commission began two sets of DMA specification proceedings against Google. One covers interoperability for third-party developers with Android features used by Google's own AI services such as Gemini, and the other covers free access for rival search engines to anonymised ranking, query, click and view data. Source: [European Commission, 27 Jan](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_202)."
+  },
+  {
+   "idx": 2,
+   "title": "Anthropic closes a round above $10 billion at a $350 billion valuation",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Anthropic closed its latest round above the initial $10 billion target at a $350 billion valuation, with total funding around $10 to $15 billion, CNBC reported. Coatue and Singapore's GIC led the round after a term sheet on 7 January. Source: [CNBC, 27 Jan](https://www.cnbc.com/2026/01/27/anthropic-fundraising-microsoft-nvidia.html)."
+  },
+  {
+   "idx": 3,
+   "title": "SoundCloud data breach affects 29.8 million accounts",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Have I Been Pwned added 29.8 million SoundCloud accounts, with emails, names, usernames, avatars and locations, from a breach that SoundCloud confirmed in December. The ShinyHunters group claimed the data and released it after an extortion attempt, and SoundCloud said no passwords or financial data was involved. Source: [BleepingComputer, 27 Jan](https://www.bleepingcomputer.com/news/security/have-i-been-pwned-soundcloud-data-breach-impacts-298-million-accounts)."
+  },
+  {
+   "idx": 4,
+   "title": "Fortinet FortiCloud SSO bypass is exploited in the wild",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Fortinet disclosed CVE-2026-24858, an authentication bypass that lets anyone with a FortiCloud account and a registered device log in to other customers' FortiOS, FortiManager, FortiAnalyzer, FortiProxy and FortiWeb devices when SSO is enabled. Fortinet locked two malicious FortiCloud accounts on 22 January and disabled FortiCloud SSO globally on 26 January before restoring it the next day. Source: [Fortinet PSIRT, 27 Jan](https://fortiguard.fortinet.com/psirt/FG-IR-26-060)."
+  }
+ ]
+}

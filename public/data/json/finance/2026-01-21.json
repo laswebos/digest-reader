@@ -1,0 +1,39 @@
+{
+ "topic": "finance",
+ "date": "2026-01-21",
+ "title": "Finance digest — 21 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-21&topic=finance",
+ "source": "/data/finance/2026-01-21.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > UK inflation jumps to 3.4%, the highest in the G7",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "UK CPI rose 3.4% from a year earlier in December, up from 3.2% in November and above the 3.3% consensus. Services inflation was 4.5% and core inflation 3.2%. Economists still expected the Bank of England to cut rates later in 2026 as energy effects fade. Source: [UK ONS, 21 Jan](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/december2025)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Deutsche Boerse agrees to buy Allfunds for €5.3 billion",
+   "section": "World",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Deutsche Boerse reached a deal to acquire wealth-tech firm Allfunds at a valuation of €5.3 billion, about $6.19 billion. The purchase adds fund distribution reach to its post-trade and data businesses. The German exchange operator announced the deal on 21 January. Source: [Reuters, 21 Jan](https://www.reuters.com/business/deutsche-boerse-reaches-deal-acquire-allfunds-2026-01-21)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Nofoth and Alwasail start trading on the Saudi main market",
+   "section": "MENA",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Nofoth Food Products and Alwasail Industrial moved from the Nomu parallel market to the main TASI market on 21 January. Both trade with 10% daily price limits. The Saudi Exchange confirmed the two transfers in its January report. Source: [Argaam, 21 Jan](https://www.argaam.com/en/article/articledetail/id/1873550)."
+  }
+ ]
+}

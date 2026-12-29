@@ -1,0 +1,19 @@
+{
+ "topic": "algo",
+ "date": "2026-01-09",
+ "title": "Algo trading digest — 9 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-09&topic=algo",
+ "source": "/data/algo/2026-01-09.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Research and strategy ideas > DeePM: regime-robust deep learning for systematic macro portfolios",
+   "section": "Research and strategy ideas",
+   "cat": "Research",
+   "cats": [
+    "Research"
+   ],
+   "text": "DeePM combines a directed delay mechanism for asynchronous data, a macroeconomic graph prior and a differentiable worst-window risk proxy. In 2010 to 2025 backtests on 50 futures with realistic costs it roughly doubled the risk-adjusted return of classical trend-following and passive benchmarks. It also beat the Momentum Transformer by about 50%. Source: [arXiv, 9 Jan](https://arxiv.org/abs/2601.05975)."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "topic": "finance",
+ "date": "2026-01-19",
+ "title": "Finance digest — 19 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-19&topic=finance",
+ "source": "/data/finance/2026-01-19.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > China's economy grows 5.0% in 2025 as Q4 beats forecasts",
+   "section": "World",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The National Bureau of Statistics reported full-year 2025 GDP growth of 5.0%, meeting the official target of around 5%. Fourth-quarter growth was 4.5% from a year earlier, above forecasts, with a 1.2% quarterly gain. Source: [National Bureau of Statistics of China, 19 Jan](https://www.stats.gov.cn/english/PressRelease/202601/t20260119_1962328.html)."
+  },
+  {
+   "idx": 1,
+   "title": "MENA > IMF raises its MENA growth forecast to 3.9% for 2026",
+   "section": "MENA",
+   "cat": "Macro data",
+   "cats": [
+    "Macro data"
+   ],
+   "text": "The World Economic Outlook update lifted global growth to 3.3% for 2026 and projected Middle East and Central Asia growth of 3.9% in 2026 and 4.0% in 2027. The region's 2026 forecast was revised up by 0.2 point. Saudi Arabia's 2026 forecast rose to 4.5% from 4.0%. Source: [IMF, 19 Jan](https://www.imf.org/-/media/files/publications/weo/2026/january/english/text.pdf)."
+  }
+ ]
+}

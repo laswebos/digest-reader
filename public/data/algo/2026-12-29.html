@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Algo trading digest — 29 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>Algo trading digest — 29 Dec 2026</h1>
+<p>Rules, tools and papers for people who automate trading. Every item names its source.</p>
+<h3>1. <span class="cat">Regulation</span> Saudi Exchange caps algos at 20 orders per executed trade</h3>
+<p>The Saudi Exchange now limits algorithmic traders to 20 orders for every trade they execute on the Main Market, and it can charge a fee on the excess. The amended trading and membership rules took effect when published on 24 December. Source: <a href="https://thefxtimes.com/index?go=topics&more=8601">The Times FX, 27 Dec</a>.</p>
+<h3>2. <span class="cat">Regulation</span> UK regulator warns against giving AI agents bank passwords</h3>
+<p>The Financial Conduct Authority told consumers not to share banking passwords or login details with AI agents, and published research showing one in eight adults would let an agent invest £100 without approving each trade. Nearly a third of 18 to 24 year olds have used a personal AI agent. Source: <a href="https://coingoro.com/2026/12/29/a-trading-limit-cant-tell-an-exchange-whether-an-ai-agent-followed-its-owners-intent">Coingoro, 29 Dec</a>.</p>
+<h3>3. <span class="cat">Releases</span> TradingView splits the Strategy Report chart into three tabs</h3>
+<p>On 24 December TradingView split the performance chart in its Strategy Report into Equity, Cumulative PnL and Drawdown tabs. It also added markets from the Lighter exchange. Nothing changed in Pine Script that week. Source: <a href="https://zynalgo.com/blog/tradingview-indicator-news-week-december-28-2026">ZynAlgo, 28 Dec</a>.</p>
+<h3>4. <span class="cat">Paper</span> Estimating queue position from level-2 books</h3>
+<p>Firoozye and Treleaven estimate how much size sits ahead of a passive order using only aggregated level-2 depth, trained against level-3 data. Passive execution depends on that queue position, and most venues do not publish it. Source: paper, <a href="https://arxiv.org/abs/2612.36065">arXiv 2612.36065, 22 Dec</a>.</p>
+<h3>5. <span class="cat">Paper</span> How fair can auto-deleveraging be?</h3>
+<p>Pranay Anchuri models how a perpetual futures exchange chooses which winning accounts to cut when it cannot liquidate losers fast enough. It compares fairness rules against the extra risk each one adds, which matters for anyone holding positions through a fast move. Source: paper, <a href="https://arxiv.org/abs/2612.40535">arXiv 2612.40535, 24 Dec</a>.</p>
+<h3>6. <span class="cat">Data</span> AI agents get trading limits that cannot read intent</h3>
+<p>A DEX-Trade executive argues that a fixed budget and a ban on withdrawals do not tell an exchange whether an agent's order matched its owner's goal, and points to Coinbase and Binance opening to agent applications. A rules-based bot can be inspected in advance; an agent that plans its own steps cannot. Source: <a href="https://coingoro.com/2026/12/29/a-trading-limit-cant-tell-an-exchange-whether-an-ai-agent-followed-its-owners-intent">Coingoro, 29 Dec</a>.</p>
+<h2 class="plain">Worth reading</h2>
+<p class="note">The queue-position paper is the pick: if you place passive orders, the size ahead of you sets your fill odds, and this gives a way to estimate it without a level-3 feed.</p>
+<h2 class="plain">Notes</h2>
+<p class="note">Quantocracy, Markets Media, The Trade and WatersTechnology carried nothing new for 28 to 29 December in the holiday window; the items above come from Finance Magnates, Argaam's reporting on the Saudi rules, ZynAlgo and arXiv.</p>
+</body></html>

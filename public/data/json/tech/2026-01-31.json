@@ -1,0 +1,19 @@
+{
+ "topic": "tech",
+ "date": "2026-01-31",
+ "title": "Tech news digest — 31 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-31&topic=tech",
+ "source": "/data/tech/2026-01-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Apple auto-updates App Store age ratings to its new system",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Apple automatically updated App Store age ratings to its new system for devices on iOS 26, iPadOS 26 and other current releases. Developers had to answer new age-rating questions by 31 January. Source: [Apple Developer, 31 Jan](https://developer.apple.com/news/upcoming-requirements?id=07242025a)."
+  }
+ ]
+}

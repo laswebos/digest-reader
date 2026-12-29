@@ -1,0 +1,39 @@
+{
+ "topic": "crypto",
+ "date": "2026-01-23",
+ "title": "Crypto digest — 23 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-23&topic=crypto",
+ "source": "/data/crypto/2026-01-23.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > UBS explores crypto investing for select private-bank clients",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "UBS planned to let some Swiss private-bank clients buy and sell bitcoin and ether, with possible expansion to Asia-Pacific and the US. River's research put 60% of the top 25 US banks in bitcoin. Source: [Reuters, 23 Jan](https://www.reuters.com/business/finance/ubs-explores-crypto-investing-select-private-banking-clients-bloomberg-news-2026-01-23)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Coinbase lets users borrow up to $1 million against staked ether",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Coinbase launched borrowing for eligible US customers, except in New York, using its tokenized staked ether as collateral for up to $1 million in USDC. Loans are powered by Morpho, are overcollateralized with variable rates and require a loan-to-value below 86% to avoid liquidation. Source: [CoinDesk, 23 Jan](https://www.coindesk.com/markets/2026/01/23/coinbase-lets-users-borrow-up-to-usd1-million-against-staked-ether-without-selling)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Stake RWA gets VARA in-principle approval for a tokenized real-estate broker-dealer",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Stake RWA FZE obtained in-principle approval from VARA to operate as a virtual asset service provider. The firm is moving toward a full licence for regulated broker-dealer services focused on tokenized real estate and fractional ownership. The approval is subject to remaining VARA conditions. Source: [Unlock Blockchain, 23 Jan](http://www.unlock-bc.com/en/stake-rwa-secures-vara-in-principle-approval-with-support-from-rasma-legal)."
+  }
+ ]
+}

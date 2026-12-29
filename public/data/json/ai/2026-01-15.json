@@ -1,0 +1,29 @@
+{
+ "topic": "ai",
+ "date": "2026-01-15",
+ "title": "AI coding digest — 15 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-15&topic=ai",
+ "source": "/data/ai/2026-01-15.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Agentic memory for GitHub Copilot enters public preview",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GitHub opened a public preview of Copilot memory for all paid Copilot plans. Copilot builds a repository-specific understanding while it works with the coding agent, code review and the CLI, and keeps useful details for later tasks. Source: [GitHub, 15 Jan](https://github.blog/changelog/2026-01-15-agentic-memory-for-github-copilot-is-in-public-preview)."
+  },
+  {
+   "idx": 1,
+   "title": "Clawdbot 2026.1.14-1 adds web search and a browser relay",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Clawdbot 2026.1.14-1 added web_search and web_fetch tools through the Brave API, with first-time setup in onboarding. It also added a Chrome extension relay mode for browser control and an expanded security audit command. Source: [GitHub, 15 Jan](https://github.com/openclaw/openclaw/releases/tag/v2026.1.14-1)."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-01-26",
+ "title": "AI coding digest — 26 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-26&topic=ai",
+ "source": "/data/ai/2026-01-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Clawdbot reaches the front page of Hacker News",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Clawdbot, an open-source personal AI assistant from Peter Steinberger, reached the front page of Hacker News with a post that linked its GitHub repository. The thread drew hundreds of comments about running an always-on agent with access to messages and local files. Source: [GitHub, 26 Jan](https://github.com/clawdbot/clawdbot)."
+  },
+  {
+   "idx": 1,
+   "title": "GitHub moves Copilot coding agent sessions into a new Agents tab",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GitHub moved Copilot coding agent sessions into a new Agents tab inside the repository, with redesigned session logs and a way to resume work in Copilot CLI. The tab replaces the separate page for managing agent tasks. Source: [GitHub, 26 Jan](https://github.blog/changelog/2026-01-26-introducing-the-agents-tab-in-your-repository)."
+  },
+  {
+   "idx": 2,
+   "title": "GPT-5.2-Codex reaches Visual Studio, JetBrains, Xcode and Eclipse",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GPT-5.2-Codex became generally available in Copilot for Visual Studio, JetBrains IDEs, Xcode and Eclipse on Enterprise, Business, Pro and Pro+ plans. It had reached general availability in the main Copilot experience on 14 January. Source: [GitHub, 26 Jan](https://github.blog/changelog/2026-01-26-gpt-5-2-codex-is-now-available-in-visual-studio-jetbrains-ides-xcode-and-eclipse)."
+  }
+ ]
+}

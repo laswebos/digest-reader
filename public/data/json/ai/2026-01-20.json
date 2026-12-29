@@ -1,0 +1,19 @@
+{
+ "topic": "ai",
+ "date": "2026-01-20",
+ "title": "AI coding digest — 20 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-20&topic=ai",
+ "source": "/data/ai/2026-01-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Claude Code 2.1.14 fixes a context limit regression and adds history autocomplete",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.14 added history-based autocomplete in bash mode, search in the installed plugins list and the ability to pin plugins to a git commit SHA. It also fixed a regression that blocked users at about 65% context use instead of about 98%. Source: [GitHub, 20 Jan](https://github.com/anthropics/claude-code/releases/tag/v2.1.14)."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-01-26",
+ "title": "Tech news digest — 26 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-26&topic=tech",
+ "source": "/data/tech/2026-01-26.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Nvidia invests $2 billion in CoreWeave to fund more than 5 GW of AI factories",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Nvidia bought 22,935,780 CoreWeave Class A shares at $87.20 for $2 billion, nearly doubling its stake. The two companies set a framework to build more than 5 gigawatts of AI factories by 2030, and CoreWeave will be among the first to deploy Nvidia's Vera CPU. Source: [NVIDIA Newsroom, 26 Jan](https://nvidianews.nvidia.com/news/nvidia-and-coreweave-strengthen-collaboration-to-accelerate-buildout-of-ai-factories)."
+  },
+  {
+   "idx": 1,
+   "title": "Nvidia is set to pass Apple as TSMC's largest customer",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "Creative Strategies projects that Nvidia will generate about $33 billion of TSMC revenue in 2026, about 22% of the total, against roughly $27 billion from Apple. Jensen Huang said on a podcast that Nvidia is TSMC's largest customer now. Source: [CNBC, 26 Jan](https://www.cnbc.com/2026/01/26/nvidia-set-to-supplant-apple-as-tsmcs-largest-customer.html)."
+  },
+  {
+   "idx": 2,
+   "title": "Microsoft patches an actively exploited Office zero-day",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Microsoft shipped an out-of-band update for CVE-2026-21509, a security-feature bypass that gets around OLE mitigations in Office 2016 through Microsoft 365 Apps for Enterprise. CISA added the flaw to its known exploited list the same day, and NHS Digital flagged ongoing exploitation. Source: [BleepingComputer, 26 Jan](https://www.bleepingcomputer.com/news/microsoft/microsoft-patches-actively-exploited-office-zero-day-vulnerability)."
+  },
+  {
+   "idx": 3,
+   "title": "Apple introduces a new AirTag with longer range",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Apple unveiled the second-generation AirTag with longer Bluetooth range, a louder speaker, improved Precision Finding and Apple Watch support, at the same $29 price for one or $99 for four. Apple shipped iOS, iPadOS and watchOS 26.2.1 on the same day to add support. Source: [Apple Newsroom, 26 Jan](https://www.apple.com/newsroom/2026/01/apple-introduces-new-airtag-with-expanded-range-and-improved-findability)."
+  }
+ ]
+}

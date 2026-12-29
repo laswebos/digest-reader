@@ -1,0 +1,39 @@
+{
+ "topic": "models",
+ "date": "2026-01-20",
+ "title": "AI models and offers digest — 20 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-20&topic=models",
+ "source": "/data/models/2026-01-20.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > OpenAI offers a one-month free ChatGPT Plus trial",
+   "section": "World",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "OpenAI ran a limited-time promotion that gave users one month of ChatGPT Plus at no cost, with reports from India and the United States. The offer required financial details on file, and it followed an earlier Indian promotion that made ChatGPT Go free for a year. Source: [Gadgets360, 20 Jan](https://www.gadgets360.com/ai/news/openai-offer-chatgpt-plus-is-now-free-for-one-month-10790992)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Grok Code Fast 1 free period ends and Kilo Code doubles its bonus",
+   "section": "World",
+   "cat": "Ending soon",
+   "cats": [
+    "Ending soon"
+   ],
+   "text": "xAI's free Grok Code Fast 1 period ended on Friday 23 January, and the model became paid. Kilo Code doubled its first-month Kilo Pass bonus to up to $199 in free credits until 11:59pm Eastern on Monday 26 January. Source: [Kilo Code, 20 Jan](https://blog.kilo.ai/p/grok-code-fast-is-going-paid-how)."
+  },
+  {
+   "idx": 2,
+   "title": "MENA > Habibi paper describes a multi-dialect Arabic text-to-speech framework",
+   "section": "MENA",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The Habibi paper describes an open text-to-speech framework that covers more than 12 Arabic regional dialects by turning ASR corpora into TTS training data. It uses Modern Standard Arabic to dialect curriculum learning, and releases a benchmark of more than 11,000 utterances across seven dialect groups. Source: [arXiv, 20 Jan](https://arxiv.org/abs/2601.13802)."
+  }
+ ]
+}

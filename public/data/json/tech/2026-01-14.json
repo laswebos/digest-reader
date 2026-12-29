@@ -1,0 +1,49 @@
+{
+ "topic": "tech",
+ "date": "2026-01-14",
+ "title": "Tech news digest — 14 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-14&topic=tech",
+ "source": "/data/tech/2026-01-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Trump imposes a 25% tariff on advanced AI chips",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "President Trump signed a proclamation that puts an immediate 25% tariff on certain advanced computing chips, including Nvidia's H200 and AMD's MI325X, and derivative products. The tariff took effect at 12:01am Eastern on 15 January, and the order left open broader semiconductor tariffs later. Source: [Reuters, 14 Jan](https://www.reuters.com/world/us/trump-imposes-25-tariff-imports-some-advanced-computing-chips-2026-01-14)."
+  },
+  {
+   "idx": 1,
+   "title": "OpenAI signs a deal worth more than $10 billion for Cerebras compute",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "OpenAI agreed to buy up to 750 megawatts of inference capacity from Cerebras over three years, with 250 MW by the end of 2026, 500 MW by the end of 2027 and 750 MW by the end of 2028. Sources put the value above $10 billion, and Cerebras said deployment starts in early 2026. Source: [Reuters, 14 Jan](https://www.reuters.com/technology/openai-buy-compute-capacity-startup-cerebras-around-10-billion-wsj-reports-2026-01-14)."
+  },
+  {
+   "idx": 2,
+   "title": "WordPress plugin Modular DS flaw with a 10.0 severity score is exploited",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Attackers began exploiting an unauthenticated privilege-escalation flaw in the Modular DS WordPress plugin, CVE-2026-23550, which has a CVSS score of 10.0. A fix shipped in version 2.5.2 on 14 January, and more than 40,000 sites use the plugin. Source: [Patchstack, 14 Jan](https://patchstack.com/articles/critical-privilege-escalation-vulnerability-in-modular-ds-plugin-affecting-40k-sites-exploited-in-the-wild/)."
+  },
+  {
+   "idx": 3,
+   "title": "DDR4 spot prices rise almost 10% in a week",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "TrendForce said the average spot price of mainstream DDR4 1Gx8 3200MT/s memory rose 9.64% in a week, from $25.407 on 7 January to $27.857 on 14 January. Suppliers and traders held back inventory as contract prices jumped. Source: [TrendForce, 14 Jan](https://www.trendforce.com/news/2026/01/14/insights-memory-spot-price-update-dram-surges-as-sellers-hold-back-inventory-mainstream-ddr4-up-nearly-10)."
+  }
+ ]
+}

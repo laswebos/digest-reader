@@ -1,0 +1,59 @@
+{
+ "topic": "ai",
+ "date": "2026-01-14",
+ "title": "AI coding digest — 14 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-14&topic=ai",
+ "source": "/data/ai/2026-01-14.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "GitHub opens the Copilot SDK in technical preview",
+   "section": "",
+   "cat": "Dev tools",
+   "cats": [
+    "Dev tools"
+   ],
+   "text": "GitHub opened a technical preview of the Copilot SDK, with language libraries including Node.js and TypeScript, Python and Go that give programmatic access to the Copilot CLI. The SDK lets developers build agents and automations on the same runtime that powers Copilot CLI. Source: [GitHub, 14 Jan](https://github.blog/changelog/2026-01-14-copilot-sdk-in-technical-preview)."
+  },
+  {
+   "idx": 1,
+   "title": "GPT-5.2-Codex becomes generally available in GitHub Copilot",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GitHub made GPT-5.2-Codex generally available to Copilot Enterprise, Business, Pro and Pro+ users. The model can be selected from the Copilot model picker across the supported editors. Source: [GitHub, 14 Jan](https://github.blog/changelog/2026-01-14-gpt-5-2-codex-is-now-generally-available-in-github-copilot)."
+  },
+  {
+   "idx": 2,
+   "title": "GPT-5.2-Codex arrives in Windsurf with four reasoning levels",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "GPT-5.2-Codex arrived in Windsurf with four reasoning effort levels: low, medium, high and xhigh. Windsurf offered limited-time discounts on credit use for the model. Source: [Windsurf, 14 Jan](https://windsurf.com/blog/gpt-5-2-codex)."
+  },
+  {
+   "idx": 3,
+   "title": "Claude Code 2.1.7 fixes a wildcard permission bypass",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.7 fixed a security flaw where wildcard permission rules could match compound commands that contained shell operators. It also added a setting to hide turn duration messages and the ability to give feedback when accepting permission prompts. Source: [GitHub, 14 Jan](https://github.com/anthropics/claude-code/releases/tag/v2.1.7)."
+  },
+  {
+   "idx": 4,
+   "title": "Qwen Code 0.7.0 adds multi-provider model configuration",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Qwen Code 0.7.0 added multi-provider model configuration support and changed the order in which user and workspace settings override each other. It also converted IDE context from JSON to a plain text format. Source: [GitHub, 14 Jan](https://github.com/QwenLM/qwen-code/releases/tag/v0.7.0)."
+  }
+ ]
+}

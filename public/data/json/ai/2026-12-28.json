@@ -1,0 +1,73 @@
+{
+ "topic": "ai",
+ "date": "2026-12-28",
+ "title": "AI coding digest — 28 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-28&topic=ai",
+ "source": "/data/ai/2026-12-28.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Codex ships nine alpha builds in a day and fights cloud errors",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "OpenAI Codex shipped nine rust-v0.181.0-alpha.* builds in 24 hours, a sign of work on the next minor release. Users report exec-server HTTP 502 errors in the cloud workspace and disputes about rate limits and credits on Pro plans. The TypeScript and Python SDKs got a large batch of merged fixes: thread steering, per-thread instructions and tool isolation. Source: [AI Radar digest, 28 Dec](https://github.com/HuggerHustle/ai-radar/issues/599)."
+  },
+  {
+   "idx": 1,
+   "title": "Qwen Code v0.32.0 changes where Skills run",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Qwen Code 0.32.0 is a breaking release: the server no longer copies Skills on each turn and runs them from installed paths, so relative imports keep working. Source: [DevAgentRadar, 27 Dec](https://www.devagentradar.com/insights/radar-brief-2026-12-27)."
+  },
+  {
+   "idx": 2,
+   "title": "OpenCode puts a Rust client in preview",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "OpenCode released cli-rs-v0.1.0-preview.10. The new opencode-native terminal client is written in Rust, looks like the usual TUI and uses the same server. Source: [DevAgentRadar, 27 Dec](https://www.devagentradar.com/insights/radar-brief-2026-12-27)."
+  },
+  {
+   "idx": 3,
+   "title": "Claude Code 2.1.358 fixes Windows file removal",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Claude Code v2.1.358, from 24 December, improves auto mode for rm in Git Bash on Windows. The Agent SDKs also shipped TypeScript v0.3.358 and Python v0.2.205. Nothing new came from Anthropic in the last 24 hours. Source: [Claude Report, 27 Dec](https://www.claudenews.com.br/en-US/edicoes/227-2026-12-27)."
+  },
+  {
+   "idx": 4,
+   "title": "Agent-Reach is the trending project of the day",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Panniantong/Agent-Reach gained 1,913 stars in a day and leads the AI trending list. It gives agents read and search access to Twitter, Reddit, YouTube, GitHub, Bilibili and XiaoHongShu through one CLI, with no API fees, and it never posts or messages. Source: [AI Radar trends, 28 Dec](https://github.com/HuggerHustle/ai-radar/issues/594); [whatisai, 27 Dec](https://whatisai.fyi/news/github)."
+  },
+  {
+   "idx": 5,
+   "title": "A compiler built for coding agents claims 405x faster builds",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "Rysana released FTLC 0.4.27 with a Windows executable on 27 December. The C and C++ compiler targets coding agents and claims geometric means of 405x faster builds and 1.74x smaller binaries against GCC 16 at -O3. These are the vendor's own numbers. Source: [Fervor AI, 27 Dec](https://fervorai.dev/briefings/2026-12-27-0709)."
+  },
+  {
+   "idx": 6,
+   "title": "Reddit: people leave Claude for refusals, then miss its project structure",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "A post on r/ClaudeCode says the author moved to GPT and Gemini/Antigravity after refusals blocked research, but hit faster usage exhaustion and weaker project organisation. The thread has 93 points and 68 comments. Replies describe running providers side by side and keeping handoff notes. Source: [Reddit via Genisiq, 27 Dec](https://reddit.com/r/ClaudeCode/comments/1yualkf/my_experience_declauding_and_tips_on_how_to_adapt/)."
+  },
+  {
+   "idx": 7,
+   "title": "GitHub: claude-code-action climbs on the trending board",
+   "section": "",
+   "cat": "",
+   "cats": [],
+   "text": "anthropics/claude-code-action gained 253 stars in a day. It runs Claude Code on pull requests and issues, on your own runner, with API calls to Anthropic, Bedrock, Vertex AI or Microsoft Foundry. Source: [GitHub Trending Daily, 27 Dec](https://github-trending-dev.vercel.app/2026-12-27)."
+  }
+ ]
+}

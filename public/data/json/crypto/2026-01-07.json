@@ -1,0 +1,59 @@
+{
+ "topic": "crypto",
+ "date": "2026-01-07",
+ "title": "Crypto digest — 7 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-07&topic=crypto",
+ "source": "/data/crypto/2026-01-07.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Spot bitcoin ETFs post their first negative day of 2026 with $243 million out",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "After drawing $1.16 billion in the first two trading days, US spot bitcoin ETFs saw $243 million in net outflows on Tuesday. Fidelity's FBTC led with $312 million out and Grayscale's GBTC lost $83 million. BlackRock's IBIT took in $228.66 million and had drawn $888 million year-to-date. Source: [The Block, 7 Jan](https://www.theblock.co/news/markets/2026-01-07-spot-bitcoin-etfs-shift-to-negative-384566)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Barclays buys a stake in stablecoin-settlement firm Ubyx",
+   "section": "World",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Barclays bought a stake in US stablecoin clearing company Ubyx, which was launched in 2025 to reconcile tokens from different issuers. It was the bank's first such investment and part of plans to explore new forms of digital money. Source: [Reuters, 7 Jan](https://www.reuters.com/legal/transactional/barclays-buys-into-stablecoin-settlement-company-ubyx-2026-01-07)."
+  },
+  {
+   "idx": 2,
+   "title": "World > UK FCA publishes rulebook pages for the new cryptoasset regime",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "The FCA published webpages explaining the new cryptoasset regulated activities, the authorisation gateway and transitional provisions. The regime is expected to come into force on 25 October 2027, with the application window planned to open in September 2026. Source: [FCA, 7 Jan](https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation)."
+  },
+  {
+   "idx": 3,
+   "title": "MENA > RAKBANK gets CBUAE in-principle approval for a dirham-backed stablecoin",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "RAKBANK said it received in-principle approval from the Central Bank of the UAE to issue an AED-backed payment token. The token would be backed one to one by dirhams in segregated, regulated accounts, with audited smart contracts and real-time reserve attestations. Source: [The National, 7 Jan](https://www.thenationalnews.com/business/money/2026/01/07/rakbank-receives-initial-approval-to-launch-dirham-backed-stablecoin-in-uae)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > Fireblocks buys Israeli crypto-accounting startup TRES Finance for about $130 million",
+   "section": "MENA",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "Fireblocks announced its second acquisition in under three months by buying Israeli startup TRES Finance to add accounting, reconciliation, tax reporting and compliance to its platform. Terms were not disclosed, and market sources put the price near $130 million. TRES had raised $18.6 million. Source: [Globes, 7 Jan](https://en.globes.co.il/en/article-fireblocks-buys-israeli-startup-tres-finance-for-130m-1001531390)."
+  }
+ ]
+}

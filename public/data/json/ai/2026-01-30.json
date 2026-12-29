@@ -1,0 +1,39 @@
+{
+ "topic": "ai",
+ "date": "2026-01-30",
+ "title": "AI coding digest — 30 Jan 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-01-30&topic=ai",
+ "source": "/data/ai/2026-01-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Windsurf Wave 14 adds Arena Mode and Plan Mode",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Windsurf released Wave 14 with Arena Mode, which runs two Cascade agents side by side with hidden model identities so users can vote on which model did better. The same release added Plan Mode and a megaplan prompt that asks clarifying questions before making a plan. Source: [Windsurf, 30 Jan](https://windsurf.com/blog/windsurf-wave-14)."
+  },
+  {
+   "idx": 1,
+   "title": "Cline 3.56.0 adds CLI authentication for headless workflows",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Cline 3.56.0 added CLI authentication through the Vercel AI Gateway and a Cline API key for headless CI workflows. It also added Kimi-K2.5 to the Moonshot provider with 262K context, image support and prompt caching. Source: [GitHub, 30 Jan](https://github.com/cline/cline/releases/tag/v3.56.0)."
+  },
+  {
+   "idx": 2,
+   "title": "Claude Code 2.1.27 adds --from-pr and clearer debug logs",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "Claude Code 2.1.27 added a --from-pr flag to resume sessions linked to a GitHub pull request, and sessions now link to pull requests made with gh pr create. It also added tool call failures and denials to debug logs and changed permissions to respect content-level ask rules over tool-level allow. Source: [GitHub, 30 Jan](https://github.com/anthropics/claude-code/releases/tag/v2.1.27)."
+  }
+ ]
+}
