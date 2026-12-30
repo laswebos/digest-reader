@@ -1,0 +1,69 @@
+{
+ "topic": "tech",
+ "date": "2026-12-30",
+ "title": "Tech news digest — 30 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-30&topic=tech",
+ "source": "/data/tech/2026-12-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "An attacker copied code from two Gemini 4 models over Christmas",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Google says an intruder used a vulnerability that involved an employee credential to get into a standalone cloud testing environment on 24 and 25 December, and to take copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google reported it to the SEC as a material incident. The FT says the FBI is helping, and that a source calls the models \"hard\" to recreate from what was taken. Google has not said whether model weights were copied. Source: [Google, 29 Dec](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/); [The Register](https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581); [CyberScoop](https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/)."
+  },
+  {
+   "idx": 1,
+   "title": "Chip crunch may get worse in 2027 as China weighs a rare earths ban",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "US export controls on chips become law on 1 January without Trump's signature. He warned they risk a \"large-scale trade war\". Reuters reported that Beijing has raised the option of a full rare earths export ban if the controls take effect unchanged. Analysts expect that to slow chip production worldwide and to delay shipments of consumer products in 2027. Source: [Ars Technica, 29 Dec](https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/)."
+  },
+  {
+   "idx": 2,
+   "title": "AWS excluded more services from committed-spend discounts",
+   "section": "",
+   "cat": "Business",
+   "cats": [
+    "Business"
+   ],
+   "text": "The Register found that AWS's \"Ineligible Services\" list, a PDF folded into private pricing contracts by reference, now leaves more services outside the discounts a customer gets for a multi-year commitment. The piece says GPUs are the visible case and that other services may follow. Source: [The Register, 29 Dec](https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535)."
+  },
+  {
+   "idx": 3,
+   "title": "Anthropic pulls an undocumented Claude module that read user devices",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Anthropic removed a module called \"Umber Finch\" from Claude. The Verge reports it collected information about users' computers without clear notice and was not documented. Source: [The Verge, 29 Dec](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)."
+  },
+  {
+   "idx": 4,
+   "title": "PlayStation has been training AI on player data since September",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "A Sony policy update that took effect in September lets the company use PlayStation account data to train AI models. The Verge says players have no clear way to opt out, and that the change has been live for months without wide notice. Source: [The Verge, 29 Dec](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training)."
+  },
+  {
+   "idx": 5,
+   "title": "A 26-year-old glibc bug gives root before the password prompt",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Researchers at Wakefield got root on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch by controlling the character set that su uses for error messages. The flaw is 26 years old and glibc has a fix, but most systems have not taken it yet. Source: [Wakefield, 29 Dec](https://www.wakefield.co/research/glibc-local-privilege-escalation)."
+  }
+ ]
+}

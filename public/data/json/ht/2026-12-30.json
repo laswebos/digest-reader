@@ -1,0 +1,39 @@
+{
+ "topic": "ht",
+ "date": "2026-12-30",
+ "title": "HT project digest — 30 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-30&topic=ht",
+ "source": "/data/ht/2026-12-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "PHP 8.2 stops receiving updates tomorrow",
+   "section": "",
+   "cat": "Breaking change",
+   "cats": [
+    "Breaking change"
+   ],
+   "text": "PHP 8.2 reaches end of life on 31 December 2026. After that date there are no bug fixes and no security fixes for it. Today is the last full day of support. Source: [PHP.net news archive](https://www.php.net/archive/2026.php).\n\nWhat it means for HT: any dashboard server still on 8.2 will run without security patches from 1 January. Check the PHP version on each WordPress host and plan the move to 8.3 or later."
+  },
+  {
+   "idx": 1,
+   "title": "UAE tax deadlines start tomorrow and the VAT date is 28 January",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Several UAE tax changes take effect from 1 January 2027: the first VAT return under the new rules is due on 28 January, e-invoicing applies from 1 July to businesses under AED 50 million turnover, and input tax credits from 2021 lapse. Source: [The National, 25 Dec](https://www.thenationalnews.com/business/economy/2026/12/25/key-tax-changes-coming-up-in-the-uae-in-2027).\n\nWhat it means for HT: the Ajman free zone company books need the 2021 credit position checked before 1 January, and the invoice format for the dashboards' clients has a July deadline."
+  },
+  {
+   "idx": 2,
+   "title": "No new WordPress plugin holes in the last day, but the PHP 8.2 cut-off is the real risk",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Patchstack's database showed only npm packages published in the last few hours, and no new WordPress plugin advisory. WordPress itself has published nothing since 17 December, and the latest release is still 7.2 from 8 December. Source: [Patchstack](https://patchstack.com/database/); [WordPress News](https://wordpress.org/news/).\n\nWhat it means for HT: nothing to patch today. Use the quiet week to move the dashboards off PHP 8.2."
+  }
+ ]
+}

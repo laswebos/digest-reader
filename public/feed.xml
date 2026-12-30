@@ -8,6 +8,132 @@
   <updated>2026-12-30T08:00:00Z</updated>
   <generator>tools/build-data.mjs</generator>
   <entry>
+    <title>Free models and free tiers &gt; 60db gives 3,000 voice and AI credits a month on a free plan</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=0</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>60db runs text to speech, speech to text and chat APIs. The free plan costs nothing, needs no card and gives 3,000 credits a month. The pricing page marks it for personal use only, with no commercial use. Source: 60db pricing. Why it matters: you can test voice output for the HT dashboards and the Flutter app without a card.</summary>
+  </entry>
+  <entry>
+    <title>Free models and free tiers &gt; OpenAdapter free plan: 10 requests a day, 200 a month</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=1</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>OpenAdapter is a gateway that puts open models, chat and an API on one subscription. Its free plan gives 10 requests a day and 200 a month, with no card needed, on the Freemium, Lite and Pro tiers. Source: OpenAdapter pricing.</summary>
+  </entry>
+  <entry>
+    <title>Free models and free tiers &gt; Moark gives 100 free model calls a day per account</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=2</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>Moark is an OpenAI-compatible gateway with 178 models in its live list, including DeepSeek V4.1 Flash 1214, GLM 5.3 Flash and Qwen 3.8 27B. A free account gets 100 model calls a day, counted per call, and needs a Gitee login plus phone verification. It is a shared proxy, so do not send private code or data through it. Source: Moark API; Daily Token Show, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Free models and free tiers &gt; Qiniu&apos;s 100 million free tokens a day stop on 31 December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=3</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Ending soon"/>
+    <summary>Real-name verified accounts on Qiniu Cloud can call the Conatus free model with 100 million tokens a day. A top-up over 100 yuan raises the daily quota to 1 billion tokens. The claim window closes on 31 December, the same day as the Tencent Cloud TokenHub, SCNet and Ant Digital DTMaaS windows. Source: Qiniu; Daily Token Show, 29 Dec. Why it matters: a free daily batch job is only worth wiring up if you claim it before 31 December.</summary>
+  </entry>
+  <entry>
+    <title>Credits, trials and startup programs &gt; Cartesia gives startups 12 months free on its Scale plan</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=4</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>Accepted startups get a year of Cartesia Scale at no cost: 8 million shared Sonic and Ink credits each month, which is 96 million a year, plus $299 a month in Managed Agents credits. Cartesia sells speech to text, text to speech and voice agents. Source: Cartesia pricing.</summary>
+  </entry>
+  <entry>
+    <title>Credits, trials and startup programs &gt; Logits startup program goes up to $50,000 in inference credit</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=5</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>Logits gives approved AI startups free inference credit plus matched credit on paid inference. Build starts with $1,000 free and up to $4,000 matched, Launch $15,000 free and up to $10,000 matched, Scale $25,000 free and up to $25,000 matched, and Partner, by invitation, $50,000 free and up to $50,000 matched. Each amount expires six months after it reaches the account. Source: Logits startups.</summary>
+  </entry>
+  <entry>
+    <title>Credits, trials and startup programs &gt; MoonMath gives $5,000 to startups working on security and privacy</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=6</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>Zro by MoonMath.ai offers approved startups and researchers in cryptography, security and privacy up to $5,000 in inference credits, and matches eligible top-ups one to one. Source: Zro startups.</summary>
+  </entry>
+  <entry>
+    <title>Open and uncensored models, third-party gateways &gt; One AI API Key runs free Chat, Uncensored Chat and Code apps in the browser</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=7"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=7</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>One AI API Key is a small independent gateway for models from DeepSeek, Step, GLM and others. Its free browser apps take no card and no API key, and share a daily allowance of 1,000 requests and 30 million tokens. Model names and providers are not published in detail, and the &quot;Uncensored Chat&quot; mode has no stated safety rules. Source: One AI API Key. Why it matters: the free allowance is large, but a gateway with no published provider list can change or log what you send.</summary>
+  </entry>
+  <entry>
+    <title>An attacker copied code from two Gemini 4 models over Christmas</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=tech&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=tech&amp;i=0</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Breach"/>
+    <summary>Google says an intruder used a vulnerability that involved an employee credential to get into a standalone cloud testing environment on 24 and 25 December, and to take copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google reported it to the SEC as a material incident. The FT says the FBI is helping, and that a source calls the models &quot;hard&quot; to recreate from what was taken. Google has not said whether model weights were copied. Source: Google, 29 Dec; The Register; CyberSc</summary>
+  </entry>
+  <entry>
+    <title>Chip crunch may get worse in 2027 as China weighs a rare earths ban</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=tech&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=tech&amp;i=1</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Policy"/>
+    <summary>US export controls on chips become law on 1 January without Trump&apos;s signature. He warned they risk a &quot;large-scale trade war&quot;. Reuters reported that Beijing has raised the option of a full rare earths export ban if the controls take effect unchanged. Analysts expect that to slow chip production worldwide and to delay shipments of consumer products in 2027. Source: Ars Technica, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>AWS excluded more services from committed-spend discounts</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=tech&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=tech&amp;i=2</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Business"/>
+    <summary>The Register found that AWS&apos;s &quot;Ineligible Services&quot; list, a PDF folded into private pricing contracts by reference, now leaves more services outside the discounts a customer gets for a multi-year commitment. The piece says GPUs are the visible case and that other services may follow. Source: The Register, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic pulls an undocumented Claude module that read user devices</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=tech&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=tech&amp;i=3</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Security"/>
+    <summary>Anthropic removed a module called &quot;Umber Finch&quot; from Claude. The Verge reports it collected information about users&apos; computers without clear notice and was not documented. Source: The Verge, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>PlayStation has been training AI on player data since September</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=tech&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=tech&amp;i=4</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Policy"/>
+    <summary>A Sony policy update that took effect in September lets the company use PlayStation account data to train AI models. The Verge says players have no clear way to opt out, and that the change has been live for months without wide notice. Source: The Verge, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>A 26-year-old glibc bug gives root before the password prompt</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=tech&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=tech&amp;i=5</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Security"/>
+    <summary>Researchers at Wakefield got root on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch by controlling the character set that su uses for error messages. The flaw is 26 years old and glibc has a fix, but most systems have not taken it yet. Source: Wakefield, 29 Dec.</summary>
+  </entry>
+  <entry>
     <title>US court suspends approvals for single-stock perpetual futures</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=0"/>
     <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=0</id>
@@ -69,6 +195,33 @@
     <category term="algo"/>
     <category term="Study"/>
     <summary>Rob Hanna checked all 50 S&amp;P 500 death crosses since 1928 on Norgoate data. The index rose while the cross was in effect in 37 of 50 cases, 74% of the time, and the most recent one, April to July 2025, gained 14.7%. The problem is the tail: the average drawdown across the 50 was 13.0%, five cases fell at least 45%, and the 1929 instance never got back to breakeven. Average gain was 1.3%, median 4.3%. Source: Quantifiable Edges, 28 Dec.</summary>
+  </entry>
+  <entry>
+    <title>PHP 8.2 stops receiving updates tomorrow</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ht&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ht&amp;i=0</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="ht"/>
+    <category term="Breaking change"/>
+    <summary>PHP 8.2 reaches end of life on 31 December 2026. After that date there are no bug fixes and no security fixes for it. Today is the last full day of support. Source: PHP.net news archive. What it means for HT: any dashboard server still on 8.2 will run without security patches from 1 January. Check the PHP version on each WordPress host and plan the move to 8.3 or later.</summary>
+  </entry>
+  <entry>
+    <title>UAE tax deadlines start tomorrow and the VAT date is 28 January</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ht&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ht&amp;i=1</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="ht"/>
+    <category term="Regulation"/>
+    <summary>Several UAE tax changes take effect from 1 January 2027: the first VAT return under the new rules is due on 28 January, e-invoicing applies from 1 July to businesses under AED 50 million turnover, and input tax credits from 2021 lapse. Source: The National, 25 Dec. What it means for HT: the Ajman free zone company books need the 2021 credit position checked before 1 January, and the invoice format for the dashboards&apos; clients has a July deadline.</summary>
+  </entry>
+  <entry>
+    <title>No new WordPress plugin holes in the last day, but the PHP 8.2 cut-off is the real risk</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ht&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ht&amp;i=2</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="ht"/>
+    <category term="Security"/>
+    <summary>Patchstack&apos;s database showed only npm packages published in the last few hours, and no new WordPress plugin advisory. WordPress itself has published nothing since 17 December, and the latest release is still 7.2 from 8 December. Source: Patchstack; WordPress News. What it means for HT: nothing to patch today. Use the quiet week to move the dashboards off PHP 8.2.</summary>
   </entry>
   <entry>
     <title>Anthropic says a Claude Code outage may have damaged files</title>
@@ -393,158 +546,5 @@
     <category term="crypto"/>
     <category term="Markets"/>
     <summary>Bitcoin traded at $49,150 at 04:37 UTC, up 0.3% on the day, in a range of $48,692 to $49,279. Ether traded at $1,571, up 0.8%. About $7.6 million of bitcoin positions were liquidated, and 82% of that was short positions, so traders who bet on a fall lost money. The Fear and Greed Index stayed at 13, extreme fear. Bitcoin fell to $47,644 on 28 December after news of US strikes on Cuba. Source: Blockmetric, 29 Dec; RadarFlow, 29 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Mt Gox moves 34,358 bitcoin, nearly all its tracked coins</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=1</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Markets"/>
-    <summary>Two wallets linked to the failed exchange sent 24,051.76 BTC and 10,306.35 BTC at 04:27 and 04:36 UTC on 28 December. That is 34,358 BTC, about $1.66 billion. Twelve transactions moved the coins to eight new addresses, five of them holding 6,000.10 BTC each. None of the coins had moved again by 05:57 UTC. The trustee has not said why, and the repayment deadline is 31 October 2027. Source: crypto.news, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; The Coinbase attacker tested exchanges for 18 months first</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=2</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Breach"/>
-    <summary>Analysis firm BitOK says the attacker behind the Christmas Day theft plan worked from at least May 2025, ran 340 test operations from 164 wallets across several exchanges, and linked at least 57 Coinbase accounts to the same person. Two days before the attack, the attacker put in $400,000 and took out $396,000 97 seconds later. BitOK puts the loss at about $87.6 million, made with $409,000 of stablecoins. Coinbase calls it a small amount of corporate cash. Source: Cointelegraph, 29 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Bitcoin heads for its worst quarter since at least 2018</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=3</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Markets"/>
-    <summary>Bitcoin is down about 42.3% in the fourth quarter through 28 December, according to CoinGlass data cited by Cointelegraph. December alone is down 19%. The week still closed 6.1% higher at $49,250, and the low of the week was $47,644 on 28 December. Source: Cointelegraph, 29 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Azerbaijan bans crypto payments and adds a 14% withholding tax</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=4</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Regulation"/>
-    <summary>Parliament passed the law &quot;On the Crypto-Asset Market&quot; in a third reading on 28 December. It has 44 articles and bans the use of crypto assets as a means of payment. People can still buy, sell and hold coins. Providers get six months after the law takes effect to obtain approval, and a 14% withholding tax applies to some crypto transactions. Source: crypto.news, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; The federal year to comply ends, and most VARA first approvals have no CMA number</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=5</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Regulation"/>
-    <summary>The UAE capital market law took effect on 1 January 2026 and gave covered firms one year under Article 83 to put their affairs in order, so the window ends this week. On 28 December, bitcoin.ae counted a Capital Market Authority number for only 6 of the 19 firms holding a first VARA approval, while all 65 fully licensed firms have one. CryptoGov found no published extension of the deadline. Source: bitcoin.ae, 28 Dec; CryptoGov, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; UAE crypto platforms start tax reporting on 1 January</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=6</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Regulation"/>
-    <summary>Under the Ministry of Finance schedule, platforms with a qualifying UAE presence must collect a tax residence self-certification from new customers from 1 January 2027. Existing customers must be covered by 31 December 2027. The first information exchange with other tax authorities comes in 2028. Source: iRunMedia, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; Dubai Police took a live crypto payment and opens it to the public</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=7"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=7</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Tech and upgrades"/>
-    <summary>Dubai Finance and Dubai Police completed a live crypto payment for a Police Clearance Certificate in December, and say the service opens to the public in the next few weeks. The payment ran through Crypto.com, operated locally by Foris DAX Middle East, the first virtual asset provider with a stored value facilities licence from the UAE Central Bank. Source: LARA on the Block, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; The Iran war did not move crypto business out of the UAE</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=8"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=8</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Institutional"/>
-    <summary>Nearly 10 months after the war, a Marex strategist sees no clear shift of crypto activity from the UAE to Singapore or Hong Kong. In the first week of the war, stablecoin deposits beat withdrawals by about $1.3 billion on exchanges tracked by Talos during Gulf business hours. Bitcoin traded near $49,000 on 29 December. Source: CNBC, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Saudi Exchange caps algos at 20 orders per executed trade</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=algo&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=algo&amp;i=0</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Regulation"/>
-    <summary>The Saudi Exchange now limits algorithmic traders to 20 orders for every trade they execute on the Main Market, and it can charge a fee on the excess. The amended trading and membership rules took effect when published on 24 December. Source: The Times FX, 27 Dec.</summary>
-  </entry>
-  <entry>
-    <title>UK regulator warns against giving AI agents bank passwords</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=algo&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=algo&amp;i=1</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Regulation"/>
-    <summary>The Financial Conduct Authority told consumers not to share banking passwords or login details with AI agents, and published research showing one in eight adults would let an agent invest £100 without approving each trade. Nearly a third of 18 to 24 year olds have used a personal AI agent. Source: Coingoro, 29 Dec.</summary>
-  </entry>
-  <entry>
-    <title>TradingView splits the Strategy Report chart into three tabs</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=algo&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=algo&amp;i=2</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Releases"/>
-    <summary>On 24 December TradingView split the performance chart in its Strategy Report into Equity, Cumulative PnL and Drawdown tabs. It also added markets from the Lighter exchange. Nothing changed in Pine Script that week. Source: ZynAlgo, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Estimating queue position from level-2 books</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=algo&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=algo&amp;i=3</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Paper"/>
-    <summary>Firoozye and Treleaven estimate how much size sits ahead of a passive order using only aggregated level-2 depth, trained against level-3 data. Passive execution depends on that queue position, and most venues do not publish it. Source: paper, arXiv 2612.36065, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>How fair can auto-deleveraging be?</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=algo&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=algo&amp;i=4</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Paper"/>
-    <summary>Pranay Anchuri models how a perpetual futures exchange chooses which winning accounts to cut when it cannot liquidate losers fast enough. It compares fairness rules against the extra risk each one adds, which matters for anyone holding positions through a fast move. Source: paper, arXiv 2612.40535, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>AI agents get trading limits that cannot read intent</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=algo&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=algo&amp;i=5</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Data"/>
-    <summary>A DEX-Trade executive argues that a fixed budget and a ban on withdrawals do not tell an exchange whether an agent&apos;s order matched its owner&apos;s goal, and points to Coinbase and Binance opening to agent applications. A rules-based bot can be inspected in advance; an agent that plans its own steps cannot. Source: Coingoro, 29 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Keenetic issues fixes for a MediaTek Wi-Fi hole, but only in Preview</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=hardware&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=hardware&amp;i=0</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Fix"/>
-    <summary>Keenetic advisory KEN-PSA-2026-WD01 covers flaws in the MediaTek Wi-Fi driver, one of them high with CVE-2026-79062, plus CVE-2025-20674. Someone within radio range of the network can disrupt it or get network access. The fix is in KeeneticOS 5.2.3, in the Preview channel only; the 4.3 Long Term Support update is not out yet. Source: Keenetic security advisory, 23 Dec.</summary>
-  </entry>
-  <entry>
-    <title>TECHO5 adds a Linux 6.18 kernel to first-generation Echo Shows</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=hardware&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=hardware&amp;i=1</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Releases"/>
-    <summary>TECHO5, open firmware that replaces Fire OS with Alpine Linux and Home Assistant, puts out v1.6.90. It lets a first-generation Echo Show 8 move to its own Linux 6.18 kernel and back again, and v1.6.88 on 25 December did the same for the first-generation Echo Show 5. The older 4.9 system stays as fallback. Source: Nedved Tech, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>ARC loader reaches 5.0.17</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=hardware&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=hardware&amp;i=2</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Releases"/>
-    <summary>The ARC loader for Xpenology, the DSM 7.x boot image, is at 5.0.17 with addons dated 26.12.25, modules 26.12.22 and patches 26.05.30. The build is dated 25 December and comes as img, ova, vhdx and vmdk images. Source: GitHub, 25 Dec.</summary>
   </entry>
 </feed>

@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-30T05:04:21.788Z",
+ "stamp": "2026-12-30T05:11:47.184Z",
  "generated": "2026-12-30",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,10 +8,10 @@
   "last": "2026-12-30",
   "daily": 364
  },
- "files": 3372,
- "items": 11408,
- "digests": 3372,
- "sections": 29,
+ "files": 3375,
+ "items": 11425,
+ "digests": 3375,
+ "sections": 30,
  "categories": [
   {
    "name": "Releases",
@@ -19,7 +19,7 @@
   },
   {
    "name": "Business",
-   "count": 1185
+   "count": 1186
   },
   {
    "name": "Markets",
@@ -27,7 +27,7 @@
   },
   {
    "name": "Regulation",
-   "count": 797
+   "count": 798
   },
   {
    "name": "Dev tools",
@@ -46,12 +46,12 @@
    "count": 371
   },
   {
-   "name": "Deals",
+   "name": "Policy",
    "count": 322
   },
   {
-   "name": "Policy",
-   "count": 320
+   "name": "Deals",
+   "count": 322
   },
   {
    "name": "Tech and upgrades",
@@ -59,7 +59,7 @@
   },
   {
    "name": "Breach",
-   "count": 262
+   "count": 263
   },
   {
    "name": "Chips",
@@ -75,7 +75,7 @@
   },
   {
    "name": "Breaking change",
-   "count": 213
+   "count": 214
   },
   {
    "name": "AI",
@@ -83,7 +83,7 @@
   },
   {
    "name": "Security",
-   "count": 162
+   "count": 165
   },
   {
    "name": "Funding",
@@ -98,12 +98,12 @@
    "count": 139
   },
   {
-   "name": "Study",
-   "count": 126
+   "name": "Free tier",
+   "count": 129
   },
   {
-   "name": "Free tier",
-   "count": 122
+   "name": "Study",
+   "count": 126
   },
   {
    "name": "Performance",
@@ -154,11 +154,11 @@
    "count": 60
   },
   {
-   "name": "Test",
-   "count": 46
+   "name": "Ending soon",
+   "count": 47
   },
   {
-   "name": "Ending soon",
+   "name": "Test",
    "count": 46
   },
   {
@@ -237,21 +237,21 @@
    "id": "models",
    "label": "AI models and offers",
    "weekly": false,
-   "days": 293,
-   "items": 1103,
+   "days": 294,
+   "items": 1111,
    "first": "2026-01-05",
-   "last": "2026-12-29",
-   "md": 293
+   "last": "2026-12-30",
+   "md": 294
   },
   {
    "id": "tech",
    "label": "Tech",
    "weekly": false,
-   "days": 333,
-   "items": 2299,
+   "days": 334,
+   "items": 2305,
    "first": "2026-01-02",
-   "last": "2026-12-29",
-   "md": 333
+   "last": "2026-12-30",
+   "md": 334
   },
   {
    "id": "finance",
@@ -307,11 +307,11 @@
    "id": "ht",
    "label": "HT project",
    "weekly": false,
-   "days": 222,
-   "items": 540,
+   "days": 223,
+   "items": 543,
    "first": "2026-01-03",
-   "last": "2026-12-29",
-   "md": 222
+   "last": "2026-12-30",
+   "md": 223
   },
   {
    "id": "launches",
@@ -2152,8 +2152,8 @@
   },
   {
    "date": "2026-12-30",
-   "topics": 1,
-   "items": 7
+   "topics": 4,
+   "items": 24
   }
  ],
  "feed": {

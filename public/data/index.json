@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-30T05:04:21.788Z",
+ "stamp": "2026-12-30T05:11:47.184Z",
  "generated": "2026-12-30",
  "topics": [
   "ai",
@@ -4113,7 +4113,10 @@
    "ht"
   ],
   "2026-12-30": [
-   "algo"
+   "models",
+   "tech",
+   "algo",
+   "ht"
   ]
  },
  "titles": {
@@ -4843,6 +4846,7 @@
   "models/2026-12-27": "AI models and offers digest — 27 Dec 2026",
   "models/2026-12-28": "AI models and offers digest — 28 Dec 2026",
   "models/2026-12-29": "AI models and offers digest — 29 Dec 2026",
+  "models/2026-12-30": "AI models and offers digest — 30 Dec 2026",
   "tech/2026-01-01": "Tech news digest — 1 Jan 2026",
   "tech/2026-01-02": "Tech news digest — 2 Jan 2026",
   "tech/2026-01-03": "Tech news digest — 3 Jan 2026",
@@ -5206,6 +5210,7 @@
   "tech/2026-12-27": "Tech news digest — 27 Dec 2026",
   "tech/2026-12-28": "Tech news digest — 28 Dec 2026",
   "tech/2026-12-29": "Tech news digest — 29 Dec 2026",
+  "tech/2026-12-30": "Tech news digest — 30 Dec 2026",
   "finance/2026-01-01": "Finance digest — 1 Jan 2026",
   "finance/2026-01-02": "Finance digest — 2 Jan 2026",
   "finance/2026-01-03": "Finance digest — 3 Jan 2026",
@@ -7385,6 +7390,7 @@
   "ht/2026-12-27": "HT project digest — 27 Dec 2026",
   "ht/2026-12-28": "HT project digest — 28 Dec 2026",
   "ht/2026-12-29": "HT project digest — 29 Dec 2026",
+  "ht/2026-12-30": "HT project digest — 30 Dec 2026",
   "launches/2026-01-03": "Startups and product launches digest — 3 Jan 2026",
   "launches/2026-01-10": "Startups and product launches digest — 10 Jan 2026",
   "launches/2026-01-17": "Startups and product launches digest — 17 Jan 2026",
