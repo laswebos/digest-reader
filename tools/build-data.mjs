@@ -7,6 +7,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, copyFileSync, unli
 import { join } from "node:path";
 import { TOPICS, TOPIC_DEFS } from "./topics.mjs";
 import { extractItems } from "./extract.mjs";
+import { buildThreads } from "./build-threads.mjs";
 
 const SITE = "https://digest-reader.freebuff.site";
 const stamp = new Date().toISOString();
@@ -532,6 +533,9 @@ const stats = {
 };
 writeFileSync("public/data/stats.json", JSON.stringify(stats, null, 1));
 
+// Story threads from story-memory/<topic>.md: public/data/threads/<topic>.json and index.json.
+const threads = buildThreads({ stamp });
+
 const count = Object.values(days).reduce((n, a) => n + a.length, 0);
 console.log("index.json:", Object.keys(days).length, "days,", count, "files");
 console.log("search-index.json:", searchItems.length, "items in", months.length, "month file(s)");
@@ -544,3 +548,9 @@ console.log(
   Object.keys(related).length
 );
 console.log("feed.xml:", feedItems.length, "item(s)");
+console.log(
+  "threads:",
+  threads.totals.total,
+  `in ${threads.topicData.filter((t) => t.counts.total).length} topic(s)`,
+  `(${threads.totals.ongoing} ongoing, ${threads.totals.seen} seen once, ${threads.totals.dormant} dormant)`
+);

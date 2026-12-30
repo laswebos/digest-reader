@@ -496,3 +496,33 @@ dialog.tagdlg::backdrop { background: rgba(15, 20, 25, 0.45); }
   padding: 7px 10px;
   font: inherit;
 }
+
+/* Threads page */
+.threads-bar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+  margin: 0 0 18px;
+}
+.threads-bar[hidden] { display: none; }
+.threads-bar #threads-shown { margin-left: auto; }
+.thread-section { margin: 0 0 26px; }
+.thread-section h2 {
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 8px;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+.thread-section h2 .thread-count { font-weight: 400; letter-spacing: 0; text-transform: none; }
+.thread-row .snippet { margin: 6px 0 0; }
+.thread-row .meta { margin-top: 8px; }
+.thread-empty { color: var(--muted); padding: 18px 0; }

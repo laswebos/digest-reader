@@ -78,6 +78,10 @@ Every HTML file starts with the same head: doctype, `html lang="en"`, utf-8 and 
 - `check-live` passes after deploy.
 - If a real digest page exists for the day, open it on the live site and check it.
 
+## 5a. Story memory and Threads
+
+After each daily digest is written, append its items to `story-memory/<topic>.md` as table rows (`| date | story | one-line note | source url | thread |`) and add the new dates to the threads they belong to. Reuse the thread id when an item tells the same story; give a new story the id `<topic>-<slug>-<first date>`. The build reads these files, writes `public/data/threads/<topic>.json` and `public/data/threads/index.json`, and the `/threads` page shows ONGOING, SEEN ONCE SO FAR and EARLIER with counts.
+
 ## 6. Related documents
 
 - `docs/daily.md` in this repository: how the daily import is run.

@@ -1,0 +1,111 @@
+{
+ "stamp": "2026-12-30T07:02:28.299Z",
+ "today": "2026-12-30",
+ "topics": [
+  {
+   "id": "ai",
+   "label": "AI coding",
+   "file": "/data/threads/ai.json",
+   "counts": {
+    "ongoing": 8,
+    "seen": 179,
+    "dormant": 19,
+    "total": 206
+   }
+  },
+  {
+   "id": "models",
+   "label": "AI models and offers",
+   "file": "/data/threads/models.json",
+   "counts": {
+    "ongoing": 15,
+    "seen": 185,
+    "dormant": 18,
+    "total": 218
+   }
+  },
+  {
+   "id": "tech",
+   "label": "Tech",
+   "file": "/data/threads/tech.json",
+   "counts": {
+    "ongoing": 7,
+    "seen": 264,
+    "dormant": 25,
+    "total": 296
+   }
+  },
+  {
+   "id": "finance",
+   "label": "Finance",
+   "file": "/data/threads/finance.json",
+   "counts": {
+    "ongoing": 14,
+    "seen": 221,
+    "dormant": 30,
+    "total": 265
+   }
+  },
+  {
+   "id": "investments",
+   "label": "Investments",
+   "file": "/data/threads/investments.json",
+   "counts": {
+    "ongoing": 14,
+    "seen": 169,
+    "dormant": 6,
+    "total": 189
+   }
+  },
+  {
+   "id": "crypto",
+   "label": "Crypto",
+   "file": "/data/threads/crypto.json",
+   "counts": {
+    "ongoing": 14,
+    "seen": 311,
+    "dormant": 19,
+    "total": 344
+   }
+  },
+  {
+   "id": "algo",
+   "label": "Algo trading",
+   "file": "/data/threads/algo.json",
+   "counts": {
+    "ongoing": 6,
+    "seen": 180,
+    "dormant": 15,
+    "total": 201
+   }
+  },
+  {
+   "id": "hardware",
+   "label": "Hardware",
+   "file": "/data/threads/hardware.json",
+   "counts": {
+    "ongoing": 5,
+    "seen": 118,
+    "dormant": 16,
+    "total": 139
+   }
+  },
+  {
+   "id": "ht",
+   "label": "HT project",
+   "file": "/data/threads/ht.json",
+   "counts": {
+    "ongoing": 7,
+    "seen": 86,
+    "dormant": 9,
+    "total": 102
+   }
+  }
+ ],
+ "totals": {
+  "ongoing": 90,
+  "seen": 1713,
+  "dormant": 157,
+  "total": 1960
+ }
+}

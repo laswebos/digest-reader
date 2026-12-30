@@ -90,6 +90,9 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/api/state") return handleState(request, env);
+    if ((url.pathname === "/" || url.pathname === "/index.html") && url.searchParams.has("threads")) {
+      return Response.redirect(new URL(`/threads${url.search}`, url).toString(), 302);
+    }
     return env.ASSETS.fetch(request);
   },
 };

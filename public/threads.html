@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Threads — Digest reader</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta name="description" content="Stories tracked across days in the digests, from story memory.">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Digest reader feed" href="/feed.xml">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="brand"><a href="/">Digest reader</a></p>
+    <nav class="main">
+      <a href="/today.html">Today</a>
+      <a href="/">Archive</a>
+      <a href="/threads" aria-current="page">Threads</a>
+      <a href="/days.html">All days</a>
+      <a href="/selected.html">Selected</a>
+      <a href="/sources.html">Sources</a>
+      <a href="/status.html">Status</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Threads</h1>
+  <p class="lead" id="lead">Stories tracked across days in story memory.</p>
+  <div id="notice"></div>
+  <div class="threads-bar" id="threads-bar" hidden>
+    <label class="src" for="topic-filter">Topic</label>
+    <select id="topic-filter" class="sort-select" aria-label="Filter threads by topic">
+      <option value="">All topics</option>
+    </select>
+    <span class="src" id="threads-shown"></span>
+  </div>
+  <div id="sections"><p class="src">Loading threads…</p></div>
+</main>
+
+<script type="module" src="/assets/threads.js"></script>
+</body>
+</html>
