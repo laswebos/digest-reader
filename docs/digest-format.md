@@ -82,9 +82,19 @@ Every HTML file starts with the same head: doctype, `html lang="en"`, utf-8 and 
 
 After each daily digest is written, append its items to `story-memory/<topic>.md` as table rows (`| date | story | one-line note | source url | thread |`) and add the new dates to the threads they belong to. Reuse the thread id when an item tells the same story; give a new story the id `<topic>-<slug>-<first date>`. The build reads these files, writes `public/data/threads/<topic>.json` and `public/data/threads/index.json`, and the `/threads` page shows ONGOING, SEEN ONCE SO FAR and EARLIER with counts.
 
+## 5b. Digest writing rules (HTML and wording)
+
+These rules apply to the nine daily digests, the Saturday launches digest, the Sunday review, the monthly review and the yearly review. The steps the writer follows before and after writing are in `docs/daily.md`.
+
+- Cross-source merge and corroboration (from LearnPrompt/ai-news-radar). Before writing, group items that describe the same event. Keep one item and put the other links on a short line under it, in a separate `<p>` after the item paragraph and before the Why it matters line: `<p>Also reported by: <a href="https://example.com/a">Reuters</a>, <a href="https://example.com/b">Bloomberg</a>. Confirmed by 2 independent sources.</p>`. Use the same plain `<p>` and `<a>` shape as the Source meta line, with no extra inline styles. Add `Confirmed by 2 independent sources.` (or the real count) only when 2 or more independent sources cover the event.
+- Offer lifecycle for the models digest (from rockbenben/free-llm-intel). Keep one row for each offer in the writer's working notes: first seen, last checked, end date and official URL. Publish only new offers and changed offers. When the end date is known, put `ends <date>` in the item title. Open the official page again before sending the digest.
+- Evolving threads (from SeanLF/news-digest). When an item belongs to a thread already in `story-memory/<topic>.md`, add one line that says what is new since the last issue. Use the italic shape of the Why it matters line: `<p><em>New since last issue: ...</em></p>`. Skip items that add no new fact.
+- Game changer basis (from maysunAI/ai-news-daily). When an item gets the Game changer label, add one short sentence in the Why it matters line that says why: `<p><em>Why it matters: ... Basis: ...</em></p>`. Give the impact, the number of sources, or first-hand confirmation.
+
 ## 6. Related documents
 
-- `docs/daily.md` in this repository: how the daily import is run.
+- `docs/daily.md` in this repository: how the daily import is run and the digest writing steps.
+- `docs/search-fallbacks.md` in this repository: search queries for sites that block fetches.
 - "Разделы и категории дайджестов — справка" (artifact in LasWebos's chat): the same section and category list for reference.
 
 ## 7. Rule for this chat
