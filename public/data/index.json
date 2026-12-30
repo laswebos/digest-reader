@@ -1,6 +1,6 @@
 {
- "stamp": "2026-12-29T20:40:15.512Z",
- "generated": "2026-12-29",
+ "stamp": "2026-12-30T05:04:21.788Z",
+ "generated": "2026-12-30",
  "topics": [
   "ai",
   "models",
@@ -4111,6 +4111,9 @@
    "algo",
    "hardware",
    "ht"
+  ],
+  "2026-12-30": [
+   "algo"
   ]
  },
  "titles": {
@@ -6655,6 +6658,7 @@
   "algo/2026-12-27": "Algo trading digest — 27 Dec 2026",
   "algo/2026-12-28": "Algo trading digest — 28 Dec 2026",
   "algo/2026-12-29": "Algo trading digest — 29 Dec 2026",
+  "algo/2026-12-30": "Algo trading digest — 30 Dec 2026",
   "hardware/2026-01-01": "My hardware digest — 1 Jan 2026",
   "hardware/2026-01-02": "My hardware digest — 2 Jan 2026",
   "hardware/2026-01-03": "My hardware digest — 3 Jan 2026",

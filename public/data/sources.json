@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-29T20:40:15.512Z",
+ "stamp": "2026-12-30T05:04:21.788Z",
  "check": {
   "dates": [
    "2026-12-22"
@@ -19,13 +19,13 @@
   "to": "2026-12-22T10:57:29.515Z"
  },
  "summary": {
-  "sources": 1551,
-  "items": 11401,
+  "sources": 1552,
+  "items": 11408,
   "checked": 315,
   "ok": 260,
   "blocked": 48,
   "broken": 7,
-  "unchecked": 1236
+  "unchecked": 1237
  },
  "sources": [
   {
@@ -90,8 +90,8 @@
   },
   {
    "host": "arxiv.org",
-   "items": 624,
-   "days": 245,
+   "items": 627,
+   "days": 246,
    "topics": [
     "ai",
     "models",
@@ -99,7 +99,7 @@
     "algo",
     "review"
    ],
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "checked": 72,
    "ok": 72,
    "broken": 0,
@@ -2369,6 +2369,21 @@
    "health": "ok"
   },
   {
+   "host": "financemagnates.com",
+   "items": 6,
+   "days": 4,
+   "topics": [
+    "algo"
+   ],
+   "last": "2026-12-30",
+   "checked": 3,
+   "ok": 3,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
+   "health": "ok"
+  },
+  {
    "host": "fnlondon.com",
    "items": 6,
    "days": 6,
@@ -3266,21 +3281,6 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
-  },
-  {
-   "host": "financemagnates.com",
-   "items": 4,
-   "days": 3,
-   "topics": [
-    "algo"
-   ],
-   "last": "2026-12-25",
-   "checked": 3,
-   "ok": 3,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-21T13:32:35.224Z",
-   "health": "ok"
   },
   {
    "host": "foalmanac.com",
@@ -4402,6 +4402,21 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
+  },
+  {
+   "host": "marketsmedia.com",
+   "items": 3,
+   "days": 3,
+   "topics": [
+    "algo"
+   ],
+   "last": "2026-12-30",
+   "checked": 4,
+   "ok": 4,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
+   "health": "ok"
   },
   {
    "host": "microsoft.ai",
@@ -7790,21 +7805,6 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:27.508Z",
-   "health": "ok"
-  },
-  {
-   "host": "marketsmedia.com",
-   "items": 2,
-   "days": 2,
-   "topics": [
-    "algo"
-   ],
-   "last": "2026-12-25",
-   "checked": 4,
-   "ok": 4,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-21T13:32:35.224Z",
    "health": "ok"
   },
   {
@@ -20019,6 +20019,21 @@
     "investments"
    ],
    "last": "2026-09-30",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "quantifiableedges.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "algo"
+   ],
+   "last": "2026-12-30",
    "checked": 0,
    "ok": 0,
    "broken": 0,

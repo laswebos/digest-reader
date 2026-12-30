@@ -5,8 +5,71 @@
   <link href="https://digest-reader.freebuff.site/feed.xml" rel="self"/>
   <link href="https://digest-reader.freebuff.site/"/>
   <id>https://digest-reader.freebuff.site/</id>
-  <updated>2026-12-29T08:00:00Z</updated>
+  <updated>2026-12-30T08:00:00Z</updated>
   <generator>tools/build-data.mjs</generator>
+  <entry>
+    <title>US court suspends approvals for single-stock perpetual futures</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=0</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Regulation"/>
+    <summary>A judge at the Southern District of New York put a preliminary injunction on the CFTC approvals that let KalshiEX, Bitnomial and Coinbase Derivatives list stock perpetuals in the US. The CFTC and its chairman have until 5 January 2027 to comply, and the order does not say what should happen to open positions. The court had actual numbers this time: Kalshi did $10.75 billion in notional volume on these contracts in November, and 10 contracts held $2.2 million in open interest after two sessions. </summary>
+  </entry>
+  <entry>
+    <title>SEC defends killing the trade-through rule as Citadel fights it</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=1</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Regulation"/>
+    <summary>The SEC says its repeal of Rule 611 leaves best-execution duty in place, and Jamie Selway of its trading division called the rule &quot;flood insurance in the Sahara&quot;. Citadel Securities asked a federal appeals court on 23 December to review the repeal, which was approved on 18 December and takes effect on 21 June 2027. The SEC expects to publish updated best-execution guidance at least 90 days before that date. Source: Finance Magnates, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Systematic funds sold $270 billion to $285 billion of shares since September</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=2</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Data"/>
+    <summary>Matt Howell, global head of trading strategy at T. Rowe Price, put the selling by systematic funds at $270 billion to $285 billion in global equities since September, and said a market stabilisation could bring the same buyers back quickly. Leveraged ETFs amplified the moves: in South Korea, after 2x ETFs on SK Hynix and Samsung were approved, the Kospi moved more than 5% in one session 46 times in 2026, against twice in 2025. A leveraged semiconductor fund lost a high single-digit percentage wh</summary>
+  </entry>
+  <entry>
+    <title>The fill model decides whether market making looks profitable</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=3</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Paper"/>
+    <summary>Anand Sisodiya ran a depth-imbalance quote-skewing rule on Binance perpetual futures with Tardis five-level book and trade data. Under a naive fill model it made 341 USDT over five held-out days; once quotes were tick-aware and queue position was modelled, it lost about 191 USDT. A volume-matched control shows most of the gain came from trading less, and a time-shifted placebo signal reproduced about 80% of the improvement seen on four altcoins. All realistic settings lost money at zero fee. Sou</summary>
+  </entry>
+  <entry>
+    <title>Controls outside the model cut the damage from a misled trading agent</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=4</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Paper"/>
+    <summary>Naresh Tiwari proposes WATCHER, seven control layers enforced in ordinary code rather than inside the language model: witness, authorize, throttle, corroborate, halt, evaluate, record. In a synthetic test with 2,000 Monte Carlo paths per cell, checks on the data source cut the share of trades that followed an injected fake headline from 100% to 30.7%. The full set cut mean maximum drawdown under injection from 13.95% to 4.94% and 95% daily VaR from 1.51% to 0.59%. Clean mean return fell from 11.</summary>
+  </entry>
+  <entry>
+    <title>Onchain traders respond to the market in different ways</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=5</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Study"/>
+    <summary>Wen-Ting Wang and Shen-Ning Tung model Uniswap v3 swap flow by giving each address its own buy propensity, and let the response to the lagged market state vary by latent class. The class model improved held-out log score by 0.108 nats per swap in the development pool and passed a pre-specified test in three of four overlapping pools. A simple rule built on past trading recovered most of the gain in three pools. Source: paper, arXiv 2612.41768, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Death crosses are a bad short signal and a good warning</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=6</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="algo"/>
+    <category term="Study"/>
+    <summary>Rob Hanna checked all 50 S&amp;P 500 death crosses since 1928 on Norgoate data. The index rose while the cross was in effect in 37 of 50 cases, 74% of the time, and the most recent one, April to July 2025, gained 14.7%. The problem is the tail: the average drawdown across the 50 was 13.0%, five cases fell at least 45%, and the 1929 instance never got back to breakeven. Average gain was 1.3%, median 4.3%. Source: Quantifiable Edges, 28 Dec.</summary>
+  </entry>
   <entry>
     <title>Anthropic says a Claude Code outage may have damaged files</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=ai&amp;i=0"/>
@@ -483,68 +546,5 @@
     <category term="hardware"/>
     <category term="Releases"/>
     <summary>The ARC loader for Xpenology, the DSM 7.x boot image, is at 5.0.17 with addons dated 26.12.25, modules 26.12.22 and patches 26.05.30. The build is dated 25 December and comes as img, ova, vhdx and vmdk images. Source: GitHub, 25 Dec.</summary>
-  </entry>
-  <entry>
-    <title>OpenStation 2.0.46 adds the stock Yandex echo control</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=hardware&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=hardware&amp;i=3</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Releases"/>
-    <summary>OpenStation v2.0.46, for the first Yandex Station, can load the stock Yandex VQE echo control from the device itself, changes the AEC3 pre-gain to +10 dB, fixes Marketplace API 23 and balances the assistant volume. Most of it is off by default and set in the web panel. Source: GitHub, 27 Dec.</summary>
-  </entry>
-  <entry>
-    <title>keenetic-mcp 0.6.0 adds KeenDNS and fixes a lost-config bug</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=hardware&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=hardware&amp;i=4</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Releases"/>
-    <summary>The Keenetic MCP server v0.6.0 works over a KeenDNS name with an HTTPS certificate check, and fixes an init bug that could lose saved routers. KeenDNS needs KeeneticOS 5.2 or newer. Source: GitHub, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>keenetic-xray-go runs again on 128 MB routers</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=hardware&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=hardware&amp;i=5</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Releases"/>
-    <summary>keenetic-xray-go v0.32.137 fixes a crash on routers with 128 MB of RAM. The release ships an unpacked IPK for those models, and install.sh picks the right file. Source: GitHub, 27 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Bybit drops RPI and adds PLP for some tradfi perps</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=ht&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=ht&amp;i=0</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Breaking change"/>
-    <summary>Bybit&apos;s V5 changelog for 29 December marks the RPI order type as deprecated and brings PLP into selected tradfi perpetuals. It also adds a taxMarkupEarning field to the broker earning endpoint. Source: Bybit V5 changelog, 29 Dec. What it means for HT: if any Bybit order code or the copy-trading mapper reads RPI orderbook fields, plan the switch now.</summary>
-  </entry>
-  <entry>
-    <title>Bybit order and instrument responses carry two new fields</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=ht&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=ht&amp;i=1</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Releases"/>
-    <summary>Since 24 December, order history and open orders return isPLP, and instrument info returns isPLP and speedBumpMs on both market and account endpoints, plus isPlp on the private order stream. Source: Bybit V5 changelog, 24 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Binance changed tick sizes on nine USDⓈ-M contracts</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=ht&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=ht&amp;i=2</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Releases"/>
-    <summary>On 23 December at 06:30 UTC Binance made the tick size smaller on DYMUSDT, PLUMEUSDT, JCTUSDT, KNCUSDT, FETUSDT, SPORTFUNUSDT, TACUSDT and others. API users must read the new size from GET /fapi/v1/exchangeInfo, and orders placed before the change keep the old size. Source: Binance announcement, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Binance cut leverage tiers on seven perps</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=ht&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=ht&amp;i=3</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Breaking change"/>
-    <summary>From 26 December 06:30 UTC the margin tiers changed for MANTRAUSDT, FOGOUSDT, RVNUSDT, SKLUSDT, HYPERUSDT, KNCUSDT and PROMUSDT. Existing positions are affected, and futures grids can expire because of the new leverage limits. Source: Binance announcement, 22 Dec.</summary>
   </entry>
 </feed>

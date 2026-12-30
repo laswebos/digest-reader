@@ -1,16 +1,16 @@
 {
- "stamp": "2026-12-29T20:40:15.512Z",
- "generated": "2026-12-29",
+ "stamp": "2026-12-30T05:04:21.788Z",
+ "generated": "2026-12-30",
  "site": "https://digest-reader.freebuff.site",
  "days": {
-  "count": 363,
+  "count": 364,
   "first": "2026-01-01",
-  "last": "2026-12-29",
-  "daily": 363
+  "last": "2026-12-30",
+  "daily": 364
  },
- "files": 3371,
- "items": 11401,
- "digests": 3371,
+ "files": 3372,
+ "items": 11408,
+ "digests": 3372,
  "sections": 29,
  "categories": [
   {
@@ -27,7 +27,7 @@
   },
   {
    "name": "Regulation",
-   "count": 795
+   "count": 797
   },
   {
    "name": "Dev tools",
@@ -39,7 +39,7 @@
   },
   {
    "name": "Paper",
-   "count": 433
+   "count": 435
   },
   {
    "name": "New model",
@@ -99,7 +99,7 @@
   },
   {
    "name": "Study",
-   "count": 124
+   "count": 126
   },
   {
    "name": "Free tier",
@@ -135,7 +135,7 @@
   },
   {
    "name": "Data",
-   "count": 79
+   "count": 80
   },
   {
    "name": "Launch or closure",
@@ -287,11 +287,11 @@
    "id": "algo",
    "label": "Algo trading",
    "weekly": false,
-   "days": 316,
-   "items": 914,
+   "days": 317,
+   "items": 921,
    "first": "2026-01-01",
-   "last": "2026-12-29",
-   "md": 316
+   "last": "2026-12-30",
+   "md": 317
   },
   {
    "id": "hardware",
@@ -2149,6 +2149,11 @@
    "date": "2026-12-29",
    "topics": 9,
    "items": 64
+  },
+  {
+   "date": "2026-12-30",
+   "topics": 1,
+   "items": 7
   }
  ],
  "feed": {
