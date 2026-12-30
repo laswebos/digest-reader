@@ -86,6 +86,33 @@ These rules apply to the nine daily digests, the Saturday launches digest, the S
 - Changelog sub-check for AI coding. Add a fixed sub-check of the release notes and changelogs of Claude Code, Codex, Cursor, Amp, Cline and similar tools, so breaking changes land on release day.
 - Reviews from story memory. Start the Saturday launches draft, the Sunday review, the monthly review and the yearly review from that period's items and thread IDs in `story-memory/`. Then edit the draft.
 - Search-only fallback list (from cclank/news-aggregator-skill). When a site blocks fetches, use the topic's query in [docs/search-fallbacks.md](search-fallbacks.md) instead. Add a row when a new blocked host appears.
+- Source tiers (from KKKKhazix/AIHOT). Decide whether one source is enough by tier: tier 1 is official first-party (company blog, release page, regulator, exchange filing); tier 2 is trade press and named reporting; tier 3 is social posts, forums and aggregators. A tier 1 source can carry an item alone. A tier 2 source needs a named outlet. A tier 3 source needs a second independent source; if it has none, leave the item out. This works together with the corroboration line in `docs/digest-format.md` section 5b.
+- Next signals (from barretlee/agent-pulse), optional last step. Before sending a daily digest, look at the threads that are ONGOING in `story-memory/<topic>.md`. If something is pending, end the digest with 1 to 3 things to watch, in a plain heading `Next signals`. If nothing is pending, leave it out. The HTML shape is in `docs/digest-format.md` section 5b.
+- Source audit (numbers from barretlee/agent-pulse). Run `node tools/source-audit.mjs` to see each host per topic with its item count, first and last seen date and a status: healthy in the last 7 days, degraded 8 to 30 days ago, failed after 30 days or never. Add a topic id to check one topic, for example `node tools/source-audit.mjs ai`, or add `--json` for machine-readable output.
+
+### Working notes for one issue
+
+Keep one working-notes file for each issue outside the digest HTML. Use this fixed shape (from chengjialu8888/AI_News_Digest and Horace-Maxwell/factpack):
+
+```
+# Working notes — <topic> — <date>
+
+## Fact-check log
+| item | claim | source verdict | action |
+|---|---|---|---|
+| <item title> | <claim text> | <what the linked page says> | kept / rewritten / dropped |
+
+## Source health
+<one line per run for each feed: last success, items, on-topic share, warn/demote state>
+
+## Shadow week
+<one line per new source: start date, day count, unique items added, keep or drop>
+
+## Offer rows (models digest)
+| offer | first seen | last checked | end date | official URL |
+|---|---|---|---|---|
+| <offer name> | <date> | <date> | <date or unknown> | <url> |
+```
 
 ## Notes
 
