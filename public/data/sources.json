@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-30T05:11:47.184Z",
+ "stamp": "2026-12-30T05:16:58.294Z",
  "check": {
   "dates": [
    "2026-12-22"
@@ -20,7 +20,7 @@
  },
  "summary": {
   "sources": 1560,
-  "items": 11425,
+  "items": 11453,
   "checked": 315,
   "ok": 260,
   "blocked": 48,
@@ -47,8 +47,8 @@
   },
   {
    "host": "github.com",
-   "items": 1048,
-   "days": 314,
+   "items": 1054,
+   "days": 315,
    "topics": [
     "ai",
     "models",
@@ -60,7 +60,7 @@
     "launches",
     "review"
    ],
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "checked": 101,
    "ok": 101,
    "broken": 0,
@@ -187,8 +187,8 @@
   },
   {
    "host": "cnbc.com",
-   "items": 256,
-   "days": 123,
+   "items": 261,
+   "days": 124,
    "topics": [
     "ai",
     "models",
@@ -198,7 +198,7 @@
     "crypto",
     "review"
    ],
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "checked": 17,
    "ok": 17,
    "broken": 0,
@@ -335,14 +335,14 @@
   },
   {
    "host": "hedgeweek.com",
-   "items": 124,
-   "days": 79,
+   "items": 125,
+   "days": 80,
    "topics": [
     "investments",
     "algo",
     "review"
    ],
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "checked": 45,
    "ok": 45,
    "broken": 0,
@@ -449,6 +449,22 @@
    "health": "ok"
   },
   {
+   "host": "laraontheblock.com",
+   "items": 86,
+   "days": 59,
+   "topics": [
+    "finance",
+    "crypto"
+   ],
+   "last": "2026-12-30",
+   "checked": 2,
+   "ok": 2,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T13:35:05.459Z",
+   "health": "ok"
+  },
+  {
    "host": "ai.info",
    "items": 83,
    "days": 12,
@@ -465,21 +481,6 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T10:57:29.515Z",
    "health": "broken"
-  },
-  {
-   "host": "laraontheblock.com",
-   "items": 80,
-   "days": 58,
-   "topics": [
-    "crypto"
-   ],
-   "last": "2026-12-29",
-   "checked": 2,
-   "ok": 2,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-21T13:35:05.459Z",
-   "health": "ok"
   },
   {
    "host": "theguardian.com",
@@ -539,6 +540,24 @@
    "health": "ok"
   },
   {
+   "host": "cointelegraph.com",
+   "items": 65,
+   "days": 45,
+   "topics": [
+    "ai",
+    "crypto",
+    "algo",
+    "review"
+   ],
+   "last": "2026-12-30",
+   "checked": 12,
+   "ok": 12,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T10:57:29.515Z",
+   "health": "ok"
+  },
+  {
    "host": "dailymarket.report",
    "items": 62,
    "days": 31,
@@ -553,23 +572,6 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
-  },
-  {
-   "host": "cointelegraph.com",
-   "items": 60,
-   "days": 44,
-   "topics": [
-    "crypto",
-    "algo",
-    "review"
-   ],
-   "last": "2026-12-29",
-   "checked": 12,
-   "ok": 12,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T10:57:29.515Z",
-   "health": "ok"
   },
   {
    "host": "axios.com",
@@ -733,6 +735,24 @@
    "health": "ok"
   },
   {
+   "host": "theblock.co",
+   "items": 44,
+   "days": 41,
+   "topics": [
+    "tech",
+    "investments",
+    "crypto",
+    "review"
+   ],
+   "last": "2026-12-30",
+   "checked": 11,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 10,
+   "checkedAt": "2026-12-22T09:00:59.191Z",
+   "health": "blocked"
+  },
+  {
    "host": "developers.binance.com",
    "items": 42,
    "days": 41,
@@ -767,24 +787,6 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
-  },
-  {
-   "host": "theblock.co",
-   "items": 42,
-   "days": 40,
-   "topics": [
-    "tech",
-    "investments",
-    "crypto",
-    "review"
-   ],
-   "last": "2026-12-15",
-   "checked": 11,
-   "ok": 1,
-   "broken": 0,
-   "blocked": 10,
-   "checkedAt": "2026-12-22T09:00:59.191Z",
-   "health": "blocked"
   },
   {
    "host": "anthropic.com",
@@ -1283,6 +1285,23 @@
    "health": "unchecked"
   },
   {
+   "host": "decrypt.co",
+   "items": 18,
+   "days": 16,
+   "topics": [
+    "ai",
+    "crypto",
+    "review"
+   ],
+   "last": "2026-12-30",
+   "checked": 3,
+   "ok": 2,
+   "broken": 1,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T20:23:09.446Z",
+   "health": "broken"
+  },
+  {
    "host": "live.euronext.com",
    "items": 18,
    "days": 15,
@@ -1350,22 +1369,6 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:45.301Z",
    "health": "ok"
-  },
-  {
-   "host": "decrypt.co",
-   "items": 16,
-   "days": 15,
-   "topics": [
-    "crypto",
-    "review"
-   ],
-   "last": "2026-09-30",
-   "checked": 3,
-   "ok": 2,
-   "broken": 1,
-   "blocked": 0,
-   "checkedAt": "2026-12-21T20:23:09.446Z",
-   "health": "broken"
   },
   {
    "host": "php.net",
@@ -2064,6 +2067,21 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:33.589Z",
    "health": "ok"
+  },
+  {
+   "host": "alternativefundinsight.com",
+   "items": 7,
+   "days": 5,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-12-30",
+   "checked": 1,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 1,
+   "checkedAt": "2026-12-22T09:00:25.824Z",
+   "health": "blocked"
   },
   {
    "host": "apple.com",
@@ -2977,21 +2995,6 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T09:01:18.234Z",
    "health": "ok"
-  },
-  {
-   "host": "alternativefundinsight.com",
-   "items": 4,
-   "days": 4,
-   "topics": [
-    "investments"
-   ],
-   "last": "2026-12-05",
-   "checked": 1,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 1,
-   "checkedAt": "2026-12-22T09:00:25.824Z",
-   "health": "blocked"
   },
   {
    "host": "apertvs.ai",

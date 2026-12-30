@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-30T05:11:47.184Z",
+ "stamp": "2026-12-30T05:16:58.294Z",
  "generated": "2026-12-30",
  "topics": [
   "ai",
@@ -4113,9 +4113,14 @@
    "ht"
   ],
   "2026-12-30": [
+   "ai",
    "models",
    "tech",
+   "finance",
+   "investments",
+   "crypto",
    "algo",
+   "hardware",
    "ht"
   ]
  },
@@ -4483,6 +4488,7 @@
   "ai/2026-12-27": "AI coding digest — 27 Dec 2026",
   "ai/2026-12-28": "AI coding digest — 28 Dec 2026",
   "ai/2026-12-29": "AI coding digest — 29 Dec 2026",
+  "ai/2026-12-30": "AI coding digest — 30 Dec 2026",
   "models/2026-01-01": "AI models and offers digest — 1 Jan 2026",
   "models/2026-01-02": "AI models and offers digest — 2 Jan 2026",
   "models/2026-01-03": "AI models and offers digest — 3 Jan 2026",
@@ -5574,6 +5580,7 @@
   "finance/2026-12-27": "Finance digest — 27 Dec 2026",
   "finance/2026-12-28": "Finance digest — 28 Dec 2026",
   "finance/2026-12-29": "Finance digest — 29 Dec 2026",
+  "finance/2026-12-30": "Finance digest — 30 Dec 2026",
   "investments/2026-01-01": "Investments digest — 1 Jan 2026",
   "investments/2026-01-02": "Investments digest — 2 Jan 2026",
   "investments/2026-01-03": "Investments digest — 3 Jan 2026",
@@ -5937,6 +5944,7 @@
   "investments/2026-12-27": "Investments digest — 27 Dec 2026",
   "investments/2026-12-28": "Investments digest — 28 Dec 2026",
   "investments/2026-12-29": "Investments digest — 29 Dec 2026",
+  "investments/2026-12-30": "Investments digest — 30 Dec 2026",
   "crypto/2026-01-01": "Crypto digest — 1 Jan 2026",
   "crypto/2026-01-02": "Crypto digest — 2 Jan 2026",
   "crypto/2026-01-03": "Crypto digest — 3 Jan 2026",
@@ -6300,6 +6308,7 @@
   "crypto/2026-12-27": "Crypto digest — 27 Dec 2026",
   "crypto/2026-12-28": "Crypto digest — 28 Dec 2026",
   "crypto/2026-12-29": "Crypto digest — 29 Dec 2026",
+  "crypto/2026-12-30": "Crypto digest — 30 Dec 2026",
   "algo/2026-01-01": "Algo trading digest — 1 Jan 2026",
   "algo/2026-01-02": "Algo trading digest — 2 Jan 2026",
   "algo/2026-01-03": "Algo trading digest — 3 Jan 2026",
@@ -7027,6 +7036,7 @@
   "hardware/2026-12-27": "My hardware digest — 27 Dec 2026",
   "hardware/2026-12-28": "My hardware digest — 28 Dec 2026",
   "hardware/2026-12-29": "My hardware digest — 29 Dec 2026",
+  "hardware/2026-12-30": "My hardware digest — 30 Dec 2026",
   "ht/2026-01-01": "HT project digest — 1 Jan 2026",
   "ht/2026-01-02": "HT project digest — 2 Jan 2026",
   "ht/2026-01-03": "HT project digest — 3 Jan 2026",

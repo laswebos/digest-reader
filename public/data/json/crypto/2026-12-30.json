@@ -1,0 +1,109 @@
+{
+ "topic": "crypto",
+ "date": "2026-12-30",
+ "title": "Crypto digest — 30 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-30&topic=crypto",
+ "source": "/data/crypto/2026-12-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Coinbase puts the Christmas Day exploit loss at $87.5 million",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Coinbase confirmed a loss of $87.5 million from an exploit on 25 December. Decrypt reports that analysts say the attacker prepared for 19 months before the theft. Source: [Cointelegraph, 30 Dec](https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit); [Decrypt, 29 Dec](https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Judge stops the CFTC approval of stock perpetual futures",
+   "section": "World",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "A federal judge halted the CFTC approvals that let Kalshi and Coinbase list single-stock perpetual futures, and said the agency acted unlawfully. The order gives the CFTC until 5 January to comply. Source: [The Block, 29 Dec](https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004)."
+  },
+  {
+   "idx": 2,
+   "title": "World > 21Shares will close nine US crypto ETFs in January",
+   "section": "World",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "21Shares plans to shut nine of its US crypto exchange-traded funds in January. An ETF is a fund that trades like a stock; closing one means holders are paid out. Source: [Cointelegraph, 29 Dec](https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Strategy buys 2,500 BTC, but Bitcoin per share falls 5%",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Strategy added 2,500 bitcoin to its holdings, yet the amount of bitcoin behind each share dropped 5%, because the company issued more shares. Source: [Cointelegraph, 29 Dec](https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Brasil Bitcoin stops trading after a suspected $6.7 million hack",
+   "section": "World",
+   "cat": "Hacks",
+   "cats": [
+    "Hacks"
+   ],
+   "text": "The Brazilian exchange Brasil Bitcoin halted operations after a suspected hack of about $6.7 million. Source: [Cointelegraph, 29 Dec](https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack)."
+  },
+  {
+   "idx": 5,
+   "title": "World > Initia closes its chain after $6.8 million of exploits",
+   "section": "World",
+   "cat": "Tech and upgrades",
+   "cats": [
+    "Tech and upgrades"
+   ],
+   "text": "Initia is shutting down its blockchain after losing $6.8 million in a series of exploits, and is moving its token to Ethereum. Source: [The Block, 29 Dec](https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Securitize and Finstreet will bring tokenized funds to the region",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Securitize and Finstreet signed a partnership to offer tokenized investment funds to investors in the Middle East and North Africa. Source: [LARA on the Block, 29 Dec](https://laraontheblock.com/securitize-and-finstreet-partner-to-bring-tokenized-investment-funds-to-mena/)."
+  },
+  {
+   "idx": 7,
+   "title": "MENA > Stake issues its first tokenized property with Forbes Global Properties",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "UAE-regulated Stake issued its first tokenized real estate asset with Forbes Global Properties. The property is split into tokens that investors can buy. Source: [LARA on the Block, 29 Dec](https://laraontheblock.com/uae-regulated-stake-issues-first-tokenized-real-estate-with-forbes-global-properties/)."
+  },
+  {
+   "idx": 8,
+   "title": "MENA > Marex buys Laser Digital, the UAE-regulated arm of Nomura",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "Nasdaq-listed Marex Group agreed to buy Laser Digital, an institutional digital assets platform, from Nomura Holdings. Laser Digital is regulated in the UAE. Source: [LARA on the Block, 29 Dec](https://laraontheblock.com/nasdaq-listed-marex-group-acquires-uae-regulated-laser-digital/)."
+  },
+  {
+   "idx": 9,
+   "title": "MENA > ADI Foundation plans a South Korean desk for February",
+   "section": "MENA",
+   "cat": "Institutional",
+   "cats": [
+    "Institutional"
+   ],
+   "text": "ADI Foundation will open a desk in South Korea in February 2026 to connect Korean capital with UAE digital asset projects. Source: [LARA on the Block, 29 Dec](https://laraontheblock.com/adi-foundation-to-open-south-korean-desk-in-february-2026/)."
+  }
+ ]
+}

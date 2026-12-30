@@ -1,0 +1,69 @@
+{
+ "topic": "finance",
+ "date": "2026-12-30",
+ "title": "Finance digest — 30 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-30&topic=finance",
+ "source": "/data/finance/2026-12-30.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > China's stock market heads for its worst year since 2022",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Chinese equities are set to end 2026 with their worst annual loss since 2022. CNBC looks at what the AI trade and domestic policy mean for 2027. Source: [CNBC, 30 Dec](https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Cyberattacks on Asian banks led to $20 million of unauthorised transfers",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Attacks on Asian banks produced about $20 million in unauthorised transfers. CNBC reports on the cases and on what banks may change in 2027. Source: [CNBC, 30 Dec](https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html)."
+  },
+  {
+   "idx": 2,
+   "title": "World > Trump says the US has \"total control\" of Hormuz as Iran sets terms for talks",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Trump said the US had \"total control\" of the Strait of Hormuz and that the US was not fighting Iran now, while the naval blockade of Iranian ports remains. Tehran said talks depend on the US meeting its demands. Source: [CNBC, 29 Dec](https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Amazon options price more movement than the stock delivers",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Amazon's 30-day implied volatility is 29.7%, about three points above its 30-day realised volatility of roughly 26%. The stock closed Monday at $274.04, about 3.6% below its record close. Source: [CNBC, 29 Dec](https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html)."
+  },
+  {
+   "idx": 4,
+   "title": "MENA > Marex buys Nomura's Laser Digital, a UAE-regulated digital asset platform",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "Nasdaq-listed Marex Group acquires Laser Digital Holdings from Nomura. Marex says the deal adds a regulated digital asset business and institutional clients to its prime services. Source: [LARA on the Block, 29 Dec](https://laraontheblock.com/nasdaq-listed-marex-group-acquires-uae-regulated-laser-digital/)."
+  },
+  {
+   "idx": 5,
+   "title": "MENA > Stake issues the first tokenized real estate asset with Forbes Global Properties",
+   "section": "MENA",
+   "cat": "Deals",
+   "cats": [
+    "Deals"
+   ],
+   "text": "UAE-regulated Stake issued its first tokenized property with Forbes Global Properties, opening the asset to investors who buy fractions rather than a whole building. Source: [LARA on the Block, 29 Dec](https://laraontheblock.com/uae-regulated-stake-issues-first-tokenized-real-estate-with-forbes-global-properties/)."
+  }
+ ]
+}

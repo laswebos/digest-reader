@@ -8,6 +8,42 @@
   <updated>2026-12-30T08:00:00Z</updated>
   <generator>tools/build-data.mjs</generator>
   <entry>
+    <title>Anthropic removes the Umber Finch data collection from Claude Desktop</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ai&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ai&amp;i=0</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Dev tools"/>
+    <summary>Anthropic ended a fraud-prevention test that collected device data from some Claude Desktop users. It was the second time in six months that Anthropic removed data-collection code after an outside researcher found it, and some users said they would switch. Source: CNBC, 30 Dec; Decrypt, 29 Dec. Why it matters: any agent tool that runs with your file access can ship code you did not ask for, so read the release notes after every update.</summary>
+  </entry>
+  <entry>
+    <title>Microsoft&apos;s AI chief wants a ban on agents that pay for themselves</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ai&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ai&amp;i=1</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Dev tools"/>
+    <summary>Mustafa Suleyman said AI agents that earn income and pay for their own computing should be &quot;banned outright&quot;. He expects such agents to be able to run whole companies in 2027. Source: Cointelegraph, 30 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Codex CLI keeps shipping alpha builds through the holidays</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ai&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ai&amp;i=2</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Releases"/>
+    <summary>OpenAI published Codex CLI 0.181.0-alpha.34 on 28 December, the latest in a run of alpha releases that started on 24 December. No stable build has shipped since. Source: GitHub, 28 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Trapman builds a honeypot maze for attacking agents</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ai&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ai&amp;i=3</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Dev tools"/>
+    <summary>Trapman is a new open-source project that lays out an endless honeypot maze for AI attack agents like ARTEX, so their steps can be studied instead of hitting real systems. Source: GitHub, 29 Dec.</summary>
+  </entry>
+  <entry>
     <title>Free models and free tiers &gt; 60db gives 3,000 voice and AI credits a month on a free plan</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=0"/>
     <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=models&amp;i=0</id>
@@ -134,6 +170,186 @@
     <summary>Researchers at Wakefield got root on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch by controlling the character set that su uses for error messages. The flaw is 26 years old and glibc has a fix, but most systems have not taken it yet. Source: Wakefield, 29 Dec.</summary>
   </entry>
   <entry>
+    <title>World &gt; China&apos;s stock market heads for its worst year since 2022</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=finance&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=finance&amp;i=0</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Markets"/>
+    <summary>Chinese equities are set to end 2026 with their worst annual loss since 2022. CNBC looks at what the AI trade and domestic policy mean for 2027. Source: CNBC, 30 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Cyberattacks on Asian banks led to $20 million of unauthorised transfers</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=finance&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=finance&amp;i=1</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Breach"/>
+    <summary>Attacks on Asian banks produced about $20 million in unauthorised transfers. CNBC reports on the cases and on what banks may change in 2027. Source: CNBC, 30 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Trump says the US has &quot;total control&quot; of Hormuz as Iran sets terms for talks</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=finance&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=finance&amp;i=2</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Markets"/>
+    <summary>Trump said the US had &quot;total control&quot; of the Strait of Hormuz and that the US was not fighting Iran now, while the naval blockade of Iranian ports remains. Tehran said talks depend on the US meeting its demands. Source: CNBC, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Amazon options price more movement than the stock delivers</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=finance&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=finance&amp;i=3</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Markets"/>
+    <summary>Amazon&apos;s 30-day implied volatility is 29.7%, about three points above its 30-day realised volatility of roughly 26%. The stock closed Monday at $274.04, about 3.6% below its record close. Source: CNBC, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Marex buys Nomura&apos;s Laser Digital, a UAE-regulated digital asset platform</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=finance&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=finance&amp;i=4</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Deals"/>
+    <summary>Nasdaq-listed Marex Group acquires Laser Digital Holdings from Nomura. Marex says the deal adds a regulated digital asset business and institutional clients to its prime services. Source: LARA on the Block, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Stake issues the first tokenized real estate asset with Forbes Global Properties</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=finance&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=finance&amp;i=5</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="finance"/>
+    <category term="Deals"/>
+    <summary>UAE-regulated Stake issued its first tokenized property with Forbes Global Properties, opening the asset to investors who buy fractions rather than a whole building. Source: LARA on the Block, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Hedge funds &gt; Merger arb funds met Trump officials about pending deals</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=investments&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=investments&amp;i=0</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Regulation"/>
+    <summary>Hedge funds that trade merger arbitrage held private meetings with senior Trump administration officials in Washington on 13 October, Bloomberg reported. The talks covered regulatory policy and deals including Union Pacific&apos;s $72 billion bid for Norfolk Southern and Cintas&apos;s $5.5 billion bid for UniFirst. Bill Kovacic, a former FTC chairman, said the access was &quot;just asking for a scandal&quot;. Source: Hedgeweek, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Hedge funds &gt; Asian private wealth raises its hedge fund allocations</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=investments&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=investments&amp;i=1</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Allocation"/>
+    <summary>Private wealth investors in Asia are putting more money into hedge funds, which gives managers a growing source of demand into 2027, according to UBP. Source: Alternative Fund Insight, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Hedge funds &gt; Hedge fund growth lifts the outlook for SS&amp;C</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=investments&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=investments&amp;i=2</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Performance"/>
+    <summary>Bank of America started coverage of SS&amp;C and named hedge fund fundraising as a driver of faster revenue growth. SS&amp;C&apos;s GlobeOp unit, which administers hedge funds, grew adjusted organic revenue 9% in the second and third quarters, against 6.7% in the first. It made $1.77 billion in 2025, about 28% of group revenue. Source: Alternative Fund Insight, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>CTAs &gt; Abu Dhabi venture targets a $500 million systematic platform</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=investments&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=investments&amp;i=3</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Launch or closure"/>
+    <summary>A new Abu Dhabi venture aims to build a systematic multi-manager platform with $500 million in assets, as the emirate grows its own alternative investment industry. Source: Alternative Fund Insight, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Coinbase puts the Christmas Day exploit loss at $87.5 million</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=0</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Breach"/>
+    <summary>Coinbase confirmed a loss of $87.5 million from an exploit on 25 December. Decrypt reports that analysts say the attacker prepared for 19 months before the theft. Source: Cointelegraph, 30 Dec; Decrypt, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Judge stops the CFTC approval of stock perpetual futures</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=1</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Regulation"/>
+    <summary>A federal judge halted the CFTC approvals that let Kalshi and Coinbase list single-stock perpetual futures, and said the agency acted unlawfully. The order gives the CFTC until 5 January to comply. Source: The Block, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; 21Shares will close nine US crypto ETFs in January</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=2</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Institutional"/>
+    <summary>21Shares plans to shut nine of its US crypto exchange-traded funds in January. An ETF is a fund that trades like a stock; closing one means holders are paid out. Source: Cointelegraph, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Strategy buys 2,500 BTC, but Bitcoin per share falls 5%</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=3</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Markets"/>
+    <summary>Strategy added 2,500 bitcoin to its holdings, yet the amount of bitcoin behind each share dropped 5%, because the company issued more shares. Source: Cointelegraph, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Brasil Bitcoin stops trading after a suspected $6.7 million hack</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=4</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Hacks"/>
+    <summary>The Brazilian exchange Brasil Bitcoin halted operations after a suspected hack of about $6.7 million. Source: Cointelegraph, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Initia closes its chain after $6.8 million of exploits</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=5</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Tech and upgrades"/>
+    <summary>Initia is shutting down its blockchain after losing $6.8 million in a series of exploits, and is moving its token to Ethereum. Source: The Block, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Securitize and Finstreet will bring tokenized funds to the region</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=6</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Institutional"/>
+    <summary>Securitize and Finstreet signed a partnership to offer tokenized investment funds to investors in the Middle East and North Africa. Source: LARA on the Block, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Stake issues its first tokenized property with Forbes Global Properties</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=7"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=7</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Institutional"/>
+    <summary>UAE-regulated Stake issued its first tokenized real estate asset with Forbes Global Properties. The property is split into tokens that investors can buy. Source: LARA on the Block, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Marex buys Laser Digital, the UAE-regulated arm of Nomura</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=8"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=8</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Institutional"/>
+    <summary>Nasdaq-listed Marex Group agreed to buy Laser Digital, an institutional digital assets platform, from Nomura Holdings. Laser Digital is regulated in the UAE. Source: LARA on the Block, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; ADI Foundation plans a South Korean desk for February</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=9"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=crypto&amp;i=9</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Institutional"/>
+    <summary>ADI Foundation will open a desk in South Korea in February 2026 to connect Korean capital with UAE digital asset projects. Source: LARA on the Block, 29 Dec.</summary>
+  </entry>
+  <entry>
     <title>US court suspends approvals for single-stock perpetual futures</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=0"/>
     <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=algo&amp;i=0</id>
@@ -195,6 +411,42 @@
     <category term="algo"/>
     <category term="Study"/>
     <summary>Rob Hanna checked all 50 S&amp;P 500 death crosses since 1928 on Norgoate data. The index rose while the cross was in effect in 37 of 50 cases, 74% of the time, and the most recent one, April to July 2025, gained 14.7%. The problem is the tail: the average drawdown across the 50 was 13.0%, five cases fell at least 45%, and the 1929 instance never got back to breakeven. Average gain was 1.3%, median 4.3%. Source: Quantifiable Edges, 28 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Echo Show 5 &gt; techo5 v1.6.91 adds fading pictures and live voice for add-ons</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=hardware&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=hardware&amp;i=0</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Firmware"/>
+    <summary>techo5 release v1.6.91 came out on 29 December. A picture card can now fade to its new picture with a techo5fade: true setting, the date and place of a photo appear after the fade, and an add-on can hold a live voice conversation with its own wake word. Source: GitHub, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Xpenology &gt; ARC loader 5.0.21 is out, with fresh addons and modules</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=hardware&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=hardware&amp;i=1</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Firmware"/>
+    <summary>ARC loader 5.0.21 was built on 30 December. It brings addons 26.12.30, modules 26.12.29, configs 26.12.30 and custom files 26.12.29. Read the release notes before you update an existing loader. Source: GitHub, 30 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Xpenology &gt; TCRP 1.4.7.8 improves network status and loader checks</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=hardware&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=hardware&amp;i=2</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Fix"/>
+    <summary>alpine-redpill v1.4.7.8, released on 22 December, labels network addresses as Static or Dynamic when it checks the loader, and fixes netconsole starting before the network card is ready. Source: GitHub, 22 Dec.</summary>
+  </entry>
+  <entry>
+    <title>GeekMagic SmallTV Pro &gt; smalltv-mod v3.28.1 stops backlight flicker at low brightness</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=hardware&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=hardware&amp;i=3</id>
+    <updated>2026-12-30T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Fix"/>
+    <summary>Mod release v3.28.1 moves the backlight dimming to 20 kHz on ESP32 boards, including the SDC2 used in the SmallTV Pro, where the old 1 kHz setting flickered at low brightness. ESP8266 images only change version. Update from the System tab; settings and themes carry over. Source: GitHub, 29 Dec.</summary>
   </entry>
   <entry>
     <title>PHP 8.2 stops receiving updates tomorrow</title>
@@ -294,257 +546,5 @@
     <category term="models"/>
     <category term="Ending soon"/>
     <summary>The Qiniu Conatus, Tencent Cloud TokenHub, SCNet MaaS and Ant Digital DTMaaS invite rewards all stop taking claims on 31 December. DTMaaS credits stay valid for 30 days after you claim them. Source: Daily Token Show, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>New models and updates &gt; Particle-1 appears free on OpenRouter with a 1M context</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=models&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=models&amp;i=2</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="New model"/>
-    <summary>Particle AI&apos;s Particle-1 is the one new free model listed this week, with a 1M token context window. ScaleDown&apos;s Toolcall Fast left the free list. Source: ClawLabs free model list, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Free models and free tiers &gt; Perplexity makes two models free for paying users</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=models&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=models&amp;i=3</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Free tier"/>
-    <summary>Perplexity stopped charging for tokens on DeepSeek V4.1 Flash and Amazon Ergo 1.0 for paying subscribers, in its apps and command line, through 31 January 2027. Source: Crypto Briefing, 27 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Free models and free tiers &gt; The free API map moved a lot in December</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=models&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=models&amp;i=4</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Free tier"/>
-    <summary>Free-llm.com counted 38 new providers and 13 closed free tiers between 26 November and 27 December, with 121 free models added and 107 removed. The big tiers at Google AI Studio, Groq, OpenRouter, NVIDIA NIM and Cloudflare stayed free. New: Vaaya gives 200,000 tokens a day at 30 requests a minute, but it needs a GitHub account at least 90 days old. Source: TAU-HOME, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Credits, trials, student and startup programs &gt; Fireworks trains two models for free</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=models&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=models&amp;i=5</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Free tier"/>
-    <summary>Fireworks opened a free serverless training tier for GLM 5.3 Flash and Inkling 2 Small: tuning and sampling cost nothing, with no token or money cap, and one free job per model per account at a time. Source: Fireworks docs, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Open and uncensored models, third-party gateways &gt; The top free open models on OpenRouter</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=models&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=models&amp;i=6</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Free tier"/>
-    <summary>On the week&apos;s public list, Gemma 4 31B scores 80, Gemma 4 26B A4B 77, Nemotron 3 Ultra 43, GLM 5.3 40 and INTELLECT-4 32, all as free variants with 128K or more context. Source: ClawLabs free model list, 28 Dec. Caution: free and open models on third-party gateways can change limits or vanish without notice, and their data handling is set by the gateway, not the model maker.</summary>
-  </entry>
-  <entry>
-    <title>Singapore charges Megaspeed over Nvidia servers</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=tech&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=tech&amp;i=0</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Business"/>
-    <summary>Singapore charged cloud company Megaspeed International with conspiring to move 576 servers with Nvidia chips, worth about $161.8 million, to another Singapore company. It is the first criminal case against the firm there, and Megaspeed also appears in a US probe of chip routes to China. Source: TechCrunch, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>SK Hynix starts mass production of HBM4E memory</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=tech&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=tech&amp;i=1</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Chips"/>
-    <summary>SK Hynix began mass production of HBM4E memory for AI accelerators. The company says it gives more performance and better power efficiency than the current type, as its race with Samsung tightens. Source: ET Tech, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Red Hat takes Ansible Galaxy offline after a zero-day attack</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=tech&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=tech&amp;i=2</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Breach"/>
-    <summary>Red Hat kept Ansible Galaxy, its public registry for automation code, offline from 26 December while it investigates an attack on 7 December. Security firm Lava says an attacker used a critical zero-day hole in the registry. Check any role you pulled from Galaxy in December. Source: Daily Tech Reader, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Google adds guards so Gemini cannot help break encryption</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=tech&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=tech&amp;i=3</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Security"/>
-    <summary>Google DeepMind added safeguards to its new Carbon and Neon models to block misuse that could weaken widely used encryption. It announced the change on 27 December. Source: Mint, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Trump will let the AI chip export bill become law</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=tech&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=tech&amp;i=4</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Policy"/>
-    <summary>President Trump said he will let a bill that tightens China&apos;s access to advanced AI chips become law without his signature, and warned it will harm relations with Beijing. Chip shares fell after the news. Source: Reuters, 29 Dec.</summary>
-  </entry>
-  <entry>
-    <title>AI work brings more security holes, and maybe more security jobs</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=tech&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=tech&amp;i=5</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Business"/>
-    <summary>US tech employers announced 178,450 job cuts through November, TechCrunch reports. More software flaws mean more patching work, so security roles may grow in 2027 while junior programming roles face pressure. Source: TechCrunch, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Asian shares rise as the Cuba strike draws no answer</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=finance&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=finance&amp;i=0</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>Japan&apos;s Nikkei rose 0.8% and South Korea&apos;s Kospi 1.1%, and MSCI&apos;s Asia-Pacific index outside Japan added 0.2%, after the US strike on Cuba brought no retaliation. S&amp;P 500 futures fell 0.2%. Source: Reuters, 29 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Wall Street closed lower on Monday</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=finance&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=finance&amp;i=1</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>The S&amp;P 500 fell 0.16% to 7,418.97, the Nasdaq lost 0.38% to 25,090.63 and the Dow slipped 0.11% to 50,481.92, as the Cuba strikes and the chip export bill hit technology shares. Source: HDFC Sky, 29 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Oil holds near $90 as attacks hit ships in Hormuz</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=finance&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=finance&amp;i=2</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>Brent rose 0.5% to $90.56 a barrel and WTI 0.6% to $80.33 after more attacks on shipping in the Strait of Hormuz. Traders still watch Gulf supply risk after the first reaction to the Cuba strike faded. Source: Reuters via Yahoo Finance, 29 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Gold edges up but heads for a 16% yearly loss</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=finance&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=finance&amp;i=3</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Rates"/>
-    <summary>Spot gold rose 0.5% to $3,612.37 an ounce after falling 1.3% on Monday, and it is set for a yearly drop of more than 16%. Traders price an 83% chance of another quarter-point Fed rate rise in January, CME FedWatch shows. Source: Investing.com via Yahoo Finance, 29 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; Dubai leads Gulf markets with a 1.17% gain</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=finance&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=finance&amp;i=4</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>The Dubai Financial Market general index rose 1.17% on Monday, the best of nine Middle East markets, with the financial sector up 1.92%. Other Gulf markets were mixed as shipping attacks and Iran risk weighed. Source: IBTimes UAE, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; UAE central bank forecasts 9.4% growth for 2027</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=finance&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=finance&amp;i=5</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Macro data"/>
-    <summary>The UAE central bank projects 9.4% economic growth in 2027. Higher oil output and project spending drive the number, and non-oil sectors should add to it. Source: The Edge, 29 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Hedge funds &gt; J.P. Morgan names Japan, biotech deals and quant as 2027 hedge fund themes</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=0</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Allocation"/>
-    <summary>Paul Zummo, CIO of J.P. Morgan Alternative Asset Management, expects hedge funds to take more targeted roles in portfolios in 2027. He points to Japan&apos;s corporate governance reforms, biotechnology M&amp;A, quantitative strategies and public-private platforms. He also notes that the gap between the 10 largest multi-strategy funds reached 15% this year, so manager selection matters more, and that M&amp;A activity rose 65% in 2026. Source: Hedgeweek, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Hedge funds &gt; Hedge funds sell index products and keep buying single stocks</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=1</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Allocation"/>
-    <summary>In the week to 24 December, hedge funds sold US equities at the fastest pace in three months, mostly through index products and ETFs, Goldman Sachs Prime Services data show. Single stocks saw a fifth straight week of net buying, with long buys outnumbering short sales 2.1 to 1. Gross leverage at US fundamental long-short funds rose 2.5 points to 203.1%, while net leverage fell 2.2 points to 45.4%. Source: FINwire (Investing.com), 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Hedge funds &gt; November inflows went to the largest funds</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=2</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Performance"/>
-    <summary>Investors put $9.3 billion into hedge funds run through Citco&apos;s books in November, and $8.2 billion of that went to multi-strategy funds. Funds with more than $3 billion under Citco administration returned 1.7% on average in November, while funds under $200 million lost 1.5%. Over the first nine months of the year, the larger group returned 13.4% against 10.5% for all funds. Source: Global Financial Market Review, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Hedge funds &gt; SEC bars Orca BASON founder over inflated returns</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=3</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Regulation"/>
-    <summary>The SEC barred Vuk Vukovic, founder of the Orca BASON hedge fund, from the investment industry on 21 December, and he agreed to the bar. The SEC says he overstated the fund&apos;s returns while raising about $48 million from at least 76 investors, took about $1.85 million for himself, and gave the regulator fabricated account documents. He claimed a 38% return for 2024; the SEC puts the figure at about 18.9%. Source: RiskHub, 27 Dec.</summary>
-  </entry>
-  <entry>
-    <title>CTAs &gt; SG CTA Index eases to +0.59% in December</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=4</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Performance"/>
-    <summary>The SG CTA Index was estimated at +0.59% for December and +11.50% for the year as of 28 December. The estimate was +0.66% and +11.57% on 26 December. Source: BarclayHedge, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>CTAs &gt; Managed futures ETFs hold a 13.17% gain for the year</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=5</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Performance"/>
-    <summary>Managed futures ETFs returned 13.17% year to date, and were nearly flat in the last week at +0.03%. The alternatives ETF channel held $22.90 billion across 52 ETFs and took in $375 million in the week, for $13.79 billion in the year to date. Long-volatility products fell 3.50% in the week and are down 38.96% for the year. Source: ETF Action, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>CTAs &gt; CFTC positioning report flags silver and lean hogs</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=6</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Allocation"/>
-    <summary>In the CFTC commitments report for 21 December, 16 of 53 markets carried an extreme-positioning label, published on 28 December. Lean hogs is flagged again next to silver, and natural gas shows hedgers at maximum long. Source: FuturesSpecs, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Family offices &gt; Billionaires plan to add stocks and cut private credit in 2027</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=7"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=7</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Allocation"/>
-    <summary>In UBS&apos;s annual Billionaire Ambitions survey of 111 billionaires, 54% plan to raise their exposure to developed-market stocks in the next 12 months, 44% to emerging-market stocks, 41% to infrastructure, and 39% each to gold and hedge funds. Private credit drew the most planned cuts: 34% plan to reduce it, against 17% planning to add. Source: CNBC, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Family offices &gt; DIFC family business entities rose 36% as Gulf families add structures</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=8"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=8</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Allocation"/>
-    <summary>The Dubai International Financial Centre reported 1,408 family business-related entities in the first half of 2026, a 36% increase from a year earlier. In the same period, Abu Dhabi Global Market&apos;s assets under management rose 54%, Jersey Finance chief executive Joe Moynihan told Khaleej Times. Source: Orient Brief, 29 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Family offices &gt; Kotak bets on India&apos;s family succession wave</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=9"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=investments&amp;i=9</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="People"/>
-    <summary>Kotak Mahindra Bank&apos;s private banking arm says 60% to 70% of the business families it serves want succession and governance plans as control passes to younger heirs, Bloomberg reported. Kotak Private Banking manages wealth for more than 65% of India&apos;s 100 wealthiest families. The bank&apos;s private banking and affluent-client business held Rs 13.6 trillion ($148 billion) in assets as of October. Source: Yahoo Finance (Bloomberg), 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Bitcoin holds near $49,000 after a second failed push at $50,000</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-29&amp;topic=crypto&amp;i=0</id>
-    <updated>2026-12-29T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Markets"/>
-    <summary>Bitcoin traded at $49,150 at 04:37 UTC, up 0.3% on the day, in a range of $48,692 to $49,279. Ether traded at $1,571, up 0.8%. About $7.6 million of bitcoin positions were liquidated, and 82% of that was short positions, so traders who bet on a fall lost money. The Fear and Greed Index stayed at 13, extreme fear. Bitcoin fell to $47,644 on 28 December after news of US strikes on Cuba. Source: Blockmetric, 29 Dec; RadarFlow, 29 Dec.</summary>
   </entry>
 </feed>
