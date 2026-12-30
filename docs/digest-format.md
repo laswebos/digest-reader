@@ -15,6 +15,9 @@ Owner: Buffy (the assistant in LasWebos's chat). The site is built and maintaine
 
 - Nine daily digests, keys: ai-coding (site topic `ai`), models, tech, finance, investments, crypto, algo, hardware, ht. Each sends its HTML file named `YYYY-MM-DD.html` in its Drive folder.
 - Weekly: launches (Saturday 10:00) and review (Sunday 11:00). They use the same HTML format. They are imported from links Buffy sends.
+- Monthly: monthly (topic `monthly`, "Month in review"). One issue per calendar month, covering the month that just ended. It is dated on the 1st of the next month: December 2026 is `raw/monthly/2027-01-01.html`, November 2026 is `raw/monthly/2026-12-01.html`. The `h1` and `<title>` name the readable month, for example "Month in review — December 2026", not the file date.
+- Yearly: yearly (topic `yearly`, "Year in review"). One issue per year, covering the year that just ended. It is dated on 1 January of the next year: 2026 is `raw/yearly/2027-01-01.html`. The `h1` and `<title>` name the readable year, for example "Year in review — 2026", not the file date.
+- `monthly` and `yearly` use the same HTML format as `review` and the same section names. They are imported from links Buffy sends.
 - A digest file is one self-contained HTML page: title in `<h1>`, then the body.
 
 ## 3. HTML format from 22 December 2026
@@ -43,6 +46,8 @@ Every HTML file starts with the same head: doctype, `html lang="en"`, utf-8 and 
   - ht: Releases, Breaking change, Security, Regulation, Breach, Game changer
   - launches: AI, Dev tools, Open source, Consumer, B2B, Breach, Game changer
   - review: no categories
+  - monthly: no categories
+  - yearly: no categories
 - Dev tools: the news itself is about a tool for developers (language, compiler, SDK, CLI, API, framework, database, IDE or coding agent). News about a model, a product or a price is not Dev tools.
 - Breach: a confirmed incident: hacked account, stolen credentials or keys, leaked data, or an exploited hole that caused damage. Patches, warnings and policies are Security, not Breach. Breach is allowed in every digest, also where there is no Security category.
 - Game changer: use only when two of three hold: (1) it changes the work of most people in the topic, not one product; (2) it does something that did not exist before, or removes a long-standing limit (for example 10 times cheaper or faster); (3) there is an official announcement and several reliable sources cover it. At most two Game changer labels per digest per day. When in doubt, leave it out.

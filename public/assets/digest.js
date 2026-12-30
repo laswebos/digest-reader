@@ -5,6 +5,7 @@ import { openTagDialog, escapeHtml } from "./ui.js";
 import { findItemInfos, catList, catClass } from "./items.js";
 import { relatedInner, onRelatedChange, loadRelated, initRelatedSwitch } from "./related.js";
 
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const params = new URLSearchParams(location.search);
 let topic = (params.get("topic") || "").toLowerCase();
 let date = params.get("date") || "";
@@ -111,9 +112,9 @@ function renderBars() {
   const prev = topicDays[i - 1];
   const next = topicDays[i + 1];
   datebar.innerHTML = `
-    <button class="pill" id="prev" ${prev ? "" : "disabled"}>&larr; ${prev ? dateLabel(prev) : "No earlier digest"}</button>
-    <strong style="font-size:15px">${dateLabel(date)}</strong>
-    <button class="pill" id="next" ${next ? "" : "disabled"}>${next ? dateLabel(next) : "No later digest"} &rarr;</button>
+    <button class="pill" id="prev" ${prev ? "" : "disabled"}>&larr; ${prev ? dateText(topic, prev) : "No earlier digest"}</button>
+    <strong style="font-size:15px">${dateText(topic, date)}</strong>
+    <button class="pill" id="next" ${next ? "" : "disabled"}>${next ? dateText(topic, next) : "No later digest"} &rarr;</button>
     <a class="pill" href="/data/md/${topic}/${date}.md" download title="Download this digest as Markdown">Markdown</a>
     <a class="pill" href="/data/json/${topic}/${date}.json" download title="Download this digest as JSON">JSON</a>
     <a class="pill" href="/days.html" style="margin-left:auto">All days</a>`;
@@ -128,6 +129,27 @@ function dateLabel(iso) {
   const [y, m, d] = iso.split("-").map(Number);
   const MO = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   return `${d} ${MO[m - 1]} ${y}`;
+}
+
+// The period of a monthly or yearly review, or an empty string for other topics.
+function issuePeriod(topicId, iso) {
+  const def = TOPICS.find((t) => t.id === topicId) || {};
+  if (def.monthly) {
+    const [y, m] = iso.split("-").map(Number);
+    let ny = y;
+    let nm = m - 1;
+    if (nm < 1) {
+      nm = 12;
+      ny -= 1;
+    }
+    return `${MONTHS[nm - 1]} ${ny}`;
+  }
+  if (def.yearly) return String(Number(iso.slice(0, 4)) - 1);
+  return "";
+}
+
+function dateText(topicId, iso) {
+  return issuePeriod(topicId, iso) || dateLabel(iso);
 }
 
 function itemState(key) {
@@ -408,7 +430,8 @@ async function main() {
   if (!date || !index.days[date]) date = days[days.length - 1];
   if (!topic || !index.days[date].includes(topic)) topic = index.days[date][0];
 
-  document.title = `${topicLabel(topic)} digest — ${dateLabel(date)}`;
+  const period = issuePeriod(topic, date);
+  document.title = period ? `${topicLabel(topic)} — ${period}` : `${topicLabel(topic)} digest — ${dateLabel(date)}`;
   renderBars();
 
   selected = await getItems();

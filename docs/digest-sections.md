@@ -96,3 +96,19 @@ Google Doc — только копия для чтения, источником
 - Пока не на сайте.
 - В плане девять разделов по темам: AI coding, models, tech, finance, investments, crypto, algo, hardware, HT.
 - Категории: нет.
+
+## Month in review (по первым числам месяца)
+
+- Пока не на сайте.
+- Разделы: AI coding; models; tech; finance; investments; crypto; algo; hardware; HT.
+- Те же разделы, что у Week in review.
+- Категории: нет.
+- Служебные заголовки: нет.
+
+## Year in review (1 января)
+
+- Пока не на сайте.
+- Разделы: AI coding; models; tech; finance; investments; crypto; algo; hardware; HT.
+- Те же разделы, что у Week in review.
+- Категории: нет.
+- Служебные заголовки: нет.

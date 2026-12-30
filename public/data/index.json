@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-30T05:16:58.294Z",
+ "stamp": "2026-12-30T06:00:44.117Z",
  "generated": "2026-12-30",
  "topics": [
   "ai",
@@ -12,7 +12,9 @@
   "hardware",
   "ht",
   "launches",
-  "review"
+  "review",
+  "monthly",
+  "yearly"
  ],
  "days": {
   "2026-01-01": [

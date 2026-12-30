@@ -1,5 +1,5 @@
 // Archive page: one mini calendar per digest, plus a search over all digest items.
-import { TOPICS, topicLabel } from "./topics.js";
+import { TOPICS, topicLabel, isPeriodic } from "./topics.js";
 import { findItemInfos, itemText, catList, catBadgeClass } from "./items.js";
 import { escapeHtml } from "./ui.js";
 import { dateLabel, buildMarkdown, downloadText } from "./export.js";
@@ -17,15 +17,36 @@ function firstWeekday(y, m) {
   return (d + 6) % 7; // Monday first
 }
 
+// Calendar date of one issue. Monthly and yearly issues are dated on the 1st of the next month or
+// year, but they sit on the period they review: monthly on the 1st of the covered month, yearly
+// on 1 December of the covered year.
+function issueDate(topic, iso) {
+  const def = TOPICS.find((t) => t.id === topic) || {};
+  const [y, m, d] = String(iso).split("-").map(Number);
+  if (def.monthly) {
+    let ny = y;
+    let nm = m - 1;
+    if (nm < 1) {
+      nm = 12;
+      ny -= 1;
+    }
+    return `${ny}-${String(nm).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+  }
+  if (def.yearly) return `${y - 1}-12-01`;
+  return iso;
+}
+
 // One month grid for one topic. The month name sits in the picker above, so the grid starts at the week row.
-function monthCalendar(topic, y, m, dateSet) {
+// shown maps a calendar day to the real issue date (they differ for monthly and yearly issues).
+function monthCalendar(topic, y, m, shown) {
   const cell = [];
   for (let i = 0; i < firstWeekday(y, m); i++) cell.push('<span class="day"></span>');
   for (let d = 1; d <= daysInMonth(y, m); d++) {
     const iso = `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+    const actual = shown.get(iso);
     cell.push(
-      dateSet.has(iso)
-        ? `<a class="day" href="/digest.html?date=${iso}&topic=${topic}" title="${iso}">${d}</a>`
+      actual
+        ? `<a class="day" href="/digest.html?date=${actual}&topic=${topic}" title="${actual}">${d}</a>`
         : `<span class="day">${d}</span>`
     );
   }
@@ -36,12 +57,19 @@ function monthCalendar(topic, y, m, dateSet) {
 
 // One calendar for one month. A topic with no issue in that month gets a quiet card.
 function miniCalendar(topic, dateSet, ym) {
-  const count = [...dateSet].filter((d) => d.slice(0, 7) === ym).length;
+  const shown = new Map();
+  for (const d of dateSet || []) {
+    const key = issueDate(topic, d);
+    if (key.slice(0, 7) === ym) shown.set(key, d);
+  }
+  const count = shown.size;
+  const def = TOPICS.find((t) => t.id === topic) || {};
+  const unit = def.monthly || def.yearly ? (count === 1 ? "issue" : "issues") : count === 1 ? "day" : "days";
   return `<section class="calendar${count ? "" : " is-quiet"}">
-    <h3>${topicLabel(topic)} <span class="cal-count">${count} day${count === 1 ? "" : "s"}</span></h3>
+    <h3>${topicLabel(topic)} <span class="cal-count">${count} ${unit}</span></h3>
     ${
       count
-        ? monthCalendar(topic, Number(ym.slice(0, 4)), Number(ym.slice(5, 7)), dateSet)
+        ? monthCalendar(topic, Number(ym.slice(0, 4)), Number(ym.slice(5, 7)), shown)
         : `<p class="cal-empty">No issue this month.</p>`
     }
   </section>`;
@@ -50,16 +78,15 @@ function miniCalendar(topic, dateSet, ym) {
 // Recent daily days at the top of the Archive, with up to three headlines each.
 function renderRecentDays(index, items) {
   const box = document.getElementById("recent-days");
-  const weekly = new Set(TOPICS.filter((t) => t.weekly).map((t) => t.id));
   const dates = Object.keys(index.days || {})
     .sort()
     .reverse()
-    .filter((d) => index.days[d].some((id) => !weekly.has(id)))
+    .filter((d) => index.days[d].some((id) => !isPeriodic(TOPICS.find((t) => t.id === id))))
     .slice(0, 5);
   if (!dates.length) return;
   const cards = dates
     .map((date) => {
-      const topics = TOPICS.filter((t) => !t.weekly && index.days[date].includes(t.id));
+      const topics = TOPICS.filter((t) => !isPeriodic(t) && index.days[date].includes(t.id));
       const heads = [];
       for (const t of topics) {
         if (heads.length >= 3) break;
@@ -237,17 +264,24 @@ async function main() {
   }
 
   const allDates = Object.keys(index.days || {}).sort();
-  const weeklyIds = new Set(TOPICS.filter((t) => t.weekly).map((t) => t.id));
-  const latestDaily = [...allDates].reverse().find((d) => index.days[d].some((id) => !weeklyIds.has(id)));
+  const periodicIds = new Set(TOPICS.filter(isPeriodic).map((t) => t.id));
+  const latestDaily = [...allDates].reverse().find((d) => index.days[d].some((id) => !periodicIds.has(id)));
   const weeklyParts = TOPICS.filter((t) => t.weekly && perTopic.has(t.id)).map(
     (t) => `${t.label} ${[...perTopic.get(t.id)].sort().pop()}`
   );
+  const reviewParts = TOPICS.filter((t) => (t.monthly || t.yearly) && perTopic.has(t.id)).map((t) => {
+    const last = [...perTopic.get(t.id)].sort().pop();
+    const shown = issueDate(t.id, last);
+    if (t.monthly) return `${t.label} ${MONTHS[Number(shown.slice(5, 7)) - 1]} ${shown.slice(0, 4)}`;
+    return `${t.label} ${shown.slice(0, 4)}`;
+  });
   let leadText = allDates.length ? `One calendar per digest. Click a day to read it here. Latest daily day: ${latestDaily || "none"}.` : "No digest days yet.";
   if (weeklyParts.length) leadText += ` Latest weekly: ${weeklyParts.join("; ")}.`;
+  if (reviewParts.length) leadText += ` Latest review: ${reviewParts.join("; ")}.`;
   document.getElementById("lead").textContent = leadText;
 
   if (latestDaily) {
-    const firstTopic = index.days[latestDaily].find((id) => !weeklyIds.has(id));
+    const firstTopic = index.days[latestDaily].find((id) => !periodicIds.has(id));
     if (firstTopic) {
       latestLink.href = `/digest.html?date=${latestDaily}&topic=${firstTopic}`;
       latestLink.textContent = `Read latest daily digest — ${dateLabel(latestDaily)}`;
@@ -262,7 +296,11 @@ async function main() {
   const nextBtn = document.getElementById("cal-next");
   const monthHint = document.getElementById("cal-hint");
   const monthLabel = (ym) => `${MONTHS[Number(ym.slice(5, 7)) - 1]} ${ym.slice(0, 4)}`;
-  const months = [...new Set(allDates.map((d) => d.slice(0, 7)))].sort();
+  const shownMonths = new Set();
+  for (const [date, topics] of Object.entries(index.days || {})) {
+    for (const id of topics) shownMonths.add(issueDate(id, date).slice(0, 7));
+  }
+  const months = [...shownMonths].sort();
   const haveMonth = new Set(months);
   const newestMonth = months[months.length - 1] || "";
   let month = newestMonth;
@@ -307,12 +345,12 @@ async function main() {
     nextBtn.disabled = !next;
     prevBtn.dataset.month = prev || "";
     nextBtn.dataset.month = next || "";
-    const known = TOPICS.filter((t) => perTopic.has(t.id));
-    const live = known.filter((t) => [...perTopic.get(t.id)].some((d) => d.slice(0, 7) === month));
+    const known = TOPICS;
+    const live = known.filter((t) => [...(perTopic.get(t.id) || [])].some((d) => issueDate(t.id, d).slice(0, 7) === month));
     const quiet = known.filter((t) => !live.includes(t));
     box.innerHTML =
-      live.map((t) => miniCalendar(t.id, perTopic.get(t.id), month)).join("") +
-      quiet.map((t) => miniCalendar(t.id, perTopic.get(t.id), month)).join("");
+      live.map((t) => miniCalendar(t.id, perTopic.get(t.id) || new Set(), month)).join("") +
+      quiet.map((t) => miniCalendar(t.id, perTopic.get(t.id) || new Set(), month)).join("");
     monthHint.textContent = `${monthLabel(month)}: ${live.length} of ${known.length} topics have an issue.${
       quiet.length ? ` No issue this month: ${quiet.map((t) => t.label).join(", ")}.` : ""
     }`;

@@ -343,7 +343,7 @@ const atom = [
   '<?xml version="1.0" encoding="utf-8"?>',
   '<feed xmlns="http://www.w3.org/2005/Atom">',
   `  <title>Digest reader — LasWebos digests</title>`,
-  `  <subtitle>AI coding, tech news, finance, crypto, algo trading, hardware, HT project, AI models and offers, launches and the week in review.</subtitle>`,
+  `  <subtitle>AI coding, tech news, finance, crypto, algo trading, hardware, HT project, AI models and offers, startups and product launches, the week, month and year in review.</subtitle>`,
   `  <link href="${SITE}/feed.xml" rel="self"/>`,
   `  <link href="${SITE}/"/>`,
   `  <id>${SITE}/</id>`,
@@ -488,14 +488,17 @@ for (const it of searchItems) {
   if (it.section) sectionSet.add(it.section);
 }
 const dates = Object.keys(days).sort();
-const weeklyIds = TOPIC_DEFS.filter((t) => t.weekly).map((t) => t.id);
+const weeklyIds = TOPIC_DEFS.filter((t) => t.weekly || t.monthly || t.yearly).map((t) => t.id);
 const perTopic = TOPIC_DEFS.map((t) => {
   const own = searchItems.filter((it) => it.topic === t.id);
   const ownDates = [...new Set(own.map((it) => it.date))].sort();
   return {
     id: t.id,
     label: t.label,
+    description: t.description || "",
     weekly: Boolean(t.weekly),
+    monthly: Boolean(t.monthly),
+    yearly: Boolean(t.yearly),
     days: ownDates.length,
     items: own.length,
     first: ownDates[0] || "",

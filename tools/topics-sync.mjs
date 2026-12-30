@@ -29,6 +29,8 @@ const NAMES = {
   "ht project": "ht",
   "startups and product launches": "launches",
   "week in review": "review",
+  "month in review": "monthly",
+  "year in review": "yearly",
 };
 
 // The main copy, cut into blocks: one block per `## Name` heading, with the lines under it.

@@ -11,7 +11,7 @@ If a file is missing that day, import the ones present and name the missing dige
 
 ## 1. Find the new day
 
-Drive folder: `Buffy - digests` (1rU2IXP8OW-r-xxRgwE1nU7-cG_hYPHSn) > `digests` (1BMwIAAWexrkQnvDDYdDv7vQCQM3pEJbg) > eleven digest folders:
+Drive folder: `Buffy - digests` (1rU2IXP8OW-r-xxRgwE1nU7-cG_hYPHSn) > `digests` (1BMwIAAWexrkQnvDDYdDv7vQCQM3pEJbg) > eleven digest folders (the `monthly` and `yearly` folders are not created yet):
 
 | topic | folder | folder id |
 |---|---|---|
@@ -26,13 +26,20 @@ Drive folder: `Buffy - digests` (1rU2IXP8OW-r-xxRgwE1nU7-cG_hYPHSn) > `digests` 
 | models | AI models and offers digest | 1aINN8ZlGOw5dNRP3Mx57K75EAkwu-JVs |
 | launches | Startups and product launches | 1X6Piyg0CgmXBA5Kj1zawJsltjcPrSeMU |
 | review | Week in review | 1fJpO9w_2Gwq4gSEDWl9MQJBtZ_tIuRRo |
+| monthly | Month in review | not created yet | not set |
+| yearly | Year in review | not created yet | not set |
 
-The `models`, `launches` and `review` folders sit directly under `digests`, next to the other folders. Their files are named `YYYY-MM-DD.html`, like the others. The `ai` digest is AI coding only; it no longer has a Models news section. The Models news is in the `models` digest.
+The `models`, `launches` and `review` folders sit directly under `digests`, next to the other folders. The `monthly` and `yearly` folders will also sit directly under `digests` when LasWebos creates them. Their files are named `YYYY-MM-DD.html`, like the others. The `ai` digest is AI coding only; it no longer has a Models news section. The Models news is in the `models` digest.
 
 The `launches` and `review` digests are weekly. The daily routine does not send their links. `launches` comes out on Saturdays (first file 2026-12-26) and `review` on Sundays (first file 2026-12-27). The user sends them in this chat after delivery:
 
 - `Weekly digest for YYYY-MM-DD: launches <Drive link>`
 - `Weekly digest for YYYY-MM-DD: review <Drive link>`
+
+The `monthly` and `yearly` digests are calendar reviews. `monthly` has one issue per calendar month, covering the month that just ended, dated on the 1st of the next month. December 2026 is `raw/monthly/2027-01-01.html`; November 2026 is `raw/monthly/2026-12-01.html`. `yearly` has one issue per year, covering the year that just ended, dated on 1 January of the next year. 2026 is `raw/yearly/2027-01-01.html`. They use the same HTML format as `review`, with the same section names and no category labels. Their `h1` and `<title>` name the readable month or year ("Month in review — December 2026", "Year in review — 2026"), not the file date. The user sends them in this chat after delivery:
+
+- `Monthly digest for YYYY-MM-DD: monthly <Drive link>`
+- `Yearly digest for YYYY-MM-DD: yearly <Drive link>`
 
 To import one: get the file id from the link (or use `GOOGLEDRIVE_FIND_FILE` on the topic folder), download it with `GOOGLEDRIVE_DOWNLOAD_FILE` on `googledrive_nose-aias`, and put it in `raw/<topic>/<date>.html`. Skip the date if the file is already there. Then run `node tools/build-data.mjs`, `node tools/check-links.mjs <date>`, deploy, open `https://digest-reader.freebuff.site/digest.html?date=<date>&topic=<topic>`, and reply with one short line.
 
@@ -46,7 +53,7 @@ Take every issue from the topic's Drive folder, including a backfill issue. The 
 Use `GOOGLEDRIVE_FIND_FILE` with `folder_id` on the account `googledrive_nose-aias`, `fields: files(id,name)`, `pageSize: 100`.
 Anonymous `https://drive.google.com/uc?export=download&id=...` does **not** work: the files are private.
 
-Run `node tools/status.mjs` to see the newest day already on the site for each topic. It also prints a warning when a weekly digest (`launches` or `review`) is late.
+Run `node tools/status.mjs` to see the newest day already on the site for each topic. It also prints a warning when a weekly digest (`launches` or `review`) is late. It prints a late warning for `monthly` when the 1st of the current month is more than three days past and that monthly issue is not imported, and a late warning for `yearly` when 1 January of the current year is more than three days past and that yearly issue is not imported.
 **Skip every date that is already there.** The `ht` digest starts on 2026-12-20. The `models` digest starts on 2026-12-21. The `investments` digest starts on 2026-12-22; its Drive folder is `1GR4ihtoFg9fhRTaI6GeICZkcnM5MsfeA`.
 
 ## 2. Download
@@ -81,6 +88,6 @@ Then reply with one short line: which digests were added, and any digest missing
 - Digest HTML is never edited. Icons and badges are added in the browser. In the browser the page also removes the item number from each news heading. It puts the section name before the title, like "Xpenology > Arc loader 5.0.15", only when the digest has no section heading of its own above the item. The section comes from the digest headings; `public/assets/sections.js` and `tools/sections.mjs` hold manual section names for files without section headings and the list `SECTION_HEADINGS` of digests whose numbered headings are section names, not items (keep the two files equal). Selected, the search index and the Markdown export use the same titles.
 - From 22 Dec 2026 the digest HTML uses a stricter shape: `h1` = digest title, `h2` = section name, `h2.plain` = service heading (Worth reading, Notes, etc.), `h3` = one news item with an optional number and an optional `<span class="cat">Category</span>`, and `p.note` = text under a plain heading or an empty section. The item finder reads `h3` items, takes the nearest non-plain `h2` as the section, keeps the category in a separate `cat` field, and ignores `h2.plain` and `p.note`. Category labels are Paper, Study, Test (algo), New model, Price cut, Price rise, Free tier (models), and Paper (ai-coding). The digest shows the category as a badge after the title; Selected, search and the Markdown export show the same badge, and search matches the category words (for example `paper` or `free tier`). Files for 11-21 Dec keep the old rules and the manual sections in `sections.js`. In those old files the category is a word at the start of the title (`Paper: ...`, `Study: ...`, `Test: ...` for algo; `New model: ...`, `Price cut: ...`, `Price rise: ...`, `Free tier: ...` for models; `Paper: ...` for ai). The site reads only labels from the topic's own list, moves them to `cat` and hides them from the title, so the Category filter has values for old digests too.
 - Selected page: "Backup list" saves the list as a JSON file. "Load list" puts a backup file back. Both work with or without a sync key.
-- The Archive search covers the item title and its body text. Weekly digests show one calendar per month. Prev/next in a digest step through that topic's own dates. A digest page shows only the topics that have a file on that date.
-- The Archive page has a "Read latest daily digest" button. It opens the newest daily file, not a weekly one.
+- The Archive search covers the item title and its body text. Weekly, monthly and yearly digests show one calendar per month. A monthly issue dated on the 1st of the next month sits on the calendar of the month it covers; a yearly issue dated on 1 January sits on December of the year it covers. Prev/next in a digest step through that topic's own dates. A digest page shows only the topics that have a file on that date.
+- The Archive page has a "Read latest daily digest" button. It opens the newest daily file, not a weekly, monthly or yearly one.
 - Selected page: "Edit tags" renames or deletes a tag on all items.

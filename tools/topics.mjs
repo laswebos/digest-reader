@@ -9,6 +9,9 @@ export const TOPIC_DEFS = [...src.matchAll(/\{[^{}]*\}/g)]
     id: (s.match(/\bid:\s*"([a-z0-9-]+)"/) || [])[1],
     label: (s.match(/\blabel:\s*"([^"]*)"/) || [])[1] || "",
     weekly: /\bweekly:\s*true\b/.test(s),
+    monthly: /\bmonthly:\s*true\b/.test(s),
+    yearly: /\byearly:\s*true\b/.test(s),
+    description: (s.match(/\bdescription:\s*"([^"]*)"/) || [])[1] || "",
   }))
   .filter((t) => t.id);
 export const TOPICS = TOPIC_DEFS.map((t) => t.id);

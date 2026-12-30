@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-30T05:16:58.294Z",
+ "stamp": "2026-12-30T06:00:44.117Z",
  "generated": "2026-12-30",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -226,7 +226,10 @@
   {
    "id": "ai",
    "label": "AI coding",
+   "description": "",
    "weekly": false,
+   "monthly": false,
+   "yearly": false,
    "days": 330,
    "items": 1124,
    "first": "2026-01-05",
@@ -236,7 +239,10 @@
   {
    "id": "models",
    "label": "AI models and offers",
+   "description": "",
    "weekly": false,
+   "monthly": false,
+   "yearly": false,
    "days": 294,
    "items": 1111,
    "first": "2026-01-05",
@@ -246,7 +252,10 @@
   {
    "id": "tech",
    "label": "Tech",
+   "description": "",
    "weekly": false,
+   "monthly": false,
+   "yearly": false,
    "days": 334,
    "items": 2305,
    "first": "2026-01-02",
@@ -256,7 +265,10 @@
   {
    "id": "finance",
    "label": "Finance",
+   "description": "",
    "weekly": false,
+   "monthly": false,
+   "yearly": false,
    "days": 322,
    "items": 1332,
    "first": "2026-01-04",
@@ -266,7 +278,10 @@
   {
    "id": "investments",
    "label": "Investments",
+   "description": "",
    "weekly": false,
+   "monthly": false,
+   "yearly": false,
    "days": 260,
    "items": 641,
    "first": "2026-01-02",
@@ -276,7 +291,10 @@
   {
    "id": "crypto",
    "label": "Crypto",
+   "description": "",
    "weekly": false,
+   "monthly": false,
+   "yearly": false,
    "days": 336,
    "items": 2387,
    "first": "2026-01-05",
@@ -286,7 +304,10 @@
   {
    "id": "algo",
    "label": "Algo trading",
+   "description": "",
    "weekly": false,
+   "monthly": false,
+   "yearly": false,
    "days": 317,
    "items": 921,
    "first": "2026-01-01",
@@ -296,7 +317,10 @@
   {
    "id": "hardware",
    "label": "Hardware",
+   "description": "",
    "weekly": false,
+   "monthly": false,
+   "yearly": false,
    "days": 207,
    "items": 426,
    "first": "2026-01-02",
@@ -306,7 +330,10 @@
   {
    "id": "ht",
    "label": "HT project",
+   "description": "",
    "weekly": false,
+   "monthly": false,
+   "yearly": false,
    "days": 223,
    "items": 543,
    "first": "2026-01-03",
@@ -316,7 +343,10 @@
   {
    "id": "launches",
    "label": "Startups and product launches",
+   "description": "",
    "weekly": true,
+   "monthly": false,
+   "yearly": false,
    "days": 52,
    "items": 457,
    "first": "2026-01-03",
@@ -326,12 +356,41 @@
   {
    "id": "review",
    "label": "Week in review",
+   "description": "",
    "weekly": true,
+   "monthly": false,
+   "yearly": false,
    "days": 23,
    "items": 206,
    "first": "2026-06-07",
    "last": "2026-12-27",
    "md": 23
+  },
+  {
+   "id": "monthly",
+   "label": "Month in review",
+   "description": "A review of the month that just ended. Dated on the 1st of the next month.",
+   "weekly": false,
+   "monthly": true,
+   "yearly": false,
+   "days": 0,
+   "items": 0,
+   "first": "",
+   "last": "",
+   "md": 0
+  },
+  {
+   "id": "yearly",
+   "label": "Year in review",
+   "description": "A review of the year that just ended. Dated on 1 January of the next year.",
+   "weekly": false,
+   "monthly": false,
+   "yearly": true,
+   "days": 0,
+   "items": 0,
+   "first": "",
+   "last": "",
+   "md": 0
   }
  ],
  "byDay": [

@@ -43,10 +43,13 @@ async function main() {
     tile(stats.feed.items, "feed items"),
   ].join("");
 
+  const cadence = (t) => (t.yearly ? "yearly" : t.monthly ? "monthly" : t.weekly ? "weekly" : "");
   document.getElementById("topic-rows").innerHTML = stats.topics
     .map(
       (t) => `<tr>
-        <td>${escapeHtml(t.label)} <span class="src">${escapeHtml(t.id)}</span>${t.weekly ? ' <span class="tag">weekly</span>' : ""}</td>
+        <td>${escapeHtml(t.label)} <span class="src">${escapeHtml(t.id)}</span>${cadence(t) ? ` <span class="tag">${cadence(t)}</span>` : ""}${
+          t.description ? `<div class="src">${escapeHtml(t.description)}</div>` : ""
+        }</td>
         <td>${t.days}</td>
         <td>${t.items}</td>
         <td>${t.first ? dateLabel(t.first) : "-"}</td>

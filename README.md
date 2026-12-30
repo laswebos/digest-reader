@@ -1,6 +1,6 @@
 # Digest reader
 
-Site for LasWebos daily and weekly digests: digest view, Today page, all-days feed, archive search with filters, Selected items, Markdown and JSON exports, Atom feed, related stories and a Status page.
+Site for LasWebos daily, weekly, monthly and yearly digests: digest view, Today page, all-days feed, archive search with filters, Selected items, Markdown and JSON exports, Atom feed, related stories and a Status page.
 
 Главная копия справки — файл docs/digest-format.md в этом репозитории. Правим его здесь, в этом чате. После пуша в main Buffy переносит этот файл в Google Doc https://docs.google.com/document/d/1MZSvW5T0JobDUFvoDqKXXdJuB-26BxFY6okLSPDzQZg/edit и проверяет результат. Google Doc — только копия для чтения. Если копия в Drive и файл в репозитории расходятся, верен файл в репозитории; о расхождении скажи Buffy.
 

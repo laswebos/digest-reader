@@ -1,5 +1,5 @@
 // Today page: the newest daily day, with all digests of that day together.
-import { TOPICS, topicLabel } from "./topics.js";
+import { TOPICS, topicLabel, isPeriodic } from "./topics.js";
 import { findItemInfos, catList, catBadgeClass } from "./items.js";
 import { escapeHtml } from "./ui.js";
 import { dateLabel } from "./export.js";
@@ -59,9 +59,10 @@ async function main() {
     return;
   }
 
-  const weekly = new Set(TOPICS.filter((t) => t.weekly).map((t) => t.id));
   const dates = Object.keys(index.days || {}).sort().reverse();
-  const date = dates.find((d) => index.days[d].some((id) => !weekly.has(id)));
+  const date = dates.find((d) =>
+    index.days[d].some((id) => !isPeriodic(TOPICS.find((t) => t.id === id)))
+  );
   if (!date) {
     notice.innerHTML = `<div class="notice">No digest days yet.</div>`;
     return;
