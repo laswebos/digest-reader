@@ -1,0 +1,187 @@
+Algo trading digest — sources
+
+
+
+
+For the short daily algorithmic trading digest. Each line has a link and says what the page is for. Add a line to any group, and I will use it next time. The same list is in your Google Drive as "Algo trading digest — sources".
+
+
+
+
+## 1. Start here
+
+
+
+
+- Electronic Trading Hub: [electronictradinghub.com](https://electronictradinghub.com/) — electronic and high frequency trading: low latency systems, market making, C/C++.
+- Quantocracy: [quantocracy.com](https://www.quantocracy.com/) — one page that collects new posts from quant blogs each day. Best single page for ideas.
+- Markets Media: [marketsmedia.com](https://www.marketsmedia.com/) — trading industry news: firms, venues, people, awards.
+- WatersTechnology: [waterstechnology.com](https://www.waterstechnology.com/) — trading technology, data, low latency systems.
+- Dmitrii Kuklin, X: [x.com/Polius20071](https://x.com/Polius20071) — XTester and CopyTrader: backtesting, copy trading, AI-agent workflows.
+- EliteTrader forum: [elitetrader.com/et](https://www.elitetrader.com/et/) — forum for algorithmic and systematic traders. Opens in a full browser.
+- The Order Book Edge: [theorderbookedge.com](https://theorderbookedge.com/) — posts on order books, market making and trading bots, with C++ code and tests. Has an RSS feed.
+- HangukQuant Research: [research.hangukquant.com](https://www.research.hangukquant.com/) — posts on HFT market making, queue modelling and execution simulations.
+- Databento blog: [databento.com/blog](https://databento.com/blog) — market data vendor with posts on data feeds, latency and microstructure.
+
+
+
+
+## 2. Industry and regulation
+
+
+
+
+- Finance Magnates: [financemagnates.com](https://www.financemagnates.com/) — brokers, platforms, trading firms, retail algo tools.
+- Traders Magazine: [tradersmagazine.com](https://www.tradersmagazine.com/) — buy-side and sell-side trading desks.
+- FIA: [fia.org](https://www.fia.org/) — futures and options industry, clearing, rules.
+- CFTC press releases: [cftc.gov/PressRoom/PressReleases](https://www.cftc.gov/PressRoom/PressReleases) — US rules for futures and automated trading.
+- SEC press releases: [sec.gov/news/pressreleases](https://sec.gov/news/pressreleases) — US market rules. Full browser.
+
+
+
+
+## 3. Research and strategy ideas
+
+
+
+
+- Robot Wealth: [robotwealth.com](https://robotwealth.com/) — practical posts on building and testing systems.
+- Quantpedia: [quantpedia.com](https://www.quantpedia.com/) — a big list of tested trading strategies, with papers.
+- Alpha Architect: [alphaarchitect.com](https://alphaarchitect.com/) — research on factors and portfolios. Full browser.
+- Quantified Strategies: [quantifiedstrategies.com](https://quantifiedstrategies.com/) — backtests and rules for common strategies.
+- Newfound Research blog: [blog.thinknewfound.com](https://blog.thinknewfound.com/) — short, honest posts on systematic investing.
+- arXiv, trading and market microstructure: [arxiv.org/list/q-fin.TR/recent](https://arxiv.org/list/q-fin.TR/recent) — new papers, added daily.
+- QuantConnect blog: [quantconnect.com/blog](https://www.quantconnect.com/blog) — platform news and strategy tutorials.
+- Menthor Q, X: [x.com/MenthorQpro](https://x.com/MenthorQpro) — options and futures quant analytics: skew, volatility, positioning.
+- The Tail That Wags The Dog, X: [x.com/TailThatWagsDog](https://x.com/TailThatWagsDog) — options, financial modeling, AI-human edge.
+- Davidd Tech, X: [x.com/DaviddDotTech](https://x.com/DaviddDotTech) — AI trading bots in public.
+- self.dll, X: [x.com/seelffff](https://x.com/seelffff) — ML engineer and trader, trading bots with coding agents.
+- Virat Singh, X: [x.com/virattt](https://x.com/virattt) — market data and tools for AI agents, finance benchmarks.
+
+
+
+
+## 4. Quant
+
+
+
+
+- Quantpedia, Quant News: [quantpedia.com/links-tools/quant-news](https://quantpedia.com/links-tools/quant-news/) — links to new quant research and posts, updated often.
+- QuantInsti blog: [blog.quantinsti.com](https://blog.quantinsti.com/) — tutorials and articles on quantitative and algorithmic trading.
+- Risk.net, algorithmic trading: [risk.net/topics/algorithmic-trading](https://www.risk.net/topics/algorithmic-trading) — risk, execution and algorithmic trading news. Some stories are paid.
+- Two Sigma Insights: [twosigma.com/insights](https://www.twosigma.com/insights/) — research from a systematic fund. Opens in a full browser.
+
+
+
+
+- ML-Quant: [ml-quant.com](https://www.ml-quant.com/) — quant research, ranked weekly. RSS: [ml-quant.com/feed.xml](https://www.ml-quant.com/feed.xml).
+- r/algotrading: [reddit.com/r/algotrading](https://www.reddit.com/r/algotrading/) — trading strategies, bots, data and discussions. Opens in a full browser.
+
+
+
+## 5. Firms and market makers (background)
+
+
+
+
+- Jane Street: [janestreet.com](https://www.janestreet.com/) — posts and talks from a big market maker.
+- Optiver: [optiver.com](https://www.optiver.com/) — market making and options, with explainers.
+
+
+
+
+## 6. My own sources
+
+
+
+
+Add your own here. Write one link on each line.
+
+
+
+
+## Notes
+
+
+
+
+- Each item names its source.
+- Numbers matter here: latency figures, volumes, fees, rule dates, fund returns. Each one comes with its source.
+- Research papers will be marked as papers, not news.
+- Sites marked "full browser" open slowly for me, but they work.
+
+
+
+
+## 7. Code and libraries for algo trading
+
+
+
+
+- CCXT releases: [github.com/ccxt/ccxt/releases](https://github.com/ccxt/ccxt/releases) — library many bots use to talk to Binance, Bybit and other exchanges.
+- NautilusTrader releases: [github.com/nautechsystems/nautilus_trader/releases](https://github.com/nautechsystems/nautilus_trader/releases) — open-source trading engine in Python and Rust.
+- QuantConnect LEAN releases: [github.com/QuantConnect/Lean/releases](https://github.com/QuantConnect/Lean/releases) — open-source backtesting and live trading engine.
+- Freqtrade releases: [github.com/freqtrade/freqtrade/releases](https://github.com/freqtrade/freqtrade/releases) — Python crypto bot.
+- vectorbt releases: [github.com/polakowo/vectorbt/releases](https://github.com/polakowo/vectorbt/releases) — fast backtesting library in Python.
+- backtesting.py releases: [github.com/kernc/backtesting.py/releases](https://github.com/kernc/backtesting.py/releases) — simple Python backtesting library.
+- QuantStart articles: [quantstart.com/articles](https://www.quantstart.com/articles/) — courses and code walkthroughs.
+- Awesome Quant (wilsonfreitas): [github.com/wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) — big list of quant libraries, data and tools. Updated often.
+- Awesome Quant (thuquant): [github.com/thuquant/awesome-quant](https://github.com/thuquant/awesome-quant) — second large list of quant code and resources.
+
+
+
+
+## 8. Open-source crypto algo projects
+
+
+
+
+- GitHub topic, trading bots: [github.com/topics/trading-bot](https://github.com/topics/trading-bot)
+- GitHub topic, algorithmic trading: [github.com/topics/algorithmic-trading](https://github.com/topics/algorithmic-trading)
+- GitHub topic, technical analysis: [github.com/topics/technical-analysis](https://github.com/topics/technical-analysis)
+- GitHub topic, crypto trading bots: [github.com/topics/crypto-trading-bot](https://github.com/topics/crypto-trading-bot)
+- GitHub topic, quantitative finance: [github.com/topics/quantitative-finance](https://github.com/topics/quantitative-finance)
+- Awesome Systematic Trading list: [github.com/paperswithbacktest/awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading)
+- Hummingbot releases: [github.com/hummingbot/hummingbot/releases](https://github.com/hummingbot/hummingbot/releases)
+- Passivbot: [github.com/enarjord/passivbot](https://github.com/enarjord/passivbot)
+
+
+
+
+## 9. Crypto market structure and quant research
+
+
+
+
+- Kaiko Research: [research.kaiko.com/insights](https://research.kaiko.com/insights/) — liquidity, spreads, market depth.
+- Amberdata blog: [blog.amberdata.io](https://blog.amberdata.io/) — order book and microstructure research.
+- Coin Metrics Insights: [coinmetrics.io/insights](https://coinmetrics.io/insights/) — on-chain and market data research.
+- Glassnode Insights: [insights.glassnode.com](https://insights.glassnode.com/) — on-chain data and cycles.
+
+
+
+
+## 10. Added sources (31 Dec 2026)
+
+- Ernie Chan (Quantitative Trading): [epchan.blogspot.com](https://epchan.blogspot.com/) — practitioner blog from a well-known quant author. RSS: [epchan.blogspot.com/feeds/posts/default](https://epchan.blogspot.com/feeds/posts/default).
+- John Lothian News: [johnlothiannews.com](https://johnlothiannews.com/) — industry and regulation news for traders and exchanges. RSS: [johnlothiannews.com/feed](https://johnlothiannews.com/feed/).
+- Keyrock research: [keyrock.com](https://keyrock.com/) — crypto market-making and market-structure research. RSS: [keyrock.com/feed](https://keyrock.com/feed/).
+- Open Family Office: [open-familyoffice.com](https://open-familyoffice.com/) — open family office information and tools.
+
+
+
+
+
+## Digest rules (from 21 Dec 2026)
+
+
+
+
+Before writing, read my rules in `rules/digest-rules.md` in my work folder. They cover: source health gate, story memory, link rules, and "Why it matters". Use the story list `story-memory/algo.md` and write the source health log `source-health/algo.md`.
+
+
+
+
+- Source health: open every source. Add one line to Notes only when a source fails or is quiet (7 days for daily, 30 days for blogs and release pages).
+- Story memory: check the last 7 days of the story list. Drop repeats with no new fact. Add "What changed since DD Mon: ..." for a real new fact. Update the list after delivery.
+- Link rules: link the exact item. No home, tag, search, changelog list, leaderboard or trending pages. For a GitHub release, link `/releases/tag/<version>`. Check every link before sending.

@@ -1,0 +1,96 @@
+Finance digest — sources
+
+
+For the short daily finance digest, with a dedicated MENA section. Each line has a link and says what the page is for. Add a line to any group, and I will use it next time. The same list is in your Google Drive as "Finance digest — sources".
+
+
+## 1. Start here (the best single pages)
+
+
+- CNBC Markets: [cnbc.com/markets](https://www.cnbc.com/markets/) — fast market news: stocks, bonds, oil, central banks.
+- Reuters Markets: [reuters.com/markets](https://www.reuters.com/markets/) — global markets and macro. Opens in a full browser.
+- Yahoo Finance: [finance.yahoo.com](https://finance.yahoo.com/) — prices, indexes, news for each ticker.
+- Morning Brew: [morningbrew.com](https://www.morningbrew.com/) — a short daily email on markets and business.
+
+
+## 2. Big outlets (markets and macro)
+
+
+- MarketWatch: [marketwatch.com](https://www.marketwatch.com/) — US markets and market columns.
+- Investing.com: [investing.com/news](https://www.investing.com/news/) — fast headlines on shares, FX, commodities.
+- Bloomberg Markets: [bloomberg.com/markets](https://www.bloomberg.com/markets) — markets and deals. Some stories are paid.
+- Financial Times, markets: [ft.com/markets](https://www.ft.com/markets) — deep global markets reporting. Some stories are paid.
+- Wall Street Journal, finance: [wsj.com/finance](https://www.wsj.com/finance) — US finance and deals. Some stories are paid.
+- Barron's: [barrons.com](https://www.barrons.com/) — investing ideas. Paid.
+
+
+## 3. Analysis and data
+
+
+- Seeking Alpha: [seekingalpha.com](https://seekingalpha.com/) — independent analysis of stocks and sectors.
+- The Economist, finance: [economist.com/finance-and-economics](https://www.economist.com/finance-and-economics) — long view. Some stories are paid.
+- Axios Markets: [axios.com/markets](https://www.axios.com/markets) — very short daily markets brief.
+- MLQ.ai: [mlq.ai](https://mlq.ai/) — research, news and data on markets, AI and public companies, with SEC data. Opens in a full browser.
+- SEC EDGAR: [sec.gov/edgar/search](https://www.sec.gov/edgar/search/) — primary source: company filings. Full browser.
+- FRED: [fred.stlouisfed.org](https://fred.stlouisfed.org/) — primary source: rates, inflation, jobs. Full browser.
+
+
+## 4. MENA region (dedicated section)
+
+
+- MEA Finance: [mea-finance.com](https://mea-finance.com/) — banking and finance in the Middle East and Africa: banks, Islamic finance, wealth, appointments, regulation.
+- Zawya: [zawya.com/en](https://www.zawya.com/en) — Gulf business and finance, with company and market pages.
+- Argaam: [argaam.com/en](https://www.argaam.com/en) — Saudi markets, results, Tadawul news.
+- Mubasher: [mubasher.info](https://www.mubasher.info/) — Gulf and Arab market prices, results, announcements.
+- AGBI, Arabian Gulf Business Insight: [agbi.com](https://www.agbi.com/) — Gulf business and economy, strong on Saudi and UAE policy.
+- The National, business: [thenationalnews.com/business](https://www.thenationalnews.com/business/) — UAE business, property, markets, Abu Dhabi.
+- Gulf News, business: [gulfnews.com/business](https://gulfnews.com/business) — UAE business and markets.
+- Khaleej Times, business: [khaleejtimes.com/business](https://www.khaleejtimes.com/business) — UAE business and money news.
+- Arabian Business: [arabianbusiness.com](https://www.arabianbusiness.com/) — Gulf business news and lists.
+- Enterprise: [enterprise.press](https://enterprise.press/) — Egypt business and finance, daily, in English.
+- Amwal Al Ghad: [amwalalghad.com](https://www.amwalalghad.com/) — Egypt and Arab economy and markets.
+- Forbes Middle East: [forbesmiddleeast.com](https://www.forbesmiddleeast.com/) — companies, wealth, rankings, interviews.
+- Wamda: [wamda.com](https://www.wamda.com/) — startups and venture capital in MENA.
+- MAGNiTT: [magnitt.com](https://magnitt.com/) — data on MENA startup funding rounds.
+- Bloomberg Asharq: [bloomberg.com/asharq](https://www.bloomberg.com/asharq) — Arabic markets news from Bloomberg. Full browser.
+- Al Jazeera, economy: [aljazeera.com/economy](https://www.aljazeera.com/economy/) — economy news with a MENA focus.
+- Arab News, economy: [arabnews.com/economy](https://www.arabnews.com/economy) — Saudi business and economy.
+- Gulf Business: [gulfbusiness.com](https://gulfbusiness.com/) — Gulf companies, markets, analysis.
+
+
+## 5. My own sources
+
+
+Add your own here. Write one link on each line.
+
+
+## Notes
+
+
+- Every digest will have a normal part and a separate MENA part.
+- Each item names its source.
+- Paid sites are marked above. If a story is paid, I will say so and look for another free report.
+- Sites marked "full browser" open slowly for me, but they work.
+
+
+## 6. Added sources (31 Dec 2026)
+
+
+- Reserve Bank of India press releases: [rbi.org.in press releases RSS](https://www.rbi.org.in/pressreleases_rss.xml) — India central bank press releases. The list covers the Fed, ECB, BoE, BoJ and PBOC but not the RBI.
+- ForexLive: [forexlive.com](https://www.forexlive.com/) — fast FX and macro headlines. RSS: [forexlive.com/feed/news](https://www.forexlive.com/feed/news).
+- FinanceFeeds: [financefeeds.com](https://financefeeds.com/) — news for the global online trading industry: brokers, platforms, regulation. RSS: [financefeeds.com/feed](https://financefeeds.com/feed/).
+- The Closing Spread: [closingspread.com](https://closingspread.com/) — market close analysis: both sides of every close. RSS: [closingspread.com/feed.xml](https://closingspread.com/feed.xml).
+
+
+
+
+
+## Digest rules (from 21 Dec 2026)
+
+
+Before writing, read my rules in `rules/digest-rules.md` in my work folder. They cover: source health gate, story memory, link rules, and "Why it matters". Use the story list `story-memory/finance.md` and write the source health log `source-health/finance.md`.
+
+
+- Source health: open every source. Add one line to Notes only when a source fails or is quiet (7 days for daily, 30 days for blogs and release pages).
+- Story memory: check the last 7 days of the story list. Drop repeats with no new fact. Add "What changed since DD Mon: ..." for a real new fact. Update the list after delivery.
+- Link rules: link the exact item. No home, tag, search, changelog list, leaderboard or trending pages. Check every link before sending.

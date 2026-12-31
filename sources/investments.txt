@@ -1,0 +1,104 @@
+Investments digest — sources
+
+
+For the short daily investments digest: hedge funds, CTAs, family offices, asset management, private equity, alternatives and MENA. Each line has a link and says what the page is for. Add a line to any group, and I will use it next time. The same list is in your Google Drive as "Investments digest — sources".
+
+
+## 1. Start here (general)
+
+
+- The Trade: [thetradenews.com](https://www.thetradenews.com/) — global trading industry: market structure, execution, exchanges, rules. Opens in a full browser.
+- WealthManagement.com: [wealthmanagement.com](https://www.wealthmanagement.com/) — news and analysis for asset managers, advisers and wealth firms.
+
+
+## 2. Hedge funds
+
+
+- AFR, Hedge funds: [afr.com/topic/hedge-funds-huk](https://www.afr.com/topic/hedge-funds-huk) — Australian Financial Review section on hedge funds. Paid, some stories closed.
+- Alternative Fund Insight: [alternativefundinsight.com](https://alternativefundinsight.com/) — hedge fund industry news. Opens in a full browser.
+- Hedge Fund Alpha: [hedgefundalpha.com](https://hedgefundalpha.com/) — hedge fund news, ideas and analysis.
+- HedgeThink: [hedgethink.com](https://www.hedgethink.com/) — hedge fund and alternative investment news.
+- The Hedge Fund Journal: [thehedgefundjournal.com](https://thehedgefundjournal.com/) — monthly hedge fund journal. Opens in a full browser.
+- HedgeFollow: [hedgefollow.com](https://hedgefollow.com/) — hedge fund portfolios from 13F filings. Opens in a full browser.
+- Nishant Kumar, X: [x.com/nishantkumar07](https://x.com/nishantkumar07) — hedge fund and investing commentary. Opens in a full browser.
+- Hedgeweek: [hedgeweek.com](https://www.hedgeweek.com/) — daily hedge fund news and monthly performance.
+- HFR indices and commentary: [hfr.com/insights-commentary](https://hfr.com/insights-commentary) — monthly HFRI and HFRX index numbers.
+- Eurekahedge: [eurekahedge.com](https://www.eurekahedge.com/) — hedge fund indices and reports.
+- Institutional Investor: [institutionalinvestor.com](https://www.institutionalinvestor.com/) — hedge fund and allocator news.
+- Pensions & Investments: [pionline.com](https://www.pionline.com/) — asset owners and funds they hire. Opens in a full browser.
+- Opalesque: [opalesque.com](https://www.opalesque.com/) — alternative investment and hedge fund news.
+- With Intelligence: [withintelligence.com](https://www.withintelligence.com/) — hedge fund and asset manager news.
+- Dataroma: [dataroma.com](https://www.dataroma.com/) — superinvestor portfolios from 13F filings. Low posting rate. RSS: [feeds.feedburner.com/dataroma](http://feeds.feedburner.com/dataroma).
+
+
+## 3. CTAs
+
+
+- AFR, CTAs: [afr.com/search/articles?text=cta](https://www.afr.com/search/articles?text=cta) — AFR search page for CTA stories. Paid, some stories closed.
+- BarclayHedge: [barclayhedge.com](https://www.barclayhedge.com/) — CTA and hedge fund index data. Opens in a full browser.
+- IASG: [iasg.com](https://www.iasg.com/) — CTA database and managed futures news.
+
+
+## 4. Family offices
+
+
+- AFR, Family offices: [afr.com/search/articles?text=family+office](https://www.afr.com/search/articles?text=family+office) — AFR search page for family office stories. Paid, some stories closed.
+- Family Wealth Report: [familywealthreport.com](https://www.familywealthreport.com/) — family office and wealth management news.
+- Family Office Exchange: [familyoffice.com](https://familyoffice.com/) — family office news and research.
+- Campden Wealth: [campdenwealth.com](https://www.campdenwealth.com/) — family office research and events. Opens in a full browser.
+
+
+## 5. Asset Management
+
+- Funds Society, news: [fundssociety.com/en/news](https://www.fundssociety.com/en/news/) — fund industry news in English. RSS: [fundssociety.com/en/feed](https://www.fundssociety.com/en/feed/).
+- RankiaPro: [rankiapro.com](https://rankiapro.com) — news for investment fund professionals. The English edition is at rankiapro.com/en.
+
+
+
+## 6. Private equity
+
+- Private Equity International: [privateequityinternational.com](https://www.privateequityinternational.com/) — global private equity news and analysis.
+
+
+
+## 7. Alternatives
+
+Alternatives means alts, alternative assets and non-traditional investments: hedge funds, private equity, real assets, credit and other non-traditional assets.
+
+- AIMA, Alternative Investment Management Association: [aima.org](https://www.aima.org/) — industry body for alternative investment managers.
+- CAIA blog: [caia.org/blog](https://caia.org/blog/) — Chartered Alternative Investment Analyst Association blog. RSS: [caia.org/feed](https://caia.org/feed/).
+- Funds Society, Alternatives: [fundssociety.com/en/categoria/alternatives](https://www.fundssociety.com/en/categoria/alternatives/) — Funds Society alternatives category.
+
+
+
+## 8. MENA
+
+- Funds Global MENA: [fundsglobalmena.com](https://www.fundsglobalmena.com/) — fund and asset management news for the Middle East and North Africa. RSS: [fundsglobalmena.com/feed](https://www.fundsglobalmena.com/feed/).
+
+
+
+## 9. My own sources
+
+
+Add your own here. Write one link on each line.
+
+
+## Notes
+
+
+- Every digest has separate sections: Hedge funds, CTAs, Family offices, Asset Management, Private equity, Alternatives, MENA.
+- Each item names its source.
+- Paid sites are marked above. If a story is paid, I will say so and look for another free report.
+- Sites marked "full browser" open slowly for me, but they work.
+- Good for risk-adjusted return and hedging risk: CFA Institute Enterprising Investor [blogs.cfainstitute.org/investor](https://blogs.cfainstitute.org/investor/), AQR Insights [aqr.com/Insights](https://www.aqr.com/Insights), Man Group Insights [man.com/insights](https://www.man.com/insights), MSCI Research [msci.com/research-and-insights](https://www.msci.com/research-and-insights).
+
+
+## Digest rules (from 21 Dec 2026)
+
+
+Before writing, read my rules in `rules/digest-rules.md` in my work folder. They cover: source health gate, story memory, link rules, and "Why it matters". Use the story list `story-memory/investments.md` and write the source health log `source-health/investments.md`.
+
+
+- Source health: open every source. Add one line to Notes only when a source fails or is quiet (7 days for daily, 30 days for blogs and release pages).
+- Story memory: check the last 7 days of the story list. Drop repeats with no new fact. Add "What changed since DD Mon: ..." for a real new fact. Update the list after delivery.
+- Link rules: link the exact item. No home, tag, search, changelog list, leaderboard or trending pages. Check every link before sending.

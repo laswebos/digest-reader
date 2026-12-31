@@ -1,0 +1,103 @@
+The places I check for your daily digest. Each line has a link. You can add a line to any group, and I will use it next time.
+
+
+Many offers carry referral links and paid partnerships. The digest names the official offer page, links the maker's own page, and marks paid posts as "offer / paid partnership".
+
+
+## 1. Offers, credits and deals on X
+
+
+- k2sbhai, X: [x.com/k2sbhai](https://x.com/k2sbhai)
+- TestingCatalog: [x.com/testingcatalog](https://x.com/testingcatalog) — AI news and launches, plus free credits and programs.
+- Peng: [x.com/pengsonal](https://x.com/pengsonal) — free AI credits and third-party gateways. Often has referral links and gives warnings about them.
+- Bobo, Free AI Deals: [x.com/okeyccronald](https://x.com/okeyccronald) — checks every deal against the maker's own page: free API credits, tools, developer perks.
+- kadd: [x.com/kaddisdeployed](https://x.com/kaddisdeployed) — lists of platforms that give free API credits.
+- Devameer: [x.com/devameer0](https://x.com/devameer0) — lists of AI tools and free credits that need no bank card.
+- TopAI.tools: [x.com/ToolsTopai](https://x.com/ToolsTopai) — tool discovery, links to AI tool deals at topai.deals.
+- Free Pi: [x.com/tryfreepi](https://x.com/tryfreepi) — a product account that posts free agent credits.
+- Cheaper Inference: [x.com/CheaperInfer](https://x.com/CheaperInfer) — an inference seller, posts model launch discounts.
+
+
+## 2. Official model accounts on X
+
+
+Use for "new model" and price notices only, with the lab's own link.
+
+
+- OpenAI: [x.com/OpenAI](https://x.com/OpenAI)
+- Google DeepMind: [x.com/GoogleDeepMind](https://x.com/GoogleDeepMind)
+- Mistral AI: [x.com/MistralAI](https://x.com/MistralAI)
+- DeepSeek: [x.com/deepseek_ai](https://x.com/deepseek_ai)
+- Alibaba Qwen: [x.com/Alibaba_Qwen](https://x.com/Alibaba_Qwen)
+- Kimi by Moonshot: [x.com/Kimi_Moonshot](https://x.com/Kimi_Moonshot)
+- Meta AI: [x.com/MetaAI](https://x.com/MetaAI)
+
+
+## 3. Deal and offer trackers
+
+
+- Perq: [perq.sh](https://perq.sh/) — verified list of free AI credits and free tiers, each with a source link and the date last checked.
+- that.promo, free AI API credits: [that.promo/free-ai-api-credits](https://that.promo/free-ai-api-credits) — deals checked by date.
+- FreeTierTokens: [freetokens.custats.info](https://freetokens.custats.info/) — free token offers, checked with dates. RSS feed: [feed.xml](https://freetokens.custats.info/feed.xml)
+- Undercut: [undercut.deals](https://undercut.deals/) — AI deals and promotions, free credits and GPU offers.
+- Builder Perks: [builderperks.xyz](https://builderperks.xyz/) — free credits, tools, student offers and bounties, checked daily.
+- PerkStack: [perkstack.co/blog/free-ai-api-credits](https://perkstack.co/blog/free-ai-api-credits) — compared list of free API credits with expiry and card rules.
+- Free AI Vault: [freeaivault.pages.dev](https://freeaivault.pages.dev/) — free models, including uncensored ones.
+- TopAI Deals: [topai.deals](https://topai.deals) — AI tool deals, linked by TopAI.tools.
+
+
+## 4. Model launches, prices and reviews
+
+
+- RateLimitNow, limits and pricing changes: [ratelimitnow.com/whats-new](https://ratelimitnow.com/whats-new)
+- OpenRouter, free models: [openrouter.ai/models?q=free](https://openrouter.ai/models?q=free)
+- OpenRouter rankings: [openrouter.ai/rankings](https://openrouter.ai/rankings)
+- Artificial Analysis, price and speed: [artificialanalysis.ai](https://artificialanalysis.ai)
+
+
+YouTube:
+
+
+- AI Explained: [youtube.com/@aiexplained-official](https://youtube.com/@aiexplained-official) — sober reviews of new models and their prices.
+- Matt Wolfe: [youtube.com/@mreflow](https://youtube.com/@mreflow) — weekly AI launches.
+- Wes Roth: [youtube.com/@WesRoth](https://youtube.com/@WesRoth) — daily AI news, model launches.
+- Two Minute Papers: [youtube.com/@TwoMinutePapers](https://youtube.com/@TwoMinutePapers) — new model and research demos.
+- Fireship: [youtube.com/@Fireship](https://youtube.com/@Fireship) — fast takes on model launches and pricing.
+
+
+## 5. Reddit
+
+
+- r/FreeAICredits: [reddit.com/r/FreeAICredits](https://www.reddit.com/r/FreeAICredits/new/) — many referral links. Use it to find offers, then check the official page.
+- r/OpenAI: [reddit.com/r/OpenAI](https://www.reddit.com/r/OpenAI/) — OpenAI model launches and free tiers.
+- r/ArtificialInteligence: [reddit.com/r/ArtificialInteligence](https://www.reddit.com/r/ArtificialInteligence/) — general model news.
+
+
+## 6. Telegram
+
+
+- Peng's channel: [t.me/pengsonaI](https://t.me/pengsonaI) — offer alerts that match the X account.
+
+
+## 7. Added sources (31 Dec 2026)
+
+
+- Perplexity API changelog: [docs.perplexity.ai changelog RSS](https://docs.perplexity.ai/docs/resources/changelog/rss.xml) — model, API and price changes from a provider that is not in the list.
+- Together AI blog: [together.ai/blog](https://www.together.ai/blog/) — open-model hosting news, launches and pricing. RSS: [together.ai/blog/rss.xml](https://www.together.ai/blog/rss.xml).
+
+
+
+
+
+## Digest rules (from 21 Dec 2026)
+
+
+Before writing, read my rules in `rules/digest-rules.md` in my work folder. They cover: source health gate, story memory, link rules, "Why it matters" and offer alerts. Use the story list `story-memory/models.md`, the source health log `source-health/models.md` and the alert list `offer-alerts.md`.
+
+
+- Source health: open every source. Add one line to Notes only when a source fails or is quiet (7 days for daily, 30 days for blogs and release pages).
+- Story memory: check the last 7 days of the story list. Drop repeats with no new fact. Add "What changed since DD Mon: ..." for a real new fact. Update the list after delivery.
+- Link rules: link the exact offer page or post. No home, tag or list pages. Confirm every offer on the maker's own page.
+- Why it matters: add one italic line "Why it matters: ..." (18 words or fewer, facts only) to 3 to 5 top items a day. Say what changes for cost, limits or availability. Skip it when the effect is not clear.
+- "Ending soon" lists only offers that end in the next 3 days. Do not repeat an offer already in `offer-alerts.md` for today.
+- Add "offer / paid partnership" when true.

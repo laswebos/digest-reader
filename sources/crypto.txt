@@ -1,0 +1,92 @@
+# Crypto digest — sources
+
+
+For the short daily crypto digest, with a dedicated MENA section. Each line has a link and says what the page is for. Add a line to any group, and I will use it next time. The same list is in your Google Drive as "Crypto digest — sources".
+
+
+## 1. Start here (world news)
+
+
+- CoinDesk: [coindesk.com](https://www.coindesk.com/) — the main crypto news site. Opens in a full browser.
+- Cointelegraph: [cointelegraph.com](https://cointelegraph.com/) — fast news on coins, exchanges, rules.
+- The Block: [theblock.co](https://www.theblock.co/) — news and data, strong on funds and deals. Full browser.
+- Decrypt: [decrypt.co](https://decrypt.co/) — clear daily crypto news.
+- DL News: [dlnews.com](https://www.dlnews.com/) — crypto news with a finance angle.
+- Watcher Guru, X: [x.com/WatcherGuru](https://x.com/WatcherGuru) — fast headlines, many a day.
+- Solana Hub, X: [x.com/SolanaHub_](https://x.com/SolanaHub_) — Solana ecosystem news.
+- Binance, X: [x.com/binance](https://x.com/binance) — official exchange news.
+
+
+## 2. Deeper news and research
+
+
+- Blockworks: [blockworks.co](https://blockworks.co/) — markets, funds, policy, interviews.
+- Bitcoin Magazine: [bitcoinmagazine.com](https://bitcoinmagazine.com/) — Bitcoin only.
+- Bitcoin Optech: [bitcoinops.org](https://bitcoinops.org/) — technical newsletter for developers.
+- Chainalysis blog: [chainalysis.com/blog](https://www.chainalysis.com/blog/) — data on hacks, crime, adoption. Good for numbers.
+- TRM Labs blog: [trmlabs.com/resources/blog](https://www.trmlabs.com/resources/blog) — research on crypto crime and rules.
+- Luke Dashjr, X: [x.com/LukeDashjr](https://x.com/LukeDashjr) — Bitcoin Core developer.
+- Bitcoin for Freedom, X: [x.com/BTC_for_Freedom](https://x.com/BTC_for_Freedom) — Bitcoin and sound money commentary.
+- Frankencoin, X: [x.com/frankencoinzchf](https://x.com/frankencoinzchf) — Swiss franc stablecoin and DeFi.
+
+
+## 3. Market data (primary source)
+
+
+- CoinMarketCap: [coinmarketcap.com](https://coinmarketcap.com/) — prices, market cap, volume.
+- CoinGecko: [coingecko.com](https://www.coingecko.com/) — prices and coin data. Full browser.
+- DefiLlama: [defillama.com](https://defillama.com/) — money locked in DeFi, by chain and protocol. Full browser.
+
+
+## 4. MENA region (dedicated section)
+
+
+- LARA on the Block: [laraontheblock.com](https://laraontheblock.com/) — UAE and MENA crypto, tokenization, VARA and ADGM news.
+- LARA on the Block, X: [x.com/laraonzeblock](https://x.com/laraonzeblock) — the same source on X.
+- Unlock Blockchain: [unlock-bc.com/en](https://unlock-bc.com/en/) — MENA digital asset news and opinion, Arabic and English.
+- Bitcoin.ae news: [bitcoin.ae/news](https://bitcoin.ae/news/) — UAE crypto news: licences, rules, exchanges.
+- MENA News, crypto: [mena.news](https://mena.news/) — crypto and blockchain news from the region.
+- CryptoGov: [cryptogov.com/news](https://cryptogov.com/news) — UAE crypto business and regulation news.
+- Fintech News UAE, crypto: [fintechnews.ae/crypto](https://fintechnews.ae/crypto) — UAE banks, stablecoins, digital assets.
+- Cointelegraph, Middle East: [cointelegraph.com/tags/middle-east](https://cointelegraph.com/tags/middle-east) — Middle East stories from Cointelegraph.
+- CryptoSlate, Middle East: [cryptoslate.com/places/middle-east](https://cryptoslate.com/places/middle-east) — regional policy and tokenization. Full browser.
+- ADGM: [adgm.com](https://www.adgm.com/) — Abu Dhabi Global Market rules and news.
+- Rain: [rain.com/en](https://www.rain.com/en) — Bahrain-based crypto exchange, regional news.
+- CoinMENA: [coinmena.com](https://coinmena.com/) — MENA exchange, market notes.
+
+
+## 5. My own sources
+
+
+Add your own here. Write one link on each line.
+
+
+## Notes
+
+
+- Every digest has a world part and a separate MENA part.
+- Each item names its source.
+- Big numbers (price moves, hacks, funding, licence counts) come with the figure and its source.
+- Sites marked "full browser" open slowly for me, but they work.
+
+
+## 6. Added sources (31 Dec 2026)
+
+
+- Protos: [protos.com](https://protos.com/) — skeptical crypto news with named reporters. RSS: [protos.com/feed](https://protos.com/feed/).
+- Molly White: [mollywhite.net](https://www.mollywhite.net/) — activity feed behind "Web3 is Going Just Great"; good for Hacks and Breach items. RSS: [mollywhite.net/feed/feed.xml](https://www.mollywhite.net/feed/feed.xml).
+- Bankless: [bankless.com](https://www.bankless.com/) — show notes and interviews with builders and funds. RSS: [bankless.com/rss](https://www.bankless.com/rss).
+
+
+
+
+
+## Digest rules (from 21 Dec 2026)
+
+
+Before writing, read my rules in `rules/digest-rules.md` in my work folder. They cover: source health gate, story memory, link rules, and "Why it matters". Use the story list `story-memory/crypto.md` and write the source health log `source-health/crypto.md`.
+
+
+- Source health: open every source. Add one line to Notes only when a source fails or is quiet (7 days for daily, 30 days for blogs and release pages).
+- Story memory: check the last 7 days of the story list. Drop repeats with no new fact. Add "What changed since DD Mon: ..." for a real new fact. Update the list after delivery.
+- Link rules: link the exact item. No home, tag, search, changelog list, leaderboard or trending pages. Check every link before sending.

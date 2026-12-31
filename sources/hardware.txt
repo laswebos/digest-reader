@@ -1,0 +1,146 @@
+# My hardware digest — sources
+
+
+For the short daily digest about your own hardware. No general gadget news. Only your devices, the unlocking and modding of them, and their firmware. Each line has a link and says what the page is for. The same list is in your Google Drive as "My hardware digest — sources".
+
+
+## 1. My devices
+
+
+These are the devices the digest follows. Add a new device here with its name, the exact model and what runs on it.
+
+
+- Amazon Echo Show 5, 2nd gen (2021). Codename cronos, model C76N8S. Unlocked. LineageOS 18.1 (Android 11).
+- Amazon Echo Show 8, 2nd gen (2021). Codename athena, model A8H3N2. Unlocked. LineageOS 18.1 (Android 11).
+- Keenetic Giga (KN-1011), EAEU. In a mesh.
+- Keenetic Sprinter (KN-3710), EAEU. In a mesh.
+- Xpenology: Synology DSM on non-Synology hardware. Loaders, DSM updates and migration.
+- GeekMagic SmallTV Pro: ESP32, 8 MB flash. Custom firmware and mods.
+- Yandex Station: Midi, Mini 2, Lite 2. Plans to buy Max with Zigbee (YNDX-00052 or YNDX-00053).
+- Google Fitbit Air: screenless tracker, Google Health. Projects and apps for it.
+
+
+## 2. Echo Show 5 (cronos)
+
+
+- XDA, unlock, root, TWRP, unbrick, cronos: [xdaforums.com thread 4772596](https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-show-5-2nd-gen-2021-cronos.4772596/) — the main guide. New amonet releases, Fire OS warnings, unlock reports.
+- XDA, LineageOS 18.1 for cronos: [xdaforums.com thread 4772598](https://xdaforums.com/t/rom-unofficial-11-cronos-lineageos-18-1-for-the-amazon-echo-show-5-2021.4772598) — new builds, known bugs, fixes.
+- GitHub, amazon-oss releases: [github.com/amazon-oss/releases](https://github.com/amazon-oss/releases/releases) — LineageOS build downloads.
+- GitHub, amonet cronos branch: [github.com/R0rt1z2/amonet](https://github.com/R0rt1z2/amonet/tree/mt8163-cronos) — the unlock tool source and its commits.
+- GitHub, TWRP for cronos: [github.com/R0rt1z2/twrp_device_amazon_cronos](https://github.com/R0rt1z2/twrp_device_amazon_cronos) — recovery updates.
+- GitHub, techo5: [github.com/HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) — other firmware for the Echo Show 5. Alpine Linux, no Alexa, Home Assistant voice.
+- FTVDB: [ftvdb.com](https://ftvdb.com/) — stock Fire OS update files. Use it to go back to stock.
+
+
+## 3. Echo Show 8 (athena)
+
+
+- XDA, unlock, root, TWRP, unbrick, athena: [xdaforums.com thread 4804958](https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-show-8-2nd-gen-2021-athena.4804958) — the main guide. Current release is saiyaku v1.1.1.
+- XDA, LineageOS 18.1 for athena: [xdaforums.com thread 4805400](https://xdaforums.com/t/rom-unofficial-11-athena-lineageos-18-1-for-the-amazon-echo-show-8-2021.4805400) — new builds, known bugs, fixes.
+- GitHub, amazon-oss releases: [github.com/amazon-oss/releases](https://github.com/amazon-oss/releases/releases) — LineageOS build downloads.
+- GitHub, athena unlock notes: [github.com/togetherwecode16-lab/echoexploit](https://github.com/togetherwecode16-lab/echoexploit) — research log on this model.
+
+
+## 4. Keenetic routers
+
+
+- Keenetic Community forum: [forum.keenetic.com](https://forum.keenetic.com/) — official forum. Firmware tests, bugs, mesh problems.
+- KeeneticOS release notes: [help.keenetic.com](https://help.keenetic.com/hc/en-us/categories/360000400920-KeeneticOS-Release-Notes) — official list of releases.
+- KeeneticOS new changelog: [help.keenetic.com article](https://help.keenetic.com/hc/en-us/articles/4409114433042-New-changelog-release-notes) — the full changelog, by version.
+- KeeneticOS current versions: [help.keenetic.com table](https://help.keenetic.com/hc/ru/articles/115000990005) — the version each model runs now.
+- Keenetic Giga (KN-1011): [keenetic.com page](https://keenetic.com/en/keenetic-giga-kn-1011) — product page and support links.
+- Keenetic Sprinter (KN-3710): [keenetic.com page](https://keenetic.com/en/keenetic-sprinter-kn-3710) — product page and support links.
+- Keenetic on GitHub: [github.com/keenetic](https://github.com/keenetic) — tools and packages from Keenetic.
+- 4PDA, Giga AX (KN-1011): [4pda.to thread 1026969](https://4pda.to/forum/index.php?showtopic=1026969) — Russian owner thread. New firmware, mesh and VPN reports.
+- 4PDA, Sprinter (KN-3710): [4pda.to thread 1048524](https://4pda.to/forum/index.php?showtopic=1048524) — Russian owner thread.
+- Keenetic changelog topic 5.1: [forum.keenetic.com](https://forum.keenetic.com/topic/24363-changelog-51) — a long list of every changelog topic by version.
+
+
+## 5. My own sources
+
+
+Add your own here. Write one link on each line.
+
+
+## Notes
+
+
+- Only these topics go in the digest: unlocks, root, TWRP, LineageOS builds and bugs, recovery from a brick, KeeneticOS releases and mesh problems on the devices above; Xpenology loaders and DSM updates; GeekMagic SmallTV Pro custom firmware and mods; Yandex Station root, custom firmware and projects for unlocked stations; Fitbit Air projects, apps and Google Health API changes.
+- No product news, no reviews, no shopping deals.
+- Useful items: a new build or version number, a fixed or new bug, a warning that an update blocks the unlock, a recovery method.
+- Note for cronos: Amazon fixed the unlock hole, then put it back. Owners report that Fire OS 6575.1 (NS65751/8851) still unlocks. I check the thread for changes to this.
+- Some pages need a full browser: XDA, 4PDA, Keenetic help. I open them there.
+- Each item names its source.
+- Tell me if a device is sold, replaced or runs a different system, and I will change the list.
+
+
+## 6. Xpenology
+
+
+- XPEnology Community forum: [xpenology.com/forum](https://xpenology.com/forum/) — main forum: loaders, DSM updates, migration problems.
+- DSM 7.x loaders and platforms: [xpenology.com/forum/topic/61634](https://xpenology.com/forum/topic/61634-dsm-7x-loaders-and-platforms) — overview of current loaders and when to use each.
+- Arc Loader site and wiki: [xpenology.tech/loader](https://xpenology.tech/loader/) — latest version and documentation for Arc.
+- Arc Loader releases: [github.com/AuxXxilium/arc/releases](https://github.com/AuxXxilium/arc/releases) — new builds and changelog.
+- TCRP-mshell releases: [github.com/PeterSuh-Q3/tinycore-redpill/releases](https://github.com/PeterSuh-Q3/tinycore-redpill/releases) — current TinyCore RedPill loader.
+- RR loader: [github.com/RROrg/rr](https://github.com/RROrg/rr) — another active DSM 7.x loader.
+
+
+## 7. GeekMagic SmallTV Pro
+
+
+- smalltv-mod: [github.com/giovi321/smalltv-mod](https://github.com/giovi321/smalltv-mod) — open firmware with stock/crypto ticker, Claude meter, plane radar, Home Assistant screens. SmallTV Pro flashes over the air from the stock web UI.
+- smalltv-mod docs: [giovi321.github.io/smalltv-mod](https://giovi321.github.io/smalltv-mod/) — flashing guide and hardware variants.
+- ESPHome for SmallTV Pro: [github.com/ViToni/esphome-geekmagic-smalltv](https://github.com/ViToni/esphome-geekmagic-smalltv) — ESPHome display config for the Pro.
+- SmallTV Pro ESPHome with own server: [github.com/gittezla/smalltv-pro-esphome](https://github.com/gittezla/smalltv-pro-esphome) — draw lists from your server, touch events, local only.
+- SmallOS: [github.com/ryanmish/SmallOS](https://github.com/ryanmish/SmallOS) — open firmware base for the SmallTV Pro (ESP32-S3).
+- Home Assistant mini display: [github.com/piotrkochan/homeassistant-minidisplay](https://github.com/piotrkochan/homeassistant-minidisplay) — firmware and HA integration for SmallTV and JUZIPi displays.
+- HA community thread: [community.home-assistant.io/t/618029](https://community.home-assistant.io/t/installing-esphome-on-geekmagic-smart-weather-clock-smalltv-pro/618029) — ESPHome on SmallTV Pro findings.
+
+
+## 8. Yandex Station (Midi, Mini 2, Lite 2, Max with Zigbee)
+
+
+- Yandex Station Extended wiki: [hackalice.me](https://hackalice.me/) — root by model, SSH, stop updates, own software, AirPlay, own LLM. Covers Midi, Mini 2, Lite 2 and Max with Zigbee.
+- YSE on GitHub: [github.com/Marker284/yandex-station-extended](https://github.com/Marker284/yandex-station-extended) — source of the wiki and device notes.
+- Max with Zigbee notes: [hackalice.me/devices/station-max-zigbee](http://hackalice.me/devices/station-max-zigbee) — YNDX-00052: root, ADB, Zigbee details. Read before buying.
+- YSE Telegram chat: [t.me/hackalice](https://t.me/hackalice) — community news and finds.
+- 4PDA, hacking Yandex Station: [4pda.to topic 1128279](https://4pda.to/forum/index.php?showtopic=1128279) — root script, rollback, reports for Lite 2 and Midi.
+- 4PDA, Yandex Station Mini 2: [4pda.to topic 1034125](https://4pda.to/forum/index.php?showtopic=1034125) — owners thread: firmware, root, problems.
+- 4PDA, Yandex Station 2 (Midi): [4pda.to topic 1038194](https://4pda.to/forum/index.php?showtopic=1038194) — owners thread, root and AirPlay reports.
+- Firmware Hero, Yandex mods: [firmwarehero.com/yandex/station](https://firmwarehero.com/yandex/station) — list of community firmware projects.
+- Midi root and AirPlay: [github.com/derangedabbot/yandex-station-midi-airplay](https://github.com/derangedabbot/yandex-station-midi-airplay) — root without rollback, SSH, AirPlay 2.
+
+
+## 9. Google Fitbit Air
+
+
+- Pulse: [pulse.portlabs.in](https://pulse.portlabs.in/) — recovery, strain and sleep from Google Health data. Self-hosted or on the phone.
+- Pulse server: [github.com/adityaongit/pulse](https://github.com/adityaongit/pulse) — self-hosted version and docs.
+- Pulse Mobile: [github.com/adityaongit/pulse-mobile](https://github.com/adityaongit/pulse-mobile) — Android app, scores on the phone from Health Connect.
+- Pulse iOS: [github.com/Luraxx/pulse](https://github.com/Luraxx/pulse) — on-device iOS app with readiness scores.
+- fitbit_air Flutter plugin: [github.com/ThoreKoritzius/fitbit-air](https://github.com/ThoreKoritzius/fitbit-air) — direct Bluetooth: haptics, live heart rate.
+- fitbit-air live HR server: [github.com/AyushSagar16/fitbit-air](https://github.com/AyushSagar16/fitbit-air) — Bluetooth live heart rate plus Google Health API, REST and WebSocket.
+- SoFit: [github.com/Blazeiscoding/sofit](https://github.com/Blazeiscoding/sofit) — open Whoop-style app for Fitbit Air.
+- Google Health API, device compatibility: [developers.google.com/health/data-types/device-compatibility](https://developers.google.com/health/data-types/device-compatibility) — data types that Fitbit Air sends.
+- Google Health API docs: [developers.google.com/health](https://developers.google.com/health) — API changes and limits for self-hosters.
+
+
+## 10. Added sources (31 Dec 2026)
+
+
+- LineageOS blog: [lineageos.org](https://lineageos.org/) — official LineageOS release notes; directly relevant to Echo Show 5/8 LineageOS builds. Low posting rate. RSS: [lineageos.org/feed.xml](https://lineageos.org/feed.xml).
+- Home Assistant releases: [home-assistant.io](https://www.home-assistant.io/) — release notes for the software that runs the Echo Show dashboards and GeekMagic display integrations; filter to notes that touch these devices. RSS: [home-assistant.io/atom.xml](https://www.home-assistant.io/atom.xml).
+
+
+
+
+
+## Digest rules (from 21 Dec 2026)
+
+
+Before writing, read my rules in `rules/digest-rules.md` in my work folder. They cover: source health gate, story memory, link rules, and "Why it matters". Use the story list `story-memory/hardware.md` and write the source health log `source-health/hardware.md`.
+
+
+- Source health: open every source. Add one line to Notes only when a source fails or is quiet (7 days for daily, 30 days for blogs and release pages).
+- Story memory: check the last 7 days of the story list. Drop repeats with no new fact. Add "What changed since DD Mon: ..." for a real new fact. Update the list after delivery.
+- Link rules: link the exact item or release. No home, tag, search, changelog list, leaderboard or trending pages. Check every link before sending.

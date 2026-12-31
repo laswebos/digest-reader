@@ -1,0 +1,239 @@
+# AI coding digest — sources
+
+
+The places I check for your daily digest. Each line has a link. You can add a line to any group, and I will use it next time.
+
+
+## 1. Tool releases and changelogs
+
+
+- Claude Code changelog: [code.claude.com/docs/en/changelog](https://code.claude.com/docs/en/changelog)
+- Claude Code releases: [github.com/anthropics/claude-code/releases](https://github.com/anthropics/claude-code/releases)
+- OpenAI Codex releases: [github.com/openai/codex/releases](https://github.com/openai/codex/releases)
+- Gemini CLI releases: [github.com/google-gemini/gemini-cli/releases](https://github.com/google-gemini/gemini-cli/releases)
+- Cline releases: [github.com/cline/cline/releases](https://github.com/cline/cline/releases)
+- Release round-up of CLI tools: [ai-tldr.dev/releases/tool/](https://ai-tldr.dev/releases/tool/)
+- Weekly agent release digest: [ibrahimsobh.github.io/coding-agents-digest/](https://ibrahimsobh.github.io/coding-agents-digest/)
+- Kilo Code releases: [github.com/Kilo-Org/kilocode/releases](https://github.com/Kilo-Org/kilocode/releases)
+- Kilo blog: [blog.kilo.ai](https://blog.kilo.ai/)
+- OpenAI Developers, X (Codex and API updates): [x.com/OpenAIDevs](https://x.com/OpenAIDevs)
+
+
+## 2. New and trending GitHub projects
+
+
+- Upstar, coding agents: [upstar.dev/t/coding-agents](https://upstar.dev/t/coding-agents)
+- Starpace, AI coding tools: [starpace.dev/trending/coding-agents](https://starpace.dev/trending/coding-agents)
+- RepoTrending, AI agents: [repotrending.com/ai-agents/](https://repotrending.com/ai-agents/)
+- MakerRelay, coding agents: [makerrelay.com/trending/topic/coding-agents](https://makerrelay.com/trending/topic/coding-agents)
+- What's Trending AI: [whatstrending.ai/repos/topics/coding-agents](https://whatstrending.ai/repos/topics/coding-agents)
+- GitTrend: [gittrend.io/trending/ai-coding-assistant](https://gittrend.io/trending/ai-coding-assistant)
+- DeepWiki, wiki for any repo: [deepwiki.com](https://deepwiki.com/)
+- Smithery, MCP server list: [smithery.ai](https://smithery.ai/)
+- Open-Source Projects, X: [x.com/the_osps](https://x.com/the_osps)
+- Tom Dörr, X: [x.com/tom_doerr](https://x.com/tom_doerr)
+- GitHub Projects Community, X: [x.com/GithubProjects](https://x.com/GithubProjects)
+
+
+## 3. Reddit
+
+
+Any subreddit with an honest report is fine. These are the main ones I read.
+
+
+- [r/ChatGPTCoding](https://www.reddit.com/r/ChatGPTCoding/)
+- [r/ClaudeAI](https://www.reddit.com/r/ClaudeAI/)
+- [r/ClaudeCode](https://www.reddit.com/r/ClaudeCode/)
+- [r/Codex](https://www.reddit.com/r/Codex/)
+- [r/AI_Agents](https://www.reddit.com/r/AI_Agents/)
+- [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA/)
+- [r/vibecoding](https://www.reddit.com/r/vibecoding/)
+- [r/LLMDevs](https://www.reddit.com/r/LLMDevs/)
+- [r/ExperiencedDevs](https://www.reddit.com/r/ExperiencedDevs/)
+- [r/webdev](https://www.reddit.com/r/webdev/)
+- [r/programming](https://www.reddit.com/r/programming/)
+
+
+## 4. Benchmarks and reviews
+
+
+- Vals AI, Terminal-Bench 4: [vals.ai/benchmarks/terminal-bench-4](https://www.vals.ai/benchmarks/terminal-bench-4)
+- Aider leaderboard, code editing: [aider.chat/docs/leaderboards](https://aider.chat/docs/leaderboards/)
+- Scale SEAL, SWE Atlas: [labs.scale.com/leaderboard/swe-atlas](https://labs.scale.com/leaderboard/swe-atlas)
+- Scale SEAL, SWE-Bench Pro: [labs.scale.com/leaderboard/swe_bench_pro](https://labs.scale.com/leaderboard/swe_bench_pro)
+- Ramp SWE-Bench v2: [labs.ramp.com/swebench/v2](https://labs.ramp.com/swebench/v2)
+- S5 Labs reviews: [s5labs.io/resources/insights/](https://s5labs.io/resources/insights/)
+- Benchmark index: [llmbenchmark.ai/benchmarks](https://llmbenchmark.ai/benchmarks)
+- AICodeKing, YouTube: [youtube.com/channel/UC0m81bQuthaQZmFbXEY9QSw](https://www.youtube.com/channel/UC0m81bQuthaQZmFbXEY9QSw)
+- AI with Surya, YouTube: [youtube.com/channel/UCz80JEs56coMRDd5OzYe_lw](https://www.youtube.com/channel/UCz80JEs56coMRDd5OzYe_lw)
+- Prompt Engineering, YouTube: [youtube.com/channel/UCDq7SjbgRKty5TgGafW8Clg](https://www.youtube.com/channel/UCDq7SjbgRKty5TgGafW8Clg)
+- NullsCode, YouTube (Russian): [youtube.com/channel/UCM_ka9z2rAH6wSSjfdhRgVw](https://www.youtube.com/channel/UCM_ka9z2rAH6wSSjfdhRgVw)
+
+
+## 5. News
+
+
+- Future Tools: [futuretools.io](https://futuretools.io/)
+- Awesome Agents: [awesomeagents.ai](https://awesomeagents.ai/)
+- awesome-ai-news: [github.com/taielab/awesome-ai-news](https://github.com/taielab/awesome-ai-news)
+- ClawFeed repo: [github.com/kevinho/clawfeed](https://github.com/kevinho/clawfeed)
+- ClawFeed site: [clawfeed.kevinhe.io](https://clawfeed.kevinhe.io/)
+- Telegram, CocoAIxyz: [t.me/CocoAIxyz](https://t.me/CocoAIxyz)
+- AIDeveloper44, tool releases: [aideveloper44.com](https://aideveloper44.com/)
+- DigitalOcean, AI and ML: [digitalocean.com/community/tags/ai-ml](https://www.digitalocean.com/community/tags/ai-ml)
+- Analytics India Magazine: [analyticsindiamag.com/ai-news-updates/](https://analyticsindiamag.com/ai-news-updates/)
+- AI for Coding (Russian): [ai4coding.ru](https://ai4coding.ru/)
+- Telegram, AI for Coding (Russian): [t.me/AICoding4You](https://t.me/AICoding4You)
+- VibeCoderz (Russian): [vibecoderz.ru](https://vibecoderz.ru/)
+- VibeCoding Newsletter, weekly: [vibecodingnewsletter.com](https://www.vibecodingnewsletter.com/)
+- AgentsRoom (Russian and English): [agentsroom.dev/ru/blog](https://agentsroom.dev/ru/blog)
+- VibeeCode News (Russian): [vibeecode.ru/news](https://vibeecode.ru/news)
+- SkillFoxx (Russian): [skillfoxx.ru/blog](https://skillfoxx.ru/blog)
+- Aftergradient (English): [aftergradient.com](https://aftergradient.com/)
+- Sessionboxer blog (English): [sessionboxer.talayolabs.com/blog](https://sessionboxer.talayolabs.com/blog)
+- Matthew Berman, YouTube: [youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA](https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA)
+- Anthropic, X: [x.com/AnthropicAI](https://x.com/AnthropicAI)
+- Charly Wargnier, X: [x.com/DataChaz](https://x.com/DataChaz)
+- Marktechpost, X: [x.com/Marktechpost](https://x.com/Marktechpost)
+- Claude Blog, product news from Claude and Claude Code: [claude.com/blog](https://claude.com/blog)
+
+
+## 6. People
+
+
+- Sean Goedecke: [seangoedecke.com](https://www.seangoedecke.com/)
+- Simon Willison: [simonwillison.net](https://simonwillison.net/)
+- Simon Willison, X: [x.com/simonw](https://x.com/simonw)
+- Daniel Miessler: [danielmiessler.com/blog](https://danielmiessler.com/blog/)
+- Jeffrey Emanuel: [jeffreyemanuel.com/writing](https://www.jeffreyemanuel.com/writing)
+- Jeffrey Emanuel, X: [x.com/doodlestein](https://x.com/doodlestein)
+- Ry Walker, X: [x.com/rywalker](https://x.com/rywalker)
+- Andrej Karpathy, X: [x.com/karpathy](https://x.com/karpathy)
+- Alexey Krol, Facebook: [facebook.com/alex.v.krol](https://www.facebook.com/alex.v.krol)
+- Vasil, Facebook: [facebook.com/zvasil](https://www.facebook.com/zvasil/)
+- Pimenov, Facebook: [facebook.com/pimenov](https://www.facebook.com/pimenov)
+- Oosotnikov, Facebook: [facebook.com/oosotnikov](https://www.facebook.com/oosotnikov/)
+- Stepanger Shuni, Facebook: [facebook.com/stepangershuni](https://www.facebook.com/stepangershuni)
+- Chriiske, Facebook: [facebook.com/chriiske](https://www.facebook.com/chriiske)
+- Chris Porter, Facebook: [facebook.com/chris.porter.7731](https://www.facebook.com/chris.porter.7731)
+- Boris Cherny, X (Claude Code): [x.com/bcherny](https://x.com/bcherny)
+- Cat Wu, X (Claude Code product): [x.com/_catwu](https://x.com/_catwu)
+- Thibault Sottiaux, X (Codex at OpenAI): [x.com/thsottiaux](https://x.com/thsottiaux)
+- Thariq, X (OpenAI, Claude Code before; agent workflows): [x.com/trq212](https://x.com/trq212)
+- Peter Yang, X (practical AI tutorials and interviews): [x.com/petergyang](https://x.com/petergyang)
+- Guillermo Rauch, X (Vercel CEO; v0, agents, open models): [x.com/rauchg](https://x.com/rauchg)
+- Amjad Masad, X (Replit CEO; vibe coding, agent apps): [x.com/amasad](https://x.com/amasad)
+- Peter Steinberger, X (OpenClaw, agents and tools): [x.com/steipete](https://x.com/steipete)
+- Swyx, X (Latent Space and AI Engineer): [x.com/swyx](https://x.com/swyx)
+
+
+## 7. Research
+
+
+- Ry Walker, research: [rywalker.com/research](https://rywalker.com/research/)
+- Hugging Face, Daily Papers: [huggingface.co/papers](https://huggingface.co/papers)
+
+
+## 8. Compare
+
+
+- Agentastic, tool comparisons: [agentastic.dev/compare](https://www.agentastic.dev/compare)
+- Top AI Product: [topaiproduct.com](https://topaiproduct.com)
+
+
+## 9. Security
+
+
+- The Injection, AI security news and CVE tracker: [theinjection.dev](https://theinjection.dev/)
+- Watcher by Apollo Research, securing coding agents: [watcher.apolloresearch.ai/ai-agent-security](https://watcher.apolloresearch.ai/ai-agent-security/)
+- Depi Security research: [depi.security/blog](https://depi.security/blog)
+- Alt Security blog, MCP testing: [alt.security/blog](https://alt.security/blog)
+- Embrace The Red, prompt injection research: [embracethered.com/blog](https://embracethered.com/blog)
+- Socket, supply chain security news: [socket.dev/blog](https://socket.dev/blog)
+- Microsoft Security Blog: [microsoft.com/en-us/security/blog](https://www.microsoft.com/en-us/security/blog/)
+- Cymulate Research Labs blog: [cymulate.com/blog](https://cymulate.com/blog/)
+- Cloud Security Alliance Labs, AI research: [labs.cloudsecurityalliance.org/research](https://labs.cloudsecurityalliance.org/research/)
+
+
+- SafeTune cyber news: [safetune.net](https://safetune.net/) — cyber news on scams, bait and data protection. RSS: [safetune.net/news/rss.xml](https://safetune.net/news/rss.xml).
+
+## 10. Workflows and guides
+
+
+- Latent Space, AI engineer articles: [latent.space/articles](https://latent.space/articles/)
+- Aftergradient, Claude Code and Codex guides: [aftergradient.com](https://aftergradient.com/)
+- HackerGPT blog: [hackergpt.org/blog](https://hackergpt.org/blog/)
+- Terminal Blog, open-source agent reviews: [terminalblog.com/blog/](https://terminalblog.com/blog/)
+- Theo - t3.gg, YouTube: [youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA](https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA)
+- Cole Medin, YouTube: [youtube.com/channel/UCMwVTLZIRRUyyVrkjDpn4pA](https://www.youtube.com/channel/UCMwVTLZIRRUyyVrkjDpn4pA)
+- The AI Automators, YouTube: [youtube.com/channel/UCwvXnrOCRlhokHlJwohf2OA](https://www.youtube.com/channel/UCwvXnrOCRlhokHlJwohf2OA)
+- Rob Shocks - Switch Dimension, YouTube: [youtube.com/channel/UCsVgseBnKuyIGaH54XVoK3Q](https://www.youtube.com/channel/UCsVgseBnKuyIGaH54XVoK3Q)
+- The Gray Cat, YouTube: [youtube.com/channel/UCE6O7wATswjzR0JvgLy2-Og](https://www.youtube.com/channel/UCE6O7wATswjzR0JvgLy2-Og)
+- Leon van Zyl, YouTube: [youtube.com/channel/UCtevzRsHEKhs-RK8pAqwSyQ](https://www.youtube.com/channel/UCtevzRsHEKhs-RK8pAqwSyQ)
+- Alex Finn, YouTube: [youtube.com/channel/UCfQNB91qRP_5ILeu_S_bSkg](https://www.youtube.com/channel/UCfQNB91qRP_5ILeu_S_bSkg)
+- Duncan Rogoff, Learn Claude Code, YouTube: [youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A](https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A)
+- Samuel Gregory, YouTube: [youtube.com/channel/UCzeFD1by4aT8RxBwSR7IzDA](https://www.youtube.com/channel/UCzeFD1by4aT8RxBwSR7IzDA)
+- Anton Abyzov: AI Power, YouTube: [youtube.com/channel/UCyTfblxO-5A3RfHFzQAzq2w](https://www.youtube.com/channel/UCyTfblxO-5A3RfHFzQAzq2w)
+- Akshay, X: [x.com/akshay_pachaar](https://x.com/akshay_pachaar)
+- Numman Ali, X: [x.com/nummanali](https://x.com/nummanali)
+- Tech with Mak, X: [x.com/techNmak](https://x.com/techNmak)
+- Learn to Vibecode, X: [x.com/learn2vibecode](https://x.com/learn2vibecode)
+- Anthropic Engineering, technical deep-dives from the Claude team: [anthropic.com/engineering](https://www.anthropic.com/engineering)
+
+
+## 11. Local and open models
+
+
+- Ollama blog: [ollama.com/blog](https://ollama.com/blog)
+- LM Studio blog: [lmstudio.ai/blog](https://lmstudio.ai/blog)
+- llama.cpp releases: [github.com/ggml-org/llama.cpp/releases](https://github.com/ggml-org/llama.cpp/releases)
+- Hugging Face, trending models: [huggingface.co/models?sort=trending](https://huggingface.co/models?sort=trending)
+- Traictory news, local models and llama.cpp: [traictory.com/news](https://traictory.com/news)
+- Daniel Han, X (Unsloth): [x.com/danielhanchen](https://x.com/danielhanchen)
+- Alex V., X (open source and local AI): [x.com/alex_verem](https://x.com/alex_verem)
+
+
+## 12. Business and funding
+
+
+- Crunchbase News, weekly funding rounds: [news.crunchbase.com](https://news.crunchbase.com/)
+- Aperture Tracker, AI funding this month: [aperturetracker.com/this-month](https://www.aperturetracker.com/this-month)
+
+
+## 13. Added sources (21 Dec 2026)
+
+
+- Habr, AI hub (Russian): [habr.com/ru/hubs/artificial_intelligence](https://habr.com/ru/hubs/artificial_intelligence/) — RSS: [habr.com/ru/rss/hub/artificial_intelligence](https://habr.com/ru/rss/hub/artificial_intelligence/). One or two items a day from the AI hub only.
+- dev.to, AI tag: [dev.to/t/ai](https://dev.to/t/ai) — RSS: [dev.to/feed/tag/ai](https://dev.to/feed/tag/ai). Hands-on agent and coding posts only. One item a day at most.
+
+
+## 14. Added sources (31 Dec 2026)
+
+
+- Addy Osmani: [addyo.substack.com](https://addyo.substack.com/) — practitioner essays on agent workflows and team adoption. RSS: [addyo.substack.com/feed](https://addyo.substack.com/feed).
+- Armin Ronacher: [lucumr.pocoo.org](https://lucumr.pocoo.org/) — first-hand reports of agentic coding in real projects and what goes wrong. RSS: [lucumr.pocoo.org/feed.atom](https://lucumr.pocoo.org/feed.atom).
+- Geoffrey Huntley: [ghuntley.com](https://ghuntley.com/) — long-running autonomous agent loops ("Ralph") from the person who popularised the pattern. RSS: [ghuntley.com/rss](https://ghuntley.com/rss/).
+- The Pragmatic Engineer: [newsletter.pragmaticengineer.com](https://newsletter.pragmaticengineer.com/) — surveys and deep dives on how engineering teams use AI tools. Some posts are paid; cite only the free part. RSS: [newsletter.pragmaticengineer.com/feed](https://newsletter.pragmaticengineer.com/feed).
+- Stack Overflow blog: [stackoverflow.blog](https://stackoverflow.blog/) — developer survey data and practitioner essays on AI tooling. RSS: [stackoverflow.blog/feed](https://stackoverflow.blog/feed/).
+- Lobsters, AI tag: [lobste.rs/t/ai](https://lobste.rs/t/ai) — smaller practitioner link community; a second view on stories that reach Hacker News and some that do not. RSS: [lobste.rs/t/ai.rss](https://lobste.rs/t/ai.rss).
+- Hacker News Algolia API: [hn.algolia.com](https://hn.algolia.com/api/v1/search_by_date?query=claude%20code&tags=story&hitsPerPage=5) — JSON API to query per tool (Claude Code, Codex, Cursor) for breaking changes and developer reaction. The front page stays in the Tech digest.
+- Sourcegraph blog: [sourcegraph.com/blog](https://sourcegraph.com/blog/) — engineering posts on coding agents (Amp, code search in agents). RSS: [sourcegraph.com/blog/rss.xml](https://sourcegraph.com/blog/rss.xml).
+- Zed blog: [zed.dev/blog](https://zed.dev/blog) — editor and agent releases and engineering notes. RSS: [zed.dev/blog.rss](https://zed.dev/blog.rss).
+- Factory news: [factory.com/news](https://factory.com/news) — releases and benchmarks from an autonomous coding-agent vendor. RSS: [factory.com/news/rss](https://factory.com/news/rss).
+- METR: [metr.org](https://metr.org/) — independent studies of AI effect on developer speed; good for the Paper label. Low volume. RSS: [metr.org/feed.xml](https://metr.org/feed.xml).
+- AI Agents Info: [aiagentsinfo.com](https://www.aiagentsinfo.com/) — research lab and directory for AI agents.
+
+
+
+
+
+## Digest rules (from 21 Dec 2026)
+
+
+Before writing, read my rules in `rules/digest-rules.md` in my work folder. They cover: source health gate, story memory, link rules, and "Why it matters". Use the story list `story-memory/ai-coding.md` and write the source health log `source-health/ai-coding.md`.
+
+
+- Source health: open every source. Add one line to Notes only when a source fails or is quiet (7 days for daily, 30 days for blogs and release pages).
+- Story memory: check the last 7 days of the story list. Drop repeats with no new fact. Add "What changed since DD Mon: ..." for a real new fact. Update the list after delivery.
+- Link rules: link the exact item. No home, tag, search, changelog list, leaderboard or trending pages. Check every link before sending. Use `tools/check-links.py` when there are many links.
+- Why it matters: add one italic line "Why it matters: ..." (18 words or fewer, facts only) to 3 to 5 top items a day. Skip it when the effect is not clear.

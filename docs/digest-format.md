@@ -92,6 +92,12 @@ These rules apply to the nine daily digests, the Saturday launches digest, the S
 - Game changer basis (from maysunAI/ai-news-daily). When an item gets the Game changer label, add one short sentence in the Why it matters line that says why: `<p><em>Why it matters: ... Basis: ...</em></p>`. Give the impact, the number of sources, or first-hand confirmation.
 - Next signals (from barretlee/agent-pulse). A daily digest may end with `<h2 class="plain">Next signals</h2>` and one `<p class="note">` that lists 1 to 3 things to watch for threads that are ONGOING in `story-memory/<topic>.md`. It uses the same shape as Worth reading. It is optional and is left out when nothing is pending.
 
+## 5c. Source lists and the addition log
+
+- The ten digest source lists live in this repository at `sources/<key>.txt`: `ai`, `models`, `tech`, `finance`, `investments`, `crypto`, `algo`, `hardware`, `ht`, `launches`. Each list has its "Digest rules" section at the bottom. The addition log lives at `sources/source-history.tsv` (columns: date, digest_key, digest, section, source, url, note).
+- This repository is the main copy of the source lists and the log. This chat edits `sources/<key>.txt` and adds rows to `sources/source-history.tsv`, then runs `node tools/build-sources-html.mjs` and `node tools/build-source-history.mjs`, commits and pushes to main. The two scripts read only `sources/` and write `docs/sources/digest-sources.html` and `docs/sources/digest-sources-history.html`.
+- After a push, Buffy copies the files from main to Google Drive as read-only copies: "Digest sources.html", "Digest sources history.html" and the source docs. The Google Drive copies are for reading only; if a copy and the file in the repository differ, the file in the repository is correct.
+
 ## 6. Related documents
 
 - `docs/daily.md` in this repository: how the daily import is run and the digest writing steps.

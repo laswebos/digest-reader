@@ -1,0 +1,98 @@
+# Tech news digest — sources
+
+
+For the short daily tech news digest. Each line has a link and says what the page is for. Add a line to any group, and I will use it next time. The same list is in your Google Drive as "Tech news digest — sources".
+
+
+## 1. Start here (the best single pages)
+
+
+- Techmeme: [techmeme.com](https://techmeme.com/) — one page, the main tech stories of the last day, with links to the original reports.
+- MLQ.ai: [mlq.ai](https://mlq.ai/) — news and data on AI, tech, chips, power and markets. It has separate AI news and Tech news sections.
+- Hacker News: [news.ycombinator.com](https://news.ycombinator.com/) — what developers talk about today.
+- TLDR Tech: [tldr.tech/tech](https://tldr.tech/tech) — a short daily email of tech news.
+
+
+## 2. Big tech outlets (fast, many stories)
+
+
+- TechCrunch: [techcrunch.com](https://techcrunch.com/) — startups, funding, products.
+- The Verge: [theverge.com](https://www.theverge.com/) — consumer tech, AI, gadgets, policy.
+- Ars Technica: [arstechnica.com](https://arstechnica.com/) — deep reporting on tech, science, security.
+- Wired: [wired.com](https://www.wired.com/) — tech and culture, long reads.
+- The Register: [theregister.com](https://www.theregister.com/) — blunt daily news, strong on chips, cloud, software.
+
+
+## 3. Analysis and long reads
+
+
+- Stratechery: [stratechery.com](https://stratechery.com/) — strategy analysis. Some posts are paid.
+- Semafor: [semafor.com](https://semafor.com/) — short, clear news briefs.
+- MIT Technology Review: [technologyreview.com](https://www.technologyreview.com/) — research and trends. Some stories are paid.
+- IEEE Spectrum: [spectrum.ieee.org](https://spectrum.ieee.org/) — engineering and hardware.
+- 404 Media: [404media.co](https://www.404media.co/) — independent reporting on tech, privacy, the internet.
+- Rest of World: [restofworld.org](https://restofworld.org/) — tech outside the West.
+- Nikkei Asia: [asia.nikkei.com](https://asia.nikkei.com/) — Asian tech and chip industry. Some stories are paid.
+- The Decoder: [the-decoder.com](https://the-decoder.com/) — daily AI news with a critical view.
+- The New Stack: [thenewstack.io](https://thenewstack.io/) — cloud, software, developer tools.
+- Tom's Hardware: [tomshardware.com](https://www.tomshardware.com/) — chips, GPUs, PCs, prices.
+- The Next Web: [thenextweb.com](https://thenextweb.com/) — short tech news and opinion.
+
+
+## 4. Security
+
+
+- Krebs on Security: [krebsonsecurity.com](https://krebsonsecurity.com/) — investigations on cyber crime and data breaches.
+
+
+## 5. News by email
+
+
+- TLDR Tech: [tldr.tech/tech](https://tldr.tech/tech)
+- Ben's Bites: [bensbites.co](https://www.bensbites.co/)
+- The Rundown: [therundown.ai](https://www.therundown.ai/)
+
+
+## 6. My own sources
+
+
+Add your own here. Write one link on each line.
+
+
+## Notes
+
+
+- Each item in the digest names its source.
+- Paywall sites are marked above. If a story is paid, I will say so and look for another free report.
+- This file is separate from the AI coding sources file. That one stays for the AI coding digest.
+
+
+## 7. Added sources (31 Dec 2026)
+
+
+- Platformer: [platformer.news](https://www.platformer.news/) — original reporting on platforms and AI companies. RSS: [platformer.news/feed](https://www.platformer.news/feed).
+- Sifted: [sifted.eu](https://sifted.eu/) — European startup and tech reporting. RSS: [sifted.eu/feed](https://sifted.eu/feed).
+- ChinaTalk: [chinatalk.media](https://www.chinatalk.media/) — China tech and AI policy context. RSS: [chinatalk.media/feed](https://www.chinatalk.media/feed).
+- MacRumors: [macrumors.com](https://www.macrumors.com/) — Apple news. RSS: [feeds.macrumors.com/MacRumors-All](https://feeds.macrumors.com/MacRumors-All).
+- LWN: [lwn.net](https://lwn.net/) — Linux kernel and security changes; good for Security items. RSS: [lwn.net/headlines/rss](https://lwn.net/headlines/rss).
+- OSNews: [osnews.com](https://www.osnews.com/) — alternative view on operating systems and desktop tech. RSS: [osnews.com/feed](https://www.osnews.com/feed/).
+- Slashdot: [slashdot.org](https://slashdot.org/) — broad daily tech news with an active comment crowd. RSS: [rss.slashdot.org/Slashdot/slashdotMain](https://rss.slashdot.org/Slashdot/slashdotMain).
+- ServeTheHome: [servethehome.com](https://www.servethehome.com/) — servers, storage and networking hardware; supports the Chips category. RSS: [servethehome.com/feed](https://www.servethehome.com/feed/).
+- The Next Platform: [nextplatform.com](https://www.nextplatform.com/) — HPC and chip economics. RSS: [nextplatform.com/feed](https://www.nextplatform.com/feed/).
+- Chips and Cheese: [chipsandcheese.com](https://chipsandcheese.com/) — deep chip-architecture analysis. RSS: [chipsandcheese.com/feed](https://chipsandcheese.com/feed).
+- Android Authority: [androidauthority.com](https://www.androidauthority.com/) — consumer Android and device news. RSS: [androidauthority.com/feed](https://www.androidauthority.com/feed/).
+- BidClub: [bidclub.ai](https://bidclub.ai/) — gathers high-value podcast and recorded conversations on frontier technology, finance and companies from across platforms and languages, then turns them into an open, searchable transcript and research layer for people and AI. RSS: [bidclub.ai/feeds/global.xml](https://bidclub.ai/feeds/global.xml).
+
+
+
+
+
+## Digest rules (from 21 Dec 2026)
+
+
+Before writing, read my rules in `rules/digest-rules.md` in my work folder. They cover: source health gate, story memory, link rules, and "Why it matters". Use the story list `story-memory/tech.md` and write the source health log `source-health/tech.md`.
+
+
+- Source health: open every source. Add one line to Notes only when a source fails or is quiet (7 days for daily, 30 days for blogs and release pages).
+- Story memory: check the last 7 days of the story list. Drop repeats with no new fact. Add "What changed since DD Mon: ..." for a real new fact. Update the list after delivery.
+- Link rules: link the exact item. No home, tag, search, changelog list, leaderboard or trending pages. Check every link before sending.

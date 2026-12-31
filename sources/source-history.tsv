@@ -1,0 +1,472 @@
+date	digest_key	digest	section	source	url	note
+2026-12-10	ai	AI coding	1. Tool releases and changelogs	Claude Code changelog	https://code.claude.com/docs/en/changelog	First list
+2026-12-10	ai	AI coding	1. Tool releases and changelogs	Claude Code releases	https://github.com/anthropics/claude-code/releases	First list
+2026-12-10	ai	AI coding	1. Tool releases and changelogs	OpenAI Codex releases	https://github.com/openai/codex/releases	First list
+2026-12-10	ai	AI coding	1. Tool releases and changelogs	Gemini CLI releases	https://github.com/google-gemini/gemini-cli/releases	First list
+2026-12-10	ai	AI coding	1. Tool releases and changelogs	Cline releases	https://github.com/cline/cline/releases	First list
+2026-12-10	ai	AI coding	1. Tool releases and changelogs	Release round-up of CLI tools	https://ai-tldr.dev/releases/tool/	First list
+2026-12-10	ai	AI coding	1. Tool releases and changelogs	Weekly agent release digest	https://ibrahimsobh.github.io/coding-agents-digest/	First list
+2026-12-10	ai	AI coding	1. Tool releases and changelogs	Kilo Code releases	https://github.com/Kilo-Org/kilocode/releases	First list
+2026-12-10	ai	AI coding	1. Tool releases and changelogs	Kilo blog	https://blog.kilo.ai/	First list
+2026-12-10	ai	AI coding	1. Tool releases and changelogs	OpenAI Developers, X (Codex and API updates)	https://x.com/OpenAIDevs	First list
+2026-12-10	ai	AI coding	2. New and trending GitHub projects	Upstar, coding agents	https://upstar.dev/t/coding-agents	First list
+2026-12-10	ai	AI coding	2. New and trending GitHub projects	Starpace, AI coding tools	https://starpace.dev/trending/coding-agents	First list
+2026-12-10	ai	AI coding	2. New and trending GitHub projects	RepoTrending, AI agents	https://repotrending.com/ai-agents/	First list
+2026-12-10	ai	AI coding	2. New and trending GitHub projects	MakerRelay, coding agents	https://makerrelay.com/trending/topic/coding-agents	First list
+2026-12-10	ai	AI coding	2. New and trending GitHub projects	What's Trending AI	https://whatstrending.ai/repos/topics/coding-agents	First list
+2026-12-10	ai	AI coding	2. New and trending GitHub projects	GitTrend	https://gittrend.io/trending/ai-coding-assistant	First list
+2026-12-10	ai	AI coding	2. New and trending GitHub projects	DeepWiki, wiki for any repo	https://deepwiki.com/	First list
+2026-12-10	ai	AI coding	2. New and trending GitHub projects	Smithery, MCP server list	https://smithery.ai/	First list
+2026-12-10	ai	AI coding	2. New and trending GitHub projects	Open-Source Projects, X	https://x.com/the_osps	First list
+2026-12-10	ai	AI coding	2. New and trending GitHub projects	Tom Dörr, X	https://x.com/tom_doerr	First list
+2026-12-10	ai	AI coding	2. New and trending GitHub projects	GitHub Projects Community, X	https://x.com/GithubProjects	First list
+2026-12-10	ai	AI coding	3. Reddit	r/ChatGPTCoding	https://www.reddit.com/r/ChatGPTCoding/	First list
+2026-12-10	ai	AI coding	3. Reddit	r/ClaudeAI	https://www.reddit.com/r/ClaudeAI/	First list
+2026-12-10	ai	AI coding	3. Reddit	r/ClaudeCode	https://www.reddit.com/r/ClaudeCode/	First list
+2026-12-10	ai	AI coding	3. Reddit	r/Codex	https://www.reddit.com/r/Codex/	First list
+2026-12-10	ai	AI coding	3. Reddit	r/AI_Agents	https://www.reddit.com/r/AI_Agents/	First list
+2026-12-10	ai	AI coding	3. Reddit	r/LocalLLaMA	https://www.reddit.com/r/LocalLLaMA/	First list
+2026-12-10	ai	AI coding	3. Reddit	r/vibecoding	https://www.reddit.com/r/vibecoding/	First list
+2026-12-10	ai	AI coding	3. Reddit	r/LLMDevs	https://www.reddit.com/r/LLMDevs/	First list
+2026-12-10	ai	AI coding	3. Reddit	r/ExperiencedDevs	https://www.reddit.com/r/ExperiencedDevs/	First list
+2026-12-10	ai	AI coding	3. Reddit	r/webdev	https://www.reddit.com/r/webdev/	First list
+2026-12-10	ai	AI coding	3. Reddit	r/programming	https://www.reddit.com/r/programming/	First list
+2026-12-10	ai	AI coding	4. Benchmarks and reviews	Vals AI, Terminal-Bench 4	https://www.vals.ai/benchmarks/terminal-bench-4	First list
+2026-12-10	ai	AI coding	4. Benchmarks and reviews	Aider leaderboard, code editing	https://aider.chat/docs/leaderboards/	First list
+2026-12-10	ai	AI coding	4. Benchmarks and reviews	Scale SEAL, SWE Atlas	https://labs.scale.com/leaderboard/swe-atlas	First list
+2026-12-10	ai	AI coding	4. Benchmarks and reviews	Scale SEAL, SWE-Bench Pro	https://labs.scale.com/leaderboard/swe_bench_pro	First list
+2026-12-10	ai	AI coding	4. Benchmarks and reviews	Ramp SWE-Bench v2	https://labs.ramp.com/swebench/v2	First list
+2026-12-10	ai	AI coding	4. Benchmarks and reviews	S5 Labs reviews	https://s5labs.io/resources/insights/	First list
+2026-12-10	ai	AI coding	4. Benchmarks and reviews	Benchmark index	https://llmbenchmark.ai/benchmarks	First list
+2026-12-10	ai	AI coding	4. Benchmarks and reviews	AICodeKing, YouTube	https://www.youtube.com/channel/UC0m81bQuthaQZmFbXEY9QSw	First list
+2026-12-10	ai	AI coding	4. Benchmarks and reviews	AI with Surya, YouTube	https://www.youtube.com/channel/UCz80JEs56coMRDd5OzYe_lw	First list
+2026-12-10	ai	AI coding	4. Benchmarks and reviews	Prompt Engineering, YouTube	https://www.youtube.com/channel/UCDq7SjbgRKty5TgGafW8Clg	First list
+2026-12-10	ai	AI coding	4. Benchmarks and reviews	NullsCode, YouTube (Russian)	https://www.youtube.com/channel/UCM_ka9z2rAH6wSSjfdhRgVw	First list
+2026-12-10	ai	AI coding	5. News	Future Tools	https://futuretools.io/	First list
+2026-12-10	ai	AI coding	5. News	Awesome Agents	https://awesomeagents.ai/	First list
+2026-12-10	ai	AI coding	5. News	awesome-ai-news	https://github.com/taielab/awesome-ai-news	First list
+2026-12-10	ai	AI coding	5. News	ClawFeed repo	https://github.com/kevinho/clawfeed	First list
+2026-12-10	ai	AI coding	5. News	ClawFeed site	https://clawfeed.kevinhe.io/	First list
+2026-12-10	ai	AI coding	5. News	Telegram, CocoAIxyz	https://t.me/CocoAIxyz	First list
+2026-12-10	ai	AI coding	5. News	AIDeveloper44, tool releases	https://aideveloper44.com/	First list
+2026-12-10	ai	AI coding	5. News	DigitalOcean, AI and ML	https://www.digitalocean.com/community/tags/ai-ml	First list
+2026-12-10	ai	AI coding	5. News	Analytics India Magazine	https://analyticsindiamag.com/ai-news-updates/	First list
+2026-12-10	ai	AI coding	5. News	AI for Coding (Russian)	https://ai4coding.ru/	First list
+2026-12-10	ai	AI coding	5. News	Telegram, AI for Coding (Russian)	https://t.me/AICoding4You	First list
+2026-12-10	ai	AI coding	5. News	VibeCoderz (Russian)	https://vibecoderz.ru/	First list
+2026-12-10	ai	AI coding	5. News	VibeCoding Newsletter, weekly	https://www.vibecodingnewsletter.com/	First list
+2026-12-10	ai	AI coding	5. News	AgentsRoom (Russian and English)	https://agentsroom.dev/ru/blog	First list
+2026-12-10	ai	AI coding	5. News	VibeeCode News (Russian)	https://vibeecode.ru/news	First list
+2026-12-10	ai	AI coding	5. News	SkillFoxx (Russian)	https://skillfoxx.ru/blog	First list
+2026-12-10	ai	AI coding	5. News	Aftergradient (English)	https://aftergradient.com/	First list
+2026-12-10	ai	AI coding	5. News	Sessionboxer blog (English)	https://sessionboxer.talayolabs.com/blog	First list
+2026-12-10	ai	AI coding	5. News	Matthew Berman, YouTube	https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA	First list
+2026-12-10	ai	AI coding	5. News	Anthropic, X	https://x.com/AnthropicAI	First list
+2026-12-10	ai	AI coding	5. News	Charly Wargnier, X	https://x.com/DataChaz	First list
+2026-12-10	ai	AI coding	5. News	Marktechpost, X	https://x.com/Marktechpost	First list
+2026-12-10	ai	AI coding	5. News	Claude Blog, product news from Claude and Claude Code	https://claude.com/blog	First list
+2026-12-10	ai	AI coding	6. People	Sean Goedecke	https://www.seangoedecke.com/	First list
+2026-12-10	ai	AI coding	6. People	Simon Willison	https://simonwillison.net/	First list
+2026-12-10	ai	AI coding	6. People	Simon Willison, X	https://x.com/simonw	First list
+2026-12-10	ai	AI coding	6. People	Daniel Miessler	https://danielmiessler.com/blog/	First list
+2026-12-10	ai	AI coding	6. People	Jeffrey Emanuel	https://www.jeffreyemanuel.com/writing	First list
+2026-12-10	ai	AI coding	6. People	Jeffrey Emanuel, X	https://x.com/doodlestein	First list
+2026-12-10	ai	AI coding	6. People	Ry Walker, X	https://x.com/rywalker	First list
+2026-12-10	ai	AI coding	6. People	Andrej Karpathy, X	https://x.com/karpathy	First list
+2026-12-10	ai	AI coding	6. People	Alexey Krol, Facebook	https://www.facebook.com/alex.v.krol	First list
+2026-12-10	ai	AI coding	6. People	Vasil, Facebook	https://www.facebook.com/zvasil/	First list
+2026-12-10	ai	AI coding	6. People	Pimenov, Facebook	https://www.facebook.com/pimenov	First list
+2026-12-10	ai	AI coding	6. People	Oosotnikov, Facebook	https://www.facebook.com/oosotnikov/	First list
+2026-12-10	ai	AI coding	6. People	Stepanger Shuni, Facebook	https://www.facebook.com/stepangershuni	First list
+2026-12-10	ai	AI coding	6. People	Chriiske, Facebook	https://www.facebook.com/chriiske	First list
+2026-12-10	ai	AI coding	6. People	Chris Porter, Facebook	https://www.facebook.com/chris.porter.7731	First list
+2026-12-10	ai	AI coding	6. People	Boris Cherny, X (Claude Code)	https://x.com/bcherny	First list
+2026-12-10	ai	AI coding	6. People	Cat Wu, X (Claude Code product)	https://x.com/_catwu	First list
+2026-12-10	ai	AI coding	6. People	Thibault Sottiaux, X (Codex at OpenAI)	https://x.com/thsottiaux	First list
+2026-12-10	ai	AI coding	6. People	Thariq, X (OpenAI, Claude Code before; agent workflows)	https://x.com/trq212	First list
+2026-12-10	ai	AI coding	6. People	Peter Yang, X (practical AI tutorials and interviews)	https://x.com/petergyang	First list
+2026-12-10	ai	AI coding	6. People	Guillermo Rauch, X (Vercel CEO; v0, agents, open models)	https://x.com/rauchg	First list
+2026-12-10	ai	AI coding	6. People	Amjad Masad, X (Replit CEO; vibe coding, agent apps)	https://x.com/amasad	First list
+2026-12-10	ai	AI coding	6. People	Peter Steinberger, X (OpenClaw, agents and tools)	https://x.com/steipete	First list
+2026-12-10	ai	AI coding	6. People	Swyx, X (Latent Space and AI Engineer)	https://x.com/swyx	First list
+2026-12-10	ai	AI coding	7. Research	Ry Walker, research	https://rywalker.com/research/	First list
+2026-12-10	ai	AI coding	7. Research	Hugging Face, Daily Papers	https://huggingface.co/papers	First list
+2026-12-10	ai	AI coding	8. Compare	Agentastic, tool comparisons	https://www.agentastic.dev/compare	First list
+2026-12-10	ai	AI coding	8. Compare	Top AI Product	https://topaiproduct.com	First list
+2026-12-10	ai	AI coding	9. Security	The Injection, AI security news and CVE tracker	https://theinjection.dev/	First list
+2026-12-10	ai	AI coding	9. Security	Watcher by Apollo Research, securing coding agents	https://watcher.apolloresearch.ai/ai-agent-security/	First list
+2026-12-10	ai	AI coding	9. Security	Depi Security research	https://depi.security/blog	First list
+2026-12-10	ai	AI coding	9. Security	Alt Security blog, MCP testing	https://alt.security/blog	First list
+2026-12-10	ai	AI coding	9. Security	Embrace The Red, prompt injection research	https://embracethered.com/blog	First list
+2026-12-10	ai	AI coding	9. Security	Socket, supply chain security news	https://socket.dev/blog	First list
+2026-12-10	ai	AI coding	9. Security	Microsoft Security Blog	https://www.microsoft.com/en-us/security/blog/	First list
+2026-12-10	ai	AI coding	9. Security	Cymulate Research Labs blog	https://cymulate.com/blog/	First list
+2026-12-10	ai	AI coding	9. Security	Cloud Security Alliance Labs, AI research	https://labs.cloudsecurityalliance.org/research/	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	Latent Space, AI engineer articles	https://latent.space/articles/	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	Aftergradient, Claude Code and Codex guides	https://aftergradient.com/	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	HackerGPT blog	https://hackergpt.org/blog/	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	Terminal Blog, open-source agent reviews	https://terminalblog.com/blog/	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	Theo - t3.gg, YouTube	https://www.youtube.com/channel/UCbRP3c757lWg9M-U7TyEkXA	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	Cole Medin, YouTube	https://www.youtube.com/channel/UCMwVTLZIRRUyyVrkjDpn4pA	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	The AI Automators, YouTube	https://www.youtube.com/channel/UCwvXnrOCRlhokHlJwohf2OA	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	Rob Shocks - Switch Dimension, YouTube	https://www.youtube.com/channel/UCsVgseBnKuyIGaH54XVoK3Q	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	The Gray Cat, YouTube	https://www.youtube.com/channel/UCE6O7wATswjzR0JvgLy2-Og	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	Leon van Zyl, YouTube	https://www.youtube.com/channel/UCtevzRsHEKhs-RK8pAqwSyQ	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	Alex Finn, YouTube	https://www.youtube.com/channel/UCfQNB91qRP_5ILeu_S_bSkg	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	Duncan Rogoff, Learn Claude Code, YouTube	https://www.youtube.com/channel/UC37JpWP5PxLSma2lh79HU9A	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	Samuel Gregory, YouTube	https://www.youtube.com/channel/UCzeFD1by4aT8RxBwSR7IzDA	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	Anton Abyzov: AI Power, YouTube	https://www.youtube.com/channel/UCyTfblxO-5A3RfHFzQAzq2w	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	Akshay, X	https://x.com/akshay_pachaar	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	Numman Ali, X	https://x.com/nummanali	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	Tech with Mak, X	https://x.com/techNmak	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	Learn to Vibecode, X	https://x.com/learn2vibecode	First list
+2026-12-10	ai	AI coding	10. Workflows and guides	Anthropic Engineering, technical deep-dives from the Claude team	https://www.anthropic.com/engineering	First list
+2026-12-10	ai	AI coding	11. Local and open models	Ollama blog	https://ollama.com/blog	First list
+2026-12-10	ai	AI coding	11. Local and open models	LM Studio blog	https://lmstudio.ai/blog	First list
+2026-12-10	ai	AI coding	11. Local and open models	llama.cpp releases	https://github.com/ggml-org/llama.cpp/releases	First list
+2026-12-10	ai	AI coding	11. Local and open models	Hugging Face, trending models	https://huggingface.co/models?sort=trending	First list
+2026-12-10	ai	AI coding	11. Local and open models	Traictory news, local models and llama.cpp	https://traictory.com/news	First list
+2026-12-10	ai	AI coding	11. Local and open models	Daniel Han, X (Unsloth)	https://x.com/danielhanchen	First list
+2026-12-10	ai	AI coding	11. Local and open models	Alex V., X (open source and local AI)	https://x.com/alex_verem	First list
+2026-12-10	ai	AI coding	12. Business and funding	Crunchbase News, weekly funding rounds	https://news.crunchbase.com/	First list
+2026-12-10	ai	AI coding	12. Business and funding	Aperture Tracker, AI funding this month	https://www.aperturetracker.com/this-month	First list
+2026-12-10	tech	Tech news	1. Start here (the best single pages)	Techmeme	https://techmeme.com/	First list
+2026-12-10	tech	Tech news	1. Start here (the best single pages)	MLQ.ai	https://mlq.ai/	First list
+2026-12-10	tech	Tech news	1. Start here (the best single pages)	Hacker News	https://news.ycombinator.com/	First list
+2026-12-10	tech	Tech news	1. Start here (the best single pages)	TLDR Tech	https://tldr.tech/tech	First list
+2026-12-10	tech	Tech news	2. Big tech outlets (fast, many stories)	TechCrunch	https://techcrunch.com/	First list
+2026-12-10	tech	Tech news	2. Big tech outlets (fast, many stories)	The Verge	https://www.theverge.com/	First list
+2026-12-10	tech	Tech news	2. Big tech outlets (fast, many stories)	Ars Technica	https://arstechnica.com/	First list
+2026-12-10	tech	Tech news	2. Big tech outlets (fast, many stories)	Wired	https://www.wired.com/	First list
+2026-12-10	tech	Tech news	2. Big tech outlets (fast, many stories)	The Register	https://www.theregister.com/	First list
+2026-12-10	tech	Tech news	3. Analysis and long reads	Stratechery	https://stratechery.com/	First list
+2026-12-10	tech	Tech news	3. Analysis and long reads	Semafor	https://semafor.com/	First list
+2026-12-10	tech	Tech news	3. Analysis and long reads	MIT Technology Review	https://www.technologyreview.com/	First list
+2026-12-10	tech	Tech news	3. Analysis and long reads	IEEE Spectrum	https://spectrum.ieee.org/	First list
+2026-12-10	tech	Tech news	3. Analysis and long reads	404 Media	https://www.404media.co/	First list
+2026-12-10	tech	Tech news	3. Analysis and long reads	Rest of World	https://restofworld.org/	First list
+2026-12-10	tech	Tech news	3. Analysis and long reads	Nikkei Asia	https://asia.nikkei.com/	First list
+2026-12-10	tech	Tech news	3. Analysis and long reads	The Decoder	https://the-decoder.com/	First list
+2026-12-10	tech	Tech news	3. Analysis and long reads	The New Stack	https://thenewstack.io/	First list
+2026-12-10	tech	Tech news	3. Analysis and long reads	Tom's Hardware	https://www.tomshardware.com/	First list
+2026-12-10	tech	Tech news	3. Analysis and long reads	The Next Web	https://thenextweb.com/	First list
+2026-12-10	tech	Tech news	4. Security	Krebs on Security	https://krebsonsecurity.com/	First list
+2026-12-10	tech	Tech news	5. News by email	TLDR Tech	https://tldr.tech/tech	First list
+2026-12-10	tech	Tech news	5. News by email	Ben's Bites	https://www.bensbites.co/	First list
+2026-12-10	tech	Tech news	5. News by email	The Rundown	https://www.therundown.ai/	First list
+2026-12-10	finance	Finance	1. Start here (the best single pages)	CNBC Markets	https://www.cnbc.com/markets/	First list
+2026-12-10	finance	Finance	1. Start here (the best single pages)	Reuters Markets	https://www.reuters.com/markets/	First list
+2026-12-10	finance	Finance	1. Start here (the best single pages)	Yahoo Finance	https://finance.yahoo.com/	First list
+2026-12-10	finance	Finance	1. Start here (the best single pages)	Morning Brew	https://www.morningbrew.com/	First list
+2026-12-10	finance	Finance	2. Big outlets (markets and macro)	MarketWatch	https://www.marketwatch.com/	First list
+2026-12-10	finance	Finance	2. Big outlets (markets and macro)	Investing.com	https://www.investing.com/news/	First list
+2026-12-10	finance	Finance	2. Big outlets (markets and macro)	Bloomberg Markets	https://www.bloomberg.com/markets	First list
+2026-12-10	finance	Finance	2. Big outlets (markets and macro)	Financial Times, markets	https://www.ft.com/markets	First list
+2026-12-10	finance	Finance	2. Big outlets (markets and macro)	Wall Street Journal, finance	https://www.wsj.com/finance	First list
+2026-12-10	finance	Finance	2. Big outlets (markets and macro)	Barron's	https://www.barrons.com/	First list
+2026-12-10	finance	Finance	3. Analysis and data	Seeking Alpha	https://seekingalpha.com/	First list
+2026-12-10	finance	Finance	3. Analysis and data	The Economist, finance	https://www.economist.com/finance-and-economics	First list
+2026-12-10	finance	Finance	3. Analysis and data	Axios Markets	https://www.axios.com/markets	First list
+2026-12-10	finance	Finance	3. Analysis and data	MLQ.ai	https://mlq.ai/	First list
+2026-12-10	finance	Finance	3. Analysis and data	SEC EDGAR	https://www.sec.gov/edgar/search/	First list
+2026-12-10	finance	Finance	3. Analysis and data	FRED	https://fred.stlouisfed.org/	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	MEA Finance	https://mea-finance.com/	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	Zawya	https://www.zawya.com/en	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	Argaam	https://www.argaam.com/en	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	Mubasher	https://www.mubasher.info/	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	AGBI, Arabian Gulf Business Insight	https://www.agbi.com/	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	The National, business	https://www.thenationalnews.com/business/	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	Gulf News, business	https://gulfnews.com/business	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	Khaleej Times, business	https://www.khaleejtimes.com/business	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	Arabian Business	https://www.arabianbusiness.com/	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	Enterprise	https://enterprise.press/	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	Amwal Al Ghad	https://www.amwalalghad.com/	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	Forbes Middle East	https://www.forbesmiddleeast.com/	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	Wamda	https://www.wamda.com/	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	MAGNiTT	https://magnitt.com/	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	Bloomberg Asharq	https://www.bloomberg.com/asharq	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	Al Jazeera, economy	https://www.aljazeera.com/economy/	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	Arab News, economy	https://www.arabnews.com/economy	First list
+2026-12-10	finance	Finance	4. MENA region (dedicated section)	Gulf Business	https://gulfbusiness.com/	First list
+2026-12-10	crypto	Crypto	1. Start here (world news)	CoinDesk	https://www.coindesk.com/	First list
+2026-12-10	crypto	Crypto	1. Start here (world news)	Cointelegraph	https://cointelegraph.com/	First list
+2026-12-10	crypto	Crypto	1. Start here (world news)	The Block	https://www.theblock.co/	First list
+2026-12-10	crypto	Crypto	1. Start here (world news)	Decrypt	https://decrypt.co/	First list
+2026-12-10	crypto	Crypto	1. Start here (world news)	DL News	https://www.dlnews.com/	First list
+2026-12-10	crypto	Crypto	2. Deeper news and research	Blockworks	https://blockworks.co/	First list
+2026-12-10	crypto	Crypto	2. Deeper news and research	Bitcoin Magazine	https://bitcoinmagazine.com/	First list
+2026-12-10	crypto	Crypto	2. Deeper news and research	Bitcoin Optech	https://bitcoinops.org/	First list
+2026-12-10	crypto	Crypto	2. Deeper news and research	Chainalysis blog	https://www.chainalysis.com/blog/	First list
+2026-12-10	crypto	Crypto	2. Deeper news and research	TRM Labs blog	https://www.trmlabs.com/resources/blog	First list
+2026-12-10	crypto	Crypto	3. Market data (primary source)	CoinMarketCap	https://coinmarketcap.com/	First list
+2026-12-10	crypto	Crypto	3. Market data (primary source)	CoinGecko	https://www.coingecko.com/	First list
+2026-12-10	crypto	Crypto	3. Market data (primary source)	DefiLlama	https://defillama.com/	First list
+2026-12-10	crypto	Crypto	4. MENA region (dedicated section)	LARA on the Block	https://laraontheblock.com/	First list
+2026-12-10	crypto	Crypto	4. MENA region (dedicated section)	Unlock Blockchain	https://unlock-bc.com/en/	First list
+2026-12-10	crypto	Crypto	4. MENA region (dedicated section)	Bitcoin.ae news	https://bitcoin.ae/news/	First list
+2026-12-10	crypto	Crypto	4. MENA region (dedicated section)	MENA News, crypto	https://mena.news/	First list
+2026-12-10	crypto	Crypto	4. MENA region (dedicated section)	CryptoGov	https://cryptogov.com/news	First list
+2026-12-10	crypto	Crypto	4. MENA region (dedicated section)	Fintech News UAE, crypto	https://fintechnews.ae/crypto	First list
+2026-12-10	crypto	Crypto	4. MENA region (dedicated section)	Cointelegraph, Middle East	https://cointelegraph.com/tags/middle-east	First list
+2026-12-10	crypto	Crypto	4. MENA region (dedicated section)	CryptoSlate, Middle East	https://cryptoslate.com/places/middle-east	First list
+2026-12-10	crypto	Crypto	4. MENA region (dedicated section)	ADGM	https://www.adgm.com/	First list
+2026-12-10	crypto	Crypto	4. MENA region (dedicated section)	Rain	https://www.rain.com/en	First list
+2026-12-10	crypto	Crypto	4. MENA region (dedicated section)	CoinMENA	https://coinmena.com/	First list
+2026-12-10	algo	Algo trading	1. Start here	Electronic Trading Hub	https://electronictradinghub.com/	First list
+2026-12-10	algo	Algo trading	1. Start here	Quantocracy	https://www.quantocracy.com/	First list
+2026-12-10	algo	Algo trading	1. Start here	Markets Media	https://www.marketsmedia.com/	First list
+2026-12-10	algo	Algo trading	1. Start here	WatersTechnology	https://www.waterstechnology.com/	First list
+2026-12-10	algo	Algo trading	1. Start here	EliteTrader forum	https://www.elitetrader.com/et/	First list
+2026-12-10	algo	Algo trading	1. Start here	The Order Book Edge	https://theorderbookedge.com/	First list
+2026-12-10	algo	Algo trading	1. Start here	HangukQuant Research	https://www.research.hangukquant.com/	First list
+2026-12-10	algo	Algo trading	1. Start here	Databento blog	https://databento.com/blog	First list
+2026-12-10	algo	Algo trading	2. Industry and regulation	Finance Magnates	https://www.financemagnates.com/	First list
+2026-12-10	algo	Algo trading	2. Industry and regulation	Traders Magazine	https://www.tradersmagazine.com/	First list
+2026-12-10	algo	Algo trading	2. Industry and regulation	FIA	https://www.fia.org/	First list
+2026-12-10	algo	Algo trading	2. Industry and regulation	CFTC press releases	https://www.cftc.gov/PressRoom/PressReleases	First list
+2026-12-10	algo	Algo trading	2. Industry and regulation	SEC press releases	https://sec.gov/news/pressreleases	First list
+2026-12-10	algo	Algo trading	3. Research and strategy ideas	Robot Wealth	https://robotwealth.com/	First list
+2026-12-10	algo	Algo trading	3. Research and strategy ideas	Quantpedia	https://www.quantpedia.com/	First list
+2026-12-10	algo	Algo trading	3. Research and strategy ideas	Alpha Architect	https://alphaarchitect.com/	First list
+2026-12-10	algo	Algo trading	3. Research and strategy ideas	Quantified Strategies	https://quantifiedstrategies.com/	First list
+2026-12-10	algo	Algo trading	3. Research and strategy ideas	Newfound Research blog	https://blog.thinknewfound.com/	First list
+2026-12-10	algo	Algo trading	3. Research and strategy ideas	arXiv, trading and market microstructure	https://arxiv.org/list/q-fin.TR/recent	First list
+2026-12-10	algo	Algo trading	3. Research and strategy ideas	QuantConnect blog	https://www.quantconnect.com/blog	First list
+2026-12-10	algo	Algo trading	5. Firms and market makers (background)	Jane Street	https://www.janestreet.com/	First list
+2026-12-10	algo	Algo trading	5. Firms and market makers (background)	Optiver	https://www.optiver.com/	First list
+2026-12-10	algo	Algo trading	7. Code and libraries for algo trading	CCXT releases	https://github.com/ccxt/ccxt/releases	First list
+2026-12-10	algo	Algo trading	7. Code and libraries for algo trading	NautilusTrader releases	https://github.com/nautechsystems/nautilus_trader/releases	First list
+2026-12-10	algo	Algo trading	7. Code and libraries for algo trading	QuantConnect LEAN releases	https://github.com/QuantConnect/Lean/releases	First list
+2026-12-10	algo	Algo trading	7. Code and libraries for algo trading	Freqtrade releases	https://github.com/freqtrade/freqtrade/releases	First list
+2026-12-10	algo	Algo trading	7. Code and libraries for algo trading	vectorbt releases	https://github.com/polakowo/vectorbt/releases	First list
+2026-12-10	algo	Algo trading	7. Code and libraries for algo trading	backtesting.py releases	https://github.com/kernc/backtesting.py/releases	First list
+2026-12-10	algo	Algo trading	7. Code and libraries for algo trading	QuantStart articles	https://www.quantstart.com/articles/	First list
+2026-12-10	algo	Algo trading	7. Code and libraries for algo trading	Awesome Quant (wilsonfreitas)	https://github.com/wilsonfreitas/awesome-quant	First list
+2026-12-10	algo	Algo trading	7. Code and libraries for algo trading	Awesome Quant (thuquant)	https://github.com/thuquant/awesome-quant	First list
+2026-12-10	algo	Algo trading	8. Open-source crypto algo projects	GitHub topic, trading bots	https://github.com/topics/trading-bot	First list
+2026-12-10	algo	Algo trading	8. Open-source crypto algo projects	GitHub topic, algorithmic trading	https://github.com/topics/algorithmic-trading	First list
+2026-12-10	algo	Algo trading	8. Open-source crypto algo projects	GitHub topic, technical analysis	https://github.com/topics/technical-analysis	First list
+2026-12-10	algo	Algo trading	8. Open-source crypto algo projects	GitHub topic, crypto trading bots	https://github.com/topics/crypto-trading-bot	First list
+2026-12-10	algo	Algo trading	8. Open-source crypto algo projects	GitHub topic, quantitative finance	https://github.com/topics/quantitative-finance	First list
+2026-12-10	algo	Algo trading	8. Open-source crypto algo projects	Awesome Systematic Trading list	https://github.com/paperswithbacktest/awesome-systematic-trading	First list
+2026-12-10	algo	Algo trading	8. Open-source crypto algo projects	Hummingbot releases	https://github.com/hummingbot/hummingbot/releases	First list
+2026-12-10	algo	Algo trading	8. Open-source crypto algo projects	Passivbot	https://github.com/enarjord/passivbot	First list
+2026-12-10	algo	Algo trading	9. Crypto market structure and quant research	Kaiko Research	https://research.kaiko.com/insights/	First list
+2026-12-10	algo	Algo trading	9. Crypto market structure and quant research	Amberdata blog	https://blog.amberdata.io/	First list
+2026-12-10	algo	Algo trading	9. Crypto market structure and quant research	Coin Metrics Insights	https://coinmetrics.io/insights/	First list
+2026-12-10	algo	Algo trading	9. Crypto market structure and quant research	Glassnode Insights	https://insights.glassnode.com/	First list
+2026-12-20	models	AI models and offers	1. Offers, credits and deals on X	k2sbhai, X	https://x.com/k2sbhai	First list
+2026-12-20	models	AI models and offers	1. Offers, credits and deals on X	TestingCatalog	https://x.com/testingcatalog	First list
+2026-12-20	models	AI models and offers	1. Offers, credits and deals on X	Peng	https://x.com/pengsonal	First list
+2026-12-20	models	AI models and offers	1. Offers, credits and deals on X	Bobo, Free AI Deals	https://x.com/okeyccronald	First list
+2026-12-20	models	AI models and offers	1. Offers, credits and deals on X	kadd	https://x.com/kaddisdeployed	First list
+2026-12-20	models	AI models and offers	1. Offers, credits and deals on X	Devameer	https://x.com/devameer0	First list
+2026-12-20	models	AI models and offers	1. Offers, credits and deals on X	TopAI.tools	https://x.com/ToolsTopai	First list
+2026-12-20	models	AI models and offers	1. Offers, credits and deals on X	Free Pi	https://x.com/tryfreepi	First list
+2026-12-20	models	AI models and offers	1. Offers, credits and deals on X	Cheaper Inference	https://x.com/CheaperInfer	First list
+2026-12-20	models	AI models and offers	2. Official model accounts on X	OpenAI	https://x.com/OpenAI	First list
+2026-12-20	models	AI models and offers	2. Official model accounts on X	Google DeepMind	https://x.com/GoogleDeepMind	First list
+2026-12-20	models	AI models and offers	2. Official model accounts on X	Mistral AI	https://x.com/MistralAI	First list
+2026-12-20	models	AI models and offers	2. Official model accounts on X	DeepSeek	https://x.com/deepseek_ai	First list
+2026-12-20	models	AI models and offers	2. Official model accounts on X	Alibaba Qwen	https://x.com/Alibaba_Qwen	First list
+2026-12-20	models	AI models and offers	2. Official model accounts on X	Kimi by Moonshot	https://x.com/Kimi_Moonshot	First list
+2026-12-20	models	AI models and offers	2. Official model accounts on X	Meta AI	https://x.com/MetaAI	First list
+2026-12-20	models	AI models and offers	3. Deal and offer trackers	Perq	https://perq.sh/	First list
+2026-12-20	models	AI models and offers	3. Deal and offer trackers	that.promo, free AI API credits	https://that.promo/free-ai-api-credits	First list
+2026-12-20	models	AI models and offers	3. Deal and offer trackers	FreeTierTokens	https://freetokens.custats.info/	First list
+2026-12-20	models	AI models and offers	3. Deal and offer trackers	Undercut	https://undercut.deals/	First list
+2026-12-20	models	AI models and offers	3. Deal and offer trackers	Builder Perks	https://builderperks.xyz/	First list
+2026-12-20	models	AI models and offers	3. Deal and offer trackers	PerkStack	https://perkstack.co/blog/free-ai-api-credits	First list
+2026-12-20	models	AI models and offers	3. Deal and offer trackers	Free AI Vault	https://freeaivault.pages.dev/	First list
+2026-12-20	models	AI models and offers	3. Deal and offer trackers	TopAI Deals	https://topai.deals	First list
+2026-12-20	models	AI models and offers	4. Model launches, prices and reviews	RateLimitNow, limits and pricing changes	https://ratelimitnow.com/whats-new	First list
+2026-12-20	models	AI models and offers	4. Model launches, prices and reviews	OpenRouter, free models	https://openrouter.ai/models?q=free	First list
+2026-12-20	models	AI models and offers	4. Model launches, prices and reviews	OpenRouter rankings	https://openrouter.ai/rankings	First list
+2026-12-20	models	AI models and offers	4. Model launches, prices and reviews	Artificial Analysis, price and speed	https://artificialanalysis.ai	First list
+2026-12-20	models	AI models and offers	4. Model launches, prices and reviews	AI Explained	https://youtube.com/@aiexplained-official	First list
+2026-12-20	models	AI models and offers	4. Model launches, prices and reviews	Matt Wolfe	https://youtube.com/@mreflow	First list
+2026-12-20	models	AI models and offers	4. Model launches, prices and reviews	Wes Roth	https://youtube.com/@WesRoth	First list
+2026-12-20	models	AI models and offers	4. Model launches, prices and reviews	Two Minute Papers	https://youtube.com/@TwoMinutePapers	First list
+2026-12-20	models	AI models and offers	4. Model launches, prices and reviews	Fireship	https://youtube.com/@Fireship	First list
+2026-12-20	models	AI models and offers	5. Reddit	r/FreeAICredits	https://www.reddit.com/r/FreeAICredits/new/	First list
+2026-12-20	models	AI models and offers	5. Reddit	r/OpenAI	https://www.reddit.com/r/OpenAI/	First list
+2026-12-20	models	AI models and offers	5. Reddit	r/ArtificialInteligence	https://www.reddit.com/r/ArtificialInteligence/	First list
+2026-12-20	models	AI models and offers	6. Telegram	Peng's channel	https://t.me/pengsonaI	First list
+2026-12-20	hardware	Hardware	2. Echo Show 5 (cronos)	XDA, unlock, root, TWRP, unbrick, cronos	https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-show-5-2nd-gen-2021-cronos.4772596/	First list
+2026-12-20	hardware	Hardware	2. Echo Show 5 (cronos)	XDA, LineageOS 18.1 for cronos	https://xdaforums.com/t/rom-unofficial-11-cronos-lineageos-18-1-for-the-amazon-echo-show-5-2021.4772598	First list
+2026-12-20	hardware	Hardware	2. Echo Show 5 (cronos)	GitHub, amazon-oss releases	https://github.com/amazon-oss/releases/releases	First list
+2026-12-20	hardware	Hardware	2. Echo Show 5 (cronos)	GitHub, amonet cronos branch	https://github.com/R0rt1z2/amonet/tree/mt8163-cronos	First list
+2026-12-20	hardware	Hardware	2. Echo Show 5 (cronos)	GitHub, TWRP for cronos	https://github.com/R0rt1z2/twrp_device_amazon_cronos	First list
+2026-12-20	hardware	Hardware	2. Echo Show 5 (cronos)	GitHub, techo5	https://github.com/HuskerMinion/techo5	First list
+2026-12-20	hardware	Hardware	2. Echo Show 5 (cronos)	FTVDB	https://ftvdb.com/	First list
+2026-12-20	hardware	Hardware	3. Echo Show 8 (athena)	XDA, unlock, root, TWRP, unbrick, athena	https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-show-8-2nd-gen-2021-athena.4804958	First list
+2026-12-20	hardware	Hardware	3. Echo Show 8 (athena)	XDA, LineageOS 18.1 for athena	https://xdaforums.com/t/rom-unofficial-11-athena-lineageos-18-1-for-the-amazon-echo-show-8-2021.4805400	First list
+2026-12-20	hardware	Hardware	3. Echo Show 8 (athena)	GitHub, amazon-oss releases	https://github.com/amazon-oss/releases/releases	First list
+2026-12-20	hardware	Hardware	3. Echo Show 8 (athena)	GitHub, athena unlock notes	https://github.com/togetherwecode16-lab/echoexploit	First list
+2026-12-20	hardware	Hardware	4. Keenetic routers	Keenetic Community forum	https://forum.keenetic.com/	First list
+2026-12-20	hardware	Hardware	4. Keenetic routers	KeeneticOS release notes	https://help.keenetic.com/hc/en-us/categories/360000400920-KeeneticOS-Release-Notes	First list
+2026-12-20	hardware	Hardware	4. Keenetic routers	KeeneticOS new changelog	https://help.keenetic.com/hc/en-us/articles/4409114433042-New-changelog-release-notes	First list
+2026-12-20	hardware	Hardware	4. Keenetic routers	KeeneticOS current versions	https://help.keenetic.com/hc/ru/articles/115000990005	First list
+2026-12-20	hardware	Hardware	4. Keenetic routers	Keenetic Giga (KN-1011)	https://keenetic.com/en/keenetic-giga-kn-1011	First list
+2026-12-20	hardware	Hardware	4. Keenetic routers	Keenetic Sprinter (KN-3710)	https://keenetic.com/en/keenetic-sprinter-kn-3710	First list
+2026-12-20	hardware	Hardware	4. Keenetic routers	Keenetic on GitHub	https://github.com/keenetic	First list
+2026-12-20	hardware	Hardware	4. Keenetic routers	4PDA, Giga AX (KN-1011)	https://4pda.to/forum/index.php?showtopic=1026969	First list
+2026-12-20	hardware	Hardware	4. Keenetic routers	4PDA, Sprinter (KN-3710)	https://4pda.to/forum/index.php?showtopic=1048524	First list
+2026-12-20	hardware	Hardware	4. Keenetic routers	Keenetic changelog topic 5.1	https://forum.keenetic.com/topic/24363-changelog-51	First list
+2026-12-20	hardware	Hardware	6. Xpenology	XPEnology Community forum	https://xpenology.com/forum/	First list
+2026-12-20	hardware	Hardware	6. Xpenology	DSM 7.x loaders and platforms	https://xpenology.com/forum/topic/61634-dsm-7x-loaders-and-platforms	First list
+2026-12-20	hardware	Hardware	6. Xpenology	Arc Loader site and wiki	https://xpenology.tech/loader/	First list
+2026-12-20	hardware	Hardware	6. Xpenology	Arc Loader releases	https://github.com/AuxXxilium/arc/releases	First list
+2026-12-20	hardware	Hardware	6. Xpenology	TCRP-mshell releases	https://github.com/PeterSuh-Q3/tinycore-redpill/releases	First list
+2026-12-20	hardware	Hardware	6. Xpenology	RR loader	https://github.com/RROrg/rr	First list
+2026-12-20	hardware	Hardware	7. GeekMagic SmallTV Pro	smalltv-mod	https://github.com/giovi321/smalltv-mod	First list
+2026-12-20	hardware	Hardware	7. GeekMagic SmallTV Pro	smalltv-mod docs	https://giovi321.github.io/smalltv-mod/	First list
+2026-12-20	hardware	Hardware	7. GeekMagic SmallTV Pro	ESPHome for SmallTV Pro	https://github.com/ViToni/esphome-geekmagic-smalltv	First list
+2026-12-20	hardware	Hardware	7. GeekMagic SmallTV Pro	SmallTV Pro ESPHome with own server	https://github.com/gittezla/smalltv-pro-esphome	First list
+2026-12-20	hardware	Hardware	7. GeekMagic SmallTV Pro	SmallOS	https://github.com/ryanmish/SmallOS	First list
+2026-12-20	hardware	Hardware	7. GeekMagic SmallTV Pro	Home Assistant mini display	https://github.com/piotrkochan/homeassistant-minidisplay	First list
+2026-12-20	hardware	Hardware	7. GeekMagic SmallTV Pro	HA community thread	https://community.home-assistant.io/t/installing-esphome-on-geekmagic-smart-weather-clock-smalltv-pro/618029	First list
+2026-12-20	hardware	Hardware	8. Yandex Station (Midi, Mini 2, Lite 2, Max with Zigbee)	Yandex Station Extended wiki	https://hackalice.me/	First list
+2026-12-20	hardware	Hardware	8. Yandex Station (Midi, Mini 2, Lite 2, Max with Zigbee)	YSE on GitHub	https://github.com/Marker284/yandex-station-extended	First list
+2026-12-20	hardware	Hardware	8. Yandex Station (Midi, Mini 2, Lite 2, Max with Zigbee)	Max with Zigbee notes	http://hackalice.me/devices/station-max-zigbee	First list
+2026-12-20	hardware	Hardware	8. Yandex Station (Midi, Mini 2, Lite 2, Max with Zigbee)	YSE Telegram chat	https://t.me/hackalice	First list
+2026-12-20	hardware	Hardware	8. Yandex Station (Midi, Mini 2, Lite 2, Max with Zigbee)	4PDA, hacking Yandex Station	https://4pda.to/forum/index.php?showtopic=1128279	First list
+2026-12-20	hardware	Hardware	8. Yandex Station (Midi, Mini 2, Lite 2, Max with Zigbee)	4PDA, Yandex Station Mini 2	https://4pda.to/forum/index.php?showtopic=1034125	First list
+2026-12-20	hardware	Hardware	8. Yandex Station (Midi, Mini 2, Lite 2, Max with Zigbee)	4PDA, Yandex Station 2 (Midi)	https://4pda.to/forum/index.php?showtopic=1038194	First list
+2026-12-20	hardware	Hardware	8. Yandex Station (Midi, Mini 2, Lite 2, Max with Zigbee)	Firmware Hero, Yandex mods	https://firmwarehero.com/yandex/station	First list
+2026-12-20	hardware	Hardware	8. Yandex Station (Midi, Mini 2, Lite 2, Max with Zigbee)	Midi root and AirPlay	https://github.com/derangedabbot/yandex-station-midi-airplay	First list
+2026-12-20	hardware	Hardware	9. Google Fitbit Air	Pulse	https://pulse.portlabs.in/	First list
+2026-12-20	hardware	Hardware	9. Google Fitbit Air	Pulse server	https://github.com/adityaongit/pulse	First list
+2026-12-20	hardware	Hardware	9. Google Fitbit Air	Pulse Mobile	https://github.com/adityaongit/pulse-mobile	First list
+2026-12-20	hardware	Hardware	9. Google Fitbit Air	Pulse iOS	https://github.com/Luraxx/pulse	First list
+2026-12-20	hardware	Hardware	9. Google Fitbit Air	fitbit_air Flutter plugin	https://github.com/ThoreKoritzius/fitbit-air	First list
+2026-12-20	hardware	Hardware	9. Google Fitbit Air	fitbit-air live HR server	https://github.com/AyushSagar16/fitbit-air	First list
+2026-12-20	hardware	Hardware	9. Google Fitbit Air	SoFit	https://github.com/Blazeiscoding/sofit	First list
+2026-12-20	hardware	Hardware	9. Google Fitbit Air	Google Health API, device compatibility	https://developers.google.com/health/data-types/device-compatibility	First list
+2026-12-20	hardware	Hardware	9. Google Fitbit Air	Google Health API docs	https://developers.google.com/health	First list
+2026-12-20	ht	HT project	1. Exchange APIs and announcements	Binance USDⓈ-M Futures API change log	https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log	First list
+2026-12-20	ht	HT project	1. Exchange APIs and announcements	Binance Announcements	https://www.binance.com/en/support/announcement	First list
+2026-12-20	ht	HT project	1. Exchange APIs and announcements	Bybit V5 API changelog	https://bybit-exchange.github.io/docs/changelog/v5	First list
+2026-12-20	ht	HT project	1. Exchange APIs and announcements	Bybit API Announcements, Telegram	https://t.me/s/Bybit_API_Announcements	First list
+2026-12-20	ht	HT project	3. UAE regulation, tax and business	VARA news	https://www.vara.ae/en/news/	First list
+2026-12-20	ht	HT project	3. UAE regulation, tax and business	DFSA news	https://www.dfsa.ae/news	First list
+2026-12-20	ht	HT project	3. UAE regulation, tax and business	Federal Tax Authority	https://tax.gov.ae/en/	First list
+2026-12-20	ht	HT project	3. UAE regulation, tax and business	UAE Ministry of Finance	https://mof.gov.ae/en/	First list
+2026-12-20	ht	HT project	4. Platform stack: WordPress, PHP, Flutter	WordPress News	https://wordpress.org/news/	First list
+2026-12-20	ht	HT project	4. Platform stack: WordPress, PHP, Flutter	PHP news	https://www.php.net/news	First list
+2026-12-20	ht	HT project	4. Platform stack: WordPress, PHP, Flutter	Patchstack vulnerability database	https://patchstack.com/database/	First list
+2026-12-20	ht	HT project	4. Platform stack: WordPress, PHP, Flutter	Wordfence Threat Intel	https://www.wordfence.com/threat-intel/vulnerabilities/	First list
+2026-12-20	ht	HT project	4. Platform stack: WordPress, PHP, Flutter	Flutter release notes	https://docs.flutter.dev/release/release-notes	First list
+2026-12-20	ht	HT project	5. Open-source copy trading and crypto bots	OctoBot	https://github.com/Drakkar-Software/OctoBot	First list
+2026-12-20	ht	HT project	5. Open-source copy trading and crypto bots	Jesse	https://github.com/jesse-ai/jesse	First list
+2026-12-20	ht	HT project	6. Exchange developer tools	Binance connector for Python	https://github.com/binance/binance-connector-python/blob/master/clients/derivatives_trading_usds_futures/CHANGELOG.md	First list
+2026-12-20	ht	HT project	6. Exchange developer tools	Bybit pybit releases	https://github.com/bybit-exchange/pybit/releases	First list
+2026-12-21	ai	AI coding	13. Added sources (21 Dec 2026)	Habr, AI hub (Russian)	https://habr.com/ru/hubs/artificial_intelligence/	Approved 21 Dec
+2026-12-21	ai	AI coding	13. Added sources (21 Dec 2026)	dev.to, AI tag	https://dev.to/t/ai	Approved 21 Dec
+2026-12-21	investments	Investments	1. Start here (general)	The Trade	https://www.thetradenews.com/	First list
+2026-12-21	investments	Investments	1. Start here (general)	WealthManagement.com	https://www.wealthmanagement.com/	First list
+2026-12-21	investments	Investments	2. Hedge funds	AFR, Hedge funds	https://www.afr.com/topic/hedge-funds-huk	First list
+2026-12-21	investments	Investments	2. Hedge funds	Alternative Fund Insight	https://alternativefundinsight.com/	First list
+2026-12-21	investments	Investments	2. Hedge funds	Hedge Fund Alpha	https://hedgefundalpha.com/	First list
+2026-12-21	investments	Investments	2. Hedge funds	HedgeThink	https://www.hedgethink.com/	First list
+2026-12-21	investments	Investments	2. Hedge funds	The Hedge Fund Journal	https://thehedgefundjournal.com/	First list
+2026-12-21	investments	Investments	2. Hedge funds	HedgeFollow	https://hedgefollow.com/	First list
+2026-12-21	investments	Investments	2. Hedge funds	Nishant Kumar, X	https://x.com/nishantkumar07	First list
+2026-12-21	investments	Investments	2. Hedge funds	Hedgeweek	https://www.hedgeweek.com/	First list
+2026-12-21	investments	Investments	2. Hedge funds	HFR indices and commentary	https://hfr.com/insights-commentary	First list
+2026-12-21	investments	Investments	2. Hedge funds	Eurekahedge	https://www.eurekahedge.com/	First list
+2026-12-21	investments	Investments	2. Hedge funds	Institutional Investor	https://www.institutionalinvestor.com/	First list
+2026-12-21	investments	Investments	2. Hedge funds	Pensions & Investments	https://www.pionline.com/	First list
+2026-12-21	investments	Investments	2. Hedge funds	Opalesque	https://www.opalesque.com/	First list
+2026-12-21	investments	Investments	2. Hedge funds	With Intelligence	https://www.withintelligence.com/	First list
+2026-12-21	investments	Investments	2. Hedge funds	Dataroma	https://www.dataroma.com/	First list
+2026-12-21	investments	Investments	3. CTAs	AFR, CTAs	https://www.afr.com/search/articles?text=cta	First list
+2026-12-21	investments	Investments	3. CTAs	BarclayHedge	https://www.barclayhedge.com/	First list
+2026-12-21	investments	Investments	3. CTAs	IASG	https://www.iasg.com/	First list
+2026-12-21	investments	Investments	4. Family offices	AFR, Family offices	https://www.afr.com/search/articles?text=family+office	First list
+2026-12-21	investments	Investments	4. Family offices	Family Wealth Report	https://www.familywealthreport.com/	First list
+2026-12-21	investments	Investments	4. Family offices	Family Office Exchange	https://familyoffice.com/	First list
+2026-12-21	investments	Investments	4. Family offices	Campden Wealth	https://www.campdenwealth.com/	First list
+2026-12-21	investments	Investments	Notes	blogs.cfainstitute.org/investor	https://blogs.cfainstitute.org/investor/	First list
+2026-12-21	investments	Investments	Notes	aqr.com/Insights	https://www.aqr.com/Insights	First list
+2026-12-21	investments	Investments	Notes	man.com/insights	https://www.man.com/insights	First list
+2026-12-21	investments	Investments	Notes	msci.com/research-and-insights	https://www.msci.com/research-and-insights	First list
+2026-12-21	algo	Algo trading	4. Quant	Quantpedia, Quant News	https://quantpedia.com/links-tools/quant-news/	Quant section
+2026-12-21	algo	Algo trading	4. Quant	QuantInsti blog	https://blog.quantinsti.com/	Quant section
+2026-12-21	algo	Algo trading	4. Quant	Risk.net, algorithmic trading	https://www.risk.net/topics/algorithmic-trading	Quant section
+2026-12-21	algo	Algo trading	4. Quant	Two Sigma Insights	https://www.twosigma.com/insights/	Quant section
+2026-12-22	crypto	Crypto	1. Start here (world news)	Watcher Guru, X	https://x.com/WatcherGuru	Approved from your X follow list
+2026-12-22	crypto	Crypto	1. Start here (world news)	Solana Hub, X	https://x.com/SolanaHub_	Approved from your X follow list
+2026-12-22	crypto	Crypto	1. Start here (world news)	Binance, X	https://x.com/binance	Approved from your X follow list
+2026-12-22	crypto	Crypto	2. Deeper news and research	Luke Dashjr, X	https://x.com/LukeDashjr	Approved from your X follow list
+2026-12-22	crypto	Crypto	2. Deeper news and research	Bitcoin for Freedom, X	https://x.com/BTC_for_Freedom	Approved from your X follow list
+2026-12-22	crypto	Crypto	2. Deeper news and research	Frankencoin, X	https://x.com/frankencoinzchf	Approved from your X follow list
+2026-12-22	crypto	Crypto	4. MENA region (dedicated section)	LARA on the Block, X	https://x.com/laraonzeblock	Approved from your X follow list
+2026-12-22	algo	Algo trading	1. Start here	Dmitrii Kuklin, X	https://x.com/Polius20071	Approved from your X follow list
+2026-12-22	algo	Algo trading	3. Research and strategy ideas	Menthor Q, X	https://x.com/MenthorQpro	Approved from your X follow list
+2026-12-22	algo	Algo trading	3. Research and strategy ideas	The Tail That Wags The Dog, X	https://x.com/TailThatWagsDog	Approved from your X follow list
+2026-12-22	algo	Algo trading	3. Research and strategy ideas	Davidd Tech, X	https://x.com/DaviddDotTech	Approved from your X follow list
+2026-12-22	algo	Algo trading	3. Research and strategy ideas	self.dll, X	https://x.com/seelffff	Approved from your X follow list
+2026-12-22	algo	Algo trading	3. Research and strategy ideas	Virat Singh, X	https://x.com/virattt	Approved from your X follow list
+2026-12-26	launches	Startups and product launches	1. Launch lists	Y Combinator, launches	https://www.ycombinator.com/launches	First list
+2026-12-26	launches	Startups and product launches	1. Launch lists	Product Hunt	https://www.producthunt.com/	First list
+2026-12-26	launches	Startups and product launches	1. Launch lists	Indie Hackers	https://www.indiehackers.com/	First list
+2026-12-26	launches	Startups and product launches	1. Launch lists	HackerNoon	https://hackernoon.com/	First list
+2026-12-31	ai	AI coding	9. Security	SafeTune cyber news	https://safetune.net/	From your list
+2026-12-31	ai	AI coding	14. Added sources (31 Dec 2026)	Addy Osmani	https://addyo.substack.com/	From the Dec 2026 source review
+2026-12-31	ai	AI coding	14. Added sources (31 Dec 2026)	Armin Ronacher	https://lucumr.pocoo.org/	From the Dec 2026 source review
+2026-12-31	ai	AI coding	14. Added sources (31 Dec 2026)	Geoffrey Huntley	https://ghuntley.com/	From the Dec 2026 source review
+2026-12-31	ai	AI coding	14. Added sources (31 Dec 2026)	The Pragmatic Engineer	https://newsletter.pragmaticengineer.com/	From the Dec 2026 source review
+2026-12-31	ai	AI coding	14. Added sources (31 Dec 2026)	Stack Overflow blog	https://stackoverflow.blog/	From the Dec 2026 source review
+2026-12-31	ai	AI coding	14. Added sources (31 Dec 2026)	Lobsters, AI tag	https://lobste.rs/t/ai	From the Dec 2026 source review
+2026-12-31	ai	AI coding	14. Added sources (31 Dec 2026)	Hacker News Algolia API	https://hn.algolia.com/api/v1/search_by_date?query=claude%20code&tags=story&hitsPerPage=5	From the Dec 2026 source review
+2026-12-31	ai	AI coding	14. Added sources (31 Dec 2026)	Sourcegraph blog	https://sourcegraph.com/blog/	From the Dec 2026 source review
+2026-12-31	ai	AI coding	14. Added sources (31 Dec 2026)	Zed blog	https://zed.dev/blog	From the Dec 2026 source review
+2026-12-31	ai	AI coding	14. Added sources (31 Dec 2026)	Factory news	https://factory.com/news	From the Dec 2026 source review
+2026-12-31	ai	AI coding	14. Added sources (31 Dec 2026)	METR	https://metr.org/	From the Dec 2026 source review
+2026-12-31	ai	AI coding	14. Added sources (31 Dec 2026)	AI Agents Info	https://www.aiagentsinfo.com/	From your list
+2026-12-31	models	AI models and offers	7. Added sources (31 Dec 2026)	Perplexity API changelog	https://docs.perplexity.ai/docs/resources/changelog/rss.xml	From the Dec 2026 source review
+2026-12-31	models	AI models and offers	7. Added sources (31 Dec 2026)	Together AI blog	https://www.together.ai/blog/	From the Dec 2026 source review
+2026-12-31	tech	Tech news	7. Added sources (31 Dec 2026)	Platformer	https://www.platformer.news/	From the Dec 2026 source review
+2026-12-31	tech	Tech news	7. Added sources (31 Dec 2026)	Sifted	https://sifted.eu/	From the Dec 2026 source review
+2026-12-31	tech	Tech news	7. Added sources (31 Dec 2026)	ChinaTalk	https://www.chinatalk.media/	From the Dec 2026 source review
+2026-12-31	tech	Tech news	7. Added sources (31 Dec 2026)	MacRumors	https://www.macrumors.com/	From the Dec 2026 source review
+2026-12-31	tech	Tech news	7. Added sources (31 Dec 2026)	LWN	https://lwn.net/	From the Dec 2026 source review
+2026-12-31	tech	Tech news	7. Added sources (31 Dec 2026)	OSNews	https://www.osnews.com/	From the Dec 2026 source review
+2026-12-31	tech	Tech news	7. Added sources (31 Dec 2026)	Slashdot	https://slashdot.org/	From the Dec 2026 source review
+2026-12-31	tech	Tech news	7. Added sources (31 Dec 2026)	ServeTheHome	https://www.servethehome.com/	From the Dec 2026 source review
+2026-12-31	tech	Tech news	7. Added sources (31 Dec 2026)	The Next Platform	https://www.nextplatform.com/	From the Dec 2026 source review
+2026-12-31	tech	Tech news	7. Added sources (31 Dec 2026)	Chips and Cheese	https://chipsandcheese.com/	From the Dec 2026 source review
+2026-12-31	tech	Tech news	7. Added sources (31 Dec 2026)	Android Authority	https://www.androidauthority.com/	From the Dec 2026 source review
+2026-12-31	tech	Tech news	7. Added sources (31 Dec 2026)	BidClub	https://bidclub.ai/	From your list
+2026-12-31	finance	Finance	6. Added sources (31 Dec 2026)	Reserve Bank of India press releases	https://www.rbi.org.in/pressreleases_rss.xml	From the Dec 2026 source review
+2026-12-31	finance	Finance	6. Added sources (31 Dec 2026)	ForexLive	https://www.forexlive.com/	From the Dec 2026 source review
+2026-12-31	finance	Finance	6. Added sources (31 Dec 2026)	FinanceFeeds	https://financefeeds.com/	From your list
+2026-12-31	finance	Finance	6. Added sources (31 Dec 2026)	The Closing Spread	https://closingspread.com/	From your list
+2026-12-31	investments	Investments	5. Asset Management	Funds Society, news	https://www.fundssociety.com/en/news/	From your list
+2026-12-31	investments	Investments	5. Asset Management	RankiaPro	https://rankiapro.com	From your list
+2026-12-31	investments	Investments	6. Private equity	Private Equity International	https://www.privateequityinternational.com/	From your list
+2026-12-31	investments	Investments	7. Alternatives	AIMA, Alternative Investment Management Association	https://www.aima.org/	From your list
+2026-12-31	investments	Investments	7. Alternatives	CAIA blog	https://caia.org/blog/	From your list
+2026-12-31	investments	Investments	7. Alternatives	Funds Society, Alternatives	https://www.fundssociety.com/en/categoria/alternatives/	From your list
+2026-12-31	investments	Investments	8. MENA	Funds Global MENA	https://www.fundsglobalmena.com/	From your list
+2026-12-31	crypto	Crypto	6. Added sources (31 Dec 2026)	Protos	https://protos.com/	From the Dec 2026 source review
+2026-12-31	crypto	Crypto	6. Added sources (31 Dec 2026)	Molly White	https://www.mollywhite.net/	From the Dec 2026 source review
+2026-12-31	crypto	Crypto	6. Added sources (31 Dec 2026)	Bankless	https://www.bankless.com/	From the Dec 2026 source review
+2026-12-31	algo	Algo trading	4. Quant	ML-Quant	https://www.ml-quant.com/	From your list
+2026-12-31	algo	Algo trading	4. Quant	r/algotrading	https://www.reddit.com/r/algotrading/	From your list
+2026-12-31	algo	Algo trading	10. Added sources (31 Dec 2026)	Ernie Chan (Quantitative Trading)	https://epchan.blogspot.com/	From the Dec 2026 source review
+2026-12-31	algo	Algo trading	10. Added sources (31 Dec 2026)	John Lothian News	https://johnlothiannews.com/	From the Dec 2026 source review
+2026-12-31	algo	Algo trading	10. Added sources (31 Dec 2026)	Keyrock research	https://keyrock.com/	From the Dec 2026 source review
+2026-12-31	algo	Algo trading	10. Added sources (31 Dec 2026)	Open Family Office	https://open-familyoffice.com/	From your list
+2026-12-31	hardware	Hardware	10. Added sources (31 Dec 2026)	LineageOS blog	https://lineageos.org/	From the Dec 2026 source review
+2026-12-31	hardware	Hardware	10. Added sources (31 Dec 2026)	Home Assistant releases	https://www.home-assistant.io/	From the Dec 2026 source review
+2026-12-31	ht	HT project	7. Added sources (31 Dec 2026)	Packagist releases	https://packagist.org/	From the Dec 2026 source review
+2026-12-31	ht	HT project	7. Added sources (31 Dec 2026)	WP Tavern	https://wptavern.com/	From the Dec 2026 source review
+2026-12-31	ht	HT project	7. Added sources (31 Dec 2026)	Dart blog	https://dart.dev/blog	From the Dec 2026 source review
+2026-12-31	launches	Startups and product launches	3. Added sources (31 Dec 2026)	Tech.eu	https://tech.eu/	From the Dec 2026 source review
+2026-12-31	launches	Startups and product launches	3. Added sources (31 Dec 2026)	EU-Startups	https://www.eu-startups.com/	From the Dec 2026 source review
+2026-12-31	launches	Startups and product launches	3. Added sources (31 Dec 2026)	Tech in Asia	https://www.techinasia.com/	From the Dec 2026 source review
+2026-12-31	launches	Startups and product launches	3. Added sources (31 Dec 2026)	Launching Next	https://www.launchingnext.com/	From the Dec 2026 source review
+
+

@@ -1,0 +1,72 @@
+The places I check for the HT project digest. All are taken from the proposal, except CCI30. Each line has a link and says what I watch there.
+
+
+## 1. Exchange APIs and announcements
+
+
+- Binance USDⓈ-M Futures API change log: [developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log](https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log) — changes to `/fapi` endpoints: income history, klines, trading schedule.
+- Binance Announcements: [binance.com/en/support/announcement](https://www.binance.com/en/support/announcement) — tick size changes, delistings, maintenance, API notices.
+- Bybit V5 API changelog: [bybit-exchange.github.io/docs/changelog/v5](https://bybit-exchange.github.io/docs/changelog/v5) — changes for Bybit spot and V5 keys.
+- Bybit API Announcements, Telegram: [t.me/s/Bybit_API_Announcements](https://t.me/s/Bybit_API_Announcements) — short API notices from Bybit.
+
+
+## 3. UAE regulation, tax and business
+
+
+- VARA news: [vara.ae/en/news](https://www.vara.ae/en/news/) — Dubai virtual assets rules and licences.
+- DFSA news: [dfsa.ae/news](https://www.dfsa.ae/news) — DIFC regulator news on funds, tokens and advice.
+- Federal Tax Authority: [tax.gov.ae/en](https://tax.gov.ae/en/) — VAT and corporate tax updates.
+- UAE Ministry of Finance: [mof.gov.ae/en](https://mof.gov.ae/en/) — new tax rules and deadlines.
+
+
+## 4. Platform stack: WordPress, PHP, Flutter
+
+
+- WordPress News: [wordpress.org/news](https://wordpress.org/news/) — WordPress releases and security fixes.
+- PHP news: [php.net/news](https://www.php.net/news) — PHP releases and security fixes.
+- Patchstack vulnerability database: [patchstack.com/database](https://patchstack.com/database/) — WordPress plugin and theme holes.
+- Wordfence Threat Intel: [wordfence.com/threat-intel/vulnerabilities](https://www.wordfence.com/threat-intel/vulnerabilities/) — second feed of WordPress holes and attacks.
+- Flutter release notes: [docs.flutter.dev/release/release-notes](https://docs.flutter.dev/release/release-notes) — changes for the `max-journal` app.
+
+
+## How items are written
+
+
+Short items in simple English, each with the source name and a link in the title. For every item I add one line: what changed and what it means for HT.
+
+
+## 5. Open-source copy trading and crypto bots
+
+
+- OctoBot: [github.com/Drakkar-Software/OctoBot](https://github.com/Drakkar-Software/OctoBot) — open-source crypto trading and copy trading platform.
+- Jesse: [github.com/jesse-ai/jesse](https://github.com/jesse-ai/jesse) — open-source crypto trading framework with backtests and live trading.
+
+
+## 6. Exchange developer tools
+
+
+- Binance connector for Python: [github.com/binance/binance-connector-python/blob/master/clients/derivatives_trading_usds_futures/CHANGELOG.md](https://github.com/binance/binance-connector-python/blob/master/clients/derivatives_trading_usds_futures/CHANGELOG.md) — changes for the USDⓈ-M futures SDK.
+- Bybit pybit releases: [github.com/bybit-exchange/pybit/releases](https://github.com/bybit-exchange/pybit/releases) — changes in the official Bybit Python library.
+
+
+## 7. Added sources (31 Dec 2026)
+
+
+- Packagist releases: [packagist.org](https://packagist.org/) — PHP/Composer package releases; earliest warning of dependency breaking changes. RSS: [packagist.org/feeds/releases.rss](https://packagist.org/feeds/releases.rss).
+- WP Tavern: [wptavern.com](https://wptavern.com/) — independent WordPress ecosystem news. RSS: [wptavern.com/feed](https://wptavern.com/feed).
+- Dart blog: [dart.dev/blog](https://dart.dev/blog) — Dart/Flutter language news. RSS: [dart.dev/blog/feed.xml](https://dart.dev/blog/feed.xml).
+
+
+
+
+
+## Digest rules (from 21 Dec 2026)
+
+
+Before writing, read my rules in `rules/digest-rules.md` in my work folder. They cover: source health gate, story memory, link rules, and "Why it matters". Use the story list `story-memory/ht.md` and write the source health log `source-health/ht.md`.
+
+
+- Source health: open every source. Add one line to Notes only when a source fails or is quiet (7 days for daily, 30 days for blogs and release pages).
+- Story memory: check the last 7 days of the story list. Drop repeats with no new fact. Add "What changed since DD Mon: ..." for a real new fact. Update the list after delivery.
+- Link rules: link the exact item or release. No home, tag, search, changelog list, leaderboard or trending pages. For a GitHub release, link `/releases/tag/<version>`. Check every link before sending.
+- Why it matters: keep the "what it means for HT" line on every item, in the same style: one sentence, 18 words or fewer, facts only.

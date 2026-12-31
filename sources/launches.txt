@@ -1,0 +1,51 @@
+# Startups and product launches digest — sources
+
+
+For a weekly digest of new startups and product launches. First issue: Saturday 26 Dec 2026 at 10:00 Dubai. First as a doc in the chat. Not on the digest reader site yet.
+
+
+Each line has a link and says what the page is for. Add a line to any group, and I will use it next time.
+
+
+## 1. Launch lists
+
+
+- Y Combinator, launches: [ycombinator.com/launches](https://www.ycombinator.com/launches) — recent YC launches with date, votes, company and tags. JSON list is available. One of the main sources.
+- Product Hunt: [producthunt.com](https://www.producthunt.com/) — official Atom feed: [producthunt.com/feed](https://www.producthunt.com/feed). Category filter in the URL does not work, so I filter by reading. Mostly daily product noise. Use for a weekly top list of AI and developer tools.
+- Indie Hackers: [indiehackers.com](https://www.indiehackers.com/) — blocks automated access (Cloudflare 403). No easy feed. I read it in a full browser now and then, by hand.
+- HackerNoon: [hackernoon.com](https://hackernoon.com/) — RSS feed works. Large and mixed, many opinion posts. Optional extra for launches and startup stories.
+
+
+## 2. How items are written
+
+
+- Weekly, 10 to 15 launches. One line each.
+- Link the launch page and the maker's site.
+- Mark AI tools.
+- Hacker News stays in the Tech digest, so "Show HN" does not go here.
+- Name the source on every item.
+- Link the exact launch page. No home, tag or list pages as item links.
+- Skip repeats: check the story list `story-memory/launches.md` (last 7 days, and for weekly items the last 30 days).
+
+
+## 3. Added sources (31 Dec 2026)
+
+
+- Tech.eu: [tech.eu](https://tech.eu/) — European startup launches and funding. RSS: [tech.eu/feed](https://tech.eu/feed/).
+- EU-Startups: [eu-startups.com](https://www.eu-startups.com/) — early-stage European launches. RSS: [eu-startups.com/feed](https://www.eu-startups.com/feed/).
+- Tech in Asia: [techinasia.com](https://www.techinasia.com/) — Asia startup launches and funding. RSS: [techinasia.com/feed](https://www.techinasia.com/feed).
+- Launching Next: [launchingnext.com](https://www.launchingnext.com/) — small startup launch directory; a second launch source beside Product Hunt. RSS: [launchingnext.com/rss](https://www.launchingnext.com/rss/).
+
+
+
+
+
+## Digest rules (from 21 Dec 2026)
+
+
+Before writing, read my rules in `rules/digest-rules.md` in my work folder. They cover: source health gate, story memory, and link rules. Use the story list `story-memory/launches.md` and write the source health log `source-health/launches.md`.
+
+
+- Source health: open every source. Add one line to Notes only when a source fails or is quiet (30 days for weekly sources).
+- Story memory: check the story list. Drop repeats with no new fact.
+- Link rules: link the exact launch. No home, tag, search or trending pages. Check every link before sending.
