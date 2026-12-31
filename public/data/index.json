@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-31T05:11:16.947Z",
+ "stamp": "2026-12-31T15:27:13.324Z",
  "generated": "2026-12-31",
  "topics": [
   "ai",
@@ -377,7 +377,8 @@
    "algo",
    "hardware",
    "ht",
-   "review"
+   "review",
+   "monthly"
   ],
   "2026-02-02": [
    "ai",
@@ -7526,6 +7527,7 @@
   "review/2026-12-06": "Week in review — 06 Dec 2026",
   "review/2026-12-13": "Week in review — 13 Dec 2026",
   "review/2026-12-20": "Week in review — 20 Dec 2026",
-  "review/2026-12-27": "Week in review — 27 Dec 2026"
+  "review/2026-12-27": "Week in review — 27 Dec 2026",
+  "monthly/2026-02-01": "Month in review — January 2026"
  }
 }
