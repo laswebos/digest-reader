@@ -1,0 +1,69 @@
+{
+ "topic": "algo",
+ "date": "2026-12-31",
+ "title": "Algo trading digest — 31 Dec 2026",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2026-12-31&topic=algo",
+ "source": "/data/algo/2026-12-31.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "PropAMMs bring the sandwich attack back from inside a swap",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "Klages-Mundt and Yang model proprietary automated market makers that screen trades against stale prices. A venue can spoof a good quote to win a small share of a routed swap, then change that leg mid-execution and take the whole order's slippage tolerance, because routers check slippage only on total output. Positive markouts alone cannot tell this apart from better liquidity. Source: [arXiv 2612.46032, 30 Dec](https://arxiv.org/abs/2612.46032)."
+  },
+  {
+   "idx": 1,
+   "title": "NBER: AI traders learn to herd",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "A new NBER working paper studies AI traders that learn from realised profit with Q-learning against humans who reason about how prices form. It finds algorithmic herding among AI traders with different learning rates and exploration rates. Source: [NBER 36170, Dec 2026](https://www.nber.org/papers/w36170)."
+  },
+  {
+   "idx": 2,
+   "title": "SEBI's retail algo rules now cover every broker, with a 10 orders per second threshold",
+   "section": "",
+   "cat": "Test",
+   "cats": [
+    "Test"
+   ],
+   "text": "India's retail algorithmic trading framework has applied to all stockbrokers since 1 April 2026. The NSE threshold is 10 orders per second per exchange and segment, measured on the broker's server clock, and brokers may set a lower client limit. Source: [HDFC Sky, 30 Dec](https://hdfcsky.com/news/sebi-reforms-2026-algo-trading-etf-rule-changes)."
+  },
+  {
+   "idx": 3,
+   "title": "Saudi market makers are exempt from the algo order-ratio cap",
+   "section": "",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "The Saudi CMA will not apply its 20 orders-to-executions ratio cap to algorithmic orders from market-making activity. The cap took effect on 1 November 2026 and would have covered market making from 1 January 2027; the exemption came in a circular on 22 December. Source: [Argaam, 27 Dec](http://www.argaam.com/en/article/articledetail/id/1963893)."
+  },
+  {
+   "idx": 4,
+   "title": "The best public fee for a market order fell from 3 basis points to about 1.25",
+   "section": "",
+   "cat": "Data",
+   "cats": [
+    "Data"
+   ],
+   "text": "AlphaOnTrial reports that the best public fee for a market order fell from 3 basis points in March 2023 to 1.25 to 1.5 basis points in December 2026, and measures the gaps between 39 published results before fees. Source: [AlphaOnTrial paper, 27 Dec](https://raw.githubusercontent.com/SamoraDC/AlphaOnTrial/main/docs/report/AlphaOnTrial.pdf)."
+  },
+  {
+   "idx": 5,
+   "title": "TickSSM 4 forecasts ten levels of the order book with a 72 KB state",
+   "section": "",
+   "cat": "Paper",
+   "cats": [
+    "Paper"
+   ],
+   "text": "The model combines a spatial encoder for ten-level L2 book updates with a bounded-drive oscillatory state space block. The smallest variant has 178,600 parameters and the largest keeps a 72 KB streaming state, which brings full book forecasting to a laptop CPU. Source: [arXiv 2612.47039, 29 Dec](https://arxiv.org/abs/2612.47039)."
+  }
+ ]
+}

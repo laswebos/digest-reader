@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-30T07:02:28.299Z",
+ "stamp": "2026-12-31T05:11:16.947Z",
  "check": {
   "dates": [
    "2026-12-22"
@@ -19,25 +19,25 @@
   "to": "2026-12-22T10:57:29.515Z"
  },
  "summary": {
-  "sources": 1560,
-  "items": 11453,
-  "checked": 315,
-  "ok": 260,
+  "sources": 1573,
+  "items": 11509,
+  "checked": 316,
+  "ok": 261,
   "blocked": 48,
   "broken": 7,
-  "unchecked": 1245
+  "unchecked": 1257
  },
  "sources": [
   {
    "host": "crypto.news",
-   "items": 1363,
-   "days": 131,
+   "items": 1364,
+   "days": 132,
    "topics": [
     "crypto",
     "ht",
     "review"
    ],
-   "last": "2026-12-29",
+   "last": "2026-12-31",
    "checked": 4,
    "ok": 4,
    "broken": 0,
@@ -47,8 +47,8 @@
   },
   {
    "host": "github.com",
-   "items": 1054,
-   "days": 315,
+   "items": 1059,
+   "days": 316,
    "topics": [
     "ai",
     "models",
@@ -60,7 +60,7 @@
     "launches",
     "review"
    ],
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "checked": 101,
    "ok": 101,
    "broken": 0,
@@ -90,8 +90,8 @@
   },
   {
    "host": "arxiv.org",
-   "items": 627,
-   "days": 246,
+   "items": 631,
+   "days": 247,
    "topics": [
     "ai",
     "models",
@@ -99,7 +99,7 @@
     "algo",
     "review"
    ],
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "checked": 72,
    "ok": 72,
    "broken": 0,
@@ -109,8 +109,8 @@
   },
   {
    "host": "reuters.com",
-   "items": 485,
-   "days": 207,
+   "items": 486,
+   "days": 208,
    "topics": [
     "ai",
     "models",
@@ -121,7 +121,7 @@
     "algo",
     "review"
    ],
-   "last": "2026-12-24",
+   "last": "2026-12-31",
    "checked": 8,
    "ok": 0,
    "broken": 0,
@@ -187,8 +187,8 @@
   },
   {
    "host": "cnbc.com",
-   "items": 261,
-   "days": 124,
+   "items": 262,
+   "days": 125,
    "topics": [
     "ai",
     "models",
@@ -198,7 +198,7 @@
     "crypto",
     "review"
    ],
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "checked": 17,
    "ok": 17,
    "broken": 0,
@@ -242,15 +242,15 @@
   },
   {
    "host": "binance.com",
-   "items": 219,
-   "days": 122,
+   "items": 220,
+   "days": 123,
    "topics": [
     "crypto",
     "algo",
     "ht",
     "review"
    ],
-   "last": "2026-12-29",
+   "last": "2026-12-31",
    "checked": 1,
    "ok": 1,
    "broken": 0,
@@ -410,8 +410,8 @@
   },
   {
    "host": "smry.ai",
-   "items": 107,
-   "days": 69,
+   "items": 108,
+   "days": 70,
    "topics": [
     "ai",
     "models",
@@ -420,7 +420,7 @@
     "investments",
     "review"
    ],
-   "last": "2026-12-27",
+   "last": "2026-12-31",
    "checked": 1,
    "ok": 1,
    "broken": 0,
@@ -525,13 +525,13 @@
   },
   {
    "host": "bybit-exchange.github.io",
-   "items": 69,
-   "days": 50,
+   "items": 70,
+   "days": 51,
    "topics": [
     "ht",
     "review"
    ],
-   "last": "2026-12-22",
+   "last": "2026-12-31",
    "checked": 1,
    "ok": 1,
    "broken": 0,
@@ -541,15 +541,15 @@
   },
   {
    "host": "cointelegraph.com",
-   "items": 65,
-   "days": 45,
+   "items": 69,
+   "days": 46,
    "topics": [
     "ai",
     "crypto",
     "algo",
     "review"
    ],
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "checked": 12,
    "ok": 12,
    "broken": 0,
@@ -718,15 +718,15 @@
   },
   {
    "host": "theverge.com",
-   "items": 47,
-   "days": 37,
+   "items": 48,
+   "days": 38,
    "topics": [
     "ai",
     "models",
     "tech",
     "review"
    ],
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "checked": 3,
    "ok": 3,
    "broken": 0,
@@ -827,15 +827,15 @@
   },
   {
    "host": "theinformation.com",
-   "items": 36,
-   "days": 25,
+   "items": 37,
+   "days": 26,
    "topics": [
     "ai",
     "models",
     "tech",
     "review"
    ],
-   "last": "2026-12-24",
+   "last": "2026-12-31",
    "checked": 1,
    "ok": 1,
    "broken": 0,
@@ -845,14 +845,14 @@
   },
   {
    "host": "unlock-bc.com",
-   "items": 36,
-   "days": 17,
+   "items": 37,
+   "days": 18,
    "topics": [
     "finance",
     "crypto",
     "ht"
    ],
-   "last": "2026-12-22",
+   "last": "2026-12-31",
    "checked": 21,
    "ok": 21,
    "broken": 0,
@@ -1054,6 +1054,22 @@
    "health": "ok"
   },
   {
+   "host": "arabnews.com",
+   "items": 26,
+   "days": 24,
+   "topics": [
+    "finance",
+    "review"
+   ],
+   "last": "2026-12-31",
+   "checked": 4,
+   "ok": 3,
+   "broken": 0,
+   "blocked": 1,
+   "checkedAt": "2026-12-22T09:00:12.955Z",
+   "health": "blocked"
+  },
+  {
    "host": "x.com",
    "items": 26,
    "days": 22,
@@ -1072,22 +1088,6 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
-  },
-  {
-   "host": "arabnews.com",
-   "items": 25,
-   "days": 23,
-   "topics": [
-    "finance",
-    "review"
-   ],
-   "last": "2026-12-28",
-   "checked": 4,
-   "ok": 3,
-   "broken": 0,
-   "blocked": 1,
-   "checkedAt": "2026-12-22T09:00:12.955Z",
-   "health": "blocked"
   },
   {
    "host": "barrons.com",
@@ -1223,12 +1223,12 @@
   },
   {
    "host": "privatewealthdaily.com",
-   "items": 22,
-   "days": 16,
+   "items": 23,
+   "days": 17,
    "topics": [
     "investments"
    ],
-   "last": "2026-11-28",
+   "last": "2026-12-31",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -1238,18 +1238,37 @@
   },
   {
    "host": "argaam.com",
-   "items": 19,
-   "days": 16,
+   "items": 20,
+   "days": 17,
    "topics": [
     "finance",
     "algo"
    ],
-   "last": "2026-12-28",
+   "last": "2026-12-31",
    "checked": 11,
    "ok": 11,
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:19.364Z",
+   "health": "ok"
+  },
+  {
+   "host": "live.euronext.com",
+   "items": 19,
+   "days": 16,
+   "topics": [
+    "tech",
+    "finance",
+    "investments",
+    "crypto",
+    "review"
+   ],
+   "last": "2026-12-31",
+   "checked": 3,
+   "ok": 3,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T09:00:33.589Z",
    "health": "ok"
   },
   {
@@ -1302,25 +1321,6 @@
    "health": "broken"
   },
   {
-   "host": "live.euronext.com",
-   "items": 18,
-   "days": 15,
-   "topics": [
-    "tech",
-    "finance",
-    "investments",
-    "crypto",
-    "review"
-   ],
-   "last": "2026-12-29",
-   "checked": 3,
-   "ok": 3,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T09:00:33.589Z",
-   "health": "ok"
-  },
-  {
    "host": "asia.nikkei.com",
    "items": 17,
    "days": 14,
@@ -1337,6 +1337,23 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
+  },
+  {
+   "host": "php.net",
+   "items": 17,
+   "days": 17,
+   "topics": [
+    "tech",
+    "ht",
+    "review"
+   ],
+   "last": "2026-12-31",
+   "checked": 2,
+   "ok": 2,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T10:57:29.515Z",
+   "health": "ok"
   },
   {
    "host": "support.keenetic.com",
@@ -1368,23 +1385,6 @@
    "broken": 0,
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:45.301Z",
-   "health": "ok"
-  },
-  {
-   "host": "php.net",
-   "items": 16,
-   "days": 16,
-   "topics": [
-    "tech",
-    "ht",
-    "review"
-   ],
-   "last": "2026-12-30",
-   "checked": 2,
-   "ok": 2,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T10:57:29.515Z",
    "health": "ok"
   },
   {
@@ -1957,6 +1957,22 @@
    "health": "unchecked"
   },
   {
+   "host": "zawya.com",
+   "items": 9,
+   "days": 9,
+   "topics": [
+    "finance",
+    "crypto"
+   ],
+   "last": "2026-12-31",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
+   "health": "ok"
+  },
+  {
    "host": "api-docs.deepseek.com",
    "items": 8,
    "days": 7,
@@ -2005,6 +2021,21 @@
    "health": "ok"
   },
   {
+   "host": "techmeme.com",
+   "items": 8,
+   "days": 4,
+   "topics": [
+    "tech"
+   ],
+   "last": "2026-12-31",
+   "checked": 17,
+   "ok": 2,
+   "broken": 0,
+   "blocked": 15,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
+   "health": "blocked"
+  },
+  {
    "host": "temperature2.com",
    "items": 8,
    "days": 8,
@@ -2019,22 +2050,6 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
-  },
-  {
-   "host": "zawya.com",
-   "items": 8,
-   "days": 8,
-   "topics": [
-    "finance",
-    "crypto"
-   ],
-   "last": "2026-12-28",
-   "checked": 1,
-   "ok": 1,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-21T13:32:35.224Z",
-   "health": "ok"
   },
   {
    "host": "agentcosthub.com",
@@ -2201,6 +2216,21 @@
     "models"
    ],
    "last": "2026-10-31",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "hedgeco.net",
+   "items": 7,
+   "days": 5,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-12-31",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -2402,6 +2432,21 @@
    "health": "ok"
   },
   {
+   "host": "etfaction.com",
+   "items": 6,
+   "days": 6,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-12-31",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T09:01:03.566Z",
+   "health": "ok"
+  },
+  {
    "host": "financemagnates.com",
    "items": 6,
    "days": 4,
@@ -2425,21 +2470,6 @@
     "algo"
    ],
    "last": "2026-11-17",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
-  },
-  {
-   "host": "hedgeco.net",
-   "items": 6,
-   "days": 4,
-   "topics": [
-    "investments"
-   ],
-   "last": "2026-12-26",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -2715,21 +2745,6 @@
    "health": "ok"
   },
   {
-   "host": "etfaction.com",
-   "items": 5,
-   "days": 5,
-   "topics": [
-    "investments"
-   ],
-   "last": "2026-12-29",
-   "checked": 1,
-   "ok": 1,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T09:01:03.566Z",
-   "health": "ok"
-  },
-  {
    "host": "flutterreleases.com",
    "items": 5,
    "days": 5,
@@ -2919,21 +2934,6 @@
    "health": "unchecked"
   },
   {
-   "host": "techmeme.com",
-   "items": 5,
-   "days": 3,
-   "topics": [
-    "tech"
-   ],
-   "last": "2026-12-28",
-   "checked": 17,
-   "ok": 2,
-   "broken": 0,
-   "blocked": 15,
-   "checkedAt": "2026-12-21T13:32:35.224Z",
-   "health": "blocked"
-  },
-  {
    "host": "variety.com",
    "items": 5,
    "days": 5,
@@ -2974,6 +2974,22 @@
     "crypto"
    ],
    "last": "2026-11-13",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "ai.google.dev",
+   "items": 4,
+   "days": 4,
+   "topics": [
+    "models",
+    "review"
+   ],
+   "last": "2026-12-31",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -3459,6 +3475,21 @@
    "health": "unchecked"
   },
   {
+   "host": "nber.org",
+   "items": 4,
+   "days": 4,
+   "topics": [
+    "algo"
+   ],
+   "last": "2026-12-31",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "news.bloomberglaw.com",
    "items": 4,
    "days": 4,
@@ -3506,6 +3537,21 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
+  },
+  {
+   "host": "portal.barclayhedge.com",
+   "items": 4,
+   "days": 4,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-12-31",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T10:57:29.515Z",
+   "health": "ok"
   },
   {
    "host": "s206.q4cdn.com",
@@ -3779,6 +3825,22 @@
    "health": "unchecked"
   },
   {
+   "host": "wsj.com",
+   "items": 4,
+   "days": 3,
+   "topics": [
+    "tech",
+    "finance"
+   ],
+   "last": "2026-12-31",
+   "checked": 3,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 3,
+   "checkedAt": "2026-12-22T10:57:29.515Z",
+   "health": "blocked"
+  },
+  {
    "host": "ai-digest.fjgarciahurtado.com",
    "items": 3,
    "days": 1,
@@ -3807,22 +3869,6 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:25.824Z",
    "health": "ok"
-  },
-  {
-   "host": "ai.google.dev",
-   "items": 3,
-   "days": 3,
-   "topics": [
-    "models",
-    "review"
-   ],
-   "last": "2026-08-30",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
   },
   {
    "host": "aiproplaybook.com",
@@ -4407,6 +4453,21 @@
    "health": "unchecked"
   },
   {
+   "host": "markets.ft.com",
+   "items": 3,
+   "days": 1,
+   "topics": [
+    "finance"
+   ],
+   "last": "2026-12-31",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "marketsmedia.com",
    "items": 3,
    "days": 3,
@@ -4420,6 +4481,22 @@
    "blocked": 0,
    "checkedAt": "2026-12-21T13:32:35.224Z",
    "health": "ok"
+  },
+  {
+   "host": "marktechpost.com",
+   "items": 3,
+   "days": 3,
+   "topics": [
+    "ai",
+    "tech"
+   ],
+   "last": "2026-12-31",
+   "checked": 1,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 1,
+   "checkedAt": "2026-12-22T09:00:37.019Z",
+   "health": "blocked"
   },
   {
    "host": "microsoft.ai",
@@ -4481,21 +4558,6 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:19.364Z",
    "health": "ok"
-  },
-  {
-   "host": "nber.org",
-   "items": 3,
-   "days": 3,
-   "topics": [
-    "algo"
-   ],
-   "last": "2026-02-23",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
   },
   {
    "host": "news.nakoda.ai",
@@ -4639,21 +4701,6 @@
    "health": "unchecked"
   },
   {
-   "host": "portal.barclayhedge.com",
-   "items": 3,
-   "days": 3,
-   "topics": [
-    "investments"
-   ],
-   "last": "2026-12-29",
-   "checked": 1,
-   "ok": 1,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T10:57:29.515Z",
-   "health": "ok"
-  },
-  {
    "host": "quantifiedstrategies.substack.com",
    "items": 3,
    "days": 3,
@@ -4682,6 +4729,21 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:41.494Z",
    "health": "ok"
+  },
+  {
+   "host": "reddit.com",
+   "items": 3,
+   "days": 2,
+   "topics": [
+    "ai"
+   ],
+   "last": "2026-12-31",
+   "checked": 10,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 10,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
+   "health": "blocked"
   },
   {
    "host": "research.google",
@@ -4870,21 +4932,6 @@
    "health": "unchecked"
   },
   {
-   "host": "wsj.com",
-   "items": 3,
-   "days": 2,
-   "topics": [
-    "tech"
-   ],
-   "last": "2026-12-22",
-   "checked": 3,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 3,
-   "checkedAt": "2026-12-22T10:57:29.515Z",
-   "health": "blocked"
-  },
-  {
    "host": "xpenology.tech",
    "items": 3,
    "days": 3,
@@ -5006,6 +5053,21 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T09:00:37.019Z",
    "health": "ok"
+  },
+  {
+   "host": "aicrier.com",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "ai"
+   ],
+   "last": "2026-12-31",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
   },
   {
    "host": "aifree.dev",
@@ -7063,6 +7125,21 @@
    "health": "ok"
   },
   {
+   "host": "gizmodo.com",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "tech"
+   ],
+   "last": "2026-12-31",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "gleam.run",
    "items": 2,
    "days": 2,
@@ -7218,6 +7295,22 @@
    "blocked": 0,
    "checkedAt": "2026-12-21T13:35:05.459Z",
    "health": "ok"
+  },
+  {
+   "host": "hdfcsky.com",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "finance",
+    "algo"
+   ],
+   "last": "2026-12-31",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
   },
   {
    "host": "helpnetsecurity.com",
@@ -7841,22 +7934,6 @@
    "health": "ok"
   },
   {
-   "host": "marktechpost.com",
-   "items": 2,
-   "days": 2,
-   "topics": [
-    "ai",
-    "tech"
-   ],
-   "last": "2026-12-25",
-   "checked": 1,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 1,
-   "checkedAt": "2026-12-22T09:00:37.019Z",
-   "health": "blocked"
-  },
-  {
    "host": "mattmahoney.net",
    "items": 2,
    "days": 2,
@@ -8135,6 +8212,21 @@
     "review"
    ],
    "last": "2026-06-28",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "ng.investing.com",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-12-31",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -8550,6 +8642,21 @@
    "health": "unchecked"
   },
   {
+   "host": "qiniu.com",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "models"
+   ],
+   "last": "2026-12-31",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "quantconnect.com",
    "items": 2,
    "days": 2,
@@ -8627,6 +8734,22 @@
    "health": "unchecked"
   },
   {
+   "host": "raw.githubusercontent.com",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "algo",
+    "ht"
+   ],
+   "last": "2026-12-31",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "renaultgroup.com",
    "items": 2,
    "days": 2,
@@ -8651,6 +8774,22 @@
     "tech"
    ],
    "last": "2026-05-25",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "result.ae",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "finance",
+    "crypto"
+   ],
+   "last": "2026-12-31",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -10355,21 +10494,6 @@
    "health": "unchecked"
   },
   {
-   "host": "aicrier.com",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "ai"
-   ],
-   "last": "2026-12-26",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
-  },
-  {
    "host": "aieii.com",
    "items": 1,
    "days": 1,
@@ -10698,6 +10822,21 @@
    "blocked": 1,
    "checkedAt": "2026-12-22T09:00:41.494Z",
    "health": "blocked"
+  },
+  {
+   "host": "alrajhi-capital.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "finance"
+   ],
+   "last": "2026-12-31",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
   },
   {
    "host": "alrajhibank.com.sa",
@@ -11202,6 +11341,21 @@
     "investments"
    ],
    "last": "2026-10-13",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "asiafirst.net",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-12-31",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -12305,6 +12459,21 @@
    "health": "unchecked"
   },
   {
+   "host": "bsc.news",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "ht"
+   ],
+   "last": "2026-12-31",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "bt365.ai",
    "items": 1,
    "days": 1,
@@ -12882,6 +13051,21 @@
     "investments"
    ],
    "last": "2026-11-01",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "cnesa.cn",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "models"
+   ],
+   "last": "2026-12-31",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -14045,6 +14229,21 @@
    "health": "unchecked"
   },
   {
+   "host": "docs.github.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "ai"
+   ],
+   "last": "2026-12-31",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "docs.inworld.ai",
    "items": 1,
    "days": 1,
@@ -14253,6 +14452,21 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
+  },
+  {
+   "host": "economyworldwide.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "finance"
+   ],
+   "last": "2026-12-31",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
+   "health": "ok"
   },
   {
    "host": "edgeone.ai",
@@ -15725,13 +15939,13 @@
    "health": "unchecked"
   },
   {
-   "host": "gizmodo.com",
+   "host": "glasshand.com",
    "items": 1,
    "days": 1,
    "topics": [
-    "tech"
+    "launches"
    ],
-   "last": "2026-11-22",
+   "last": "2026-11-07",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -15740,13 +15954,13 @@
    "health": "unchecked"
   },
   {
-   "host": "glasshand.com",
+   "host": "globalbankingandfinance.com",
    "items": 1,
    "days": 1,
    "topics": [
-    "launches"
+    "finance"
    ],
-   "last": "2026-11-07",
+   "last": "2026-12-31",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -16047,21 +16261,6 @@
     "finance"
    ],
    "last": "2026-11-17",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
-  },
-  {
-   "host": "hdfcsky.com",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "finance"
-   ],
-   "last": "2026-12-29",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -16640,6 +16839,21 @@
    "health": "unchecked"
   },
   {
+   "host": "industrylink.online",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "crypto"
+   ],
+   "last": "2026-12-31",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "inferencehub.org",
    "items": 1,
    "days": 1,
@@ -16722,6 +16936,21 @@
     "investments"
    ],
    "last": "2026-11-29",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "insider-inc.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-12-31",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -18170,6 +18399,21 @@
    "health": "unchecked"
   },
   {
+   "host": "mkvdigitalgulfbulletin.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "ht"
+   ],
+   "last": "2026-12-31",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "mnexium.com",
    "items": 1,
    "days": 1,
@@ -18777,21 +19021,6 @@
     "algo"
    ],
    "last": "2026-12-28",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
-  },
-  {
-   "host": "ng.investing.com",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "investments"
-   ],
-   "last": "2026-05-18",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -20045,21 +20274,6 @@
    "health": "unchecked"
   },
   {
-   "host": "qiniu.com",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "models"
-   ],
-   "last": "2026-12-30",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
-  },
-  {
    "host": "qlay.ai",
    "items": 1,
    "days": 1,
@@ -20127,6 +20341,21 @@
     "algo"
    ],
    "last": "2026-12-30",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "quantlake.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "investments"
+   ],
+   "last": "2026-12-31",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -20240,21 +20469,6 @@
    "health": "unchecked"
   },
   {
-   "host": "raw.githubusercontent.com",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "ht"
-   ],
-   "last": "2026-02-12",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
-  },
-  {
    "host": "razorpay.com",
    "items": 1,
    "days": 1,
@@ -20313,21 +20527,6 @@
    "blocked": 0,
    "checkedAt": "",
    "health": "unchecked"
-  },
-  {
-   "host": "reddit.com",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "ai"
-   ],
-   "last": "2026-12-28",
-   "checked": 10,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 10,
-   "checkedAt": "2026-12-21T13:32:35.224Z",
-   "health": "blocked"
   },
   {
    "host": "reflexio.ai",
@@ -20577,21 +20776,6 @@
     "launches"
    ],
    "last": "2026-01-03",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
-  },
-  {
-   "host": "result.ae",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "finance"
-   ],
-   "last": "2026-12-27",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -22062,6 +22246,21 @@
     "models"
    ],
    "last": "2026-04-23",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "tencentcloud.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "models"
+   ],
+   "last": "2026-12-31",
    "checked": 0,
    "ok": 0,
    "broken": 0,

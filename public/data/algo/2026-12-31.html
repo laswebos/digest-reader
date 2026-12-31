@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Algo trading digest — 31 Dec 2026</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}h3{font-size:17px;margin:1.1em 0 .2em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>Algo trading digest — 31 Dec 2026</h1>
+<p>Market structure, rules and research. Every item names its source.</p>
+<h3>1. <span class="cat">Paper</span> PropAMMs bring the sandwich attack back from inside a swap</h3>
+<p>Klages-Mundt and Yang model proprietary automated market makers that screen trades against stale prices. A venue can spoof a good quote to win a small share of a routed swap, then change that leg mid-execution and take the whole order's slippage tolerance, because routers check slippage only on total output. Positive markouts alone cannot tell this apart from better liquidity. Source: <a href="https://arxiv.org/abs/2612.46032">arXiv 2612.46032, 30 Dec</a>.</p>
+<h3>2. <span class="cat">Paper</span> NBER: AI traders learn to herd</h3>
+<p>A new NBER working paper studies AI traders that learn from realised profit with Q-learning against humans who reason about how prices form. It finds algorithmic herding among AI traders with different learning rates and exploration rates. Source: <a href="https://www.nber.org/papers/w36170">NBER 36170, Dec 2026</a>.</p>
+<h3>3. <span class="cat">Test</span> SEBI's retail algo rules now cover every broker, with a 10 orders per second threshold</h3>
+<p>India's retail algorithmic trading framework has applied to all stockbrokers since 1 April 2026. The NSE threshold is 10 orders per second per exchange and segment, measured on the broker's server clock, and brokers may set a lower client limit. Source: <a href="https://hdfcsky.com/news/sebi-reforms-2026-algo-trading-etf-rule-changes">HDFC Sky, 30 Dec</a>.</p>
+<h3>4. <span class="cat">Data</span> Saudi market makers are exempt from the algo order-ratio cap</h3>
+<p>The Saudi CMA will not apply its 20 orders-to-executions ratio cap to algorithmic orders from market-making activity. The cap took effect on 1 November 2026 and would have covered market making from 1 January 2027; the exemption came in a circular on 22 December. Source: <a href="http://www.argaam.com/en/article/articledetail/id/1963893">Argaam, 27 Dec</a>.</p>
+<h3>5. <span class="cat">Data</span> The best public fee for a market order fell from 3 basis points to about 1.25</h3>
+<p>AlphaOnTrial reports that the best public fee for a market order fell from 3 basis points in March 2023 to 1.25 to 1.5 basis points in December 2026, and measures the gaps between 39 published results before fees. Source: <a href="https://raw.githubusercontent.com/SamoraDC/AlphaOnTrial/main/docs/report/AlphaOnTrial.pdf">AlphaOnTrial paper, 27 Dec</a>.</p>
+<h3>6. <span class="cat">Paper</span> TickSSM 4 forecasts ten levels of the order book with a 72 KB state</h3>
+<p>The model combines a spatial encoder for ten-level L2 book updates with a bounded-drive oscillatory state space block. The smallest variant has 178,600 parameters and the largest keeps a 72 KB streaming state, which brings full book forecasting to a laptop CPU. Source: <a href="https://arxiv.org/abs/2612.47039">arXiv 2612.47039, 29 Dec</a>.</p>
+<h2 class="plain">Worth reading</h2>
+<p class="note">"Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision" takes on the number that decides whether a passive fill happens: how much sits ahead of you in the queue. L3 data gives that exactly, L2 data does not, and most backtesters guess. Worth the read before you trust a passive fill model. Source: <a href="https://arxiv.org/abs/2612.36065">arXiv 2612.36065, 22 Dec</a>.</p>
+<h2 class="plain">Notes</h2>
+<p class="note">Quantocracy, Markets Media, The Trade and WatersTechnology published no new items in the last day. Finance Magnates carried the year-end broker AI survey instead of market structure news.</p>
+</body></html>

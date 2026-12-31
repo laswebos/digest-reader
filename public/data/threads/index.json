@@ -1,6 +1,6 @@
 {
- "stamp": "2026-12-30T07:02:28.299Z",
- "today": "2026-12-30",
+ "stamp": "2026-12-31T05:11:16.947Z",
+ "today": "2026-12-31",
  "topics": [
   {
    "id": "ai",
@@ -18,9 +18,9 @@
    "label": "AI models and offers",
    "file": "/data/threads/models.json",
    "counts": {
-    "ongoing": 15,
+    "ongoing": 14,
     "seen": 185,
-    "dormant": 18,
+    "dormant": 19,
     "total": 218
    }
   },
@@ -51,9 +51,9 @@
    "label": "Investments",
    "file": "/data/threads/investments.json",
    "counts": {
-    "ongoing": 14,
+    "ongoing": 11,
     "seen": 169,
-    "dormant": 6,
+    "dormant": 9,
     "total": 189
    }
   },
@@ -103,9 +103,9 @@
   }
  ],
  "totals": {
-  "ongoing": 90,
+  "ongoing": 86,
   "seen": 1713,
-  "dormant": 157,
+  "dormant": 161,
   "total": 1960
  }
 }
