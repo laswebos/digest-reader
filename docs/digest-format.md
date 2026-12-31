@@ -98,6 +98,11 @@ These rules apply to the nine daily digests, the Saturday launches digest, the S
 - This repository is the main copy of the source lists and the log. This chat edits `sources/<key>.txt` and adds rows to `sources/source-history.tsv`, then runs `node tools/build-sources-html.mjs` and `node tools/build-source-history.mjs`, commits and pushes to main. The two scripts read only `sources/` and write `docs/sources/digest-sources.html` and `docs/sources/digest-sources-history.html`.
 - After a push, Buffy copies the files from main to Google Drive as read-only copies: "Digest sources.html", "Digest sources history.html" and the source docs. The Google Drive copies are for reading only; if a copy and the file in the repository differ, the file in the repository is correct.
 
+## 5d. Story memory and source health logs
+
+- Story memory lives at `docs/story-memory/<digest>.md`. Source health logs live at `docs/source-health/<digest>.md`.
+- This repository is the main copy of both. The daily digest writers append to these files in the repository. Buffy's working folder is no longer a store for them.
+
 ## 6. Related documents
 
 - `docs/daily.md` in this repository: how the daily import is run and the digest writing steps.

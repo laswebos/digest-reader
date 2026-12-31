@@ -137,7 +137,7 @@ for (const [key, name, secs, n] of digests) {
 }
 
 const total = digests.reduce((n, d) => n + d[3], 0);
-out.push(`</main><footer>${total} sources across ${digests.length} digests. Built from the source lists in this repository.</footer></body></html>`);
+out.push(`</main><footer>${total} sources across ${digests.length} digests. Built from the source lists in laswebos/digest-reader.</footer></body></html>`);
 
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 fs.writeFileSync(OUT, out.join('\n').replace('<body>', '<body id="top">'), 'utf8');

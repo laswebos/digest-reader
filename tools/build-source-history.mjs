@@ -101,7 +101,7 @@ for (const [d, items] of byDate) {
   out.push('</tbody></table></section>');
 }
 
-out.push(`</main><footer>${total} sources in total across ${byDate.size} dates. Built from the source lists in this repository.</footer></body></html>`);
+out.push(`</main><footer>${total} sources in total across ${byDate.size} dates. Built from the source lists in laswebos/digest-reader.</footer></body></html>`);
 
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 fs.writeFileSync(OUT, out.join('\n'), 'utf8');
