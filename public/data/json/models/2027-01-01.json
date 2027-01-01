@@ -1,0 +1,79 @@
+{
+ "topic": "models",
+ "date": "2027-01-01",
+ "title": "AI models and offers digest — 01 Jan 2027",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2027-01-01&topic=models",
+ "source": "/data/models/2027-01-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "2. New models and updates > River-1 Base: a 2.66 trillion parameter open-weight base model",
+   "section": "2. New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "River AI published a raw base model with a native 1M-token context. It is sparse, using 52.8B parameters per token, comes to 5.3 TB and ships under custom licence terms. It is a base model, so it needs tuning for chat or tools. Source: [The Open Weights, 1 Jan](https://theopenweights.com/news/river-1-6b7i)."
+  },
+  {
+   "idx": 1,
+   "title": "2. New models and updates > Agnes 3.1 Flash: an Apache 2.0 coding model with 1M context",
+   "section": "2. New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Agnes AI released a coding model under Apache 2.0 that reads text, images and video. Its maker reports it leads their own coding comparison, while its hallucination and banking-task scores are weaker. A larger Agnes 3.1 Pro with 198B parameters came the same day under a custom licence. Source: [The Open Weights, 31 Dec](https://theopenweights.com/today)."
+  },
+  {
+   "idx": 2,
+   "title": "2. New models and updates > Qwen3.7-Text-Embedding keeps the old embedding price",
+   "section": "2. New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Alibaba's new search embedding model is priced at $0.07 per 1M tokens, the same as the version it replaces. Source: [CSuite roundup, 31 Dec](https://csuite.so/blog/ai-models-roundup-december-2026)."
+  },
+  {
+   "idx": 3,
+   "title": "3. Free models and free tiers > Four services still give a free allowance without a card",
+   "section": "3. Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Freebuff is free and ad-supported with unlimited DeepSeek V4.1 Flash. Capy gives four models unlimited on its free plan. Volcengine Ark gives 50M free tokens a month, and ScaleDown gives unlimited free API use for December plus 50M starter tokens. Source: [AiRoads, 31 Dec](https://airoads.net/en/articles/daily-free-ai-tokens-2026-12-31)."
+  },
+  {
+   "idx": 4,
+   "title": "4. Credits, trials, student and startup programs > Developer credit programs open for January",
+   "section": "4. Credits, trials, student and startup programs",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Fireworks AI offers $50 in credits to developers who apply with a real project, AMD offers $100 of GPU credit, Modal gives up to $20,000 to eligible academics, and the DeepL API gives 1M characters once. Source: [AI Credits, 31 Dec](https://aicredits.tech/blog/free-ai-credits-claim-january-2027)."
+  },
+  {
+   "idx": 5,
+   "title": "5. Discounts and price comparisons > Qwen3 235B gets cheaper, Qwen4 35B doubles in price",
+   "section": "5. Discounts and price comparisons",
+   "cat": "Price cut",
+   "cats": [
+    "Price cut"
+   ],
+   "text": "On OpenRouter the Qwen3 235B A22B input price fell from $0.14 to $0.09 per 1M tokens, down 35.7%, and output from $0.80 to $0.55. Qwen4 35B A3B went the other way: input from $0.02 to $0.06, up 200%, and output from $0.15 to $0.36. Source: [Overfeed, 30 Dec](https://overfeed.news/news/2026-12-30-qwen)."
+  },
+  {
+   "idx": 6,
+   "title": "6. Open and uncensored models, third-party gateways > LLaDA3.0-Air-Preview opens under MIT",
+   "section": "6. Open and uncensored models, third-party gateways",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "inclusionAI published weights for a 124B mixture-of-experts vision-language model that activates 5.5B parameters. It drafts and checks its own tokens, and the maker reports a 3.27 times faster decode than standard autoregressive generation. Source: [Branolabs, 30 Dec](https://branolabs.com/news).\n\nCaution: open and uncensored weights come with no safety tuning and often unclear licence terms. Third-party gateways and resellers can log your prompts and change models without notice. Read the licence and the host's policy before you send private code or data."
+  }
+ ]
+}

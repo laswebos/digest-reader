@@ -62,6 +62,123 @@
     <summary>A thread on r/vibecodingbuddies collects fixes: to work across two repos in Codex, add the second path under writableroots in the sandboxworkspacewrite section of ~/.codex/config.toml instead of nesting the repos, which breaks git diff and .gitignore. It also suggests a Tailscale web UI saved as a phone app to watch sessions, and sops or git-crypt for any secret kept in a repo. Source: Reddit, 31 Dec.</summary>
   </entry>
   <entry>
+    <title>2. New models and updates &gt; River-1 Base: a 2.66 trillion parameter open-weight base model</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=0</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="New model"/>
+    <summary>River AI published a raw base model with a native 1M-token context. It is sparse, using 52.8B parameters per token, comes to 5.3 TB and ships under custom licence terms. It is a base model, so it needs tuning for chat or tools. Source: The Open Weights, 1 Jan.</summary>
+  </entry>
+  <entry>
+    <title>2. New models and updates &gt; Agnes 3.1 Flash: an Apache 2.0 coding model with 1M context</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=1</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="New model"/>
+    <summary>Agnes AI released a coding model under Apache 2.0 that reads text, images and video. Its maker reports it leads their own coding comparison, while its hallucination and banking-task scores are weaker. A larger Agnes 3.1 Pro with 198B parameters came the same day under a custom licence. Source: The Open Weights, 31 Dec.</summary>
+  </entry>
+  <entry>
+    <title>2. New models and updates &gt; Qwen3.7-Text-Embedding keeps the old embedding price</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=2</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="New model"/>
+    <summary>Alibaba&apos;s new search embedding model is priced at $0.07 per 1M tokens, the same as the version it replaces. Source: CSuite roundup, 31 Dec.</summary>
+  </entry>
+  <entry>
+    <title>3. Free models and free tiers &gt; Four services still give a free allowance without a card</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=3</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>Freebuff is free and ad-supported with unlimited DeepSeek V4.1 Flash. Capy gives four models unlimited on its free plan. Volcengine Ark gives 50M free tokens a month, and ScaleDown gives unlimited free API use for December plus 50M starter tokens. Source: AiRoads, 31 Dec.</summary>
+  </entry>
+  <entry>
+    <title>4. Credits, trials, student and startup programs &gt; Developer credit programs open for January</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=4</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>Fireworks AI offers $50 in credits to developers who apply with a real project, AMD offers $100 of GPU credit, Modal gives up to $20,000 to eligible academics, and the DeepL API gives 1M characters once. Source: AI Credits, 31 Dec.</summary>
+  </entry>
+  <entry>
+    <title>5. Discounts and price comparisons &gt; Qwen3 235B gets cheaper, Qwen4 35B doubles in price</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=5</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Price cut"/>
+    <summary>On OpenRouter the Qwen3 235B A22B input price fell from $0.14 to $0.09 per 1M tokens, down 35.7%, and output from $0.80 to $0.55. Qwen4 35B A3B went the other way: input from $0.02 to $0.06, up 200%, and output from $0.15 to $0.36. Source: Overfeed, 30 Dec.</summary>
+  </entry>
+  <entry>
+    <title>6. Open and uncensored models, third-party gateways &gt; LLaDA3.0-Air-Preview opens under MIT</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=6</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="New model"/>
+    <summary>inclusionAI published weights for a 124B mixture-of-experts vision-language model that activates 5.5B parameters. It drafts and checks its own tokens, and the maker reports a 3.27 times faster decode than standard autoregressive generation. Source: Branolabs, 30 Dec. Caution: open and uncensored weights come with no safety tuning and often unclear licence terms. Third-party gateways and resellers can log your prompts and change models without notice. Read the licence and the host&apos;s policy before</summary>
+  </entry>
+  <entry>
+    <title>Xcel Energy signs a 20-year power deal for an unnamed hyperscaler</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=0</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Infrastructure"/>
+    <summary>The US utility told regulators it will invest about $8 billion and add about 4.4 GW of generation to serve one AI data centre for 20 years. The customer&apos;s name is not in the filing. Source: Reuters, 31 Dec.</summary>
+  </entry>
+  <entry>
+    <title>China still makes very few of its own chipmaking machines</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=1</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Chips"/>
+    <summary>Corporate records show Chinese chipmakers rely heavily on foreign machinery and expertise. SemiAnalysis says China produced just five immersion DUV machines in 2026, the tools used for advanced logic. Source: Reuters, 31 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Tesla shows Optimus Gen 3 robots playing football</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=2</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Robotics"/>
+    <summary>Tesla posted a video of its new humanoid playing a game of soccer. An engineer says the movement is autonomous with no remote control, though the robots still look jerky when they pick things up. Source: The Verge, 31 Dec.</summary>
+  </entry>
+  <entry>
+    <title>The FAA takes an option for up to 10% of an air traffic AI startup</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=3</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Business"/>
+    <summary>The cashless deal gives the US regulator priority access to Air Space Intelligence&apos;s technology and an option it never has to use. It is the latest case of a government agency taking a stake in a company it works with. Source: TechCrunch, 31 Dec; CNBC, 31 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Snapchat will limit teens to 90 minutes a day</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=4</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Safety"/>
+    <summary>The limit comes as part of a child safety settlement. It puts a hard daily cap on the app for teenage accounts. Source: The Verge, 31 Dec.</summary>
+  </entry>
+  <entry>
+    <title>AI is producing mathematics that experts find strange</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=5</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Research"/>
+    <summary>Researchers describe results from models that look like a new kind of math, with proofs that human mathematicians find hard to place in existing fields. Source: TechCrunch, 31 Dec.</summary>
+  </entry>
+  <entry>
     <title>World &gt; Wall Street ends 2026 with a fourth straight loss</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=0"/>
     <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=0</id>
@@ -141,6 +258,60 @@
     <category term="finance"/>
     <category term="Regulation"/>
     <summary>The Central Bank of the UAE published fresh anti-money-laundering and counter-terrorism financing guidance for registered hawala providers and the licensed institutions that serve them. It took effect on 31 December and follows FATF standards. Source: Saudi Press, 31 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Hedge funds &gt; Hedge funds drew about $124 billion in 2026, the most since 2007</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=0</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Fundraising"/>
+    <summary>HFR data cited by the Financial Times shows net investor flows of about $124 billion in the year to November, the largest annual amount since 2007. Firms above $5 billion, about 10% of the industry, took 92% of the inflow, their highest share since 2012. Millennium raised $22 billion and manages more than $96 billion. Source: HedgeCo, 30 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Hedge funds &gt; Multi-strategy funds took more than $90 billion of net money in 2026</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=1</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Allocations"/>
+    <summary>That is more than 60% of all net subscriptions across Citco-administered hedge funds. The largest funds captured 78% of net inflows for the year. The PivotalPath composite index rose 4.7% in the first 11 months, after its best first half since 2009 and losses in four of the five months from July to November. Source: Alternative Fund Insight, 30 Dec.</summary>
+  </entry>
+  <entry>
+    <title>CTAs &gt; Trend followers had their best year since 2022, then gave part of it back</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=2</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Performance"/>
+    <summary>The SG Trend Index, which tracks ten large trend-following managers, was up 15.8% at the end of September against 12.75% for the S&amp;P 500 with dividends. After Brent fell more than 13% in the first week of November, the index ended 18 December at 12.3%. DBMF, the largest managed-futures ETF, held about $5.67 billion on 28 December and charges 0.85%. Source: Wall Street Logic, 30 Dec.</summary>
+  </entry>
+  <entry>
+    <title>CTAs &gt; Managed futures was the top strategy of the first 11 months</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=3</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Performance"/>
+    <summary>PivotalPath put managed futures up 10.4% for January to November, against a 1.0% decline in 2025. Its two sub-strategy indices climbed from 33rd and 34th of 34 last year to second and fourth this year. Source: Alternative Fund Insight, 30 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Family offices &gt; Soros puts his $28 billion family office under his charity</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=4</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Structure"/>
+    <summary>George Soros plans to rename his family office Quantum Fund Management and move it directly under the Open Society Foundations in March. Alex Soros, 41, who chairs the foundation board, gets direct oversight; Dawn Fitzpatrick stays chief investment officer and George Soros remains chair. The firm manages $28 billion, and most of it already belongs to the foundations. Source: Reuters, 30 Dec; Trillionaire Daily, 31 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Family offices &gt; Asian wealthy clients move into hedge funds and infrastructure for 2027</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=5</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Allocations"/>
+    <summary>Julius Baer says clients&apos; hedge fund holdings are now 2.5 times their end-2024 level, and they treat hedge funds and private infrastructure as tools for resilience. UBS reported $17.9 billion of net new assets in its Asia-Pacific wealth business in the third quarter. Source: Asia First, 1 Jan.</summary>
   </entry>
   <entry>
     <title>World &gt; Bitcoin ends New Year&apos;s Eve back under $50,000</title>
@@ -375,176 +546,5 @@
     <category term="ai"/>
     <category term="Price rise"/>
     <summary>GitHub&apos;s holiday promotion takes 30% off AI credits for automatic Copilot code reviews at Adaptive effort until 31 December, 23:59 Pacific time. GitHub then bills at full rate from 1 January, and on 14 January the built-in default review effort moves from Balanced to Adaptive. Only automatic reviews at Adaptive effort qualified, and rulesets switched on by the promotion prompts stay on after the discount. Source: GitHub Docs, 31 Dec; AICrier, 31 Dec. Why it matters: check your repositories&apos; auto</summary>
-  </entry>
-  <entry>
-    <title>Same model, different bill: a 15-harness ranking puts Codex CLI first and Claude Code last</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ai&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ai&amp;i=2</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Test"/>
-    <summary>A comparison of 15 coding agent harnesses on FrontierHarness Eval v1.1 scored Codex CLI first at $0.94 per solved task with a 61.1% pass rate, ahead of DeepSeek Harness at $1.27 and mini-SWE-agent at $1.29. Claude Code came last at $1.55 per solved task with a 58.9% pass rate, and Antigravity CLI cost $1.63. The dearest harness cost 1.7 times the cheapest across five models, and 4.1 times with one model held fixed; 12 of the 15 are open source. Source: MarkTechPost, 30 Dec. Why it matters: the h</summary>
-  </entry>
-  <entry>
-    <title>RealCodeBench: the best agent finishes only 22% of multi-turn projects cleanly</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ai&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ai&amp;i=3</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Paper"/>
-    <summary>RealCodeBench tested coding agents on 100 multi-turn projects with 2,263 requirements that change during the work, all inside the same Claude Code harness. The leader, GPT-6.2 Sol, scored 88.81 weighted but completed just 22% of scenarios with no missed requirement, and the flash models finished 6% to 12%. Source: arXiv, 29 Dec. Why it matters: a good partial score hides how often an agent misses a requirement, so keep a human check on multi-step changes.</summary>
-  </entry>
-  <entry>
-    <title>Devs with an LLM chat wrote 10 minutes faster, then took 60% longer to find planted bugs</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ai&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ai&amp;i=4</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Paper"/>
-    <summary>A crossover study with 35 people gave each two small Java tasks, one with an LLM chat and one without, then planted bugs in the code. Writing took 14m31s with the chat against 24m41s without, but seconds per bug found rose from 37.1 in hand-written code to 60.4 in their own generated code. Both versions passed the same tests, and heavy reliance on the model went with the slower bug-finding. Source: arXiv, Nov; r/ChatGPTCoding, 30 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Agentests turns a repo&apos;s rules into checks, and finds agents breaking them</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ai&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ai&amp;i=5</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Dev tools"/>
-    <summary>Agentests reads rules from AGENTS.md or CLAUDE.md and turns each one into a scoped check with glob patterns, a grep detection and an assertion, calling a model only for cases that need it. Testing it on 20 repositories, the author found 102 AI co-author lines added in a month in repos that explicitly banned them, and on Prefect 4 of the last 50 merged pull requests broke a rule, all of them after passing CI. Source: r/ChatGPTCoding, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Ending soon &gt; Gemini 3.8 Flash and 3.6 Flash double in price tomorrow</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=models&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=models&amp;i=0</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Price rise"/>
-    <summary>Google&apos;s price page shows Gemini 3.8 Flash and Gemini 3.6 Flash at $0.75 input and $3.75 output per 1M tokens until 31 December 2026. From 1 January 2027 the same models cost $1.50 input and $7.50 output, and context caching doubles from $0.075 to $0.15. The free tier stays free. Source: Google, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Ending soon &gt; SiliconFlow retires old API keys on 1 January and two model series in January</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=models&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=models&amp;i=1</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Ending soon"/>
-    <summary>SiliconFlow says every old-format API key created before 9 December 2026, 20:00 stops working and is deleted on 1 Jan 2027. Its Pro models and the DeepSeek-R1 series go offline on 8 Jan 2027. Source: CNESA free-model report, 30 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Ending soon &gt; Qiniu Conatus free quota still ends tonight, and one tracker says it moved to 31 January</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=models&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=models&amp;i=2</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Ending soon"/>
-    <summary>Qiniu&apos;s own page for the qiniu/conatus-free model lists the event from 24 Oct 2026 00:00 to 31 Dec 2026 23:59 Beijing time, with 100 million free tokens a day for verified users and 1 billion after one credited top-up above ¥100. A tracker that rechecked offers today says the end date now reads 31 Jan 2027. Source: Qiniu, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Free models and free tiers &gt; Tencent Cloud TokenHub lets you claim 1M free tokens per model by today</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=models&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=models&amp;i=3</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Free tier"/>
-    <summary>Tencent Cloud gives 1 million free tokens per language model and per multimodal model, valid for one year from the claim, one claim per main account. The claim deadline is 31 December. Claiming freezes an account balance, $30 for Hunyuan models and $10 for the others. Source: Tencent Cloud, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>SpaceX used Anthropic&apos;s models to train Grok for over a year, the NYT reports</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=tech&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=tech&amp;i=0</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Business"/>
-    <summary>Engineers at SpaceX covertly used Anthropic&apos;s models to train the Grok chatbot. When Anthropic complained, SpaceX cut its employees and Tesla&apos;s off from access. Source: NYT, 30 Dec, paid.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic says it stopped break-in attempts like the ones that hit Google</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=tech&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=tech&amp;i=1</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Security"/>
-    <summary>Anthropic detected and blocked attempts to enter its systems of the kind Google disclosed on Tuesday, and it sees no sign that anything was taken. Source: Reuters, 30 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Oracle borrows up to $15.7 billion from Broadcom to buy OpenAI&apos;s custom chips</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=tech&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=tech&amp;i=2</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Chips"/>
-    <summary>Filings show Oracle arranged the borrowing from Broadcom, and sources say the money is for OpenAI&apos;s Jalapeño data centre chips, which OpenAI designed with Broadcom. Source: The Information, 30 Dec, paid.</summary>
-  </entry>
-  <entry>
-    <title>Woolworths lost about AU$1 billion in sales after two December cyberattacks</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=tech&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=tech&amp;i=3</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Security"/>
-    <summary>Woolworths put the sales loss at about AU$1 billion, including AU$860 million in Australian food and NZ$90 million in New Zealand food, after two cyberattacks in December. Source: Techmeme, 30 Dec, linking The Guardian.</summary>
-  </entry>
-  <entry>
-    <title>A US judge rejects Google, Meta and TikTok&apos;s bid to block California&apos;s under-16 law</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=tech&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=tech&amp;i=4</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Policy"/>
-    <summary>The judge refused to stop a California law that limits addictive features for users under 16. The law takes effect on 1 January. Source: Techmeme, 30 Dec, linking Reuters.</summary>
-  </entry>
-  <entry>
-    <title>US agencies name P-256 and other widely used algorithms as at risk from AI findings</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=tech&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=tech&amp;i=5</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Security"/>
-    <summary>US agencies listed the Digital Signature Algorithm, deprecated Diffie-Hellman groups and pairing-based cryptography as the most exposed to what AI labs can now do, and asked for immediate mitigation. The NSA disclosures also touch the widely used P-256 curve. Sources: Techmeme linking Nextgov/FCW, 30 Dec; Gizmodo, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Nvidia funded a wave of AI cloud companies, and now may leave them hanging</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=tech&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=tech&amp;i=6</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Business"/>
-    <summary>The neoclouds that buy Nvidia chips and rent the compute out face a difficult 2027 as their main backer pulls back. Source: The Verge, 30 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; US stocks close lower for a third day as Fed minutes point to more rate rises</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=finance&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=finance&amp;i=0</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>On 30 December the S&amp;P 500 ended at 7,393, down 0.3%, the Nasdaq at 24,936, down 0.6%, and the Dow at 50,456, down 0.1%. The minutes of the December Fed meeting left officials open to further hikes, and the 10-year Treasury yield rose 4 basis points to 5.06%. Sources: Al Rajhi Capital, 30 Dec; FT markets, 30 Dec, paid.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Oil fell 2.6% on rising US crude stocks, then jumped 3.9% on fresh strikes on Saudi energy sites</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=finance&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=finance&amp;i=1</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>Brent settled at $87.03 a barrel on 30 December, down $2.34 or 2.62%, after the EIA said US crude stocks rose 5 million barrels to 428.3 million while analysts expected a draw. Brent then traded at $87.61 by early 31 December, up 3.90%, as fresh Houthi strikes on Saudi Arabia put supply back in focus. Brent is still up about 43% for the year. Sources: Reuters via Global Banking and Finance, 30 Dec; FT markets, 31 Dec, paid.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Gold stays flat at $3,541 as the market shrugs off the US strike on Cuba</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=finance&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=finance&amp;i=2</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>Spot gold traded at $3,541.64 an ounce, flat, and stayed below $3,600 despite news that the US struck a Cuban naval facility. An analyst quoted by the paper said the market was not impressed by the latest war news. Source: WSJ, 30 Dec, paid.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Five tech giants are on track to spend $1.2tn next year as AI takes over Wall Street</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=finance&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=finance&amp;i=3</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Business"/>
-    <summary>The FT says five large technology companies will spend about $1.2 trillion in 2027, mostly on AI capacity, and that this spending now drives index earnings. Source: FT, 30 Dec, paid.</summary>
   </entry>
 </feed>

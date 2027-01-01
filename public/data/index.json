@@ -1,5 +1,5 @@
 {
- "stamp": "2027-01-01T05:14:05.558Z",
+ "stamp": "2027-01-01T05:19:26.130Z",
  "generated": "2027-01-01",
  "topics": [
   "ai",
@@ -4139,7 +4139,10 @@
   ],
   "2027-01-01": [
    "ai",
+   "models",
+   "tech",
    "finance",
+   "investments",
    "crypto",
    "algo",
    "hardware",
@@ -4878,6 +4881,7 @@
   "models/2026-12-29": "AI models and offers digest — 29 Dec 2026",
   "models/2026-12-30": "AI models and offers digest — 30 Dec 2026",
   "models/2026-12-31": "AI models and offers digest — 31 Dec 2026",
+  "models/2027-01-01": "AI models and offers digest — 01 Jan 2027",
   "tech/2026-01-01": "Tech news digest — 1 Jan 2026",
   "tech/2026-01-02": "Tech news digest — 2 Jan 2026",
   "tech/2026-01-03": "Tech news digest — 3 Jan 2026",
@@ -5243,6 +5247,7 @@
   "tech/2026-12-29": "Tech news digest — 29 Dec 2026",
   "tech/2026-12-30": "Tech news digest — 30 Dec 2026",
   "tech/2026-12-31": "Tech news digest — 31 Dec 2026",
+  "tech/2027-01-01": "Tech news digest — 01 Jan 2027",
   "finance/2026-01-01": "Finance digest — 1 Jan 2026",
   "finance/2026-01-02": "Finance digest — 2 Jan 2026",
   "finance/2026-01-03": "Finance digest — 3 Jan 2026",
@@ -5974,6 +5979,7 @@
   "investments/2026-12-29": "Investments digest — 29 Dec 2026",
   "investments/2026-12-30": "Investments digest — 30 Dec 2026",
   "investments/2026-12-31": "Investments digest — 31 Dec 2026",
+  "investments/2027-01-01": "Investments digest — 01 Jan 2027",
   "crypto/2026-01-01": "Crypto digest — 1 Jan 2026",
   "crypto/2026-01-02": "Crypto digest — 2 Jan 2026",
   "crypto/2026-01-03": "Crypto digest — 3 Jan 2026",

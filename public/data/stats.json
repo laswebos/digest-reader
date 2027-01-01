@@ -1,5 +1,5 @@
 {
- "stamp": "2027-01-01T05:14:05.558Z",
+ "stamp": "2027-01-01T05:19:26.130Z",
  "generated": "2027-01-01",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,10 +8,10 @@
   "last": "2027-01-01",
   "daily": 366
  },
- "files": 3396,
- "items": 11557,
- "digests": 3396,
- "sections": 30,
+ "files": 3399,
+ "items": 11576,
+ "digests": 3399,
+ "sections": 35,
  "categories": [
   {
    "name": "Releases",
@@ -19,7 +19,7 @@
   },
   {
    "name": "Business",
-   "count": 1189
+   "count": 1190
   },
   {
    "name": "Markets",
@@ -43,7 +43,7 @@
   },
   {
    "name": "New model",
-   "count": 371
+   "count": 375
   },
   {
    "name": "Deals",
@@ -62,12 +62,12 @@
    "count": 267
   },
   {
-   "name": "Allocation",
+   "name": "Chips",
    "count": 256
   },
   {
-   "name": "Chips",
-   "count": 255
+   "name": "Allocation",
+   "count": 256
   },
   {
    "name": "Firmware",
@@ -99,7 +99,7 @@
   },
   {
    "name": "Free tier",
-   "count": 130
+   "count": 132
   },
   {
    "name": "Study",
@@ -107,7 +107,7 @@
   },
   {
    "name": "Performance",
-   "count": 124
+   "count": 126
   },
   {
    "name": "Hacks",
@@ -115,7 +115,7 @@
   },
   {
    "name": "Price cut",
-   "count": 109
+   "count": 110
   },
   {
    "name": "Fix",
@@ -131,7 +131,7 @@
   },
   {
    "name": "Research",
-   "count": 83
+   "count": 84
   },
   {
    "name": "Data",
@@ -226,6 +226,10 @@
    "count": 2
   },
   {
+   "name": "Allocations",
+   "count": 2
+  },
+  {
    "name": "Venues",
    "count": 2
   },
@@ -234,7 +238,27 @@
    "count": 2
   },
   {
+   "name": "Infrastructure",
+   "count": 1
+  },
+  {
+   "name": "Robotics",
+   "count": 1
+  },
+  {
+   "name": "Safety",
+   "count": 1
+  },
+  {
    "name": "Tax",
+   "count": 1
+  },
+  {
+   "name": "Fundraising",
+   "count": 1
+  },
+  {
+   "name": "Structure",
    "count": 1
   },
   {
@@ -275,11 +299,11 @@
    "weekly": false,
    "monthly": false,
    "yearly": false,
-   "days": 295,
-   "items": 1115,
+   "days": 296,
+   "items": 1122,
    "first": "2026-01-05",
-   "last": "2026-12-31",
-   "md": 295
+   "last": "2027-01-01",
+   "md": 296
   },
   {
    "id": "tech",
@@ -288,11 +312,11 @@
    "weekly": false,
    "monthly": false,
    "yearly": false,
-   "days": 335,
-   "items": 2312,
+   "days": 336,
+   "items": 2318,
    "first": "2026-01-02",
-   "last": "2026-12-31",
-   "md": 335
+   "last": "2027-01-01",
+   "md": 336
   },
   {
    "id": "finance",
@@ -314,11 +338,11 @@
    "weekly": false,
    "monthly": false,
    "yearly": false,
-   "days": 261,
-   "items": 649,
+   "days": 262,
+   "items": 655,
    "first": "2026-01-02",
-   "last": "2026-12-31",
-   "md": 261
+   "last": "2027-01-01",
+   "md": 262
   },
   {
    "id": "crypto",
@@ -2253,8 +2277,8 @@
   },
   {
    "date": "2027-01-01",
-   "topics": 6,
-   "items": 39
+   "topics": 9,
+   "items": 58
   }
  ],
  "feed": {
