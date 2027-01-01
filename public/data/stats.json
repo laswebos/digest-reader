@@ -1,5 +1,5 @@
 {
- "stamp": "2027-01-01T05:05:57.723Z",
+ "stamp": "2027-01-01T05:14:05.558Z",
  "generated": "2027-01-01",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,14 +8,14 @@
   "last": "2027-01-01",
   "daily": 366
  },
- "files": 3391,
- "items": 11524,
- "digests": 3391,
+ "files": 3396,
+ "items": 11557,
+ "digests": 3396,
  "sections": 30,
  "categories": [
   {
    "name": "Releases",
-   "count": 1543
+   "count": 1546
   },
   {
    "name": "Business",
@@ -23,11 +23,11 @@
   },
   {
    "name": "Markets",
-   "count": 1159
+   "count": 1163
   },
   {
    "name": "Regulation",
-   "count": 806
+   "count": 813
   },
   {
    "name": "Dev tools",
@@ -39,7 +39,7 @@
   },
   {
    "name": "Paper",
-   "count": 440
+   "count": 442
   },
   {
    "name": "New model",
@@ -79,7 +79,7 @@
   },
   {
    "name": "Security",
-   "count": 169
+   "count": 172
   },
   {
    "name": "AI",
@@ -95,7 +95,7 @@
   },
   {
    "name": "Rates",
-   "count": 139
+   "count": 141
   },
   {
    "name": "Free tier",
@@ -175,7 +175,7 @@
   },
   {
    "name": "Flows",
-   "count": 22
+   "count": 23
   },
   {
    "name": "Quant",
@@ -214,6 +214,10 @@
    "count": 4
   },
   {
+   "name": "Commodities",
+   "count": 3
+  },
+  {
    "name": "NAS",
    "count": 3
   },
@@ -222,7 +226,31 @@
    "count": 2
   },
   {
+   "name": "Venues",
+   "count": 2
+  },
+  {
+   "name": "Platform",
+   "count": 2
+  },
+  {
+   "name": "Tax",
+   "count": 1
+  },
+  {
+   "name": "Licence",
+   "count": 1
+  },
+  {
    "name": "Watch",
+   "count": 1
+  },
+  {
+   "name": "Notes",
+   "count": 1
+  },
+  {
+   "name": "API",
    "count": 1
   }
  ],
@@ -273,11 +301,11 @@
    "weekly": false,
    "monthly": false,
    "yearly": false,
-   "days": 323,
-   "items": 1339,
+   "days": 324,
+   "items": 1348,
    "first": "2026-01-04",
-   "last": "2026-12-31",
-   "md": 323
+   "last": "2027-01-01",
+   "md": 324
   },
   {
    "id": "investments",
@@ -299,11 +327,11 @@
    "weekly": false,
    "monthly": false,
    "yearly": false,
-   "days": 337,
-   "items": 2396,
+   "days": 338,
+   "items": 2403,
    "first": "2026-01-05",
-   "last": "2026-12-31",
-   "md": 337
+   "last": "2027-01-01",
+   "md": 338
   },
   {
    "id": "algo",
@@ -312,11 +340,11 @@
    "weekly": false,
    "monthly": false,
    "yearly": false,
-   "days": 318,
-   "items": 927,
+   "days": 319,
+   "items": 934,
    "first": "2026-01-01",
-   "last": "2026-12-31",
-   "md": 318
+   "last": "2027-01-01",
+   "md": 319
   },
   {
    "id": "hardware",
@@ -325,11 +353,11 @@
    "weekly": false,
    "monthly": false,
    "yearly": false,
-   "days": 208,
-   "items": 430,
+   "days": 209,
+   "items": 434,
    "first": "2026-01-02",
-   "last": "2026-12-31",
-   "md": 208
+   "last": "2027-01-01",
+   "md": 209
   },
   {
    "id": "ht",
@@ -338,11 +366,11 @@
    "weekly": false,
    "monthly": false,
    "yearly": false,
-   "days": 224,
-   "items": 548,
+   "days": 225,
+   "items": 554,
    "first": "2026-01-03",
-   "last": "2026-12-31",
-   "md": 224
+   "last": "2027-01-01",
+   "md": 225
   },
   {
    "id": "launches",
@@ -2225,8 +2253,8 @@
   },
   {
    "date": "2027-01-01",
-   "topics": 1,
-   "items": 6
+   "topics": 6,
+   "items": 39
   }
  ],
  "feed": {

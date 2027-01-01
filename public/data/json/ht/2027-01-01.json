@@ -1,0 +1,69 @@
+{
+ "topic": "ht",
+ "date": "2027-01-01",
+ "title": "HT project digest — 01 Jan 2027",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2027-01-01&topic=ht",
+ "source": "/data/ht/2027-01-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "PHP 8.2 support ended yesterday",
+   "section": "",
+   "cat": "Platform",
+   "cats": [
+    "Platform"
+   ],
+   "text": "PHP 8.2 stopped getting official patches on 31 December 2026. Flaws found in it from now on get no fix. The latest releases are 8.6.1, 8.5.14, 8.4.29, 8.3.38 and 8.2.37, all from 17 December. Source: [10.Cero, 27 Dec](https://10cero.es/en/news/wordpress-plugin-php-vulnerabilities-27-december-2026).\n\nFor HT: any dashboard still on 8.2 is now unpatched. Move it to 8.3 or 8.4 and test the strategy pages before the next client demo."
+  },
+  {
+   "idx": 1,
+   "title": "Flutter shuts the branch for its February release on 5 January",
+   "section": "",
+   "cat": "Platform",
+   "cats": [
+    "Platform"
+   ],
+   "text": "The newest stable Flutter is 3.50.4 with Dart 3.14.4, released on 21 December. The branch cutoff for the February 2027 stable is 5 January, with the release expected around 10 February. Source: [Ecorpit, 30 Dec](https://ecorpit.com/flutter-release-schedule-2027-latest-version-upgrade-plan).\n\nFor HT: if max-journal needs a fix in the February build, it has to land before the 5 January cutoff."
+  },
+  {
+   "idx": 2,
+   "title": "WooCommerce plugin fixes four flaws, one rated 8.5",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "WC Shop Sync 4.8.0, released on 31 December, fixes four Patchstack advisories. The worst, CVE-2026-152486, scores 8.5 and needs Contributor access; two access-control flaws need no account and score 5.3. Source: [WPWatch, 31 Dec](https://wpwatch.org/2026/12/31/wc-shop-sync-4-8-0-security-update).\n\nFor HT: only matters if a dashboard site runs this plugin. Check the plugin list before the next WordPress core update."
+  },
+  {
+   "idx": 3,
+   "title": "WooCommerce core has a security release for older lines",
+   "section": "",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "WooCommerce 11.3.2 and patched releases for every line from 9.8 fix an issue that could let an attacker reach store data or change a store. The advisory gives no CVE or score. Source: [Valtry, 1 Jan](https://valtry.co.uk/news/woocommerce-11-3-2-security-update-9-8-7-11-3-1)."
+  },
+  {
+   "idx": 4,
+   "title": "Binance USDⓈ-M Futures: no change over the holiday",
+   "section": "",
+   "cat": "API",
+   "cats": [
+    "API"
+   ],
+   "text": "The last entry in the futures change log is from 23 October 2026, when the maximum callbackRate for trailing-stop orders rose from 10 to 20 on POST /fapi/v1/algoOrder. Nothing new on 31 December. Source: [Binance Developer Docs, read 1 Jan](https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log).\n\nFor HT: no API work needed today."
+  },
+  {
+   "idx": 5,
+   "title": "The UAE federal markets law grace period ended at the turn of the year",
+   "section": "",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Federal Decree-Law 33 of 2025 gave every firm it covers, crypto businesses included, one year to adjust status. That year ended on 1 January with no extension published. Trading virtual assets without a licence or approval can bring at least a year in prison and a fine from AED 50,000 to AED 250 million. Source: [Bitcoin.ae, 27 Dec](https://bitcoin.ae/news/uae-federal-law-year-for-crypto-firms-to-comply-ends).\n\nFor HT: UAE clients running copy-trading or signal services sit under this law. Worth one line in the compliance note."
+  }
+ ]
+}

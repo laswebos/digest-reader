@@ -1,0 +1,49 @@
+{
+ "topic": "hardware",
+ "date": "2027-01-01",
+ "title": "My hardware digest — 01 Jan 2027",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2027-01-01&topic=hardware",
+ "source": "/data/hardware/2027-01-01.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Kiosk Satellite image for the Echo Show 8 stays at 2026.12.6",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The newest image for athena is 2026.12.6, dated 29 December, with its fixes listed in the athena changelog. No newer build for athena or cronos appeared on 31 December or 1 January. Source: [GitHub, athena changelog, 29 Dec](https://github.com/jxlarrea/lineageos-echo-kiosk-satellite/blob/main/CHANGELOG-athena.md)."
+  },
+  {
+   "idx": 1,
+   "title": "ARC loader is on 5.0.17 for Xpenology",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "ARC 5.0.17 is the current loader, built on 25 December with addons 26.12.25 and modules 26.12.22. Downloads come as img, ova, vhdx and vmdk images with SHA256 sums. Source: [xpenology.tech, read 1 Jan](https://xpenology.tech/loader)."
+  },
+  {
+   "idx": 2,
+   "title": "KeeneticOS has nothing new for the Giga or the Sprinter",
+   "section": "",
+   "cat": "Releases",
+   "cats": [
+    "Releases"
+   ],
+   "text": "The main channel lists KeeneticOS 5.2.2 from 17 December. The development channel has 5.2.3 from 23 December, listed for the Hopper DSL. No release for KN-1011 or KN-3710 on 31 December. Source: [Keenetic support, read 1 Jan](https://support.keenetic.com/starter/kn-1112/en/24965-latest-main-release.html)."
+  },
+  {
+   "idx": 3,
+   "title": "GeekMagic, Yandex Station and Fitbit Air: nothing new",
+   "section": "",
+   "cat": "Notes",
+   "cats": [
+    "Notes"
+   ],
+   "text": "No new firmware, mod or project for the SmallTV Pro, the Yandex Station line or the Fitbit Air in the last 24 hours. Nothing new for Keenetic mesh problems either."
+  }
+ ]
+}

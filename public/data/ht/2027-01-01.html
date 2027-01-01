@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HT project digest — 01 Jan 2027</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}h3{font-size:17px;margin:1.1em 0 .2em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>HT project digest — 01 Jan 2027</h1>
+<p>What touches the HT stack today: Binance futures and Bybit spot copy trading, the WordPress and PHP dashboards, the Flutter max-journal app, and UAE rules for your clients.</p>
+<h3>1. <span class="cat">Platform</span> PHP 8.2 support ended yesterday</h3>
+<p>PHP 8.2 stopped getting official patches on 31 December 2026. Flaws found in it from now on get no fix. The latest releases are 8.6.1, 8.5.14, 8.4.29, 8.3.38 and 8.2.37, all from 17 December. Source: <a href="https://10cero.es/en/news/wordpress-plugin-php-vulnerabilities-27-december-2026">10.Cero, 27 Dec</a>.</p>
+<p><em>For HT: any dashboard still on 8.2 is now unpatched. Move it to 8.3 or 8.4 and test the strategy pages before the next client demo.</em></p>
+<h3>2. <span class="cat">Platform</span> Flutter shuts the branch for its February release on 5 January</h3>
+<p>The newest stable Flutter is 3.50.4 with Dart 3.14.4, released on 21 December. The branch cutoff for the February 2027 stable is 5 January, with the release expected around 10 February. Source: <a href="https://ecorpit.com/flutter-release-schedule-2027-latest-version-upgrade-plan">Ecorpit, 30 Dec</a>.</p>
+<p><em>For HT: if max-journal needs a fix in the February build, it has to land before the 5 January cutoff.</em></p>
+<h3>3. <span class="cat">Security</span> WooCommerce plugin fixes four flaws, one rated 8.5</h3>
+<p>WC Shop Sync 4.8.0, released on 31 December, fixes four Patchstack advisories. The worst, CVE-2026-152486, scores 8.5 and needs Contributor access; two access-control flaws need no account and score 5.3. Source: <a href="https://wpwatch.org/2026/12/31/wc-shop-sync-4-8-0-security-update">WPWatch, 31 Dec</a>.</p>
+<p><em>For HT: only matters if a dashboard site runs this plugin. Check the plugin list before the next WordPress core update.</em></p>
+<h3>4. <span class="cat">Security</span> WooCommerce core has a security release for older lines</h3>
+<p>WooCommerce 11.3.2 and patched releases for every line from 9.8 fix an issue that could let an attacker reach store data or change a store. The advisory gives no CVE or score. Source: <a href="https://valtry.co.uk/news/woocommerce-11-3-2-security-update-9-8-7-11-3-1">Valtry, 1 Jan</a>.</p>
+<h3>5. <span class="cat">API</span> Binance USDⓈ-M Futures: no change over the holiday</h3>
+<p>The last entry in the futures change log is from 23 October 2026, when the maximum <code>callbackRate</code> for trailing-stop orders rose from 10 to 20 on <code>POST /fapi/v1/algoOrder</code>. Nothing new on 31 December. Source: <a href="https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/change-log">Binance Developer Docs, read 1 Jan</a>.</p>
+<p><em>For HT: no API work needed today.</em></p>
+<h3>6. <span class="cat">Regulation</span> The UAE federal markets law grace period ended at the turn of the year</h3>
+<p>Federal Decree-Law 33 of 2025 gave every firm it covers, crypto businesses included, one year to adjust status. That year ended on 1 January with no extension published. Trading virtual assets without a licence or approval can bring at least a year in prison and a fine from AED 50,000 to AED 250 million. Source: <a href="https://bitcoin.ae/news/uae-federal-law-year-for-crypto-firms-to-comply-ends">Bitcoin.ae, 27 Dec</a>.</p>
+<p><em>For HT: UAE clients running copy-trading or signal services sit under this law. Worth one line in the compliance note.</em></p>
+<h2 class="plain">Notes</h2>
+<p class="note">Bybit V5 API and announcements: no change found for 31 December. WordPress core is still 7.2 from 8 December with no new security release. Patchstack, Wordfence, DFSA and VARA published nothing new for the holiday.</p>
+<h2 class="plain">What to watch next</h2>
+<p class="note">The 5 January Flutter cutoff, and whether Bybit posts a V5 API change in the first working week of 2027.</p>
+</body></html>
