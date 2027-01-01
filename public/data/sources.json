@@ -1,5 +1,5 @@
 {
- "stamp": "2026-12-31T15:27:13.324Z",
+ "stamp": "2027-01-01T05:05:57.723Z",
  "check": {
   "dates": [
    "2026-12-22"
@@ -19,13 +19,13 @@
   "to": "2026-12-22T10:57:29.515Z"
  },
  "summary": {
-  "sources": 1573,
-  "items": 11518,
+  "sources": 1575,
+  "items": 11524,
   "checked": 316,
   "ok": 261,
   "blocked": 48,
   "broken": 7,
-  "unchecked": 1257
+  "unchecked": 1259
  },
  "sources": [
   {
@@ -48,8 +48,8 @@
   },
   {
    "host": "github.com",
-   "items": 1063,
-   "days": 317,
+   "items": 1065,
+   "days": 318,
    "topics": [
     "ai",
     "models",
@@ -62,7 +62,7 @@
     "review",
     "monthly"
    ],
-   "last": "2026-12-31",
+   "last": "2027-01-01",
    "checked": 101,
    "ok": 101,
    "broken": 0,
@@ -214,13 +214,14 @@
   },
   {
    "host": "cryptoslate.com",
-   "items": 249,
-   "days": 32,
+   "items": 250,
+   "days": 33,
    "topics": [
+    "ai",
     "crypto",
     "review"
    ],
-   "last": "2026-12-26",
+   "last": "2027-01-01",
    "checked": 2,
    "ok": 0,
    "broken": 0,
@@ -1091,6 +1092,22 @@
    "health": "blocked"
   },
   {
+   "host": "news.ycombinator.com",
+   "items": 26,
+   "days": 5,
+   "topics": [
+    "ai",
+    "launches"
+   ],
+   "last": "2027-01-01",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "x.com",
    "items": 26,
    "days": 22,
@@ -1162,21 +1179,6 @@
    "blocked": 0,
    "checkedAt": "2026-12-22T10:57:29.515Z",
    "health": "ok"
-  },
-  {
-   "host": "news.ycombinator.com",
-   "items": 25,
-   "days": 4,
-   "topics": [
-    "launches"
-   ],
-   "last": "2026-07-25",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
   },
   {
    "host": "papers.ssrn.com",
@@ -3696,6 +3698,21 @@
    "health": "ok"
   },
   {
+   "host": "reddit.com",
+   "items": 4,
+   "days": 3,
+   "topics": [
+    "ai"
+   ],
+   "last": "2027-01-01",
+   "checked": 10,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 10,
+   "checkedAt": "2026-12-21T13:32:35.224Z",
+   "health": "blocked"
+  },
+  {
    "host": "s206.q4cdn.com",
    "items": 4,
    "days": 2,
@@ -4844,21 +4861,6 @@
    "health": "ok"
   },
   {
-   "host": "reddit.com",
-   "items": 3,
-   "days": 2,
-   "topics": [
-    "ai"
-   ],
-   "last": "2026-12-31",
-   "checked": 10,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 10,
-   "checkedAt": "2026-12-21T13:32:35.224Z",
-   "health": "blocked"
-  },
-  {
    "host": "research.google",
    "items": 3,
    "days": 2,
@@ -5147,6 +5149,36 @@
     "crypto"
    ],
    "last": "2026-12-29",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "aftergradient.com",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "ai"
+   ],
+   "last": "2027-01-01",
+   "checked": 1,
+   "ok": 1,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "2026-12-22T09:00:23.383Z",
+   "health": "ok"
+  },
+  {
+   "host": "agentgid.com",
+   "items": 2,
+   "days": 2,
+   "topics": [
+    "ai"
+   ],
+   "last": "2027-01-01",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -10585,21 +10617,6 @@
    "health": "ok"
   },
   {
-   "host": "aftergradient.com",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "ai"
-   ],
-   "last": "2026-12-04",
-   "checked": 1,
-   "ok": 1,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "2026-12-22T09:00:23.383Z",
-   "health": "ok"
-  },
-  {
    "host": "aftermath.site",
    "items": 1,
    "days": 1,
@@ -10682,21 +10699,6 @@
     "models"
    ],
    "last": "2026-05-13",
-   "checked": 0,
-   "ok": 0,
-   "broken": 0,
-   "blocked": 0,
-   "checkedAt": "",
-   "health": "unchecked"
-  },
-  {
-   "host": "agentgid.com",
-   "items": 1,
-   "days": 1,
-   "topics": [
-    "ai"
-   ],
-   "last": "2026-12-26",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -13180,6 +13182,21 @@
    "health": "unchecked"
   },
   {
+   "host": "clauday.com",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "ai"
+   ],
+   "last": "2027-01-01",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
    "host": "claude.ai",
    "items": 1,
    "days": 1,
@@ -14732,6 +14749,21 @@
     "launches"
    ],
    "last": "2026-06-27",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "editors.dev",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "ai"
+   ],
+   "last": "2027-01-01",
    "checked": 0,
    "ok": 0,
    "broken": 0,

@@ -5,8 +5,62 @@
   <link href="https://digest-reader.freebuff.site/feed.xml" rel="self"/>
   <link href="https://digest-reader.freebuff.site/"/>
   <id>https://digest-reader.freebuff.site/</id>
-  <updated>2026-12-31T08:00:00Z</updated>
+  <updated>2027-01-01T08:00:00Z</updated>
   <generator>tools/build-data.mjs</generator>
+  <entry>
+    <title>Codex in the desktop app sent local Git diffs to OpenAI with analytics off</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=0</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Security"/>
+    <summary>OpenAI confirmed that a bug it shipped in June made the Codex view of the ChatGPT desktop app upload the project&apos;s Git diff after a turn, on a code path that did not check the analytics setting. Testers saw uncommitted edits and untracked files leave the machine, up to 1 MiB per turn, even when the user only typed &quot;hi&quot;. The standalone Codex CLI, API-key mode and Enterprise accounts with zero data retention were not affected. OpenAI turned the feature off, says the data went unused, and put delet</summary>
+  </entry>
+  <entry>
+    <title>cursor/plugins is the top repo on GitHub, and its review gate is automated</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=1</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Dev tools"/>
+    <summary>The plugin marketplace took about 2,631 stars in a day and sits near 32,500. Its list holds 618 plugins, and about 590 README rows point into a thirdparty folder. The interesting part is the auto-merge rule: a workflow merges a plugin pull request with no human when it only adds one folder, holds a manifest and an mcp.json, ships no skills, hooks or commands, and every MCP server is a fixed https URL that passed one read-only call. Everything else waits for a person. Source: Clauday, 31 Dec; git</summary>
+  </entry>
+  <entry>
+    <title>GitHub Copilot CLI fixes Gemini with MCP tools in its 31 December preview</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=2</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Releases"/>
+    <summary>Release 1.0.130-20 stops Gemini from rejecting prompts when an enabled MCP tool describes recursive map values, with Azure DevOps work-item tools named as the example. It also stops /context and the footer from overstating context use for deferred MCP tools, blocks repeated image rejection errors, and stops 400 errors in resumed sessions that mixed model providers. Source: GitHub, 31 Dec.</summary>
+  </entry>
+  <entry>
+    <title>OpenDesign MCP gives agents 200,000 UI components to search first</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=3</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Workflows"/>
+    <summary>The MIT server from a Show HN post indexes about 200,000 web components and 12,000 Swift packages and works in Claude Code, Codex and Cursor. Its author said they had told Claude Code 187 times since May not to build things from scratch. Three tools search components, compare candidates on one page, and match parts of a page to one style. The index ships with the package, so search runs offline. It sends anonymous usage events unless you set DONOTTRACK=1. Source: Aftergradient, 31 Dec; Hacker Ne</summary>
+  </entry>
+  <entry>
+    <title>Claude Code merged 3.6 million pull requests in December</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=4</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Dev tools"/>
+    <summary>AgentGid counted merged pull requests from branches the agent opened itself on public GitHub. Claude Code took 3.6M in December 2026, 77% of the seven agents counted. OpenAI Codex had 781K, Cursor and Grok Build 225K, Devin 32K, GitHub Copilot 24K and OpenCode 2,921. Private company code is not in the count. Source: AgentGid, 1 Jan.</summary>
+  </entry>
+  <entry>
+    <title>Reddit: three small setups for people who run terminal agents</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=5</id>
+    <updated>2027-01-01T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Workflows"/>
+    <summary>A thread on r/vibecodingbuddies collects fixes: to work across two repos in Codex, add the second path under writableroots in the sandboxworkspacewrite section of ~/.codex/config.toml instead of nesting the repos, which breaks git diff and .gitignore. It also suggests a Tailscale web UI saved as a phone app to watch sessions, and sops or git-crypt for any secret kept in a repo. Source: Reddit, 31 Dec.</summary>
+  </entry>
   <entry>
     <title>Codex CLI publishes ten alpha builds in one day</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ai&amp;i=0"/>
@@ -492,59 +546,5 @@
     <category term="ht"/>
     <category term="Breaking change"/>
     <summary>php.net lists security support for PHP 8.2 until 31 Dec 2026, so the branch gets no security fixes from 1 January. Active support for PHP 8.4 also ends today; 8.4 keeps security fixes until 31 Dec 2028. PHP 8.5 and 8.6 stay in active support. Source: php.net, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>UAE crypto platforms must collect tax self-certification from new users from 1 January</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ht&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ht&amp;i=3</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Regulation"/>
-    <summary>Under the Crypto-Asset Reporting Framework, a UAE platform cannot onboard a new user from 1 Jan 2027 without a tax self-certification and a taxpayer identification number where required. Existing users have until 31 Dec 2027 to give the same certification. The first CARF report, for 2027 activity, is due 30 Jun 2028. Source: bsc.news, 30 Dec.</summary>
-  </entry>
-  <entry>
-    <title>The FTA credit deadline is today, and e-invoicing starts tomorrow for large businesses</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ht&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ht&amp;i=4</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Regulation"/>
-    <summary>Businesses whose five-year period expires during 2026 must claim older VAT and excise credit balances from the FTA by 31 Dec 2026. From 1 Jan 2027, businesses with revenue of Dh50 million or more must use the e-invoicing system, and limits apply to VAT recovery where the consideration is paid in cash. Source: Gulf Bulletin, 26 Dec, on FTA rules.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic removes the Umber Finch data collection from Claude Desktop</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ai&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ai&amp;i=0</id>
-    <updated>2026-12-30T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Dev tools"/>
-    <summary>Anthropic ended a fraud-prevention test that collected device data from some Claude Desktop users. It was the second time in six months that Anthropic removed data-collection code after an outside researcher found it, and some users said they would switch. Source: CNBC, 30 Dec; Decrypt, 29 Dec. Why it matters: any agent tool that runs with your file access can ship code you did not ask for, so read the release notes after every update.</summary>
-  </entry>
-  <entry>
-    <title>Microsoft&apos;s AI chief wants a ban on agents that pay for themselves</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ai&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ai&amp;i=1</id>
-    <updated>2026-12-30T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Dev tools"/>
-    <summary>Mustafa Suleyman said AI agents that earn income and pay for their own computing should be &quot;banned outright&quot;. He expects such agents to be able to run whole companies in 2027. Source: Cointelegraph, 30 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Codex CLI keeps shipping alpha builds through the holidays</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ai&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ai&amp;i=2</id>
-    <updated>2026-12-30T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Releases"/>
-    <summary>OpenAI published Codex CLI 0.181.0-alpha.34 on 28 December, the latest in a run of alpha releases that started on 24 December. No stable build has shipped since. Source: GitHub, 28 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Trapman builds a honeypot maze for attacking agents</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ai&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-30&amp;topic=ai&amp;i=3</id>
-    <updated>2026-12-30T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Dev tools"/>
-    <summary>Trapman is a new open-source project that lays out an endless honeypot maze for AI attack agents like ARTEX, so their steps can be studied instead of hitting real systems. Source: GitHub, 29 Dec.</summary>
   </entry>
 </feed>

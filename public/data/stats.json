@@ -1,21 +1,21 @@
 {
- "stamp": "2026-12-31T15:27:13.324Z",
- "generated": "2026-12-31",
+ "stamp": "2027-01-01T05:05:57.723Z",
+ "generated": "2027-01-01",
  "site": "https://digest-reader.freebuff.site",
  "days": {
-  "count": 365,
+  "count": 366,
   "first": "2026-01-01",
-  "last": "2026-12-31",
-  "daily": 365
+  "last": "2027-01-01",
+  "daily": 366
  },
- "files": 3390,
- "items": 11518,
- "digests": 3390,
+ "files": 3391,
+ "items": 11524,
+ "digests": 3391,
  "sections": 30,
  "categories": [
   {
    "name": "Releases",
-   "count": 1542
+   "count": 1543
   },
   {
    "name": "Business",
@@ -31,7 +31,7 @@
   },
   {
    "name": "Dev tools",
-   "count": 474
+   "count": 476
   },
   {
    "name": "Institutional",
@@ -79,7 +79,7 @@
   },
   {
    "name": "Security",
-   "count": 168
+   "count": 169
   },
   {
    "name": "AI",
@@ -167,7 +167,7 @@
   },
   {
    "name": "Game changer",
-   "count": 32
+   "count": 33
   },
   {
    "name": "Funds",
@@ -218,6 +218,10 @@
    "count": 3
   },
   {
+   "name": "Workflows",
+   "count": 2
+  },
+  {
    "name": "Watch",
    "count": 1
   }
@@ -230,11 +234,11 @@
    "weekly": false,
    "monthly": false,
    "yearly": false,
-   "days": 331,
-   "items": 1130,
+   "days": 332,
+   "items": 1136,
    "first": "2026-01-05",
-   "last": "2026-12-31",
-   "md": 331
+   "last": "2027-01-01",
+   "md": 332
   },
   {
    "id": "models",
@@ -2218,6 +2222,11 @@
    "date": "2026-12-31",
    "topics": 9,
    "items": 56
+  },
+  {
+   "date": "2027-01-01",
+   "topics": 1,
+   "items": 6
   }
  ],
  "feed": {

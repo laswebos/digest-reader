@@ -1,15 +1,15 @@
 {
- "stamp": "2026-12-31T15:27:13.324Z",
- "today": "2026-12-31",
+ "stamp": "2027-01-01T05:05:57.723Z",
+ "today": "2027-01-01",
  "topics": [
   {
    "id": "ai",
    "label": "AI coding",
    "file": "/data/threads/ai.json",
    "counts": {
-    "ongoing": 8,
+    "ongoing": 7,
     "seen": 179,
-    "dormant": 19,
+    "dormant": 20,
     "total": 206
    }
   },
@@ -18,9 +18,9 @@
    "label": "AI models and offers",
    "file": "/data/threads/models.json",
    "counts": {
-    "ongoing": 14,
+    "ongoing": 12,
     "seen": 185,
-    "dormant": 19,
+    "dormant": 21,
     "total": 218
    }
   },
@@ -29,9 +29,9 @@
    "label": "Tech",
    "file": "/data/threads/tech.json",
    "counts": {
-    "ongoing": 7,
+    "ongoing": 6,
     "seen": 264,
-    "dormant": 25,
+    "dormant": 26,
     "total": 296
    }
   },
@@ -40,9 +40,9 @@
    "label": "Finance",
    "file": "/data/threads/finance.json",
    "counts": {
-    "ongoing": 14,
+    "ongoing": 13,
     "seen": 221,
-    "dormant": 30,
+    "dormant": 31,
     "total": 265
    }
   },
@@ -51,9 +51,9 @@
    "label": "Investments",
    "file": "/data/threads/investments.json",
    "counts": {
-    "ongoing": 11,
+    "ongoing": 10,
     "seen": 169,
-    "dormant": 9,
+    "dormant": 10,
     "total": 189
    }
   },
@@ -62,9 +62,9 @@
    "label": "Crypto",
    "file": "/data/threads/crypto.json",
    "counts": {
-    "ongoing": 14,
+    "ongoing": 13,
     "seen": 311,
-    "dormant": 19,
+    "dormant": 20,
     "total": 344
    }
   },
@@ -103,9 +103,9 @@
   }
  ],
  "totals": {
-  "ongoing": 86,
+  "ongoing": 79,
   "seen": 1713,
-  "dormant": 161,
+  "dormant": 168,
   "total": 1960
  }
 }
