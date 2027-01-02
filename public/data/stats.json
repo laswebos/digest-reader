@@ -1,5 +1,5 @@
 {
- "stamp": "2027-01-02T06:22:35.555Z",
+ "stamp": "2027-01-02T07:40:43.330Z",
  "generated": "2027-01-02",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,9 +8,9 @@
   "last": "2027-01-02",
   "daily": 367
  },
- "files": 3407,
- "items": 11660,
- "digests": 3407,
+ "files": 3408,
+ "items": 11671,
+ "digests": 3408,
  "sections": 36,
  "categories": [
   {
@@ -513,11 +513,11 @@
    "weekly": false,
    "monthly": true,
    "yearly": false,
-   "days": 2,
-   "items": 21,
+   "days": 3,
+   "items": 32,
    "first": "2026-02-01",
-   "last": "2026-03-01",
-   "md": 2
+   "last": "2026-04-01",
+   "md": 3
   },
   {
    "id": "yearly",
@@ -986,8 +986,8 @@
   },
   {
    "date": "2026-04-01",
-   "topics": 9,
-   "items": 22
+   "topics": 10,
+   "items": 33
   },
   {
    "date": "2026-04-02",
