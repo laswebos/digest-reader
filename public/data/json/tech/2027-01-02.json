@@ -1,0 +1,79 @@
+{
+ "topic": "tech",
+ "date": "2027-01-02",
+ "title": "Tech news digest — 02 Jan 2027",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2027-01-02&topic=tech",
+ "source": "/data/tech/2027-01-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "China publishes a draft AI law and opens comment",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "China's legislature put out a draft Artificial Intelligence Law on 31 December and opened public comment until 29 January. It has 6 chapters and 81 articles. It would give Beijing power to shut down AI systems, and it treats \"critical AI\" as systems the government controls. Fines for agent providers can reach RMB 10 million. Sources: [The Guardian via Techmeme, 1 Jan](https://theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact); [Associated Press via Techmeme, 1 Jan](https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77)."
+  },
+  {
+   "idx": 1,
+   "title": "Anthropic sent chat titles and location data to a fraud vendor for two years",
+   "section": "",
+   "cat": "Privacy",
+   "cats": [
+    "Privacy"
+   ],
+   "text": "Anthropic says it \"unintentionally\" sent Claude chat, project and artifact titles to Sift, a fraud-prevention service, from June 2024 to December 2026. Some mobile location data went too. It hit all plans, and parts of Claude Code on desktop. Source: [The Verge, 1 Jan](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift)."
+  },
+  {
+   "idx": 2,
+   "title": "Google raises Pixel 11 prices by up to $350",
+   "section": "",
+   "cat": "Hardware",
+   "cats": [
+    "Hardware"
+   ],
+   "text": "The base Pixel 11 Pro now costs $1,199 instead of $1,099. Google blames the global memory shortage that has pushed RAM and storage prices up. Source: [The Verge, 1 Jan](http://www.theverge.com/tech/1063999/google-pixel-11-price-hike)."
+  },
+  {
+   "idx": 3,
+   "title": "The US chip export law took effect without a signature",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The Export Controls Modernization Act became law on 1 January without President Trump's signature. It raises civil fines to $1.2 million per violation, doubles the time limit to 10 years, and gives the Commerce Department 60 days to write rules on remote cloud access to restricted chips. Sources: [Vokwire, 2 Jan](https://vokwire.com/en); [China Daily, 1 Jan](http://www.chinadaily.com.cn/a/202701/02/WS6b383065e4b03ebf851a5969.html)."
+  },
+  {
+   "idx": 4,
+   "title": "Plaud says a hacker reached customers' recordings",
+   "section": "",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Plaud, which makes AI note takers, says an unauthorised actor accessed some customers' recordings, transcriptions and AI summaries. The company found the breach on 15 December and does not say how many people were affected. Sources: [The Verge, 1 Jan](https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder); [Engadget via Techmeme, 1 Jan](https://engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/)."
+  },
+  {
+   "idx": 5,
+   "title": "US startups raised a record $618.5 billion in 2026",
+   "section": "",
+   "cat": "Funding",
+   "cats": [
+    "Funding"
+   ],
+   "text": "PitchBook puts the total at nearly double the 2025 figure, with more than 40% of it in the first quarter. AI startups took about 80% of the money. Source: [GeekWire via Techmeme, 1 Jan](https://geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/)."
+  },
+  {
+   "idx": 6,
+   "title": "New York's AI safety law is in force",
+   "section": "",
+   "cat": "Policy",
+   "cats": [
+    "Policy"
+   ],
+   "text": "The RAISE Act took effect on 1 January. Large frontier developers must register and report critical safety incidents within 72 hours, with notice within 24 hours when there is an imminent risk of death or serious injury. Six companies are registered: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence. Sources: [Lunluo, 2 Jan](https://lunluo.com/brief/2027-01-02); [Said the Bot, 2 Jan](https://saidthebot.com/brief/2027-01-02)."
+  }
+ ]
+}

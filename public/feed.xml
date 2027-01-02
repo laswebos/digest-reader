@@ -71,6 +71,177 @@
     <summary>An investigation found that Codex CLI and Claude Code send fixed identifiers with prompt requests when usage telemetry is disabled. That lets requests be linked to one install. Source: Claude Code Daily Briefing, 1 Jan. Why it matters: turning telemetry off does not make the traffic anonymous.</summary>
   </entry>
   <entry>
+    <title>1. Ending soon &gt; OpenAI Skydive: one free hour a week, ends today at 22:00 Dubai</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=0</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Trial"/>
+    <summary>ChatGPT Plus users outside the EEA, the UK and Switzerland, and Business Standard seats, can try the Skydive desktop agent for up to 60 minutes a week at Default speed. Nothing to claim: it turns on by itself. The free window closes on 2 January at 10:00 PT, which is 22:00 in Dubai. The minutes share your plan&apos;s limits with ChatGPT Work and Codex. Source: OpenAI Help Center.</summary>
+  </entry>
+  <entry>
+    <title>1. Ending soon &gt; Hyperset December Build Pass: free access and 100 credits</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=1</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Offer"/>
+    <summary>Hyperset is free with 100 hosted inference credits, once per account, with no card and no automatic paid plan. It ends on 3 January at 23:59 UTC, which is 4 January at 03:59 in Dubai. Bring your own model keys is allowed. Some trackers list 9 January; the maker&apos;s own page says 3 January. Source: Hyperset.</summary>
+  </entry>
+  <entry>
+    <title>2. New models and updates &gt; River-1-Base arrives on Vercel AI Gateway</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=2</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="New model"/>
+    <summary>River AI&apos;s open-weight base model is now on AI Gateway: 2.66 trillion total parameters, 52.8 billion active per token, and a native 1 million token context. It is a pretrained base model, so it continues text and does not follow instructions: no tool calls, no image input, no reasoning mode. Source: Vercel changelog, 1 Jan.</summary>
+  </entry>
+  <entry>
+    <title>2. New models and updates &gt; Kimi K3.2 Flash API is open, with a very cheap cache</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=3</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="New model"/>
+    <summary>Moonshot&apos;s first Flash model is on the API at $0.30 per million input tokens, $1.20 per million output tokens and $0.006 per million cached input tokens. It has a 1 million token context and takes images and video. Sources: Kimi API docs; TechNode, 29 Dec.</summary>
+  </entry>
+  <entry>
+    <title>2. New models and updates &gt; Arcee opens two Neo models</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=4</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Open weights"/>
+    <summary>Arcee published Neo-Flash-Base and Neo-Lite-Base on 1 January, the first two models of its second Neo family. Neo-Flash-Base is a 426 billion parameter model that activates 7.04 billion per pass, has a 512K context window and an OpenMDW-1.1 licence. Source: IA Decider, 2 Jan.</summary>
+  </entry>
+  <entry>
+    <title>3. Free models and free tiers &gt; Fireworks gives cached input away on Kimi K3.2 Flash Flex</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=5</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Free tier"/>
+    <summary>Cached input tokens on Kimi K3.2 Flash in the Flex tier cost $0.00 per million from 31 December to 31 January, then return to $0.003. Uncached input stays at $0.15 and output at $0.60 per million. The offer covers Flex only, not Standard or Spot. Source: Fireworks changelog.</summary>
+  </entry>
+  <entry>
+    <title>4. Credits, trials, student and startup programs &gt; Sakana Code gives $10 of credits</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=6</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Credits"/>
+    <summary>A Sakana AI account gets $10 of credits for a limited time. They work with the Sakana Code agent or the API. No card is needed. Source: Sakana console.</summary>
+  </entry>
+  <entry>
+    <title>4. Credits, trials, student and startup programs &gt; NexCloud research grant for ICML 2027 authors</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=7"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=7</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Research grant"/>
+    <summary>Approved ICML 2027 authors in the United States get $5,000 of NexCloud training credits. The deadline is 22 January 2027. Source: Physion Labs.</summary>
+  </entry>
+  <entry>
+    <title>5. Discounts and price comparisons &gt; River-1-Base is half price until 8 January</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=8"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=8</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Discount"/>
+    <summary>Vercel lists River-1-Base at 50% off through 8 January 2027 on AI Gateway, with no platform fee and no markup. Source: Vercel changelog, 1 Jan.</summary>
+  </entry>
+  <entry>
+    <title>5. Discounts and price comparisons &gt; Cached input is 98% cheaper than new input on Kimi K3.2 Flash</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=9"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=9</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Price"/>
+    <summary>At $0.006 against $0.30 per million input tokens, cache reads cost about 2% of fresh input. Cache writes cost $0.30 for a 5 minute cache and $0.60 for an hour. Source: Kimi pricing.</summary>
+  </entry>
+  <entry>
+    <title>5. Discounts and price comparisons &gt; Gemini 3.6 Flash doubled in price at several gateways</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=10"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=10</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Price rise"/>
+    <summary>A price tracker reports the price for Gemini 3.6 Flash rose on 1 January from $0.75 to $1.50 per million input tokens and from $3.75 to $7.50 per million output tokens at Concentrate, Eden AI, Kilo, LLM Gateway, Venice and Vercel AI Gateway. This is tracker data: check your own provider&apos;s page before you budget. Source: Sovyron, 1 Jan.</summary>
+  </entry>
+  <entry>
+    <title>6. Open and uncensored models, third-party gateways &gt; Two open releases this week</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=11"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=models&amp;i=11</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="models"/>
+    <category term="Open weights"/>
+    <summary>River-1-Base has open weights on Hugging Face and is a base checkpoint only: it does not follow instructions and stops at 16 output tokens unless you set a maximum. Arcee Neo-Flash-Base and Neo-Lite-Base are open under the OpenMDW-1.1 licence. Sources: Vercel, 1 Jan; IA Decider, 2 Jan. Caution: open weights and third-party gateways may host the same model name with different weights, limits or logging. A gateway can also change a model&apos;s price or remove it without notice. Run a test prompt befor</summary>
+  </entry>
+  <entry>
+    <title>China publishes a draft AI law and opens comment</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=tech&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=tech&amp;i=0</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Policy"/>
+    <summary>China&apos;s legislature put out a draft Artificial Intelligence Law on 31 December and opened public comment until 29 January. It has 6 chapters and 81 articles. It would give Beijing power to shut down AI systems, and it treats &quot;critical AI&quot; as systems the government controls. Fines for agent providers can reach RMB 10 million. Sources: The Guardian via Techmeme, 1 Jan; Associated Press via Techmeme, 1 Jan.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic sent chat titles and location data to a fraud vendor for two years</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=tech&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=tech&amp;i=1</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Privacy"/>
+    <summary>Anthropic says it &quot;unintentionally&quot; sent Claude chat, project and artifact titles to Sift, a fraud-prevention service, from June 2024 to December 2026. Some mobile location data went too. It hit all plans, and parts of Claude Code on desktop. Source: The Verge, 1 Jan.</summary>
+  </entry>
+  <entry>
+    <title>Google raises Pixel 11 prices by up to $350</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=tech&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=tech&amp;i=2</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Hardware"/>
+    <summary>The base Pixel 11 Pro now costs $1,199 instead of $1,099. Google blames the global memory shortage that has pushed RAM and storage prices up. Source: The Verge, 1 Jan.</summary>
+  </entry>
+  <entry>
+    <title>The US chip export law took effect without a signature</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=tech&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=tech&amp;i=3</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Policy"/>
+    <summary>The Export Controls Modernization Act became law on 1 January without President Trump&apos;s signature. It raises civil fines to $1.2 million per violation, doubles the time limit to 10 years, and gives the Commerce Department 60 days to write rules on remote cloud access to restricted chips. Sources: Vokwire, 2 Jan; China Daily, 1 Jan.</summary>
+  </entry>
+  <entry>
+    <title>Plaud says a hacker reached customers&apos; recordings</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=tech&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=tech&amp;i=4</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Breach"/>
+    <summary>Plaud, which makes AI note takers, says an unauthorised actor accessed some customers&apos; recordings, transcriptions and AI summaries. The company found the breach on 15 December and does not say how many people were affected. Sources: The Verge, 1 Jan; Engadget via Techmeme, 1 Jan.</summary>
+  </entry>
+  <entry>
+    <title>US startups raised a record $618.5 billion in 2026</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=tech&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=tech&amp;i=5</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Funding"/>
+    <summary>PitchBook puts the total at nearly double the 2025 figure, with more than 40% of it in the first quarter. AI startups took about 80% of the money. Source: GeekWire via Techmeme, 1 Jan.</summary>
+  </entry>
+  <entry>
+    <title>New York&apos;s AI safety law is in force</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=tech&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=tech&amp;i=6</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="tech"/>
+    <category term="Policy"/>
+    <summary>The RAISE Act took effect on 1 January. Large frontier developers must register and report critical safety incidents within 72 hours, with notice within 24 hours when there is an imminent risk of death or serious injury. Six companies are registered: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence. Sources: Lunluo, 2 Jan; Said the Bot, 2 Jan.</summary>
+  </entry>
+  <entry>
     <title>Hedge funds &gt; Hedge funds head for their weakest year since 2022</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=0"/>
     <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=0</id>
@@ -233,6 +404,123 @@
     <summary>VARA granted 23 licences in 2026, including approvals in November and December during the market downturn. Source: Gulf News, 24 Dec.</summary>
   </entry>
   <entry>
+    <title>New Kiosk Satellite build for the Show 5</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=0</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Build"/>
+    <summary>Release 2026.12.8 for cronos came out on 30 December. It adds Bluetooth LE iBeacon broadcasting, offloaded BLE scan filtering and RPA offloading for the Bluetooth proxy. You install it from the Firmware entity in Home Assistant or from the Kiosk Satellite admin: EchoService downloads it, checks it, restarts into TWRP and installs it. Settings stay. The Show needs amonet 2 with TWRP 3.7.09-0. Source: jxlarrea releases, 30 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Do not use the newest LineageOS build with TECHO5</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=1</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Warning"/>
+    <summary>The newest cronos LineageOS build is v0.6 from 1 November, but TECHO5 supports only the 2026-09-04 build (v0.4). Its kernel is rebuilt from that build, and the Wi-Fi and Bluetooth drivers load only on the kernel they were built with. The installer checks the version and stops. Source: TECHO5 install guide.</summary>
+  </entry>
+  <entry>
+    <title>Keep the Show off Wi-Fi until it is unlocked</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=2</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Warning"/>
+    <summary>After a factory reset, Fire OS can update itself to a version the unlock does not support. Never write tee1, lk or the preloader, even from a backup, because the unlock lives there and writing them bricks the unit. Source: TECHO5 Show quick start.</summary>
+  </entry>
+  <entry>
+    <title>Echo Show 8 (athena) is still outside firebreak</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=3</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Unlock"/>
+    <summary>A request to add athena to firebreak opened on 31 December. The unlock and TWRP method for this Echo exists in the saiyaku-athena XDA thread, and the unit has a MediaTek MT8183 chip, but firebreak does not drive this unlock yet. Source: firebreak issue 345, 31 Dec.</summary>
+  </entry>
+  <entry>
+    <title>No new KeeneticOS build in the last days</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=4</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Firmware"/>
+    <summary>The newest build is 5.2.3 on the Preview channel from 23 December. The Main channel has 5.2.2 from 17 December for both KN-1011 and KN-3710. Nothing newer on 1 or 2 January. Sources: Keenetic KN-1011 main; KN-3710 preview.</summary>
+  </entry>
+  <entry>
+    <title>Kernel modules built for the old kernel do not load on 5.2.0</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=5</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Warning"/>
+    <summary>On 5.2.0 (5.02.C.0.0-2) the KN-1011 kernel moved to 4.9-ndm-6. Modules built for 4.9-ndm-5, such as the AWG Manager tunnel modules, are skipped and kernel tunnels do not start. The report says to use NativeWG on that firmware. Source: awg-manager issue 1380.</summary>
+  </entry>
+  <entry>
+    <title>Arc 5.0.22 closes kernel holes</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=6</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Loader"/>
+    <summary>Arc 5.0.22 came out on 30 December. It closes known holes in the IPv6, firewall and NFS server code of the DSM kernels, adds more DSM versions to choose from, including DSM 7.4.1 Update 2 for several models, and makes a restart right after a rebuild safe. Three holes, CVE-2026-43198, CVE-2026-72421 and CVE-2026-98549, sit in the fixed part of Synology&apos;s kernel, so the project recommends its custom kernel. Source: Arc changelog, 30 Dec.</summary>
+  </entry>
+  <entry>
+    <title>SmallTV Pro: own screen without flashing the firmware</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=7"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=7</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Mod"/>
+    <summary>A new project draws a 240 by 240 GIF on a computer and uploads it to the SmallTV Pro over HTTP. It shows a Claude Code session: model, effort level, context used, tokens and estimated cost. It needs no firmware change and works on stock firmware V3.3.76EN. Tested on Windows 11 with Python 3.12. Source: Koennig, 1 Jan.</summary>
+  </entry>
+  <entry>
+    <title>smalltv-mod adds the 8 MB Pro board</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=8"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=8</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Firmware"/>
+    <summary>smalltv-mod now supports the SmallTV Pro (ESP32, 8 MB), installs over the air from the stock web UI at /update, and adds a Bitcoin blockclock screen. Use the plain firmware.bin, not the factory image. Source: smalltv-mod.</summary>
+  </entry>
+  <entry>
+    <title>Root kit status for your Yandex stations</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=9"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=9</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Root"/>
+    <summary>A community kit lists Station Midi as working, Mini 2 with ADB and SSH working, and Max with ADB working; root on Max needs a separate exploit. Lite 1 works too. It does not list Max with Zigbee. Source: krevetkqqq/lite-kit.</summary>
+  </entry>
+  <entry>
+    <title>The Air already records sleep breathing quality, the app hides it</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=10"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=10</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="Fitbit"/>
+    <summary>A user found minute-by-minute sleep breathing quality scores in a Google Takeout export, with records starting on 12 December. The Google Health app does not show the metric for the Air yet. Google has said it is coming. Source: Android Authority, 28 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Air Relay 0.6.2 fixes the second buzz timing</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=11"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=11</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="App"/>
+    <summary>Release 0.6.2 from 30 December lets a second notification buzz after 8 seconds instead of 12 when the first tap succeeded and the Air confirmed a reset. Longer bursts keep the 12 second cooldown. Source: Air Relay release, 30 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Google Health API: paged dailyRollUp breaks old client code</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=12"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=hardware&amp;i=12</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="hardware"/>
+    <category term="API"/>
+    <summary>Google added pagination to dailyRollUp on 2 December, with pageSize, pageToken and nextPageToken. The default and maximum page is 14 points for heart rate, calories in heart-rate zone, active minutes and total calories, and 90 for other types. Clients that read the whole response in one call need to loop now. Source: Open Wearables, 31 Dec.</summary>
+  </entry>
+  <entry>
     <title>Codex in the desktop app sent local Git diffs to OpenAI with analytics off</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=0"/>
     <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=0</id>
@@ -258,293 +546,5 @@
     <category term="ai"/>
     <category term="Releases"/>
     <summary>Release 1.0.130-20 stops Gemini from rejecting prompts when an enabled MCP tool describes recursive map values, with Azure DevOps work-item tools named as the example. It also stops /context and the footer from overstating context use for deferred MCP tools, blocks repeated image rejection errors, and stops 400 errors in resumed sessions that mixed model providers. Source: GitHub, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>OpenDesign MCP gives agents 200,000 UI components to search first</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=3</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Workflows"/>
-    <summary>The MIT server from a Show HN post indexes about 200,000 web components and 12,000 Swift packages and works in Claude Code, Codex and Cursor. Its author said they had told Claude Code 187 times since May not to build things from scratch. Three tools search components, compare candidates on one page, and match parts of a page to one style. The index ships with the package, so search runs offline. It sends anonymous usage events unless you set DONOTTRACK=1. Source: Aftergradient, 31 Dec; Hacker Ne</summary>
-  </entry>
-  <entry>
-    <title>Claude Code merged 3.6 million pull requests in December</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=4</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Dev tools"/>
-    <summary>AgentGid counted merged pull requests from branches the agent opened itself on public GitHub. Claude Code took 3.6M in December 2026, 77% of the seven agents counted. OpenAI Codex had 781K, Cursor and Grok Build 225K, Devin 32K, GitHub Copilot 24K and OpenCode 2,921. Private company code is not in the count. Source: AgentGid, 1 Jan.</summary>
-  </entry>
-  <entry>
-    <title>Reddit: three small setups for people who run terminal agents</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=5</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Workflows"/>
-    <summary>A thread on r/vibecodingbuddies collects fixes: to work across two repos in Codex, add the second path under writableroots in the sandboxworkspacewrite section of ~/.codex/config.toml instead of nesting the repos, which breaks git diff and .gitignore. It also suggests a Tailscale web UI saved as a phone app to watch sessions, and sops or git-crypt for any secret kept in a repo. Source: Reddit, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>2. New models and updates &gt; River-1 Base: a 2.66 trillion parameter open-weight base model</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=0</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="New model"/>
-    <summary>River AI published a raw base model with a native 1M-token context. It is sparse, using 52.8B parameters per token, comes to 5.3 TB and ships under custom licence terms. It is a base model, so it needs tuning for chat or tools. Source: The Open Weights, 1 Jan.</summary>
-  </entry>
-  <entry>
-    <title>2. New models and updates &gt; Agnes 3.1 Flash: an Apache 2.0 coding model with 1M context</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=1</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="New model"/>
-    <summary>Agnes AI released a coding model under Apache 2.0 that reads text, images and video. Its maker reports it leads their own coding comparison, while its hallucination and banking-task scores are weaker. A larger Agnes 3.1 Pro with 198B parameters came the same day under a custom licence. Source: The Open Weights, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>2. New models and updates &gt; Qwen3.7-Text-Embedding keeps the old embedding price</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=2</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="New model"/>
-    <summary>Alibaba&apos;s new search embedding model is priced at $0.07 per 1M tokens, the same as the version it replaces. Source: CSuite roundup, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>3. Free models and free tiers &gt; Four services still give a free allowance without a card</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=3</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Free tier"/>
-    <summary>Freebuff is free and ad-supported with unlimited DeepSeek V4.1 Flash. Capy gives four models unlimited on its free plan. Volcengine Ark gives 50M free tokens a month, and ScaleDown gives unlimited free API use for December plus 50M starter tokens. Source: AiRoads, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>4. Credits, trials, student and startup programs &gt; Developer credit programs open for January</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=4</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Free tier"/>
-    <summary>Fireworks AI offers $50 in credits to developers who apply with a real project, AMD offers $100 of GPU credit, Modal gives up to $20,000 to eligible academics, and the DeepL API gives 1M characters once. Source: AI Credits, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>5. Discounts and price comparisons &gt; Qwen3 235B gets cheaper, Qwen4 35B doubles in price</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=5</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="Price cut"/>
-    <summary>On OpenRouter the Qwen3 235B A22B input price fell from $0.14 to $0.09 per 1M tokens, down 35.7%, and output from $0.80 to $0.55. Qwen4 35B A3B went the other way: input from $0.02 to $0.06, up 200%, and output from $0.15 to $0.36. Source: Overfeed, 30 Dec.</summary>
-  </entry>
-  <entry>
-    <title>6. Open and uncensored models, third-party gateways &gt; LLaDA3.0-Air-Preview opens under MIT</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=models&amp;i=6</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="models"/>
-    <category term="New model"/>
-    <summary>inclusionAI published weights for a 124B mixture-of-experts vision-language model that activates 5.5B parameters. It drafts and checks its own tokens, and the maker reports a 3.27 times faster decode than standard autoregressive generation. Source: Branolabs, 30 Dec. Caution: open and uncensored weights come with no safety tuning and often unclear licence terms. Third-party gateways and resellers can log your prompts and change models without notice. Read the licence and the host&apos;s policy before</summary>
-  </entry>
-  <entry>
-    <title>Xcel Energy signs a 20-year power deal for an unnamed hyperscaler</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=0</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Infrastructure"/>
-    <summary>The US utility told regulators it will invest about $8 billion and add about 4.4 GW of generation to serve one AI data centre for 20 years. The customer&apos;s name is not in the filing. Source: Reuters, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>China still makes very few of its own chipmaking machines</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=1</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Chips"/>
-    <summary>Corporate records show Chinese chipmakers rely heavily on foreign machinery and expertise. SemiAnalysis says China produced just five immersion DUV machines in 2026, the tools used for advanced logic. Source: Reuters, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Tesla shows Optimus Gen 3 robots playing football</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=2</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Robotics"/>
-    <summary>Tesla posted a video of its new humanoid playing a game of soccer. An engineer says the movement is autonomous with no remote control, though the robots still look jerky when they pick things up. Source: The Verge, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>The FAA takes an option for up to 10% of an air traffic AI startup</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=3</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Business"/>
-    <summary>The cashless deal gives the US regulator priority access to Air Space Intelligence&apos;s technology and an option it never has to use. It is the latest case of a government agency taking a stake in a company it works with. Source: TechCrunch, 31 Dec; CNBC, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Snapchat will limit teens to 90 minutes a day</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=4</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Safety"/>
-    <summary>The limit comes as part of a child safety settlement. It puts a hard daily cap on the app for teenage accounts. Source: The Verge, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>AI is producing mathematics that experts find strange</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=tech&amp;i=5</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="tech"/>
-    <category term="Research"/>
-    <summary>Researchers describe results from models that look like a new kind of math, with proofs that human mathematicians find hard to place in existing fields. Source: TechCrunch, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Wall Street ends 2026 with a fourth straight loss</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=0</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>The S&amp;P 500 fell 0.90% to 7,265.61 on 31 December, the Dow lost 0.88% to 49,520.78 and the Nasdaq Composite dropped 0.96% to 24,493.17. For the year the S&amp;P gained 6.14%, the Nasdaq 5.38% and the Dow 3.03%, the smallest annual gains since 2022. Source: Reuters via Yahoo Finance, 31 Dec; Capitalist Labs, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Oil jumps 7% on fears of new US strikes on Iran</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=1</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Commodities"/>
-    <summary>Brent for March settled at $90.33 a barrel, up 7.13%, and WTI at $80.87, up 5.91%. Brent gained 48% in 2026, its best year since 2021. Reports said President Trump met security advisers to discuss possible new strikes on Iran. Source: Capitalist Labs, 31 Dec; Journalarta, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; The 10-year yield closes the year above 5% for the first time since 2001</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=2</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Rates"/>
-    <summary>Treasury yields rose with oil. The 10-year added 14 basis points to 5.20% and the 2-year 15 points to 4.98%. The Fed raised rates in December, every official backed the move in the minutes, and officials expect at least another half point in 2027. Source: Globicus, 31 Dec; Bloomberg, 30 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Copper gains 10% as a 15% import tariff starts today</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=3</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Commodities"/>
-    <summary>Copper jumped about 10% after Trump imposed a 15% tariff on refined copper imports, effective 1 January. Copper miners rallied while airlines fell on fuel costs. Source: Journalarta, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Gold rose with the panic but had its worst year since 2013</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=4</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Commodities"/>
-    <summary>February gold settled at $3,596.70 an ounce, up 1.79% on the day. Spot gold still fell more than 16% in 2026, its worst year since 2013, as the dollar and yields climbed. Spot silver lost more than 40%, its worst year on record. Source: Investrade, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; Gulf stocks end 2026 split: Oman up 28%, Saudi down 6.8%</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=5</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Markets"/>
-    <summary>Saudi Arabia&apos;s TASI closed at 9,781.99, up 0.17% on the last session but down 6.76% for the year, its lowest year-end since 2020 and a second straight annual loss. Oman&apos;s MSX 30 led the region with 28.4%, Dubai finished about 15% higher, Abu Dhabi added 2.4%, and Qatar fell 3.3%. Source: Economy Worldwide, 31 Dec; The Edge, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; UAE borrowers should expect more rate rises in 2027</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=6</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Rates"/>
-    <summary>The Central Bank of the UAE Base Rate is 4.15% after two quarter-point rises, the last on 10 December. Fed minutes released on 30 December show all officials backed the December increase, which put the target range at 4% to 4.25%, and at least another half point is expected this year. Source: Behind Dubai, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; E-invoicing becomes compulsory today for larger UAE firms</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=7"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=7</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Tax"/>
-    <summary>UAE businesses with turnover of AED 50 million or more must use e-invoicing through accredited service providers from 1 January 2027. Firms that miss the change face fines. Source: TradeArabia, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; UAE central bank issues AML rules for hawala providers</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=8"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=finance&amp;i=8</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="finance"/>
-    <category term="Regulation"/>
-    <summary>The Central Bank of the UAE published fresh anti-money-laundering and counter-terrorism financing guidance for registered hawala providers and the licensed institutions that serve them. It took effect on 31 December and follows FATF standards. Source: Saudi Press, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Hedge funds &gt; Hedge funds drew about $124 billion in 2026, the most since 2007</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=0</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Fundraising"/>
-    <summary>HFR data cited by the Financial Times shows net investor flows of about $124 billion in the year to November, the largest annual amount since 2007. Firms above $5 billion, about 10% of the industry, took 92% of the inflow, their highest share since 2012. Millennium raised $22 billion and manages more than $96 billion. Source: HedgeCo, 30 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Hedge funds &gt; Multi-strategy funds took more than $90 billion of net money in 2026</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=1</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Allocations"/>
-    <summary>That is more than 60% of all net subscriptions across Citco-administered hedge funds. The largest funds captured 78% of net inflows for the year. The PivotalPath composite index rose 4.7% in the first 11 months, after its best first half since 2009 and losses in four of the five months from July to November. Source: Alternative Fund Insight, 30 Dec.</summary>
-  </entry>
-  <entry>
-    <title>CTAs &gt; Trend followers had their best year since 2022, then gave part of it back</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=2</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Performance"/>
-    <summary>The SG Trend Index, which tracks ten large trend-following managers, was up 15.8% at the end of September against 12.75% for the S&amp;P 500 with dividends. After Brent fell more than 13% in the first week of November, the index ended 18 December at 12.3%. DBMF, the largest managed-futures ETF, held about $5.67 billion on 28 December and charges 0.85%. Source: Wall Street Logic, 30 Dec.</summary>
-  </entry>
-  <entry>
-    <title>CTAs &gt; Managed futures was the top strategy of the first 11 months</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=3</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Performance"/>
-    <summary>PivotalPath put managed futures up 10.4% for January to November, against a 1.0% decline in 2025. Its two sub-strategy indices climbed from 33rd and 34th of 34 last year to second and fourth this year. Source: Alternative Fund Insight, 30 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Family offices &gt; Soros puts his $28 billion family office under his charity</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=4</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Structure"/>
-    <summary>George Soros plans to rename his family office Quantum Fund Management and move it directly under the Open Society Foundations in March. Alex Soros, 41, who chairs the foundation board, gets direct oversight; Dawn Fitzpatrick stays chief investment officer and George Soros remains chair. The firm manages $28 billion, and most of it already belongs to the foundations. Source: Reuters, 30 Dec; Trillionaire Daily, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Family offices &gt; Asian wealthy clients move into hedge funds and infrastructure for 2027</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=investments&amp;i=5</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="investments"/>
-    <category term="Allocations"/>
-    <summary>Julius Baer says clients&apos; hedge fund holdings are now 2.5 times their end-2024 level, and they treat hedge funds and private infrastructure as tools for resilience. UBS reported $17.9 billion of net new assets in its Asia-Pacific wealth business in the third quarter. Source: Asia First, 1 Jan.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Bitcoin ends New Year&apos;s Eve back under $50,000</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=crypto&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=crypto&amp;i=0</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Markets"/>
-    <summary>Bitcoin reached $51,657 on Coinbase early on 31 December, its best level since 4 December, then gave most of it back and closed the day at $49,382, down 1.23% on Binance spot. It trades near $49,370 today, down about 2.6% in 24 hours. Ether held better: $1,599, up 0.22% on the day. Total market value fell 3.5% to $1.82 trillion, and the Fear and Greed index reads 19, extreme fear. Source: Cointelegraph, 31 Dec; IndustryLink, 1 Jan.</summary>
   </entry>
 </feed>

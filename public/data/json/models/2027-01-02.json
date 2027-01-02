@@ -1,0 +1,129 @@
+{
+ "topic": "models",
+ "date": "2027-01-02",
+ "title": "AI models and offers digest — 02 Jan 2027",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2027-01-02&topic=models",
+ "source": "/data/models/2027-01-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "1. Ending soon > OpenAI Skydive: one free hour a week, ends today at 22:00 Dubai",
+   "section": "1. Ending soon",
+   "cat": "Trial",
+   "cats": [
+    "Trial"
+   ],
+   "text": "ChatGPT Plus users outside the EEA, the UK and Switzerland, and Business Standard seats, can try the Skydive desktop agent for up to 60 minutes a week at Default speed. Nothing to claim: it turns on by itself. The free window closes on 2 January at 10:00 PT, which is 22:00 in Dubai. The minutes share your plan's limits with ChatGPT Work and Codex. Source: [OpenAI Help Center](https://help.openai.com/resources/translation-view-redirect?articleId=20001753&redirectTo=/en/articles/20001753-skydive-holiday-promo)."
+  },
+  {
+   "idx": 1,
+   "title": "1. Ending soon > Hyperset December Build Pass: free access and 100 credits",
+   "section": "1. Ending soon",
+   "cat": "Offer",
+   "cats": [
+    "Offer"
+   ],
+   "text": "Hyperset is free with 100 hosted inference credits, once per account, with no card and no automatic paid plan. It ends on 3 January at 23:59 UTC, which is 4 January at 03:59 in Dubai. Bring your own model keys is allowed. Some trackers list 9 January; the maker's own page says 3 January. Source: [Hyperset](https://hypersetai.com/december)."
+  },
+  {
+   "idx": 2,
+   "title": "2. New models and updates > River-1-Base arrives on Vercel AI Gateway",
+   "section": "2. New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "River AI's open-weight base model is now on AI Gateway: 2.66 trillion total parameters, 52.8 billion active per token, and a native 1 million token context. It is a pretrained base model, so it continues text and does not follow instructions: no tool calls, no image input, no reasoning mode. Source: [Vercel changelog, 1 Jan](https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway)."
+  },
+  {
+   "idx": 3,
+   "title": "2. New models and updates > Kimi K3.2 Flash API is open, with a very cheap cache",
+   "section": "2. New models and updates",
+   "cat": "New model",
+   "cats": [
+    "New model"
+   ],
+   "text": "Moonshot's first Flash model is on the API at $0.30 per million input tokens, $1.20 per million output tokens and $0.006 per million cached input tokens. It has a 1 million token context and takes images and video. Sources: [Kimi API docs](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart); [TechNode, 29 Dec](https://technode.com/2026/12/29/moonshot-ai-opens-kimi-k3-2-flash-api-with-output-pricing-of-1-20-per-million-tokens)."
+  },
+  {
+   "idx": 4,
+   "title": "2. New models and updates > Arcee opens two Neo models",
+   "section": "2. New models and updates",
+   "cat": "Open weights",
+   "cats": [
+    "Open weights"
+   ],
+   "text": "Arcee published Neo-Flash-Base and Neo-Lite-Base on 1 January, the first two models of its second Neo family. Neo-Flash-Base is a 426 billion parameter model that activates 7.04 billion per pass, has a 512K context window and an OpenMDW-1.1 licence. Source: [IA Decider, 2 Jan](https://www.iadecider.com/ai-news/2027/01)."
+  },
+  {
+   "idx": 5,
+   "title": "3. Free models and free tiers > Fireworks gives cached input away on Kimi K3.2 Flash Flex",
+   "section": "3. Free models and free tiers",
+   "cat": "Free tier",
+   "cats": [
+    "Free tier"
+   ],
+   "text": "Cached input tokens on Kimi K3.2 Flash in the Flex tier cost $0.00 per million from 31 December to 31 January, then return to $0.003. Uncached input stays at $0.15 and output at $0.60 per million. The offer covers Flex only, not Standard or Spot. Source: [Fireworks changelog](https://docs.fireworks.ai/updates/changelog)."
+  },
+  {
+   "idx": 6,
+   "title": "4. Credits, trials, student and startup programs > Sakana Code gives $10 of credits",
+   "section": "4. Credits, trials, student and startup programs",
+   "cat": "Credits",
+   "cats": [
+    "Credits"
+   ],
+   "text": "A Sakana AI account gets $10 of credits for a limited time. They work with the Sakana Code agent or the API. No card is needed. Source: [Sakana console](https://console.sakana.ai/)."
+  },
+  {
+   "idx": 7,
+   "title": "4. Credits, trials, student and startup programs > NexCloud research grant for ICML 2027 authors",
+   "section": "4. Credits, trials, student and startup programs",
+   "cat": "Research grant",
+   "cats": [
+    "Research grant"
+   ],
+   "text": "Approved ICML 2027 authors in the United States get $5,000 of NexCloud training credits. The deadline is 22 January 2027. Source: [Physion Labs](https://physionlabs.ai/nexcloud/icml)."
+  },
+  {
+   "idx": 8,
+   "title": "5. Discounts and price comparisons > River-1-Base is half price until 8 January",
+   "section": "5. Discounts and price comparisons",
+   "cat": "Discount",
+   "cats": [
+    "Discount"
+   ],
+   "text": "Vercel lists River-1-Base at 50% off through 8 January 2027 on AI Gateway, with no platform fee and no markup. Source: [Vercel changelog, 1 Jan](https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway)."
+  },
+  {
+   "idx": 9,
+   "title": "5. Discounts and price comparisons > Cached input is 98% cheaper than new input on Kimi K3.2 Flash",
+   "section": "5. Discounts and price comparisons",
+   "cat": "Price",
+   "cats": [
+    "Price"
+   ],
+   "text": "At $0.006 against $0.30 per million input tokens, cache reads cost about 2% of fresh input. Cache writes cost $0.30 for a 5 minute cache and $0.60 for an hour. Source: [Kimi pricing](https://platform.kimi.ai/docs/pricing/chat)."
+  },
+  {
+   "idx": 10,
+   "title": "5. Discounts and price comparisons > Gemini 3.6 Flash doubled in price at several gateways",
+   "section": "5. Discounts and price comparisons",
+   "cat": "Price rise",
+   "cats": [
+    "Price rise"
+   ],
+   "text": "A price tracker reports the price for Gemini 3.6 Flash rose on 1 January from $0.75 to $1.50 per million input tokens and from $3.75 to $7.50 per million output tokens at Concentrate, Eden AI, Kilo, LLM Gateway, Venice and Vercel AI Gateway. This is tracker data: check your own provider's page before you budget. Source: [Sovyron, 1 Jan](https://sovyron.com/changes)."
+  },
+  {
+   "idx": 11,
+   "title": "6. Open and uncensored models, third-party gateways > Two open releases this week",
+   "section": "6. Open and uncensored models, third-party gateways",
+   "cat": "Open weights",
+   "cats": [
+    "Open weights"
+   ],
+   "text": "River-1-Base has open weights on Hugging Face and is a base checkpoint only: it does not follow instructions and stops at 16 output tokens unless you set a maximum. Arcee Neo-Flash-Base and Neo-Lite-Base are open under the OpenMDW-1.1 licence. Sources: [Vercel, 1 Jan](https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway); [IA Decider, 2 Jan](https://www.iadecider.com/ai-news/2027/01).\n\nCaution: open weights and third-party gateways may host the same model name with different weights, limits or logging. A gateway can also change a model's price or remove it without notice. Run a test prompt before you move real work onto one."
+  }
+ ]
+}

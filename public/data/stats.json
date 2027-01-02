@@ -1,5 +1,5 @@
 {
- "stamp": "2027-01-02T05:07:45.244Z",
+ "stamp": "2027-01-02T05:14:38.351Z",
  "generated": "2027-01-02",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,10 +8,10 @@
   "last": "2027-01-02",
   "daily": 367
  },
- "files": 3403,
- "items": 11613,
- "digests": 3403,
- "sections": 35,
+ "files": 3406,
+ "items": 11645,
+ "digests": 3406,
+ "sections": 36,
  "categories": [
   {
    "name": "Releases",
@@ -43,15 +43,15 @@
   },
   {
    "name": "New model",
-   "count": 375
+   "count": 377
+  },
+  {
+   "name": "Policy",
+   "count": 326
   },
   {
    "name": "Deals",
    "count": 325
-  },
-  {
-   "name": "Policy",
-   "count": 323
   },
   {
    "name": "Tech and upgrades",
@@ -59,7 +59,11 @@
   },
   {
    "name": "Breach",
-   "count": 268
+   "count": 269
+  },
+  {
+   "name": "Firmware",
+   "count": 257
   },
   {
    "name": "Chips",
@@ -68,10 +72,6 @@
   {
    "name": "Allocation",
    "count": 256
-  },
-  {
-   "name": "Firmware",
-   "count": 255
   },
   {
    "name": "Breaking change",
@@ -87,7 +87,7 @@
   },
   {
    "name": "Funding",
-   "count": 154
+   "count": 155
   },
   {
    "name": "Macro data",
@@ -99,7 +99,7 @@
   },
   {
    "name": "Free tier",
-   "count": 132
+   "count": 133
   },
   {
    "name": "Performance",
@@ -146,12 +146,12 @@
    "count": 66
   },
   {
-   "name": "People",
+   "name": "Price rise",
    "count": 63
   },
   {
-   "name": "Price rise",
-   "count": 62
+   "name": "People",
+   "count": 63
   },
   {
    "name": "Ending soon",
@@ -195,7 +195,7 @@
   },
   {
    "name": "Unlock",
-   "count": 12
+   "count": 13
   },
   {
    "name": "DeFi",
@@ -234,7 +234,15 @@
    "count": 3
   },
   {
+   "name": "Warning",
+   "count": 3
+  },
+  {
    "name": "Workflows",
+   "count": 2
+  },
+  {
+   "name": "Open weights",
    "count": 2
   },
   {
@@ -246,8 +254,36 @@
    "count": 2
   },
   {
+   "name": "API",
+   "count": 2
+  },
+  {
    "name": "Platform",
    "count": 2
+  },
+  {
+   "name": "Trial",
+   "count": 1
+  },
+  {
+   "name": "Offer",
+   "count": 1
+  },
+  {
+   "name": "Credits",
+   "count": 1
+  },
+  {
+   "name": "Research grant",
+   "count": 1
+  },
+  {
+   "name": "Discount",
+   "count": 1
+  },
+  {
+   "name": "Price",
+   "count": 1
   },
   {
    "name": "Infrastructure",
@@ -259,6 +295,14 @@
   },
   {
    "name": "Safety",
+   "count": 1
+  },
+  {
+   "name": "Privacy",
+   "count": 1
+  },
+  {
+   "name": "Hardware",
    "count": 1
   },
   {
@@ -290,7 +334,27 @@
    "count": 1
   },
   {
-   "name": "API",
+   "name": "Build",
+   "count": 1
+  },
+  {
+   "name": "Loader",
+   "count": 1
+  },
+  {
+   "name": "Mod",
+   "count": 1
+  },
+  {
+   "name": "Root",
+   "count": 1
+  },
+  {
+   "name": "Fitbit",
+   "count": 1
+  },
+  {
+   "name": "App",
    "count": 1
   }
  ],
@@ -315,11 +379,11 @@
    "weekly": false,
    "monthly": false,
    "yearly": false,
-   "days": 296,
-   "items": 1122,
+   "days": 297,
+   "items": 1134,
    "first": "2026-01-05",
-   "last": "2027-01-01",
-   "md": 296
+   "last": "2027-01-02",
+   "md": 297
   },
   {
    "id": "tech",
@@ -328,11 +392,11 @@
    "weekly": false,
    "monthly": false,
    "yearly": false,
-   "days": 336,
-   "items": 2318,
+   "days": 337,
+   "items": 2325,
    "first": "2026-01-02",
-   "last": "2027-01-01",
-   "md": 336
+   "last": "2027-01-02",
+   "md": 337
   },
   {
    "id": "finance",
@@ -393,11 +457,11 @@
    "weekly": false,
    "monthly": false,
    "yearly": false,
-   "days": 209,
-   "items": 434,
+   "days": 210,
+   "items": 447,
    "first": "2026-01-02",
-   "last": "2027-01-01",
-   "md": 209
+   "last": "2027-01-02",
+   "md": 210
   },
   {
    "id": "ht",
@@ -2298,8 +2362,8 @@
   },
   {
    "date": "2027-01-02",
-   "topics": 3,
-   "items": 25
+   "topics": 6,
+   "items": 57
   }
  ],
  "feed": {
