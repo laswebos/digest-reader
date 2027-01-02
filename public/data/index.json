@@ -1,5 +1,5 @@
 {
- "stamp": "2027-01-02T06:16:16.911Z",
+ "stamp": "2027-01-02T06:22:35.555Z",
  "generated": "2027-01-02",
  "topics": [
   "ai",
@@ -4155,7 +4155,8 @@
    "tech",
    "investments",
    "crypto",
-   "hardware"
+   "hardware",
+   "launches"
   ]
  },
  "titles": {
@@ -7511,6 +7512,7 @@
   "launches/2026-12-12": "Startups and product launches digest — 12 Dec 2026",
   "launches/2026-12-19": "Startups and product launches digest — 19 Dec 2026",
   "launches/2026-12-26": "Startups and product launches digest — 26 Dec 2026",
+  "launches/2027-01-02": "Startups and product launches digest — 02 Jan 2027",
   "review/2026-01-04": "Week in review — 4 Jan 2026",
   "review/2026-01-11": "Week in review — 11 Jan 2026",
   "review/2026-01-18": "Week in review — 18 Jan 2026",

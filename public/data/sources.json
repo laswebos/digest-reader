@@ -1,5 +1,5 @@
 {
- "stamp": "2027-01-02T06:16:16.911Z",
+ "stamp": "2027-01-02T06:22:35.555Z",
  "check": {
   "dates": [
    "2026-01-01",
@@ -385,13 +385,13 @@
   "to": "2027-01-02T05:43:24.393Z"
  },
  "summary": {
-  "sources": 1653,
-  "items": 11645,
+  "sources": 1654,
+  "items": 11660,
   "checked": 981,
   "ok": 832,
   "blocked": 120,
   "broken": 29,
-  "unchecked": 672
+  "unchecked": 673
  },
  "sources": [
   {
@@ -520,13 +520,13 @@
   },
   {
    "host": "producthunt.com",
-   "items": 372,
-   "days": 45,
+   "items": 386,
+   "days": 46,
    "topics": [
     "launches",
     "monthly"
    ],
-   "last": "2026-12-26",
+   "last": "2027-01-02",
    "checked": 204,
    "ok": 0,
    "broken": 0,
@@ -1401,12 +1401,12 @@
   },
   {
    "host": "ycombinator.com",
-   "items": 30,
-   "days": 4,
+   "items": 31,
+   "days": 5,
    "topics": [
     "launches"
    ],
-   "last": "2026-12-26",
+   "last": "2027-01-02",
    "checked": 0,
    "ok": 0,
    "broken": 0,
@@ -25700,6 +25700,21 @@
     "ht"
    ],
    "last": "2027-01-01",
+   "checked": 0,
+   "ok": 0,
+   "broken": 0,
+   "blocked": 0,
+   "checkedAt": "",
+   "health": "unchecked"
+  },
+  {
+   "host": "wyepower.co",
+   "items": 1,
+   "days": 1,
+   "topics": [
+    "launches"
+   ],
+   "last": "2027-01-02",
    "checked": 0,
    "ok": 0,
    "broken": 0,

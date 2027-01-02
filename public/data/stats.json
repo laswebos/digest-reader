@@ -1,5 +1,5 @@
 {
- "stamp": "2027-01-02T06:16:16.911Z",
+ "stamp": "2027-01-02T06:22:35.555Z",
  "generated": "2027-01-02",
  "site": "https://digest-reader.freebuff.site",
  "days": {
@@ -8,9 +8,9 @@
   "last": "2027-01-02",
   "daily": 367
  },
- "files": 3406,
- "items": 11645,
- "digests": 3406,
+ "files": 3407,
+ "items": 11660,
+ "digests": 3407,
  "sections": 36,
  "categories": [
   {
@@ -78,12 +78,12 @@
    "count": 217
   },
   {
-   "name": "Security",
-   "count": 175
+   "name": "AI",
+   "count": 179
   },
   {
-   "name": "AI",
-   "count": 168
+   "name": "Security",
+   "count": 175
   },
   {
    "name": "Funding",
@@ -238,11 +238,19 @@
    "count": 3
   },
   {
+   "name": "Tool",
+   "count": 3
+  },
+  {
    "name": "Workflows",
    "count": 2
   },
   {
    "name": "Open weights",
+   "count": 2
+  },
+  {
+   "name": "Hardware",
    "count": 2
   },
   {
@@ -299,10 +307,6 @@
   },
   {
    "name": "Privacy",
-   "count": 1
-  },
-  {
-   "name": "Hardware",
    "count": 1
   },
   {
@@ -483,11 +487,11 @@
    "weekly": true,
    "monthly": false,
    "yearly": false,
-   "days": 52,
-   "items": 457,
+   "days": 53,
+   "items": 472,
    "first": "2026-01-03",
-   "last": "2026-12-26",
-   "md": 52
+   "last": "2027-01-02",
+   "md": 53
   },
   {
    "id": "review",
@@ -2362,8 +2366,8 @@
   },
   {
    "date": "2027-01-02",
-   "topics": 6,
-   "items": 57
+   "topics": 7,
+   "items": 72
   }
  ],
  "feed": {

@@ -1,0 +1,159 @@
+{
+ "topic": "launches",
+ "date": "2027-01-02",
+ "title": "Startups and product launches digest — 02 Jan 2027",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2027-01-02&topic=launches",
+ "source": "/data/launches/2027-01-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "Unsloth Creative Studio",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Make images, video and audio with models that run on your own machine. Source: Product Hunt, 30 December. [Launch](https://www.producthunt.com/products/unsloth)."
+  },
+  {
+   "idx": 1,
+   "title": "Lucebox",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Run coding agents on a small box under your desk instead of in the cloud. Source: Product Hunt, 31 December. [Launch](https://www.producthunt.com/products/lucebox)."
+  },
+  {
+   "idx": 2,
+   "title": "StarVessel",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "A coding agent that shows what went into each model request, so you can see the context it used. Source: Product Hunt, 31 December. [Launch](https://www.producthunt.com/products/starvessel)."
+  },
+  {
+   "idx": 3,
+   "title": "Graphify",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "One shared context for a team and its AI coding agents, so they do not each start from nothing. Source: Product Hunt, 31 December. [Launch](https://www.producthunt.com/products/graphify-4)."
+  },
+  {
+   "idx": 4,
+   "title": "Metal",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Run several coding agents in parallel on a Mac. Source: Product Hunt, 29 December. [Launch](https://www.producthunt.com/products/metal-3)."
+  },
+  {
+   "idx": 5,
+   "title": "VM Bridge",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Run Google Antigravity on cloud machines that sleep when idle. Source: Product Hunt, 31 December. [Launch](https://www.producthunt.com/products/vm-bridge)."
+  },
+  {
+   "idx": 6,
+   "title": "Autumn",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "An open-source alternative to Skydive: control Windows by voice. Source: Product Hunt, 31 December. [Launch](https://www.producthunt.com/products/autumn-5)."
+  },
+  {
+   "idx": 7,
+   "title": "Hum",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Lets your agents talk to each other. Source: Product Hunt, 31 December. [Launch](https://www.producthunt.com/products/hum-9)."
+  },
+  {
+   "idx": 8,
+   "title": "Omi TeamUp",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "AI teammates that each get their own computer. Source: Product Hunt, 31 December. [Launch](https://www.producthunt.com/products/omi-teamup)."
+  },
+  {
+   "idx": 9,
+   "title": "Grumbo",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "A goblin that pushes you back to work when your agent finishes. Source: Product Hunt, 31 December. [Launch](https://www.producthunt.com/products/grumbo)."
+  },
+  {
+   "idx": 10,
+   "title": "ZipTwig",
+   "section": "",
+   "cat": "Tool",
+   "cats": [
+    "Tool"
+   ],
+   "text": "Self-hosted short links on your own domain. Source: Product Hunt, 31 December. [Launch](https://www.producthunt.com/products/ziptwig)."
+  },
+  {
+   "idx": 11,
+   "title": "Blober.io",
+   "section": "",
+   "cat": "Tool",
+   "cats": [
+    "Tool"
+   ],
+   "text": "Move files between more than 25 clouds, iCloud and Proton included. Source: Product Hunt, 30 December. [Launch](https://www.producthunt.com/products/blober-io)."
+  },
+  {
+   "idx": 12,
+   "title": "Sturdy",
+   "section": "",
+   "cat": "Tool",
+   "cats": [
+    "Tool"
+   ],
+   "text": "Workflow automation for teams that need it to keep running in production. Source: Product Hunt, 29 December. [Launch](https://www.producthunt.com/products/sturdy-2)."
+  },
+  {
+   "idx": 13,
+   "title": "Kelvin",
+   "section": "",
+   "cat": "AI",
+   "cats": [
+    "AI"
+   ],
+   "text": "Design circuit boards by hand or by prompt. Source: Product Hunt, 30 December. [Launch](https://www.producthunt.com/products/kelvin-2)."
+  },
+  {
+   "idx": 14,
+   "title": "Wye Power",
+   "section": "",
+   "cat": "Hardware",
+   "cats": [
+    "Hardware"
+   ],
+   "text": "Power equipment for data centres and industry, delivered in weeks. Y Combinator, Summer 2025 batch, launched 30 December. [Launch](https://www.ycombinator.com/launches/ax2-wye-power-the-modern-power-equipment-supplier); [site](https://wyepower.co)."
+  }
+ ]
+}

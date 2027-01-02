@@ -521,30 +521,30 @@
     <summary>Google added pagination to dailyRollUp on 2 December, with pageSize, pageToken and nextPageToken. The default and maximum page is 14 points for heart rate, calories in heart-rate zone, active minutes and total calories, and 90 for other types. Clients that read the whole response in one call need to loop now. Source: Open Wearables, 31 Dec.</summary>
   </entry>
   <entry>
-    <title>Codex in the desktop app sent local Git diffs to OpenAI with analytics off</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=0</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Security"/>
-    <summary>OpenAI confirmed that a bug it shipped in June made the Codex view of the ChatGPT desktop app upload the project&apos;s Git diff after a turn, on a code path that did not check the analytics setting. Testers saw uncommitted edits and untracked files leave the machine, up to 1 MiB per turn, even when the user only typed &quot;hi&quot;. The standalone Codex CLI, API-key mode and Enterprise accounts with zero data retention were not affected. OpenAI turned the feature off, says the data went unused, and put delet</summary>
+    <title>Unsloth Creative Studio</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=launches&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=launches&amp;i=0</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="launches"/>
+    <category term="AI"/>
+    <summary>Make images, video and audio with models that run on your own machine. Source: Product Hunt, 30 December. Launch.</summary>
   </entry>
   <entry>
-    <title>cursor/plugins is the top repo on GitHub, and its review gate is automated</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=1</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Dev tools"/>
-    <summary>The plugin marketplace took about 2,631 stars in a day and sits near 32,500. Its list holds 618 plugins, and about 590 README rows point into a thirdparty folder. The interesting part is the auto-merge rule: a workflow merges a plugin pull request with no human when it only adds one folder, holds a manifest and an mcp.json, ships no skills, hooks or commands, and every MCP server is a fixed https URL that passed one read-only call. Everything else waits for a person. Source: Clauday, 31 Dec; git</summary>
+    <title>Lucebox</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=launches&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=launches&amp;i=1</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="launches"/>
+    <category term="AI"/>
+    <summary>Run coding agents on a small box under your desk instead of in the cloud. Source: Product Hunt, 31 December. Launch.</summary>
   </entry>
   <entry>
-    <title>GitHub Copilot CLI fixes Gemini with MCP tools in its 31 December preview</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=2</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Releases"/>
-    <summary>Release 1.0.130-20 stops Gemini from rejecting prompts when an enabled MCP tool describes recursive map values, with Azure DevOps work-item tools named as the example. It also stops /context and the footer from overstating context use for deferred MCP tools, blocks repeated image rejection errors, and stops 400 errors in resumed sessions that mixed model providers. Source: GitHub, 31 Dec.</summary>
+    <title>StarVessel</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=launches&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=launches&amp;i=2</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="launches"/>
+    <category term="AI"/>
+    <summary>A coding agent that shows what went into each model request, so you can see the context it used. Source: Product Hunt, 31 December. Launch.</summary>
   </entry>
 </feed>
