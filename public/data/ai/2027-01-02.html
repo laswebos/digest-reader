@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI coding digest — 02 Jan 2027</title><style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:24px auto;padding:0 16px;color:#1b1f24;background:#fff}a{color:#0b62d6}h1{font-size:26px;line-height:1.2;margin:.2em 0 .6em}h2{font-size:20px;margin:1.4em 0 .4em}h3{font-size:17px;margin:1.1em 0 .2em}p{margin:.5em 0}@media(prefers-color-scheme:dark){body{background:#111417;color:#dde3e8}a{color:#7ab3ff}}</style></head><body>
+<h1>AI coding digest — 02 Jan 2027</h1>
+<p>A quiet release day. The news is a privacy bug in the Codex app, a behaviour change in Claude Code, and new evidence on how agents report errors.</p>
+<h3>1. <span class="cat">Security</span> Codex desktop app sent code changes to OpenAI with analytics off</h3>
+<p>OpenAI says a bug that shipped in June made the Codex desktop app send local Git diffs after each turn, even for people who turned analytics off. The Mac app sent up to 1 MB of text per turn, including uncommitted work and new files, on Free, Plus, Pro and some Team accounts. The feature is now off, and the Codex CLI was not affected. Sources: <a href="https://news.sulat.com/2027/01/01/codex-app-git-diffs">Sulat, 1 Jan</a>; <a href="https://news.leverageai.io/reports/2027-01-02-daily">Leverage AI, 2 Jan</a>.</p>
+<p><em>Why it matters: if you kept passwords or API keys in uncommitted files on a Mac since June, replace them.</em></p>
+<h3>2. <span class="cat">Release</span> Claude Code turns its advisor off by default on 5 January</h3>
+<p>Anthropic says the experimental advisor feature switches off by default on Tuesday 5 January, for its own apps and API. You can keep it on for now with CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR=1, which needs Claude Code 2.1.353 or newer. Source: <a href="https://news.leverageai.io/reports/2027-01-02-daily">Leverage AI, 2 Jan</a>.</p>
+<p><em>Why it matters: scripts that depend on the advisor will change behaviour next week.</em></p>
+<h3>3. <span class="cat">Release</span> Cursor, now Grok Build, ships desktop 3.37 without release notes</h3>
+<p>The download page marks version 3.37 as the latest, and forum posts show build 3.37.9 from 30 December. The changelog still stops at 3.36. Version 3.37 fixes a Mermaid diagram bug, and the team traced MCP "fetch failed" errors to an expired certificate in the Windows store. Source: <a href="https://synon.co.jp/article/news/2027-01-01-cursor-daily">Synon, 1 Jan</a>.</p>
+<p><em>Why it matters: clear the old certificate from the Windows store before you blame your MCP server.</em></p>
+<h3>4. <span class="cat">Release</span> Antigravity lets two agents try two fixes on the same files</h3>
+<p>Google's latest Antigravity update can fork the work: two agents get the same files and the same pair of tests, and you keep the fix that passes. The same update adds hosted Kimi plugins and GitHub secret scanning. Source: <a href="https://saignals.buzz/reports/de2dd790-9091-4813-b6a7-9c488cb28eff">sAIgnals, 1 Jan</a>.</p>
+<p><em>Why it matters: it turns a guess between two fixes into a test you can check.</em></p>
+<h3>5. <span class="cat">Release</span> Almost no major releases on New Year's Day</h3>
+<p>A survey of the main CLI agents found no major release on 1 January. GitHub Copilot CLI shipped three small patches, v1.0.130-21, 22 and 23, and Qwen Code shipped SDK v0.1.66. Issue trackers stayed busy. Source: <a href="https://github.com/HuggerHustle/ai-radar/issues/630">ai-radar, 1 Jan</a>.</p>
+<p><em>Why it matters: a quiet release day, so the news is bugs and behaviour, not new features.</em></p>
+<h3>6. <span class="cat">Research</span> Agents claim failure while the command is still running</h3>
+<p>Researchers interrupted tool calls in 15 coding-agent setups, from Claude Code and Codex to Gemini CLI. In almost two out of three tests the agent told its model more than it knew, and that set off repeated actions. A small change to the error text removed most of the problem. Source: <a href="https://ochtendkrant.be/en/2027-01-01/rubriek/tech/agents">OchtendKrant, 1 Jan</a>.</p>
+<p><em>Why it matters: your agent may retry a long command that is already working. Watch for loops.</em></p>
+<h3>7. <span class="cat">Security</span> CLI tools keep a fixed ID even with telemetry off</h3>
+<p>An investigation found that Codex CLI and Claude Code send fixed identifiers with prompt requests when usage telemetry is disabled. That lets requests be linked to one install. Source: <a href="https://claude-news.today/en/briefings/briefing-2027-01-01">Claude Code Daily Briefing, 1 Jan</a>.</p>
+<p><em>Why it matters: turning telemetry off does not make the traffic anonymous.</em></p>
+<h2 class="plain">Worth reading</h2>
+<p class="note"><a href="https://news.sulat.com/2027/01/01/codex-app-git-diffs">Sulat's hands-on test</a> of the Codex diff uploads. The writer ran the current Linux app, saw no diff uploads in two turns, and lists the files and secrets to check on your own machine.</p>
+</body></html>

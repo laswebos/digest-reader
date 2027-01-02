@@ -1,15 +1,15 @@
 {
- "stamp": "2027-01-01T13:08:36.665Z",
- "today": "2027-01-01",
+ "stamp": "2027-01-02T05:07:45.244Z",
+ "today": "2027-01-02",
  "topics": [
   {
    "id": "ai",
    "label": "AI coding",
    "file": "/data/threads/ai.json",
    "counts": {
-    "ongoing": 7,
+    "ongoing": 4,
     "seen": 179,
-    "dormant": 20,
+    "dormant": 23,
     "total": 206
    }
   },
@@ -18,9 +18,9 @@
    "label": "AI models and offers",
    "file": "/data/threads/models.json",
    "counts": {
-    "ongoing": 12,
+    "ongoing": 11,
     "seen": 185,
-    "dormant": 21,
+    "dormant": 22,
     "total": 218
    }
   },
@@ -29,9 +29,9 @@
    "label": "Tech",
    "file": "/data/threads/tech.json",
    "counts": {
-    "ongoing": 6,
+    "ongoing": 5,
     "seen": 264,
-    "dormant": 26,
+    "dormant": 27,
     "total": 296
    }
   },
@@ -40,9 +40,9 @@
    "label": "Finance",
    "file": "/data/threads/finance.json",
    "counts": {
-    "ongoing": 13,
+    "ongoing": 12,
     "seen": 221,
-    "dormant": 31,
+    "dormant": 32,
     "total": 265
    }
   },
@@ -51,9 +51,9 @@
    "label": "Investments",
    "file": "/data/threads/investments.json",
    "counts": {
-    "ongoing": 10,
+    "ongoing": 9,
     "seen": 169,
-    "dormant": 10,
+    "dormant": 11,
     "total": 189
    }
   },
@@ -62,9 +62,9 @@
    "label": "Crypto",
    "file": "/data/threads/crypto.json",
    "counts": {
-    "ongoing": 13,
+    "ongoing": 10,
     "seen": 311,
-    "dormant": 20,
+    "dormant": 23,
     "total": 344
    }
   },
@@ -73,9 +73,9 @@
    "label": "Algo trading",
    "file": "/data/threads/algo.json",
    "counts": {
-    "ongoing": 6,
+    "ongoing": 5,
     "seen": 180,
-    "dormant": 15,
+    "dormant": 16,
     "total": 201
    }
   },
@@ -84,9 +84,9 @@
    "label": "Hardware",
    "file": "/data/threads/hardware.json",
    "counts": {
-    "ongoing": 5,
+    "ongoing": 3,
     "seen": 118,
-    "dormant": 16,
+    "dormant": 18,
     "total": 139
    }
   },
@@ -103,9 +103,9 @@
   }
  ],
  "totals": {
-  "ongoing": 79,
+  "ongoing": 66,
   "seen": 1713,
-  "dormant": 168,
+  "dormant": 181,
   "total": 1960
  }
 }

@@ -1,16 +1,16 @@
 {
- "stamp": "2027-01-01T13:08:36.665Z",
- "generated": "2027-01-01",
+ "stamp": "2027-01-02T05:07:45.244Z",
+ "generated": "2027-01-02",
  "site": "https://digest-reader.freebuff.site",
  "days": {
-  "count": 366,
+  "count": 367,
   "first": "2026-01-01",
-  "last": "2027-01-01",
-  "daily": 366
+  "last": "2027-01-02",
+  "daily": 367
  },
- "files": 3400,
- "items": 11588,
- "digests": 3400,
+ "files": 3403,
+ "items": 11613,
+ "digests": 3403,
  "sections": 35,
  "categories": [
   {
@@ -23,11 +23,11 @@
   },
   {
    "name": "Markets",
-   "count": 1163
+   "count": 1165
   },
   {
    "name": "Regulation",
-   "count": 813
+   "count": 816
   },
   {
    "name": "Dev tools",
@@ -59,7 +59,7 @@
   },
   {
    "name": "Breach",
-   "count": 267
+   "count": 268
   },
   {
    "name": "Chips",
@@ -79,7 +79,7 @@
   },
   {
    "name": "Security",
-   "count": 172
+   "count": 175
   },
   {
    "name": "AI",
@@ -102,11 +102,11 @@
    "count": 132
   },
   {
-   "name": "Study",
-   "count": 126
+   "name": "Performance",
+   "count": 128
   },
   {
-   "name": "Performance",
+   "name": "Study",
    "count": 126
   },
   {
@@ -131,7 +131,7 @@
   },
   {
    "name": "Research",
-   "count": 84
+   "count": 85
   },
   {
    "name": "Data",
@@ -210,11 +210,23 @@
    "count": 6
   },
   {
+   "name": "Allocations",
+   "count": 5
+  },
+  {
+   "name": "Release",
+   "count": 4
+  },
+  {
    "name": "Unlock critical",
    "count": 4
   },
   {
    "name": "Commodities",
+   "count": 3
+  },
+  {
+   "name": "Structure",
    "count": 3
   },
   {
@@ -226,7 +238,7 @@
    "count": 2
   },
   {
-   "name": "Allocations",
+   "name": "Fundraising",
    "count": 2
   },
   {
@@ -254,15 +266,19 @@
    "count": 1
   },
   {
-   "name": "Fundraising",
-   "count": 1
-  },
-  {
-   "name": "Structure",
-   "count": 1
-  },
-  {
    "name": "Licence",
+   "count": 1
+  },
+  {
+   "name": "ETFs",
+   "count": 1
+  },
+  {
+   "name": "Legal",
+   "count": 1
+  },
+  {
+   "name": "Licensing",
    "count": 1
   },
   {
@@ -286,11 +302,11 @@
    "weekly": false,
    "monthly": false,
    "yearly": false,
-   "days": 332,
-   "items": 1136,
+   "days": 333,
+   "items": 1143,
    "first": "2026-01-05",
-   "last": "2027-01-01",
-   "md": 332
+   "last": "2027-01-02",
+   "md": 333
   },
   {
    "id": "models",
@@ -338,11 +354,11 @@
    "weekly": false,
    "monthly": false,
    "yearly": false,
-   "days": 262,
-   "items": 655,
+   "days": 263,
+   "items": 663,
    "first": "2026-01-02",
-   "last": "2027-01-01",
-   "md": 262
+   "last": "2027-01-02",
+   "md": 263
   },
   {
    "id": "crypto",
@@ -351,11 +367,11 @@
    "weekly": false,
    "monthly": false,
    "yearly": false,
-   "days": 338,
-   "items": 2403,
+   "days": 339,
+   "items": 2413,
    "first": "2026-01-05",
-   "last": "2027-01-01",
-   "md": 338
+   "last": "2027-01-02",
+   "md": 339
   },
   {
    "id": "algo",
@@ -2279,6 +2295,11 @@
    "date": "2027-01-01",
    "topics": 9,
    "items": 58
+  },
+  {
+   "date": "2027-01-02",
+   "topics": 3,
+   "items": 25
   }
  ],
  "feed": {

@@ -1,0 +1,109 @@
+{
+ "topic": "crypto",
+ "date": "2027-01-02",
+ "title": "Crypto digest — 02 Jan 2027",
+ "page": "https://digest-reader.freebuff.site/digest.html?date=2027-01-02&topic=crypto",
+ "source": "/data/crypto/2027-01-02.html",
+ "items": [
+  {
+   "idx": 0,
+   "title": "World > Bitcoin fell 4% as new strikes hit Iran",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "Bitcoin traded at $47,301 at 23:16 UTC on 1 January, down 4.0% in 24 hours. It hit a low near $46,600 on Binance after reports of new US and Israeli strikes. Ether traded at $1,552.16, down 2.8%. Sources: [CoinDesk, 1 Jan](https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran); [CoinDesk CC, 2 Jan](https://coindesk.cc/story/2027/01/bitcoin-ether-crypto-market-wrap-january)."
+  },
+  {
+   "idx": 1,
+   "title": "World > Fear is extreme and longs took the losses",
+   "section": "World",
+   "cat": "Markets",
+   "cats": [
+    "Markets"
+   ],
+   "text": "CoinGlass counted $465.74 million of liquidations in 24 hours, and 85.7% of them were long positions. The Fear and Greed Index read 12 to 19, in extreme fear. Sources: [Next 100X Gems, 2 Jan](https://next100xgems.io/news/crypto-daily-brief-2-january-2027); [CoinDesk CC, 2 Jan](https://coindesk.cc/briefing/2027-01-02)."
+  },
+  {
+   "idx": 2,
+   "title": "World > US bitcoin ETFs ended 2026 with their first net outflows",
+   "section": "World",
+   "cat": "ETFs",
+   "cats": [
+    "ETFs"
+   ],
+   "text": "Spot bitcoin ETFs lost $7.29 billion in 2026, the first calendar year of net withdrawals since they started in January 2024. Investors pulled $6.2 billion in November and $1.54 billion in December. Source: [Cointelegraph, 1 Jan](https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales)."
+  },
+  {
+   "idx": 3,
+   "title": "World > Relay stopped all services after a suspected $10.9 million exploit",
+   "section": "World",
+   "cat": "Breach",
+   "cats": [
+    "Breach"
+   ],
+   "text": "Cross-chain protocol Relay paused every supported chain on New Year's Day. Investigator ZachXBT put the loss at $10.9 million across EVM chains, and Relay later estimated about $12 million. Relay says user funds are safe and asks users to take no action. Sources: [Cointelegraph, 1 Jan](https://cointelegraph.com/news/what-happened-in-crypto-today); [Next 100X Gems, 2 Jan](https://next100xgems.io/news/crypto-daily-brief-2-january-2027)."
+  },
+  {
+   "idx": 4,
+   "title": "World > Ethereum researcher warns of a $500 million privacy risk",
+   "section": "World",
+   "cat": "Security",
+   "cats": [
+    "Security"
+   ],
+   "text": "Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw funds. He says about $500 million in privacy protocols is exposed to a cryptographic attack. Source: [Cointelegraph, 1 Jan](https://cointelegraph.com/news/what-happened-in-crypto-today)."
+  },
+  {
+   "idx": 5,
+   "title": "World > US seeks forfeiture of $8.06 million tied to the 2024 XRP theft",
+   "section": "World",
+   "cat": "Legal",
+   "cats": [
+    "Legal"
+   ],
+   "text": "The Justice Department filed a civil forfeiture action over about 2,597,900 XRP, 66.65 BTC and 513,900 USDT, all seized between March 2025 and July 2026. Source: [Crypto Versenet, 2 Jan](https://cryptoversenet.com/2027/01/02/bitcoin-falls-4-1-to-47381-us-seeks-forfeiture-of-8-06-million-tied-to-xrp-theft)."
+  },
+  {
+   "idx": 6,
+   "title": "MENA > Four crypto groups hold both ADGM and VARA licences",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Binance, Laser Digital, Rain and Standard Chartered have active crypto licences in ADGM and a VARA licence in Dubai. Bitcoin.ae counted them on 2 January, the day after the federal markets law's one-year compliance window closed. Source: [Bitcoin.ae, 2 Jan](https://bitcoin.ae/news/four-adgm-crypto-firms-also-hold-dubai-licences)."
+  },
+  {
+   "idx": 7,
+   "title": "MENA > The federal status deadline passed with no extension published",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "Federal Decree-Law 33 of 2025 took effect on 1 January 2026 and gave covered firms one year to adjust. That year ended on 1 January 2027. The regulator's board may extend it, but no extension was published. Sources: [CryptoJazz, 1 Jan](https://crypto-jazz.com/news/2027/01/01/uae-crypto-firms-federal-deadline-second-in-february); [Bitcoin.ae, 1 Jan](https://bitcoin.ae/news/uae-crypto-rule-dates-first-quarter-2027)."
+  },
+  {
+   "idx": 8,
+   "title": "MENA > DIFC stablecoin reserve test started on 1 January",
+   "section": "MENA",
+   "cat": "Regulation",
+   "cats": [
+    "Regulation"
+   ],
+   "text": "A token counts as a fiat crypto token in the DIFC only if its reserves hold the currency it tracks, or assets in that currency. USDC, EURC and RLUSD already pass. USDT is not on the suitable list, and there is no transition period. Source: [MABOnChain, 31 Dec](https://mabonchain.com/news/dubai-dfsa-stablecoin-reserve-test-january-1-2027-usdc-eurc-rlusd)."
+  },
+  {
+   "idx": 9,
+   "title": "MENA > VARA had licensed 64 crypto firms by the end of 2026",
+   "section": "MENA",
+   "cat": "Licensing",
+   "cats": [
+    "Licensing"
+   ],
+   "text": "VARA granted 23 licences in 2026, including approvals in November and December during the market downturn. Source: [Gulf News, 24 Dec](http://gulfnews.com/business/crash-heist-quantum-fears-vara-readies-for-2027-1.500793790)."
+  }
+ ]
+}

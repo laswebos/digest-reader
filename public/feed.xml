@@ -5,8 +5,233 @@
   <link href="https://digest-reader.freebuff.site/feed.xml" rel="self"/>
   <link href="https://digest-reader.freebuff.site/"/>
   <id>https://digest-reader.freebuff.site/</id>
-  <updated>2027-01-01T08:00:00Z</updated>
+  <updated>2027-01-02T08:00:00Z</updated>
   <generator>tools/build-data.mjs</generator>
+  <entry>
+    <title>Codex desktop app sent code changes to OpenAI with analytics off</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=ai&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=ai&amp;i=0</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Security"/>
+    <summary>OpenAI says a bug that shipped in June made the Codex desktop app send local Git diffs after each turn, even for people who turned analytics off. The Mac app sent up to 1 MB of text per turn, including uncommitted work and new files, on Free, Plus, Pro and some Team accounts. The feature is now off, and the Codex CLI was not affected. Sources: Sulat, 1 Jan; Leverage AI, 2 Jan. Why it matters: if you kept passwords or API keys in uncommitted files on a Mac since June, replace them.</summary>
+  </entry>
+  <entry>
+    <title>Claude Code turns its advisor off by default on 5 January</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=ai&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=ai&amp;i=1</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Release"/>
+    <summary>Anthropic says the experimental advisor feature switches off by default on Tuesday 5 January, for its own apps and API. You can keep it on for now with CLAUDECODEENABLEDEPRECATEDADVISOR=1, which needs Claude Code 2.1.353 or newer. Source: Leverage AI, 2 Jan. Why it matters: scripts that depend on the advisor will change behaviour next week.</summary>
+  </entry>
+  <entry>
+    <title>Cursor, now Grok Build, ships desktop 3.37 without release notes</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=ai&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=ai&amp;i=2</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Release"/>
+    <summary>The download page marks version 3.37 as the latest, and forum posts show build 3.37.9 from 30 December. The changelog still stops at 3.36. Version 3.37 fixes a Mermaid diagram bug, and the team traced MCP &quot;fetch failed&quot; errors to an expired certificate in the Windows store. Source: Synon, 1 Jan. Why it matters: clear the old certificate from the Windows store before you blame your MCP server.</summary>
+  </entry>
+  <entry>
+    <title>Antigravity lets two agents try two fixes on the same files</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=ai&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=ai&amp;i=3</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Release"/>
+    <summary>Google&apos;s latest Antigravity update can fork the work: two agents get the same files and the same pair of tests, and you keep the fix that passes. The same update adds hosted Kimi plugins and GitHub secret scanning. Source: sAIgnals, 1 Jan. Why it matters: it turns a guess between two fixes into a test you can check.</summary>
+  </entry>
+  <entry>
+    <title>Almost no major releases on New Year&apos;s Day</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=ai&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=ai&amp;i=4</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Release"/>
+    <summary>A survey of the main CLI agents found no major release on 1 January. GitHub Copilot CLI shipped three small patches, v1.0.130-21, 22 and 23, and Qwen Code shipped SDK v0.1.66. Issue trackers stayed busy. Source: ai-radar, 1 Jan. Why it matters: a quiet release day, so the news is bugs and behaviour, not new features.</summary>
+  </entry>
+  <entry>
+    <title>Agents claim failure while the command is still running</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=ai&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=ai&amp;i=5</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Research"/>
+    <summary>Researchers interrupted tool calls in 15 coding-agent setups, from Claude Code and Codex to Gemini CLI. In almost two out of three tests the agent told its model more than it knew, and that set off repeated actions. A small change to the error text removed most of the problem. Source: OchtendKrant, 1 Jan. Why it matters: your agent may retry a long command that is already working. Watch for loops.</summary>
+  </entry>
+  <entry>
+    <title>CLI tools keep a fixed ID even with telemetry off</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=ai&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=ai&amp;i=6</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="ai"/>
+    <category term="Security"/>
+    <summary>An investigation found that Codex CLI and Claude Code send fixed identifiers with prompt requests when usage telemetry is disabled. That lets requests be linked to one install. Source: Claude Code Daily Briefing, 1 Jan. Why it matters: turning telemetry off does not make the traffic anonymous.</summary>
+  </entry>
+  <entry>
+    <title>Hedge funds &gt; Hedge funds head for their weakest year since 2022</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=0</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Performance"/>
+    <summary>The PivotalPath composite index rose 4.7% in the first 11 months of 2026. The year split in two: the best first half since 2009, up 7.2%, then falls in four of the five months from July to November. Source: Alternative Fund Insight, 30 Dec; Hedgeweek, 31 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Hedge funds &gt; Sussman returns outside money and turns Paloma into a family office</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=1</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Structure"/>
+    <summary>Donald Sussman will redeem all external capital in Paloma Partners and run it as a family office. About 97% of the proceeds go out next month, with the rest after the 2026 audit. Source: Bloomberg, 31 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Hedge funds &gt; Breitenfeld Capital aims for $1 billion and starts trading in Q2</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=2</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Fundraising"/>
+    <summary>George Chen, a former Citadel portfolio manager, is raising for a healthcare long-short fund named Breitenfeld Capital. The firm has hired people from Millennium and Tourbillon and plans to trade from the second quarter of 2027. Source: Business Insider, 30 Dec.</summary>
+  </entry>
+  <entry>
+    <title>CTAs &gt; Managed futures was the best strategy of 2026</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=3</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Performance"/>
+    <summary>Managed futures rose 10.4% in the first 11 months of 2026, against a 1.0% fall in 2025. Two of its sub-strategy indices moved from 33rd and 34th of 34 in 2025 to second and fourth. Source: Alternative Fund Insight, 30 Dec.</summary>
+  </entry>
+  <entry>
+    <title>CTAs &gt; Investors plan to review their trend rosters in 2027</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=4</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Allocations"/>
+    <summary>After a strong year, investors are expected to put more money into CTAs, and to replace managers who lagged in 2026. That may bring new fund launches and hiring. Source: Within Intelligence, 17 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Family offices &gt; Soros puts his $28 billion family office under his charity</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=5</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Structure"/>
+    <summary>George Soros told staff that Soros Fund Management will sit under a new trust held by the Open Society Foundations. The firm drops his name and becomes Quantum Fund Management. Source: Socialwire, 1 Jan; Reuters, 30 Dec.</summary>
+  </entry>
+  <entry>
+    <title>Family offices &gt; State funds cut US deals and put more into Asia and AI</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=6</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Allocations"/>
+    <summary>State-owned investors put $107 billion into the US in 2026, or 35% of their total, down from a record $132 billion and 48% in 2025. China, including Hong Kong, drew $20 billion, four times the 2025 figure. Source: Business Times, 1 Jan.</summary>
+  </entry>
+  <entry>
+    <title>Family offices &gt; Family office money keeps moving into private markets</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=7"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=investments&amp;i=7</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="investments"/>
+    <category term="Allocations"/>
+    <summary>Family office allocations to hedge funds are expected to grow again in 2027. UBP reports almost 75% growth in its Asian hedge fund holdings over five years. Source: Alternative Fund Insight, 30 Dec.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Bitcoin fell 4% as new strikes hit Iran</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=0"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=0</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Markets"/>
+    <summary>Bitcoin traded at $47,301 at 23:16 UTC on 1 January, down 4.0% in 24 hours. It hit a low near $46,600 on Binance after reports of new US and Israeli strikes. Ether traded at $1,552.16, down 2.8%. Sources: CoinDesk, 1 Jan; CoinDesk CC, 2 Jan.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Fear is extreme and longs took the losses</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=1"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=1</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Markets"/>
+    <summary>CoinGlass counted $465.74 million of liquidations in 24 hours, and 85.7% of them were long positions. The Fear and Greed Index read 12 to 19, in extreme fear. Sources: Next 100X Gems, 2 Jan; CoinDesk CC, 2 Jan.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; US bitcoin ETFs ended 2026 with their first net outflows</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=2"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=2</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="ETFs"/>
+    <summary>Spot bitcoin ETFs lost $7.29 billion in 2026, the first calendar year of net withdrawals since they started in January 2024. Investors pulled $6.2 billion in November and $1.54 billion in December. Source: Cointelegraph, 1 Jan.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Relay stopped all services after a suspected $10.9 million exploit</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=3"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=3</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Breach"/>
+    <summary>Cross-chain protocol Relay paused every supported chain on New Year&apos;s Day. Investigator ZachXBT put the loss at $10.9 million across EVM chains, and Relay later estimated about $12 million. Relay says user funds are safe and asks users to take no action. Sources: Cointelegraph, 1 Jan; Next 100X Gems, 2 Jan.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; Ethereum researcher warns of a $500 million privacy risk</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=4"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=4</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Security"/>
+    <summary>Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw funds. He says about $500 million in privacy protocols is exposed to a cryptographic attack. Source: Cointelegraph, 1 Jan.</summary>
+  </entry>
+  <entry>
+    <title>World &gt; US seeks forfeiture of $8.06 million tied to the 2024 XRP theft</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=5"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=5</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Legal"/>
+    <summary>The Justice Department filed a civil forfeiture action over about 2,597,900 XRP, 66.65 BTC and 513,900 USDT, all seized between March 2025 and July 2026. Source: Crypto Versenet, 2 Jan.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; Four crypto groups hold both ADGM and VARA licences</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=6"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=6</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Regulation"/>
+    <summary>Binance, Laser Digital, Rain and Standard Chartered have active crypto licences in ADGM and a VARA licence in Dubai. Bitcoin.ae counted them on 2 January, the day after the federal markets law&apos;s one-year compliance window closed. Source: Bitcoin.ae, 2 Jan.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; The federal status deadline passed with no extension published</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=7"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=7</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Regulation"/>
+    <summary>Federal Decree-Law 33 of 2025 took effect on 1 January 2026 and gave covered firms one year to adjust. That year ended on 1 January 2027. The regulator&apos;s board may extend it, but no extension was published. Sources: CryptoJazz, 1 Jan; Bitcoin.ae, 1 Jan.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; DIFC stablecoin reserve test started on 1 January</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=8"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=8</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Regulation"/>
+    <summary>A token counts as a fiat crypto token in the DIFC only if its reserves hold the currency it tracks, or assets in that currency. USDC, EURC and RLUSD already pass. USDT is not on the suitable list, and there is no transition period. Source: MABOnChain, 31 Dec.</summary>
+  </entry>
+  <entry>
+    <title>MENA &gt; VARA had licensed 64 crypto firms by the end of 2026</title>
+    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=9"/>
+    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-02&amp;topic=crypto&amp;i=9</id>
+    <updated>2027-01-02T08:00:00Z</updated>
+    <category term="crypto"/>
+    <category term="Licensing"/>
+    <summary>VARA granted 23 licences in 2026, including approvals in November and December during the market downturn. Source: Gulf News, 24 Dec.</summary>
+  </entry>
   <entry>
     <title>Codex in the desktop app sent local Git diffs to OpenAI with analytics off</title>
     <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ai&amp;i=0"/>
@@ -321,230 +546,5 @@
     <category term="crypto"/>
     <category term="Markets"/>
     <summary>Bitcoin reached $51,657 on Coinbase early on 31 December, its best level since 4 December, then gave most of it back and closed the day at $49,382, down 1.23% on Binance spot. It trades near $49,370 today, down about 2.6% in 24 hours. Ether held better: $1,599, up 0.22% on the day. Total market value fell 3.5% to $1.82 trillion, and the Fear and Greed index reads 19, extreme fear. Source: Cointelegraph, 31 Dec; IndustryLink, 1 Jan.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; The rally came with $350 million of short positions closed by force</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=crypto&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=crypto&amp;i=1</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Markets"/>
-    <summary>Short positions were 82.4% of $424.8 million in Bitcoin liquidations over the 24 hours, per CoinGlass. The move started after Bitcoin developer Matt Corallo narrowed the gap between the Waystone and Hashstone plans for new transaction signatures. Ether recovered 99% of its early December fall in the same window. Source: Cointelegraph, 31 Dec; CryptoSlate, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; Ethereum researcher tells privacy pools to withdraw, puts $500 million at risk</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=crypto&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=crypto&amp;i=2</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Security"/>
-    <summary>Justin Drake of the Ethereum Foundation urged users of Tornado Cash, RAILGUN and Privacy Pools to take their money out. He said pools that use the BN254 curve could be drained in &quot;days or weeks&quot;. He said this was his own view, not the Foundation&apos;s, and that he has no publicly verifiable proof. The warning came a day after five US agencies, the NSA among them, named pairing-based cryptography as a risk from AI advances. Source: Cointelegraph, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>World &gt; US spot Bitcoin ETFs head for their first year of net outflows</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=crypto&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=crypto&amp;i=3</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Flows"/>
-    <summary>The funds took $53 million on the second-to-last trading day of 2026, led by Fidelity&apos;s FBTC with $56.7 million, but investors pulled $7.34 billion net over the year, per SoSoValue. That is the first year of net outflows since the ETFs launched in January 2024. December outflows were $1.5 billion, less than a quarter of November&apos;s. Source: Cointelegraph, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; UAE exchanges start collecting tax residency details today</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=crypto&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=crypto&amp;i=4</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Regulation"/>
-    <summary>From 1 January, crypto exchanges and brokers tied to the UAE collect tax residency self-certifications under the OECD Crypto-Asset Reporting Framework, CARF. New customers complete one at sign-up, and existing users have until 31 December 2027. Some may have to give a taxpayer identification number. Platforms report to the Ministry of Finance, which can share the data with other countries. First reports cover 2027 deals and are due by 30 June 2028. Source: Behind Dubai, 31 Dec; crypto.news, 29 D</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; The federal markets law&apos;s one-year grace period ends with no extension announced</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=crypto&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=crypto&amp;i=5</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Regulation"/>
-    <summary>Federal Decree-Law 33 of 2025 took effect on 1 January 2026 and gave every firm it covers, crypto businesses included, one year to adjust their status. The Capital Market Authority can extend that period, and had published no extension by 30 December. Trading virtual assets without its licence or approval can bring at least a year in prison and a fine of AED 50,000 to AED 250 million. Source: Bitcoin.ae, 27 Dec; Charles Pycraft, 30 Dec.</summary>
-  </entry>
-  <entry>
-    <title>MENA &gt; VARA&apos;s register closes 2026 with 66 active crypto licences</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=crypto&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=crypto&amp;i=6</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="crypto"/>
-    <category term="Licence"/>
-    <summary>Dubai&apos;s Virtual Assets Regulatory Authority listed 66 active VASP licences when the register was read on 31 December. Nineteen of them cover exchange services, including Binance, OKX, Crypto.com, Gate, Deribit and HashKey. Bitget&apos;s licence, reference VL/26/12/003, was issued on 16 December and lets it serve retail, qualified and institutional clients with margin trading. Source: VASP Tracker, register read 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Polymarket ties API limits to 30-day volume from 14 January</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=algo&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=algo&amp;i=0</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Venues"/>
-    <summary>Reports on 31 December said Polymarket International will set trading API limits by rolling 30-day volume from 14 January 2027. The lowest tier is said to start at $80,000 of weighted volume and allow 80 orders and 160 cancellations a second, the top tier 1,600 orders and 3,200 cancellations. Polymarket had published no document confirming the tiers when checked. Source: CoinDesk.cc, 1 Jan.</summary>
-  </entry>
-  <entry>
-    <title>The Rule 611 repeal has a date and a court challenge</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=algo&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=algo&amp;i=1</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Regulation"/>
-    <summary>The order protection rule&apos;s repeal was published in the Federal Register on 23 December and takes effect 21 June 2027. Citadel Securities asked the D.C. Circuit the same day to review it, and the petition does not pause the rule. Source: SAPINOVER, 27 Dec.</summary>
-  </entry>
-  <entry>
-    <title>PureStream cuts the minimum size for streaming block orders</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=algo&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=algo&amp;i=2</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Venues"/>
-    <summary>PureStream filed to lower the minimum for Streaming Block orders from 1,000 shares to 400, and to remove the minimum for Primary Reference-on-Close orders. Orders it classifies as Liquidity Maker keep the 1,000-share minimum. The filing was made on 22 December and accepted on 23 December, with no start date. Source: The MidPoint News, 22 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Saudi market regulator frees market-making orders from the algo ratio</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=algo&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=algo&amp;i=3</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Regulation"/>
-    <summary>The Capital Market Authority decided not to apply the limit on the ratio of algorithmic orders to executed orders to orders placed for market-making. The ratio rule stays for other algorithmic flow. Source: Argaam, 27 Dec.</summary>
-  </entry>
-  <entry>
-    <title>EU crypto tax rule can block trading and withdrawals from today</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=algo&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=algo&amp;i=4</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Regulation"/>
-    <summary>Under DAC8, crypto providers had until 1 January 2027 to collect tax residency declarations from customers who joined before 2026. A provider may restrict trading and withdrawals only after two reminders and at least 60 days from the first request. Source: Finance Magnates, 31 Dec.</summary>
-  </entry>
-  <entry>
-    <title>The fill model decides whether a market-making backtest makes money</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=algo&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=algo&amp;i=5</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Paper"/>
-    <summary>Using five-level Binance perpetual futures order-book data, the authors show a depth-imbalance quote-skew rule earns +341 USDT on five held-out days under a naive fill model and loses about 191 USDT once quotes are tick-aware and queue position is modelled. Same rule, same days, opposite result. Source: arXiv 2612.43433, 27 Dec.</summary>
-  </entry>
-  <entry>
-    <title>PropAMMs bring the sandwich attack back in a new form</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=algo&amp;i=6"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=algo&amp;i=6</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="algo"/>
-    <category term="Paper"/>
-    <summary>Proprietary AMMs quote tighter spreads by screening trades against stale prices. The authors show the same mechanism lets a trader show a good simulated quote and deliver a worse fill at execution. Source: arXiv 2612.46032, 29 Dec.</summary>
-  </entry>
-  <entry>
-    <title>Kiosk Satellite image for the Echo Show 8 stays at 2026.12.6</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=hardware&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=hardware&amp;i=0</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Releases"/>
-    <summary>The newest image for athena is 2026.12.6, dated 29 December, with its fixes listed in the athena changelog. No newer build for athena or cronos appeared on 31 December or 1 January. Source: GitHub, athena changelog, 29 Dec.</summary>
-  </entry>
-  <entry>
-    <title>ARC loader is on 5.0.17 for Xpenology</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=hardware&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=hardware&amp;i=1</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Releases"/>
-    <summary>ARC 5.0.17 is the current loader, built on 25 December with addons 26.12.25 and modules 26.12.22. Downloads come as img, ova, vhdx and vmdk images with SHA256 sums. Source: xpenology.tech, read 1 Jan.</summary>
-  </entry>
-  <entry>
-    <title>KeeneticOS has nothing new for the Giga or the Sprinter</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=hardware&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=hardware&amp;i=2</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Releases"/>
-    <summary>The main channel lists KeeneticOS 5.2.2 from 17 December. The development channel has 5.2.3 from 23 December, listed for the Hopper DSL. No release for KN-1011 or KN-3710 on 31 December. Source: Keenetic support, read 1 Jan.</summary>
-  </entry>
-  <entry>
-    <title>GeekMagic, Yandex Station and Fitbit Air: nothing new</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=hardware&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=hardware&amp;i=3</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="hardware"/>
-    <category term="Notes"/>
-    <summary>No new firmware, mod or project for the SmallTV Pro, the Yandex Station line or the Fitbit Air in the last 24 hours. Nothing new for Keenetic mesh problems either.</summary>
-  </entry>
-  <entry>
-    <title>PHP 8.2 support ended yesterday</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ht&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ht&amp;i=0</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Platform"/>
-    <summary>PHP 8.2 stopped getting official patches on 31 December 2026. Flaws found in it from now on get no fix. The latest releases are 8.6.1, 8.5.14, 8.4.29, 8.3.38 and 8.2.37, all from 17 December. Source: 10.Cero, 27 Dec. For HT: any dashboard still on 8.2 is now unpatched. Move it to 8.3 or 8.4 and test the strategy pages before the next client demo.</summary>
-  </entry>
-  <entry>
-    <title>Flutter shuts the branch for its February release on 5 January</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ht&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ht&amp;i=1</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Platform"/>
-    <summary>The newest stable Flutter is 3.50.4 with Dart 3.14.4, released on 21 December. The branch cutoff for the February 2027 stable is 5 January, with the release expected around 10 February. Source: Ecorpit, 30 Dec. For HT: if max-journal needs a fix in the February build, it has to land before the 5 January cutoff.</summary>
-  </entry>
-  <entry>
-    <title>WooCommerce plugin fixes four flaws, one rated 8.5</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ht&amp;i=2"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ht&amp;i=2</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Security"/>
-    <summary>WC Shop Sync 4.8.0, released on 31 December, fixes four Patchstack advisories. The worst, CVE-2026-152486, scores 8.5 and needs Contributor access; two access-control flaws need no account and score 5.3. Source: WPWatch, 31 Dec. For HT: only matters if a dashboard site runs this plugin. Check the plugin list before the next WordPress core update.</summary>
-  </entry>
-  <entry>
-    <title>WooCommerce core has a security release for older lines</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ht&amp;i=3"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ht&amp;i=3</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Security"/>
-    <summary>WooCommerce 11.3.2 and patched releases for every line from 9.8 fix an issue that could let an attacker reach store data or change a store. The advisory gives no CVE or score. Source: Valtry, 1 Jan.</summary>
-  </entry>
-  <entry>
-    <title>Binance USDⓈ-M Futures: no change over the holiday</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ht&amp;i=4"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ht&amp;i=4</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="API"/>
-    <summary>The last entry in the futures change log is from 23 October 2026, when the maximum callbackRate for trailing-stop orders rose from 10 to 20 on POST /fapi/v1/algoOrder. Nothing new on 31 December. Source: Binance Developer Docs, read 1 Jan. For HT: no API work needed today.</summary>
-  </entry>
-  <entry>
-    <title>The UAE federal markets law grace period ended at the turn of the year</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ht&amp;i=5"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2027-01-01&amp;topic=ht&amp;i=5</id>
-    <updated>2027-01-01T08:00:00Z</updated>
-    <category term="ht"/>
-    <category term="Regulation"/>
-    <summary>Federal Decree-Law 33 of 2025 gave every firm it covers, crypto businesses included, one year to adjust status. That year ended on 1 January with no extension published. Trading virtual assets without a licence or approval can bring at least a year in prison and a fine from AED 50,000 to AED 250 million. Source: Bitcoin.ae, 27 Dec. For HT: UAE clients running copy-trading or signal services sit under this law. Worth one line in the compliance note.</summary>
-  </entry>
-  <entry>
-    <title>Codex CLI publishes ten alpha builds in one day</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ai&amp;i=0"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ai&amp;i=0</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Releases"/>
-    <summary>OpenAI shipped Codex CLI 0.181.0-alpha.25 through 0.181.0-alpha.34 on 31 December, ten builds in one day and no release notes on any of them. The stable channel stays at 0.180.0, so the 0.181.0 line is still pre-release only. Source: GitHub, 31 Dec; GitHub, 31 Dec. Why it matters: if you pin Codex CLI for a build machine, stay on 0.180.0 until a stable 0.181.0 lands.</summary>
-  </entry>
-  <entry>
-    <title>The Copilot code review discount ends tonight, and Adaptive effort becomes the default</title>
-    <link href="https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ai&amp;i=1"/>
-    <id>https://digest-reader.freebuff.site/digest.html?date=2026-12-31&amp;topic=ai&amp;i=1</id>
-    <updated>2026-12-31T08:00:00Z</updated>
-    <category term="ai"/>
-    <category term="Price rise"/>
-    <summary>GitHub&apos;s holiday promotion takes 30% off AI credits for automatic Copilot code reviews at Adaptive effort until 31 December, 23:59 Pacific time. GitHub then bills at full rate from 1 January, and on 14 January the built-in default review effort moves from Balanced to Adaptive. Only automatic reviews at Adaptive effort qualified, and rulesets switched on by the promotion prompts stay on after the discount. Source: GitHub Docs, 31 Dec; AICrier, 31 Dec. Why it matters: check your repositories&apos; auto</summary>
   </entry>
 </feed>
