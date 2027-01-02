@@ -17,9 +17,9 @@ function firstWeekday(y, m) {
   return (d + 6) % 7; // Monday first
 }
 
-// Calendar date of one issue. Monthly and yearly issues are dated on the 1st of the next month or
-// year, but they sit on the period they review: monthly on the 1st of the covered month, yearly
-// on 1 December of the covered year.
+// Calendar date of one issue. Monthly issues are dated on the 1st of the next month, but they sit
+// on the period they review: on the 1st of the covered month. A yearly issue is dated on
+// 1 January and stays on that January page only.
 function issueDate(topic, iso) {
   const def = TOPICS.find((t) => t.id === topic) || {};
   const [y, m, d] = String(iso).split("-").map(Number);
@@ -32,7 +32,6 @@ function issueDate(topic, iso) {
     }
     return `${ny}-${String(nm).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
   }
-  if (def.yearly) return `${y - 1}-12-01`;
   return iso;
 }
 
@@ -273,7 +272,7 @@ async function main() {
     const last = [...perTopic.get(t.id)].sort().pop();
     const shown = issueDate(t.id, last);
     if (t.monthly) return `${t.label} ${MONTHS[Number(shown.slice(5, 7)) - 1]} ${shown.slice(0, 4)}`;
-    return `${t.label} ${shown.slice(0, 4)}`;
+    return `${t.label} ${String(Number(last.slice(0, 4)) - 1)}`;
   });
   let leadText = allDates.length ? `One calendar per digest. Click a day to read it here. Latest daily day: ${latestDaily || "none"}.` : "No digest days yet.";
   if (weeklyParts.length) leadText += ` Latest weekly: ${weeklyParts.join("; ")}.`;
@@ -345,7 +344,8 @@ async function main() {
     nextBtn.disabled = !next;
     prevBtn.dataset.month = prev || "";
     nextBtn.dataset.month = next || "";
-    const known = TOPICS;
+    // Year in review belongs to January only, so it is left off every other month.
+    const known = TOPICS.filter((t) => !t.yearly || month.endsWith("-01"));
     const live = known.filter((t) => [...(perTopic.get(t.id) || [])].some((d) => issueDate(t.id, d).slice(0, 7) === month));
     const quiet = known.filter((t) => !live.includes(t));
     box.innerHTML =
