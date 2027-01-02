@@ -1,5 +1,5 @@
 {
- "stamp": "2027-01-02T05:46:54.033Z",
+ "stamp": "2027-01-02T06:16:16.911Z",
  "today": "2027-01-02",
  "topics": [
   {
@@ -8,9 +8,9 @@
    "file": "/data/threads/ai.json",
    "counts": {
     "ongoing": 4,
-    "seen": 179,
-    "dormant": 23,
-    "total": 206
+    "seen": 177,
+    "dormant": 24,
+    "total": 205
    }
   },
   {
@@ -19,9 +19,9 @@
    "file": "/data/threads/models.json",
    "counts": {
     "ongoing": 11,
-    "seen": 185,
-    "dormant": 22,
-    "total": 218
+    "seen": 183,
+    "dormant": 23,
+    "total": 217
    }
   },
   {
@@ -29,10 +29,10 @@
    "label": "Tech",
    "file": "/data/threads/tech.json",
    "counts": {
-    "ongoing": 5,
-    "seen": 264,
-    "dormant": 27,
-    "total": 296
+    "ongoing": 7,
+    "seen": 259,
+    "dormant": 28,
+    "total": 294
    }
   },
   {
@@ -84,10 +84,10 @@
    "label": "Hardware",
    "file": "/data/threads/hardware.json",
    "counts": {
-    "ongoing": 3,
-    "seen": 118,
-    "dormant": 18,
-    "total": 139
+    "ongoing": 4,
+    "seen": 113,
+    "dormant": 19,
+    "total": 136
    }
   },
   {
@@ -103,9 +103,9 @@
   }
  ],
  "totals": {
-  "ongoing": 66,
-  "seen": 1713,
-  "dormant": 181,
-  "total": 1960
+  "ongoing": 69,
+  "seen": 1699,
+  "dormant": 185,
+  "total": 1953
  }
 }
