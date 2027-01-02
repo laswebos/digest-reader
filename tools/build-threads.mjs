@@ -74,6 +74,116 @@ function parseTable(text) {
   return rows;
 }
 
+
+// Story memory rows can give the same thread id to tell one story over several days. A follow-up
+// row with no thread id is matched to an existing story in the same topic by its entities and key
+// terms (company and product names, people, incident names and versions), not only by its title.
+const STOPWORDS = new Set(
+  "the of to in for on at by with from and or that this its it is are was were be been as a an about after before over under into up out new says said say will would may might can could has have had not no more most less than then now today yesterday tomorrow also but his her their they them he she you your our we us who whom which what when where why how one two three first second last year years month week day days".split(" ")
+);
+const GENERIC = new Set(
+  "report reports reported company companies user people million billion percent update updates news story stories issue plan plans launch launches launched make makes made get gets got take takes took add adds added cut cuts first second year years today".split(" ")
+);
+
+function normTerm(word) {
+  return String(word || "")
+    .toLowerCase()
+    .replace(/['’]s$/, "")
+    .replace(/[^a-z0-9.+-]/g, "")
+    .replace(/[.+-]+$/, "");
+}
+
+// Proper nouns in the title and note: names of companies, products, people and incidents.
+function properNouns(text, titleOnly = false) {
+  const out = new Set();
+  const sentences = titleOnly ? [text] : text.split(/(?<=[.!?])\s+/);
+  for (const sentence of sentences) {
+    const words = sentence.split(/\s+/);
+    for (let k = 0; k < words.length; k++) {
+      const w = words[k].replace(/^["“(]+|["”.,;:)!?]+$/g, "");
+      if (!w) continue;
+      if (/^[A-Z][A-Za-z0-9&'’-]+$/.test(w) && (titleOnly || k > 0)) {
+        const n = normTerm(w);
+        if (n.length >= 2 && !STOPWORDS.has(n)) out.add(n);
+      }
+      if (/^[A-Z]{2,}$/.test(w)) {
+        const n = normTerm(w);
+        if (!STOPWORDS.has(n)) out.add(n);
+      }
+    }
+  }
+  for (const m of text.matchAll(/["“]([A-Z][^"”]{2,30})["”]/g)) {
+    for (const w of m[1].split(/\s+/)) {
+      const n = normTerm(w);
+      if (n.length >= 2 && !STOPWORDS.has(n)) out.add(n);
+    }
+  }
+  return out;
+}
+
+function storyFeatures(row) {
+  const text = `${row.story}. ${row.note}`;
+  const entities = properNouns(text);
+  const terms = new Set();
+  for (const m of text.toLowerCase().matchAll(/[a-z0-9][a-z0-9.+-]*/g)) {
+    const n = normTerm(m[0]);
+    if (n.length < 3 || STOPWORDS.has(n) || GENERIC.has(n)) continue;
+    terms.add(n);
+  }
+  return { entities, terms, titleEntities: properNouns(row.story, true) };
+}
+
+const versionSet = (text) => new Set(String(text).match(/\b\d+\.\d+(?:\.\d+)?\b/g) || []);
+
+// Weighted cosine over entities (weight 2.5) and key terms, with IDF so common words count less.
+function storyScore(a, b, df, total) {
+  const weight = (feat, term) => {
+    const idf = Math.log(1 + total / (1 + (df.get(term) || 0)));
+    return (feat.entities.has(term) ? 2.5 : 1) * idf;
+  };
+  const A = new Set([...a.entities, ...a.terms]);
+  const B = new Set([...b.entities, ...b.terms]);
+  let dot = 0;
+  let na = 0;
+  let nb = 0;
+  for (const t of A) {
+    const wa = weight(a, t);
+    na += wa * wa;
+    if (B.has(t)) dot += wa * weight(b, t);
+  }
+  for (const t of B) {
+    const wb = weight(b, t);
+    nb += wb * wb;
+  }
+  const shared = [...A].filter((t) => B.has(t));
+  const strong = shared.filter(
+    (t) =>
+      (a.entities.has(t) && b.entities.has(t)) ||
+      /\d/.test(t) ||
+      ((df.get(t) || 0) <= 4 && !STOPWORDS.has(t) && !GENERIC.has(t))
+  );
+  return { cos: dot / (Math.sqrt(na * nb) || 1), strong };
+}
+
+// Find the thread that an unlabelled row belongs to. Returns "" when no story is close enough.
+function matchThread(row, others, df, total) {
+  const f = storyFeatures(row);
+  const mine = versionSet(row.story);
+  let best = { id: "", score: 0 };
+  for (const other of others) {
+    if (Math.abs(dayNumber(row.date) - dayNumber(other.row.date)) > 30) continue;
+    const theirs = versionSet(other.row.story);
+    if (mine.size && theirs.size && ![...mine].some((v) => theirs.has(v))) continue;
+    // A different rare product or model name in the two titles means two stories.
+    const unsharedMine = [...f.titleEntities].filter((t) => !other.feat.titleEntities.has(t) && (df.get(t) || 0) <= 4);
+    const unsharedTheirs = [...other.feat.titleEntities].filter((t) => !f.titleEntities.has(t) && (df.get(t) || 0) <= 4);
+    if (unsharedMine.length && unsharedTheirs.length) continue;
+    const s = storyScore(f, other.feat, df, total);
+    if (s.cos >= 0.5 && s.strong.length >= 2 && s.cos > best.score) best = { id: other.id, score: s.cos };
+  }
+  return best.id;
+}
+
 function statusOf(dates, today) {
   if (dates.length <= 1) return "SEEN ONCE";
   const age = dayNumber(today) - dayNumber(dates[dates.length - 1]);
@@ -90,10 +200,25 @@ export function buildThreads({ stamp = new Date().toISOString(), today = stamp.s
     const file = join(MEMORY, `${id}.md`);
     const rows = existsSync(file) ? parseTable(readFileSync(file, "utf8")) : [];
     const grouped = new Map();
+    const feats = rows.map(storyFeatures);
+    const df = new Map();
+    for (const f of feats) for (const t of new Set([...f.entities, ...f.terms])) df.set(t, (df.get(t) || 0) + 1);
+    // Rows with an explicit thread id keep it. A row with no thread id is matched to an existing
+    // thread by its entities and key terms; if no story is close, it starts a new thread.
+    const known = [];
     rows.forEach((row, i) => {
-      const threadId = row.thread || `${id}-${slugify(row.story)}-${row.date}`;
+      if (!row.thread) return;
+      if (!grouped.has(row.thread)) grouped.set(row.thread, []);
+      grouped.get(row.thread).push({ ...row, i });
+      known.push({ id: row.thread, row, feat: feats[i] });
+    });
+    rows.forEach((row, i) => {
+      if (row.thread) return;
+      const match = matchThread(row, known, df, rows.length);
+      const threadId = match || `${id}-${slugify(row.story)}-${row.date}`;
       if (!grouped.has(threadId)) grouped.set(threadId, []);
       grouped.get(threadId).push({ ...row, i });
+      if (!match) known.push({ id: threadId, row, feat: feats[i] });
     });
 
     const threads = [];
